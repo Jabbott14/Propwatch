@@ -1,0 +1,54 @@
+{
+ "401918961": {
+  "as": 72,
+  "away": "Elon Phoenix",
+  "away_abbr": "ELON",
+  "date": "2026-11-28T17:00Z",
+  "h1a": 38,
+  "h1h": 46,
+  "home": "NC State Wolfpack",
+  "home_abbr": "NCSU",
+  "hs": 96,
+  "neutral": false,
+  "ot": false
+ },
+ "401920849": {
+  "as": 76,
+  "away": "St. Thomas Tommies",
+  "away_abbr": "STMN",
+  "date": "2026-11-28T17:00Z",
+  "h1a": 36,
+  "h1h": 33,
+  "home": "Princeton Tigers",
+  "home_abbr": "PRIN",
+  "hs": 77,
+  "neutral": true,
+  "ot": false
+ },
+ "401920890": {
+  "as": 89,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-11-28T17:00Z",
+  "h1a": 43,
+  "h1h": 47,
+  "home": "Seton Hall Pirates",
+  "home_abbr": "HALL",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401927379": {
+  "as": 41,
+  "away": "IU Columbus Crimson Pride",
+  "away_abbr": "IUC",
+  "date": "2026-11-28T18:00Z",
+  "h1a": 21,
+  "h1h": 47,
+  "home": "Indiana State Sycamores",
+  "home_abbr": "INST",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ }
+}
