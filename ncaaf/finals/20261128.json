@@ -1,0 +1,302 @@
+{
+ "401856761": {
+  "as": 21,
+  "away": "Louisville Cardinals",
+  "away_abbr": "LOU",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 10,
+  "h1h": 14,
+  "h2a": 11,
+  "h2h": 10,
+  "home": "Kentucky Wildcats",
+  "home_abbr": "UK",
+  "home_grp": null,
+  "hs": 24,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   10,
+   3,
+   8
+  ],
+  "qh": [
+   14,
+   0,
+   7,
+   3
+  ]
+ },
+ "401858311": {
+  "as": 11,
+  "away": "Boston College Eagles",
+  "away_abbr": "BC",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 3,
+  "h1h": 28,
+  "h2a": 8,
+  "h2h": 17,
+  "home": "Miami Hurricanes",
+  "home_abbr": "MIA",
+  "home_grp": null,
+  "hs": 45,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   3,
+   0,
+   8,
+   0
+  ],
+  "qh": [
+   7,
+   21,
+   10,
+   7
+  ]
+ },
+ "401858313": {
+  "as": 6,
+  "away": "NC State Wolfpack",
+  "away_abbr": "NCSU",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 6,
+  "h1h": 14,
+  "h2a": 0,
+  "h2h": 21,
+  "home": "North Carolina Tar Heels",
+  "home_abbr": "UNC",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   6,
+   0,
+   0
+  ],
+  "qh": [
+   14,
+   0,
+   14,
+   7
+  ]
+ },
+ "401858314": {
+  "as": 52,
+  "away": "Notre Dame Fighting Irish",
+  "away_abbr": "ND",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 35,
+  "h1h": 10,
+  "h2a": 17,
+  "h2h": 7,
+  "home": "Syracuse Orange",
+  "home_abbr": "SYR",
+  "home_grp": null,
+  "hs": 17,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   21,
+   14,
+   14,
+   3
+  ],
+  "qh": [
+   7,
+   3,
+   0,
+   7
+  ]
+ },
+ "401858537": {
+  "as": 17,
+  "away": "Illinois Fighting Illini",
+  "away_abbr": "ILL",
+  "away_grp": null,
+  "date": "2026-11-28T17:30Z",
+  "h1a": 3,
+  "h1h": 10,
+  "h2a": 14,
+  "h2h": 21,
+  "home": "Northwestern Wildcats",
+  "home_abbr": "NU",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   3,
+   0,
+   7,
+   7
+  ],
+  "qh": [
+   0,
+   10,
+   14,
+   7
+  ]
+ },
+ "401858540": {
+  "as": 0,
+  "away": "Michigan Wolverines",
+  "away_abbr": "MICH",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 0,
+  "h1h": 21,
+  "h2a": 0,
+  "h2h": 24,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "home_grp": null,
+  "hs": 45,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "qh": [
+   7,
+   14,
+   10,
+   14
+  ]
+ },
+ "401861969": {
+  "as": 17,
+  "away": "UConn Huskies",
+  "away_abbr": "CONN",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 10,
+  "h1h": 10,
+  "h2a": 7,
+  "h2h": 0,
+  "home": "Wyoming Cowboys",
+  "home_abbr": "WYO",
+  "home_grp": null,
+  "hs": 10,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   10,
+   0,
+   7
+  ],
+  "qh": [
+   3,
+   7,
+   0,
+   0
+  ]
+ },
+ "401862842": {
+  "as": 28,
+  "away": "Navy Midshipmen",
+  "away_abbr": "NAVY",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 14,
+  "h1h": 17,
+  "h2a": 14,
+  "h2h": 9,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "home_grp": null,
+  "hs": 26,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   14,
+   7,
+   7
+  ],
+  "qh": [
+   3,
+   14,
+   0,
+   9
+  ]
+ },
+ "401866474": {
+  "as": 17,
+  "away": "Central Michigan Chippewas",
+  "away_abbr": "CMU",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 9,
+  "h1h": 10,
+  "h2a": 8,
+  "h2h": 0,
+  "home": "Ball State Cardinals",
+  "home_abbr": "BALL",
+  "home_grp": null,
+  "hs": 10,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   9,
+   8,
+   0
+  ],
+  "qh": [
+   7,
+   3,
+   0,
+   0
+  ]
+ },
+ "401869954": {
+  "as": 3,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "away_grp": null,
+  "date": "2026-11-28T17:00Z",
+  "h1a": 3,
+  "h1h": 24,
+  "h2a": 0,
+  "h2h": 17,
+  "home": "Georgia Southern Eagles",
+  "home_abbr": "GASO",
+  "home_grp": null,
+  "hs": 41,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   3,
+   0,
+   0
+  ],
+  "qh": [
+   3,
+   21,
+   10,
+   7
+  ]
+ }
+}
