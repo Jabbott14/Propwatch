@@ -59,6 +59,66 @@
    3
   ]
  },
+ "401856875": {
+  "as": 28,
+  "away": "UCF Knights",
+  "away_abbr": "UCF",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 7,
+  "h1h": 29,
+  "h2a": 21,
+  "h2h": 18,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "home_grp": null,
+  "hs": 47,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   0,
+   0,
+   21
+  ],
+  "qh": [
+   15,
+   14,
+   9,
+   9
+  ]
+ },
+ "401856878": {
+  "as": 20,
+  "away": "Kansas State Wildcats",
+  "away_abbr": "KSU",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 10,
+  "h1h": 17,
+  "h2a": 10,
+  "h2h": 21,
+  "home": "Iowa State Cyclones",
+  "home_abbr": "ISU",
+  "home_grp": null,
+  "hs": 38,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   3,
+   3,
+   7
+  ],
+  "qh": [
+   0,
+   17,
+   7,
+   14
+  ]
+ },
  "401858311": {
   "as": 11,
   "away": "Boston College Eagles",
@@ -269,6 +329,36 @@
    0
   ]
  },
+ "401862841": {
+  "as": 35,
+  "away": "Army Black Knights",
+  "away_abbr": "ARMY",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 21,
+  "h1h": 10,
+  "h2a": 14,
+  "h2h": 7,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "home_grp": null,
+  "hs": 17,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   14,
+   7,
+   7
+  ],
+  "qh": [
+   3,
+   7,
+   7,
+   0
+  ]
+ },
  "401862842": {
   "as": 28,
   "away": "Navy Midshipmen",
@@ -329,6 +419,66 @@
    0
   ]
  },
+ "401869939": {
+  "as": 7,
+  "away": "Troy Trojans",
+  "away_abbr": "TROY",
+  "away_grp": null,
+  "date": "2026-11-28T20:00Z",
+  "h1a": 7,
+  "h1h": 7,
+  "h2a": 0,
+  "h2h": 14,
+  "home": "Arkansas State Red Wolves",
+  "home_abbr": "ARST",
+  "home_grp": null,
+  "hs": 21,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   7,
+   0,
+   0
+  ],
+  "qh": [
+   0,
+   7,
+   0,
+   14
+  ]
+ },
+ "401869947": {
+  "as": 10,
+  "away": "Coastal Carolina Chanticleers",
+  "away_abbr": "CCU",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 10,
+  "h1h": 24,
+  "h2a": 0,
+  "h2h": 42,
+  "home": "James Madison Dukes",
+  "home_abbr": "JMU",
+  "home_grp": null,
+  "hs": 66,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   3,
+   7,
+   0,
+   0
+  ],
+  "qh": [
+   14,
+   10,
+   28,
+   14
+  ]
+ },
  "401869954": {
   "as": 3,
   "away": "Louisiana Tech Bulldogs",
@@ -359,6 +509,36 @@
    7
   ]
  },
+ "401869959": {
+  "as": 40,
+  "away": "Louisiana Ragin' Cajuns",
+  "away_abbr": "UL",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 10,
+  "h1h": 24,
+  "h2a": 30,
+  "h2h": 14,
+  "home": "Georgia State Panthers",
+  "home_abbr": "GAST",
+  "home_grp": null,
+  "hs": 38,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   3,
+   17,
+   13
+  ],
+  "qh": [
+   7,
+   17,
+   0,
+   14
+  ]
+ },
  "401870804": {
   "as": 35,
   "away": "Kennesaw State Owls",
@@ -386,6 +566,96 @@
    0,
    10,
    14,
+   7
+  ]
+ },
+ "401871063": {
+  "as": 52,
+  "away": "Liberty Flames",
+  "away_abbr": "LIB",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 28,
+  "h1h": 21,
+  "h2a": 24,
+  "h2h": 8,
+  "home": "Missouri State Bears",
+  "home_abbr": "MOST",
+  "home_grp": null,
+  "hs": 29,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   21,
+   17,
+   7
+  ],
+  "qh": [
+   7,
+   14,
+   0,
+   8
+  ]
+ },
+ "401871082": {
+  "as": 16,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 3,
+  "h1h": 7,
+  "h2a": 13,
+  "h2h": 21,
+  "home": "Florida International Panthers",
+  "home_abbr": "FIU",
+  "home_grp": null,
+  "hs": 28,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   3,
+   0,
+   7,
+   6
+  ],
+  "qh": [
+   7,
+   0,
+   14,
+   7
+  ]
+ },
+ "401871083": {
+  "as": 35,
+  "away": "New Mexico State Aggies",
+  "away_abbr": "NMSU",
+  "away_grp": null,
+  "date": "2026-11-28T19:00Z",
+  "h1a": 14,
+  "h1h": 35,
+  "h2a": 21,
+  "h2h": 14,
+  "home": "Middle Tennessee Blue Raiders",
+  "home_abbr": "MTSU",
+  "home_grp": null,
+  "hs": 49,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   14,
+   0,
+   21
+  ],
+  "qh": [
+   14,
+   21,
+   7,
    7
   ]
  },
