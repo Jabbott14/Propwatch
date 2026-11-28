@@ -1,4 +1,17 @@
 {
+ "401911202": {
+  "as": 63,
+  "away": "Fordham Rams",
+  "away_abbr": "FOR",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 30,
+  "h1h": 36,
+  "home": "Harvard Crimson",
+  "home_abbr": "HARV",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
  "401911395": {
   "as": 69,
   "away": "North Carolina Central Eagles",
@@ -38,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920077": {
+  "as": 42,
+  "away": "Marist Red Foxes",
+  "away_abbr": "MRST",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 18,
+  "h1h": 30,
+  "home": "George Mason Patriots",
+  "home_abbr": "GMU",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401920310": {
   "as": 77,
   "away": "Alcorn State Braves",
@@ -48,6 +74,45 @@
   "home": "Georgia Tech Yellow Jackets",
   "home_abbr": "GT",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401920350": {
+  "as": 72,
+  "away": "Sacramento State Hornets",
+  "away_abbr": "SAC",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 35,
+  "h1h": 33,
+  "home": "Presbyterian Blue Hose",
+  "home_abbr": "PRES",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401920415": {
+  "as": 89,
+  "away": "The Citadel Bulldogs",
+  "away_abbr": "CIT",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 40,
+  "h1h": 38,
+  "home": "High Point Panthers",
+  "home_abbr": "HPU",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401920728": {
+  "as": 47,
+  "away": "Prairie View A&M Panthers",
+  "away_abbr": "PV",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 22,
+  "h1h": 40,
+  "home": "Iowa Hawkeyes",
+  "home_abbr": "IOWA",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
@@ -77,6 +142,19 @@
   "neutral": true,
   "ot": false
  },
+ "401920859": {
+  "as": 59,
+  "away": "East Texas A&M Lions",
+  "away_abbr": "ETAM",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 30,
+  "h1h": 51,
+  "home": "Marshall Thundering Herd",
+  "home_abbr": "MRSH",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401920890": {
   "as": 89,
   "away": "Siena Saints",
@@ -103,6 +181,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921158": {
+  "as": 61,
+  "away": "Delaware State Hornets",
+  "away_abbr": "DSU",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 21,
+  "h1h": 31,
+  "home": "North Carolina A&T Aggies",
+  "home_abbr": "NCAT",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401921245": {
+  "as": 49,
+  "away": "Central Connecticut Blue Devils",
+  "away_abbr": "CCSU",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 25,
+  "h1h": 18,
+  "home": "Navy Midshipmen",
+  "home_abbr": "NAVY",
+  "hs": 50,
+  "neutral": true,
+  "ot": false
+ },
  "401921414": {
   "as": 54,
   "away": "Hampton Pirates",
@@ -116,6 +220,19 @@
   "neutral": true,
   "ot": false
  },
+ "401922224": {
+  "as": 93,
+  "away": "North Florida Ospreys",
+  "away_abbr": "UNF",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 40,
+  "h1h": 36,
+  "home": "Columbia Lions",
+  "home_abbr": "COLU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401922241": {
   "as": 48,
   "away": "New College Mighty Banyans",
@@ -126,6 +243,32 @@
   "home": "Stetson Hatters",
   "home_abbr": "STET",
   "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401924779": {
+  "as": 86,
+  "away": "Manhattan Jaspers",
+  "away_abbr": "MAN",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 40,
+  "h1h": 25,
+  "home": "Morgan State Bears",
+  "home_abbr": "MORG",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
+ "401925710": {
+  "as": 68,
+  "away": "Clinton Golden Bears",
+  "away_abbr": "CTON",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 36,
+  "h1h": 47,
+  "home": "Winthrop Eagles",
+  "home_abbr": "WIN",
+  "hs": 107,
   "neutral": false,
   "ot": false
  },
