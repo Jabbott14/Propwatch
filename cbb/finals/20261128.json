@@ -1,4 +1,17 @@
 {
+ "401911031": {
+  "as": 62,
+  "away": "Ball State Cardinals",
+  "away_abbr": "BALL",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 30,
+  "h1h": 33,
+  "home": "Southern Indiana Screaming Eagles",
+  "home_abbr": "USI",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
  "401911202": {
   "as": 63,
   "away": "Fordham Rams",
@@ -49,6 +62,32 @@
   "home_abbr": "NCSU",
   "hs": 96,
   "neutral": false,
+  "ot": false
+ },
+ "401919736": {
+  "as": 57,
+  "away": "Chicago State Cougars",
+  "away_abbr": "CHST",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 24,
+  "h1h": 22,
+  "home": "Bradley Braves",
+  "home_abbr": "BRAD",
+  "hs": 49,
+  "neutral": false,
+  "ot": false
+ },
+ "401919787": {
+  "as": 83,
+  "away": "Le Moyne Dolphins",
+  "away_abbr": "LEM",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 42,
+  "h1h": 34,
+  "home": "Niagara Purple Eagles",
+  "home_abbr": "NIA",
+  "hs": 75,
+  "neutral": true,
   "ot": false
  },
  "401920077": {
@@ -168,6 +207,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920917": {
+  "as": 72,
+  "away": "Northern Illinois Huskies",
+  "away_abbr": "NIU",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 38,
+  "h1h": 28,
+  "home": "Eastern Illinois Panthers",
+  "home_abbr": "EIU",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
  "401920977": {
   "as": 62,
   "away": "Troy Trojans",
@@ -178,6 +230,19 @@
   "home": "Chattanooga Mocs",
   "home_abbr": "UTC",
   "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401921031": {
+  "as": 84,
+  "away": "Georgia Southern Eagles",
+  "away_abbr": "GASO",
+  "date": "2026-11-28T19:00Z",
+  "h1a": 37,
+  "h1h": 46,
+  "home": "UNC Asheville Bulldogs",
+  "home_abbr": "UNCA",
+  "hs": 91,
   "neutral": false,
   "ot": false
  },
@@ -259,6 +324,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924913": {
+  "as": 76,
+  "away": "UT Rio Grande Valley Vaqueros",
+  "away_abbr": "RGV",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 29,
+  "h1h": 48,
+  "home": "UNLV Rebels",
+  "home_abbr": "UNLV",
+  "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
  "401925710": {
   "as": 68,
   "away": "Clinton Golden Bears",
@@ -282,6 +360,32 @@
   "home": "Purdue Fort Wayne Mastodons",
   "home_abbr": "PFW",
   "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401926229": {
+  "as": 54,
+  "away": "Denver Pioneers",
+  "away_abbr": "DEN",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 15,
+  "h1h": 25,
+  "home": "New Mexico State Aggies",
+  "home_abbr": "NMSU",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401926734": {
+  "as": 65,
+  "away": "Kentucky Christian Knights",
+  "away_abbr": "KCU",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 36,
+  "h1h": 56,
+  "home": "UT Martin Skyhawks",
+  "home_abbr": "UTM",
+  "hs": 108,
   "neutral": false,
   "ot": false
  },
@@ -321,6 +425,32 @@
   "home": "Northern Iowa Panthers",
   "home_abbr": "UNI",
   "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401928848": {
+  "as": 64,
+  "away": "Toledo Rockets",
+  "away_abbr": "TOL",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 26,
+  "h1h": 36,
+  "home": "Valparaiso Beacons",
+  "home_abbr": "VAL",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401929048": {
+  "as": 57,
+  "away": "Western Illinois Leathernecks",
+  "away_abbr": "WIU",
+  "date": "2026-11-28T20:00Z",
+  "h1a": 24,
+  "h1h": 34,
+  "home": "Coastal Carolina Chanticleers",
+  "home_abbr": "CCU",
+  "hs": 60,
   "neutral": false,
   "ot": false
  }
