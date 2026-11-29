@@ -209,6 +209,66 @@
    9
   ]
  },
+ "401856873": {
+  "as": 21,
+  "away": "Arizona State Sun Devils",
+  "away_abbr": "ASU",
+  "away_grp": null,
+  "date": "2026-11-29T02:00Z",
+  "h1a": 7,
+  "h1h": 42,
+  "h2a": 14,
+  "h2h": 0,
+  "home": "Arizona Wildcats",
+  "home_abbr": "ARIZ",
+  "home_grp": null,
+  "hs": 42,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   0,
+   7,
+   7
+  ],
+  "qh": [
+   14,
+   28,
+   0,
+   0
+  ]
+ },
+ "401856874": {
+  "as": 27,
+  "away": "Baylor Bears",
+  "away_abbr": "BAY",
+  "away_grp": null,
+  "date": "2026-11-29T02:30Z",
+  "h1a": 13,
+  "h1h": 14,
+  "h2a": 14,
+  "h2h": 16,
+  "home": "Houston Cougars",
+  "home_abbr": "HOU",
+  "home_grp": null,
+  "hs": 30,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   0,
+   13,
+   3,
+   11
+  ],
+  "qh": [
+   14,
+   0,
+   3,
+   13
+  ]
+ },
  "401856875": {
   "as": 28,
   "away": "UCF Knights",
