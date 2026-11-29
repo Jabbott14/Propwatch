@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911242": {
+  "as": 87,
+  "away": "VMI Keydets",
+  "away_abbr": "VMI",
+  "date": "2026-11-28T23:00Z",
+  "h1a": 37,
+  "h1h": 48,
+  "home": "Richmond Spiders",
+  "home_abbr": "RICH",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401911312": {
   "as": 72,
   "away": "Brown Bears",
@@ -89,6 +102,19 @@
   "hs": 60,
   "neutral": false,
   "ot": false
+ },
+ "401917548": {
+  "as": 83,
+  "away": "UC Irvine Anteaters",
+  "away_abbr": "UCI",
+  "date": "2026-11-28T22:00Z",
+  "h1a": 35,
+  "h1h": 31,
+  "home": "Seattle U Redhawks",
+  "home_abbr": "SEA",
+  "hs": 80,
+  "neutral": false,
+  "ot": true
  },
  "401917549": {
   "as": 66,
@@ -178,6 +204,19 @@
   "home": "George Mason Patriots",
   "home_abbr": "GMU",
   "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401920139": {
+  "as": 67,
+  "away": "Northern Arizona Lumberjacks",
+  "away_abbr": "NAU",
+  "date": "2026-11-28T22:00Z",
+  "h1a": 29,
+  "h1h": 30,
+  "home": "Cal State Bakersfield Roadrunners",
+  "home_abbr": "CSUB",
+  "hs": 61,
   "neutral": false,
   "ot": false
  },
@@ -298,6 +337,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920879": {
+  "as": 60,
+  "away": "Trinity College of Jacksonville Eagles",
+  "away_abbr": "TCJ",
+  "date": "2026-11-28T23:00Z",
+  "h1a": 29,
+  "h1h": 48,
+  "home": "Jacksonville Dolphins",
+  "home_abbr": "JAX",
+  "hs": 96,
+  "neutral": false,
+  "ot": false
+ },
  "401920890": {
   "as": 89,
   "away": "Siena Saints",
@@ -399,6 +451,19 @@
   "home": "North Carolina A&T Aggies",
   "home_abbr": "NCAT",
   "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401921186": {
+  "as": 68,
+  "away": "Bucknell Bison",
+  "away_abbr": "BUCK",
+  "date": "2026-11-28T23:00Z",
+  "h1a": 31,
+  "h1h": 41,
+  "home": "Pennsylvania Quakers",
+  "home_abbr": "PENN",
+  "hs": 83,
   "neutral": false,
   "ot": false
  },
@@ -662,6 +727,19 @@
   "neutral": false,
   "ot": false
  },
+ "401928620": {
+  "as": 56,
+  "away": "Toccoa Falls Eagles",
+  "away_abbr": "TOCC",
+  "date": "2026-11-28T23:30Z",
+  "h1a": 25,
+  "h1h": 43,
+  "home": "Middle Tennessee Blue Raiders",
+  "home_abbr": "MTSU",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401928797": {
   "as": 61,
   "away": "Paul Quinn Tigers",
@@ -711,6 +789,19 @@
   "home": "Boise State Broncos",
   "home_abbr": "BOIS",
   "hs": 84,
+  "neutral": true,
+  "ot": false
+ },
+ "401929413": {
+  "as": 82,
+  "away": "South Alabama Jaguars",
+  "away_abbr": "USA",
+  "date": "2026-11-28T23:00Z",
+  "h1a": 39,
+  "h1h": 29,
+  "home": "South Dakota State Jackrabbits",
+  "home_abbr": "SDST",
+  "hs": 72,
   "neutral": true,
   "ot": false
  }
