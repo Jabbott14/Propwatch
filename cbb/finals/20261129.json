@@ -12,6 +12,45 @@
   "neutral": true,
   "ot": false
  },
+ "401911255": {
+  "as": 87,
+  "away": "South Florida Bulls",
+  "away_abbr": "USF",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 41,
+  "h1h": 48,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 84,
+  "neutral": true,
+  "ot": false
+ },
+ "401912215": {
+  "as": 61,
+  "away": "Hampton Pirates",
+  "away_abbr": "HAMP",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 22,
+  "h1h": 30,
+  "home": "American University Eagles",
+  "home_abbr": "AMER",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401917552": {
+  "as": 60,
+  "away": "Portland Pilots",
+  "away_abbr": "PORT",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 30,
+  "h1h": 47,
+  "home": "Stanford Cardinal",
+  "home_abbr": "STAN",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401917905": {
   "as": 72,
   "away": "West Georgia Wolves",
@@ -35,6 +74,19 @@
   "home": "Tulane Green Wave",
   "home_abbr": "TULN",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401918456": {
+  "as": 86,
+  "away": "William & Mary Tribe",
+  "away_abbr": "W&M",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 44,
+  "h1h": 46,
+  "home": "James Madison Dukes",
+  "home_abbr": "JMU",
+  "hs": 90,
   "neutral": false,
   "ot": false
  },
@@ -129,6 +181,19 @@
   "neutral": false,
   "ot": true
  },
+ "401920965": {
+  "as": 77,
+  "away": "Morehead State Eagles",
+  "away_abbr": "MORE",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 47,
+  "h1h": 39,
+  "home": "East Tennessee State Buccaneers",
+  "home_abbr": "ETSU",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401921098": {
   "as": 115,
   "away": "Rice Owls",
@@ -141,6 +206,19 @@
   "hs": 118,
   "neutral": false,
   "ot": true
+ },
+ "401921192": {
+  "as": 72,
+  "away": "Iona Gaels",
+  "away_abbr": "IONA",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 41,
+  "h1h": 37,
+  "home": "Bryant Bulldogs",
+  "home_abbr": "BRY",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
  },
  "401921288": {
   "as": 70,
@@ -178,6 +256,19 @@
   "home": "Longwood Lancers",
   "home_abbr": "LONG",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401922232": {
+  "as": 60,
+  "away": "Queens University Royals",
+  "away_abbr": "QUC",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 34,
+  "h1h": 45,
+  "home": "Houston Cougars",
+  "home_abbr": "HOU",
+  "hs": 95,
   "neutral": false,
   "ot": false
  },
@@ -285,6 +376,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925831": {
+  "as": 73,
+  "away": "North Dakota State Bison",
+  "away_abbr": "NDSU",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 36,
+  "h1h": 47,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "hs": 97,
+  "neutral": true,
+  "ot": false
+ },
  "401925866": {
   "as": 62,
   "away": "IU Indianapolis Jaguars",
@@ -295,6 +399,19 @@
   "home": "Tulsa Golden Hurricane",
   "home_abbr": "TLSA",
   "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401926145": {
+  "as": 65,
+  "away": "UTSA Roadrunners",
+  "away_abbr": "UTSA",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 39,
+  "h1h": 38,
+  "home": "SIU Edwardsville Cougars",
+  "home_abbr": "SIUE",
+  "hs": 81,
   "neutral": false,
   "ot": false
  },
@@ -337,6 +454,19 @@
   "neutral": false,
   "ot": false
  },
+ "401928390": {
+  "as": 70,
+  "away": "Grambling Tigers",
+  "away_abbr": "GRAM",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 26,
+  "h1h": 26,
+  "home": "Southern Miss Golden Eagles",
+  "home_abbr": "USM",
+  "hs": 59,
+  "neutral": false,
+  "ot": false
+ },
  "401928808": {
   "as": 75,
   "away": "North Dakota Fighting Hawks",
@@ -350,6 +480,19 @@
   "neutral": false,
   "ot": false
  },
+ "401928842": {
+  "as": 51,
+  "away": "Malone Pioneers",
+  "away_abbr": "MLN",
+  "date": "2026-11-29T20:45Z",
+  "h1a": 28,
+  "h1h": 48,
+  "home": "Kent State Golden Flashes",
+  "home_abbr": "KENT",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401929036": {
   "as": 49,
   "away": "Mitchell Mariners",
@@ -360,6 +503,19 @@
   "home": "New Haven Chargers",
   "home_abbr": "NHVN",
   "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401929368": {
+  "as": 76,
+  "away": "Tarleton State Texans",
+  "away_abbr": "TAR",
+  "date": "2026-11-29T21:00Z",
+  "h1a": 39,
+  "h1h": 28,
+  "home": "Texas Southern Tigers",
+  "home_abbr": "TXSO",
+  "hs": 55,
   "neutral": false,
   "ot": false
  },
