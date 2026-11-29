@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911381": {
+  "as": 86,
+  "away": "Morehead State Eagles",
+  "away_abbr": "MORE",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 46,
+  "h1h": 38,
+  "home": "Charleston Southern Buccaneers",
+  "home_abbr": "CHSO",
+  "hs": 88,
+  "neutral": true,
+  "ot": false
+ },
  "401911395": {
   "as": 69,
   "away": "North Carolina Central Eagles",
@@ -103,6 +116,19 @@
   "neutral": false,
   "ot": false
  },
+ "401912232": {
+  "as": 64,
+  "away": "Rider Broncs",
+  "away_abbr": "RID",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 26,
+  "h1h": 37,
+  "home": "Army Black Knights",
+  "home_abbr": "ARMY",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
  "401917548": {
   "as": 83,
   "away": "UC Irvine Anteaters",
@@ -126,6 +152,19 @@
   "home": "San Diego Toreros",
   "home_abbr": "USD",
   "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401917550": {
+  "as": 52,
+  "away": "Utah Tech Trailblazers",
+  "away_abbr": "UTU",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 27,
+  "h1h": 28,
+  "home": "Santa Clara Broncos",
+  "home_abbr": "SCU",
+  "hs": 79,
   "neutral": false,
   "ot": false
  },
@@ -230,6 +269,19 @@
   "home": "Cal State Fullerton Titans",
   "home_abbr": "CSUF",
   "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401920197": {
+  "as": 79,
+  "away": "Saint Joseph's Hawks",
+  "away_abbr": "JOES",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 41,
+  "h1h": 33,
+  "home": "Monmouth Hawks",
+  "home_abbr": "MONM",
+  "hs": 68,
   "neutral": false,
   "ot": false
  },
@@ -545,6 +597,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924724": {
+  "as": 49,
+  "away": "St. Lawrence Saints",
+  "away_abbr": "USL",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 23,
+  "h1h": 38,
+  "home": "Cornell Big Red",
+  "home_abbr": "COR",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401924779": {
   "as": 86,
   "away": "Manhattan Jaspers",
@@ -699,6 +764,19 @@
   "home_abbr": "UNCW",
   "hs": 83,
   "neutral": false,
+  "ot": false
+ },
+ "401927367": {
+  "as": 82,
+  "away": "Drake Bulldogs",
+  "away_abbr": "DRKE",
+  "date": "2026-11-28T23:00Z",
+  "h1a": 44,
+  "h1h": 35,
+  "home": "North Dakota State Bison",
+  "home_abbr": "NDSU",
+  "hs": 70,
+  "neutral": true,
   "ot": false
  },
  "401927379": {
