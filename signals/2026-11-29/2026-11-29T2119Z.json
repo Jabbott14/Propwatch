@@ -1,0 +1,61 @@
+{
+ "ts": "2026-11-29T2119Z",
+ "signals": {
+  "Seattle Seahawks @ San Francisco 49ers": {
+   "spread": {
+    "pin_open": 1.0,
+    "pin_now": 1.0,
+    "pin_moved": 0.0,
+    "retail_open": 1.5,
+    "retail_now": 1.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 41.0,
+    "pin_now": 40.0,
+    "pin_moved": -1.0,
+    "retail_open": 41.5,
+    "retail_now": 40.5,
+    "retail_moved": -1.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Las Vegas Raiders @ Cleveland Browns": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 38.0,
+    "pin_moved": 0.0,
+    "retail_open": 38.5,
+    "retail_now": 38.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
