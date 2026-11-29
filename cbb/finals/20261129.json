@@ -1,4 +1,30 @@
 {
+ "401920238": {
+  "as": 84,
+  "away": "Dartmouth Big Green",
+  "away_abbr": "DART",
+  "date": "2026-11-29T18:00Z",
+  "h1a": 30,
+  "h1h": 41,
+  "home": "App State Mountaineers",
+  "home_abbr": "APP",
+  "hs": 85,
+  "neutral": false,
+  "ot": true
+ },
+ "401920280": {
+  "as": 66,
+  "away": "Canisius Golden Griffins",
+  "away_abbr": "CAN",
+  "date": "2026-11-29T18:30Z",
+  "h1a": 31,
+  "h1h": 45,
+  "home": "UIC Flames",
+  "home_abbr": "UIC",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401920776": {
   "as": 54,
   "away": "Merrimack Warriors",
@@ -9,6 +35,19 @@
   "home": "Colgate Raiders",
   "home_abbr": "COLG",
   "hs": 61,
+  "neutral": true,
+  "ot": false
+ },
+ "401921415": {
+  "as": 76,
+  "away": "Radford Highlanders",
+  "away_abbr": "RAD",
+  "date": "2026-11-29T18:00Z",
+  "h1a": 40,
+  "h1h": 26,
+  "home": "UMass Lowell River Hawks",
+  "home_abbr": "UML",
+  "hs": 69,
   "neutral": true,
   "ot": false
  },
@@ -23,6 +62,32 @@
   "home_abbr": "ME",
   "hs": 80,
   "neutral": true,
+  "ot": false
+ },
+ "401927392": {
+  "as": 62,
+  "away": "Loyola Chicago Ramblers",
+  "away_abbr": "LUC",
+  "date": "2026-11-29T18:00Z",
+  "h1a": 28,
+  "h1h": 24,
+  "home": "Massachusetts Minutemen",
+  "home_abbr": "MASS",
+  "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401929036": {
+  "as": 49,
+  "away": "Mitchell Mariners",
+  "away_abbr": "MITC",
+  "date": "2026-11-29T18:00Z",
+  "h1a": 19,
+  "h1h": 46,
+  "home": "New Haven Chargers",
+  "home_abbr": "NHVN",
+  "hs": 84,
+  "neutral": false,
   "ot": false
  }
 }
