@@ -32546,5 +32546,3520 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -118
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -130,
+     "under": 108
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 108
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -130,
+     "under": 108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -118,
+    "res": "W",
+    "units": 0.847,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -114,
+     "away": -108
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -188,
+     "away": 152
+    },
+    "odds": {
+     "home": -188,
+     "away": 152
+    },
+    "open": -194,
+    "open_odds": {
+     "home": -194,
+     "away": 156
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 6
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -194,
+     "away": 156
+    },
+    "odds": {
+     "home": -194,
+     "away": 156
+    },
+    "open": -194,
+    "open_odds": {
+     "home": -194,
+     "away": 156
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 152,
+    "odds": 152,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0,
+    "pin": 14.5,
+    "pin_lim": 3000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 16.5,
+     "under": 16.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -390,
+     "away": 290
+    },
+    "odds": {
+     "home": -390,
+     "away": 290
+    },
+    "open": -390,
+    "open_odds": {
+     "home": -390,
+     "away": 300
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -334,
+    "pin_lim": 10000,
+    "edge_pct": 0.16
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -390,
+     "away": 300
+    },
+    "odds": {
+     "home": -390,
+     "away": 300
+    },
+    "open": -390,
+    "open_odds": {
+     "home": -390,
+     "away": 300
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 290,
+    "odds": 290,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -3.0,
+    "pin": 25.5,
+    "pin_lim": 10000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 23.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -136,
+     "under": 106
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 9.5,
+    "pin_lim": 3000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -136,
+     "under": 106
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -136,
+     "under": 106
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -118,
+     "under": -108
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 23.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -225,
+     "away": 186
+    },
+    "odds": {
+     "home": -225,
+     "away": 186
+    },
+    "open": -270,
+    "open_odds": {
+     "home": -270,
+     "away": 215
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 45
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -270,
+     "away": 215
+    },
+    "odds": {
+     "home": -270,
+     "away": 215
+    },
+    "open": -270,
+    "open_odds": {
+     "home": -270,
+     "away": 215
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 186,
+    "odds": 186,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -225,
+     "away": 178
+    },
+    "odds": {
+     "home": -225,
+     "away": 178
+    },
+    "open": -230,
+    "open_odds": {
+     "home": -230,
+     "away": 184
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 5,
+    "pin": -198,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -230,
+     "away": 184
+    },
+    "odds": {
+     "home": -230,
+     "away": 184
+    },
+    "open": -230,
+    "open_odds": {
+     "home": -230,
+     "away": 184
+    },
+    "calls": {},
+    "pin": -226,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 178,
+    "odds": 178,
+    "res": "W",
+    "units": 1.78,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 23.5,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {},
+    "pin": 23.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -196,
+     "away": 166
+    },
+    "odds": {
+     "home": -196,
+     "away": 166
+    },
+    "open": -210,
+    "open_odds": {
+     "home": -210,
+     "away": 174
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 14
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -210,
+     "away": 174
+    },
+    "odds": {
+     "home": -210,
+     "away": 174
+    },
+    "open": -210,
+    "open_odds": {
+     "home": -210,
+     "away": 174
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 166,
+    "odds": 166,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -136,
+     "under": 106
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -136,
+    "res": "W",
+    "units": 0.735,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -134,
+     "away": 110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -116,
+     "away": -106
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -116,
+     "away": -106
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -116,
+     "away": -106
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -134,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 118,
+     "away": -144
+    },
+    "odds": {
+     "home": 118,
+     "away": -144
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -176
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -24
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 142,
+     "away": -176
+    },
+    "odds": {
+     "home": 142,
+     "away": -176
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -176
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 118,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -112,
+     "under": -108
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -114
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -114
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -114
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": 3.0,
+    "pin_lim": 20000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": 4.0,
+    "pin_lim": 500,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": -3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 2.0,
+    "pin": 7.5,
+    "pin_lim": 3000,
+    "pin_gap": 2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {},
+    "pin": 7.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -2.0,
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": -3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758,
+    "took_default": true,
+    "clv": -2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 136,
+     "away": -166
+    },
+    "odds": {
+     "home": 136,
+     "away": -166
+    },
+    "open": 200,
+    "open_odds": {
+     "home": 200,
+     "away": -250
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -64,
+    "pin": 132,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 200,
+     "away": -250
+    },
+    "odds": {
+     "home": 200,
+     "away": -250
+    },
+    "open": 200,
+    "open_odds": {
+     "home": 200,
+     "away": -250
+    },
+    "calls": {},
+    "pin": 193,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 136,
+    "odds": 136,
+    "res": "W",
+    "units": 1.36,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 136,
+     "away": -160
+    },
+    "odds": {
+     "home": 136,
+     "away": -160
+    },
+    "open": 180,
+    "open_odds": {
+     "home": 180,
+     "away": -215
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -44
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 180,
+     "away": -215
+    },
+    "odds": {
+     "home": 180,
+     "away": -215
+    },
+    "open": 180,
+    "open_odds": {
+     "home": 180,
+     "away": -215
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 136,
+    "odds": 136,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -120
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 106,
+     "under": -130
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -112
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -112,
+     "away": -108
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -138,
+     "away": 114
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -138,
+     "away": 114
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -138,
+     "away": 114
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 146,
+     "away": -180
+    },
+    "odds": {
+     "home": 146,
+     "away": -180
+    },
+    "open": 116,
+    "open_odds": {
+     "home": 116,
+     "away": -144
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 30
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 116,
+     "away": -144
+    },
+    "odds": {
+     "home": 116,
+     "away": -144
+    },
+    "open": 116,
+    "open_odds": {
+     "home": 116,
+     "away": -144
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -180,
+    "odds": -180,
+    "res": "P",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -2.0,
+    "pin": 9.5,
+    "pin_lim": 3000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {},
+    "pin": 9.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 192,
+     "away": -240
+    },
+    "odds": {
+     "home": 192,
+     "away": -240
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -174
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 50,
+    "pin": 186,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 142,
+     "away": -174
+    },
+    "odds": {
+     "home": 142,
+     "away": -174
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -174
+    },
+    "calls": {},
+    "pin": 148,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -240,
+    "odds": -240,
+    "res": "W",
+    "units": 0.417,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -125,
+     "under": 105
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -105,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 20.5,
+    "pin_lim": 10000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -105,
+     "under": -115
+    },
+    "calls": {},
+    "pin": 20.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": 105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "home"
+    },
+    "move": 1.0,
+    "pin": 3.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": 3.0,
+    "pin_lim": 500,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -3.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "home",
+    "line": 3.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 178,
+     "away": -210
+    },
+    "odds": {
+     "home": 178,
+     "away": -210
+    },
+    "open": 136,
+    "open_odds": {
+     "home": 136,
+     "away": -160
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 42
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 136,
+     "away": -160
+    },
+    "odds": {
+     "home": 136,
+     "away": -160
+    },
+    "open": 136,
+    "open_odds": {
+     "home": 136,
+     "away": -160
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -210,
+    "odds": -210,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Miami Dolphins",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -3.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -134,
+     "away": 110
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 108,
+     "away": -132
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 108,
+     "away": -132
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 108,
+     "away": -132
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 2.5,
+    "odds": 110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -112,
+     "under": -108
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": 102,
+     "under": -126
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -126
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": 102,
+     "under": -126
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -250,
+     "away": 198
+    },
+    "odds": {
+     "home": -250,
+     "away": 198
+    },
+    "open": -265,
+    "open_odds": {
+     "home": -265,
+     "away": 210
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 15
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -265,
+     "away": 210
+    },
+    "odds": {
+     "home": -265,
+     "away": 210
+    },
+    "open": -265,
+    "open_odds": {
+     "home": -265,
+     "away": 210
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 198,
+    "odds": 198,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 24.0,
+    "pin_lim": 10000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 24.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -650,
+     "away": 430
+    },
+    "odds": {
+     "home": -650,
+     "away": 430
+    },
+    "open": -650,
+    "open_odds": {
+     "home": -650,
+     "away": 440
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -509,
+    "pin_lim": 10000,
+    "edge_pct": 3.17
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -650,
+     "away": 440
+    },
+    "odds": {
+     "home": -650,
+     "away": 440
+    },
+    "open": -650,
+    "open_odds": {
+     "home": -650,
+     "away": 440
+    },
+    "calls": {},
+    "pin": -551,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 430,
+    "odds": 430,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -5.5,
+     "away": 5.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -6.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -6.5,
+     "away": 6.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -6.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 5.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 116,
+     "under": -148
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 116,
+     "under": -148
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 116,
+     "under": -148
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 21.5,
+     "under": 21.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 22.5,
+     "under": 22.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -340,
+     "away": 270
+    },
+    "odds": {
+     "home": -340,
+     "away": 270
+    },
+    "open": -390,
+    "open_odds": {
+     "home": -390,
+     "away": 310
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 50
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -390,
+     "away": 310
+    },
+    "odds": {
+     "home": -390,
+     "away": 310
+    },
+    "open": -390,
+    "open_odds": {
+     "home": -390,
+     "away": 310
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 270,
+    "odds": 270,
+    "res": "W",
+    "units": 2.7,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -112
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -112
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 20.5,
+    "pin_lim": 10000,
+    "edge_pct": 0.27
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {},
+    "pin": 20.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -115,
+     "away": -105
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -240,
+     "away": 192
+    },
+    "odds": {
+     "home": -240,
+     "away": 192
+    },
+    "open": -245,
+    "open_odds": {
+     "home": -245,
+     "away": 196
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 5,
+    "pin": -229,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -245,
+     "away": 196
+    },
+    "odds": {
+     "home": -245,
+     "away": 196
+    },
+    "open": -245,
+    "open_odds": {
+     "home": -245,
+     "away": 196
+    },
+    "calls": {},
+    "pin": -228,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 192,
+    "odds": 192,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -125,
+     "under": -102
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "fd_juice": "under",
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "home": -200,
+     "away": 170
+    },
+    "odds": {
+     "home": -200,
+     "away": 170
+    },
+    "open": -196,
+    "open_odds": {
+     "home": -196,
+     "away": 166
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -4
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -196,
+     "away": 166
+    },
+    "odds": {
+     "home": -196,
+     "away": 166
+    },
+    "open": -196,
+    "open_odds": {
+     "home": -196,
+     "away": 166
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -200,
+    "odds": -200,
+    "res": "W",
+    "units": 0.5,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -115
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": false
+   }
+  }
  }
 ]
