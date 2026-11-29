@@ -1,0 +1,147 @@
+{
+ "ts": "2026-11-29T2044Z",
+ "signals": {
+  "New York Jets @ Miami Dolphins": {
+   "total": {
+    "pin_open": 40.0,
+    "pin_now": 33.0,
+    "pin_moved": -7.0,
+    "retail_open": 39.5,
+    "retail_now": 33.5,
+    "retail_moved": -6.0,
+    "gap": 0.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Seattle Seahawks @ San Francisco 49ers": {
+   "spread": {
+    "pin_open": 1.0,
+    "pin_now": 1.0,
+    "pin_moved": 0.0,
+    "retail_open": 1.5,
+    "retail_now": 1.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 41.0,
+    "pin_now": 41.0,
+    "pin_moved": 0.0,
+    "retail_open": 41.5,
+    "retail_now": 40.5,
+    "retail_moved": -1.0,
+    "gap": -0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New England Patriots @ Los Angeles Chargers": {
+   "spread": {
+    "pin_open": 3.5,
+    "pin_now": 3.5,
+    "pin_moved": 0.0,
+    "retail_open": 3,
+    "retail_now": 3,
+    "retail_moved": 0,
+    "gap": -0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Atlanta Falcons @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -13.5,
+    "pin_moved": -6.5,
+    "retail_open": -6.5,
+    "retail_now": -14.5,
+    "retail_moved": -8.0,
+    "gap": -1.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 41.5,
+    "pin_now": 48.5,
+    "pin_moved": 7.0,
+    "retail_open": 41.5,
+    "retail_now": 44.5,
+    "retail_moved": 3.0,
+    "gap": -4.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Las Vegas Raiders @ Cleveland Browns": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 38.0,
+    "pin_moved": 0.0,
+    "retail_open": 38.5,
+    "retail_now": 38.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Indianapolis Colts": {
+   "spread": {
+    "pin_open": 5.0,
+    "pin_now": -2.5,
+    "pin_moved": -7.5,
+    "retail_open": 4.5,
+    "retail_now": -6.5,
+    "retail_moved": -11.0,
+    "gap": -4.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 42.0,
+    "pin_now": 64.5,
+    "pin_moved": 22.5,
+    "retail_open": 41.5,
+    "retail_now": 70.5,
+    "retail_moved": 29.0,
+    "gap": 6.0,
+    "limit": 3333,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
