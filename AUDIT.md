@@ -12,15 +12,15 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 0. IS THE DATA STILL ARRIVING?
 
-  NFL collector    last    0.0h ago  (2026-11-29T21:13:14Z)
-  CBB collector    not in the last 1 commits (shallow clone — not a failure)
-  NCAAF collector  not in the last 1 commits (shallow clone — not a failure)
-  NFL grader       not in the last 1 commits (shallow clone — not a failure)
-  CBB grader       not in the last 1 commits (shallow clone — not a failure)
+  NFL collector    last    0.3h ago  (2026-11-29T22:27:25+00:00)
+  CBB collector    last    0.5h ago  (2026-11-29T22:20:33+00:00)
+  NCAAF collector  last    0.1h ago  (2026-11-29T22:40:19+00:00)
+  NFL grader       last    0.7h ago  (2026-11-29T22:07:41+00:00)
+  CBB grader       last    1.8h ago  (2026-11-29T20:58:01+00:00)
 
-  data             all sources OK as of 2026-11-29T21:13:12Z
-  cbb              all sources OK as of 2026-11-29T20:50:29Z
-  ncaaf            all sources OK as of 2026-11-29T21:10:18Z
+  data             all sources OK as of 2026-11-29T22:27:19Z
+  cbb              all sources OK as of 2026-11-29T22:20:29Z
+  ncaaf            all sources OK as of 2026-11-29T22:40:18Z
 
   all feeds current.
 
@@ -75,9 +75,9 @@ a session opens it, and the guards only fire once a measurement is already wrong
 ## 2. ANOMALY SCAN, WITH THE MULTIPLE-COMPARISONS DENOMINATOR
 
   excluded as non-independent or unscoreable:
-      1721  period=all (fit+fwd re-counted)
+      1742  period=all (fit+fwd re-counted)
        988  signal pair (derived from singles)
-       964  market=both (pools base rates)
+       976  market=both (pools base rates)
 
   independent-ish cells with >=30 decisions: 440
   z is hit rate against each cell's OWN base rate, not against break-even.
@@ -259,13 +259,21 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   ### NFL
 
+  does rlm_quiet improve on its parent follow_move?
+    moneyline all         with  12.0% n= 25 ROI  -69.5   without  70.0% n= 30 ROI   +4.5   lift  -58.0pt /  -74.1ROI  z -4.32   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  12.0% n= 25 ROI  -69.5   without  70.0% n= 30 ROI   +4.5   lift  -58.0pt /  -74.1ROI  z -4.32   [ML: read ROI only, hit lift is a dog/fav artifact]
+
+  does rlm improve on its parent follow_move?
+    moneyline all         with  17.9% n= 28 ROI  -55.3   without  70.4% n= 27 ROI   -2.0   lift  -52.5pt /  -53.3ROI  z -3.93   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  17.9% n= 28 ROI  -55.3   without  70.4% n= 27 ROI   -2.0   lift  -52.5pt /  -53.3ROI  z -3.93   [ML: read ROI only, hit lift is a dog/fav artifact]
+
 ## 6. RECORDED FEATURES, SCORED AS CONDITIONERS
 
   Splitting calls already made. No call changes, so the holdout does NOT move.
   This is what 'RECORDED and consumed by nothing' was costing.
 
-  50 comparisons made. Chance alone gives ~2.5 at |z|>=2.0 and
-  ~5.0 at |z|>=1.65. Read every row below against those two numbers.
+  53 comparisons made. Chance alone gives ~2.7 at |z|>=2.0 and
+  ~5.3 at |z|>=1.65. Read every row below against those two numbers.
 
   sport per  feature        mkt                         WITH                WITHOUT      z
   nfl   fit  deep_series    spread         36.9% n=179 -30.0       73.5% n=34 +36.8  -3.96
@@ -274,13 +282,13 @@ a session opens it, and the guards only fire once a measurement is already wrong
   cbb   fit  lim_slashed    spread          72.9% n=48 +41.5      49.5% n=2990 -6.1   3.22
   nfl   fit  mny_crossed    moneyline       21.1% n=38 -55.8      48.4% n=223 -15.8  -3.14
   cbb   fit  line_ineff     moneyline      43.0% n=1022 -1.7      48.7% n=1192 +0.4  -2.68
+  nfl   fwd  mny_crossed    spread           48.4% n=64 -6.8       26.7% n=75 -48.9   2.65
   cbb   fit  lim_slashed    total           65.7% n=67 +25.6      49.9% n=3433 -4.7   2.56
   nfl   fit  line_ineff     moneyline      40.7% n=209 -30.9       59.6% n=52 +15.6  -2.46
   nfl   fit  mny_crossed    total           59.6% n=89 +13.4      43.4% n=113 -16.9   2.28
   cbb   fit  mny_crossed    total          49.3% n=2821 -5.9       53.9% n=679 +3.1  -2.17
   nfl   fit  line_reversed  moneyline       50.4% n=139 -8.2      37.7% n=122 -37.0   2.05
   cbb   fit  mny_gave_back  spread         51.9% n=1157 -1.1      48.5% n=1881 -8.0   1.82
-  nfl   fwd  mny_crossed    spread          46.7% n=60 -10.1       28.6% n=35 -44.0   1.74
   cbb   fwd  line_reversed  spread         44.0% n=150 -15.8      51.4% n=1513 -2.5  -1.73
   nfl   fit  key_crossed    spread          31.7% n=41 -38.9      45.3% n=172 -14.7  -1.59
   nfl   fit  mny_gave_back  moneyline        51.1% n=90 +7.8      40.9% n=171 -37.1   1.57
@@ -288,21 +296,22 @@ a session opens it, and the guards only fire once a measurement is already wrong
   cbb   fit  line_reversed  moneyline       47.9% n=941 +9.4      44.6% n=1273 -7.9   1.54
   cbb   fwd  lim_slashed    spread          37.5% n=32 -29.1      51.0% n=1631 -3.2  -1.51
   nfl   fit  mny_gave_back  total           41.8% n=55 -20.1       53.7% n=147 +2.6  -1.51
-  nfl   fwd  line_ineff     total           75.9% n=29 +44.7       60.8% n=79 +16.3   1.46
   cbb   fwd  line_reversed  moneyline       48.7% n=585 +6.5     45.1% n=1194 -10.3   1.45
-  nfl   fwd  mny_gave_back  total            55.9% n=34 +8.1       68.9% n=74 +31.2  -1.32
+  nfl   fwd  line_reversed  moneyline      36.8% n=136 -23.8       22.2% n=27 -67.6   1.45
+  nfl   fwd  line_ineff     total           72.7% n=33 +39.3      59.6% n=114 +14.1   1.37
   cbb   fit  mny_gave_back  moneyline       44.3% n=902 -3.4      47.2% n=1312 +1.5  -1.31
   cbb   fwd  mny_gave_back  spread          47.9% n=374 -9.2      51.6% n=1289 -2.1  -1.27
   cbb   fwd  mny_crossed    moneyline      47.3% n=1184 -1.1      44.2% n=595 -12.0   1.24
   cbb   fwd  mny_crossed    total          51.5% n=1952 -1.6       47.7% n=306 -8.9   1.23
-  nfl   fwd  mny_gave_back  spread          44.8% n=58 -12.7       32.4% n=37 -38.0   1.20
+  nfl   fwd  deep_series    total           59.2% n=98 +13.4       69.4% n=49 +32.4  -1.21
   cbb   fit  mny_gave_back  total          49.3% n=1954 -5.8      51.3% n=1546 -2.1  -1.18
+  nfl   fwd  mny_gave_back  spread          41.5% n=65 -19.2       32.4% n=74 -38.6   1.11
+  nfl   fwd  mny_gave_back  total            55.3% n=38 +7.2      65.1% n=109 +24.1  -1.08
   nfl   fit  mny_crossed    spread          33.3% n=27 -37.2      44.1% n=186 -16.8  -1.06
   cbb   fwd  mny_crossed    spread         49.9% n=1087 -5.6       52.4% n=576 +0.1  -1.00
-  nfl   fwd  deep_series    moneyline       42.9% n=56 +10.7       33.9% n=59 -41.5   0.99
   cbb   fit  mny_crossed    spread         49.3% n=2111 -6.6       51.1% n=927 -2.5  -0.95
-  nfl   fwd  deep_series    total           61.0% n=59 +16.9       69.4% n=49 +32.4  -0.91
   cbb   fit  line_ineff     spread          48.5% n=715 -8.0      50.2% n=2323 -4.6  -0.80
+  nfl   fwd  key_crossed    spread          33.3% n=57 -36.9       39.0% n=82 -24.4  -0.68
   nfl   fit  deep_series    moneyline      43.6% n=218 -23.0       48.8% n=43 -14.7  -0.63
   cbb   fit  lim_slashed    moneyline        41.5% n=41 -8.5      46.1% n=2173 -0.4  -0.59
   cbb   fwd  line_ineff     moneyline       45.5% n=743 -8.9      46.8% n=1036 -1.8  -0.55
@@ -310,20 +319,22 @@ a session opens it, and the guards only fire once a measurement is already wrong
   cbb   fwd  lim_slashed    total           47.2% n=36 -10.7      51.0% n=2222 -2.5  -0.45
   cbb   fwd  lim_slashed    moneyline        50.0% n=28 -4.8      46.2% n=1751 -4.8   0.40
   cbb   fwd  mny_gave_back  total          51.4% n=1127 -1.8      50.6% n=1131 -3.4   0.38
+  nfl   fwd  deep_series    spread          35.6% n=90 -31.7       38.8% n=49 -25.6  -0.38
   cbb   fwd  line_ineff     total           51.6% n=626 -1.4      50.7% n=1632 -3.1   0.37
   nfl   fit  mny_gave_back  spread          44.4% n=72 -15.4      41.8% n=141 -21.4   0.36
   cbb   fwd  line_reversed  total           50.0% n=232 -4.9      51.1% n=2026 -2.3  -0.31
+  nfl   fwd  line_ineff     spread          34.5% n=29 -33.8      37.3% n=110 -28.4  -0.28
   nfl   fit  deep_series    total           50.8% n=177 -2.8        48.0% n=25 -8.8   0.27
   cbb   fit  mny_crossed    moneyline      46.2% n=1458 -0.9       45.6% n=756 +0.2   0.27
-  nfl   fwd  deep_series    spread          41.3% n=46 -19.3       38.8% n=49 -25.6   0.25
   cbb   fit  line_reversed  spread          50.2% n=233 -5.4      49.8% n=2805 -5.4   0.12
   cbb   fwd  line_ineff     spread          50.9% n=481 -2.9      50.7% n=1182 -3.9   0.10
+  nfl   fwd  deep_series    moneyline      34.6% n=104 -25.1       33.9% n=59 -41.5   0.09
 
   FIT is a hypothesis, FORWARD is evidence. A feature that only appears in FIT
   rows has not been tested; one that holds in both, and across sports, is the
   project's own standard for believing anything.
 
-  11 at |z|>=2.0 against ~2.5 expected. Above chance — worth a look.
+  12 at |z|>=2.0 against ~2.7 expected. Above chance — worth a look.
   ROI is the currency, not hit rate: money_level hit 73.4% and lost 14.87 units.
 
 ## 4. HOLDOUT AND FORWARD SAMPLE
@@ -332,8 +343,8 @@ a session opens it, and the guards only fire once a measurement is already wrong
          684 fit games, 424 forward games
 
   nfl: holdout from 2026-11-21 (8d ago)
-         43 fit games, 17 forward games
-         forward sample is 17 games. Nothing measured forward can
+         43 fit games, 23 forward games
+         forward sample is 23 games. Nothing measured forward can
          distinguish a 55% signal from a 50% one yet. Do not promote on it.
 
 ------------------------------------------------------------------------------
