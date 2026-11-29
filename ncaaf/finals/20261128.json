@@ -847,6 +847,66 @@
    7
   ]
  },
+ "401860927": {
+  "as": 38,
+  "away": "Oregon State Beavers",
+  "away_abbr": "ORST",
+  "away_grp": null,
+  "date": "2026-11-29T03:00Z",
+  "h1a": 21,
+  "h1h": 7,
+  "h2a": 17,
+  "h2h": 3,
+  "home": "Fresno State Bulldogs",
+  "home_abbr": "FRES",
+  "home_grp": null,
+  "hs": 10,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   14,
+   3,
+   14
+  ],
+  "qh": [
+   7,
+   0,
+   0,
+   3
+  ]
+ },
+ "401860928": {
+  "as": 31,
+  "away": "Texas State Bobcats",
+  "away_abbr": "TXST",
+  "away_grp": null,
+  "date": "2026-11-29T02:30Z",
+  "h1a": 10,
+  "h1h": 13,
+  "h2a": 21,
+  "h2h": 24,
+  "home": "Utah State Aggies",
+  "home_abbr": "USU",
+  "home_grp": null,
+  "hs": 37,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   3,
+   7,
+   7,
+   14
+  ],
+  "qh": [
+   3,
+   10,
+   14,
+   10
+  ]
+ },
  "401860929": {
   "as": 14,
   "away": "San Diego State Aztecs",
@@ -1055,6 +1115,36 @@
    7,
    13,
    0
+  ]
+ },
+ "401864547": {
+  "as": 13,
+  "away": "Sacramento State Hornets",
+  "away_abbr": "SAC",
+  "away_grp": null,
+  "date": "2026-11-29T04:00Z",
+  "h1a": 10,
+  "h1h": 10,
+  "h2a": 3,
+  "h2h": 6,
+  "home": "Hawai'i Rainbow Warriors",
+  "home_abbr": "HAW",
+  "home_grp": null,
+  "hs": 16,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   3,
+   0,
+   3
+  ],
+  "qh": [
+   0,
+   10,
+   0,
+   6
   ]
  },
  "401864548": {
