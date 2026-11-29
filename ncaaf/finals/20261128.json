@@ -569,6 +569,66 @@
    7
   ]
  },
+ "401860926": {
+  "as": 49,
+  "away": "Boise State Broncos",
+  "away_abbr": "BOIS",
+  "away_grp": null,
+  "date": "2026-11-28T23:00Z",
+  "h1a": 28,
+  "h1h": 21,
+  "h2a": 21,
+  "h2h": 7,
+  "home": "Colorado State Rams",
+  "home_abbr": "CSU",
+  "home_grp": null,
+  "hs": 28,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   21,
+   0,
+   21
+  ],
+  "qh": [
+   21,
+   0,
+   0,
+   7
+  ]
+ },
+ "401860929": {
+  "as": 14,
+  "away": "San Diego State Aztecs",
+  "away_abbr": "SDSU",
+  "away_grp": null,
+  "date": "2026-11-28T23:30Z",
+  "h1a": 7,
+  "h1h": 10,
+  "h2a": 7,
+  "h2h": 10,
+  "home": "Washington State Cougars",
+  "home_abbr": "WSU",
+  "home_grp": null,
+  "hs": 20,
+  "neutral": false,
+  "ot": false,
+  "phase": "regular",
+  "qa": [
+   7,
+   0,
+   0,
+   7
+  ],
+  "qh": [
+   7,
+   3,
+   7,
+   3
+  ]
+ },
  "401861969": {
   "as": 17,
   "away": "UConn Huskies",
