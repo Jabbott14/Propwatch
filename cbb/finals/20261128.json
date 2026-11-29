@@ -454,6 +454,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920954": {
+  "as": 85,
+  "away": "Portland State Vikings",
+  "away_abbr": "PRST",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 32,
+  "h1h": 32,
+  "home": "Southern Illinois Salukis",
+  "home_abbr": "SIU",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401920977": {
   "as": 62,
   "away": "Troy Trojans",
@@ -490,6 +503,19 @@
   "home": "UNC Asheville Bulldogs",
   "home_abbr": "UNCA",
   "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401921065": {
+  "as": 74,
+  "away": "Bethune-Cookman Wildcats",
+  "away_abbr": "BCU",
+  "date": "2026-11-29T00:00Z",
+  "h1a": 32,
+  "h1h": 38,
+  "home": "San Francisco Dons",
+  "home_abbr": "SF",
+  "hs": 75,
   "neutral": false,
   "ot": false
  },
