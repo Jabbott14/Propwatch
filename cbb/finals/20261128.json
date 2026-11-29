@@ -389,6 +389,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920536": {
+  "as": 96,
+  "away": "Louisville Cardinals",
+  "away_abbr": "LOU",
+  "date": "2026-11-29T03:30Z",
+  "h1a": 54,
+  "h1h": 27,
+  "home": "Creighton Bluejays",
+  "home_abbr": "CREI",
+  "hs": 69,
+  "neutral": true,
+  "ot": false
+ },
  "401920728": {
   "as": 47,
   "away": "Prairie View A&M Panthers",
