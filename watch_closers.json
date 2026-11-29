@@ -184,7 +184,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T1744Z",
+  "captured_at": "2026-11-29T2243Z",
   "close_snap": "2026-11-26T0100Z",
   "final": {
    "away": "GB",
@@ -406,7 +406,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T1744Z",
+  "captured_at": "2026-11-29T2243Z",
   "close_snap": "2026-11-26T1759Z",
   "final": {
    "away": "CHI",
@@ -628,7 +628,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T1744Z",
+  "captured_at": "2026-11-29T2243Z",
   "close_snap": "2026-11-26T2130Z",
   "final": {
    "away": "PHI",
@@ -850,7 +850,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T1744Z",
+  "captured_at": "2026-11-29T2243Z",
   "close_snap": "2026-11-27T0119Z",
   "final": {
    "away": "KC",
@@ -1072,7 +1072,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T1744Z",
+  "captured_at": "2026-11-29T2243Z",
   "close_snap": "2026-11-27T1959Z",
   "final": {
    "away": "DEN",
@@ -1108,5 +1108,1985 @@
    }
   },
   "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -108,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -111,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -106,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -112,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 4.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -4.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 43.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 43.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -105,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -115,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -108,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -112,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -102,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -118,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -104,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -115,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -108,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -112,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -108,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -112,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -105,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -117,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -110,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -108,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 23,
+     "odds": -108,
+     "tickets_pct": 23,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 77,
+     "odds": -110,
+     "tickets_pct": 77,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 64,
+     "odds": -105,
+     "tickets_pct": 64,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 36,
+     "odds": -112,
+     "tickets_pct": 36,
+     "value": 41.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "ATL",
+   "away_pts": 14,
+   "home": "MIN",
+   "home_pts": 28,
+   "total": 42
+  },
+  "game": "ATL@MIN",
+  "key": "ATL@MIN|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 87004,
+  "pinnacle_close": {
+   "spread|Atlanta Falcons": {
+    "limit": 100000,
+    "price": -105,
+    "pts": 6.5
+   },
+   "spread|Minnesota Vikings": {
+    "limit": 100000,
+    "price": -105,
+    "pts": -6.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -101,
+    "pts": 41.5
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -112,
+    "pts": 41.5
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -110,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -108,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -114,
+     "tickets_pct": 69,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -108,
+     "tickets_pct": 31,
+     "value": 47.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 1.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -1.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -109,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -110,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -108,
+     "tickets_pct": 69,
+     "value": 48
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -112,
+     "tickets_pct": 31,
+     "value": 48
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -106,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -113,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -114,
+     "tickets_pct": 69,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -105,
+     "tickets_pct": 31,
+     "value": 47.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -115,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -105,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -110,
+     "tickets_pct": 69,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -110,
+     "tickets_pct": 31,
+     "value": 47.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -105,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -117,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -114,
+     "tickets_pct": 69,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -108,
+     "tickets_pct": 31,
+     "value": 47.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 45,
+     "odds": -110,
+     "tickets_pct": 47,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 55,
+     "odds": -108,
+     "tickets_pct": 53,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 81,
+     "odds": -110,
+     "tickets_pct": 69,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 19,
+     "odds": -108,
+     "tickets_pct": 31,
+     "value": 47.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "BAL",
+   "away_pts": 23,
+   "home": "HOU",
+   "home_pts": 26,
+   "total": 49
+  },
+  "game": "BAL@HOU",
+  "key": "BAL@HOU|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 73150,
+  "pinnacle_close": {
+   "spread|Baltimore Ravens": {
+    "limit": 100000,
+    "price": -110,
+    "pts": 6.5
+   },
+   "spread|Houston Texans": {
+    "limit": 100000,
+    "price": -100,
+    "pts": -6.5
+   },
+   "total|over": {
+    "limit": 30000,
+    "price": -102,
+    "pts": 48.5
+   },
+   "total|under": {
+    "limit": 30000,
+    "price": -110,
+    "pts": 48.5
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -105,
+     "tickets_pct": 13,
+     "value": 9.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -109,
+     "tickets_pct": 87,
+     "value": -9.5
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -108,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -111,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 48.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 48.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -106,
+     "tickets_pct": 13,
+     "value": 8.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -113,
+     "tickets_pct": 87,
+     "value": -8.5
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -113,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -108,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -113,
+     "tickets_pct": 13,
+     "value": 9.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -106,
+     "tickets_pct": 87,
+     "value": -9.5
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -112,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -107,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -105,
+     "tickets_pct": 13,
+     "value": 8.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -115,
+     "tickets_pct": 87,
+     "value": -8.5
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -110,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -110,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -110,
+     "tickets_pct": 13,
+     "value": 9
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -109,
+     "tickets_pct": 87,
+     "value": -9
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -110,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -108,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -105,
+     "tickets_pct": 13,
+     "value": 9.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -105,
+     "tickets_pct": 87,
+     "value": -9.5
+    },
+    "total|over": {
+     "money_pct": 68,
+     "odds": -110,
+     "tickets_pct": 66,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 32,
+     "odds": -108,
+     "tickets_pct": 34,
+     "value": 47.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "NO",
+   "away_pts": 9,
+   "home": "CIN",
+   "home_pts": 19,
+   "total": 28
+  },
+  "game": "NO@CIN",
+  "key": "NO@CIN|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 83505,
+  "pinnacle_close": {
+   "spread|Cincinnati Bengals": {
+    "limit": 100000,
+    "price": 105,
+    "pts": -9.5
+   },
+   "spread|New Orleans Saints": {
+    "limit": 100000,
+    "price": -116,
+    "pts": 9.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -102,
+    "pts": 47.5
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -110,
+    "pts": 47.5
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -113,
+     "tickets_pct": 74,
+     "value": -4
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -105,
+     "tickets_pct": 26,
+     "value": 4
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -115,
+     "tickets_pct": 78,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -106,
+     "tickets_pct": 22,
+     "value": 41.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 2.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -2.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 47.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -117,
+     "tickets_pct": 74,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -104,
+     "tickets_pct": 26,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -112,
+     "tickets_pct": 78,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -109,
+     "tickets_pct": 22,
+     "value": 41.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -102,
+     "tickets_pct": 74,
+     "value": -4.5
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -118,
+     "tickets_pct": 26,
+     "value": 4.5
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -114,
+     "tickets_pct": 78,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -105,
+     "tickets_pct": 22,
+     "value": 41.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -115,
+     "tickets_pct": 74,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -105,
+     "tickets_pct": 26,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -115,
+     "tickets_pct": 78,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -105,
+     "tickets_pct": 22,
+     "value": 41.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -104,
+     "tickets_pct": 74,
+     "value": -4.5
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -120,
+     "tickets_pct": 26,
+     "value": 4.5
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -113,
+     "tickets_pct": 78,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -109,
+     "tickets_pct": 22,
+     "value": 41.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 65,
+     "odds": -108,
+     "tickets_pct": 74,
+     "value": -4
+    },
+    "spread|home": {
+     "money_pct": 35,
+     "odds": -110,
+     "tickets_pct": 26,
+     "value": 4
+    },
+    "total|over": {
+     "money_pct": 76,
+     "odds": -108,
+     "tickets_pct": 78,
+     "value": 42
+    },
+    "total|under": {
+     "money_pct": 24,
+     "odds": -110,
+     "tickets_pct": 22,
+     "value": 42
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "NYG",
+   "away_pts": 34,
+   "home": "IND",
+   "home_pts": 30,
+   "total": 64
+  },
+  "game": "NYG@IND",
+  "key": "NYG@IND|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 79446,
+  "pinnacle_close": {
+   "spread|Indianapolis Colts": {
+    "limit": 100000,
+    "price": -115,
+    "pts": 4.0
+   },
+   "spread|New York Giants": {
+    "limit": 100000,
+    "price": 104,
+    "pts": -4.0
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -107,
+    "pts": 41.0
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -105,
+    "pts": 41.0
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -113,
+     "tickets_pct": 51,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": -107,
+     "tickets_pct": 49,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -110,
+     "tickets_pct": 73,
+     "value": 39.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -109,
+     "tickets_pct": 27,
+     "value": 39.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 1.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -1.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 40.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -113,
+     "tickets_pct": 51,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": -106,
+     "tickets_pct": 49,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -105,
+     "tickets_pct": 73,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -115,
+     "tickets_pct": 27,
+     "value": 40.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -111,
+     "tickets_pct": 51,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": -108,
+     "tickets_pct": 49,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -111,
+     "tickets_pct": 73,
+     "value": 39.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -108,
+     "tickets_pct": 27,
+     "value": 39.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -112,
+     "tickets_pct": 51,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": -108,
+     "tickets_pct": 49,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -110,
+     "tickets_pct": 73,
+     "value": 39.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -110,
+     "tickets_pct": 27,
+     "value": 39.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -136,
+     "tickets_pct": 51,
+     "value": -5.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": 110,
+     "tickets_pct": 49,
+     "value": 5.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -110,
+     "tickets_pct": 73,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -113,
+     "tickets_pct": 27,
+     "value": 40.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 51,
+     "odds": -115,
+     "tickets_pct": 51,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 49,
+     "odds": -105,
+     "tickets_pct": 49,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 77,
+     "odds": -110,
+     "tickets_pct": 73,
+     "value": 39.5
+    },
+    "total|under": {
+     "money_pct": 23,
+     "odds": -108,
+     "tickets_pct": 27,
+     "value": 39.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "NYJ",
+   "away_pts": 23,
+   "home": "MIA",
+   "home_pts": 12,
+   "total": 35
+  },
+  "game": "NYJ@MIA",
+  "key": "NYJ@MIA|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 54152,
+  "pinnacle_close": {
+   "spread|Miami Dolphins": {
+    "limit": 100000,
+    "price": -101,
+    "pts": 6.5
+   },
+   "spread|New York Jets": {
+    "limit": 100000,
+    "price": -109,
+    "pts": -6.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -103,
+    "pts": 40.0
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -109,
+    "pts": 40.0
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -106,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -113,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -102,
+     "tickets_pct": 77,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -108,
+     "tickets_pct": 23,
+     "value": 47.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 5.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -5.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -104,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -115,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -107,
+     "tickets_pct": 77,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -114,
+     "tickets_pct": 23,
+     "value": 47.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -106,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -113,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -107,
+     "tickets_pct": 77,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -112,
+     "tickets_pct": 23,
+     "value": 47.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -105,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -115,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -100,
+     "tickets_pct": 77,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -120,
+     "tickets_pct": 23,
+     "value": 47.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": -120,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -104,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -106,
+     "tickets_pct": 77,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -115,
+     "tickets_pct": 23,
+     "value": 47.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 17,
+     "odds": 100,
+     "tickets_pct": 18,
+     "value": 13.5
+    },
+    "spread|home": {
+     "money_pct": 83,
+     "odds": -110,
+     "tickets_pct": 82,
+     "value": -13.5
+    },
+    "total|over": {
+     "money_pct": 78,
+     "odds": -112,
+     "tickets_pct": 77,
+     "value": 47
+    },
+    "total|under": {
+     "money_pct": 22,
+     "odds": -105,
+     "tickets_pct": 23,
+     "value": 47
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T1759Z",
+  "final": {
+   "away": "TEN",
+   "away_pts": 20,
+   "home": "JAC",
+   "home_pts": 37,
+   "total": 57
+  },
+  "game": "TEN@JAC",
+  "key": "TEN@JAC|2026-11-29T1800Z",
+  "kickoff": "2026-11-29T1800Z",
+  "num_bets_at_close": 66446,
+  "pinnacle_close": {
+   "spread|Jacksonville Jaguars": {
+    "limit": 100000,
+    "price": -109,
+    "pts": -13.5
+   },
+   "spread|Tennessee Titans": {
+    "limit": 100000,
+    "price": -102,
+    "pts": 13.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -100,
+    "pts": 47.5
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -112,
+    "pts": 47.5
+   }
+  },
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": -111,
+     "tickets_pct": 55,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -109,
+     "tickets_pct": 45,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -107,
+     "tickets_pct": 72,
+     "value": 36.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -112,
+     "tickets_pct": 28,
+     "value": 36.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 1.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -1.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 45.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": -118,
+     "tickets_pct": 55,
+     "value": -3
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -103,
+     "tickets_pct": 45,
+     "value": 3
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -103,
+     "tickets_pct": 72,
+     "value": 36.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -118,
+     "tickets_pct": 28,
+     "value": 36.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": -117,
+     "tickets_pct": 55,
+     "value": -3
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -102,
+     "tickets_pct": 45,
+     "value": 3
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -104,
+     "tickets_pct": 72,
+     "value": 36.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -115,
+     "tickets_pct": 28,
+     "value": 36.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": -100,
+     "tickets_pct": 55,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -120,
+     "tickets_pct": 45,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -106,
+     "tickets_pct": 72,
+     "value": 36.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -114,
+     "tickets_pct": 28,
+     "value": 36.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": -107,
+     "tickets_pct": 55,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -115,
+     "tickets_pct": 45,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -117,
+     "tickets_pct": 72,
+     "value": 35.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -106,
+     "tickets_pct": 28,
+     "value": 35.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 56,
+     "odds": 100,
+     "tickets_pct": 55,
+     "value": -3.5
+    },
+    "spread|home": {
+     "money_pct": 44,
+     "odds": -118,
+     "tickets_pct": 45,
+     "value": 3.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -108,
+     "tickets_pct": 72,
+     "value": 36.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -110,
+     "tickets_pct": 28,
+     "value": 36.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T2103Z",
+  "final": null,
+  "game": "NE@LAC",
+  "key": "NE@LAC|2026-11-29T2105Z",
+  "kickoff": "2026-11-29T2105Z",
+  "num_bets_at_close": 46039,
+  "pinnacle_close": {
+   "spread|Los Angeles Chargers": {
+    "limit": 100000,
+    "price": -120,
+    "pts": 3.5
+   },
+   "spread|New England Patriots": {
+    "limit": 100000,
+    "price": 108,
+    "pts": -3.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -105,
+    "pts": 36.5
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": -107,
+    "pts": 36.5
+   }
+  },
+  "status": "inprogress"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -105,
+     "tickets_pct": 40,
+     "value": -1.5
+    },
+    "spread|home": {
+     "money_pct": 57,
+     "odds": -111,
+     "tickets_pct": 61,
+     "value": 1.5
+    },
+    "total|over": {
+     "money_pct": 71,
+     "odds": -109,
+     "tickets_pct": 75,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 29,
+     "odds": -110,
+     "tickets_pct": 25,
+     "value": 40.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -125,
+     "tickets_pct": null,
+     "value": 1.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": 105,
+     "tickets_pct": null,
+     "value": -1.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 46.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 46.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -112,
+     "tickets_pct": 40,
+     "value": -1
+    },
+    "spread|home": {
+     "money_pct": 58,
+     "odds": -108,
+     "tickets_pct": 60,
+     "value": 1
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -110,
+     "tickets_pct": 76,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -109,
+     "tickets_pct": 24,
+     "value": 40.5
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -104,
+     "tickets_pct": 40,
+     "value": -1.5
+    },
+    "spread|home": {
+     "money_pct": 58,
+     "odds": -115,
+     "tickets_pct": 60,
+     "value": 1.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -108,
+     "tickets_pct": 76,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -111,
+     "tickets_pct": 24,
+     "value": 40.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -108,
+     "tickets_pct": 40,
+     "value": -1.5
+    },
+    "spread|home": {
+     "money_pct": 58,
+     "odds": -112,
+     "tickets_pct": 60,
+     "value": 1.5
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -110,
+     "tickets_pct": 76,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -110,
+     "tickets_pct": 24,
+     "value": 40.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -112,
+     "tickets_pct": 40,
+     "value": -1
+    },
+    "spread|home": {
+     "money_pct": 58,
+     "odds": -108,
+     "tickets_pct": 60,
+     "value": 1
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -114,
+     "tickets_pct": 76,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -107,
+     "tickets_pct": 24,
+     "value": 40.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 42,
+     "odds": -110,
+     "tickets_pct": 40,
+     "value": -1
+    },
+    "spread|home": {
+     "money_pct": 58,
+     "odds": -108,
+     "tickets_pct": 60,
+     "value": 1
+    },
+    "total|over": {
+     "money_pct": 72,
+     "odds": -108,
+     "tickets_pct": 76,
+     "value": 40.5
+    },
+    "total|under": {
+     "money_pct": 28,
+     "odds": -110,
+     "tickets_pct": 24,
+     "value": 40.5
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T2125Z",
+  "final": null,
+  "game": "SEA@SF",
+  "key": "SEA@SF|2026-11-29T2125Z",
+  "kickoff": "2026-11-29T2125Z",
+  "num_bets_at_close": 89811,
+  "pinnacle_close": {
+   "spread|San Francisco 49ers": {
+    "limit": 100000,
+    "price": -107,
+    "pts": 1.0
+   },
+   "spread|Seattle Seahawks": {
+    "limit": 100000,
+    "price": -103,
+    "pts": -1.0
+   },
+   "total|over": {
+    "limit": 30000,
+    "price": -114,
+    "pts": 40.0
+   },
+   "total|under": {
+    "limit": 30000,
+    "price": 102,
+    "pts": 40.0
+   }
+  },
+  "status": "inprogress"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 84,
+     "odds": -113,
+     "tickets_pct": 83,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -109,
+     "tickets_pct": 17,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -113,
+     "tickets_pct": 78,
+     "value": 42
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -108,
+     "tickets_pct": 21,
+     "value": 42
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -4.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 4.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 47.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 47.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 83,
+     "odds": -110,
+     "tickets_pct": 83,
+     "value": -6
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -108,
+     "tickets_pct": 17,
+     "value": 6
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -112,
+     "tickets_pct": 79,
+     "value": 42
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -108,
+     "tickets_pct": 21,
+     "value": 42
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 83,
+     "odds": -108,
+     "tickets_pct": 83,
+     "value": -6
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -111,
+     "tickets_pct": 17,
+     "value": 6
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -114,
+     "tickets_pct": 79,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -105,
+     "tickets_pct": 21,
+     "value": 41.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 83,
+     "odds": -105,
+     "tickets_pct": 83,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -115,
+     "tickets_pct": 17,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -115,
+     "tickets_pct": 79,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -105,
+     "tickets_pct": 21,
+     "value": 41.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 83,
+     "odds": -112,
+     "tickets_pct": 83,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -112,
+     "tickets_pct": 17,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -120,
+     "tickets_pct": 79,
+     "value": 41.5
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -104,
+     "tickets_pct": 21,
+     "value": 41.5
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 83,
+     "odds": -102,
+     "tickets_pct": 83,
+     "value": -6.5
+    },
+    "spread|home": {
+     "money_pct": 17,
+     "odds": -108,
+     "tickets_pct": 17,
+     "value": 6.5
+    },
+    "total|over": {
+     "money_pct": 88,
+     "odds": -110,
+     "tickets_pct": 79,
+     "value": 42
+    },
+    "total|under": {
+     "money_pct": 12,
+     "odds": -108,
+     "tickets_pct": 21,
+     "value": 42
+    }
+   }
+  },
+  "captured_at": "2026-11-29T2243Z",
+  "close_snap": "2026-11-29T2125Z",
+  "final": null,
+  "game": "WAS@ARI",
+  "key": "WAS@ARI|2026-11-29T2125Z",
+  "kickoff": "2026-11-29T2125Z",
+  "num_bets_at_close": 65537,
+  "pinnacle_close": {
+   "spread|Arizona Cardinals": {
+    "limit": 100000,
+    "price": -117,
+    "pts": 6.5
+   },
+   "spread|Washington Commanders": {
+    "limit": 100000,
+    "price": 106,
+    "pts": -6.5
+   },
+   "total|over": {
+    "limit": 20000,
+    "price": -114,
+    "pts": 41.5
+   },
+   "total|under": {
+    "limit": 20000,
+    "price": 101,
+    "pts": 41.5
+   }
+  },
+  "status": "inprogress"
  }
 ]
