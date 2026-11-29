@@ -129,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401916308": {
+  "as": 66,
+  "away": "California Golden Bears",
+  "away_abbr": "CAL",
+  "date": "2026-11-29T01:00Z",
+  "h1a": 36,
+  "h1h": 32,
+  "home": "Minnesota Golden Gophers",
+  "home_abbr": "MINN",
+  "hs": 54,
+  "neutral": true,
+  "ot": false
+ },
  "401917548": {
   "as": 83,
   "away": "UC Irvine Anteaters",
@@ -194,6 +207,19 @@
   "neutral": false,
   "ot": true
  },
+ "401917968": {
+  "as": 62,
+  "away": "Dallas Crusaders",
+  "away_abbr": "DALL",
+  "date": "2026-11-29T01:00Z",
+  "h1a": 36,
+  "h1h": 50,
+  "home": "Abilene Christian Wildcats",
+  "home_abbr": "ACU",
+  "hs": 106,
+  "neutral": false,
+  "ot": false
+ },
  "401918961": {
   "as": 72,
   "away": "Elon Phoenix",
@@ -231,6 +257,19 @@
   "home_abbr": "NIA",
   "hs": 75,
   "neutral": true,
+  "ot": false
+ },
+ "401919851": {
+  "as": 51,
+  "away": "Stonehill Skyhawks",
+  "away_abbr": "STO",
+  "date": "2026-11-29T01:00Z",
+  "h1a": 27,
+  "h1h": 39,
+  "home": "Notre Dame Fighting Irish",
+  "home_abbr": "ND",
+  "hs": 70,
+  "neutral": false,
   "ot": false
  },
  "401920077": {
@@ -698,6 +737,19 @@
   "home": "Winthrop Eagles",
   "home_abbr": "WIN",
   "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
+ "401925783": {
+  "as": 53,
+  "away": "South Carolina State Bulldogs",
+  "away_abbr": "SCST",
+  "date": "2026-11-29T00:30Z",
+  "h1a": 23,
+  "h1h": 36,
+  "home": "Duquesne Dukes",
+  "home_abbr": "DUQ",
+  "hs": 79,
   "neutral": false,
   "ot": false
  },
