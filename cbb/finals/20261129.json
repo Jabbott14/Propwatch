@@ -1,4 +1,43 @@
 {
+ "401911189": {
+  "as": 70,
+  "away": "Memphis Tigers",
+  "away_abbr": "MEM",
+  "date": "2026-11-29T18:00Z",
+  "h1a": 34,
+  "h1h": 30,
+  "home": "Dayton Flyers",
+  "home_abbr": "DAY",
+  "hs": 78,
+  "neutral": true,
+  "ot": false
+ },
+ "401917905": {
+  "as": 72,
+  "away": "West Georgia Wolves",
+  "away_abbr": "WGA",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 33,
+  "h1h": 34,
+  "home": "South Carolina Upstate Spartans",
+  "home_abbr": "UPST",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401917984": {
+  "as": 68,
+  "away": "UL Monroe Warhawks",
+  "away_abbr": "ULM",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 26,
+  "h1h": 46,
+  "home": "Tulane Green Wave",
+  "home_abbr": "TULN",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401920238": {
   "as": 84,
   "away": "Dartmouth Big Green",
@@ -38,6 +77,32 @@
   "neutral": true,
   "ot": false
  },
+ "401920869": {
+  "as": 103,
+  "away": "NJIT Highlanders",
+  "away_abbr": "NJIT",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 43,
+  "h1h": 52,
+  "home": "Sacred Heart Pioneers",
+  "home_abbr": "SHU",
+  "hs": 108,
+  "neutral": false,
+  "ot": true
+ },
+ "401921288": {
+  "as": 70,
+  "away": "New Hampshire Wildcats",
+  "away_abbr": "UNH",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 48,
+  "h1h": 30,
+  "home": "Holy Cross Crusaders",
+  "home_abbr": "HC",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
  "401921415": {
   "as": 76,
   "away": "Radford Highlanders",
@@ -49,6 +114,19 @@
   "home_abbr": "UML",
   "hs": 69,
   "neutral": true,
+  "ot": false
+ },
+ "401923263": {
+  "as": 78,
+  "away": "Davidson Wildcats",
+  "away_abbr": "DAV",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 35,
+  "h1h": 22,
+  "home": "Florida Atlantic Owls",
+  "home_abbr": "FAU",
+  "hs": 72,
+  "neutral": false,
   "ot": false
  },
  "401923306": {
@@ -64,6 +142,84 @@
   "neutral": true,
   "ot": false
  },
+ "401924745": {
+  "as": 56,
+  "away": "Quinnipiac Bobcats",
+  "away_abbr": "QUIN",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 24,
+  "h1h": 33,
+  "home": "Yale Bulldogs",
+  "home_abbr": "YALE",
+  "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401924764": {
+  "as": 46,
+  "away": "Central Connecticut Blue Devils",
+  "away_abbr": "CCSU",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 27,
+  "h1h": 30,
+  "home": "Fairfield Stags",
+  "home_abbr": "FAIR",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401924823": {
+  "as": 64,
+  "away": "Vermont Catamounts",
+  "away_abbr": "UVM",
+  "date": "2026-11-29T19:30Z",
+  "h1a": 26,
+  "h1h": 42,
+  "home": "Hofstra Pride",
+  "home_abbr": "HOF",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401924898": {
+  "as": 71,
+  "away": "Utah State Aggies",
+  "away_abbr": "USU",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 35,
+  "h1h": 43,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401925866": {
+  "as": 62,
+  "away": "IU Indianapolis Jaguars",
+  "away_abbr": "IUIN",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 31,
+  "h1h": 45,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401926815": {
+  "as": 78,
+  "away": "Howard Bison",
+  "away_abbr": "HOW",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 33,
+  "h1h": 33,
+  "home": "Charleston Cougars",
+  "home_abbr": "COFC",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401927392": {
   "as": 62,
   "away": "Loyola Chicago Ramblers",
@@ -77,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401928808": {
+  "as": 75,
+  "away": "North Dakota Fighting Hawks",
+  "away_abbr": "UND",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 35,
+  "h1h": 36,
+  "home": "Green Bay Phoenix",
+  "home_abbr": "GB",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
  "401929036": {
   "as": 49,
   "away": "Mitchell Mariners",
@@ -87,6 +256,19 @@
   "home": "New Haven Chargers",
   "home_abbr": "NHVN",
   "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401929389": {
+  "as": 56,
+  "away": "Georgia Southern-East Georgia Golden Eagles",
+  "away_abbr": "GSEG",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 33,
+  "h1h": 46,
+  "home": "Mercer Bears",
+  "home_abbr": "MER",
+  "hs": 95,
   "neutral": false,
   "ot": false
  }
