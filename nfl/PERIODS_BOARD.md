@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-11-29 07:56 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-11-29 11:16 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -18,7 +18,6 @@ This is analysis, not picks.
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sun 13:00 | New Orleans Saints @ Cincinnati Bengals | 1h\|tt\|home | under | 15.5 | 16.5 | 14.5 | 1.0 | $2000 | -104 | follow_move->under (91-87-10 fit · 74-53-2 fwd); pin_value->under (53-47 fit · 18-23 fwd) |
-| Sun 16:05 | New England Patriots @ Los Angeles Chargers | 1h\|ml | away | -150 | -110 | 143 |  | $3000 | -150 | follow_move->away (91-87-10 fit · 74-53-2 fwd); pin_price->away (5-12 fit · 6-10 fwd) |
 | Sun 16:05 | New England Patriots @ Los Angeles Chargers | 1h\|spread | away | -1.5 | -1.5 | 2.5 | -1.0 | $5000 | -105 | follow_move->away (91-87-10 fit · 74-53-2 fwd); pin_value->away (53-47 fit · 18-23 fwd) |
 | Sun 16:25 | Washington Commanders @ Arizona Cardinals | 1h\|tt\|away | over | 12.5 | 12.5 | 13.5 | -1.0 | $2000 | -128 | fd_juice->over (37-40 fit · 26-20 fwd); pin_value->over (53-47 fit · 18-23 fwd) |
 
@@ -29,7 +28,7 @@ This is analysis, not picks.
 | Sun 13:00 | Baltimore Ravens @ Houston Texans | 1h\|ml | away | 180 | -230 | -211 |  | $3000 | 180 | follow_move->away (91-87-10 fit · 74-53-2 fwd) |
 | Sun 13:00 | New York Giants @ Indianapolis Colts | 1h\|ml | home | 156 | 200 | 167 |  | $3000 | 156 | follow_move->home (91-87-10 fit · 74-53-2 fwd) |
 | Sun 13:00 | New York Jets @ Miami Dolphins | 1h\|ml | away | -215 | 142 | 174 |  | $3000 | -215 | follow_move->away (91-87-10 fit · 74-53-2 fwd) |
-| Sun 13:00 | Tennessee Titans @ Jacksonville Jaguars | 1h\|ml | away | 440 | -650 | -512 |  | $3000 | 440 | pin_price->away (5-12 fit · 6-10 fwd) |
+| Sun 13:00 | Tennessee Titans @ Jacksonville Jaguars | 1h\|ml | away | 440 | -650 | -509 |  | $3000 | 440 | pin_price->away (5-12 fit · 6-10 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Minnesota Vikings | 1h\|spread | home | -3.5 | -3.5 | -4.0 | 0.5 | $5000 | -125 | pin_value->home (53-47 fit · 18-23 fwd) |
 | Sun 13:00 | New Orleans Saints @ Cincinnati Bengals | 1h\|tt\|away | under | 9.5 | 9.5 | 9.5 |  | $2000 | -115 | fd_juice->under (37-40 fit · 26-20 fwd) |
 | Sun 13:00 | Tennessee Titans @ Jacksonville Jaguars | 1h\|tt\|away | over | 7.5 | 7.5 | 7.5 |  | $2000 | -104 | fd_juice->over (37-40 fit · 26-20 fwd) |
@@ -70,6 +69,7 @@ This is analysis, not picks.
 | Sun 13:00 | New York Jets @ Miami Dolphins | q4\|total | under | 10.5 | 11.5 |  |  |  | -122 | follow_move->under (91-87-10 fit · 74-53-2 fwd) |
 | Sun 13:00 | Tennessee Titans @ Jacksonville Jaguars | q4\|total | under | 12.5 | 13.5 |  |  |  | 102 | follow_move->under (91-87-10 fit · 74-53-2 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Minnesota Vikings | q4\|total | under | 10.5 | 11.5 |  |  |  | -116 | follow_move->under (91-87-10 fit · 74-53-2 fwd) |
+| Sun 16:05 | New England Patriots @ Los Angeles Chargers | 1h\|ml | away | -150 | -110 | 142 |  | $3000 | -150 | follow_move->away (91-87-10 fit · 74-53-2 fwd) |
 | Sun 16:05 | New England Patriots @ Los Angeles Chargers | 2h\|ml | away | -146 | -108 |  |  |  | -146 | follow_move->away (91-87-10 fit · 74-53-2 fwd) |
 | Sun 16:05 | New England Patriots @ Los Angeles Chargers | 2h\|spread | away | -1.5 | -1.5 |  |  |  | -110 | follow_move->away (91-87-10 fit · 74-53-2 fwd) |
 | Sun 16:05 | New England Patriots @ Los Angeles Chargers | 2h\|total | over | 17.5 | 16.5 |  |  |  | 100 | follow_move->over (91-87-10 fit · 74-53-2 fwd) |
@@ -117,7 +117,7 @@ This is analysis, not picks.
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sun 13:00 | New Orleans Saints @ Cincinnati Bengals | 1h\|ml | home | -410 | -390 | -345 |  | $3000 | -410 | follow_move->home (91-87-10 fit · 74-53-2 fwd); pin_price->away (5-12 fit · 6-10 fwd) |
-| Sun 13:00 | Atlanta Falcons @ Minnesota Vikings | 1h\|ml | home | -260 | -245 | -216 |  | $3000 | -260 | follow_move->home (91-87-10 fit · 74-53-2 fwd); pin_price->away (5-12 fit · 6-10 fwd) |
+| Sun 13:00 | Atlanta Falcons @ Minnesota Vikings | 1h\|ml | home | -260 | -245 | -219 |  | $3000 | -260 | follow_move->home (91-87-10 fit · 74-53-2 fwd); pin_price->away (5-12 fit · 6-10 fwd) |
 | Sun 13:00 | Baltimore Ravens @ Houston Texans | 1h\|spread | away | 3.5 | -3.5 | -4.0 | 0.5 | $5000 | -110 | fd_juice->away (37-40 fit · 26-20 fwd); pin_value->home (53-47 fit · 18-23 fwd) |
 | Sun 13:00 | New York Jets @ Miami Dolphins | 1h\|spread | away | -3.5 | 2.5 | 3.0 | 0.5 | $5000 | 100 | follow_move->away (91-87-10 fit · 74-53-2 fwd); pin_value->home (53-47 fit · 18-23 fwd) |
 | Sun 13:00 | New Orleans Saints @ Cincinnati Bengals | 1h\|total | under | 24.5 | 26.5 | 25.5 | -1.0 | $3000 | -115 | follow_move->under (91-87-10 fit · 74-53-2 fwd); pin_value->over (53-47 fit · 18-23 fwd) |
