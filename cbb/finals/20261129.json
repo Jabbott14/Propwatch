@@ -38,6 +38,32 @@
   "neutral": false,
   "ot": false
  },
+ "401919043": {
+  "as": 71,
+  "away": "Tennessee State Tigers",
+  "away_abbr": "TNST",
+  "date": "2026-11-29T20:00Z",
+  "h1a": 25,
+  "h1h": 41,
+  "home": "Oklahoma State Cowboys",
+  "home_abbr": "OKST",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401919788": {
+  "as": 64,
+  "away": "Le Moyne Dolphins",
+  "away_abbr": "LEM",
+  "date": "2026-11-29T19:30Z",
+  "h1a": 31,
+  "h1h": 42,
+  "home": "Lafayette Leopards",
+  "home_abbr": "LAF",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401920238": {
   "as": 84,
   "away": "Dartmouth Big Green",
@@ -61,6 +87,19 @@
   "home": "UIC Flames",
   "home_abbr": "UIC",
   "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
+ "401920722": {
+  "as": 45,
+  "away": "Eastern Washington Eagles",
+  "away_abbr": "EWU",
+  "date": "2026-11-29T20:00Z",
+  "h1a": 13,
+  "h1h": 47,
+  "home": "Wyoming Cowboys",
+  "home_abbr": "WYO",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
@@ -90,6 +129,19 @@
   "neutral": false,
   "ot": true
  },
+ "401921098": {
+  "as": 115,
+  "away": "Rice Owls",
+  "away_abbr": "RICE",
+  "date": "2026-11-29T19:00Z",
+  "h1a": 41,
+  "h1h": 38,
+  "home": "Arkansas State Red Wolves",
+  "home_abbr": "ARST",
+  "hs": 118,
+  "neutral": false,
+  "ot": true
+ },
  "401921288": {
   "as": 70,
   "away": "New Hampshire Wildcats",
@@ -113,6 +165,32 @@
   "home": "UMass Lowell River Hawks",
   "home_abbr": "UML",
   "hs": 69,
+  "neutral": true,
+  "ot": false
+ },
+ "401922049": {
+  "as": 68,
+  "away": "Maryland Eastern Shore Hawks",
+  "away_abbr": "UMES",
+  "date": "2026-11-29T20:00Z",
+  "h1a": 27,
+  "h1h": 38,
+  "home": "Longwood Lancers",
+  "home_abbr": "LONG",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401922254": {
+  "as": 72,
+  "away": "West Florida Argonauts",
+  "away_abbr": "UWF",
+  "date": "2026-11-29T20:00Z",
+  "h1a": 31,
+  "h1h": 48,
+  "home": "Florida State Seminoles",
+  "home_abbr": "FSU",
+  "hs": 93,
   "neutral": true,
   "ot": false
  },
@@ -194,6 +272,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925821": {
+  "as": 77,
+  "away": "Western Carolina Catamounts",
+  "away_abbr": "WCU",
+  "date": "2026-11-29T20:00Z",
+  "h1a": 35,
+  "h1h": 43,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401925866": {
   "as": 62,
   "away": "IU Indianapolis Jaguars",
@@ -219,6 +310,19 @@
   "hs": 86,
   "neutral": false,
   "ot": false
+ },
+ "401926869": {
+  "as": 76,
+  "away": "Milwaukee Panthers",
+  "away_abbr": "MILW",
+  "date": "2026-11-29T19:30Z",
+  "h1a": 32,
+  "h1h": 35,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 85,
+  "neutral": false,
+  "ot": true
  },
  "401927392": {
   "as": 62,
