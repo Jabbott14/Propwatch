@@ -76437,5 +76437,720 @@
     "units": 0.0
    }
   }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "player": "aaron jones",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 175,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3657,
+    "edge_pct": 0.58,
+    "td_open_odds": 155,
+    "td_move_pp": -2.9
+   },
+   "early": {
+    "t": "2026-11-25T0027Z",
+    "line": 0.5,
+    "odds": {
+     "over": 155,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 155,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 175,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "player": "kyle pitts",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 370,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.215,
+    "edge_pct": 1.05,
+    "td_open_odds": 360,
+    "td_move_pp": -0.5
+   },
+   "early": {
+    "t": "2026-11-25T0027Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 360,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 370,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Atlanta Falcons @ Minnesota Vikings",
+  "player": "chris blair",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1200,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 2700,
+    "td_move_pp": 4.1
+   },
+   "early": {
+    "t": "2026-11-25T0027Z",
+    "line": 0.5,
+    "odds": {
+     "over": 2700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 2700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1200,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "player": "derrick henry",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": -160,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5279,
+    "td_open_odds": -115,
+    "td_move_pp": 8.1
+   },
+   "early": {
+    "t": "2026-11-25T0328Z",
+    "line": 0.5,
+    "odds": {
+     "over": -115,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -115,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -160,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "player": "justice hill",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 350,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 480,
+    "td_move_pp": 5.0
+   },
+   "early": {
+    "t": "2026-11-25T0328Z",
+    "line": 0.5,
+    "odds": {
+     "over": 480,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 480,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 350,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Houston Texans",
+  "player": "marlin klein",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1000,
+    "td_move_pp": 7.6
+   },
+   "early": {
+    "t": "2026-11-25T0328Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1000,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 500,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "player": "tee higgins",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 125,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4568,
+    "edge_pct": 2.78,
+    "td_open_odds": 105,
+    "td_move_pp": -4.3
+   },
+   "early": {
+    "t": "2026-11-25T0718Z",
+    "line": 0.5,
+    "odds": {
+     "over": 105,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 105,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "player": "dohnte meyers",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 250,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 500,
+    "td_move_pp": 11.9
+   },
+   "early": {
+    "t": "2026-11-25T0718Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 500,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 250,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New Orleans Saints @ Cincinnati Bengals",
+  "player": "oscar delp",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1700,
+    "td_move_pp": 6.2
+   },
+   "early": {
+    "t": "2026-11-25T0718Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "player": "malik nabers",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 175,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3744,
+    "edge_pct": 2.97,
+    "td_open_odds": 120,
+    "td_move_pp": -9.1
+   },
+   "early": {
+    "t": "2026-11-25T0919Z",
+    "line": 0.5,
+    "odds": {
+     "over": 120,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 120,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 175,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "player": "anthony richardson",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2705,
+    "td_open_odds": 340,
+    "td_move_pp": 5.1
+   },
+   "early": {
+    "t": "2026-11-25T0919Z",
+    "line": 0.5,
+    "odds": {
+     "over": 340,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 340,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 260,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "player": "jakobi meyers",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 115,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4337,
+    "td_open_odds": 170,
+    "td_move_pp": 9.5
+   },
+   "early": {
+    "t": "2026-11-25T1430Z",
+    "line": 0.5,
+    "odds": {
+     "over": 175,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 170,
+    "td_move_pp": -0.7
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 115,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "player": "brian thomas jr",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 250,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 350,
+    "td_move_pp": 6.3
+   },
+   "early": {
+    "t": "2026-11-25T1430Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 350,
+    "td_move_pp": -0.5
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 250,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Jacksonville Jaguars",
+  "player": "josh cameron",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 210,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 420,
+    "td_move_pp": 13.0
+   },
+   "early": {
+    "t": "2026-11-25T1430Z",
+    "line": 0.5,
+    "odds": {
+     "over": 420,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 420,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 210,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Indianapolis Colts",
+  "player": "jameis winston",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-29T18:00:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 480,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 700,
+    "td_move_pp": 4.7
+   },
+   "early": {
+    "t": "2026-11-26T0044Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 480,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
