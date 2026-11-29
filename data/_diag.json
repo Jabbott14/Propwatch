@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-11-29T17:00:32Z",
- "cycle": 7,
- "heavy": true,
+ "run_utc": "2026-11-29T17:03:40Z",
+ "cycle": 8,
+ "heavy": false,
  "games": 23,
  "rows": 4237,
- "props_gz": 44163,
+ "props_gz": 44180,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 19.0,
+ "elapsed_min": 22.1,
  "next_kickoff_h": 1.0,
  "cadence_min": 3,
  "closing_window": true,
@@ -15,13 +15,8 @@
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 485094,
-   "gz": 27909
-  },
-  {
-   "name": "fanduel",
-   "bytes": 1415314,
-   "gz": 104756
+   "bytes": 485099,
+   "gz": 27894
   },
   {
    "name": "pin_prices",
@@ -36,25 +31,7 @@
   {
    "name": "sbr",
    "bytes": 550694,
-   "gz": 51250
-  },
-  {
-   "name": "vsin",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "vsin_circa",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "sbr_totals",
-   "bytes": 550315,
-   "gz": 50954
-  },
-  {
-   "name": "espn",
-   "bytes": 250846,
-   "gz": 22575
+   "gz": 51272
   }
  ]
 }
