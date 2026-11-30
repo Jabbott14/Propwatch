@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-11-30 02:59 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-11-30 03:33 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -13,25 +13,25 @@ This is analysis, not picks.
 
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Baker Mayfield | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $500 | -102 | fd_juice->over (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Bryce Young | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $500 | -144 | fd_juice->under (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Cade Otton | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | +106 | fd_juice->under (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Cade Otton | recv_yds | under | 24.5 | 28.5 | 24.5 |  | $500 | -113 | fd_move->under (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Darren Waller | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | -108 | fd_juice->over (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Darren Waller | recv_yds | over | 28.5 | 26.5 | 28.5 |  | $500 | -113 | fd_move->over (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Jalen Coker | receptions | over | 3.5 | 3.5 | 3.5 |  | $500 | -114 | fd_juice->over (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Jalen Coker | recv_yds | over | 44.5 | 42.5 | 44.5 |  | $500 | -113 | fd_move->over (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Tetairoa Mcmillan | receptions | under | 4.5 | 4.5 | 4.5 |  | $500 | -118 | fd_juice->under (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Tetairoa Mcmillan | recv_yds | under | 55.5 | 56.5 | 55.5 |  | $500 | -113 | fd_move->under (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Tez Johnson | recv_yds | under | 11.5 | 16.5 | 11.5 |  | $500 | -113 | fd_move->under (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Tez Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | -215 | fd_juice->under (128-102 fit · 127-98 fwd) |
-| Mon 20:15 | Tommy Tremble | recv_yds | over | 21.5 | 18.5 | 21.5 |  | $500 | -113 | fd_move->over (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | Tommy Tremble | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | +126 | fd_juice->over (128-102 fit · 127-98 fwd) |
+| Mon 20:15 | Baker Mayfield | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $500 | +100 | fd_juice->over (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Bryce Young | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $500 | -144 | fd_juice->under (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Cade Otton | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | +106 | fd_juice->under (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Cade Otton | recv_yds | under | 24.5 | 28.5 | 24.5 |  | $500 | -113 | fd_move->under (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Darren Waller | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | -108 | fd_juice->over (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Darren Waller | recv_yds | over | 28.5 | 26.5 | 28.5 |  | $500 | -113 | fd_move->over (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Jalen Coker | receptions | over | 3.5 | 3.5 | 3.5 |  | $500 | -114 | fd_juice->over (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Jalen Coker | recv_yds | over | 44.5 | 42.5 | 44.5 |  | $500 | -113 | fd_move->over (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Tetairoa Mcmillan | receptions | under | 4.5 | 4.5 | 4.5 |  | $500 | -118 | fd_juice->under (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Tetairoa Mcmillan | recv_yds | under | 55.5 | 56.5 | 55.5 |  | $500 | -113 | fd_move->under (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Tez Johnson | recv_yds | under | 11.5 | 16.5 | 11.5 |  | $500 | -113 | fd_move->under (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Tez Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | -215 | fd_juice->under (128-102 fit · 144-104 fwd) |
+| Mon 20:15 | Tommy Tremble | recv_yds | over | 21.5 | 18.5 | 21.5 |  | $500 | -113 | fd_move->over (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | Tommy Tremble | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | +126 | fd_juice->over (128-102 fit · 144-104 fwd) |
 
 ## 1 signal agree, 1 against
 
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Emeka Egbuka | recv_yds | over | 38.5 | 39.5 | 38.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 28-18 fwd); fd_move->under (240-231 fit · 228-218 fwd) |
-| Mon 20:15 | John Metchie Iii | recv_yds | over | 7.5 | 10.5 | 10.5 | -3.0 | $500 | -113 | pin_value->over (141-127 fit · 104-93 fwd); fd_move->under (240-231 fit · 228-218 fwd) |
+| Mon 20:15 | Emeka Egbuka | recv_yds | over | 38.5 | 39.5 | 38.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 34-19 fwd); fd_move->under (240-231 fit · 249-244 fwd) |
+| Mon 20:15 | John Metchie Iii | recv_yds | over | 7.5 | 10.5 | 10.5 | -3.0 | $500 | -113 | pin_value->over (141-127 fit · 116-98 fwd); fd_move->under (240-231 fit · 249-244 fwd) |
 

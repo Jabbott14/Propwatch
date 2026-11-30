@@ -85579,6 +85579,661 @@
  },
  {
   "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "tommy devito",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 20.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 21.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4935,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-26T0116Z",
+    "line": 21.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 21.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "rhamondre stevenson",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 109.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 48.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 45.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 48.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4978,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-26T0116Z",
+    "line": 45.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 45.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 48.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "corey kiner",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 28.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 31.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 27.5,
+    "pin_lim": 500,
+    "fair_over": 0.5065,
+    "pin_gap": 1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-11-26T0122Z",
+    "line": 31.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 31.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "mack hollins",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.5537,
+    "juice_c": [
+     -46,
+     238
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 2.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "demario douglas",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 23.5,
+    "pin_lim": 500,
+    "fair_over": 0.514,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "hunter henry",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": -136,
+     "under": 102
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5248,
+    "juice_c": [
+     -8,
+     206
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 2.5,
+    "odds": {
+     "over": -128,
+     "under": -104
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -136,
+    "res": "W",
+    "units": 0.735
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "eli raridon",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -136,
+     "under": 102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5479,
+    "juice_c": [
+     24,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 1.5,
+    "odds": {
+     "over": -160,
+     "under": 120
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "eli raridon",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 69.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 14.5,
+    "pin_lim": 500,
+    "fair_over": 0.527,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "rhamondre stevenson",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "edge_pct": 0.73,
+    "juice_c": [
+     10,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 2.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 112,
+    "res": "W",
+    "units": 1.12
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "mack hollins",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 30.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 31.5,
+    "pin_lim": 500,
+    "fair_over": 0.4848,
+    "pin_gap": -1.0,
+    "move_pts": 8.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "hunter henry",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 38.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 24.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 22.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 24.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "kimani vidal",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 19.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 22.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 19.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 19.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "omarion hampton",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 100.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 63.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 66.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 63.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4826,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-11-26T0129Z",
+    "line": 66.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 66.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 63.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
   "player": "hunter henry",
   "stat": "anytime_td",
   "kickoff": "2026-11-29T21:05:00.000Z",
@@ -85716,6 +86371,1213 @@
   }
  },
  {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "tommy devito",
+  "stat": "pass_tds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": 188,
+     "under": -255
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6591,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-27T1927Z",
+    "line": 0.5,
+    "odds": {
+     "over": -225,
+     "under": 164
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -255,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 188,
+    "res": "W",
+    "units": 1.88
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "tommy devito",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 188.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 171.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 170.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 175.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4588,
+    "pin_gap": -4.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-27T1927Z",
+    "line": 170.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 170.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 171.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 171.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "dj uiagalelei",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 180.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 153.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 148.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 153.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-11-27T1933Z",
+    "line": 148.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 148.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 153.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "dj uiagalelei",
+  "stat": "pass_tds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 0.5,
+    "odds": {
+     "over": -128,
+     "under": -102
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5118,
+    "juice_c": [
+     10,
+     -206
+    ]
+   },
+   "early": {
+    "t": "2026-11-27T1933Z",
+    "line": 0.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     8,
+     -206
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98,
+    "clv": -0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "omarion hampton",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "tre harris",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4892,
+    "juice_c": [
+     -222,
+     30
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 2.5,
+    "odds": {
+     "over": 108,
+     "under": -144
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "kyle williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_lead": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 500,
+    "fair_over": 0.4913
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "kimani vidal",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 20.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "quentin johnston",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.5022,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "tre harris",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 57.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4935,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "kimani vidal",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5594,
+    "juice_c": [
+     -52,
+     246
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "quentin johnston",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5087,
+    "juice_c": [
+     40,
+     -230
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 1.5,
+    "odds": {
+     "over": -162,
+     "under": 122
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "player": "dj uiagalelei",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "week": 12,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 27.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "pin_gap": 1.0,
+    "move_pts": -14.0
+   },
+   "early": {
+    "t": "2026-11-28T0212Z",
+    "line": 27.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 27.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "george kittle",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 4.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4326,
+    "juice_c": [
+     214,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 4.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "jaxon smithnjigba",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 138.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 96.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 97.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 97.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4817,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 97.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 97.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 96.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 96.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "mike evans",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 4.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3758,
+    "juice_c": [
+     18,
+     -26
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 4.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -174,
+    "res": "W",
+    "units": 0.575
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "george kittle",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 55.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 44.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 48.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 44.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 48.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 48.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 44.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "aj barner",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4568,
+    "pin_gap": -2.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "mike evans",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 39.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 50.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 57.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 50.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4848,
+    "move_pts": -7.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 57.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 57.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 50.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "aj barner",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": -112,
+     "under": -118
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4935,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 3.5,
+    "odds": {
+     "over": 144,
+     "under": -194
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "zach charbonnet",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 58.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 51.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 58.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 51.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5108,
+    "move_pts": -7.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 58.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 58.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 51.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "jadarian price",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 27.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 26.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 26.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 26.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 26.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "christian mccaffrey",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 55.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 51.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 54.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 52.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4795,
+    "pin_gap": -1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 54.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 54.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 51.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 51.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "kaelon black",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_lead": "over"
+    },
+    "pin": 22.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5227
+   },
+   "early": {
+    "t": "2026-11-24T0556Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
   "game": "Seattle Seahawks @ San Francisco 49ers",
   "player": "mike evans",
   "stat": "anytime_td",
@@ -85766,12 +87628,1091 @@
   }
  },
  {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "christian mccaffrey",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 26.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_lead": "under"
+    },
+    "pin": 28.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5174
+   },
+   "early": {
+    "t": "2026-11-24T0656Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "rashid shaheed",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5758,
+    "juice_c": [
+     30,
+     -22
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T0656Z",
+    "line": 1.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "keenan allen",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "pin_lead": "under",
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-24T0656Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "rashid shaheed",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4935,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T0656Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "christian mccaffrey",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": -178,
+     "under": 132
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5977,
+    "juice_c": [
+     -58,
+     242
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T0656Z",
+    "line": 3.5,
+    "odds": {
+     "over": -120,
+     "under": -110
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -178,
+    "res": "W",
+    "units": 0.562
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "sam darnold",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 211.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 224.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 230.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 224.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4795,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 230.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 230.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 224.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "sam darnold",
+  "stat": "pass_tds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 140,
+     "under": -184
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3912,
+    "juice_c": [
+     18,
+     -22
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -184,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "jadarian price",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5205,
+    "juice_c": [
+     28,
+     -220
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "jadarian price",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 8.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 9.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "zach charbonnet",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 8.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4679,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "jayden daniels",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 160.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 235.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 224.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 227.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5321,
+    "pin_gap": 8.0,
+    "move_pts": 11.0
+   },
+   "early": {
+    "t": "2026-11-26T0025Z",
+    "line": 224.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 224.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 235.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 235.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "jayden daniels",
+  "stat": "pass_tds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5236,
+    "juice_c": [
+     12,
+     -208
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0025Z",
+    "line": 1.5,
+    "odds": {
+     "over": -132,
+     "under": 100
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "antonio williams",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5638,
+    "juice_c": [
+     -54,
+     240
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0041Z",
+    "line": 3.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -172,
+    "res": "W",
+    "units": 0.581
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "stefon diggs",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 66.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 42.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 43.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 42.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-26T0041Z",
+    "line": 43.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 43.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 42.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "antonio williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 43.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 40.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 43.5,
+    "pin_lim": 1000,
+    "fair_over": 0.527,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-26T0041Z",
+    "line": 40.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 40.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 43.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "jacory croskeymerritt",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 54.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 50.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 54.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4957,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-11-26T0047Z",
+    "line": 53.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 50.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 3.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 53.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "clv": 1.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 54.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "austin ekeler",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 30.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 19.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-11-26T0050Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "tyler allgeier",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 83.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 27.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 32.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 27.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-11-26T0054Z",
+    "line": 32.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 32.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "bam knight",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 54.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 29.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 26.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 29.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-26T0054Z",
+    "line": 26.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 26.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 29.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "trey mcbride",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 6.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5798,
+    "juice_c": [
+     -28,
+     220
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0057Z",
+    "line": 6.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -158,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "trey mcbride",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 67.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 60.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 59.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 60.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5236,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-26T0057Z",
+    "line": 59.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 59.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 60.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "simi fehoko",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 49.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 19.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 18.5,
+    "pin_lim": 500,
+    "fair_over": 0.5205,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-26T0057Z",
+    "line": 19.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 19.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
   "game": "Washington Commanders @ Arizona Cardinals",
   "player": "trey mcbride",
   "stat": "anytime_td",
   "kickoff": "2026-11-29T21:25:00.000Z",
   "week": 12,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-11-29T2124Z",
@@ -85810,6 +88751,852 @@
     "side": "over",
     "line": 0.5,
     "odds": 195,
+    "res": "W",
+    "units": 1.95
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "zay jones",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-11-26T0103Z",
+    "line": 13.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 13.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "harrison wallace iii",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -246,
+     64
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0103Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -10,
+     14
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 134,
+    "res": "W",
+    "units": 1.34,
+    "clv": 0.0,
+    "clv_pct": 7.8
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "harrison wallace iii",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 29.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 20.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-11-26T0103Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 20.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 22.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": 3.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "zay jones",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3992,
+    "juice_c": [
+     28,
+     -40
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0103Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "bam knight",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 5.5,
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-26T0106Z",
+    "line": 6.5,
+    "odds": {
+     "over": -128,
+     "under": -102
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 5.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "bam knight",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.426,
+    "juice_c": [
+     234,
+     -46
+    ]
+   },
+   "early": {
+    "t": "2026-11-26T0106Z",
+    "line": 1.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "josh johnson",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 66.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 176.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 162.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 176.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5152,
+    "move_pts": 14.0
+   },
+   "early": {
+    "t": "2026-11-26T0434Z",
+    "line": 162.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 162.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 176.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "josh johnson",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5174,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-11-26T0434Z",
+    "line": 13.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 13.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "austin ekeler",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 9.5,
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.513,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-27T1730Z",
+    "line": 8.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "mac jones",
+  "stat": "pass_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 225.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 207.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 215.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 207.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4957,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-11-28T0002Z",
+    "line": 215.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 215.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 207.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "mac jones",
+  "stat": "pass_tds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 192,
+     "under": -260
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3246,
+    "juice_c": [
+     28,
+     -35
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T0002Z",
+    "line": 1.5,
+    "odds": {
+     "over": 164,
+     "under": -225
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -260,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "player": "mac jones",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 6.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4773,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-28T0413Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "elijah higgins",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4337,
+    "juice_c": [
+     226,
+     -36
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T0413Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -166,
+    "res": "W",
+    "units": 0.602
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "elijah higgins",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-11-28T0413Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "rachaad white",
+  "stat": "rush_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4588,
+    "pin_gap": -1.0,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-11-28T0413Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "tyler allgeier",
+  "stat": "recv_yds",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5087,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-28T1514Z",
+    "line": 4.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 4.5,
+    "calls": {},
+    "pin": 4.5,
+    "pin_lim": 500,
+    "fair_over": 0.5
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "player": "tyler allgeier",
+  "stat": "receptions",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4444,
+    "juice_c": [
+     -42,
+     62
+    ]
+   },
+   "early": {
+    "t": "2026-11-28T1514Z",
+    "line": 1.5,
+    "odds": {
+     "over": 154,
+     "under": -210
+    },
+    "open": 1.5,
+    "calls": {},
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.3682
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 112,
     "res": "L",
     "units": -1.0
    }
