@@ -184,7 +184,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-26T0100Z",
   "final": {
    "away": "GB",
@@ -406,7 +406,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-26T1759Z",
   "final": {
    "away": "CHI",
@@ -628,7 +628,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-26T2130Z",
   "final": {
    "away": "PHI",
@@ -850,7 +850,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-27T0119Z",
   "final": {
    "away": "KC",
@@ -1072,7 +1072,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-27T1959Z",
   "final": {
    "away": "DEN",
@@ -1294,7 +1294,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "ATL",
@@ -1516,7 +1516,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "BAL",
@@ -1738,7 +1738,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "NO",
@@ -1960,7 +1960,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "NYG",
@@ -2182,7 +2182,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "NYJ",
@@ -2404,7 +2404,7 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T1759Z",
   "final": {
    "away": "TEN",
@@ -2626,9 +2626,15 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T2103Z",
-  "final": null,
+  "final": {
+   "away": "NE",
+   "away_pts": 35,
+   "home": "LAC",
+   "home_pts": 10,
+   "total": 45
+  },
   "game": "NE@LAC",
   "key": "NE@LAC|2026-11-29T2105Z",
   "kickoff": "2026-11-29T2105Z",
@@ -2655,7 +2661,7 @@
     "pts": 36.5
    }
   },
-  "status": "inprogress"
+  "status": "complete"
  },
  {
   "book_closes": {
@@ -2842,9 +2848,15 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T2125Z",
-  "final": null,
+  "final": {
+   "away": "SEA",
+   "away_pts": 17,
+   "home": "SF",
+   "home_pts": 20,
+   "total": 37
+  },
   "game": "SEA@SF",
   "key": "SEA@SF|2026-11-29T2125Z",
   "kickoff": "2026-11-29T2125Z",
@@ -2871,7 +2883,7 @@
     "pts": 40.0
    }
   },
-  "status": "inprogress"
+  "status": "complete"
  },
  {
   "book_closes": {
@@ -3058,9 +3070,15 @@
     }
    }
   },
-  "captured_at": "2026-11-29T2243Z",
+  "captured_at": "2026-11-30T0244Z",
   "close_snap": "2026-11-29T2125Z",
-  "final": null,
+  "final": {
+   "away": "WAS",
+   "away_pts": 27,
+   "home": "ARI",
+   "home_pts": 17,
+   "total": 44
+  },
   "game": "WAS@ARI",
   "key": "WAS@ARI|2026-11-29T2125Z",
   "kickoff": "2026-11-29T2125Z",
@@ -3087,6 +3105,222 @@
     "pts": 41.5
    }
   },
-  "status": "inprogress"
+  "status": "complete"
+ },
+ {
+  "book_closes": {
+   "15": {
+    "spread|away": {
+     "money_pct": 64,
+     "odds": -111,
+     "tickets_pct": 69,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 36,
+     "odds": -108,
+     "tickets_pct": 31,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 74,
+     "odds": -101,
+     "tickets_pct": 78,
+     "value": 37.5
+    },
+    "total|under": {
+     "money_pct": 26,
+     "odds": -116,
+     "tickets_pct": 22,
+     "value": 37.5
+    }
+   },
+   "30": {
+    "spread|away": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 1.5
+    },
+    "spread|home": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": -1.5
+    },
+    "total|over": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 39.5
+    },
+    "total|under": {
+     "money_pct": null,
+     "odds": -110,
+     "tickets_pct": null,
+     "value": 39.5
+    }
+   },
+   "49": {
+    "spread|away": {
+     "money_pct": 64,
+     "odds": -115,
+     "tickets_pct": 69,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 36,
+     "odds": -105,
+     "tickets_pct": 31,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 74,
+     "odds": -113,
+     "tickets_pct": 78,
+     "value": 37
+    },
+    "total|under": {
+     "money_pct": 26,
+     "odds": -108,
+     "tickets_pct": 22,
+     "value": 37
+    }
+   },
+   "68": {
+    "spread|away": {
+     "money_pct": 68,
+     "odds": -113,
+     "tickets_pct": 68,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 32,
+     "odds": -106,
+     "tickets_pct": 32,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 73,
+     "odds": -102,
+     "tickets_pct": 78,
+     "value": 37.5
+    },
+    "total|under": {
+     "money_pct": 27,
+     "odds": -118,
+     "tickets_pct": 22,
+     "value": 37.5
+    }
+   },
+   "69": {
+    "spread|away": {
+     "money_pct": 68,
+     "odds": -120,
+     "tickets_pct": 68,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 32,
+     "odds": -100,
+     "tickets_pct": 32,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 73,
+     "odds": -105,
+     "tickets_pct": 78,
+     "value": 37.5
+    },
+    "total|under": {
+     "money_pct": 27,
+     "odds": -115,
+     "tickets_pct": 22,
+     "value": 37.5
+    }
+   },
+   "71": {
+    "spread|away": {
+     "money_pct": 68,
+     "odds": -109,
+     "tickets_pct": 68,
+     "value": 6
+    },
+    "spread|home": {
+     "money_pct": 32,
+     "odds": -112,
+     "tickets_pct": 32,
+     "value": -6
+    },
+    "total|over": {
+     "money_pct": 73,
+     "odds": -114,
+     "tickets_pct": 78,
+     "value": 37
+    },
+    "total|under": {
+     "money_pct": 27,
+     "odds": -107,
+     "tickets_pct": 22,
+     "value": 37
+    }
+   },
+   "75": {
+    "spread|away": {
+     "money_pct": 64,
+     "odds": -110,
+     "tickets_pct": 69,
+     "value": 6.5
+    },
+    "spread|home": {
+     "money_pct": 36,
+     "odds": -108,
+     "tickets_pct": 31,
+     "value": -6.5
+    },
+    "total|over": {
+     "money_pct": 74,
+     "odds": -110,
+     "tickets_pct": 78,
+     "value": 37
+    },
+    "total|under": {
+     "money_pct": 27,
+     "odds": -108,
+     "tickets_pct": 22,
+     "value": 37
+    }
+   }
+  },
+  "captured_at": "2026-11-30T0244Z",
+  "close_snap": "2026-11-30T0119Z",
+  "final": null,
+  "game": "LV@CLE",
+  "key": "LV@CLE|2026-11-30T0120Z",
+  "kickoff": "2026-11-30T0120Z",
+  "num_bets_at_close": 115761,
+  "pinnacle_close": {
+   "spread|Cleveland Browns": {
+    "limit": 100000,
+    "price": -110,
+    "pts": -6.0
+   },
+   "spread|Las Vegas Raiders": {
+    "limit": 100000,
+    "price": 100,
+    "pts": 6.0
+   },
+   "total|over": {
+    "limit": 40000,
+    "price": -104,
+    "pts": 37.0
+   },
+   "total|under": {
+    "limit": 40000,
+    "price": -108,
+    "pts": 37.0
+   }
+  },
+  "status": "scheduled"
  }
 ]

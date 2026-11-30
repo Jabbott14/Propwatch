@@ -1,22 +1,21 @@
 # Propwatch watch
 
-Generated 2026-11-29T22:43Z by `watch.py`.
+Generated 2026-11-30T02:44Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-11-29T22:43Z
+PROPWATCH WATCH   2026-11-30T02:44Z
 ====================================================================================
 
-## BROKEN — the number moved AGAINST heavy public money  (2)
+## BROKEN — the number moved AGAINST heavy public money  (0)
    the setup. Only visible because the prior state was recorded.
 
-   LV@CLE     total   over   public  78%/ 72% (entry 76%/72%)  40.5 (-105) -> 38.5 (-100) [held 97/327s, line 163/327s]  =  -6.7pp (line -5.5 price -1.2)  Pin 38 $20,000  books 37.5/38  65,320 bets  2026-11-30 01:20Z
-   LV@CLE     spread  LV     public  68%/ 70% (entry 68%/69%)  4.5 (-105) -> 6.5 (-120) [held 100/327s, line 100/327s]  =  -2.2pp (line -5.5 price +3.3)  Pin 6 $100,000  books 6/6.5  65,320 bets  2026-11-30 01:20Z
+   none
 
 ## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   CAR@TB     total   over   public  82%/ 85% (entry 81%/80%)  43.5 (-115) -> 43.5 (-115) [held 327/327s, line 327/327s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43.5 $10,000  books 43.5  20,119 bets  2026-12-01 01:15Z
+   CAR@TB     total   over   public  82%/ 85% (entry 82%/81%)  43.5 (-115) -> 43.5 (-115) [held 235/235s, line 235/235s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43.5 $10,000  books 43.5  21,613 bets  2026-12-01 01:15Z
 
 ## FOLLOWED — the number moved WITH the public  (0)
    not a fade. Printed because these get mistaken for fades afterwards.
