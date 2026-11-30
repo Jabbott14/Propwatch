@@ -1,6 +1,6 @@
 # NFL scorecard
 
-Generated 2026-11-30 00:42 UTC. 69 graded games (0 finished games had no final score and are not graded).
+Generated 2026-11-30 03:33 UTC. 69 graded games (1 finished games had no final score and are not graded).
 
 ## Read this first: fit vs forward
 

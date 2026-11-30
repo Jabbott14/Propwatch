@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-11-30 00:42 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-11-30 03:33 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,10 +32,7 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PINNACLE moved vs public | Las Vegas Raiders @ Cleveland Browns | total | under | Pinnacle | 40.5 -> 37 | — | 37.5 | 22% | 1.23 | 5-10 fit · 0-10 fwd |
-| FanDuel moved vs public | Las Vegas Raiders @ Cleveland Browns | total | under | FanDuel | 41.5 -> 37.5 | — | 37.5 | 22% | 1.23 | 6-14 fit · 0-8 fwd |
-| line moved off the public (no ratio test) | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | FanDuel | -2.5 -> -3 | — | -3 | 38% | 1.05 | 9-32 fit · 13-20-1 fwd |
-| line moved off the public (no ratio test) | Las Vegas Raiders @ Cleveland Browns | spread | home | FanDuel | -5 -> -6.5 | — | -6.5 | 32% | 1.0 | 9-32 fit · 13-20-1 fwd |
+| line moved off the public (no ratio test) | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | FanDuel | -2.5 -> -3 | — | -3 | 38% | 1.08 | 9-32 fit · 13-20-1 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -57,22 +54,12 @@ since, which it had no hand in choosing). A `*` means the weight came from the
 forward record, which happens once that record reaches 30 decided
 outcomes. No asterisk means the lean rests on fitted numbers only.
 
-## C  weighted ROI 0 to +10%
-
-| kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Las Vegas Raiders @ Cleveland Browns | tt_away | under | +2 | 1-1 | 15.5 (-106) | 17.5 | 2 | 17.5 ($3,000) | +2 |  | 0% / 0% | 88342 | follow_move->under (9-7 fit · 11-3 fwd); pin_value->over (14-12 fit · 3-13 fwd) |
-
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Las Vegas Raiders @ Cleveland Browns | moneyline | away **SPLIT** | -7 | 5-2 | 215 (+215) | 198 | 1.6 | 241 ($80,000) |  |  | 20% / 74% | 88342 | money_delta->away (4-5 fit · 1-3 fwd); follow_move->home (17-18 fit · 8-15 fwd); money_level->away (35-7 fit · 19-7 fwd); sharp_gap->away (21-19 fit · 5-18 fwd); money_moving->away (14-19 fit · 12-12 fwd); consensus_gap->away (13-30 fit · 7-19 fwd); pin_move->home (15-11 fit · 7-14 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | away **SPLIT** | -35 | 4-3 | 148 (+148) | 126 | 4.1 | 146 ($30,000) |  |  | 32% / 41% | 20891 | money_delta->away (4-5 fit · 1-3 fwd); follow_move->home (17-18 fit · 8-15 fwd); money_level->home (35-7 fit · 19-7 fwd); sharp_gap->away (21-19 fit · 5-18 fwd); money_moving->away (14-19 fit · 12-12 fwd); consensus_gap->away (13-30 fit · 7-19 fwd); pin_move->home (15-11 fit · 7-14 fwd) |
-| Sun 20:20 | Las Vegas Raiders @ Cleveland Browns | spread | home **SPLIT** | -103.9 | 4-3 | -6.5 (-100) | -5 | 1.5 | -6 ($100,000) | -0.5 | away 68% | 32% / 32% | 88342 | follow_move->home (16-21 fit · 8-15-1 fwd); rlm->home (1-11 fit · 3-8-1 fwd); rlm_quiet->home (1-9 fit · 3-8-1 fwd); money_level->away (25-17 fit · 11-13-1 fwd); consensus_gap->away (5-3 fit · 1-2-1 fwd); pin_value->away (16-3 fit · 5-4 fwd); pin_move->home (8-10 fit · 5-13 fwd) |
-| Sun 20:20 | Las Vegas Raiders @ Cleveland Browns | total | under | -3.3 | 9-1 | 37.5 (-115) | 41.5 | 4 | 37 ($40,000) | -0.5 | over 78% | 22% / 27% | 88342 | follow_move->under (10-9 fit · 17-4 fwd); rlm->under (4-5 fit · 9-3 fwd); rlm_ratio->under (3-1 fit · 0-0 fwd); rlm_quiet->under (3-4 fit · 9-3 fwd); money_level->over (23-19 fit · 14-12 fwd); sharp_gap->under (21-22 fit · 12-10 fwd); money_moving->under (15-18 fit · 14-11 fwd); pin_value->under (12-11 fit · 7-6 fwd); pin_move->under (14-13 fit · 20-3 fwd); pin_rlm->under (3-1 fit · 0-0 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | tt_home | over | -4.6 | 1-0 | 23.5 (-120) | 22.5 | 1 | 23.5 ($2,000) |  |  | 0% / 0% | 20891 | follow_move->over (9-10 fit · 9-8 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | total | over | -8.7 | 3-0 | 43.5 (-115) | 43.5 |  | 43.5 ($10,000) |  |  | 82% / 85% | 20891 | money_level->over (23-19 fit · 14-12 fwd); sharp_gap->over (21-22 fit · 12-10 fwd); money_moving->over (15-18 fit · 14-11 fwd) |
-| Sun 20:20 | Las Vegas Raiders @ Cleveland Browns | tt_home | under | -9.2 | 1-1 | 21.5 (-113) | 23.5 | 2 | 23.5 ($3,000) | +2 |  | 0% / 0% | 88342 | follow_move->under (9-10 fit · 9-8 fwd); pin_value->over (17-12 fit · 8-10 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | -108.6 | 7-1 | -3 (-116) | -2.5 | 0.5 | -3 ($50,000) |  | away 62% | 38% / 40% | 20891 | follow_move->home (16-21 fit · 8-15-1 fwd); rlm->home (1-11 fit · 3-8-1 fwd); rlm_quiet->home (1-9 fit · 3-8-1 fwd); money_level->away (25-17 fit · 11-13-1 fwd); sharp_gap->home (17-25 fit · 10-12-1 fwd); money_moving->home (10-21 fit · 9-14-1 fwd); consensus_gap->home (5-3 fit · 1-2-1 fwd); pin_move->home (8-10 fit · 5-13 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | away **SPLIT** | -18.5 | 4-4 | 150 (+150) | 126 | 4.4 | 170 ($50,000) |  |  | 32% / 35% | 22830 | money_delta->away (4-5 fit · 1-3 fwd); follow_move->home (17-18 fit · 8-15 fwd); money_level->home (35-7 fit · 19-7 fwd); sharp_gap->away (21-19 fit · 5-18 fwd); money_moving->away (14-19 fit · 12-12 fwd); consensus_gap->away (13-30 fit · 7-19 fwd); pin_value->home (2-7 fit · 2-7 fwd); pin_move->home (15-11 fit · 7-14 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | tt_home | over | -4.6 | 1-0 | 23.5 (-120) | 22.5 | 1 | 23.5 ($2,000) |  |  | 0% / 0% | 22830 | follow_move->over (9-10 fit · 9-8 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | total | over | -8.7 | 3-0 | 43.5 (-115) | 43.5 |  | 43.5 ($10,000) |  |  | 81% / 86% | 22830 | money_level->over (23-19 fit · 14-12 fwd); sharp_gap->over (21-22 fit · 12-10 fwd); money_moving->over (15-18 fit · 14-11 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | -83.7 | 8-1 | -3 (-120) | -2.5 | 0.5 | -3.5 ($50,000) | +0.5 | away 62% | 38% / 41% | 22830 | follow_move->home (16-21 fit · 8-15-1 fwd); rlm->home (1-11 fit · 3-8-1 fwd); rlm_quiet->home (1-9 fit · 3-8-1 fwd); money_level->away (25-17 fit · 11-13-1 fwd); sharp_gap->home (17-25 fit · 10-12-1 fwd); money_moving->home (10-21 fit · 9-14-1 fwd); consensus_gap->home (5-3 fit · 1-2-1 fwd); pin_value->home (16-3 fit · 5-4 fwd); pin_move->home (8-10 fit · 5-13 fwd) |
 
