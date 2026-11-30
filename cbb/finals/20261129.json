@@ -363,6 +363,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925665": {
+  "as": 60,
+  "away": "Arkansas Monticello Boll Weevils",
+  "away_abbr": "UAM",
+  "date": "2026-11-29T22:00Z",
+  "h1a": 19,
+  "h1h": 31,
+  "home": "Alabama State Hornets",
+  "home_abbr": "ALST",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401925821": {
   "as": 77,
   "away": "Western Carolina Catamounts",
@@ -412,6 +425,19 @@
   "home": "SIU Edwardsville Cougars",
   "home_abbr": "SIUE",
   "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401926754": {
+  "as": 63,
+  "away": "Point Skyhawks",
+  "away_abbr": "PONT",
+  "date": "2026-11-29T22:00Z",
+  "h1a": 34,
+  "h1h": 48,
+  "home": "Samford Bulldogs",
+  "home_abbr": "SAM",
+  "hs": 108,
   "neutral": false,
   "ot": false
  },
