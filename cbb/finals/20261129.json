@@ -428,6 +428,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925830": {
+  "as": 62,
+  "away": "North Texas Mean Green",
+  "away_abbr": "UNT",
+  "date": "2026-11-29T23:30Z",
+  "h1a": 26,
+  "h1h": 23,
+  "home": "Drake Bulldogs",
+  "home_abbr": "DRKE",
+  "hs": 47,
+  "neutral": true,
+  "ot": false
+ },
  "401925831": {
   "as": 73,
   "away": "North Dakota State Bison",
@@ -569,6 +582,19 @@
   "home_abbr": "NHVN",
   "hs": 84,
   "neutral": false,
+  "ot": false
+ },
+ "401929182": {
+  "as": 79,
+  "away": "South Dakota State Jackrabbits",
+  "away_abbr": "SDST",
+  "date": "2026-11-29T23:00Z",
+  "h1a": 31,
+  "h1h": 33,
+  "home": "Fresno State Bulldogs",
+  "home_abbr": "FRES",
+  "hs": 81,
+  "neutral": true,
   "ot": false
  },
  "401929368": {
