@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-11-30 08:33 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-11-30 13:34 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,7 +32,8 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| line moved off the public (no ratio test) | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | FanDuel | -2.5 -> -3 | — | -3 | 37% | 1.14 | 9-32 fit · 14-21-1 fwd |
+| PINNACLE moved vs public | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | Pinnacle | -2.5 -> -3.5 | — | -3 | 37% | 1.24 | 5-10 fit · 1-10 fwd |
+| FanDuel moved vs public | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | FanDuel | -2.5 -> -3 | — | -3 | 37% | 1.24 | 6-14 fit · 1-8 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -58,8 +59,8 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | away **SPLIT** | -35 | 4-3 | 150 (+150) | 126 | 4.4 | 169 ($50,000) |  |  | 32% / 34% | 27444 | money_delta->away (4-5 fit · 2-3 fwd); follow_move->home (17-18 fit · 8-16 fwd); money_level->home (35-7 fit · 20-7 fwd); sharp_gap->away (21-19 fit · 6-18 fwd); money_moving->away (14-19 fit · 13-12 fwd); consensus_gap->away (13-30 fit · 8-19 fwd); pin_move->home (15-11 fit · 7-15 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | tt_home | over | -4.6 | 1-0 | 23.5 (-120) | 22.5 | 1 | 23.5 ($2,000) |  |  | 0% / 0% | 27444 | follow_move->over (9-10 fit · 10-8 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | total | over | -8.7 | 3-0 | 43.5 (-115) | 43.5 |  | 43.5 ($10,000) |  |  | 79% / 83% | 27444 | money_level->over (23-19 fit · 14-13 fwd); sharp_gap->over (21-22 fit · 13-10 fwd); money_moving->over (15-18 fit · 15-11 fwd) |
-| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | -83.7 | 8-1 | -3 (-120) | -2.5 | 0.5 | -3.5 ($50,000) | +0.5 | away 63% | 37% / 42% | 27444 | follow_move->home (16-21 fit · 8-16-1 fwd); rlm->home (1-11 fit · 3-9-1 fwd); rlm_quiet->home (1-9 fit · 3-9-1 fwd); money_level->away (25-17 fit · 12-13-1 fwd); sharp_gap->home (17-25 fit · 10-12-1 fwd); money_moving->home (10-21 fit · 9-14-1 fwd); consensus_gap->home (5-3 fit · 1-2-1 fwd); pin_value->home (16-3 fit · 6-4 fwd); pin_move->home (8-10 fit · 5-14 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | away **SPLIT** | -35 | 4-3 | 150 (+150) | 126 | 4.4 | 160 ($50,000) **retraced +1.4** |  |  | 32% / 47% | 31069 | money_delta->away (4-5 fit · 2-3 fwd); follow_move->home (17-18 fit · 8-16 fwd); money_level->home (35-7 fit · 20-7 fwd); sharp_gap->away (21-19 fit · 6-18 fwd); money_moving->away (14-19 fit · 13-12 fwd); consensus_gap->away (13-30 fit · 8-19 fwd); pin_move->home (15-11 fit · 7-15 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | tt_home | over | -4.6 | 1-0 | 23.5 (-120) | 22.5 | 1 | 23.5 ($2,000) |  |  | 0% / 0% | 31069 | follow_move->over (9-10 fit · 10-8 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | total | over | -8.7 | 3-0 | 43.5 (-115) | 43.5 |  | 43.5 ($10,000) |  |  | 78% / 82% | 31069 | money_level->over (23-19 fit · 14-13 fwd); sharp_gap->over (21-22 fit · 13-10 fwd); money_moving->over (15-18 fit · 15-11 fwd) |
+| Mon 20:15 | Carolina Panthers @ Tampa Bay Buccaneers | spread | home | -20.8 | 10-1 | -3 (-120) | -2.5 | 0.5 | -3.5 ($50,000) | +0.5 | away 63% | 37% / 46% | 31069 | money_delta->home (3-14 fit · 3-4 fwd); follow_move->home (16-21 fit · 8-16-1 fwd); rlm->home (1-11 fit · 3-9-1 fwd); rlm_ratio->home (0-6 fit · 0-3 fwd); money_level->away (25-17 fit · 12-13-1 fwd); sharp_gap->home (17-25 fit · 10-12-1 fwd); money_moving->home (10-21 fit · 9-14-1 fwd); consensus_gap->home (5-3 fit · 1-2-1 fwd); pin_value->home (16-3 fit · 6-4 fwd); pin_move->home (8-10 fit · 5-14 fwd); pin_rlm->home (0-2 fit · 0-3 fwd) |
 
