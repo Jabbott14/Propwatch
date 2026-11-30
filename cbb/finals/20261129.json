@@ -467,6 +467,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925898": {
+  "as": 59,
+  "away": "Norfolk State Spartans",
+  "away_abbr": "NORF",
+  "date": "2026-11-30T00:30Z",
+  "h1a": 24,
+  "h1h": 31,
+  "home": "Washington Huskies",
+  "home_abbr": "WASH",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
  "401926145": {
   "as": 65,
   "away": "UTSA Roadrunners",
