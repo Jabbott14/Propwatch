@@ -36061,5 +36061,2369 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -134,
+     "under": 110
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -112
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -108,
+     "under": -112
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -134,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 116,
+     "away": -142
+    },
+    "odds": {
+     "home": 116,
+     "away": -142
+    },
+    "open": -112,
+    "open_odds": {
+     "home": -112,
+     "away": -108
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 228
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -112,
+     "away": -108
+    },
+    "odds": {
+     "home": -112,
+     "away": -108
+    },
+    "open": -112,
+    "open_odds": {
+     "home": -112,
+     "away": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -142,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -140,
+     "away": 114
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 134,
+     "away": -164
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 134,
+     "away": -164
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 134,
+     "away": -164
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 104,
+     "under": -132
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 9.5,
+    "pin_lim": 3000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": 104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -140
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "away"
+    },
+    "move": 3.0,
+    "pin": 2.5,
+    "pin_lim": 20000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 120,
+     "away": -140
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -140
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 17.5,
+     "under": 17.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 17.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 17.5,
+     "under": 17.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 17.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 8.5,
+    "pin_lim": 3000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 126,
+     "away": -152
+    },
+    "odds": {
+     "home": 126,
+     "away": -152
+    },
+    "open": -110,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 236,
+    "pin": 143,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -110,
+     "away": -110
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -110,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -152,
+    "odds": -152,
+    "res": "W",
+    "units": 0.658,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 17.5,
+     "under": 17.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 16.5,
+     "under": 16.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 148,
+     "away": -174
+    },
+    "odds": {
+     "home": 148,
+     "away": -174
+    },
+    "open": -108,
+    "open_odds": {
+     "home": -108,
+     "away": -108
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 256
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -108,
+     "away": -108
+    },
+    "odds": {
+     "home": -108,
+     "away": -108
+    },
+    "open": -108,
+    "open_odds": {
+     "home": -108,
+     "away": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -174,
+    "odds": -174,
+    "res": "W",
+    "units": 0.575,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 104,
+     "under": -132
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Los Angeles Chargers",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2104Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -140
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 120,
+     "away": -140
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -140
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": -110,
+     "away": -110
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -128,
+    "open_odds": {
+     "home": -128,
+     "away": 104
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 18
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -128,
+     "away": 104
+    },
+    "odds": {
+     "home": -128,
+     "away": 104
+    },
+    "open": -128,
+    "open_odds": {
+     "home": -128,
+     "away": 104
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -110,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -102,
+     "under": -120
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -104,
+     "under": -118
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -118
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -104,
+     "under": -118
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -170,
+     "away": 138
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 124,
+     "away": -150
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 124,
+     "away": -150
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 124,
+     "away": -150
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 138,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -3.0,
+    "pin": 23.5,
+    "pin_lim": 10000,
+    "pin_gap": -3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {},
+    "pin": 23.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -3.0,
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": -4.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -3.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 112,
+    "res": "W",
+    "units": 1.12,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -142,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -154,
+     "under": 120
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 118,
+     "under": -150
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 10.5,
+    "pin_lim": 3000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 118,
+     "under": -150
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 118,
+     "under": -150
+    },
+    "calls": {},
+    "pin": 10.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": -104,
+     "away": -118
+    },
+    "odds": {
+     "home": -104,
+     "away": -118
+    },
+    "open": -154,
+    "open_odds": {
+     "home": -154,
+     "away": 126
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 50,
+    "pin": -105,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -154,
+     "away": 126
+    },
+    "odds": {
+     "home": -154,
+     "away": 126
+    },
+    "open": -154,
+    "open_odds": {
+     "home": -154,
+     "away": 126
+    },
+    "calls": {},
+    "pin": -154,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -118,
+    "odds": -118,
+    "res": "W",
+    "units": 0.847,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -140,
+     "away": 120
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "home"
+    },
+    "move": 3.0,
+    "pin": 0.5,
+    "pin_lim": 20000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": -2.5,
+    "pin_lim": 500,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": -1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -3.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 120,
+    "res": "W",
+    "units": 1.2,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -140,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -4.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 104,
+    "res": "W",
+    "units": 1.04,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": -104,
+     "away": -112
+    },
+    "odds": {
+     "home": -104,
+     "away": -112
+    },
+    "open": -142,
+    "open_odds": {
+     "home": -142,
+     "away": 120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 38
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -142,
+     "away": 120
+    },
+    "odds": {
+     "home": -142,
+     "away": 120
+    },
+    "open": -142,
+    "open_odds": {
+     "home": -142,
+     "away": 120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -112,
+    "odds": -112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -140,
+     "away": 120
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ San Francisco 49ers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -3.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 102,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 134,
+     "away": -164
+    },
+    "odds": {
+     "home": 134,
+     "away": -164
+    },
+    "open": 146,
+    "open_odds": {
+     "home": 146,
+     "away": -180
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -12
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 146,
+     "away": -180
+    },
+    "odds": {
+     "home": 146,
+     "away": -180
+    },
+    "open": 146,
+    "open_odds": {
+     "home": 146,
+     "away": -180
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 134,
+    "odds": 134,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -114,
+     "under": -108
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -116
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -116
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -116
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -122,
+     "away": 100
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 112,
+     "under": -142
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 3000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 112,
+     "under": -142
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 112,
+     "under": -142
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 20.5,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 110,
+     "under": -130
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -122,
+     "under": -104
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -122,
+     "under": -104
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": 4.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": 4.0,
+    "pin_lim": 20000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 4.5,
+     "away": -4.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 4.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 3.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "away",
+    "line": -3.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 188,
+     "away": -235
+    },
+    "odds": {
+     "home": 188,
+     "away": -235
+    },
+    "open": 215,
+    "open_odds": {
+     "home": 215,
+     "away": -270
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -27,
+    "pin": 183,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 215,
+     "away": -270
+    },
+    "odds": {
+     "home": 215,
+     "away": -270
+    },
+    "open": 215,
+    "open_odds": {
+     "home": 215,
+     "away": -270
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 188,
+    "odds": 188,
+    "res": "P",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -125,
+     "under": 105
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -111,
+    "res": "W",
+    "units": 0.901,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 2.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Arizona Cardinals",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-29T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-29T2124Z",
+    "line": {
+     "home": 162,
+     "away": -190
+    },
+    "odds": {
+     "home": 162,
+     "away": -190
+    },
+    "open": 180,
+    "open_odds": {
+     "home": 180,
+     "away": -215
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -18
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": 180,
+     "away": -215
+    },
+    "odds": {
+     "home": 180,
+     "away": -215
+    },
+    "open": 180,
+    "open_odds": {
+     "home": 180,
+     "away": -215
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 162,
+    "odds": 162,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
  }
 ]
