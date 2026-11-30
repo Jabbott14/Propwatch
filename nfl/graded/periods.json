@@ -38425,5 +38425,807 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -170,
+     "away": 138
+    },
+    "odds": {
+     "home": -170,
+     "away": 138
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 122
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -20
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -150,
+     "away": 122
+    },
+    "odds": {
+     "home": -150,
+     "away": 122
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 122
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -170,
+    "odds": -170,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -104,
+     "away": -118
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 108,
+     "away": -130
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 108,
+     "away": -130
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 108,
+     "away": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -1.5,
+    "odds": -104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 116
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -112,
+     "under": -108
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -112,
+     "under": -108
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -112,
+     "under": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "fd_juice": "home",
+     "pin_value": "away"
+    },
+    "pin": -3.0,
+    "pin_lim": 30000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -3.0,
+    "pin_lim": 500,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 18.5,
+     "under": 18.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0,
+    "pin": 18.5,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {},
+    "pin": 20.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 114,
+     "under": -146
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 3000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {},
+    "pin": 10.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -146,
+    "res": "W",
+    "units": 0.685,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -220,
+     "away": 178
+    },
+    "odds": {
+     "home": -220,
+     "away": 178
+    },
+    "open": -205,
+    "open_odds": {
+     "home": -205,
+     "away": 166
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -15,
+    "pin": -218,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -205,
+     "away": 166
+    },
+    "odds": {
+     "home": -205,
+     "away": 166
+    },
+    "open": -205,
+    "open_odds": {
+     "home": -205,
+     "away": 166
+    },
+    "calls": {},
+    "pin": -187,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -220,
+    "odds": -220,
+    "res": "W",
+    "units": 0.455,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 6.5,
+     "under": 6.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 8.5,
+    "pin_lim": 3000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 8.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": 112,
+    "res": "W",
+    "units": 1.12,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -142,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -180,
+     "away": 154
+    },
+    "odds": {
+     "home": -180,
+     "away": 154
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 136
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -20
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -160,
+     "away": 136
+    },
+    "odds": {
+     "home": -160,
+     "away": 136
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 136
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -180,
+    "odds": -180,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 18.5,
+     "under": 18.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -2.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 112,
+     "under": -142
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -2.0
+   },
+   "early": {
+    "t": "2026-11-23T2214Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
  }
 ]
