@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401916320": {
+  "as": 71,
+  "away": "Lipscomb Bisons",
+  "away_abbr": "LIP",
+  "date": "2026-11-29T22:30Z",
+  "h1a": 34,
+  "h1h": 43,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401917552": {
   "as": 60,
   "away": "Portland Pilots",
@@ -259,6 +272,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922213": {
+  "as": 95,
+  "away": "Florida Gulf Coast Eagles",
+  "away_abbr": "FGCU",
+  "date": "2026-11-29T22:00Z",
+  "h1a": 46,
+  "h1h": 37,
+  "home": "LSU New Orleans Privateers",
+  "home_abbr": "NOLA",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401922232": {
   "as": 60,
   "away": "Queens University Royals",
@@ -360,6 +386,19 @@
   "home": "New Mexico Lobos",
   "home_abbr": "UNM",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401925067": {
+  "as": 61,
+  "away": "Nicholls Colonels",
+  "away_abbr": "NICH",
+  "date": "2026-11-29T22:00Z",
+  "h1a": 19,
+  "h1h": 47,
+  "home": "Texas State Bobcats",
+  "home_abbr": "TXST",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
