@@ -25,6 +25,19 @@
   "neutral": true,
   "ot": false
  },
+ "401911348": {
+  "as": 71,
+  "away": "Incarnate Word Cardinals",
+  "away_abbr": "UIW",
+  "date": "2026-11-30T01:00Z",
+  "h1a": 29,
+  "h1h": 47,
+  "home": "Grand Canyon Lopes",
+  "home_abbr": "GCU",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401912215": {
   "as": 61,
   "away": "Hampton Pirates",
