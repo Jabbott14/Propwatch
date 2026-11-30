@@ -85814,5 +85814,354 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "ashton jeanty",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 210,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3523,
+    "edge_pct": 9.21,
+    "td_open_odds": 160,
+    "td_move_pp": -6.2
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 165,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 160,
+    "td_move_pp": -0.7
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 210,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "harold fannin jr",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 195,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.355,
+    "edge_pct": 4.74,
+    "td_open_odds": 180,
+    "td_move_pp": -1.8
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 180,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 180,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 195,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "brock bowers",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 300,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2525,
+    "edge_pct": 1.01,
+    "td_open_odds": 210,
+    "td_move_pp": -7.3
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 220,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 210,
+    "td_move_pp": -1.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 300,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "dylan sampson",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 440,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1976,
+    "edge_pct": 6.73,
+    "td_open_odds": 430,
+    "td_move_pp": -0.3
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 430,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 430,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 440,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "jalen nailor",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1205,
+    "edge_pct": 2.44,
+    "td_open_odds": 550,
+    "td_move_pp": -3.6
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": -1.1
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "jerry jeudy",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 480,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2122,
+    "edge_pct": 23.06,
+    "td_open_odds": 550,
+    "td_move_pp": 1.9
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 480,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Las Vegas Raiders @ Cleveland Browns",
+  "player": "michael mayer",
+  "stat": "anytime_td",
+  "kickoff": "2026-11-30T01:20:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-11-30T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 370,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1989,
+    "td_open_odds": 550,
+    "td_move_pp": 5.9
+   },
+   "early": {
+    "t": "2026-11-25T1739Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": -1.1
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 370,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
