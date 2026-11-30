@@ -1,21 +1,21 @@
 # Propwatch watch
 
-Generated 2026-11-30T12:45Z by `watch.py`.
+Generated 2026-11-30T17:43Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-11-30T12:45Z
+PROPWATCH WATCH   2026-11-30T17:43Z
 ====================================================================================
 
-## BROKEN — the number moved AGAINST heavy public money  (0)
+## BROKEN — the number moved AGAINST heavy public money  (1)
    the setup. Only visible because the prior state was recorded.
 
-   none
+   CAR@TB     total   over   public  77%/ 79% (entry 82%/81%)  43.5 (-115) -> 43.5 (-110) [held 16/274s, line 274/274s]  =  -1.1pp (line +0.0 price -1.1)  Pin 43.5 $10,000  books 43.5  43,368 bets  2026-12-01 01:15Z
 
-## LOADED — one-way money, number still on its opener  (1)
+## LOADED — one-way money, number still on its opener  (0)
    nothing has happened yet. Where to look, not what to bet.
 
-   CAR@TB     total   over   public  79%/ 80% (entry 82%/81%)  43.5 (-115) -> 43.5 (-115) [held 246/246s, line 246/246s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43.5 $10,000  books 43.5  28,454 bets  2026-12-01 01:15Z
+   none
 
 ## FOLLOWED — the number moved WITH the public  (0)
    not a fade. Printed because these get mistaken for fades afterwards.
