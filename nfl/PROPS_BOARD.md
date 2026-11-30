@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-11-30 08:34 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-11-30 13:35 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -23,7 +23,6 @@ This is analysis, not picks.
 | Mon 20:15 | Jalen Coker | recv_yds | over | 44.5 | 42.5 | 44.5 |  | $500 | -113 | fd_move->over (240-231 fit · 259-252 fwd) |
 | Mon 20:15 | Tetairoa Mcmillan | receptions | under | 4.5 | 4.5 | 4.5 |  | $500 | -118 | fd_juice->under (128-102 fit · 149-105 fwd) |
 | Mon 20:15 | Tetairoa Mcmillan | recv_yds | under | 55.5 | 56.5 | 55.5 |  | $500 | -113 | fd_move->under (240-231 fit · 259-252 fwd) |
-| Mon 20:15 | Tetairoa Mcmillan | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +185 | pin_price->over (51-57 fit · 26-78 fwd) |
 | Mon 20:15 | Tez Johnson | recv_yds | under | 11.5 | 16.5 | 11.5 |  | $500 | -113 | fd_move->under (240-231 fit · 259-252 fwd) |
 | Mon 20:15 | Tez Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | -215 | fd_juice->under (128-102 fit · 149-105 fwd) |
 | Mon 20:15 | Tommy Tremble | recv_yds | over | 21.5 | 18.5 | 21.5 |  | $500 | -113 | fd_move->over (240-231 fit · 259-252 fwd) |
