@@ -1,0 +1,33 @@
+{
+ "ts": "2026-11-30T0051Z",
+ "signals": {
+  "Las Vegas Raiders @ Cleveland Browns": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 37.0,
+    "pin_moved": -1.0,
+    "retail_open": 38.5,
+    "retail_now": 37.5,
+    "retail_moved": -1.0,
+    "gap": 0.5,
+    "limit": 40000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
