@@ -1,10 +1,10 @@
 # CBB period scorecard — halves and half team totals
 
-Generated 2026-11-30 14:08 UTC. 2410 graded period markets (230 had no unique final matched and are not graded).
+Generated 2026-12-01 05:58 UTC. 2442 graded period markets (236 had no unique final matched and are not graded).
 
 ## Read this first: fit vs forward
 
-**1119 markets before 2026-11-17 (fit) · 1291 on or after it (forward).** Every signal and threshold here was chosen by looking at the
+**1119 markets before 2026-11-17 (fit) · 1323 on or after it (forward).** Every signal and threshold here was chosen by looking at the
 fit markets, so a label there is a **hypothesis**; only the forward table is
 **evidence**. Base rates are measured separately in each period.
 
@@ -20,13 +20,13 @@ movement alone.
 
 Base rates on this sample:
 
-- **spread**: default side won 47.8% (n=697)
-- **total**: default side won 50.6% (n=476)
-- **ml**: default side won 66.8% (n=422)
-- **tt_home**: default side won 50.0% (n=398)
-- **tt_away**: default side won 52.2% (n=400)
+- **spread**: default side won 47.8% (n=707)
+- **total**: default side won 50.3% (n=483)
+- **ml**: default side won 67.1% (n=428)
+- **tt_home**: default side won 49.8% (n=404)
+- **tt_away**: default side won 52.1% (n=403)
 - **2h_tt_ot**: default side won 84.6% (n=39)
-- **2h_tt_no_ot**: default side won 49.4% (n=759)
+- **2h_tt_no_ot**: default side won 49.2% (n=768)
 
 Proposals appear at 50 decided markets. Nothing changes automatically.
 
@@ -36,23 +36,23 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
-| pin_value | 62-57 | 52.1 | 50.4 | 1.7 | -3.41 | -2.9 | 0.13 | no edge shown yet |
-| pin_price | 5-23-2 | 17.9 | 37.8 | -20.0 | -17.52 | -58.4 | 0.71 | keep collecting (28/50) |
-| follow_move | 128-88-3 | 59.3 | 49.5 | 9.8 | +44.29 | 20.2 | -0.06 | PROMOTE: beats break-even and its own base rate |
-| fd_juice | 18-30 | 37.5 | 50.3 | -12.8 | -15.01 | -31.3 | 0.52 | keep collecting (48/50) |
-| follow_move+pin_value | 0-1 | 0.0 | 50.6 | -50.6 | -1.0 | -100.0 | 1.0 | keep collecting (1/50) |
+| pin_value | 62-59 | 51.2 | 50.2 | 1.1 | -5.41 | -4.5 | 0.14 | no edge shown yet |
+| pin_price | 5-23-2 | 17.9 | 37.3 | -19.5 | -17.52 | -58.4 | 0.71 | keep collecting (28/50) |
+| follow_move | 134-96-3 | 58.3 | 49.5 | 8.7 | +41.07 | 17.6 | -0.04 | PROMOTE: beats break-even and its own base rate |
+| fd_juice | 20-32 | 38.5 | 50.5 | -12.1 | -15.45 | -29.7 | 0.5 | DROP: below break-even |
+| follow_move+pin_value | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | 1.0 | keep collecting (2/50) |
 
 ## CLOSE  (fwd)
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
-| pin_value | 143-119 | 54.6 | 50.0 | 4.5 | +4.47 | 1.7 |  | no edge shown yet |
-| pin_price | 15-41-2 | 26.8 | 38.3 | -11.5 | +8.27 | 14.3 |  | DROP: below break-even |
-| follow_move | 497-493-9 | 50.2 | 49.5 | 0.7 | -6.71 | -0.7 |  | no edge shown yet |
-| fd_juice | 74-69 | 51.7 | 50.4 | 1.4 | -7.82 | -5.5 |  | no edge shown yet |
-| fd_juice+pin_value | 1-2 | 33.3 | 47.9 | -14.6 | -1.15 | -38.4 |  | keep collecting (3/50) |
-| follow_move+pin_price | 7-16 | 30.4 | 37.5 | -7.1 | +16.86 | 73.3 |  | keep collecting (23/50) |
-| follow_move+pin_value | 19-14 | 57.6 | 50.3 | 7.3 | +2.47 | 7.5 |  | keep collecting (33/50) |
+| pin_value | 146-120 | 54.9 | 50.0 | 4.9 | +6.2 | 2.3 |  | no edge shown yet |
+| pin_price | 15-42-2 | 26.3 | 37.8 | -11.5 | +7.27 | 12.3 |  | DROP: below break-even |
+| follow_move | 508-509-9 | 50.0 | 49.5 | 0.5 | -13.66 | -1.3 |  | DROP: below break-even |
+| fd_juice | 75-73 | 50.7 | 50.4 | 0.3 | -11.04 | -7.5 |  | no edge shown yet |
+| fd_juice+pin_value | 1-2 | 33.3 | 48.2 | -14.9 | -1.15 | -38.4 |  | keep collecting (3/50) |
+| follow_move+pin_price | 7-16 | 30.4 | 37.0 | -6.5 | +16.86 | 73.3 |  | keep collecting (23/50) |
+| follow_move+pin_value | 20-14 | 58.8 | 50.4 | 8.4 | +3.37 | 9.9 |  | keep collecting (34/50) |
 
 # FIT (in-sample — this is the hypothesis)
 
@@ -84,91 +84,91 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
-| pin_value | 131-118 | 52.6 | 50.1 | 2.5 | -4.55 | -1.8 | 0.17 | no edge shown yet |
-| pin_price | 15-50-2 | 23.1 | 33.6 | -10.6 | -0.36 | -0.5 | 0.64 | DROP: below break-even |
-| follow_move | 263-204-6 | 56.3 | 50.3 | 6.1 | +42.23 | 8.9 | -0.05 | PROMOTE: beats break-even and its own base rate |
-| fd_juice | 35-59 | 37.2 | 49.8 | -12.6 | -30.08 | -32.0 | 0.34 | DROP: below break-even |
-| follow_move+pin_value | 3-4 | 42.9 | 50.3 | -7.5 | -1.29 | -18.4 | 0.29 | keep collecting (7/50) |
-| follow_move+pin_price | 2-0 | 100.0 | 33.2 | 66.8 | +12.2 | 610.0 | 1.05 | keep collecting (2/50) |
+| pin_value | 131-120 | 52.2 | 50.0 | 2.2 | -6.55 | -2.6 | 0.18 | no edge shown yet |
+| pin_price | 15-50-2 | 23.1 | 33.4 | -10.4 | -0.36 | -0.5 | 0.64 | DROP: below break-even |
+| follow_move | 269-212-6 | 55.9 | 50.3 | 5.7 | +39.01 | 8.0 | -0.04 | PROMOTE: beats break-even and its own base rate |
+| fd_juice | 37-61 | 37.8 | 49.9 | -12.2 | -30.52 | -31.1 | 0.34 | DROP: below break-even |
+| follow_move+pin_value | 3-5 | 37.5 | 50.3 | -12.8 | -2.29 | -28.6 | 0.38 | keep collecting (8/50) |
+| follow_move+pin_price | 2-0 | 100.0 | 32.9 | 67.1 | +12.2 | 610.0 | 1.05 | keep collecting (2/50) |
 
 ## CLOSE  (pooled)
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
-| pin_value | 286-228 | 55.6 | 49.9 | 5.7 | +19.64 | 3.8 |  | no edge shown yet |
-| pin_price | 29-87-3 | 25.0 | 34.0 | -9.0 | +26.01 | 21.9 |  | DROP: below break-even |
-| follow_move | 878-927-15 | 48.6 | 49.4 | -0.7 | -54.73 | -3.0 |  | DROP: below break-even |
-| fd_juice | 133-144 | 48.0 | 50.1 | -2.1 | -33.97 | -12.3 |  | no edge shown yet |
-| follow_move+pin_price | 14-27-1 | 34.1 | 33.2 | 1.0 | +44.56 | 106.1 |  | keep collecting (41/50) |
-| follow_move+pin_value | 32-27 | 54.2 | 50.1 | 4.2 | +0.98 | 1.7 |  | no edge shown yet |
-| fd_juice+pin_value | 1-2 | 33.3 | 48.3 | -15.0 | -1.15 | -38.4 |  | keep collecting (3/50) |
+| pin_value | 289-229 | 55.8 | 49.9 | 5.9 | +21.37 | 4.1 |  | PROMOTE: beats break-even and its own base rate |
+| pin_price | 29-88-3 | 24.8 | 33.8 | -9.0 | +25.01 | 20.8 |  | DROP: below break-even |
+| follow_move | 889-943-15 | 48.5 | 49.4 | -0.8 | -61.68 | -3.3 |  | DROP: below break-even |
+| fd_juice | 134-148 | 47.5 | 50.2 | -2.7 | -37.18 | -13.2 |  | DROP: below break-even |
+| follow_move+pin_price | 14-27-1 | 34.1 | 32.9 | 1.2 | +44.56 | 106.1 |  | keep collecting (41/50) |
+| follow_move+pin_value | 33-27 | 55.0 | 50.1 | 4.9 | +1.89 | 3.1 |  | no edge shown yet |
+| fd_juice+pin_value | 1-2 | 33.3 | 48.4 | -15.1 | -1.15 | -38.4 |  | keep collecting (3/50) |
 
 ## By period and market (pooled)
 
 | signal | checkpoint | slice | record | hit % | edge | ROI % |
 |---|---|---|---|---|---|---|
-| pin_value | close | 1h | 286-228 | 55.6 | 5.7 | 3.8 |
-| pin_value | close | 1h\|spread | 126-113 | 52.7 | 3.0 | -1.9 |
-| pin_value | close | 1h\|total | 160-115 | 58.2 | 8.0 | 8.8 |
-| pin_price | close | 1h | 29-87-3 | 25.0 | -9.0 | 21.9 |
-| pin_price | close | 1h\|ml | 28-84-3 | 25.0 | -8.5 | 24.4 |
-| pin_price | close | 1h\|spread | 1-2 | 33.3 | -14.4 | -34.0 |
-| pin_price | close | 1h\|total | 0-1 | 0.0 | -49.4 | -100.0 |
-| follow_move | close | 1h | 495-476-15 | 51.0 | 2.1 | 4.5 |
-| follow_move | close | 1h\|ml | 190-190-15 | 50.0 | 2.9 | 13.6 |
-| follow_move | close | 1h\|spread | 139-112 | 55.4 | 5.1 | 6.3 |
-| follow_move | close | 1h\|total | 166-174 | 48.8 | -1.0 | -7.5 |
-| follow_move | close | 2h | 383-451 | 45.9 | -4.0 | -11.9 |
+| pin_value | close | 1h | 289-229 | 55.8 | 5.9 | 4.1 |
+| pin_value | close | 1h\|spread | 127-113 | 52.9 | 3.2 | -1.5 |
+| pin_value | close | 1h\|total | 162-116 | 58.3 | 8.2 | 9.0 |
+| pin_price | close | 1h | 29-88-3 | 24.8 | -9.0 | 20.8 |
+| pin_price | close | 1h\|ml | 28-85-3 | 24.8 | -8.5 | 23.3 |
+| pin_price | close | 1h\|spread | 1-2 | 33.3 | -14.5 | -34.0 |
+| pin_price | close | 1h\|total | 0-1 | 0.0 | -49.7 | -100.0 |
+| follow_move | close | 1h | 500-490-15 | 50.5 | 1.6 | 3.4 |
+| follow_move | close | 1h\|ml | 191-195-15 | 49.5 | 2.5 | 12.2 |
+| follow_move | close | 1h\|spread | 140-117 | 54.5 | 4.2 | 4.5 |
+| follow_move | close | 1h\|total | 169-178 | 48.7 | -1.2 | -7.7 |
+| follow_move | close | 2h | 389-453 | 46.2 | -3.7 | -11.3 |
 | follow_move | close | 2h OT game | 14-20 | 41.2 | -8.8 | -20.9 |
-| follow_move | close | 2h no OT | 369-431 | 46.1 | -3.8 | -11.5 |
-| follow_move | close | 2h\|spread | 123-136 | 47.5 | -2.6 | -8.7 |
+| follow_move | close | 2h no OT | 375-433 | 46.4 | -3.5 | -10.9 |
+| follow_move | close | 2h\|spread | 125-137 | 47.7 | -2.4 | -8.4 |
 | follow_move | close | 2h\|tt_away | 129-165 | 43.9 | -5.8 | -16.0 |
-| follow_move | close | 2h\|tt_home | 131-150 | 46.6 | -3.4 | -10.4 |
+| follow_move | close | 2h\|tt_home | 135-151 | 47.2 | -2.8 | -9.3 |
 | fd_juice | close | 1h | 14-13 | 51.9 | 1.4 | -4.6 |
 | fd_juice | close | 1h\|spread | 13-11 | 54.2 | 3.6 | -0.3 |
-| fd_juice | close | 1h\|total | 1-2 | 33.3 | -16.0 | -38.9 |
-| fd_juice | close | 2h | 119-131 | 47.6 | -2.5 | -13.1 |
+| fd_juice | close | 1h\|total | 1-2 | 33.3 | -16.4 | -38.9 |
+| fd_juice | close | 2h | 120-135 | 47.1 | -3.1 | -14.1 |
 | fd_juice | close | 2h OT game | 5-7 | 41.7 | -8.0 | -23.2 |
-| fd_juice | close | 2h no OT | 114-124 | 47.9 | -2.2 | -12.6 |
-| fd_juice | close | 2h\|spread | 14-13 | 51.9 | 1.6 | -4.4 |
-| fd_juice | close | 2h\|tt_away | 56-50 | 52.8 | 2.6 | -3.8 |
-| fd_juice | close | 2h\|tt_home | 49-68 | 41.9 | -8.1 | -23.5 |
-| follow_move+pin_price | close | 1h | 14-27-1 | 34.1 | 1.0 | 106.1 |
-| follow_move+pin_value | close | 1h | 32-27 | 54.2 | 4.2 | 1.7 |
-| fd_juice+pin_value | close | 1h | 1-2 | 33.3 | -15.0 | -38.4 |
-| follow_move+pin_price | close | 1h\|ml | 14-27-1 | 34.1 | 1.0 | 106.1 |
+| fd_juice | close | 2h no OT | 115-128 | 47.3 | -2.9 | -13.6 |
+| fd_juice | close | 2h\|spread | 14-14 | 50.0 | -0.3 | -7.8 |
+| fd_juice | close | 2h\|tt_away | 56-53 | 51.4 | 1.2 | -6.4 |
+| fd_juice | close | 2h\|tt_home | 50-68 | 42.4 | -7.7 | -22.7 |
+| follow_move+pin_price | close | 1h | 14-27-1 | 34.1 | 1.2 | 106.1 |
+| follow_move+pin_value | close | 1h | 33-27 | 55.0 | 4.9 | 3.1 |
+| fd_juice+pin_value | close | 1h | 1-2 | 33.3 | -15.1 | -38.4 |
+| follow_move+pin_price | close | 1h\|ml | 14-27-1 | 34.1 | 1.2 | 106.1 |
 | follow_move+pin_value | close | 1h\|spread | 13-9 | 59.1 | 8.7 | 10.4 |
 | fd_juice+pin_value | close | 1h\|spread | 1-1 | 50.0 | 2.2 | -7.7 |
-| follow_move+pin_value | close | 1h\|total | 19-18 | 51.4 | 1.5 | -3.5 |
-| fd_juice+pin_value | close | 1h\|total | 0-1 | 0.0 | -49.4 | -100.0 |
-| pin_value | early | 1h | 131-118 | 52.6 | 2.5 | -1.8 |
-| pin_value | early | 1h\|spread | 59-54 | 52.2 | 2.4 | -2.7 |
-| pin_value | early | 1h\|total | 72-64 | 52.9 | 2.7 | -1.1 |
-| pin_price | early | 1h | 15-50-2 | 23.1 | -10.6 | -0.5 |
-| pin_price | early | 1h\|ml | 14-49-2 | 22.2 | -11.0 | -0.5 |
+| follow_move+pin_value | close | 1h\|total | 20-18 | 52.6 | 2.7 | -1.1 |
+| fd_juice+pin_value | close | 1h\|total | 0-1 | 0.0 | -49.7 | -100.0 |
+| pin_value | early | 1h | 131-120 | 52.2 | 2.2 | -2.6 |
+| pin_value | early | 1h\|spread | 59-54 | 52.2 | 2.3 | -2.7 |
+| pin_value | early | 1h\|total | 72-66 | 52.2 | 2.0 | -2.6 |
+| pin_price | early | 1h | 15-50-2 | 23.1 | -10.4 | -0.5 |
+| pin_price | early | 1h\|ml | 14-49-2 | 22.2 | -10.7 | -0.5 |
 | pin_price | early | 1h\|spread | 1-0 | 100.0 | 52.2 | 98.0 |
-| pin_price | early | 1h\|total | 0-1 | 0.0 | -49.4 | -100.0 |
-| follow_move | early | 1h | 164-121-6 | 57.5 | 7.0 | 11.3 |
-| follow_move | early | 1h\|ml | 73-50-6 | 59.3 | 7.8 | 16.1 |
-| follow_move | early | 1h\|spread | 48-25 | 65.8 | 16.0 | 26.6 |
-| follow_move | early | 1h\|total | 43-46 | 48.3 | -1.5 | -8.3 |
-| follow_move | early | 2h | 99-83 | 54.4 | 4.6 | 5.2 |
-| follow_move | early | 2h OT game | 6-4 | 60.0 | 9.3 | 15.3 |
-| follow_move | early | 2h no OT | 93-79 | 54.1 | 4.3 | 4.6 |
-| follow_move | early | 2h\|spread | 29-22 | 56.9 | 7.3 | 9.5 |
-| follow_move | early | 2h\|tt_away | 34-28 | 54.8 | 5.1 | 6.3 |
-| follow_move | early | 2h\|tt_home | 36-33 | 52.2 | 2.2 | 1.1 |
-| fd_juice | early | 1h | 3-3 | 50.0 | 0.5 | -7.9 |
-| fd_juice | early | 1h\|spread | 2-2 | 50.0 | 1.1 | -7.7 |
-| fd_juice | early | 1h\|total | 1-1 | 50.0 | -0.6 | -8.4 |
-| fd_juice | early | 2h | 32-56 | 36.4 | -13.5 | -33.6 |
-| fd_juice | early | 2h OT game | 1-0 | 100.0 | 47.8 | 88.5 |
-| fd_juice | early | 2h no OT | 31-56 | 35.6 | -14.2 | -35.0 |
+| pin_price | early | 1h\|total | 0-1 | 0.0 | -49.7 | -100.0 |
+| follow_move | early | 1h | 167-127-6 | 56.8 | 6.2 | 9.6 |
+| follow_move | early | 1h\|ml | 74-53-6 | 58.3 | 6.8 | 13.6 |
+| follow_move | early | 1h\|spread | 49-27 | 64.5 | 14.7 | 24.1 |
+| follow_move | early | 1h\|total | 44-47 | 48.4 | -1.6 | -8.3 |
+| follow_move | early | 2h | 102-85 | 54.5 | 4.7 | 5.4 |
+| follow_move | early | 2h OT game | 6-4 | 60.0 | 9.4 | 15.3 |
+| follow_move | early | 2h no OT | 96-81 | 54.2 | 4.5 | 4.9 |
+| follow_move | early | 2h\|spread | 30-22 | 57.7 | 8.0 | 11.1 |
+| follow_move | early | 2h\|tt_away | 34-29 | 54.0 | 4.3 | 4.6 |
+| follow_move | early | 2h\|tt_home | 38-34 | 52.8 | 2.8 | 2.1 |
+| fd_juice | early | 1h | 3-4 | 42.9 | -6.9 | -21.0 |
+| fd_juice | early | 1h\|spread | 2-3 | 40.0 | -9.6 | -26.1 |
+| fd_juice | early | 1h\|total | 1-1 | 50.0 | -0.3 | -8.4 |
+| fd_juice | early | 2h | 34-57 | 37.4 | -12.6 | -31.9 |
+| fd_juice | early | 2h OT game | 1-0 | 100.0 | 47.9 | 88.5 |
+| fd_juice | early | 2h no OT | 33-57 | 36.7 | -13.3 | -33.3 |
 | fd_juice | early | 2h\|spread | 1-4 | 20.0 | -31.3 | -63.1 |
-| fd_juice | early | 2h\|tt_away | 16-26 | 38.1 | -11.5 | -30.9 |
-| fd_juice | early | 2h\|tt_home | 15-26 | 36.6 | -13.4 | -32.9 |
-| follow_move+pin_value | early | 1h | 3-4 | 42.9 | -7.5 | -18.4 |
-| follow_move+pin_price | early | 1h | 2-0 | 100.0 | 66.8 | 610.0 |
-| follow_move+pin_price | early | 1h\|ml | 2-0 | 100.0 | 66.8 | 610.0 |
+| fd_juice | early | 2h\|tt_away | 17-26 | 39.5 | -10.1 | -28.4 |
+| fd_juice | early | 2h\|tt_home | 16-27 | 37.2 | -12.9 | -31.8 |
+| follow_move+pin_value | early | 1h | 3-5 | 37.5 | -12.8 | -28.6 |
+| follow_move+pin_price | early | 1h | 2-0 | 100.0 | 67.1 | 610.0 |
+| follow_move+pin_price | early | 1h\|ml | 2-0 | 100.0 | 67.1 | 610.0 |
 | follow_move+pin_value | early | 1h\|spread | 2-1 | 66.7 | 15.9 | 27.5 |
-| follow_move+pin_value | early | 1h\|total | 1-3 | 25.0 | -25.0 | -52.9 |
+| follow_move+pin_value | early | 1h\|total | 1-4 | 20.0 | -30.1 | -62.3 |
