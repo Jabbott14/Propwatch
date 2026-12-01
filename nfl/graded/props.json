@@ -91406,5 +91406,354 @@
     "units": 0.725
    }
   }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "bucky irving",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -185,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6183,
+    "td_open_odds": -130,
+    "td_move_pp": 8.4
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": -120,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -130,
+    "td_move_pp": -2.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -185,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "cade otton",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 390,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2135,
+    "edge_pct": 4.63,
+    "td_open_odds": 350,
+    "td_move_pp": -1.8
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 330,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 350,
+    "td_move_pp": 1.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 390,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "darren waller",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 390,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2085,
+    "edge_pct": 2.15,
+    "td_open_odds": 360,
+    "td_move_pp": -1.3
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 360,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 390,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "jonathon brooks",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 800,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1168,
+    "edge_pct": 5.16,
+    "td_open_odds": 650,
+    "td_move_pp": -2.2
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": -0.8
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 800,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "bryce young",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1305,
+    "edge_pct": 4.43,
+    "td_open_odds": 650,
+    "td_move_pp": -0.8
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 700,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "mitchell evans",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 800,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1136,
+    "edge_pct": 2.25,
+    "td_open_odds": 700,
+    "td_move_pp": -1.4
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 800,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "john metchie iii",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1056,
+    "edge_pct": 16.19,
+    "td_open_odds": 700,
+    "td_move_pp": -3.4
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1000,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
