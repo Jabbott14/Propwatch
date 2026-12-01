@@ -77,6 +77,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921735": {
+  "as": 57,
+  "away": "Montana Grizzlies",
+  "away_abbr": "MONT",
+  "date": "2026-12-01T02:00Z",
+  "h1a": 25,
+  "h1h": 41,
+  "home": "Arizona State Sun Devils",
+  "home_abbr": "ASU",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401924954": {
   "as": 65,
   "away": "Western Illinois Leathernecks",
@@ -160,7 +173,7 @@
   "away": "Lindenwood Lions",
   "away_abbr": "LIN",
   "date": "2026-12-01T01:00Z",
-  "h1a": 35,
+  "h1a": 33,
   "h1h": 30,
   "home": "Missouri State Bears",
   "home_abbr": "MOST",
