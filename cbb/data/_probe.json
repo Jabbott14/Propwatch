@@ -10,16 +10,16 @@
  "pin_leagues": [
   {
    "id": 493,
-   "n": 25,
+   "n": 35,
    "name": "NCAA"
   }
  ],
- "run_utc": "2026-12-01T02:33:48Z",
+ "run_utc": "2026-12-01T07:54:26Z",
  "tried": [
   {
-   "bytes": 491230,
+   "bytes": 511013,
    "kind": "fd_lobby",
-   "score": 47,
+   "score": 51,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>"
   },
   {
@@ -41,16 +41,16 @@
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaa-basketball-men&_ak=<ak>"
   },
   {
-   "bytes": 23015,
+   "bytes": 242117,
    "kind": "actionnet",
-   "score": 1,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261130"
+   "score": 11,
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261201"
   },
   {
-   "bytes": 378452,
+   "bytes": 1131824,
    "kind": "actionnet",
-   "score": 10,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261130"
+   "score": 52,
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261201"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
