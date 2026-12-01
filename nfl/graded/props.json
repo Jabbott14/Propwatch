@@ -91409,11 +91409,880 @@
  },
  {
   "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "bryce young",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 114,
+     "under": -148
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4436,
+    "juice_c": [
+     14,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": 100,
+     "under": -132
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "baker mayfield",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4146,
+    "edge_pct": 0.33,
+    "juice_c": [
+     26,
+     -34
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": 100,
+     "under": -132
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -16,
+     22
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": -8.7
+   }
+  },
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 142,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -188,
+    "res": "W",
+    "units": 0.532
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "baker mayfield",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 323.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 203.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 203.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 200.5,
+    "pin_lim": 3000,
+    "fair_over": 0.487,
+    "pin_gap": 3.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 203.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 203.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 203.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 203.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "jalen coker",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5321,
+    "juice_c": [
+     -242,
+     242
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 3.5,
+    "odds": {
+     "over": 104,
+     "under": -138
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "tommy tremble",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 21.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 21.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4913,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 21.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "chuba hubbard",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -160,
+     "under": 120
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.574,
+    "juice_c": [
+     -20,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 2.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "tommy tremble",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 126,
+     "under": -168
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4319,
+    "juice_c": [
+     -10,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 2.5,
+    "odds": {
+     "over": 136,
+     "under": -182
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 126,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "tetairoa mcmillan",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5432,
+    "juice_c": [
+     -19,
+     214
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 4.5,
+    "odds": {
+     "over": -125,
+     "under": -106
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -144,
+    "res": "W",
+    "units": 0.694
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "mitchell evans",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4957,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "darren waller",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.47,
+    "juice_c": [
+     -214,
+     18
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 2.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "john metchie iii",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5118,
+    "pin_gap": -1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "jalen coker",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 162.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 45.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 45.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5065,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 42.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 45.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "john metchie iii",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 162,
+     "under": -220
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3727,
+    "juice_c": [
+     22,
+     -32
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": 140,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -220,
+    "res": "W",
+    "units": 0.455
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "mitchell evans",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4168,
+    "juice_c": [
+     -26,
+     38
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -192
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "darren waller",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 26.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 28.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5118,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 26.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 26.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 28.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "chuba hubbard",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 198.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 65.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 66.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 65.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4892,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 66.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 66.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 65.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "bucky irving",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 144.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 82.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 81.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 84.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5152,
+    "pin_gap": -2.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-24T1737Z",
+    "line": 81.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 81.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 82.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 82.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
   "player": "bucky irving",
   "stat": "anytime_td",
   "kickoff": "2026-12-01T01:15:00.000Z",
   "week": 12,
-  "actual": 0.0,
+  "actual": 2.0,
   "markets": {
    "close": {
     "t": "2026-12-01T0114Z",
@@ -91451,8 +92320,8 @@
     "side": "over",
     "line": 0.5,
     "odds": -185,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 0.541
    }
   }
  },
@@ -91662,7 +92531,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-01T01:15:00.000Z",
   "week": 12,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-01T0114Z",
@@ -91701,8 +92570,8 @@
     "side": "over",
     "line": 0.5,
     "odds": 800,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 8.0
    }
   }
  },
@@ -91751,6 +92620,460 @@
     "side": "over",
     "line": 0.5,
     "odds": 1000,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "emeka egbuka",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -112,
+     "under": -118
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4848,
+    "juice_c": [
+     18,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 3.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "tez johnson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 23.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "cade otton",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5518,
+    "juice_c": [
+     32,
+     -22
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 2.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 106,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "ted hurst iii",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -178,
+     "under": 132
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     22,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 1.5,
+    "odds": {
+     "over": -200,
+     "under": 148
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 132,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "emeka egbuka",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 74.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 37.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 39.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 38.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5043,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 39.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 39.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 37.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "tez johnson",
+  "stat": "receptions",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 172,
+     "under": -235
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3591,
+    "juice_c": [
+     56,
+     -81
+    ]
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -235,
+    "res": "W",
+    "units": 0.426
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "bucky irving",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4795,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "cade otton",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": 60.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 24.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "pin_gap": 1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-11-24T1837Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+  "player": "trevor etienne",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-01T01:15:00.000Z",
+  "week": 12,
+  "actual": -3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-01T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T2249Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -111,
     "res": "L",
     "units": -1.0
    }
