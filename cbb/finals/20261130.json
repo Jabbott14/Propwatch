@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919034": {
+  "as": 70,
+  "away": "Southeast Missouri State Redhawks",
+  "away_abbr": "SEMO",
+  "date": "2026-12-01T00:30Z",
+  "h1a": 28,
+  "h1h": 49,
+  "home": "Wichita State Shockers",
+  "home_abbr": "WICH",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
  "401920687": {
   "as": 49,
   "away": "Rider Broncs",
@@ -74,6 +87,19 @@
   "home": "Kennesaw State Owls",
   "home_abbr": "KENN",
   "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401929596": {
+  "as": 64,
+  "away": "Champion Christian Tigers",
+  "away_abbr": "CHCC",
+  "date": "2026-12-01T00:30Z",
+  "h1a": 26,
+  "h1h": 40,
+  "home": "McNeese Cowboys",
+  "home_abbr": "MCN",
+  "hs": 86,
   "neutral": false,
   "ot": false
  }
