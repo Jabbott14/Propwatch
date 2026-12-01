@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-12-01T00:07:02Z",
- "cycle": 3,
+ "run_utc": "2026-12-01T00:10:21Z",
+ "cycle": 4,
  "heavy": false,
  "games": 15,
  "rows": 1463,
  "props_gz": 14495,
  "pulls_ok": 105,
  "pulls_fail": 0,
- "elapsed_min": 7.0,
+ "elapsed_min": 10.2,
  "next_kickoff_h": 1.1,
  "cadence_min": 3,
  "closing_window": true,
@@ -26,7 +26,7 @@
   {
    "name": "pin_matchups",
    "bytes": 302629,
-   "gz": 8497
+   "gz": 8073
   },
   {
    "name": "sbr",
