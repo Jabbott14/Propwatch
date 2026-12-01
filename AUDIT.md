@@ -12,19 +12,19 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 0. IS THE DATA STILL ARRIVING?
 
-  NFL collector    not in the last 1 commits (shallow clone — not a failure)
-  CBB collector    not in the last 1 commits (shallow clone — not a failure)
-  NCAAF collector  last    0.0h ago  (2026-12-01T03:43:55Z)
-  NFL grader       not in the last 1 commits (shallow clone — not a failure)
-  CBB grader       not in the last 1 commits (shallow clone — not a failure)
+  NFL collector    last    0.8h ago  (2026-12-01T12:01:53+00:00)
+  CBB collector    last    0.6h ago  (2026-12-01T12:14:28+00:00)
+  NCAAF collector  last    0.2h ago  (2026-12-01T12:34:31+00:00)
+  NFL grader       last    2.8h ago  (2026-12-01T10:02:08+00:00)
+  CBB grader       last    6.6h ago  (2026-12-01T06:11:01+00:00)
 
-  data             SOURCES FAILING as of 2026-12-01T01:16:34Z:
+  data             SOURCES FAILING as of 2026-12-01T12:01:46Z:
       vsin           HTTPError: HTTP Error 403: Forbidden
       vsin_circa     HTTPError: HTTP Error 403: Forbidden
       (that run reported pulls_fail=0 — the counter
        covers prop requests only, not these)
-  cbb              all sources OK as of 2026-12-01T03:23:50Z
-  ncaaf            all sources OK as of 2026-12-01T03:43:54Z
+  cbb              all sources OK as of 2026-12-01T12:14:27Z
+  ncaaf            all sources OK as of 2026-12-01T12:34:30Z
 
   1 feed/source problem(s). EVERY NUMBER BELOW THAT DEPENDS ON THEM IS SUSPECT --
   a dead feed does not look like an error downstream, it looks like a quiet
@@ -81,13 +81,13 @@ a session opens it, and the guards only fire once a measurement is already wrong
 ## 2. ANOMALY SCAN, WITH THE MULTIPLE-COMPARISONS DENOMINATOR
 
   excluded as non-independent or unscoreable:
-      1790  period=all (fit+fwd re-counted)
-      1019  signal pair (derived from singles)
-      1016  market=both (pools base rates)
+      1798  period=all (fit+fwd re-counted)
+      1027  signal pair (derived from singles)
+      1024  market=both (pools base rates)
 
-  independent-ish cells with >=30 decisions: 444
+  independent-ish cells with >=30 decisions: 445
   z is hit rate against each cell's OWN base rate, not against break-even.
-    |z| >= 1.65  observed 43    expected-by-chance   43.9   nothing here
+    |z| >= 1.65  observed 46    expected-by-chance   44.0   nothing here
     |z| >= 2.0   observed 21    expected-by-chance   20.2   nothing here
     |z| >= 2.5   observed 6     expected-by-chance    5.5   nothing here
     |z| >= 3.0   observed 3     expected-by-chance    1.2   ABOVE CHANCE -- worth a look
@@ -98,13 +98,13 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   ### SIGN ASYMMETRY (direction, which the count test cannot see)
 
-  FWD   189 cells   106 positive / 83 negative   mean z +0.14   sign test p=0.109
+  FWD   190 cells   105 positive / 85 negative   mean z +0.13   sign test p=0.168
          pin_rlm            n=  8  mean z -0.27
-         sharp_gap          n= 22  mean z -0.19
-         rlm_ratio          n= 12  mean z +0.05
-         money_delta        n= 13  mean z +0.23
-         pin_move           n= 17  mean z +0.30
-         consensus_gap      n= 18  mean z +0.59
+         sharp_gap          n= 22  mean z -0.18
+         rlm_ratio          n= 12  mean z +0.08
+         pin_value          n= 13  mean z +0.21
+         pin_move           n= 17  mean z +0.26
+         consensus_gap      n= 19  mean z +0.53
 
   FIT   255 cells   151 positive / 104 negative   mean z +0.07   sign test p=0.004
          consensus_gap      n= 27  mean z -0.43
@@ -119,21 +119,21 @@ a session opens it, and the guards only fire once a measurement is already wrong
   and the cells are not independent of each other (same games, nested slices), so
   the p-value above is optimistic. Treat it as a question, not a result.
 
-  ### FORWARD (out of sample -- evidence)  (189 cells)
+  ### FORWARD (out of sample -- evidence)  (190 cells)
 
   sport signal                 cp     mkt       slice             W-L   hit%  base%   edge    ROI%      z
-  cbb   money_level            close  moneyline <1k bets        63-14   81.8   66.0   15.8     5.8   2.93
-  cbb   follow_move            early  moneyline all           157-133   54.1   47.2    6.9     5.4   2.37
+  cbb   money_level            close  moneyline <1k bets        63-14   81.8   66.4   15.4     5.8   2.86
+  cbb   follow_move            early  moneyline all           158-135   53.9   47.1    6.8     4.9   2.34
   cbb   pin_value              close  spread    1-3k bets       78-53   59.5   49.5   10.1    10.9   2.30
-  cbb   money_delta            close  total     pin $1-2k       49-32   60.5   48.2   12.3    16.2   2.21
-  cbb   rlm_quiet              close  moneyline <1k bets         5-30   14.3   31.6  -17.3   -45.5  -2.20
-  cbb   money_level            close  total     pin $1-2k      87-111   43.9   51.4   -7.5   -16.6  -2.10
-  cbb   pin_move               close  moneyline 1-3k bets       63-54   53.8   44.5    9.4    17.6   2.03
-  cbb   money_delta            close  total     3k+ bets        26-15   63.4   48.4   15.0    21.6   1.92
-  cbb   money_level            close  total     3k+ bets        44-60   42.3   51.5   -9.2   -19.4  -1.88
-  cbb   follow_move            early  moneyline <1k bets      129-112   53.5   47.5    6.1     6.5   1.87
-  cbb   consensus_gap          early  spread    all             43-30   58.9   48.1   10.9    10.3   1.85
-  cbb   sharp_gap              close  moneyline all           156-236   39.8   44.4   -4.6   -18.7  -1.83
+  cbb   money_level            close  total     pin $1-2k      89-113   44.1   51.7   -7.6   -16.4  -2.17
+  cbb   rlm_quiet              close  moneyline <1k bets         5-30   14.3   31.2  -16.9   -45.5  -2.16
+  cbb   money_delta            close  total     pin $1-2k       49-34   59.0   47.9   11.2    13.4   2.03
+  cbb   pin_move               close  moneyline 1-3k bets       63-55   53.4   44.2    9.1    16.6   2.01
+  cbb   sharp_gap              close  moneyline all           158-243   39.4   44.2   -4.8   -20.0  -1.93
+  cbb   consensus_gap          early  spread    all             43-30   58.9   48.1   10.8    10.3   1.85
+  cbb   follow_move            early  moneyline <1k bets      130-114   53.3   47.4    5.9     5.9   1.84
+  cbb   sharp_gap              close  moneyline 3k+ bets        35-68   34.0   42.9   -8.9   -29.5  -1.83
+  cbb   sharp_gap              close  moneyline pin $2k+       64-107   37.4   43.9   -6.5   -22.8  -1.71
 
   ### FIT (in sample -- hypotheses only)  (255 cells)
 
@@ -203,75 +203,78 @@ a session opens it, and the guards only fire once a measurement is already wrong
   ### CBB
 
   does rlm_quiet improve on its parent follow_move?
-    spread    all         with  52.8% n=178 ROI   +1.9   without  48.6% n=654 ROI   -7.4   lift   +4.2pt /   +9.3ROI  z +0.99
-    spread    all    FWD  with  55.1% n= 89 ROI   +6.4   without  49.4% n=235 ROI   -5.9   lift   +5.7pt /  +12.3ROI  z +0.92
-    spread    1-3k        with  54.5% n= 99 ROI   +5.3   without  48.6% n=424 ROI   -7.4   lift   +6.0pt /  +12.7ROI  z +1.07
-    spread    1-3k   FWD  with  57.1% n= 42 ROI  +10.8   without  47.6% n=147 ROI   -9.3   lift   +9.5pt /  +20.1ROI  z +1.09
-    spread    3k+         with  55.4% n= 56 ROI   +6.5   without  45.9% n=122 ROI  -13.0   lift   +9.5pt /  +19.5ROI  z +1.17
-    spread    3k+    FWD  with  54.5% n= 33 ROI   +4.5   without  48.6% n= 37 ROI   -7.9   lift   +5.9pt /  +12.4ROI  z +0.49
-    total     all         with  46.0% n=411 ROI  -11.7   without  52.1% n=599 ROI   -0.6   lift   -6.1pt /  -11.1ROI  z -1.91
-    total     all    FWD  with  46.4% n=224 ROI  -10.6   without  52.3% n=193 ROI   -0.2   lift   -5.9pt /  -10.4ROI  z -1.20
+    spread    all         with  52.8% n=178 ROI   +1.9   without  48.7% n=661 ROI   -7.2   lift   +4.1pt /   +9.1ROI  z +0.97
+    spread    all    FWD  with  55.1% n= 89 ROI   +6.4   without  49.6% n=242 ROI   -5.5   lift   +5.5pt /  +11.8ROI  z +0.88
+    spread    1-3k        with  54.5% n= 99 ROI   +5.3   without  48.6% n=426 ROI   -7.4   lift   +6.0pt /  +12.7ROI  z +1.07
+    spread    1-3k   FWD  with  57.1% n= 42 ROI  +10.8   without  47.7% n=149 ROI   -9.3   lift   +9.5pt /  +20.1ROI  z +1.09
+    spread    3k+         with  55.4% n= 56 ROI   +6.5   without  46.5% n=127 ROI  -11.9   lift   +8.9pt /  +18.4ROI  z +1.11
+    spread    3k+    FWD  with  54.5% n= 33 ROI   +4.5   without  50.0% n= 42 ROI   -5.2   lift   +4.5pt /   +9.7ROI  z +0.39
+    total     all         with  45.9% n=412 ROI  -11.9   without  52.0% n=604 ROI   -0.7   lift   -6.1pt /  -11.1ROI  z -1.91
+    total     all    FWD  with  46.2% n=225 ROI  -11.0   without  52.0% n=198 ROI   -0.8   lift   -5.8pt /  -10.2ROI  z -1.19
     total     <1k         with  57.4% n= 68 ROI  +10.3   without  46.0% n= 87 ROI  -12.1   lift  +11.4pt /  +22.4ROI  z +1.41
     total     <1k    FWD  with  55.6% n= 45 ROI   +6.9   without  54.5% n= 33 ROI   +3.9   lift   +1.0pt /   +3.1ROI  z +0.09
-    total     1-3k        with  43.8% n=249 ROI  -15.9   without  53.1% n=373 ROI   +1.3   lift   -9.3pt /  -17.3ROI  z -2.28
-    total     1-3k   FWD  with  42.2% n=128 ROI  -18.7   without  54.4% n=114 ROI   +3.6   lift  -12.2pt /  -22.3ROI  z -1.90
-    total     3k+         with  43.6% n= 94 ROI  -16.2   without  53.2% n=139 ROI   +1.6   lift   -9.6pt /  -17.8ROI  z -1.44
-    total     3k+    FWD  with  49.0% n= 51 ROI   -5.9   without  45.7% n= 46 ROI  -12.6   lift   +3.4pt /   +6.7ROI  z +0.33
-    moneyline all         with  31.8% n=368 ROI   -7.4   without  69.2% n=552 ROI   -6.9   lift  -37.4pt /   -0.5ROI  z -11.16   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  31.6% n=206 ROI   -9.6   without  61.7% n=196 ROI  -10.2   lift  -30.2pt /   +0.6ROI  z -6.07   [ML: read ROI only, hit lift is a dog/fav artifact]
+    total     1-3k        with  43.8% n=249 ROI  -15.9   without  53.1% n=375 ROI   +1.3   lift   -9.3pt /  -17.2ROI  z -2.27
+    total     1-3k   FWD  with  42.2% n=128 ROI  -18.7   without  54.3% n=116 ROI   +3.4   lift  -12.1pt /  -22.1ROI  z -1.89
+    total     3k+         with  43.2% n= 95 ROI  -17.1   without  52.8% n=142 ROI   +0.8   lift   -9.7pt /  -17.9ROI  z -1.46
+    total     3k+    FWD  with  48.1% n= 52 ROI   -7.7   without  44.9% n= 49 ROI  -14.0   lift   +3.2pt /   +6.3ROI  z +0.32
+    moneyline all         with  31.6% n=374 ROI   -7.8   without  69.4% n=555 ROI   -6.8   lift  -37.8pt /   -1.0ROI  z -11.35   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  31.1% n=212 ROI  -10.3   without  62.3% n=199 ROI   -9.7   lift  -31.2pt /   -0.6ROI  z -6.34   [ML: read ROI only, hit lift is a dog/fav artifact]
     moneyline <1k         with  20.8% n= 53 ROI  -33.2   without  71.3% n=101 ROI   -9.1   lift  -50.5pt /  -24.1ROI  z -5.98   [ML: read ROI only, hit lift is a dog/fav artifact]
     moneyline <1k    FWD  with  14.3% n= 35 ROI  -45.5   without  70.6% n= 34 ROI   -6.4   lift  -56.3pt /  -39.1ROI  z -4.74   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k        with  31.2% n=224 ROI   -4.1   without  69.9% n=316 ROI   -7.4   lift  -38.7pt /   +3.3ROI  z -8.89   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k   FWD  with  33.1% n=118 ROI   -1.5   without  56.2% n=112 ROI  -15.9   lift  -23.2pt /  +14.4ROI  z -3.54   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  39.6% n= 91 ROI   -0.6   without  65.9% n=135 ROI   -4.2   lift  -26.4pt /   +3.7ROI  z -3.91   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+    FWD  with  39.6% n= 53 ROI   -4.0   without  68.0% n= 50 ROI   +0.0   lift  -28.4pt /   -4.0ROI  z -2.89   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k        with  30.8% n=227 ROI   -5.3   without  69.9% n=316 ROI   -7.4   lift  -39.1pt /   +2.1ROI  z -9.01   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k   FWD  with  32.2% n=121 ROI   -3.9   without  56.2% n=112 ROI  -15.9   lift  -24.0pt /  +12.0ROI  z -3.69   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  39.4% n= 94 ROI   +0.4   without  66.7% n=138 ROI   -3.7   lift  -27.3pt /   +4.1ROI  z -4.11   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+    FWD  with  39.3% n= 56 ROI   -2.2   without  69.8% n= 53 ROI   +1.1   lift  -30.5pt /   -3.3ROI  z -3.20   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does rlm_ratio improve on its parent follow_move?
-    spread    all         with  51.6% n=122 ROI   -1.6   without  49.2% n=710 ROI   -6.0   lift   +2.5pt /   +4.4ROI  z +0.51
-    spread    all    FWD  with  57.9% n= 38 ROI  +10.0   without  50.0% n=286 ROI   -4.2   lift   +7.9pt /  +14.1ROI  z +0.91
-    spread    1-3k        with  52.1% n= 73 ROI   -0.9   without  49.3% n=450 ROI   -5.7   lift   +2.7pt /   +4.8ROI  z +0.43
-    spread    3k+         with  51.4% n= 35 ROI   -1.8   without  48.3% n=143 ROI   -8.1   lift   +3.2pt /   +6.3ROI  z +0.34
-    total     all         with  52.6% n=384 ROI   +0.8   without  47.8% n=626 ROI   -8.7   lift   +4.8pt /   +9.5ROI  z +1.49
-    total     all    FWD  with  50.0% n=160 ROI   -4.1   without  48.6% n=257 ROI   -6.9   lift   +1.4pt /   +2.8ROI  z +0.27
+    spread    all         with  52.0% n=123 ROI   -0.8   without  49.2% n=716 ROI   -6.0   lift   +2.9pt /   +5.2ROI  z +0.59
+    spread    all    FWD  with  59.0% n= 39 ROI  +12.2   without  50.0% n=292 ROI   -4.2   lift   +9.0pt /  +16.4ROI  z +1.05
+    spread    1-3k        with  52.1% n= 73 ROI   -0.9   without  49.3% n=452 ROI   -5.7   lift   +2.7pt /   +4.8ROI  z +0.43
+    spread    3k+         with  52.8% n= 36 ROI   +1.0   without  48.3% n=147 ROI   -8.1   lift   +4.5pt /   +9.1ROI  z +0.48
+    total     all         with  52.6% n=384 ROI   +0.8   without  47.6% n=632 ROI   -9.0   lift   +5.0pt /   +9.8ROI  z +1.54
+    total     all    FWD  with  50.0% n=160 ROI   -4.1   without  48.3% n=263 ROI   -7.6   lift   +1.7pt /   +3.5ROI  z +0.34
     total     <1k         with  61.7% n= 60 ROI  +18.7   without  44.2% n= 95 ROI  -15.5   lift  +17.5pt /  +34.2ROI  z +2.12
     total     <1k    FWD  with  62.5% n= 32 ROI  +20.1   without  50.0% n= 46 ROI   -4.4   lift  +12.5pt /  +24.5ROI  z +1.09
-    total     1-3k        with  50.0% n=242 ROI   -4.2   without  48.9% n=380 ROI   -6.5   lift   +1.1pt /   +2.2ROI  z +0.26
-    total     1-3k   FWD  with  45.1% n= 91 ROI  -13.5   without  49.7% n=151 ROI   -5.0   lift   -4.6pt /   -8.6ROI  z -0.70
-    total     3k+         with  53.7% n= 82 ROI   +2.7   without  47.0% n=151 ROI  -10.0   lift   +6.6pt /  +12.7ROI  z +0.97
-    total     3k+    FWD  with  51.4% n= 37 ROI   -1.7   without  45.0% n= 60 ROI  -13.6   lift   +6.4pt /  +11.9ROI  z +0.61
-    moneyline all         with  29.6% n=260 ROI  -11.5   without  63.9% n=660 ROI   -5.4   lift  -34.3pt /   -6.1ROI  z -9.41   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  28.0% n=143 ROI  -19.0   without  56.4% n=259 ROI   -4.9   lift  -28.4pt /  -14.1ROI  z -5.47   [ML: read ROI only, hit lift is a dog/fav artifact]
+    total     1-3k        with  50.0% n=242 ROI   -4.2   without  49.0% n=382 ROI   -6.4   lift   +1.0pt /   +2.2ROI  z +0.25
+    total     1-3k   FWD  with  45.1% n= 91 ROI  -13.5   without  49.7% n=153 ROI   -5.0   lift   -4.6pt /   -8.6ROI  z -0.70
+    total     3k+         with  53.7% n= 82 ROI   +2.7   without  46.5% n=155 ROI  -11.1   lift   +7.2pt /  +13.8ROI  z +1.06
+    total     3k+    FWD  with  51.4% n= 37 ROI   -1.7   without  43.8% n= 64 ROI  -16.0   lift   +7.6pt /  +14.4ROI  z +0.74
+    moneyline all         with  29.4% n=262 ROI  -12.2   without  63.9% n=667 ROI   -5.3   lift  -34.5pt /   -6.9ROI  z -9.49   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  27.6% n=145 ROI  -20.1   without  56.4% n=266 ROI   -4.6   lift  -28.8pt /  -15.5ROI  z -5.60   [ML: read ROI only, hit lift is a dog/fav artifact]
     moneyline <1k         with  25.0% n= 36 ROI  -19.4   without  62.7% n=118 ROI  -16.8   lift  -37.7pt /   -2.6ROI  z -3.97   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k        with  28.2% n=170 ROI  -13.8   without  65.7% n=370 ROI   -2.5   lift  -37.4pt /  -11.3ROI  z -8.11   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k   FWD  with  29.3% n= 92 ROI  -17.0   without  54.3% n=138 ROI   -2.9   lift  -25.0pt /  -14.1ROI  z -3.74   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  37.0% n= 54 ROI   +1.0   without  61.0% n=172 ROI   -3.9   lift  -24.0pt /   +4.9ROI  z -3.10   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+    FWD  with  30.0% n= 30 ROI  -25.1   without  63.0% n= 73 ROI   +7.5   lift  -33.0pt /  -32.6ROI  z -3.05   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k        with  28.1% n=171 ROI  -14.3   without  65.3% n=372 ROI   -3.0   lift  -37.3pt /  -11.3ROI  z -8.08   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k   FWD  with  29.0% n= 93 ROI  -17.9   without  53.6% n=140 ROI   -4.3   lift  -24.5pt /  -13.6ROI  z -3.70   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  36.4% n= 55 ROI   -0.9   without  61.6% n=177 ROI   -2.4   lift  -25.2pt /   +1.6ROI  z -3.29   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+    FWD  with  29.0% n= 31 ROI  -27.5   without  64.1% n= 78 ROI  +10.1   lift  -35.1pt /  -37.7ROI  z -3.31   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does pin_rlm improve on its parent pin_move?
-    spread    all         with  54.2% n= 72 ROI   +3.4   without  49.1% n=588 ROI   -6.1   lift   +5.0pt /   +9.5ROI  z +0.80
-    spread    1-3k        with  57.1% n= 42 ROI   +9.1   without  51.1% n=366 ROI   -2.4   lift   +6.0pt /  +11.6ROI  z +0.74
-    spread    3k+         with  48.0% n= 25 ROI   -8.0   without  45.4% n=130 ROI  -13.3   lift   +2.6pt /   +5.3ROI  z +0.24
-    total     all         with  53.6% n=233 ROI   +2.8   without  48.7% n=425 ROI   -6.9   lift   +4.9pt /   +9.7ROI  z +1.21
-    total     all    FWD  with  52.2% n= 92 ROI   +0.0   without  47.8% n=178 ROI   -8.8   lift   +4.4pt /   +8.8ROI  z +0.69
+    spread    all         with  54.8% n= 73 ROI   +4.7   without  49.1% n=595 ROI   -6.2   lift   +5.7pt /  +10.9ROI  z +0.92
+    spread    all    FWD  with  60.0% n= 25 ROI  +14.5   without  51.0% n=241 ROI   -2.5   lift   +9.0pt /  +17.0ROI  z +0.85
+    spread    1-3k        with  57.1% n= 42 ROI   +9.1   without  51.1% n=368 ROI   -2.5   lift   +6.1pt /  +11.6ROI  z +0.74
+    spread    3k+         with  50.0% n= 26 ROI   -3.9   without  45.2% n=135 ROI  -13.7   lift   +4.8pt /   +9.8ROI  z +0.45
+    total     all         with  53.6% n=233 ROI   +2.8   without  48.6% n=432 ROI   -7.1   lift   +5.0pt /   +9.9ROI  z +1.24
+    total     all    FWD  with  52.2% n= 92 ROI   +0.0   without  47.6% n=185 ROI   -9.2   lift   +4.6pt /   +9.2ROI  z +0.72
     total     <1k         with  63.4% n= 41 ROI  +22.0   without  50.0% n= 62 ROI   -4.4   lift  +13.4pt /  +26.4ROI  z +1.34
-    total     1-3k        with  50.7% n=136 ROI   -2.8   without  49.3% n=268 ROI   -5.9   lift   +1.5pt /   +3.1ROI  z +0.28
-    total     1-3k   FWD  with  43.1% n= 51 ROI  -17.2   without  49.5% n=105 ROI   -5.3   lift   -6.4pt /  -11.9ROI  z -0.75
-    total     3k+         with  53.6% n= 56 ROI   +2.5   without  46.3% n= 95 ROI  -11.4   lift   +7.3pt /  +13.9ROI  z +0.86
-    moneyline all         with  34.7% n=144 ROI   +9.8   without  59.7% n=263 ROI   +4.2   lift  -25.0pt /   +5.6ROI  z -4.82   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  32.9% n= 70 ROI   -1.5   without  61.8% n=131 ROI  +16.1   lift  -29.0pt /  -17.7ROI  z -3.92   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k        with  37.5% n= 88 ROI  +16.4   without  61.6% n=138 ROI  +10.0   lift  -24.1pt /   +6.4ROI  z -3.54   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 1-3k   FWD  with  36.2% n= 47 ROI   -0.8   without  65.7% n= 70 ROI  +30.0   lift  -29.5pt /  -30.8ROI  z -3.14   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  30.6% n= 36 ROI  -13.4   without  55.4% n= 92 ROI   -4.5   lift  -24.9pt /   -9.0ROI  z -2.53   [ML: read ROI only, hit lift is a dog/fav artifact]
+    total     1-3k        with  50.7% n=136 ROI   -2.8   without  49.3% n=270 ROI   -5.9   lift   +1.5pt /   +3.1ROI  z +0.28
+    total     1-3k   FWD  with  43.1% n= 51 ROI  -17.2   without  49.5% n=107 ROI   -5.3   lift   -6.4pt /  -11.9ROI  z -0.75
+    total     3k+         with  53.6% n= 56 ROI   +2.5   without  46.0% n=100 ROI  -12.1   lift   +7.6pt /  +14.6ROI  z +0.91
+    moneyline all         with  34.5% n=145 ROI   +9.0   without  59.6% n=267 ROI   +3.6   lift  -25.1pt /   +5.5ROI  z -4.86   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  32.4% n= 71 ROI   -2.9   without  61.5% n=135 ROI  +14.6   lift  -29.1pt /  -17.5ROI  z -3.97   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k        with  37.5% n= 88 ROI  +16.4   without  61.2% n=139 ROI   +9.2   lift  -23.7pt /   +7.2ROI  z -3.48   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 1-3k   FWD  with  36.2% n= 47 ROI   -0.8   without  64.8% n= 71 ROI  +28.2   lift  -28.6pt /  -29.0ROI  z -3.05   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  29.7% n= 37 ROI  -15.8   without  55.8% n= 95 ROI   -4.8   lift  -26.1pt /  -11.0ROI  z -2.69   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   ### NFL
 
   does rlm_quiet improve on its parent follow_move?
-    moneyline all         with  11.5% n= 26 ROI  -70.7   without  66.7% n= 33 ROI   -0.2   lift  -55.1pt /  -70.5ROI  z -4.25   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  11.5% n= 26 ROI  -70.7   without  66.7% n= 33 ROI   -0.2   lift  -55.1pt /  -70.5ROI  z -4.25   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all         with  11.5% n= 26 ROI  -70.7   without  64.7% n= 34 ROI   -3.1   lift  -53.2pt /  -67.5ROI  z -4.14   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  11.5% n= 26 ROI  -70.7   without  64.7% n= 34 ROI   -3.1   lift  -53.2pt /  -67.5ROI  z -4.14   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does rlm improve on its parent follow_move?
-    moneyline all         with  16.7% n= 30 ROI  -58.3   without  69.0% n= 29 ROI   -3.3   lift  -52.3pt /  -54.9ROI  z -4.06   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  16.7% n= 30 ROI  -58.3   without  69.0% n= 29 ROI   -3.3   lift  -52.3pt /  -54.9ROI  z -4.06   [ML: read ROI only, hit lift is a dog/fav artifact]
+    spread    all         with  16.0% n= 25 ROI  -68.7   without  54.1% n= 37 ROI   +3.9   lift  -38.1pt /  -72.7ROI  z -3.02
+    spread    3k+         with  16.0% n= 25 ROI  -68.7   without  54.1% n= 37 ROI   +3.9   lift  -38.1pt /  -72.7ROI  z -3.02
+    moneyline all         with  16.7% n= 30 ROI  -58.3   without  66.7% n= 30 ROI   -6.6   lift  -50.0pt /  -51.7ROI  z -3.93   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  16.7% n= 30 ROI  -58.3   without  66.7% n= 30 ROI   -6.6   lift  -50.0pt /  -51.7ROI  z -3.93   [ML: read ROI only, hit lift is a dog/fav artifact]
 
 ## 6. RECORDED FEATURES, SCORED AS CONDITIONERS
 
@@ -283,61 +286,61 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   sport per  feature        mkt                         WITH                WITHOUT      z
   nfl   fit  deep_series    spread         36.9% n=179 -30.0       73.5% n=34 +36.8  -3.96
-  cbb   fwd  mny_gave_back  moneyline      41.3% n=944 -18.9       49.1% n=993 +4.1  -3.46
+  cbb   fwd  mny_gave_back  moneyline      40.7% n=967 -20.3      48.7% n=1015 +3.1  -3.55
   cbb   fit  line_reversed  total          58.2% n=402 +11.3      49.1% n=3098 -6.2   3.43
   cbb   fit  lim_slashed    spread          72.9% n=48 +41.5      49.5% n=2990 -6.1   3.22
   nfl   fit  mny_crossed    moneyline       21.1% n=38 -55.8      48.4% n=223 -15.8  -3.14
   cbb   fit  line_ineff     moneyline      43.0% n=1022 -1.7      48.7% n=1192 +0.4  -2.68
+  nfl   fwd  mny_crossed    spread           48.4% n=64 -6.8      29.0% n=107 -44.3   2.56
   cbb   fit  lim_slashed    total           65.7% n=67 +25.6      49.9% n=3433 -4.7   2.56
   nfl   fit  line_ineff     moneyline      40.7% n=209 -30.9       59.6% n=52 +15.6  -2.46
-  nfl   fwd  mny_crossed    spread           48.4% n=64 -6.8      30.0% n=100 -42.3   2.38
   nfl   fit  mny_crossed    total           59.6% n=89 +13.4      43.4% n=113 -16.9   2.28
   cbb   fit  mny_crossed    total          49.3% n=2821 -5.9       53.9% n=679 +3.1  -2.17
   nfl   fit  line_reversed  moneyline       50.4% n=139 -8.2      37.7% n=122 -37.0   2.05
   cbb   fit  mny_gave_back  spread         51.9% n=1157 -1.1      48.5% n=1881 -8.0   1.82
-  cbb   fwd  line_reversed  moneyline       48.2% n=658 +5.4     43.9% n=1279 -13.6   1.81
-  cbb   fwd  mny_crossed    total          51.8% n=2142 -1.1      46.9% n=311 -10.4   1.59
+  cbb   fwd  line_reversed  moneyline       47.2% n=688 +3.0     43.5% n=1294 -14.3   1.59
   nfl   fit  key_crossed    spread          31.7% n=41 -38.9      45.3% n=172 -14.7  -1.59
-  cbb   fwd  line_reversed  spread         45.3% n=179 -13.6      51.4% n=1664 -2.3  -1.57
   nfl   fit  mny_gave_back  moneyline        51.1% n=90 +7.8      40.9% n=171 -37.1   1.57
   cbb   fit  line_ineff     total           52.9% n=681 +1.1      49.5% n=2819 -5.4   1.57
+  cbb   fwd  line_reversed  spread         45.3% n=179 -13.6      51.4% n=1715 -2.5  -1.56
   cbb   fit  line_reversed  moneyline       47.9% n=941 +9.4      44.6% n=1273 -7.9   1.54
-  cbb   fwd  lim_slashed    spread          37.5% n=32 -29.1      51.1% n=1811 -3.0  -1.52
+  cbb   fwd  mny_crossed    total          51.6% n=2193 -1.4      46.9% n=311 -10.4   1.54
   nfl   fit  mny_gave_back  total           41.8% n=55 -20.1       53.7% n=147 +2.6  -1.51
+  cbb   fwd  line_ineff     moneyline      42.9% n=885 -14.7      46.3% n=1097 -3.2  -1.50
   cbb   fit  mny_gave_back  moneyline       44.3% n=902 -3.4      47.2% n=1312 +1.5  -1.31
-  cbb   fwd  line_ineff     moneyline      43.8% n=848 -13.0      46.6% n=1089 -2.6  -1.23
   cbb   fit  mny_gave_back  total          49.3% n=1954 -5.8      51.3% n=1546 -2.1  -1.18
   nfl   fit  mny_crossed    spread          33.3% n=27 -37.2      44.1% n=186 -16.8  -1.06
+  nfl   fwd  mny_gave_back  total           60.7% n=56 +17.2      68.0% n=122 +29.2  -0.96
   cbb   fit  mny_crossed    spread         49.3% n=2111 -6.6       51.1% n=927 -2.5  -0.95
-  nfl   fwd  line_ineff     total           72.7% n=33 +39.3      64.5% n=141 +23.1   0.89
-  nfl   fwd  mny_gave_back  total           61.5% n=52 +18.9      68.0% n=122 +29.2  -0.83
-  nfl   fwd  mny_crossed    moneyline       28.9% n=38 -25.2      35.8% n=159 -29.9  -0.80
+  nfl   fwd  line_ineff     total           72.7% n=33 +39.3      64.1% n=145 +22.3   0.94
   cbb   fit  line_ineff     spread          48.5% n=715 -8.0      50.2% n=2323 -4.6  -0.80
-  cbb   fwd  mny_crossed    spread         50.2% n=1208 -4.8       52.0% n=635 -0.8  -0.70
-  cbb   fwd  mny_gave_back  spread          49.4% n=407 -6.1      51.3% n=1436 -2.7  -0.67
+  nfl   fwd  line_reversed  moneyline      37.3% n=153 -21.2       31.4% n=51 -37.0   0.76
+  cbb   fwd  mny_crossed    spread         50.2% n=1245 -4.9       51.9% n=649 -0.8  -0.71
+  nfl   fwd  mny_gave_back  spread          39.2% n=74 -23.9       34.0% n=97 -35.1   0.70
+  nfl   fwd  mny_gave_back  moneyline        39.6% n=53 -6.2      34.4% n=151 -31.9   0.68
   nfl   fit  deep_series    moneyline      43.6% n=218 -23.0       48.8% n=43 -14.7  -0.63
+  nfl   fwd  deep_series    total          64.3% n=129 +22.8       69.4% n=49 +32.4  -0.63
+  cbb   fwd  mny_gave_back  spread          49.5% n=430 -6.0      51.2% n=1464 -2.8  -0.59
   cbb   fit  lim_slashed    moneyline        41.5% n=41 -8.5      46.1% n=2173 -0.4  -0.59
-  nfl   fwd  deep_series    total          64.8% n=125 +23.7       69.4% n=49 +32.4  -0.57
-  nfl   fwd  line_reversed  moneyline      35.6% n=146 -26.2       31.4% n=51 -37.0   0.55
+  cbb   fwd  lim_slashed    spread          46.3% n=41 -10.9      50.9% n=1853 -3.4  -0.58
   nfl   fit  line_ineff     total            53.4% n=58 +1.6       49.3% n=144 -5.7   0.53
-  cbb   fwd  mny_gave_back  total          51.7% n=1186 -1.2      50.7% n=1267 -3.2   0.50
-  cbb   fwd  lim_slashed    moneyline        50.0% n=28 -4.8      45.3% n=1909 -7.2   0.50
-  nfl   fwd  mny_gave_back  spread          39.2% n=74 -23.9       35.6% n=90 -32.1   0.48
-  cbb   fwd  lim_slashed    total           47.2% n=36 -10.7      51.2% n=2417 -2.1  -0.48
-  cbb   fwd  line_ineff     spread          51.6% n=541 -1.8      50.5% n=1302 -4.1   0.40
-  cbb   fwd  line_reversed  total           52.3% n=256 -0.4      51.0% n=2197 -2.5   0.40
+  cbb   fwd  mny_gave_back  total          51.5% n=1229 -1.6      50.6% n=1275 -3.4   0.46
+  nfl   fwd  deep_series    spread         35.2% n=122 -32.1       38.8% n=49 -25.6  -0.43
   nfl   fit  mny_gave_back  spread          44.4% n=72 -15.4      41.8% n=141 -21.4   0.36
-  nfl   fwd  line_ineff     spread          34.5% n=29 -33.8      37.8% n=135 -27.3  -0.33
-  nfl   fwd  deep_series    spread         36.5% n=115 -29.6       38.8% n=49 -25.6  -0.27
+  nfl   fwd  deep_series    moneyline      36.6% n=145 -18.6       33.9% n=59 -41.5   0.36
+  nfl   fwd  line_ineff     moneyline      36.2% n=174 -23.4       33.3% n=30 -35.8   0.30
   nfl   fit  deep_series    total           50.8% n=177 -2.8        48.0% n=25 -8.8   0.27
   cbb   fit  mny_crossed    moneyline      46.2% n=1458 -0.9       45.6% n=756 +0.2   0.27
-  cbb   fwd  mny_crossed    moneyline      45.5% n=1322 -6.0       45.0% n=615 -9.6   0.17
-  nfl   fwd  line_ineff     moneyline      34.7% n=167 -27.8       33.3% n=30 -35.8   0.15
+  nfl   fwd  line_ineff     spread          34.5% n=29 -33.8      36.6% n=142 -29.5  -0.22
+  nfl   fwd  key_crossed    spread          37.0% n=73 -29.3       35.7% n=98 -31.0   0.17
+  cbb   fwd  mny_crossed    moneyline      44.7% n=1367 -7.7       45.0% n=615 -9.6  -0.14
   cbb   fit  line_reversed  spread          50.2% n=233 -5.4      49.8% n=2805 -5.4   0.12
-  nfl   fwd  deep_series    moneyline      34.8% n=138 -23.7       33.9% n=59 -41.5   0.12
-  cbb   fwd  line_ineff     total           51.3% n=690 -1.9      51.1% n=1763 -2.4   0.09
-  nfl   fwd  key_crossed    spread          37.0% n=73 -29.3       37.4% n=91 -27.7  -0.05
-  nfl   fwd  mny_gave_back  moneyline       34.8% n=46 -19.7      34.4% n=151 -31.9   0.04
+  cbb   fwd  lim_slashed    moneyline       44.4% n=36 -18.2      44.8% n=1946 -8.1  -0.04
+  cbb   fwd  line_ineff     total           51.1% n=726 -2.4      51.0% n=1778 -2.6   0.04
+  nfl   fwd  mny_crossed    moneyline        35.6% n=45 -8.4      35.8% n=159 -29.9  -0.04
+  cbb   fwd  lim_slashed    total            51.3% n=39 -3.2      51.0% n=2465 -2.5   0.03
+  cbb   fwd  line_reversed  total           51.1% n=274 -2.7      51.0% n=2230 -2.5   0.02
+  cbb   fwd  line_ineff     spread          50.8% n=567 -3.3      50.8% n=1327 -3.6   0.00
 
   FIT is a hypothesis, FORWARD is evidence. A feature that only appears in FIT
   rows has not been tested; one that holds in both, and across sports, is the
@@ -349,11 +352,11 @@ a session opens it, and the guards only fire once a measurement is already wrong
 ## 4. HOLDOUT AND FORWARD SAMPLE
 
   cbb: holdout from 2026-11-21 (10d ago)
-         684 fit games, 461 forward games
+         684 fit games, 471 forward games
 
   nfl: holdout from 2026-11-21 (10d ago)
-         43 fit games, 27 forward games
-         forward sample is 27 games. Nothing measured forward can
+         43 fit games, 28 forward games
+         forward sample is 28 games. Nothing measured forward can
          distinguish a 55% signal from a 50% one yet. Do not promote on it.
 
 ------------------------------------------------------------------------------
