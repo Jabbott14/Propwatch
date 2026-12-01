@@ -1,10 +1,10 @@
 # Propwatch audit
 
-Generated 2026-11-30 by `audit.py`. Nobody asked for it; that is the point.
+Generated 2026-12-01 by `audit.py`. Nobody asked for it; that is the point.
 
 ```
 ==============================================================================
-PROPWATCH AUDIT   2026-11-30
+PROPWATCH AUDIT   2026-12-01
 ==============================================================================
 
 Nobody asked for this. That is the point -- the knowledge base only gets read when
@@ -12,21 +12,21 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 0. IS THE DATA STILL ARRIVING?
 
-  NFL collector    last    1.5h ago  (2026-12-01T01:16:48+00:00)  <-- STALE, expected every ~90m
-  CBB collector    last    0.2h ago  (2026-12-01T02:33:17+00:00)
-  NCAAF collector  last    0.4h ago  (2026-12-01T02:23:09+00:00)
-  NFL grader       last    2.8h ago  (2026-12-01T00:01:08+00:00)
-  CBB grader       last   12.2h ago  (2026-11-30T14:32:23+00:00)
+  NFL collector    not in the last 1 commits (shallow clone — not a failure)
+  CBB collector    not in the last 1 commits (shallow clone — not a failure)
+  NCAAF collector  last    0.0h ago  (2026-12-01T03:43:55Z)
+  NFL grader       not in the last 1 commits (shallow clone — not a failure)
+  CBB grader       not in the last 1 commits (shallow clone — not a failure)
 
   data             SOURCES FAILING as of 2026-12-01T01:16:34Z:
       vsin           HTTPError: HTTP Error 403: Forbidden
       vsin_circa     HTTPError: HTTP Error 403: Forbidden
       (that run reported pulls_fail=0 — the counter
        covers prop requests only, not these)
-  cbb              all sources OK as of 2026-12-01T02:23:16Z
-  ncaaf            all sources OK as of 2026-12-01T02:13:09Z
+  cbb              all sources OK as of 2026-12-01T03:23:50Z
+  ncaaf            all sources OK as of 2026-12-01T03:43:54Z
 
-  2 feed/source problem(s). EVERY NUMBER BELOW THAT DEPENDS ON THEM IS SUSPECT --
+  1 feed/source problem(s). EVERY NUMBER BELOW THAT DEPENDS ON THEM IS SUSPECT --
   a dead feed does not look like an error downstream, it looks like a quiet
   market. Check the Actions tab before trusting anything in sections 2-5.
 
@@ -34,47 +34,47 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   3 RECORDED (computed, graded by nothing) | 9 OPEN (not built)
 
-  [RECORDED]       8d  signals that are strict SUBSETS of other signals are graded against the wrong thing
+  [RECORDED]       9d  signals that are strict SUBSETS of other signals are graded against the wrong thing
              audit.py section 5 computes lift vs parent; the scorecard still grades vs base rate
              note: audit.py section 5 computes filter lift vs parent. Still RECORDED because the live SCORECARD continues to grade rlm_quiet/rlm_ratio/rlm/pin_rlm against a market base rate rather than their parent, so the board a person reads still shows the wrong comparison.
 
-  [RECORDED]       8d  retracement off the Pinnacle extreme -- a number that bottomed and climbed back is not the same as one still falling
+  [RECORDED]       9d  retracement off the Pinnacle extreme -- a number that bottomed and climbed back is not the same as one still falling
              pin_bounce, retraced -- display only
              note: pin_bounce and pin_extreme are stored on every close row but are not yet in the audit's feature list -- the path-layer features were graded first. Next one to wire in.
 
-  [RECORDED]       7d  the NFL collector dies silently and nothing notices
+  [RECORDED]       8d  the NFL collector dies silently and nothing notices
              audit.py section 0 (heartbeat) now checks it; the workflow itself is NOT fixed
              note: DEFECT. `snap` ran every ~10 min then STOPPED 2026-11-23T01:12Z -- fifteen minutes before the MIN@SF kickoff -- so that game has no closing data. Came back 10:56Z, 9.7h gap. Died again, 3h gap. Last run 14:46Z and was 7.6h cold when Monday's card was being built. CBB and NCAAF ran clean every 30 min through all of it, which is exactly why nothing looked wrong. collect.yml is cron '7 * * * *' with timeout-minutes 350, so ~6 runs overlap by design, and `continue-on-error: true` means a failing step never surfaces. Suspected cause is Actions concurrency/queue pressure on NFL Sunday (6 overlapping 5h50m snap jobs plus cbb, ncaaf and the graders), but THIS IS UNVERIFIED -- the Actions API was not reachable from the session that found it. Justin needs to read the Actions tab. A stale feed is the worst failure this project has because downstream it does not look like an error, it looks like a quiet market.
 
-  [OPEN    ]       8d  most-bet / most-watched games are where to fade the public -- NOT standalone, but combined with other signals
+  [OPEN    ]       9d  most-bet / most-watched games are where to fade the public -- NOT standalone, but combined with other signals
              volume slice runs on all 12 signals; audit.py section 5 now reports it per filter
              note: HIS CORRECTION, 2026-11-22, and it was right. The standalone form is measured and dead: fading the public INVERTS with volume, 52.1% under 1k bets -> 47.4% at 4k+, spreads 4k+ 43.0% / -17.9% on n=114. But I then closed the whole idea on 3 of 12 signals, which is not a test of it. His words: 'maybe it isn't that easy of just fading public but looking at most bet games and fading public w other signals involved as well -- we have many other different signals too.' Re-run across all 12: n-weighted aggregate is FLAT in every market (|z| all under 1.5), so volume is not a blanket conditioner. Per-cell, 9 of 26 signal x market cells rise monotonically with volume against 4.3 expected by chance, 4 fall -- a mild excess on correlated cells. Spread and total disagree in direction for the same signal (rlm_quiet spread lift +1.3 -> +11.8 with volume; total lift -9.0 -> -22.0). STAYS OPEN: the aggregate says no, the per-cell picture is not flat, NFL cannot check it (0 forward cells at n>=30), and everything above is FIT.
 
-  [OPEN    ]       8d  CFB limits scale differently than NFL, so raw limit comparison is wrong across sports
+  [OPEN    ]       9d  CFB limits scale differently than NFL, so raw limit comparison is wrong across sports
              raw limits still compared
 
-  [OPEN    ]       8d  steam = many books moving at once
+  [OPEN    ]       9d  steam = many books moving at once
              breadth (books-per-interval) only -- ordering is PERMANENTLY unmeasurable, all 7 books share our snapshot timestamp
              note: data is in hand; the breadth measurement has not been built
 
-  [OPEN    ]       8d  our own closing-line model, to price independently of the books
+  [OPEN    ]       9d  our own closing-line model, to price independently of the books
              needs hoopR
 
-  [OPEN    ]       8d  Circa as a second sharp reference alongside Pinnacle
+  [OPEN    ]       9d  Circa as a second sharp reference alongside Pinnacle
              raw/vsin_circa collected, never parsed
 
-  [OPEN    ]       8d  record each book's OWN observed change time, not our snapshot time
+  [OPEN    ]       9d  record each book's OWN observed change time, not our snapshot time
              collector change, not made -- this is the only thing that would make lead-lag measurable going forward
 
-  [OPEN    ]       8d  the BOOK'S OWN EXPOSURE -- which side the house needs. Upstream of why a number moves.
+  [OPEN    ]       9d  the BOOK'S OWN EXPOSURE -- which side the house needs. Upstream of why a number moves.
              not collected anywhere
              note: Justin shared a Patrick Everson / Prime Sportsbook post 2026-11-22 listing 'Biggest House Needs' (Lions -3.5, Panthers -2.5, Bills -16.5, Raiders +10.5, Giants +5.5) alongside sharp action and public plays. We collect tickets and money -- what BETTORS did. We have never had what the BOOK is holding. A book moves a number to balance its own book, so its liability is upstream of the move we measure; every signal in this system reads the move and infers backwards. HONEST LIMIT: this is not published as a feed. It appears in weekly columns written by people (Everson/Prime, VSIN liability reports, SuperBook). Treat it as a manual cross-check when Justin shares one, not a signal input, unless a structured source turns up. Also unresolved: Everson listed Lions -3.5 under BOTH 'Top Public Plays' and 'Biggest House Needs', which is not consistent under either reading of the term -- do not build on it until the convention is confirmed.
 
-  [OPEN    ]       8d  'the public' is one book's clientele, not a fact about the world
+  [OPEN    ]       9d  'the public' is one book's clientele, not a fact about the world
              every public/fade signal reads Action Network book 69 only
              note: MATERIAL LIMIT ON THE WHOLE FADE-THE-PUBLIC THESIS, found 2026-11-22 by cross-checking Justin's Everson post. Prime listed 'Dolphins +16.5' as a top public play while our Action Network data read 60% of tickets on BUFFALO -- the opposite side. Prime listed public on Ravens +2.5 where we read 49/50, no lean at all. rlm, rlm_quiet, rlm_ratio, sharp_gap and the volume slices all define 'the public' as FanDuel's ticket split via Action Network. If two books disagree about which side the public is on, then a fade signal is fading one book's customers, and its record is a statement about that book, not about public money. Nothing in the archive can currently test this because we have only ever had one source of splits.
 
-  [OPEN    ]       6d  name Action Network books 15, 49, 68, 71, 75
+  [OPEN    ]       7d  name Action Network books 15, 49, 68, 71, 75
              nowhere -- only 69 (FanDuel) and 30 (opener) are identified in the codebase
              note: BLOCKING. xbook.py found that book 75 leads the market at z=+3.67 and nobody knows what book 75 is. The AN payload carries no book metadata -- no names, no books array. Identify by cross-referencing a known line at a known time against a named sportsbook, or by finding AN's book-list endpoint. Until then the strongest cross-book result in the project points at an anonymous book.
 
@@ -153,43 +153,43 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 3. OPEN QUESTIONS, AGED
 
-  [    8d] Is the low-limit CBB totals cell real or is it where this dataset's noise concentrates?
+  [    9d] Is the low-limit CBB totals cell real or is it where this dataset's noise concentrates?
            why: pin_value reads 60.4% there vs 47.7% at high limits (totals only, spreads flat), and pin_rlm and rlm_ratio are ALSO better under $1k. The same corner keeps reappearing across unrelated signals. Either thin markets where Pinnacle has not done the work and FanDuel copies a lazy number, or noise. They look identical and it has never survived forward.
            next: forward-only test; the plausibility guard already flags it  (owner: unassigned)
 
-  [    8d] Does cross-book BREADTH (how many books move within an interval) predict anything, given ordering is unmeasurable?
+  [    9d] Does cross-book BREADTH (how many books move within an interval) predict anything, given ordering is unmeasurable?
            why: the only survivable form of the steam idea. Data is in hand.
            next: build the breadth measurement  (owner: unassigned)
 
-  [    8d] Does the volume/attention thesis hold in NFL, where public bias is stronger?
+  [    9d] Does the volume/attention thesis hold in NFL, where public bias is stronger?
            why: it inverted in CBB, but NFL's n=43 cannot answer it either way. If the thesis is right anywhere it is probably NFL.
            next: most of a season of forward data  (owner: unassigned)
 
-  [    8d] Does rlm_ratio's lift over follow_move on totals (+8.1 pts, ROI -13.1 to +2.6, n=252, z=+2.03) survive forward?
+  [    9d] Does rlm_ratio's lift over follow_move on totals (+8.1 pts, ROI -13.1 to +2.6, n=252, z=+2.03) survive forward?
            why: the best-posed result the project has produced, because it is measured against the right denominator -- the parent signal on the same games, not a market base rate. pin_rlm shows the same direction on totals (+5.3 pts, ROI -9.2 to +1.3), which is weak support and not independent of it. FORWARD, 2026-11-22, once the date-field bug was fixed: lift +12.5 pts, ROI -34.8 to -11.0, n=28, z=+1.10. Direction reproduces out of sample. n=28 and z=1.10 are not evidence, but this is the FIRST thing in this project whose direction has held fit-to-forward at all, and note the parent is badly negative forward (34.0%) so part of the lift is the parent being bad.
            next: forward only, let n grow. Do not re-cut it in-sample. Watch whether the lift survives the parent improving.  (owner: unassigned)
 
-  [    8d] Why does rlm_ratio hold forward while rlm_quiet gets worse, when both are Justin's same reverse-movement idea?
+  [    9d] Why does rlm_ratio hold forward while rlm_quiet gets worse, when both are Justin's same reverse-movement idea?
            why: they are both filters on follow_move and they split cleanly. rlm_ratio (minority tickets + money share at >=1.2x the ticket share + line confirms) forward lift +12.5 on totals. rlm_quiet (minority tickets AND minority money + line confirms) forward lift -18.2 on the same market. The difference between them is the money ratio: rlm_ratio requires the money to be disproportionately heavy on that side, rlm_quiet requires it to be light. Same line confirmation, opposite money condition, opposite result.
            next: this is a mechanism question, not a data-cut question. What kind of account moves a number while leaving a light money share behind?  (owner: unassigned)
 
-  [    8d] Should the scorecard's signal-PAIR rows be dropped for pairs that agree 100% of the time?
+  [    9d] Should the scorecard's signal-PAIR rows be dropped for pairs that agree 100% of the time?
            why: the pair rows exist on the theory that evidence combines. For follow_move+rlm_quiet, which agree 523/523, nothing combines -- the pair row is the child row with a different name, and both appeared in the forward anomaly list as separate cells with identical 24-61 records.
            next: decide whether to drop them or label them nested; either way the anomaly scan already excludes pairs  (owner: unassigned)
 
-  [    8d] For each of the 4 live signals: what mechanism does it trade against, documented OUTSIDE our archive?
+  [    9d] For each of the 4 live signals: what mechanism does it trade against, documented OUTSIDE our archive?
            why: a correlation with no mechanism is a hypothesis. The Pinnacle limit/news research was 5 minutes of outside reading and produced two register items. Nothing has been read that way about the other signals.
            next: one signal per week of outside reading  (owner: unassigned)
 
-  [    8d] Does an independent sharp source systematically disagree with follow_move after a number has already travelled?
+  [    9d] Does an independent sharp source systematically disagree with follow_move after a number has already travelled?
            why: 2026-11-22, Everson/Prime named sharp action on Saints +11.5 and Raiders +10 -- both the OPPOSITE side from our lean, and in both cases our lean came from follow_move chasing a 1-2 point move that had already happened. follow_move is our worst forward signal, mean z -0.76, +0.22 fit to negative forward. The same source CONFIRMED us where the move was still live: sharps took Bucs at +6.5/+5.5 (Pinnacle has since gone to 3.5) and Eagles at +4.5 (now 3.5). Two confirmations where we were early, two contradictions where we were late. That is a mechanism for the follow_move forward number, not a coincidence.
            next: log Everson's weekly post against our follow_move calls for the rest of the season. n will be tiny; it is a mechanism check, not a signal test.  (owner: unassigned)
 
-  [    7d] Why did price gating come back after being closed with evidence, and what stops the next recurrence?
+  [    8d] Why did price gating come back after being closed with evidence, and what stops the next recurrence?
            why: On 2026-11-22 the whole NFL card was ranked by FanDuel-vs-Pinnacle edge, two artifacts were built around it, and it was described as 'the only column that does not depend on a signal record'. Price gating is in the brain doc's CLOSED list -- the gap is non-monotonic, being a point WORSE than Pinnacle was the best bucket, and it had already been removed once for cutting plays with no support. Justin caught it the second time too, in nearly the same words. CLAUDE.md lists the closed items but a closed item is a fact to recall, not a check that fires. Day-one evidence was mixed: the four signal-only plays that price gating had excluded went 2-2, and the biggest price play (ARI +15.5, $100k limit) lost.
            next: consider making audit.py assert that the current ranking rule is not one of the closed ones -- a closed item that only lives in prose gets re-derived  (owner: unassigned)
 
-  [    6d] Does line_reversed hold forward as n grows? It is the only path feature on both sides of the holdout in both sports.
+  [    7d] Does line_reversed hold forward as n grows? It is the only path feature on both sides of the holdout in both sports.
            why: CBB fit totals 58.2% n=402 ROI +11.3 (z=+3.43); CBB FORWARD moneylines 55.2% n=192 ROI +17.0 (z=+1.85); NFL fit moneylines z=+2.05. A number that reverses at least once behaving differently from one that travels straight is also mechanically plausible -- a reversal means two opposing flows rather than one, so the close is a contested number rather than a settled one. 44 comparisons were made and ~2.2 were expected at |z|>=2, and the cells are not independent.
            next: forward only, let n grow. Do not promote to a SIGNAL yet -- that moves the holdout.  (owner: unassigned)
 
@@ -348,10 +348,10 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 4. HOLDOUT AND FORWARD SAMPLE
 
-  cbb: holdout from 2026-11-21 (9d ago)
+  cbb: holdout from 2026-11-21 (10d ago)
          684 fit games, 461 forward games
 
-  nfl: holdout from 2026-11-21 (9d ago)
+  nfl: holdout from 2026-11-21 (10d ago)
          43 fit games, 27 forward games
          forward sample is 27 games. Nothing measured forward can
          distinguish a 55% signal from a 50% one yet. Do not promote on it.
