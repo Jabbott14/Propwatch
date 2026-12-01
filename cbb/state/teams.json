@@ -773,6 +773,12 @@
   "div": "D3",
   "name": "Eureka Red Devils"
  },
+ "1851": {
+  "abbr": "PIE",
+  "conf": null,
+  "div": "D3",
+  "name": "Piedmont Lions"
+ },
  "1853": {
   "abbr": "NCWE",
   "conf": null,
@@ -947,6 +953,12 @@
   "div": null,
   "name": "Auburn Montgomery"
  },
+ "4378": {
+  "abbr": "EOU",
+  "conf": null,
+  "div": null,
+  "name": "Eastern Oregon"
+ },
  "4379": {
   "abbr": "WARN",
   "conf": null,
@@ -976,6 +988,12 @@
   "conf": null,
   "div": null,
   "name": "West Virginia Tech"
+ },
+ "5936": {
+  "abbr": "PSY",
+  "conf": null,
+  "div": null,
+  "name": "Penn State York Nittany Lions"
  },
  "748": {
   "abbr": "UTAH",
