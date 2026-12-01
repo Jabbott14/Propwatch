@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919737": {
+  "as": 81,
+  "away": "Chicago State Cougars",
+  "away_abbr": "CHST",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 29,
+  "h1h": 40,
+  "home": "Evansville Purple Aces",
+  "home_abbr": "EVAN",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
  "401920687": {
   "as": 49,
   "away": "Rider Broncs",
@@ -38,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921010": {
+  "as": 57,
+  "away": "Peru State Bobcats",
+  "away_abbr": "PSC",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 31,
+  "h1h": 48,
+  "home": "Kansas City Roos",
+  "home_abbr": "KC",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401921267": {
   "as": 54,
   "away": "Hartwick Hawks",
@@ -48,6 +74,19 @@
   "home": "Loyola Maryland Greyhounds",
   "home_abbr": "L-MD",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401924954": {
+  "as": 65,
+  "away": "Western Illinois Leathernecks",
+  "away_abbr": "WIU",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 30,
+  "h1h": 38,
+  "home": "Houston Christian Huskies",
+  "home_abbr": "HCU",
+  "hs": 80,
   "neutral": false,
   "ot": false
  },
@@ -77,6 +116,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925881": {
+  "as": 84,
+  "away": "Montana State Bobcats",
+  "away_abbr": "MTST",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 38,
+  "h1h": 29,
+  "home": "South Dakota Coyotes",
+  "home_abbr": "SDAK",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401926789": {
   "as": 54,
   "away": "Florida A&M Rattlers",
@@ -87,6 +139,32 @@
   "home": "Kennesaw State Owls",
   "home_abbr": "KENN",
   "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401927383": {
+  "as": 72,
+  "away": "Washington State Cougars",
+  "away_abbr": "WSU",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 33,
+  "h1h": 36,
+  "home": "Murray State Racers",
+  "home_abbr": "MUR",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401928625": {
+  "as": 84,
+  "away": "Lindenwood Lions",
+  "away_abbr": "LIN",
+  "date": "2026-12-01T01:00Z",
+  "h1a": 35,
+  "h1h": 30,
+  "home": "Missouri State Bears",
+  "home_abbr": "MOST",
+  "hs": 61,
   "neutral": false,
   "ot": false
  },
