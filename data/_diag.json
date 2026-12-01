@@ -1,14 +1,14 @@
 {
- "run_utc": "2026-12-01T00:53:23Z",
- "cycle": 17,
+ "run_utc": "2026-12-01T00:56:43Z",
+ "cycle": 18,
  "heavy": false,
  "games": 15,
- "rows": 1673,
- "props_gz": 16662,
+ "rows": 1676,
+ "props_gz": 16688,
  "pulls_ok": 105,
  "pulls_fail": 0,
- "elapsed_min": 53.3,
- "next_kickoff_h": 0.4,
+ "elapsed_min": 56.6,
+ "next_kickoff_h": 0.3,
  "cadence_min": 3,
  "closing_window": true,
  "pin_signals": 12,
@@ -30,7 +30,7 @@
   },
   {
    "name": "sbr",
-   "bytes": 574028,
+   "bytes": 574032,
    "gz": 52130
   }
  ]
