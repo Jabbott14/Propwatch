@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909507": {
+  "as": 75,
+  "away": "North Alabama Lions",
+  "away_abbr": "UNA",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 39,
+  "h1h": 46,
+  "home": "DePaul Blue Demons",
+  "home_abbr": "DEP",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401909528": {
   "as": 47,
   "away": "Wagner Seahawks",
@@ -61,6 +74,32 @@
   "home": "Missouri Tigers",
   "home_abbr": "MIZ",
   "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
+ "401909764": {
+  "as": 56,
+  "away": "UTEP Miners",
+  "away_abbr": "UTEP",
+  "date": "2026-12-02T02:00Z",
+  "h1a": 24,
+  "h1h": 54,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401909790": {
+  "as": 57,
+  "away": "Northern Iowa Panthers",
+  "away_abbr": "UNI",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 28,
+  "h1h": 35,
+  "home": "Kansas Jayhawks",
+  "home_abbr": "KU",
+  "hs": 80,
   "neutral": false,
   "ot": false
  },
@@ -181,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917969": {
+  "as": 62,
+  "away": "Pepperdine Waves",
+  "away_abbr": "PEPP",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 35,
+  "h1h": 39,
+  "home": "Abilene Christian Wildcats",
+  "home_abbr": "ACU",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
  "401918077": {
   "as": 76,
   "away": "Auburn Tigers",
@@ -217,6 +269,19 @@
   "home": "NC State Wolfpack",
   "home_abbr": "NCSU",
   "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401918973": {
+  "as": 92,
+  "away": "Stephen F. Austin Lumberjacks",
+  "away_abbr": "SFA",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 40,
+  "h1h": 45,
+  "home": "SMU Mustangs",
+  "home_abbr": "SMU",
+  "hs": 98,
   "neutral": false,
   "ot": false
  },
@@ -324,6 +389,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921873": {
+  "as": 61,
+  "away": "Rutgers Scarlet Knights",
+  "away_abbr": "RUTG",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 32,
+  "h1h": 32,
+  "home": "Indiana Hoosiers",
+  "home_abbr": "IU",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401921874": {
   "as": 67,
   "away": "Iowa Hawkeyes",
@@ -334,6 +412,19 @@
   "home": "Purdue Boilermakers",
   "home_abbr": "PUR",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401921876": {
+  "as": 82,
+  "away": "Wisconsin Badgers",
+  "away_abbr": "WIS",
+  "date": "2026-12-02T02:00Z",
+  "h1a": 40,
+  "h1h": 34,
+  "home": "Northwestern Wildcats",
+  "home_abbr": "NU",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -360,6 +451,19 @@
   "home": "Northwestern State Demons",
   "home_abbr": "NWST",
   "hs": 126,
+  "neutral": false,
+  "ot": false
+ },
+ "401925689": {
+  "as": 50,
+  "away": "Alcorn State Braves",
+  "away_abbr": "ALCN",
+  "date": "2026-12-02T01:00Z",
+  "h1a": 18,
+  "h1h": 45,
+  "home": "Iowa State Cyclones",
+  "home_abbr": "ISU",
+  "hs": 96,
   "neutral": false,
   "ot": false
  },
