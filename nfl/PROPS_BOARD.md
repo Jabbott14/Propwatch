@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-02 01:05 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-02 03:40 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -41,20 +41,29 @@ This is analysis, not picks.
 | Thu 20:15 | Tutu Atwell | recv_yds | under | 7.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Thu 20:15 | Tutu Atwell | receptions | under | 0.5 | 1.5 |  |  |  | +146 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Bijan Robinson | rush_yds | under | 90.5 | 93.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
+| Sun 13:00 | Caleb Williams | pass_yds | under | 235.5 | 238.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Caleb Williams | pass_tds | under | 1.5 | 1.5 |  |  |  | -122 | fd_juice->under (128-102 fit · 156-111 fwd) |
+| Sun 13:00 | Cam Ward | pass_yds | under | 197.5 | 198.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Cam Ward | pass_tds | under | 1.5 | 1.5 |  |  |  | -220 | fd_juice->under (128-102 fit · 156-111 fwd) |
 | Sun 13:00 | Cam Ward | rush_yds | over | 15.5 | 13.5 |  |  |  | -114 | fd_move->over (240-231 fit · 263-259 fwd) |
+| Sun 13:00 | Jacory Croskeymerritt | rush_yds | under | 56.5 | 59.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Jameson Williams | receptions | over | 3.5 | 3.5 |  |  |  | -132 | fd_juice->over (128-102 fit · 156-111 fwd) |
 | Sun 13:00 | Jared Goff | pass_tds | over | 2.5 | 2.5 |  |  |  | +130 | fd_juice->over (128-102 fit · 156-111 fwd) |
 | Sun 13:00 | Jared Goff | pass_yds | over | 258.5 | 256.5 |  |  |  | -114 | fd_move->over (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Jayden Daniels | pass_tds | under | 1.5 | 1.5 |  |  |  | -118 | fd_juice->under (128-102 fit · 156-111 fwd) |
-| Sun 13:00 | Jayden Daniels | pass_yds | over | 212.5 | 210.5 |  |  |  | -114 | fd_move->over (240-231 fit · 263-259 fwd) |
+| Sun 13:00 | Jordan Love | pass_tds | over | 1.5 | 1.5 |  |  |  | -160 | fd_juice->over (128-102 fit · 156-111 fwd) |
 | Sun 13:00 | Kyle Monangai | rush_yds | under | 31.5 | 32.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Michael Penix Jr | pass_tds | over | 1.5 | 1.5 |  |  |  | -130 | fd_juice->over (128-102 fit · 156-111 fwd) |
 | Sun 13:00 | Shedeur Sanders | pass_yds | under | 214.5 | 220.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Shedeur Sanders | pass_tds | over | 1.5 | 0.5 |  |  |  | +182 | fd_move->over (240-231 fit · 263-259 fwd) |
-| Sun 13:00 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 |  |  |  | -144 | fd_juice->under (128-102 fit · 156-111 fwd) |
+| Sun 13:00 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 |  |  |  | -146 | fd_juice->under (128-102 fit · 156-111 fwd) |
+| Sun 13:00 | Trevor Lawrence | pass_yds | under | 252.5 | 256.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
 | Sun 13:00 | Trevor Lawrence | rush_yds | over | 11.5 | 10.5 |  |  |  | -114 | fd_move->over (240-231 fit · 263-259 fwd) |
+| Sun 16:25 | Aaron Jones | receptions | under | 1.5 | 1.5 |  |  |  | -136 | fd_juice->under (128-102 fit · 156-111 fwd) |
+| Sun 16:25 | Bryce Young | pass_yds | under | 227.5 | 230.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
+| Sun 16:25 | Bryce Young | pass_tds | under | 0.5 | 1.5 |  |  |  | +200 | fd_move->under (240-231 fit · 263-259 fwd) |
+| Sun 16:25 | Mitchell Evans | recv_yds | under | 10.5 | 11.5 |  |  |  | -114 | fd_move->under (240-231 fit · 263-259 fwd) |
+| Sun 16:25 | Mitchell Evans | receptions | under | 1.5 | 1.5 |  |  |  | -136 | fd_juice->under (128-102 fit · 156-111 fwd) |
 | Sun 16:25 | Myles Price | recv_yds | over | 17.5 | 12.5 |  |  |  | -114 | fd_move->over (240-231 fit · 263-259 fwd) |
 | Sun 16:25 | Myles Price | receptions | over | 1.5 | 1.5 |  |  |  | -158 | fd_juice->over (128-102 fit · 156-111 fwd) |
 | Mon 20:15 | Dak Prescott | pass_tds | under | 1.5 | 1.5 |  |  |  | -132 | fd_juice->under (128-102 fit · 156-111 fwd) |
