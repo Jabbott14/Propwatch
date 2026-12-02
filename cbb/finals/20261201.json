@@ -1,4 +1,17 @@
 {
+ "401906785": {
+  "as": 61,
+  "away": "Boston College Eagles",
+  "away_abbr": "BC",
+  "date": "2026-12-01T22:00Z",
+  "h1a": 27,
+  "h1h": 26,
+  "home": "Georgia Bulldogs",
+  "home_abbr": "UGA",
+  "hs": 68,
+  "neutral": false,
+  "ot": true
+ },
  "401917906": {
   "as": 68,
   "away": "Southern Indiana Screaming Eagles",
@@ -35,6 +48,19 @@
   "home": "Southern Jaguars",
   "home_abbr": "SOU",
   "hs": 109,
+  "neutral": false,
+  "ot": false
+ },
+ "401929615": {
+  "as": 55,
+  "away": "Vassar Brewers",
+  "away_abbr": "VC",
+  "date": "2026-12-01T23:00Z",
+  "h1a": 27,
+  "h1h": 34,
+  "home": "Bryant Bulldogs",
+  "home_abbr": "BRY",
+  "hs": 88,
   "neutral": false,
   "ot": false
  }
