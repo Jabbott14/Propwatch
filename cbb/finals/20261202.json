@@ -1,0 +1,28 @@
+{
+ "401911396": {
+  "as": 68,
+  "away": "Bob Jones Bruins",
+  "away_abbr": "BOBJ",
+  "date": "2026-12-02T16:00Z",
+  "h1a": 31,
+  "h1h": 49,
+  "home": "Gardner-Webb Runnin' Bulldogs",
+  "home_abbr": "GWEB",
+  "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
+ "401912233": {
+  "as": 72,
+  "away": "UMBC Retrievers",
+  "away_abbr": "UMBC",
+  "date": "2026-12-02T16:00Z",
+  "h1a": 37,
+  "h1h": 24,
+  "home": "Army Black Knights",
+  "home_abbr": "ARMY",
+  "hs": 58,
+  "neutral": false,
+  "ot": false
+ }
+}
