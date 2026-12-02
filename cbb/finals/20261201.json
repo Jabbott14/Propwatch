@@ -298,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917553": {
+  "as": 38,
+  "away": "Norfolk State Spartans",
+  "away_abbr": "NORF",
+  "date": "2026-12-02T03:00Z",
+  "h1a": 13,
+  "h1h": 39,
+  "home": "Seattle U Redhawks",
+  "home_abbr": "SEA",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401917554": {
   "as": 71,
   "away": "Hofstra Pride",
@@ -542,6 +555,19 @@
   "home": "Purdue Boilermakers",
   "home_abbr": "PUR",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401921875": {
+  "as": 73,
+  "away": "Oregon Ducks",
+  "away_abbr": "ORE",
+  "date": "2026-12-02T03:00Z",
+  "h1a": 37,
+  "h1h": 43,
+  "home": "UCLA Bruins",
+  "home_abbr": "UCLA",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
