@@ -24,5 +24,18 @@
   "hs": 58,
   "neutral": false,
   "ot": false
+ },
+ "401918989": {
+  "as": 57,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-02T17:00Z",
+  "h1a": 22,
+  "h1h": 35,
+  "home": "Memphis Tigers",
+  "home_abbr": "MEM",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
  }
 }
