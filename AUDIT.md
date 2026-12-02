@@ -12,19 +12,19 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 0. IS THE DATA STILL ARRIVING?
 
-  NFL collector    last    1.7h ago  (2026-12-02T16:05:06+00:00)  <-- STALE, expected every ~90m
-  CBB collector    last    0.5h ago  (2026-12-02T17:17:48+00:00)
-  NCAAF collector  last    0.2h ago  (2026-12-02T17:37:32+00:00)
-  NFL grader       last    1.7h ago  (2026-12-02T16:06:23+00:00)
-  CBB grader       last   14.1h ago  (2026-12-02T03:39:59+00:00)
+  NFL collector    last    1.7h ago  (2026-12-02T21:05:34+00:00)  <-- STALE, expected every ~90m
+  CBB collector    last    0.2h ago  (2026-12-02T22:38:01+00:00)
+  NCAAF collector  last    0.3h ago  (2026-12-02T22:28:00+00:00)
+  NFL grader       last    1.7h ago  (2026-12-02T21:06:51+00:00)
+  CBB grader       last   19.1h ago  (2026-12-02T03:39:59+00:00)
 
-  data             SOURCES FAILING as of 2026-12-02T15:06:10Z:
+  data             SOURCES FAILING as of 2026-12-02T20:06:33Z:
       vsin           HTTPError: HTTP Error 403: Forbidden
       vsin_circa     HTTPError: HTTP Error 403: Forbidden
       (that run reported pulls_fail=0 — the counter
        covers prop requests only, not these)
-  cbb              all sources OK as of 2026-12-02T17:17:31Z
-  ncaaf            all sources OK as of 2026-12-02T17:37:29Z
+  cbb              all sources OK as of 2026-12-02T22:37:57Z
+  ncaaf            all sources OK as of 2026-12-02T22:27:59Z
 
   2 feed/source problem(s). EVERY NUMBER BELOW THAT DEPENDS ON THEM IS SUSPECT --
   a dead feed does not look like an error downstream, it looks like a quiet
