@@ -181,6 +181,32 @@
   "neutral": false,
   "ot": false
  },
+ "401918997": {
+  "as": 60,
+  "away": "West Florida Argonauts",
+  "away_abbr": "UWF",
+  "date": "2026-12-03T00:00Z",
+  "h1a": 34,
+  "h1h": 48,
+  "home": "South Florida Bulls",
+  "home_abbr": "USF",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401919022": {
+  "as": 85,
+  "away": "Samford Bulldogs",
+  "away_abbr": "SAM",
+  "date": "2026-12-03T00:30Z",
+  "h1a": 36,
+  "h1h": 35,
+  "home": "UAB Blazers",
+  "home_abbr": "UAB",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401919202": {
   "as": 84,
   "away": "Northern Kentucky Norse",
@@ -204,6 +230,19 @@
   "home": "Purdue Fort Wayne Mastodons",
   "home_abbr": "PFW",
   "hs": 58,
+  "neutral": false,
+  "ot": false
+ },
+ "401919204": {
+  "as": 87,
+  "away": "Youngstown State Penguins",
+  "away_abbr": "YSU",
+  "date": "2026-12-03T00:00Z",
+  "h1a": 48,
+  "h1h": 43,
+  "home": "Cleveland State Vikings",
+  "home_abbr": "CLE",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -269,6 +308,32 @@
   "home": "New Hampshire Wildcats",
   "home_abbr": "UNH",
   "hs": 55,
+  "neutral": false,
+  "ot": false
+ },
+ "401920430": {
+  "as": 76,
+  "away": "Kentucky Wildcats",
+  "away_abbr": "UK",
+  "date": "2026-12-03T00:15Z",
+  "h1a": 30,
+  "h1h": 43,
+  "home": "Virginia Cavaliers",
+  "home_abbr": "UVA",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401920743": {
+  "as": 76,
+  "away": "Campbell Fighting Camels",
+  "away_abbr": "CAM",
+  "date": "2026-12-03T00:00Z",
+  "h1a": 40,
+  "h1h": 42,
+  "home": "Longwood Lancers",
+  "home_abbr": "LONG",
+  "hs": 79,
   "neutral": false,
   "ot": false
  },
