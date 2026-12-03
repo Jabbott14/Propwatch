@@ -116,6 +116,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911256": {
+  "as": 65,
+  "away": "Arkansas-Pine Bluff Golden Lions",
+  "away_abbr": "UAPB",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 33,
+  "h1h": 46,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 110,
+  "neutral": false,
+  "ot": false
+ },
  "401911396": {
   "as": 68,
   "away": "Bob Jones Bruins",
@@ -126,6 +139,19 @@
   "home": "Gardner-Webb Runnin' Bulldogs",
   "home_abbr": "GWEB",
   "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
+ "401911401": {
+  "as": 58,
+  "away": "Grand Canyon Lopes",
+  "away_abbr": "GCU",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 23,
+  "h1h": 39,
+  "home": "Oklahoma State Cowboys",
+  "home_abbr": "OKST",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -152,6 +178,19 @@
   "home": "Army Black Knights",
   "home_abbr": "ARMY",
   "hs": 58,
+  "neutral": false,
+  "ot": false
+ },
+ "401917921": {
+  "as": 38,
+  "away": "Central Arkansas Bears",
+  "away_abbr": "CARK",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 20,
+  "h1h": 37,
+  "home": "Houston Cougars",
+  "home_abbr": "HOU",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -255,7 +294,20 @@
   "h1h": 29,
   "home": "IU Indianapolis Jaguars",
   "home_abbr": "IUIN",
-  "hs": 69,
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401919738": {
+  "as": 53,
+  "away": "Chicago State Cougars",
+  "away_abbr": "CHST",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 22,
+  "h1h": 45,
+  "home": "Murray State Racers",
+  "home_abbr": "MUR",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
@@ -324,6 +376,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920710": {
+  "as": 75,
+  "away": "UNC Asheville Bulldogs",
+  "away_abbr": "UNCA",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 33,
+  "h1h": 37,
+  "home": "Lipscomb Bisons",
+  "home_abbr": "LIP",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
  "401920743": {
   "as": 76,
   "away": "Campbell Fighting Camels",
@@ -386,6 +451,19 @@
   "home": "Delaware Blue Hens",
   "home_abbr": "DEL",
   "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401920966": {
+  "as": 58,
+  "away": "Bellarmine Knights",
+  "away_abbr": "BELL",
+  "date": "2026-12-03T00:45Z",
+  "h1a": 24,
+  "h1h": 17,
+  "home": "Morehead State Eagles",
+  "home_abbr": "MORE",
+  "hs": 51,
   "neutral": false,
   "ot": false
  },
@@ -454,6 +532,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921878": {
+  "as": 85,
+  "away": "Ohio State Buckeyes",
+  "away_abbr": "OSU",
+  "date": "2026-12-03T01:30Z",
+  "h1a": 38,
+  "h1h": 41,
+  "home": "Nebraska Cornhuskers",
+  "home_abbr": "NEB",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401922233": {
   "as": 62,
   "away": "Coastal Carolina Chanticleers",
@@ -519,6 +610,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924955": {
+  "as": 68,
+  "away": "Houston Christian Huskies",
+  "away_abbr": "HCU",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 33,
+  "h1h": 30,
+  "home": "Louisiana Ragin' Cajuns",
+  "home_abbr": "UL",
+  "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
  "401925711": {
   "as": 81,
   "away": "Winthrop Eagles",
@@ -532,6 +636,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925822": {
+  "as": 65,
+  "away": "Charleston Cougars",
+  "away_abbr": "COFC",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 27,
+  "h1h": 32,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401925842": {
   "as": 47,
   "away": "Maryland Eastern Shore Hawks",
@@ -542,6 +659,32 @@
   "home": "Stony Brook Seawolves",
   "home_abbr": "STBK",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401925867": {
+  "as": 40,
+  "away": "Haskell Jayhawks",
+  "away_abbr": "HSKL",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 18,
+  "h1h": 70,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 134,
+  "neutral": false,
+  "ot": false
+ },
+ "401926070": {
+  "as": 74,
+  "away": "Illinois State Redbirds",
+  "away_abbr": "ILST",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 37,
+  "h1h": 26,
+  "home": "Eastern Illinois Panthers",
+  "home_abbr": "EIU",
+  "hs": 57,
   "neutral": false,
   "ot": false
  },
@@ -606,6 +749,32 @@
   "h1h": 55,
   "home": "Towson Tigers",
   "home_abbr": "TOW",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401928469": {
+  "as": 54,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 26,
+  "h1h": 42,
+  "home": "Texas State Bobcats",
+  "home_abbr": "TXST",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401929367": {
+  "as": 49,
+  "away": "Randall Saints",
+  "away_abbr": "RDLL",
+  "date": "2026-12-03T01:00Z",
+  "h1a": 25,
+  "h1h": 46,
+  "home": "Tarleton State Texans",
+  "home_abbr": "TAR",
   "hs": 93,
   "neutral": false,
   "ot": false
