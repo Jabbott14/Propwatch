@@ -662,6 +662,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921879": {
+  "as": 72,
+  "away": "Washington Huskies",
+  "away_abbr": "WASH",
+  "date": "2026-12-03T03:30Z",
+  "h1a": 29,
+  "h1h": 30,
+  "home": "USC Trojans",
+  "home_abbr": "USC",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401922233": {
   "as": 62,
   "away": "Coastal Carolina Chanticleers",
