@@ -84,6 +84,43 @@ rate as the currency.
   NFL is untested there (n=43).
 - Be specific about units and sides. Sign errors on CLV have happened.
 
+## Cards are logged by code, not by hand — `cardlog.py`
+
+`claude/propwatch-card-ledger.md` is the record of every card given to Justin. Every card
+between 2026-11-24 and 2026-12-03 was lost or had to be rebuilt from git history, because
+it was assembled by hand in a chat and written to nothing. `picks.json` has had no entry
+since `2026-11-24T00:10Z` despite the brain doc saying conviction plays go there.
+
+**Never hand-classify a card.** `python3 cardlog.py gen` applies the brain-doc §8 rule to
+`nfl/BOARD.md`; `grade` scores open entries at the LOGGED line and price; `summary` reports
+by market. The Thursday and Sunday report tasks append to the ledger in the same run as the
+card, and "Propwatch — card grader" grades daily at 6:34am ET.
+
+Two parsing traps that each silently returned ZERO qualifiers on a board with fifteen, now
+encoded in `cardlog.py`:
+- The board has an **11-column FLAGGED table and a 15-column main board**. Address columns
+  by header NAME. Reading the main board by position returned 0 core signals on all ten
+  totals on 2026-12-03.
+- The `calls` column is **semicolon-separated**, not comma. `name->side (record); ...`
+- `nfl/graded/games.json` holds only FINISHED games (71, none without a `final`), so an
+  upcoming kickoff cannot be looked up there. `final` is the string `"away-home"`.
+
+**§8's conviction rule has no market gate, and needs one.** Rules 1-4 promote nearly every
+market where the line moved off the public: **18 plays in the 11-26 → 12-01 week, 7-11,
+−4.65u**, and 13 of 15 qualifiers on the live 2026-12-03 board. Split by market, the week
+was **totals 6-0 +5.39u, spreads 1-5 −4.05u, moneylines 0-6 −6.00u**. The pooled number is
+not reportable — break-even differs by ~25 points between a −110 total and a +700 dog.
+Because the public sits on favourites, the rule systematically takes dogs on the moneyline.
+`MARKET_GATE` in `cardlog.py` restricts CONVICTION to totals, the only market with a forward
+record (`pin_move` totals 21-3, n=24). Leans are still logged and graded so the gate stays
+measurable. Widening `MARKET_GATE` moves the holdout.
+
+Also: the CONVICTION label was **anti-predictive** that week — CONVICTION 5-9, LEAN 2-2.
+And **CAR@TB −3 was a conviction play that lost by 18** while the line-value CONFLICT rule
+declined it (`propwatch-line-value-run67.md`). Two systems disagreed on one game and the
+line-value rule was right. An earlier note in the ledger claiming CAR@TB "was never a card
+play" was wrong; run67's "won 38-20" was the *declined* side winning.
+
 ## The register
 
 `claude/propwatch-idea-register.md`, printed on every grader run. Items marked RECORDED
