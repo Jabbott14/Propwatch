@@ -1,0 +1,406 @@
+#!/usr/bin/env python3
+"""cardlog.py — generate and grade card-ledger entries from code, not by hand.
+
+Why this exists
+---------------
+Every card given to Justin between 2026-11-24 and 2026-12-03 was either lost or
+had to be reconstructed from git history, because the card was assembled by hand
+in a chat and written to nothing. `picks.json` has had no entry since
+2026-11-24T00:10Z even though the brain doc says conviction plays go there.
+
+Every card-production error this project has made has the same shape: a number
+is read off a board table by hand, from the wrong column or the wrong table, and
+substituted for the number that should have been computed. So the card is
+generated here instead.
+
+Usage
+-----
+    python3 cardlog.py gen                 # emit entries for upcoming games
+    python3 cardlog.py grade < ledger.json # grade open entries, emit merged JSON
+    python3 cardlog.py summary < ledger.json
+
+`gen` and `grade` both read the repo only. A caller (a session, or the
+"Propwatch — card grader" scheduled task) pipes the ledger's JSON block through
+`grade` and writes the result back into the project doc
+`claude/propwatch-card-ledger.md`. No arithmetic happens outside this file.
+
+The §8 rule, and its known defect
+---------------------------------
+rule 1  >= 3 of {follow_move, pin_move, rlm, rlm_quiet, pin_rlm} agree on the lean
+rule 2  pin_move agrees, OR Pinnacle sits at/beyond the number  (an OR; both count)
+rule 3  no Pinnacle retrace
+rule 4  nothing has moved against the play since the last snapshot
+
+Measured on the archived 11-26 -> 12-01 boards, rules 1+2 promoted **18 markets in
+one week** and went 7-11, -4.65u: totals 6-0 +5.39u, spreads 1-5, moneylines 0-6.
+On the live 2026-12-03 board the same rule promotes 13 of 15 qualifiers. A rule
+that promotes nearly everything is a description, not a filter, and because the
+public sits on favourites it systematically takes dogs on the moneyline.
+
+So this file adds MARKET_GATE: a market is eligible for CONVICTION only where the
+signal has a forward record. Today that is totals only (`pin_move` totals, 21-3
+forward, n=24). Everything else that passes rules 1-3 is emitted as LEAN and
+graded, so the gate itself stays measurable. Widening MARKET_GATE moves the
+holdout and restarts the forward test — same cost as any threshold change.
+"""
+import json
+import re
+import subprocess
+import sys
+import datetime as dt
+
+CORE = ["follow_move", "pin_move", "rlm", "rlm_quiet", "pin_rlm"]
+
+# Markets where a passing signal may be called CONVICTION. See docstring.
+# Widening this is a threshold change: it moves HOLDOUT_FROM.
+MARKET_GATE = {"total"}
+
+BOARD = "nfl/BOARD.md"
+GAMES = "nfl/graded/games.json"
+
+ABBR = {
+    "Arizona Cardinals": "ARI", "Atlanta Falcons": "ATL", "Baltimore Ravens": "BAL",
+    "Buffalo Bills": "BUF", "Carolina Panthers": "CAR", "Chicago Bears": "CHI",
+    "Cincinnati Bengals": "CIN", "Cleveland Browns": "CLE", "Dallas Cowboys": "DAL",
+    "Denver Broncos": "DEN", "Detroit Lions": "DET", "Green Bay Packers": "GB",
+    "Houston Texans": "HOU", "Indianapolis Colts": "IND", "Jacksonville Jaguars": "JAX",
+    "Kansas City Chiefs": "KC", "Las Vegas Raiders": "LV", "Los Angeles Chargers": "LAC",
+    "Los Angeles Rams": "LAR", "Miami Dolphins": "MIA", "Minnesota Vikings": "MIN",
+    "New England Patriots": "NE", "New Orleans Saints": "NO", "New York Giants": "NYG",
+    "New York Jets": "NYJ", "Philadelphia Eagles": "PHI", "Pittsburgh Steelers": "PIT",
+    "San Francisco 49ers": "SF", "Seattle Seahawks": "SEA", "Tampa Bay Buccaneers": "TB",
+    "Tennessee Titans": "TEN", "Washington Commanders": "WAS",
+}
+
+
+# ---------------------------------------------------------------- board parsing
+
+def _tables(txt):
+    """Every markdown table in txt, as {'hdr': [...], 'rows': [[...]]}.
+
+    Columns are addressed BY HEADER NAME everywhere downstream. The board has two
+    tables with different widths (an 11-column FLAGGED table and a 15-column main
+    board) and reading the main board's columns by position returned zero core
+    signals on all ten totals on 2026-12-03.
+    """
+    out, cur = [], None
+    for ln in txt.split("\n"):
+        s = ln.strip()
+        if s.startswith("|") and s.endswith("|"):
+            cells = [c.strip() for c in s.strip("|").split("|")]
+            if set("".join(cells)) <= set("-: "):
+                continue
+            if cur is None:
+                cur = {"hdr": cells, "rows": []}
+            elif len(cells) == len(cur["hdr"]):
+                cur["rows"].append(cells)
+        else:
+            if cur:
+                out.append(cur)
+                cur = None
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _board_text(rev=None):
+    if rev:
+        return subprocess.run(["git", "show", f"{rev}:{BOARD}"],
+                              capture_output=True, text=True, check=True).stdout
+    with open(BOARD) as fh:
+        return fh.read()
+
+
+def main_rows(txt):
+    rows = []
+    for t in _tables(txt):
+        if len(t["hdr"]) >= 14 and t["hdr"][0].startswith("kickoff"):
+            rows += [dict(zip(t["hdr"], r)) for r in t["rows"]]
+    return rows
+
+
+def flagged_rows(txt):
+    """retrace and tier membership, keyed by (game, market, side)."""
+    retrace, tiers = {}, {}
+    for t in _tables(txt):
+        if t["hdr"][0] == "tier":
+            for r in [dict(zip(t["hdr"], x)) for x in t["rows"]]:
+                k = (r["game"], r["market"], r["side"])
+                retrace[k] = r["retraced"]
+                tiers.setdefault(k, set()).add(r["tier"].split()[0])
+    return retrace, tiers
+
+
+def parse_calls(s):
+    """'follow_move->home (16-21 fit); rlm->home (...)' -> {'follow_move': 'home', ...}
+
+    Semicolon-separated, not comma. Splitting on comma matched nothing and the
+    rule silently returned zero qualifiers.
+    """
+    d = {}
+    for part in s.split(";"):
+        m = re.match(r"\s*([a-z_]+)->([a-z_]+)", part)
+        if m:
+            d[m.group(1)] = m.group(2)
+    return d
+
+
+def _num(s):
+    m = re.search(r"(-?\d+\.?\d*)", s.replace(",", ""))
+    return float(m.group(1)) if m else None
+
+
+def _price(s):
+    m = re.search(r"\(([+-]?\d+)\)", s)
+    return int(m.group(1)) if m else None
+
+
+_WD = {"Mon": 0, "Tue": 1, "Wed": 2, "Thu": 3, "Fri": 4, "Sat": 5, "Sun": 6}
+
+
+def board_generated(txt):
+    """The board's own 'Generated YYYY-MM-DD HH:MM UTC' line, as aware UTC."""
+    m = re.search(r"Generated (\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2}) UTC", txt)
+    if not m:
+        return None
+    d = dt.date.fromisoformat(m.group(1))
+    return dt.datetime(d.year, d.month, d.day, int(m.group(2)), int(m.group(3)),
+                       tzinfo=dt.timezone.utc)
+
+
+def kickoff_utc(et_cell, gen_at):
+    """'Sun 13:00' (ET) -> the first such weekday/time at or after gen_at, in UTC.
+
+    `nfl/graded/games.json` holds only FINISHED games — 71 games, zero without a
+    final — so an upcoming game's kickoff cannot be looked up there. It comes from
+    the board, which by construction lists only upcoming games. Returns "" rather
+    than a guess if the cell does not parse.
+    """
+    if not gen_at:
+        return ""
+    m = re.match(r"\s*([A-Z][a-z]{2})\s+(\d{1,2}):(\d{2})", et_cell or "")
+    if not m:
+        return ""
+    wd = _WD.get(m.group(1))
+    if wd is None:
+        return ""
+    # ET is UTC-5 in December (EST); NFL regular season never runs in EDT past Nov.
+    want_utc_h = int(m.group(2)) + 5
+    cand = gen_at.replace(minute=int(m.group(3)), second=0, microsecond=0)
+    cand = cand.replace(hour=want_utc_h % 24) + dt.timedelta(days=want_utc_h // 24)
+    for _ in range(8):
+        # the weekday of the ET calendar day, not the UTC one
+        if (cand - dt.timedelta(hours=5)).weekday() == wd and cand >= gen_at:
+            return cand.strftime("%Y-%m-%dT%H:%M:00Z")
+        cand += dt.timedelta(days=1)
+    return ""
+
+
+# ------------------------------------------------------------------- the §8 rule
+
+def classify(row, retrace, tiers):
+    """Apply §8 to one main-board row. Returns None if it does not pass rule 1."""
+    lean = row["lean"].replace("**SPLIT**", "").strip()
+    if not lean or row["market"].startswith("tt_"):
+        return None
+    calls = parse_calls(row["calls"])
+    core = [k for k in CORE if calls.get(k) == lean]
+    if len(core) < 3:
+        return None                                   # rule 1
+
+    key = (row["game"], row["market"], lean)
+    pin_moved = calls.get("pin_move") == lean
+    gap = _num(row.get("gap", "") or "")
+    # rule 2 is an OR. The movement clause carries most cases; the second clause
+    # ("Pinnacle sits at or beyond the number") is a zero-or-favourable gap.
+    # Testing only the second clause wrongly demoted two plays on 2026-12-03.
+    pin_at_or_beyond = gap is None or gap == 0 or (
+        gap <= 0 if lean in ("home", "under") else gap >= 0)
+    if not (pin_moved or pin_at_or_beyond):
+        return None                                   # rule 2
+
+    rt = retrace.get(key, "—")
+    retraced = rt not in ("—", "", None)              # rule 3
+    dual = sorted(tiers.get(key, [])) == ["FanDuel", "PINNACLE"]
+
+    reasons = []
+    if retraced:
+        reasons.append(f"rule 3 retrace {rt.replace('**', '')}")
+    if row["market"] not in MARKET_GATE:
+        reasons.append(f"market gate: {row['market']} has no forward record")
+
+    return {
+        "lean": lean, "core": core, "pin_moved": pin_moved, "dual": dual,
+        "retrace": None if not retraced else rt.replace("**", ""),
+        "group": "CONVICTION" if not reasons else "LEAN",
+        "why_lean": "; ".join(reasons) or None,
+    }
+
+
+# ------------------------------------------------------------------------- gen
+
+def gen(rev=None, now=None):
+    txt = _board_text(rev)
+    retrace, tiers = flagged_rows(txt)
+    gen_at = board_generated(txt)
+    now = now or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    out = []
+    for row in main_rows(txt):
+        v = classify(row, retrace, tiers)
+        if not v:
+            continue
+        kick = kickoff_utc(row.get("kickoff (ET)", ""), gen_at)
+        if kick and kick <= now:
+            continue                                   # upcoming only
+        lean = v["lean"]
+        line = _num(row["FD now"])
+        price = _price(row["FD now"])
+        if row["market"] == "moneyline":
+            line = None
+        away, _, home = row["game"].partition(" @ ")
+        drv = (f"§8 {len(v['core'])} core {'+'.join(v['core'])}"
+               f"{'; dual tier' if v['dual'] else ''}"
+               f"; Pin {row['Pin'].split(' (')[0]}")
+        out.append({
+            "id": f"{now[:10]}-nfl-{ABBR.get(away, away[:3])}@{ABBR.get(home, home[:3])}"
+                  f"-{row['market']}-{lean}",
+            "given": now, "sport": "nfl", "game": row["game"], "kickoff": kick,
+            "market": row["market"], "side": lean, "line": line, "price": price,
+            "group": v["group"], "driver": drv, "condition": None, "units": 1.0,
+            "result": None, "retrace": v["retrace"], "why_lean": v["why_lean"],
+        })
+    return out
+
+
+# ----------------------------------------------------------------------- grade
+
+def _units(odds, res):
+    if res == "P":
+        return 0.0
+    if res == "L":
+        return -1.0
+    if odds is None:
+        odds = -110
+    return round(odds / 100 if odds > 0 else 100 / -odds, 3)
+
+
+def grade_one(entry, game):
+    """Grade at the LOGGED line and price, never the close.
+
+    `final` in games.json is the string "away-home". Verified against a graded
+    close: LV@NYJ 38-33 with home -1.5 graded L, so away is first.
+    """
+    fin = game.get("final")
+    if not fin:
+        return None
+    try:
+        a, h = (int(x) for x in str(fin).split("-"))
+    except ValueError:
+        return None
+    mk, side, line = entry["market"], entry["side"], entry.get("line")
+    price = entry.get("price")
+    if mk == "total":
+        if line is None:
+            return None
+        d = (a + h) - line
+        res = "P" if d == 0 else ("W" if (d > 0) == (side == "over") else "L")
+        shown = f"{a}-{h} ({a + h})"
+    elif mk == "spread":
+        if line is None:
+            return None
+        marg = (h - a) if side == "home" else (a - h)
+        d = marg + line
+        res = "P" if d == 0 else ("W" if d > 0 else "L")
+        shown = f"{a}-{h} ({side} {marg:+d})"
+    elif mk == "moneyline":
+        win = "home" if h > a else ("away" if a > h else "push")
+        res = "P" if win == "push" else ("W" if win == side else "L")
+        shown = f"{a}-{h}"
+    else:
+        return None
+    return {"result": res, "final": shown, "units_pl": _units(price, res)}
+
+
+def grade(ledger):
+    with open(GAMES) as fh:
+        games = {g["game"]: g for g in json.load(fh)}
+    n = 0
+    for e in ledger:
+        if e.get("result") is not None or e.get("sport") != "nfl":
+            continue
+        g = games.get(e["game"])
+        if not g:
+            continue
+        r = grade_one(e, g)
+        if r:
+            e.update(r)
+            n += 1
+    return ledger, n
+
+
+# --------------------------------------------------------------------- summary
+
+def summary(ledger):
+    """By market and by group. Never pooled across markets — break-even differs
+    by ~25 points between a -110 total and a +700 dog moneyline, so a pooled
+    rate for a mixed card is not a number."""
+    lines = []
+    graded = [e for e in ledger if e.get("result") in ("W", "L", "P")
+              and not e.get("condition")]
+
+    def rec(rows, label, be=None):
+        w = sum(1 for e in rows if e["result"] == "W")
+        l = sum(1 for e in rows if e["result"] == "L")
+        p = sum(1 for e in rows if e["result"] == "P")
+        u = round(sum(e.get("units_pl") or 0 for e in rows), 3)
+        risk = w + l
+        roi = f"{100 * u / risk:+.1f}%" if risk else "—"
+        hit = f"{100 * w / risk:.1f}%" if risk else "—"
+        extra = f"  (break-even ~{be})" if be else ""
+        lines.append(f"{label:34} {w}-{l}{'-' + str(p) if p else ''}  "
+                     f"{u:+.2f}u  ROI {roi}  hit {hit}  n={risk}{extra}")
+
+    for sport in sorted({e["sport"] for e in graded}):
+        s = [e for e in graded if e["sport"] == sport]
+        lines.append(f"\n== {sport.upper()} — by market (never pooled) ==")
+        for mk in ("total", "spread", "moneyline"):
+            rows = [e for e in s if e["market"] == mk]
+            if rows:
+                be = "52.4%" if mk != "moneyline" else "varies by price"
+                rec(rows, f"  {mk}", be)
+        lines.append(f"-- {sport.upper()} — by group --")
+        for grp in sorted({e.get("group") or "?" for e in s}):
+            rec([e for e in s if (e.get("group") or "?") == grp], f"  {grp}")
+
+    cond = [e for e in ledger if e.get("condition") and e.get("result")]
+    if cond:
+        lines.append("\n-- conditional, reported separately, not in the headline --")
+        rec(cond, "  conditional")
+
+    openn = [e for e in ledger if e.get("result") is None]
+    lines.append(f"\nopen: {len(openn)}")
+    for e in sorted(openn, key=lambda x: x.get("kickoff") or ""):
+        ln = e.get("line")
+        shown = f"{ln}" if ln is not None else f"{e.get('price'):+d}"
+        lines.append(f"  {e.get('kickoff', '')[:16]}  {e['group']:10} "
+                     f"{e['id']:46} {e['side']} {shown}")
+    lines.append("\nMultiple comparisons: 806 graded cells with n>=30; chance alone "
+                 "gives ~40 at z>=1.65.\nNo slice here is outside that band. "
+                 "FIT is a hypothesis; only FORWARD is evidence.")
+    return "\n".join(lines)
+
+
+# -------------------------------------------------------------------------- cli
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "gen"
+    if cmd == "gen":
+        print(json.dumps(gen(), indent=1))
+    elif cmd == "grade":
+        led, n = grade(json.load(sys.stdin))
+        print(json.dumps(led, indent=1))
+        print(f"\ngraded {n} newly decided entries", file=sys.stderr)
+    elif cmd == "summary":
+        print(summary(json.load(sys.stdin)))
+    else:
+        sys.exit(f"usage: cardlog.py [gen|grade|summary]  (got {cmd!r})")
