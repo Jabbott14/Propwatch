@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-03 07:08 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-03 12:10 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -50,12 +50,12 @@ This is analysis, not picks.
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | 2h\|tt\|away | over | 8.5 | 7.5 |  |  |  | -111 | follow_move->over (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Detroit Lions @ Atlanta Falcons | 2h\|tt\|away | over | 14.5 | 13.5 |  |  |  | 108 | follow_move->over (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Green Bay Packers @ New Orleans Saints | 2h\|tt\|away | under | 12.5 | 13.5 |  |  |  | -108 | follow_move->under (91-87-10 fit · 124-91-4 fwd) |
-| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | 2h\|tt\|home | under | 12.5 | 13.5 |  |  |  | -118 | follow_move->under (91-87-10 fit · 124-91-4 fwd) |
+| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | 2h\|tt\|home | under | 11.5 | 13.5 |  |  |  | -108 | follow_move->under (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Washington Commanders @ Tennessee Titans | 2h\|tt\|home | under | 9.5 | 10.5 |  |  |  | 106 | follow_move->under (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | 2h\|tt\|home | under | 10.5 | 11.5 |  |  |  | -113 | follow_move->under (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Detroit Lions @ Atlanta Falcons | 2h\|tt\|home | over | 13.5 | 12.5 |  |  |  | 102 | follow_move->over (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | San Francisco 49ers @ New York Giants | 2h\|tt\|home | under | 9.5 | 9.5 |  |  |  | -102 | fd_juice->under (37-40 fit · 35-34 fwd) |
-| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | q4\|ml | away | 102 | -134 |  |  |  | 102 | follow_move->away (91-87-10 fit · 124-91-4 fwd) |
+| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | q4\|ml | away | 104 | -134 |  |  |  | 104 | follow_move->away (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Washington Commanders @ Tennessee Titans | q4\|ml | home | 120 | 126 |  |  |  | 120 | follow_move->home (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | q4\|ml | away | 138 | -176 |  |  |  | 138 | follow_move->away (91-87-10 fit · 124-91-4 fwd) |
 | Sun 13:00 | Detroit Lions @ Atlanta Falcons | q4\|ml | away | -142 | 112 |  |  |  | -142 | follow_move->away (91-87-10 fit · 124-91-4 fwd) |
@@ -123,7 +123,7 @@ This is analysis, not picks.
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | 1h\|spread | away | 3.5 | -4.5 | -4.0 | 0.5 | $500 | 100 | follow_move->away (91-87-10 fit · 124-91-4 fwd); pin_value->home (53-47 fit · 26-41 fwd) |
 | Sun 13:00 | Green Bay Packers @ New Orleans Saints | 1h\|spread | home | 3.5 | 3.5 | 4.0 | -0.5 | $500 | -110 | fd_juice->home (37-40 fit · 35-34 fwd); pin_value->away (53-47 fit · 26-41 fwd) |
 | Sun 13:00 | San Francisco 49ers @ New York Giants | 1h\|spread | away | -3.5 | 3.5 | 3.5 |  | $500 | -120 | fd_juice->away (37-40 fit · 35-34 fwd); pin_price->home (5-12 fit · 7-12 fwd) |
-| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | 1h\|total | under | 23.5 | 23.5 | 24.0 | -0.5 | $500 | -120 | fd_juice->under (37-40 fit · 35-34 fwd); pin_value->over (53-47 fit · 26-41 fwd) |
+| Sun 13:00 | Jacksonville Jaguars @ Chicago Bears | 1h\|total | under | 23.5 | 23.5 | 24.0 | -0.5 | $500 | -125 | fd_juice->under (37-40 fit · 35-34 fwd); pin_value->over (53-47 fit · 26-41 fwd) |
 | Sun 13:00 | Washington Commanders @ Tennessee Titans | 1h\|total | under | 22.5 | 23.5 | 24.0 | -1.5 | $500 | -110 | follow_move->under (91-87-10 fit · 124-91-4 fwd); pin_value->over (53-47 fit · 26-41 fwd) |
 | Sun 13:00 | Detroit Lions @ Atlanta Falcons | 1h\|total | over | 27.5 | 25.5 | 26.5 | 1.0 | $500 | 105 | follow_move->over (91-87-10 fit · 124-91-4 fwd); pin_value->under (53-47 fit · 26-41 fwd) |
 | Sun 13:00 | Green Bay Packers @ New Orleans Saints | 1h\|total | under | 21.5 | 22.5 | 22.0 | -0.5 | $500 | -110 | follow_move->under (91-87-10 fit · 124-91-4 fwd); pin_value->over (53-47 fit · 26-41 fwd) |
