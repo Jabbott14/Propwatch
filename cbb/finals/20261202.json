@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401906763": {
+  "as": 68,
+  "away": "Alabama Crimson Tide",
+  "away_abbr": "ALA",
+  "date": "2026-12-03T02:15Z",
+  "h1a": 27,
+  "h1h": 58,
+  "home": "Miami Hurricanes",
+  "home_abbr": "MIA",
+  "hs": 101,
+  "neutral": false,
+  "ot": false
+ },
+ "401906795": {
+  "as": 80,
+  "away": "Georgia Tech Yellow Jackets",
+  "away_abbr": "GT",
+  "date": "2026-12-03T02:15Z",
+  "h1a": 37,
+  "h1h": 46,
+  "home": "Mississippi State Bulldogs",
+  "home_abbr": "MSST",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
  "401909518": {
   "as": 82,
   "away": "UMass Lowell River Hawks",
@@ -194,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917955": {
+  "as": 67,
+  "away": "Austin Peay Governors",
+  "away_abbr": "APSU",
+  "date": "2026-12-03T02:00Z",
+  "h1a": 36,
+  "h1h": 44,
+  "home": "Wyoming Cowboys",
+  "home_abbr": "WYO",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401917985": {
   "as": 78,
   "away": "UL Monroe Warhawks",
@@ -204,6 +243,19 @@
   "home": "Lamar Cardinals",
   "home_abbr": "LAM",
   "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401918058": {
+  "as": 78,
+  "away": "California Golden Bears",
+  "away_abbr": "CAL",
+  "date": "2026-12-03T02:00Z",
+  "h1a": 33,
+  "h1h": 39,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "hs": 74,
   "neutral": false,
   "ot": false
  },
@@ -230,6 +282,19 @@
   "home": "South Florida Bulls",
   "home_abbr": "USF",
   "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401919008": {
+  "as": 94,
+  "away": "Tulane Green Wave",
+  "away_abbr": "TULN",
+  "date": "2026-12-03T01:30Z",
+  "h1a": 41,
+  "h1h": 34,
+  "home": "Southern Miss Golden Eagles",
+  "home_abbr": "USM",
+  "hs": 84,
   "neutral": false,
   "ot": false
  },
