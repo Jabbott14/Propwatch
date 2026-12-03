@@ -37,5 +37,31 @@
   "hs": 83,
   "neutral": false,
   "ot": false
+ },
+ "401920359": {
+  "as": 48,
+  "away": "Harvard Crimson",
+  "away_abbr": "HARV",
+  "date": "2026-12-02T23:00Z",
+  "h1a": 20,
+  "h1h": 31,
+  "home": "New Hampshire Wildcats",
+  "home_abbr": "UNH",
+  "hs": 55,
+  "neutral": false,
+  "ot": false
+ },
+ "401926208": {
+  "as": 49,
+  "away": "Piedmont Lions",
+  "away_abbr": "PDMT",
+  "date": "2026-12-02T23:00Z",
+  "h1a": 34,
+  "h1h": 63,
+  "home": "Western Carolina Catamounts",
+  "home_abbr": "WCU",
+  "hs": 117,
+  "neutral": false,
+  "ot": false
  }
 }
