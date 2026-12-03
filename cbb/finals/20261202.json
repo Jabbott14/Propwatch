@@ -181,6 +181,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911460": {
+  "as": 64,
+  "away": "Pacific Tigers",
+  "away_abbr": "PAC",
+  "date": "2026-12-03T03:00Z",
+  "h1a": 22,
+  "h1h": 42,
+  "home": "Nevada Wolf Pack",
+  "home_abbr": "NEV",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401912216": {
   "as": 81,
   "away": "American University Eagles",
@@ -204,6 +217,19 @@
   "home": "Army Black Knights",
   "home_abbr": "ARMY",
   "hs": 58,
+  "neutral": false,
+  "ot": false
+ },
+ "401917556": {
+  "as": 76,
+  "away": "Fresno State Bulldogs",
+  "away_abbr": "FRES",
+  "date": "2026-12-03T03:00Z",
+  "h1a": 34,
+  "h1h": 52,
+  "home": "Santa Clara Broncos",
+  "home_abbr": "SCU",
+  "hs": 101,
   "neutral": false,
   "ot": false
  },
@@ -480,6 +506,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920811": {
+  "as": 72,
+  "away": "Stanford Cardinal",
+  "away_abbr": "STAN",
+  "date": "2026-12-03T02:15Z",
+  "h1a": 31,
+  "h1h": 34,
+  "home": "Texas A&M Aggies",
+  "home_abbr": "TA&M",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401920860": {
   "as": 86,
   "away": "UNC Wilmington Seahawks",
@@ -542,6 +581,19 @@
   "home": "South Carolina Upstate Spartans",
   "home_abbr": "UPST",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401921066": {
+  "as": 75,
+  "away": "UNLV Rebels",
+  "away_abbr": "UNLV",
+  "date": "2026-12-03T03:00Z",
+  "h1a": 33,
+  "h1h": 26,
+  "home": "San Francisco Dons",
+  "home_abbr": "SF",
+  "hs": 58,
   "neutral": false,
   "ot": false
  },
@@ -828,6 +880,19 @@
   "home": "Texas State Bobcats",
   "home_abbr": "TXST",
   "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401929187": {
+  "as": 70,
+  "away": "Eastern Oregon Mountaineers",
+  "away_abbr": "EOU",
+  "date": "2026-12-03T03:00Z",
+  "h1a": 33,
+  "h1h": 51,
+  "home": "Gonzaga Bulldogs",
+  "home_abbr": "GONZ",
+  "hs": 113,
   "neutral": false,
   "ot": false
  },
