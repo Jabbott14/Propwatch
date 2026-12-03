@@ -1,42 +1,42 @@
 {
- "run_utc": "2026-12-03T01:06:59Z",
- "cycle": 5,
+ "run_utc": "2026-12-03T04:06:58Z",
+ "cycle": 3,
  "heavy": true,
  "games": 15,
- "rows": 3652,
- "props_gz": 37586,
+ "rows": 3780,
+ "props_gz": 38910,
  "pulls_ok": 105,
  "pulls_fail": 0,
- "elapsed_min": 241.2,
- "next_kickoff_h": 24.2,
+ "elapsed_min": 120.7,
+ "next_kickoff_h": 21.2,
  "cadence_min": 60,
  "closing_window": false,
  "pin_signals": 15,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 451486,
-   "gz": 23631
+   "bytes": 451489,
+   "gz": 23659
   },
   {
    "name": "fanduel",
-   "bytes": 1409941,
-   "gz": 98154
+   "bytes": 1427422,
+   "gz": 99004
   },
   {
    "name": "pin_prices",
-   "bytes": 679629,
-   "gz": 30993
+   "bytes": 679318,
+   "gz": 31203
   },
   {
    "name": "pin_matchups",
-   "bytes": 1339626,
-   "gz": 43640
+   "bytes": 1337814,
+   "gz": 44175
   },
   {
    "name": "sbr",
-   "bytes": 493541,
-   "gz": 49477
+   "bytes": 493505,
+   "gz": 49450
   },
   {
    "name": "vsin",
@@ -48,13 +48,13 @@
   },
   {
    "name": "sbr_totals",
-   "bytes": 493165,
-   "gz": 49348
+   "bytes": 493171,
+   "gz": 49298
   },
   {
    "name": "espn",
-   "bytes": 254452,
-   "gz": 20310
+   "bytes": 254468,
+   "gz": 20293
   }
  ]
 }
