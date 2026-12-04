@@ -1,0 +1,40 @@
+{
+ "probed": "2026-12-04T19:54Z",
+ "game_id": 291008,
+ "event_id": 291008,
+ "results": [
+  {
+   "url": "https://api.actionnetwork.com/web/v2/markets/event/291008/history",
+   "status": 200,
+   "bytes": 280708,
+   "timestamps": 2812,
+   "sample": "{\"15\":{\"event\":{\"total\":[{\"outcome_id\":\"2670621341\",\"market_id\":\"21805912\",\"event_type\":\"game\",\"event_id\":291008,\"book_id\":15,\"type\":\"total\",\"side\":\"under\",\"period\":\"event\",\"odds\":-113,\"value\":43.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"money\":{\"value\":0,\"percent\":29},\"tickets\":{\"value\":0,\"percent\":31}},\"odds_coefficient_score\":-10000,\"history\":[{\"odds\":-110,\"value\":4",
+   "looks_like_history": true
+  },
+  {
+   "url": "https://api.actionnetwork.com/web/v1/games/291008/line_movement",
+   "status": null,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://api.actionnetwork.com/web/v2/games/291008/line_movement",
+   "status": null,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://api.actionnetwork.com/web/v2/games/291008/history",
+   "status": null,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://api.actionnetwork.com/web/v2/odds/history?event_id=291008",
+   "status": null,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&event_id=291008&include=line_history",
+   "status": null,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  }
+ ]
+}
