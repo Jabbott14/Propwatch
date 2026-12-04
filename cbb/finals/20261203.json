@@ -25,6 +25,71 @@
   "neutral": false,
   "ot": false
  },
+ "401911526": {
+  "as": 98,
+  "away": "UC Davis Aggies",
+  "away_abbr": "UCD",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 42,
+  "h1h": 51,
+  "home": "North Dakota State Bison",
+  "home_abbr": "NDSU",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401913417": {
+  "as": 74,
+  "away": "Idaho Vandals",
+  "away_abbr": "IDHO",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 37,
+  "h1h": 25,
+  "home": "Northern Colorado Bears",
+  "home_abbr": "UNCO",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401913418": {
+  "as": 86,
+  "away": "Idaho State Bengals",
+  "away_abbr": "IDST",
+  "date": "2026-12-04T01:30Z",
+  "h1a": 52,
+  "h1h": 22,
+  "home": "Southern Utah Thunderbirds",
+  "home_abbr": "SUU",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401913419": {
+  "as": 80,
+  "away": "Montana Grizzlies",
+  "away_abbr": "MONT",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 35,
+  "h1h": 30,
+  "home": "Northern Arizona Lumberjacks",
+  "home_abbr": "NAU",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401913420": {
+  "as": 77,
+  "away": "Weber State Wildcats",
+  "away_abbr": "WEB",
+  "date": "2026-12-04T02:00Z",
+  "h1a": 38,
+  "h1h": 41,
+  "home": "Utah Tech Trailblazers",
+  "home_abbr": "UTU",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401916292": {
   "as": 57,
   "away": "Western Illinois Leathernecks",
@@ -155,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925068": {
+  "as": 77,
+  "away": "UT Rio Grande Valley Vaqueros",
+  "away_abbr": "RGV",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 44,
+  "h1h": 26,
+  "home": "Nicholls Colonels",
+  "home_abbr": "NICH",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401925752": {
   "as": 47,
   "away": "Mitchell Mariners",
@@ -178,6 +256,32 @@
   "home": "Southeast Missouri State Redhawks",
   "home_abbr": "SEMO",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401928391": {
+  "as": 71,
+  "away": "Grambling Tigers",
+  "away_abbr": "GRAM",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 30,
+  "h1h": 35,
+  "home": "Howard Bison",
+  "home_abbr": "HOW",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401928626": {
+  "as": 69,
+  "away": "Missouri State Bears",
+  "away_abbr": "MOST",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 28,
+  "h1h": 46,
+  "home": "Arkansas State Red Wolves",
+  "home_abbr": "ARST",
+  "hs": 89,
   "neutral": false,
   "ot": false
  }
