@@ -47,9 +47,39 @@ next to any new cell before calling it a finding.
 
 ## What is known
 
-**No signal has demonstrated an edge, in-sample or out.** The strongest-looking one
-(`pin_value`, 108-68 in CBB first halves, survived three attempts to break it) went
-**8-11, −20.6%** forward. That is the project's single most important data point.
+**This section said "no signal has demonstrated an edge, in-sample or out" for ten runs
+while the scorecard said otherwise. The line-value runs flagged it every run from 68 to 75
+and nobody fixed the sentence. It is corrected here. The claim is true for SPREADS and
+false for TOTALS, and the split is the single most useful thing in the scorecard.**
+
+Fresh at `nfl/SCORECARD.md` 2026-12-04 08:32Z, 72 graded games, holdout `2026-11-21`,
+CLOSE rows, **forward (evidence)**:
+
+| signal | NFL SPREAD | NFL TOTAL |
+|---|---|---|
+| `pin_move` | **5-16, 23.8%, −11.29u, −53.8%** | **22-3, 88.0%, +16.93u, +67.7%** |
+| `follow_move` | 8-18-1, 30.8%, −10.42u, −38.6% | 18-4, 81.8%, +12.42u, +56.5% |
+| `rlm` | 3-11-1, 21.4%, −8.06u, −53.7% | 10-3, 76.9%, +6.15u, +47.3% |
+| `rlm_quiet` | 3-10-1, 23.1%, −7.06u, −50.4% | 10-3, 76.9%, +6.15u, +47.3% |
+| `pin_rlm` / `rlm_ratio` | 0-3 each, −100% | 1-0 each (n=1) |
+| `money_moving` | 9-16-1, 36.0%, −29.6% | 17-11, 60.7%, +15.4% |
+| `sharp_gap` | 10-14-1, 41.7%, −18.7% | 13-12, 52.0%, −0.3% |
+| `money_level` | 14-13-1, 51.9%, −1.6% | 15-14, 51.7%, −1.3% |
+| `pin_value` | **7-4, 63.6%, +2.24u, +20.4%** | 9-6, 60.0%, +12.7% |
+
+**Every divergence-driven spread cell is negative in BOTH halves, and fit and forward
+agree.** No fit/forward inversion on NFL spreads is *stronger* evidence of no edge than
+either half alone. The same signal family is the best thing on the board for totals. So
+**the market, not the signal, is the variable that matters** — and the signal that looks
+strongest is the one to distrust most on spreads.
+
+`pin_value` is the only positive spread cell, and it is also the project's cautionary
+tale: 108-68 in CBB first halves, survived three attempts to break it in-sample —
+corrected base rate, corrected sample, outlier strip at z = +2.07 — then went **8-11,
+−20.6%** forward. A number that survived every in-sample check and died out of sample.
+**Treat its +20.4% on n=11 as the shape that has already failed once here.**
+
+Nothing has 30 decided forward outcomes. Everything above is inside the 806-cell band.
 
 Closed with evidence — do not relitigate without new data: price gating, the dog angle,
 "line moved against the money" without checking whether Pinnacle led (0-for-17), hit

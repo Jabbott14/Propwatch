@@ -44,12 +44,40 @@ graded, so the gate itself stays measurable. Widening MARKET_GATE moves the
 holdout and restarts the forward test — same cost as any threshold change.
 """
 import json
+import os
 import re
 import subprocess
 import sys
 import datetime as dt
 
 CORE = ["follow_move", "pin_move", "rlm", "rlm_quiet", "pin_rlm"]
+
+
+def _watch():
+    """watch.py's pin_series/pin_verdict, imported lazily so `grade` never needs them."""
+    import importlib.util
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "watch.py")
+    spec = importlib.util.spec_from_file_location("_w", p)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def _pin_verdict(seq, side):
+    return _watch().pin_verdict(seq, side)
+
+
+def _series_for(pseries, game, market, side):
+    """The Pinnacle path for one board market. Sides are matched by TEAM name, and the
+    board writes "Away @ Home" with the same full names Pinnacle uses."""
+    if not pseries or market not in ("total", "spread"):
+        return None
+    away, _, home = game.partition(" @ ")
+    want = side if market == "total" else (home if side == "home" else away)
+    for k, s in pseries.items():
+        if k[2] == market and k[3] == want and {k[0], k[1]} == {away, home}:
+            return s
+    return None
 
 # Markets where a passing signal may be called CONVICTION. See docstring.
 # Widening this is a threshold change: it moves HOLDOUT_FROM.
@@ -198,8 +226,22 @@ def kickoff_utc(et_cell, gen_at):
 
 # ------------------------------------------------------------------- the §8 rule
 
-def classify(row, retrace, tiers):
-    """Apply §8 to one main-board row. Returns None if it does not pass rule 1."""
+def classify(row, retrace, tiers, pseries=None):
+    """Apply §8 to one main-board row. Returns None if it does not pass rule 1.
+
+    RULE 3 READS THE PINNACLE SERIES, NOT THE BOARD. The first version of this file
+    took `retraced` from nfl/BOARD.md's FLAGGED table, which lists only markets that
+    moved AGAINST the public — so a retrace in any other market was invisible. On
+    2026-12-03 that labelled GB@NO u43.5 a CONVICTION play while Pinnacle had actually
+    gone 44 -> 43 -> 43.5: it bottomed and came back, which rule 3 is supposed to kill.
+    It was caught by hand, which is exactly the failure this file exists to prevent — a
+    check reading an incomplete source. `pin_series()` covers every market in the
+    archive, so rule 3 now reads that and falls back to the board only when the series
+    has no rows for the market.
+
+    Note the board's `lean` is already the side being BET, unlike watch.py's BROKEN
+    items which are keyed on the PUBLIC's side. No flip here; do not add one.
+    """
     lean = row["lean"].replace("**SPLIT**", "").strip()
     if not lean or row["market"].startswith("tt_"):
         return None
@@ -219,13 +261,25 @@ def classify(row, retrace, tiers):
     if not (pin_moved or pin_at_or_beyond):
         return None                                   # rule 2
 
-    rt = retrace.get(key, "—")
-    retraced = rt not in ("—", "", None)              # rule 3
+    # rule 3, from the Pinnacle series where we have it
+    rt, src = retrace.get(key, "—"), "board"
+    retraced = rt not in ("—", "", None)
+    rt_note = rt.replace("**", "") if retraced else ""
+    seq = _series_for(pseries, row["game"], row["market"], lean) if pseries else None
+    if seq:
+        src = "pin_series"
+        _, verdict = _pin_verdict(seq, lean)
+        if "RETRACED" in verdict:
+            retraced = True
+            rt_note = verdict.split("RETRACED", 1)[1].split("off")[0].strip()
+        else:
+            retraced = False                 # the series is authoritative over the board
+            rt_note = ""
     dual = sorted(tiers.get(key, [])) == ["FanDuel", "PINNACLE"]
 
     reasons = []
     if retraced:
-        reasons.append(f"rule 3 retrace {rt.replace('**', '')}")
+        reasons.append(f"rule 3 retrace {rt_note} (via {src})")
     if row["market"] not in MARKET_GATE:
         reasons.append(f"market gate: {row['market']} has no forward record")
 
@@ -243,10 +297,20 @@ def gen(rev=None, now=None):
     txt = _board_text(rev)
     retrace, tiers = flagged_rows(txt)
     gen_at = board_generated(txt)
+    # Rule 3 needs the Pinnacle series, built once for the whole board. If the archive
+    # is unreadable this stays empty and classify() falls back to the board's FLAGGED
+    # column, which is incomplete -- the `via <source>` tag in `why_lean` says which was
+    # used, and that tag is what revealed this argument was never being passed.
+    try:
+        pseries = _watch().pin_series()
+    except Exception as e:                                   # never block card generation
+        print(f"warning: pin_series unavailable ({type(e).__name__}: {e}); "
+              f"rule 3 falls back to the board", file=sys.stderr)
+        pseries = {}
     now = now or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     out = []
     for row in main_rows(txt):
-        v = classify(row, retrace, tiers)
+        v = classify(row, retrace, tiers, pseries)
         if not v:
             continue
         kick = kickoff_utc(row.get("kickoff (ET)", ""), gen_at)
