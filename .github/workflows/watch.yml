@@ -1,0 +1,51 @@
+name: watch
+# Runs watch.py and commits WATCH.md + WATCH.json. Free; replaces metered session work.
+#
+# WHY THIS EXISTS. The line watch was a scheduled Claude task that ran 4x/day and took
+# ~20 minutes a run, because step 4 of its prompt -- "pull the Pinnacle series for that
+# market across snapshots, confirm the move is real, how long it has held, whether it has
+# retraced off its extreme, and what the limit is" -- was redone by hand, in a fresh
+# session, every single run. On 2026-12-03 that task was ~58% of the account's entire
+# scheduled usage, measured from the tasks' own run durations (19m 45s x 28 runs/week
+# against 2m 41s x 35 for the props watch).
+#
+# That work is deterministic, so it does not belong in a session. `pin_series()` and
+# `pin_verdict()` in watch.py now do it in ~3 seconds, here, for nothing. The scheduled
+# task reads the committed WATCH.json, and when `counts.broken` is 0 it stops without
+# analysing anything -- which is most runs.
+#
+# Hourly at :21, offset from collect (:07), collect_ncaaf (:11) and collect_cbb (:37) so
+# it reads a settled snapshot rather than racing a half-written one. Exits 0 always: a
+# gate that fails a run gets disabled, a file that gets committed gets read.
+on:
+  schedule:
+    - cron: "21 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: watch
+        # continue-on-error is deliberately NOT set here. collect.yml sets it on its
+        # steps, which is why the NFL collector could die silently for 9.7 hours and
+        # nothing surfaced. A failure in this job should be visible in the Actions tab.
+        run: python3 watch.py
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          git add WATCH.md WATCH.json
+          git diff --staged --quiet && exit 0
+          git commit -q -m "watch $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 1

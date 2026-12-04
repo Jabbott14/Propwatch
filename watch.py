@@ -128,6 +128,118 @@ def pin_now():
     return out, os.path.basename(pf[0]).replace(".json.gz", "")
 
 
+def pin_series(days=4):
+    """Pinnacle's PATH per market across every snapshot we hold, not just the latest.
+
+    This is step 4 of the scheduled line watch — "pull the Pinnacle series for that
+    market across snapshots, confirm the move is real, how long it has held, whether it
+    has retraced off its extreme, and what the limit is." It used to be redone by hand
+    in a Claude session on every run, which is why that task took ~20 minutes and was
+    ~58% of the account's scheduled usage. It is deterministic, so it belongs here: it
+    runs in GitHub Actions for free and the result is committed in WATCH.md.
+
+    Matchups are read from EVERY snapshot, not only the newest, because a matchup id
+    present in an older prices file may be absent from the latest matchups file.
+    Main lines only (`isAlternate` false, `period` 0). Sides keyed by TEAM NAME, never
+    the home/away label — Pinnacle lists some games in the opposite orientation to
+    Action Network.
+    """
+    mm = {}
+    for d in sorted(glob.glob(os.path.join(ROOT, "raw/pin_matchups/*")))[-days:]:
+        for f in sorted(glob.glob(os.path.join(d, "*.json.gz"))):
+            for m in (load_gz(f) or []):
+                if m.get("parentId") is not None or m["id"] in mm:
+                    continue
+                p = m.get("participants") or []
+                if len(p) != 2:
+                    continue
+                al = {x.get("alignment"): x.get("name") for x in p}
+                if len(al) == 2:
+                    mm[m["id"]] = {"away": al.get("away"), "home": al.get("home")}
+
+    paths = {}
+    for d in sorted(glob.glob(os.path.join(ROOT, "raw/pin_prices/*")))[-days:]:
+        for f in sorted(glob.glob(os.path.join(d, "*.json.gz"))):
+            ts = os.path.basename(f).replace(".json.gz", "")
+            for r in (load_gz(f) or []):
+                mid = r.get("matchupId")
+                if mid not in mm or r.get("isAlternate") or r.get("period") != 0:
+                    continue
+                if r.get("type") not in ("total", "spread"):
+                    continue
+                g = mm[mid]
+                lim = max([x.get("amount", 0) for x in (r.get("limits") or [])], default=0)
+                for p in (r.get("prices") or []):
+                    des = p.get("designation")
+                    k2 = des if r["type"] == "total" else g.get(des)
+                    if k2 is None or p.get("points") is None:
+                        continue
+                    key = (g["away"], g["home"], r["type"], k2)
+                    seq = paths.setdefault(key, [])
+                    # record only CHANGES, so a flat number does not bloat the path
+                    if not seq or seq[-1][1] != p["points"] or seq[-1][2] != p.get("price"):
+                        seq.append((ts, p["points"], p.get("price"), lim))
+    return paths
+
+
+def flip(mk, side, a, h):
+    """The side a BROKEN item is actually a bet ON.
+
+    A BROKEN market is keyed on the PUBLIC's side — >=65% of tickets and money are on
+    `side` and the number moved against it. The play is therefore the OTHER side, and
+    passing the public's side into the verdict inverts every reading: HOU@PIT's total
+    went 41 -> 38, a clean three points toward the under, and reading it as an `over`
+    made the extreme 41 and printed "RETRACED 3" for a move that had not retraced at
+    all. CLAUDE.md: "Be specific about units and sides. Sign errors on CLV have
+    happened." This is that error, caught by the number being absurd against the board.
+    """
+    if mk == "total":
+        return "under" if side == "over" else "over"
+    return h if side == a else a
+
+
+def pin_verdict(seq, side):
+    """Given one Pinnacle path, answer the questions step 4 asked by hand.
+
+    Returns (path_str, verdict). `side` is the side being BET (see flip): over/under or
+    a team name. A number that went out and came back is a finished move, not a signal
+    — that is the whole reason this is computed rather than eyeballed from the latest
+    snapshot.
+    """
+    if not seq:
+        return "no Pinnacle rows matched", "NO PIN DATA — this is evidence about the join, not about Pinnacle"
+    pts = [p for _, p, _, _ in seq]
+    first, cur = pts[0], pts[-1]
+    lim = seq[-1][3]
+    if side == "under":
+        extreme, favourable = min(pts), cur < first
+    elif side == "over":
+        extreme, favourable = max(pts), cur > first
+    else:
+        extreme, favourable = min(pts), cur < first      # side markets: toward the fav
+    retrace = round(abs(cur - extreme), 2)
+    # how many consecutive trailing changes have held the current number
+    held = 1
+    for i in range(len(seq) - 2, -1, -1):
+        if seq[i][1] == cur:
+            held += 1
+        else:
+            break
+    path = " -> ".join(f"{p:g}" for p in pts[-8:])
+    if len(pts) > 8:
+        path = "... " + path
+    bits = [f"{len(seq)} changes over {seq[0][0][:16]} -> {seq[-1][0][:16]}",
+            f"path {path}", f"extreme {extreme:g}", f"now {cur:g}",
+            f"limit ${lim:,}" if lim else "limit unknown"]
+    if retrace > 0:
+        bits.append(f"RETRACED {retrace:g} off the extreme — a round trip is a finished move")
+    elif not favourable:
+        bits.append("Pinnacle has NOT moved toward this side")
+    else:
+        bits.append(f"still at its extreme, held {held} change(s)")
+    return path, "; ".join(bits)
+
+
 def fd_series(days=3):
     """FanDuel across every snapshot we hold: opener, current, and the splits.
 
@@ -288,7 +400,8 @@ def main():
             continue
         # did the number move toward this (public) side?
         toward = pp > 0
-        rec = {"g": f"{a}@{h}", "mk": mk, "side": k2, "open": first["v"], "now": cur["v"],
+        rec = {"g": f"{a}@{h}", "a": a, "h": h,
+               "mk": mk, "side": k2, "open": first["v"], "now": cur["v"],
                "mv": mv, "pp": pp, "lpp": lpp, "ppp": ppp,
                "o_odds": first.get("odds"), "odds": cur["odds"],
                "tix": cur["tix"], "mny": cur["mny"],
@@ -357,10 +470,48 @@ def main():
     say("home/away label. Movement measured from the earliest snapshot held, so a number")
     say("that opened before our first snapshot shows less movement than it really had.")
     say("-" * 84)
+    say()
+
+    # ---- step 4, in code: verify every BROKEN item against the Pinnacle series ----
+    say("## PINNACLE VERIFICATION of each BROKEN item")
+    say("   Computed here rather than by hand in a session. For each BROKEN market: the")
+    say("   Pinnacle path across every snapshot held, its extreme, how far it has come")
+    say("   back, and the limit. A retrace means the move is spent and you would be")
+    say("   buying the wrong end of it. No rows matched is evidence about the JOIN first.")
+    say()
+    pseries = pin_series() if broken else {}
+    for r in sorted(broken, key=lambda x: -(x["tix"] or 0)):
+        a_full, h_full = names.get(r["a"], r["a"]), names.get(r["h"], r["h"])
+        bet = flip(r["mk"], r["side"], r["a"], r["h"])          # the side we'd be ON
+        pin_key = bet if r["mk"] == "total" else names.get(bet, bet)
+        seq = None
+        for key, s in pseries.items():
+            if key[2] == ("total" if r["mk"] == "total" else "spread") \
+               and key[3] == pin_key and {key[0], key[1]} == {a_full, h_full}:
+                seq = s
+                break
+        _, verdict = pin_verdict(seq or [], bet)
+        say(f"   {r['g']:10} {r['mk']:7} bet {str(bet)[:5]:5} "
+            f"(public on {str(r['side'])[:5]})  {verdict}")
+        r["bet_side"], r["pin_verdict"] = bet, verdict
+    if not broken:
+        say("   nothing in BROKEN — no verification needed, and no session needed either.")
+    say()
+    say("-" * 84)
 
     with open(os.path.join(ROOT, "WATCH.md"), "w") as f:
         f.write("# Propwatch watch\n\nGenerated " + now.strftime("%Y-%m-%dT%H:%MZ") +
                 " by `watch.py`.\n\n```\n" + "\n".join(L) + "\n```\n")
+
+    # Machine-readable, so the scheduled task can decide in ONE read whether a session
+    # is warranted at all. Most runs have an empty BROKEN list and should cost nothing.
+    with open(os.path.join(ROOT, "WATCH.json"), "w") as f:
+        json.dump({"generated": now.strftime("%Y-%m-%dT%H:%MZ"),
+                   "counts": {"broken": len(broken), "loaded": len(loaded),
+                              "followed": len(followed)},
+                   "broken": [{k: v for k, v in r.items() if k != "books"} for r in broken]},
+                  f, indent=1, default=str)
+    print(f"\nBROKEN={len(broken)} LOADED={len(loaded)} FOLLOWED={len(followed)}")
     return 0
 
 

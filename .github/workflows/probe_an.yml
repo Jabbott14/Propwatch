@@ -1,0 +1,111 @@
+name: probe_an
+# Tests whether Action Network exposes a LINE MOVEMENT HISTORY endpoint. Free.
+#
+# WHY. Justin, 2026-12-03: "action also shows time frames of line movement as well in a
+# table." He is right that the AN site shows this. The endpoint we collect --
+# `/web/v2/scoreboard/nfl?period=game` -- does NOT contain it: one odds row is
+# {book_id, type, side, odds, value, bet_info{tickets,money}, is_alt_market, ...} with
+# no timestamp and no history anywhere in the payload (checked on the
+# 2026-12-03T2341Z snapshot). So our own ~3/10/60-minute snapshot cadence is currently
+# the project's ONLY record of when a number moved.
+#
+# If AN serves a history table from some other path, it would matter twice over:
+#   1. it replaces the expensive series reconstruction in watch.py / xbook.py, and
+#   2. it gives movement TIMESTAMPS at AN's resolution instead of ours, which is the
+#      documented blocker on cross-book lead-lag (CLAUDE.md: ordering is measurable only
+#      "at 3 min / 10 min / 60 min resolution" because every book shares our snapshot ts).
+#
+# The paths below are GUESSES. This workflow exists precisely so they are tested for
+# free in Actions instead of burning a metered Claude session on trial and error.
+# It records status, size, and whether the body carries anything timestamp-shaped into
+# data/_an_probe.json. It never fails the build and never touches collect.yml.
+on:
+  schedule:
+    - cron: "41 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: probe_an
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import glob, gzip, json, os, re, urllib.request, datetime as dt
+
+          # a real upcoming event id and its AN game id, from our newest snapshot
+          fs = sorted(glob.glob("raw/actionnet/*/*.json.gz"))
+          if not fs:
+              raise SystemExit("no actionnet snapshots")
+          d = json.load(gzip.open(fs[-1], "rt"))
+          gid = eid = None
+          for g in d.get("games", []):
+              mk = g.get("markets") or {}
+              for bk in mk.values():
+                  ev = bk.get("event") or {}
+                  for rows in ev.values():
+                      if rows and isinstance(rows, list):
+                          eid = rows[0].get("event_id")
+                          break
+                  if eid:
+                      break
+              if eid:
+                  gid = g.get("id")
+                  break
+          print("game id", gid, "event id", eid)
+
+          CANDIDATES = [
+              f"https://api.actionnetwork.com/web/v2/markets/event/{eid}/history",
+              f"https://api.actionnetwork.com/web/v1/games/{gid}/line_movement",
+              f"https://api.actionnetwork.com/web/v2/games/{gid}/line_movement",
+              f"https://api.actionnetwork.com/web/v2/games/{gid}/history",
+              f"https://api.actionnetwork.com/web/v2/odds/history?event_id={eid}",
+              f"https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&event_id={eid}&include=line_history",
+          ]
+          TS = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}")
+          out = {"probed": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                 "game_id": gid, "event_id": eid, "results": []}
+          for url in CANDIDATES:
+              rec = {"url": url}
+              try:
+                  rq = urllib.request.Request(url, headers={
+                      "User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+                  with urllib.request.urlopen(rq, timeout=25) as r:
+                      body = r.read(400000).decode("utf-8", "replace")
+                  rec.update(status=r.status, bytes=len(body),
+                             timestamps=len(TS.findall(body)),
+                             sample=body[:400])
+                  # a history table is the combination: many timestamps AND odds words
+                  rec["looks_like_history"] = (rec["timestamps"] >= 5 and
+                                               any(w in body.lower() for w in
+                                                   ("odds", "value", "spread", "total")))
+              except Exception as e:
+                  rec.update(status=None, error=f"{type(e).__name__}: {e}"[:200])
+              print(json.dumps({k: v for k, v in rec.items() if k != "sample"}))
+              out["results"].append(rec)
+
+          os.makedirs("data", exist_ok=True)
+          with open("data/_an_probe.json", "w") as f:
+              json.dump(out, f, indent=1)
+          hits = [r["url"] for r in out["results"] if r.get("looks_like_history")]
+          print("\nENDPOINTS THAT LOOK LIKE A HISTORY TABLE:", hits or "none of the guesses")
+          PY
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          git add data/_an_probe.json || exit 0
+          git diff --staged --quiet && exit 0
+          git commit -q -m "an probe $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 0
