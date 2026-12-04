@@ -93078,5 +93078,505 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "emmett johnson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 350,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2381,
+    "edge_pct": 7.15,
+    "td_open_odds": -115,
+    "td_move_pp": -31.3
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": -115,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -115,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 350,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "rashee rice",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2689,
+    "edge_pct": 2.19,
+    "td_open_odds": 230,
+    "td_move_pp": -4.0
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 230,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 230,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 280,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "josh downs",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2404,
+    "edge_pct": 10.58,
+    "td_open_odds": 280,
+    "td_move_pp": -4.6
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 280,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 360,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "tyler higbee",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.218,
+    "edge_pct": 0.26,
+    "td_open_odds": 310,
+    "td_move_pp": -2.7
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 310,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 310,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 360,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "xavier worthy",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.156,
+    "edge_pct": 1.38,
+    "td_open_odds": 480,
+    "td_move_pp": -1.9
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 480,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 480,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 550,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "cj daniels",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 850,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1246,
+    "edge_pct": 18.37,
+    "td_open_odds": 550,
+    "td_move_pp": -4.9
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 850,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "patrick mahomes",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1216,
+    "edge_pct": 3.35,
+    "td_open_odds": 650,
+    "td_move_pp": -1.6
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "tutu atwell",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1100,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.0861,
+    "edge_pct": 3.29,
+    "td_open_odds": 700,
+    "td_move_pp": -4.2
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1100,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "xavier smith",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 900,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1168,
+    "edge_pct": 16.84,
+    "td_open_odds": 700,
+    "td_move_pp": -2.5
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 900,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "player": "cyrus allen",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-04T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-04T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 950,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.0984,
+    "edge_pct": 3.33,
+    "td_open_odds": 900,
+    "td_move_pp": -0.5
+   },
+   "early": {
+    "t": "2026-11-30T0426Z",
+    "line": 0.5,
+    "odds": {
+     "over": 900,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 900,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 950,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
