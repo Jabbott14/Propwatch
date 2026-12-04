@@ -22,10 +22,10 @@
    "name": "Football"
   }
  ],
- "run_utc": "2026-12-03T18:29:39Z",
+ "run_utc": "2026-12-03T23:50:03Z",
  "tried": [
   {
-   "bytes": 402437,
+   "bytes": 402394,
    "kind": "fd_lobby",
    "score": 20,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaaf&_ak=<ak>"
@@ -49,19 +49,19 @@
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=cfb&_ak=<ak>"
   },
   {
-   "bytes": 325072,
+   "bytes": 325069,
    "kind": "actionnet",
    "score": 10,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game"
   },
   {
-   "bytes": 325072,
+   "bytes": 325069,
    "kind": "actionnet",
    "score": 10,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&date=20261203"
   },
   {
-   "bytes": 325072,
+   "bytes": 325069,
    "kind": "actionnet",
    "score": 10,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&division=FBS&date=20261203"
