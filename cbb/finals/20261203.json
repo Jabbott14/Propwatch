@@ -103,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917378": {
+  "as": 67,
+  "away": "UC Santa Barbara Gauchos",
+  "away_abbr": "UCSB",
+  "date": "2026-12-04T02:30Z",
+  "h1a": 32,
+  "h1h": 32,
+  "home": "Cal State Bakersfield Roadrunners",
+  "home_abbr": "CSUB",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401919206": {
   "as": 74,
   "away": "Northern Illinois Huskies",
