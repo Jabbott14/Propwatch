@@ -127,6 +127,32 @@ play" was wrong; run67's "won 38-20" was the *declined* side winning.
 are computed and consumed by nothing. `audit.py` prints how long each has sat there.
 Recorded-and-forgotten is the failure mode this repo is prone to.
 
+## Deterministic work goes in Actions. Sessions only judge.
+
+Scheduled Claude tasks **draw down Justin's subscription usage exactly like interactive
+sessions do** ("Scheduled tasks draw down subscription usage the same way interactive
+sessions do" — the Claude Code scheduled-tasks docs). He was told otherwise at one point
+and that was wrong. GitHub Actions is free; a Claude session is not.
+
+Measured 2026-12-03 from each task's own run durations: eight scheduled tasks, ~95 runs
+and **~16 hours of session time a week**. The line watch alone was ~9.2h of it (19m 45s
+× 28 runs), because step 4 of its prompt rebuilt the Pinnacle series by hand every run.
+The props watch fired most often and cost least (2m 41s × 35 = 1.6h).
+
+**The rule this produced:** if a step is deterministic, it goes in a workflow and gets
+committed. A session should read a committed artefact, apply judgement, and write prose.
+Moving step 4 into `pin_series()` / `pin_verdict()` took it from ~20 minutes to ~3
+seconds, and `WATCH.json` lets the task exit in one read when `counts.broken` is 0.
+Before adding any step to a scheduled task prompt, ask whether it is arithmetic. If it
+is, it belongs in code.
+
+- `watch.yml` — hourly at :21, commits `WATCH.md` + `WATCH.json`
+- `probe_an.yml` — daily, tests whether Action Network serves a line-movement history
+  endpoint. The endpoint we collect (`/web/v2/scoreboard/nfl?period=game`) does **not**:
+  an odds row is `{book_id, type, side, odds, value, bet_info{tickets,money}}` with no
+  timestamp and no history. Our own snapshot cadence is the only movement record we
+  have. Results land in `data/_an_probe.json`; the candidate paths are guesses.
+
 ## The scheduled line watch
 
 `watch.py` runs on a schedule, writes `WATCH.md` and commits it every run. BROKEN /
