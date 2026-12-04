@@ -1,0 +1,28 @@
+{
+ "401916292": {
+  "as": 57,
+  "away": "Western Illinois Leathernecks",
+  "away_abbr": "WIU",
+  "date": "2026-12-03T23:00Z",
+  "h1a": 24,
+  "h1h": 46,
+  "home": "Indiana Hoosiers",
+  "home_abbr": "IU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401920696": {
+  "as": 78,
+  "away": "Princeton Tigers",
+  "away_abbr": "PRIN",
+  "date": "2026-12-03T23:00Z",
+  "h1a": 37,
+  "h1h": 35,
+  "home": "Vermont Catamounts",
+  "home_abbr": "UVM",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ }
+}
