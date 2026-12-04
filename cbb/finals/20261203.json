@@ -1,4 +1,17 @@
 {
+ "401911204": {
+  "as": 43,
+  "away": "St. Francis (IL) Fighting Saints",
+  "away_abbr": "SFIL",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 25,
+  "h1h": 48,
+  "home": "Fordham Rams",
+  "home_abbr": "FOR",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
  "401916292": {
   "as": 57,
   "away": "Western Illinois Leathernecks",
@@ -22,6 +35,32 @@
   "home": "Vermont Catamounts",
   "home_abbr": "UVM",
   "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401922056": {
+  "as": 59,
+  "away": "Virginia Lynchburg Dragons",
+  "away_abbr": "VUL",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 31,
+  "h1h": 72,
+  "home": "Radford Highlanders",
+  "home_abbr": "RAD",
+  "hs": 147,
+  "neutral": false,
+  "ot": false
+ },
+ "401925752": {
+  "as": 47,
+  "away": "Mitchell Mariners",
+  "away_abbr": "MITC",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 32,
+  "h1h": 38,
+  "home": "Central Connecticut Blue Devils",
+  "home_abbr": "CCSU",
+  "hs": 91,
   "neutral": false,
   "ot": false
  }
