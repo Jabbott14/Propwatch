@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913416": {
+  "as": 71,
+  "away": "Eastern Washington Eagles",
+  "away_abbr": "EWU",
+  "date": "2026-12-04T03:00Z",
+  "h1a": 29,
+  "h1h": 42,
+  "home": "Portland State Vikings",
+  "home_abbr": "PRST",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401913417": {
   "as": 74,
   "away": "Idaho Vandals",
@@ -103,6 +116,45 @@
   "neutral": false,
   "ot": false
  },
+ "401917374": {
+  "as": 84,
+  "away": "Sacramento State Hornets",
+  "away_abbr": "SAC",
+  "date": "2026-12-04T03:00Z",
+  "h1a": 35,
+  "h1h": 44,
+  "home": "Cal State Fullerton Titans",
+  "home_abbr": "CSUF",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401917375": {
+  "as": 68,
+  "away": "Utah Valley Wolverines",
+  "away_abbr": "UVU",
+  "date": "2026-12-04T03:00Z",
+  "h1a": 38,
+  "h1h": 39,
+  "home": "Long Beach State Beach",
+  "home_abbr": "LBSU",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401917376": {
+  "as": 78,
+  "away": "UC Riverside Highlanders",
+  "away_abbr": "UCR",
+  "date": "2026-12-04T03:00Z",
+  "h1a": 21,
+  "h1h": 40,
+  "home": "UC Irvine Anteaters",
+  "home_abbr": "UCI",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
  "401917378": {
   "as": 67,
   "away": "UC Santa Barbara Gauchos",
@@ -113,6 +165,19 @@
   "home": "Cal State Bakersfield Roadrunners",
   "home_abbr": "CSUB",
   "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401917379": {
+  "as": 92,
+  "away": "Cal Poly Mustangs",
+  "away_abbr": "CP",
+  "date": "2026-12-04T03:00Z",
+  "h1a": 40,
+  "h1h": 45,
+  "home": "Cal State Northridge Matadors",
+  "home_abbr": "CSUN",
+  "hs": 96,
   "neutral": false,
   "ot": false
  },
