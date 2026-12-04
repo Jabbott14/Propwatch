@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911281": {
+  "as": 60,
+  "away": "Binghamton Bearcats",
+  "away_abbr": "BING",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 26,
+  "h1h": 26,
+  "home": "Le Moyne Dolphins",
+  "home_abbr": "LEM",
+  "hs": 59,
+  "neutral": false,
+  "ot": false
+ },
  "401916292": {
   "as": 57,
   "away": "Western Illinois Leathernecks",
@@ -22,6 +35,45 @@
   "home": "Indiana Hoosiers",
   "home_abbr": "IU",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401919206": {
+  "as": 74,
+  "away": "Northern Illinois Huskies",
+  "away_abbr": "NIU",
+  "date": "2026-12-04T00:30Z",
+  "h1a": 36,
+  "h1h": 35,
+  "home": "Green Bay Phoenix",
+  "home_abbr": "GB",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401919207": {
+  "as": 86,
+  "away": "Wright State Raiders",
+  "away_abbr": "WRST",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 42,
+  "h1h": 30,
+  "home": "Milwaukee Panthers",
+  "home_abbr": "MILW",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
+ "401920203": {
+  "as": 55,
+  "away": "Coppin State Eagles",
+  "away_abbr": "COPP",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 28,
+  "h1h": 44,
+  "home": "VCU Rams",
+  "home_abbr": "VCU",
+  "hs": 93,
   "neutral": false,
   "ot": false
  },
@@ -38,6 +90,45 @@
   "neutral": false,
   "ot": false
  },
+ "401920850": {
+  "as": 44,
+  "away": "North Central (MN) Rams",
+  "away_abbr": "NCU",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 26,
+  "h1h": 55,
+  "home": "St. Thomas Tommies",
+  "home_abbr": "STMN",
+  "hs": 106,
+  "neutral": false,
+  "ot": false
+ },
+ "401920955": {
+  "as": 69,
+  "away": "Washington State Cougars",
+  "away_abbr": "WSU",
+  "date": "2026-12-04T01:00Z",
+  "h1a": 40,
+  "h1h": 44,
+  "home": "Southern Illinois Salukis",
+  "home_abbr": "SIU",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401921143": {
+  "as": 70,
+  "away": "James Madison Dukes",
+  "away_abbr": "JMU",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 30,
+  "h1h": 37,
+  "home": "Elon Phoenix",
+  "home_abbr": "ELON",
+  "hs": 78,
+  "neutral": false,
+  "ot": true
+ },
  "401922056": {
   "as": 59,
   "away": "Virginia Lynchburg Dragons",
@@ -51,6 +142,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922225": {
+  "as": 78,
+  "away": "South Dakota Coyotes",
+  "away_abbr": "SDAK",
+  "date": "2026-12-04T00:00Z",
+  "h1a": 42,
+  "h1h": 28,
+  "home": "North Florida Ospreys",
+  "home_abbr": "UNF",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
  "401925752": {
   "as": 47,
   "away": "Mitchell Mariners",
@@ -61,6 +165,19 @@
   "home": "Central Connecticut Blue Devils",
   "home_abbr": "CCSU",
   "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401926155": {
+  "as": 70,
+  "away": "Mission Patriots",
+  "away_abbr": "MIS",
+  "date": "2026-12-04T00:30Z",
+  "h1a": 32,
+  "h1h": 52,
+  "home": "Southeast Missouri State Redhawks",
+  "home_abbr": "SEMO",
+  "hs": 97,
   "neutral": false,
   "ot": false
  }
