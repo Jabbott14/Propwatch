@@ -1,4 +1,34 @@
 {
+ "401869533": {
+  "as": 33,
+  "away": "Texas Tech Red Raiders",
+  "away_abbr": "TTU",
+  "away_grp": null,
+  "date": "2026-12-05T01:00Z",
+  "h1a": 20,
+  "h1h": 14,
+  "h2a": 13,
+  "h2h": 20,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "home_grp": null,
+  "hs": 34,
+  "neutral": true,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   10,
+   10,
+   13,
+   0
+  ],
+  "qh": [
+   0,
+   14,
+   7,
+   13
+  ]
+ },
  "401869535": {
   "as": 20,
   "away": "Jacksonville State Gamecocks",
