@@ -1,0 +1,32 @@
+{
+ "401869535": {
+  "as": 20,
+  "away": "Jacksonville State Gamecocks",
+  "away_abbr": "JXST",
+  "away_grp": null,
+  "date": "2026-12-04T23:00Z",
+  "h1a": 3,
+  "h1h": 10,
+  "h2a": 17,
+  "h2h": 7,
+  "home": "Liberty Flames",
+  "home_abbr": "LIB",
+  "home_grp": null,
+  "hs": 17,
+  "neutral": false,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "qh": [
+   0,
+   10,
+   7,
+   0
+  ]
+ }
+}
