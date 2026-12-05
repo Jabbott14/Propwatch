@@ -1,4 +1,43 @@
 {
+ "401911314": {
+  "as": 67,
+  "away": "Brown Bears",
+  "away_abbr": "BRWN",
+  "date": "2026-12-04T23:00Z",
+  "h1a": 41,
+  "h1h": 31,
+  "home": "Bryant Bulldogs",
+  "home_abbr": "BRY",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401911708": {
+  "as": 56,
+  "away": "Grambling Tigers",
+  "away_abbr": "GRAM",
+  "date": "2026-12-04T23:00Z",
+  "h1a": 27,
+  "h1h": 26,
+  "home": "Tennessee State Tigers",
+  "home_abbr": "TNST",
+  "hs": 64,
+  "neutral": true,
+  "ot": false
+ },
+ "401924706": {
+  "as": 79,
+  "away": "Columbia Lions",
+  "away_abbr": "COLU",
+  "date": "2026-12-04T23:00Z",
+  "h1a": 24,
+  "h1h": 34,
+  "home": "New Haven Chargers",
+  "home_abbr": "NHVN",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
  "401926079": {
   "as": 38,
   "away": "Jarvis Christian Bulldogs",
