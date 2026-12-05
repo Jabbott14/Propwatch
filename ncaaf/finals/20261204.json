@@ -118,5 +118,35 @@
    14,
    3
   ]
+ },
+ "401874049": {
+  "as": 27,
+  "away": "North Dakota State Bison",
+  "away_abbr": "NDSU",
+  "away_grp": null,
+  "date": "2026-12-05T02:00Z",
+  "h1a": 13,
+  "h1h": 13,
+  "h2a": 14,
+  "h2h": 17,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "home_grp": null,
+  "hs": 30,
+  "neutral": false,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   3,
+   10,
+   7,
+   7
+  ],
+  "qh": [
+   2,
+   11,
+   14,
+   3
+  ]
  }
 }
