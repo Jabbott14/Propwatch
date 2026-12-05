@@ -28,5 +28,65 @@
    7,
    0
   ]
+ },
+ "401869542": {
+  "as": 17,
+  "away": "San Diego State Aztecs",
+  "away_abbr": "SDSU",
+  "away_grp": null,
+  "date": "2026-12-05T01:00Z",
+  "h1a": 3,
+  "h1h": 21,
+  "h2a": 14,
+  "h2h": 7,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "home_grp": null,
+  "hs": 28,
+  "neutral": false,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   0,
+   3,
+   0,
+   14
+  ],
+  "qh": [
+   8,
+   13,
+   0,
+   7
+  ]
+ },
+ "401869546": {
+  "as": 17,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "away_grp": null,
+  "date": "2026-12-05T00:00Z",
+  "h1a": 17,
+  "h1h": 24,
+  "h2a": 0,
+  "h2h": 17,
+  "home": "Georgia Southern Eagles",
+  "home_abbr": "GASO",
+  "home_grp": null,
+  "hs": 41,
+  "neutral": false,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   7,
+   10,
+   0,
+   0
+  ],
+  "qh": [
+   14,
+   10,
+   14,
+   3
+  ]
  }
 }
