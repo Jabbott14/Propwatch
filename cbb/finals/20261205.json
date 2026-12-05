@@ -1,0 +1,93 @@
+{
+ "401906809": {
+  "as": 59,
+  "away": "Arizona State Sun Devils",
+  "away_abbr": "ASU",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 27,
+  "h1h": 19,
+  "home": "Oklahoma Sooners",
+  "home_abbr": "OU",
+  "hs": 54,
+  "neutral": true,
+  "ot": false
+ },
+ "401909538": {
+  "as": 71,
+  "away": "Providence Friars",
+  "away_abbr": "PROV",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 38,
+  "h1h": 33,
+  "home": "Rhode Island Rams",
+  "home_abbr": "URI",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401909700": {
+  "as": 81,
+  "away": "Dayton Flyers",
+  "away_abbr": "DAY",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 48,
+  "h1h": 51,
+  "home": "Florida State Seminoles",
+  "home_abbr": "FSU",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401909745": {
+  "as": 62,
+  "away": "Arizona Wildcats",
+  "away_abbr": "ARIZ",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 30,
+  "h1h": 28,
+  "home": "St. John's Red Storm",
+  "home_abbr": "SJU",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401909754": {
+  "as": 76,
+  "away": "Memphis Tigers",
+  "away_abbr": "MEM",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 34,
+  "h1h": 41,
+  "home": "Baylor Bears",
+  "home_abbr": "BAY",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
+ "401918951": {
+  "as": 74,
+  "away": "Louisville Cardinals",
+  "away_abbr": "LOU",
+  "date": "2026-12-05T17:00Z",
+  "h1a": 29,
+  "h1h": 40,
+  "home": "Michigan Wolverines",
+  "home_abbr": "MICH",
+  "hs": 91,
+  "neutral": true,
+  "ot": false
+ },
+ "401926797": {
+  "as": 49,
+  "away": "Christendom Crusaders",
+  "away_abbr": "CTDM",
+  "date": "2026-12-05T18:00Z",
+  "h1a": 20,
+  "h1h": 48,
+  "home": "Liberty Flames",
+  "home_abbr": "LIB",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ }
+}
