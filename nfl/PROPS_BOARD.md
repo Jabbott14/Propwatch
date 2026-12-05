@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-05 09:35 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-05 14:36 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -65,7 +65,7 @@ This is analysis, not picks.
 | Sun 13:00 | Cade Otton | recv_yds | under | 24.5 | 30.5 | 24.5 |  | $250 | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Cade Otton | receptions | under | 2.5 | 3.5 | 2.5 |  | $250 | +128 | fd_move->under (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Caleb Williams | pass_yds | under | 221.5 | 238.5 | 221.5 |  | $250 | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
-| Sun 13:00 | Caleb Williams | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $250 | -166 | fd_juice->under (128-102 fit · 160-119 fwd) |
+| Sun 13:00 | Caleb Williams | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $250 | -172 | fd_juice->under (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Calvin Ridley | anytime_td | over | 0.5 | 0.5 |  |  |  | +550 | td_steam->over (9-24 fit · 9-33 fwd) |
 | Sun 13:00 | Calvin Ridley | recv_yds | under | 17.5 | 18.5 |  |  |  | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Calvin Ridley | receptions | under | 1.5 | 1.5 |  |  |  | +116 | fd_juice->under (128-102 fit · 160-119 fwd) |
@@ -169,7 +169,7 @@ This is analysis, not picks.
 | Sun 13:00 | Travis Etienne | rush_yds | over | 46.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Travis Hunter | receptions | over | 1.5 | 1.5 |  |  |  | -138 | fd_juice->over (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Travis Hunter | recv_yds | over | 17.5 | 13.5 |  |  |  | -114 | fd_move->over (240-231 fit · 274-274 fwd) |
-| Sun 13:00 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $250 | -186 | fd_juice->under (128-102 fit · 160-119 fwd) |
+| Sun 13:00 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $250 | -192 | fd_juice->under (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Trevor Lawrence | rush_yds | over | 11.5 | 10.5 | 11.5 |  | $250 | -114 | fd_move->over (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Treylon Burks | recv_yds | over | 23.5 | 22.5 | 23.5 |  | $250 | -114 | fd_move->over (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Treylon Burks | receptions | over | 1.5 | 1.5 | 1.5 |  | $250 | -215 | fd_juice->over (128-102 fit · 160-119 fwd) |
