@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-05 08:24 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-05 09:35 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -28,7 +28,6 @@ This is analysis, not picks.
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | 1h\|total | over | 20.5 | 20.5 | 20.5 |  | $500 | 105 | pin_price->over (5-12 fit · 7-12 fwd) |
 | Sun 13:00 | Detroit Lions @ Atlanta Falcons | 1h\|total | over | 26.5 | 25.5 | 26.5 |  | $500 | -120 | follow_move->over (91-87-10 fit · 126-97-4 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Cleveland Browns | 1h\|total | over | 20.5 | 20.5 | 21.0 | -0.5 | $500 | 100 | pin_value->over (53-47 fit · 27-41 fwd) |
-| Sun 13:00 | San Francisco 49ers @ New York Giants | 1h\|total | over | 23.5 | 23.5 | 23.5 |  | $500 | 100 | pin_price->over (5-12 fit · 7-12 fwd) |
 | Sun 13:00 | Los Angeles Chargers @ Tampa Bay Buccaneers | 1h\|tt\|away | over | 7.5 | 7.5 | 7.5 |  | $500 | -104 | fd_juice->over (37-40 fit · 36-36 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Cleveland Browns | 1h\|tt\|away | over | 12.5 | 12.5 | 13.5 | -1.0 | $500 | -132 | pin_value->over (53-47 fit · 27-41 fwd) |
 | Sun 13:00 | San Francisco 49ers @ New York Giants | 1h\|tt\|away | over | 13.5 | 13.5 | 13.5 |  | $500 | -108 | pin_price->over (5-12 fit · 7-12 fwd) |
