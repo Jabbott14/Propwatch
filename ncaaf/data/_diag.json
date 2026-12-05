@@ -2,26 +2,26 @@
  "an_phases": {
   "bowl": 0,
   "cfp": 0,
-  "champ": 444,
+  "champ": 422,
   "regular": 0
  },
- "an_rows": 444,
- "cycle": 9,
- "cycle_sec": 2.4,
+ "an_rows": 422,
+ "cycle": 12,
+ "cycle_sec": 2.9,
  "deferred_events": 0,
- "elapsed_min": 80.0,
+ "elapsed_min": 110.0,
  "errors": [],
  "event_rows": 612,
  "events_with_tabs": 10,
  "gz": {
   "pin": 0,
-  "props": 1287,
-  "splits": 1500
+  "props": 820,
+  "splits": 1224
  },
- "gz_kb_total": 2.7,
+ "gz_kb_total": 2.0,
  "keyframe": false,
- "lobby_events": 14,
- "lobby_rows": 138,
+ "lobby_events": 11,
+ "lobby_rows": 124,
  "new_openers_caught": 0,
  "pin_rows": 36,
  "pulls_fail": 0,
@@ -29,10 +29,10 @@
  "raw": false,
  "rows_written": {
   "pin": 0,
-  "props": 67,
-  "splits": 88
+  "props": 35,
+  "splits": 78
  },
- "run_utc": "2026-12-05T19:53:51Z",
+ "run_utc": "2026-12-05T20:23:51Z",
  "tiers": {
   "A": 3,
   "B": 0,
