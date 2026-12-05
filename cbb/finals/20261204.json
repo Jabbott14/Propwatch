@@ -64,6 +64,19 @@
   "neutral": true,
   "ot": false
  },
+ "401917557": {
+  "as": 61,
+  "away": "Hawai'i Rainbow Warriors",
+  "away_abbr": "HAW",
+  "date": "2026-12-05T03:00Z",
+  "h1a": 35,
+  "h1h": 26,
+  "home": "Loyola Marymount Lions",
+  "home_abbr": "LMU",
+  "hs": 56,
+  "neutral": false,
+  "ot": false
+ },
  "401919763": {
   "as": 74,
   "away": "Lafayette Leopards",
