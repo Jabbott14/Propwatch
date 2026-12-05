@@ -1,0 +1,32 @@
+{
+ "401858318": {
+  "as": 34,
+  "away": "Wake Forest Demon Deacons",
+  "away_abbr": "WAKE",
+  "away_grp": null,
+  "date": "2026-12-05T17:00Z",
+  "h1a": 17,
+  "h1h": 24,
+  "h2a": 17,
+  "h2h": 7,
+  "home": "Miami Hurricanes",
+  "home_abbr": "MIA",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": true,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   7,
+   10,
+   7,
+   10
+  ],
+  "qh": [
+   7,
+   17,
+   7,
+   0
+  ]
+ }
+}
