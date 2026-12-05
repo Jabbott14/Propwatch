@@ -116,6 +116,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921099": {
+  "as": 71,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "date": "2026-12-05T01:00Z",
+  "h1a": 36,
+  "h1h": 40,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401921193": {
+  "as": 82,
+  "away": "Quinnipiac Bobcats",
+  "away_abbr": "QUIN",
+  "date": "2026-12-05T00:00Z",
+  "h1a": 31,
+  "h1h": 35,
+  "home": "Iona Gaels",
+  "home_abbr": "IONA",
+  "hs": 86,
+  "neutral": false,
+  "ot": true
+ },
  "401924706": {
   "as": 79,
   "away": "Columbia Lions",
@@ -168,6 +194,32 @@
   "neutral": false,
   "ot": false
  },
+ "401925832": {
+  "as": 49,
+  "away": "Bradley Braves",
+  "away_abbr": "BRAD",
+  "date": "2026-12-05T01:00Z",
+  "h1a": 25,
+  "h1h": 34,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401925899": {
+  "as": 59,
+  "away": "Florida A&M Rattlers",
+  "away_abbr": "FAMU",
+  "date": "2026-12-05T01:30Z",
+  "h1a": 25,
+  "h1h": 37,
+  "home": "Norfolk State Spartans",
+  "home_abbr": "NORF",
+  "hs": 70,
+  "neutral": true,
+  "ot": false
+ },
  "401926079": {
   "as": 38,
   "away": "Jarvis Christian Bulldogs",
@@ -178,6 +230,32 @@
   "home": "Prairie View A&M Panthers",
   "home_abbr": "PV",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401927390": {
+  "as": 62,
+  "away": "Wartburg Knights",
+  "away_abbr": "WTBG",
+  "date": "2026-12-05T01:00Z",
+  "h1a": 28,
+  "h1h": 47,
+  "home": "Northern Iowa Panthers",
+  "home_abbr": "UNI",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401927393": {
+  "as": 46,
+  "away": "Augustana (IL) Vikings",
+  "away_abbr": "AUGC",
+  "date": "2026-12-05T01:00Z",
+  "h1a": 27,
+  "h1h": 40,
+  "home": "Loyola Chicago Ramblers",
+  "home_abbr": "LUC",
+  "hs": 86,
   "neutral": false,
   "ot": false
  }
