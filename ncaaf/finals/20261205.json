@@ -28,5 +28,35 @@
    7,
    0
   ]
+ },
+ "401869536": {
+  "as": 17,
+  "away": "Toledo Rockets",
+  "away_abbr": "TOL",
+  "away_grp": null,
+  "date": "2026-12-05T17:00Z",
+  "h1a": 7,
+  "h1h": 0,
+  "h2a": 10,
+  "h2h": 16,
+  "home": "Buffalo Bulls",
+  "home_abbr": "BUFF",
+  "home_grp": null,
+  "hs": 16,
+  "neutral": true,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   7,
+   0,
+   3,
+   7
+  ],
+  "qh": [
+   0,
+   0,
+   14,
+   2
+  ]
  }
 }
