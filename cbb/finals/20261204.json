@@ -129,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924765": {
+  "as": 70,
+  "away": "Manhattan Jaspers",
+  "away_abbr": "MAN",
+  "date": "2026-12-05T00:00Z",
+  "h1a": 31,
+  "h1h": 37,
+  "home": "Fairfield Stags",
+  "home_abbr": "FAIR",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401924797": {
   "as": 63,
   "away": "Sacred Heart Pioneers",
