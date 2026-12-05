@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-05 08:30 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-05 09:35 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -116,7 +116,7 @@ This is analysis, not picks.
 | Sun 13:00 | Joe Burrow | rush_yds | under | 8.5 | 10.5 | 8.5 |  | $250 | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Jordan Love | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $250 | -166 | fd_juice->over (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Jordan Love | pass_yds | over | 262.5 | 256.5 | 262.5 |  | $250 | -114 | fd_move->over (240-231 fit · 274-274 fwd) |
-| Sun 13:00 | Jordan Watkins | recv_yds | under | 20.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
+| Sun 13:00 | Jordan Watkins | recv_yds | under | 18.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
 | Sun 13:00 | Jordyn Tyson | receptions | over | 3.5 | 3.5 | 3.5 |  | $250 | -148 | fd_juice->over (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Josh Cameron | receptions | over | 3.5 | 3.5 | 3.5 |  | $250 | -102 | fd_juice->over (128-102 fit · 160-119 fwd) |
 | Sun 13:00 | Josh Jacobs | rush_yds | under | 57.5 | 58.5 | 57.5 |  | $250 | -114 | fd_move->under (240-231 fit · 274-274 fwd) |
