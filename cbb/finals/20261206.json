@@ -51,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911315": {
+  "as": 65,
+  "away": "Brown Bears",
+  "away_abbr": "BRWN",
+  "date": "2026-12-06T20:30Z",
+  "h1a": 20,
+  "h1h": 33,
+  "home": "Central Connecticut Blue Devils",
+  "home_abbr": "CCSU",
+  "hs": 76,
+  "neutral": true,
+  "ot": false
+ },
  "401911340": {
   "as": 74,
   "away": "Navy Midshipmen",
@@ -74,6 +87,19 @@
   "home": "UCF Knights",
   "home_abbr": "UCF",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401917561": {
+  "as": 49,
+  "away": "Pacific Tigers",
+  "away_abbr": "PAC",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 27,
+  "h1h": 22,
+  "home": "Stanford Cardinal",
+  "home_abbr": "STAN",
+  "hs": 62,
   "neutral": false,
   "ot": false
  },
@@ -129,6 +155,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920311": {
+  "as": 88,
+  "away": "Murray State Racers",
+  "away_abbr": "MUR",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 49,
+  "h1h": 33,
+  "home": "Georgia Tech Yellow Jackets",
+  "home_abbr": "GT",
+  "hs": 77,
+  "neutral": true,
+  "ot": false
+ },
  "401920417": {
   "as": 61,
   "away": "William Peace Pacers",
@@ -152,6 +191,19 @@
   "home": "Northeastern Huskies",
   "home_abbr": "NE",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401920812": {
+  "as": 42,
+  "away": "Arkansas-Pine Bluff Golden Lions",
+  "away_abbr": "UAPB",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 25,
+  "h1h": 61,
+  "home": "Texas A&M Aggies",
+  "home_abbr": "TA&M",
+  "hs": 120,
   "neutral": false,
   "ot": false
  },
@@ -204,6 +256,19 @@
   "home": "Ohio State Buckeyes",
   "home_abbr": "OSU",
   "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401922050": {
+  "as": 81,
+  "away": "Longwood Lancers",
+  "away_abbr": "LONG",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 43,
+  "h1h": 48,
+  "home": "James Madison Dukes",
+  "home_abbr": "JMU",
+  "hs": 79,
   "neutral": false,
   "ot": false
  },
@@ -311,6 +376,32 @@
   "neutral": false,
   "ot": false
  },
+ "401925833": {
+  "as": 60,
+  "away": "Mississippi Valley State Delta Devils",
+  "away_abbr": "MVSU",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 30,
+  "h1h": 41,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
+ "401926785": {
+  "as": 74,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 31,
+  "h1h": 29,
+  "home": "Jacksonville State Gamecocks",
+  "home_abbr": "JXST",
+  "hs": 55,
+  "neutral": false,
+  "ot": false
+ },
  "401928860": {
   "as": 47,
   "away": "Calumet St. Joseph Crimson Wave",
@@ -321,6 +412,19 @@
   "home": "UIC Flames",
   "home_abbr": "UIC",
   "hs": 131,
+  "neutral": false,
+  "ot": false
+ },
+ "401929364": {
+  "as": 95,
+  "away": "North Dakota State Bison",
+  "away_abbr": "NDSU",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 42,
+  "h1h": 42,
+  "home": "Washington State Cougars",
+  "home_abbr": "WSU",
+  "hs": 86,
   "neutral": false,
   "ot": false
  },
