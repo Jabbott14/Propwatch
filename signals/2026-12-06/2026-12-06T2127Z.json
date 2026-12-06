@@ -1,0 +1,92 @@
+{
+ "ts": "2026-12-06T2127Z",
+ "signals": {
+  "Philadelphia Eagles @ Arizona Cardinals": {
+   "spread": {
+    "pin_open": 4.0,
+    "pin_now": -1.5,
+    "pin_moved": -5.5,
+    "retail_open": 3.5,
+    "retail_now": 3.5,
+    "retail_moved": 0.0,
+    "gap": 5.0,
+    "limit": 10000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 39.5,
+    "pin_moved": 1.5,
+    "retail_open": 38.5,
+    "retail_now": 45.5,
+    "retail_moved": 7.0,
+    "gap": 6.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Carolina Panthers @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -7,
+    "retail_now": -7.5,
+    "retail_moved": -0.5,
+    "gap": -0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Miami Dolphins @ Denver Broncos": {
+   "spread": {
+    "pin_open": -17.5,
+    "pin_now": -14.0,
+    "pin_moved": 3.5,
+    "retail_open": -16.5,
+    "retail_now": -13.5,
+    "retail_moved": 3.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 37.0,
+    "pin_now": 36.5,
+    "pin_moved": -0.5,
+    "retail_open": 36.5,
+    "retail_now": 36.5,
+    "retail_moved": 0.0,
+    "gap": 0.0,
+    "limit": 3000,
+    "flags": [
+     "PIN_LEADING"
+    ]
+   }
+  }
+ }
+}
