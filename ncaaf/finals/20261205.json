@@ -29,6 +29,38 @@
    0
   ]
  },
+ "401869532": {
+  "as": 38,
+  "away": "North Texas Mean Green",
+  "away_abbr": "UNT",
+  "away_grp": null,
+  "date": "2026-12-06T01:00Z",
+  "h1a": 10,
+  "h1h": 14,
+  "h2a": 21,
+  "h2h": 17,
+  "home": "UTSA Roadrunners",
+  "home_abbr": "UTSA",
+  "home_grp": null,
+  "hs": 39,
+  "neutral": false,
+  "ot": true,
+  "phase": "champ",
+  "qa": [
+   7,
+   3,
+   18,
+   3,
+   7
+  ],
+  "qh": [
+   7,
+   7,
+   7,
+   10,
+   8
+  ]
+ },
  "401869534": {
   "as": 21,
   "away": "UCLA Bruins",
