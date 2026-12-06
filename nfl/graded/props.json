@@ -95543,5 +95543,777 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Chicago Bears",
+  "player": "trevor lawrence",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 420,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 600,
+    "td_move_pp": 4.9
+   },
+   "early": {
+    "t": "2026-12-01T0136Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 600,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 420,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Atlanta Falcons",
+  "player": "bijan robinson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": -290,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.6714,
+    "td_open_odds": -230,
+    "td_move_pp": 4.7
+   },
+   "early": {
+    "t": "2026-12-01T0417Z",
+    "line": 0.5,
+    "odds": {
+     "over": -220,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -230,
+    "td_move_pp": -0.9
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -290,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Cleveland Browns",
+  "player": "chase brown",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 185,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.3574,
+    "edge_pct": 1.86,
+    "td_open_odds": 115,
+    "td_move_pp": -11.4
+   },
+   "early": {
+    "t": "2026-12-01T0600Z",
+    "line": 0.5,
+    "odds": {
+     "over": 115,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 115,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 185,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Cleveland Browns",
+  "player": "kc concepcion",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 400,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2057,
+    "edge_pct": 2.87,
+    "td_open_odds": 280,
+    "td_move_pp": -6.3
+   },
+   "early": {
+    "t": "2026-12-01T0600Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 280,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 400,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Cleveland Browns",
+  "player": "harold fannin jr",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 350,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2253,
+    "edge_pct": 1.4,
+    "td_open_odds": 280,
+    "td_move_pp": -4.1
+   },
+   "early": {
+    "t": "2026-12-01T0600Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 280,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 350,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Tennessee Titans",
+  "player": "jayden daniels",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.275,
+    "edge_pct": 4.5,
+    "td_open_odds": 200,
+    "td_move_pp": -7.0
+   },
+   "early": {
+    "t": "2026-12-01T1903Z",
+    "line": 0.5,
+    "odds": {
+     "over": 210,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 200,
+    "td_move_pp": -1.1
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 280,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Green Bay Packers @ New Orleans Saints",
+  "player": "travis etienne",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 145,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 185,
+    "td_move_pp": 5.7
+   },
+   "early": {
+    "t": "2026-12-02T0304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 185,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 185,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 145,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "player": "omarion hampton",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 110,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.4445,
+    "td_open_odds": 140,
+    "td_move_pp": 6.0
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 135,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 140,
+    "td_move_pp": 0.9
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 110,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "player": "cade otton",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 390,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2076,
+    "edge_pct": 1.72,
+    "td_open_odds": 350,
+    "td_move_pp": -1.8
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 340,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 350,
+    "td_move_pp": 0.5
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 390,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "player": "sean tucker",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 390,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1500,
+    "td_move_pp": 14.2
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1500,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 390,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ New York Giants",
+  "player": "george kittle",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 130,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.4117,
+    "td_open_odds": 160,
+    "td_move_pp": 5.0
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 160,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 160,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ New York Giants",
+  "player": "tyrone tracy jr",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 180,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 320,
+    "td_move_pp": 11.9
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 320,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 320,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 180,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ New York Giants",
+  "player": "devin singletary",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 135,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.3818,
+    "td_open_odds": 320,
+    "td_move_pp": 18.7
+   },
+   "early": {
+    "t": "2026-12-02T2006Z",
+    "line": 0.5,
+    "odds": {
+     "over": 320,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 320,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 135,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "player": "ladd mcconkey",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 330,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2349,
+    "edge_pct": 0.99,
+    "td_open_odds": 310,
+    "td_move_pp": -1.1
+   },
+   "early": {
+    "t": "2026-12-02T2106Z",
+    "line": 0.5,
+    "odds": {
+     "over": 310,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 310,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 330,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ New York Giants",
+  "player": "jameis winston",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 290,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 410,
+    "td_move_pp": 6.0
+   },
+   "early": {
+    "t": "2026-12-03T1952Z",
+    "line": 0.5,
+    "odds": {
+     "over": 410,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 410,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 290,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ New York Giants",
+  "player": "jordan watkins",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": 0.5,
+    "odds": {
+     "over": 470,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 650,
+    "td_move_pp": 4.2
+   },
+   "early": {
+    "t": "2026-12-03T2342Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 470,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
