@@ -1,0 +1,63 @@
+{
+ "ts": "2026-12-06T2359Z",
+ "signals": {
+  "Buffalo Bills @ New England Patriots": {
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 54.5,
+    "pin_moved": 10.0,
+    "retail_open": 44.5,
+    "retail_now": 55.5,
+    "retail_moved": 11.0,
+    "gap": 1.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Carolina Panthers @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -17.5,
+    "pin_moved": -10.5,
+    "retail_open": -7,
+    "retail_now": -19.5,
+    "retail_moved": -12.5,
+    "gap": -2.0,
+    "limit": 1800,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 46.5,
+    "pin_moved": 2.0,
+    "retail_open": 44.5,
+    "retail_now": 48.5,
+    "retail_moved": 4.0,
+    "gap": 2.0,
+    "limit": 1200,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
