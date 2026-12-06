@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909557": {
+  "as": 59,
+  "away": "UMass Lowell River Hawks",
+  "away_abbr": "UML",
+  "date": "2026-12-06T00:00Z",
+  "h1a": 24,
+  "h1h": 35,
+  "home": "Boston College Eagles",
+  "home_abbr": "BC",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401909700": {
   "as": 81,
   "away": "Dayton Flyers",
@@ -438,6 +451,19 @@
   "home": "Austin Peay Governors",
   "home_abbr": "APSU",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401917970": {
+  "as": 75,
+  "away": "South Dakota State Jackrabbits",
+  "away_abbr": "SDST",
+  "date": "2026-12-06T00:00Z",
+  "h1a": 38,
+  "h1h": 29,
+  "home": "Abilene Christian Wildcats",
+  "home_abbr": "ACU",
+  "hs": 58,
   "neutral": false,
   "ot": false
  },
@@ -880,6 +906,19 @@
   "home": "Oregon Ducks",
   "home_abbr": "ORE",
   "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401922033": {
+  "as": 47,
+  "away": "Montana Grizzlies",
+  "away_abbr": "MONT",
+  "date": "2026-12-05T23:30Z",
+  "h1a": 21,
+  "h1h": 47,
+  "home": "Utah State Aggies",
+  "home_abbr": "USU",
+  "hs": 97,
   "neutral": false,
   "ot": false
  },
