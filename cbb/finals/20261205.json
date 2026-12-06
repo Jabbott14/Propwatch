@@ -194,6 +194,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911536": {
+  "as": 79,
+  "away": "North Dakota Fighting Hawks",
+  "away_abbr": "UND",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 47,
+  "h1h": 40,
+  "home": "UTEP Miners",
+  "home_abbr": "UTEP",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401911820": {
   "as": 48,
   "away": "The Citadel Bulldogs",
@@ -233,6 +246,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911823": {
+  "as": 70,
+  "away": "Wofford Terriers",
+  "away_abbr": "WOF",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 27,
+  "h1h": 33,
+  "home": "Mercer Bears",
+  "home_abbr": "MER",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
  "401911944": {
   "as": 80,
   "away": "Georgia State Panthers",
@@ -246,6 +272,32 @@
   "neutral": false,
   "ot": false
  },
+ "401913421": {
+  "as": 73,
+  "away": "Eastern Washington Eagles",
+  "away_abbr": "EWU",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 28,
+  "h1h": 36,
+  "home": "Northern Colorado Bears",
+  "home_abbr": "UNCO",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401917382": {
+  "as": 59,
+  "away": "Sacramento State Hornets",
+  "away_abbr": "SAC",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "Utah Valley Wolverines",
+  "home_abbr": "UVU",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401917558": {
   "as": 65,
   "away": "Saint Mary's Gaels",
@@ -256,6 +308,19 @@
   "home": "Oklahoma State Cowboys",
   "home_abbr": "OKST",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401917560": {
+  "as": 62,
+  "away": "San Diego Toreros",
+  "away_abbr": "USD",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 26,
+  "h1h": 25,
+  "home": "Wyoming Cowboys",
+  "home_abbr": "WYO",
+  "hs": 65,
   "neutral": false,
   "ot": false
  },
@@ -440,6 +505,19 @@
   "hs": 70,
   "neutral": false,
   "ot": true
+ },
+ "401920738": {
+  "as": 57,
+  "away": "Northwestern Wildcats",
+  "away_abbr": "NU",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 33,
+  "h1h": 47,
+  "home": "BYU Cougars",
+  "home_abbr": "BYU",
+  "hs": 91,
+  "neutral": true,
+  "ot": false
  },
  "401920744": {
   "as": 72,
@@ -636,6 +714,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921880": {
+  "as": 81,
+  "away": "USC Trojans",
+  "away_abbr": "USC",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 41,
+  "h1h": 30,
+  "home": "Oregon Ducks",
+  "home_abbr": "ORE",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401922226": {
   "as": 75,
   "away": "Florida Polytechnic Phoenix",
@@ -688,6 +779,19 @@
   "neutral": false,
   "ot": false
  },
+ "401923403": {
+  "as": 77,
+  "away": "New Hampshire Wildcats",
+  "away_abbr": "UNH",
+  "date": "2026-12-05T21:30Z",
+  "h1a": 38,
+  "h1h": 36,
+  "home": "Boston University Terriers",
+  "home_abbr": "BU",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401924899": {
   "as": 64,
   "away": "New Mexico State Aggies",
@@ -698,6 +802,19 @@
   "home": "New Mexico Lobos",
   "home_abbr": "UNM",
   "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401925069": {
+  "as": 86,
+  "away": "Texas A&M-Corpus Christi Islanders",
+  "away_abbr": "AMCC",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 39,
+  "h1h": 24,
+  "home": "Nicholls Colonels",
+  "home_abbr": "NICH",
+  "hs": 66,
   "neutral": false,
   "ot": false
  },
@@ -724,6 +841,19 @@
   "home": "Michigan State Spartans",
   "home_abbr": "MSU",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401926147": {
+  "as": 56,
+  "away": "Denver Pioneers",
+  "away_abbr": "DEN",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 27,
+  "h1h": 22,
+  "home": "SIU Edwardsville Cougars",
+  "home_abbr": "SIUE",
+  "hs": 58,
   "neutral": false,
   "ot": false
  },
@@ -803,6 +933,19 @@
   "home_abbr": "DREX",
   "hs": 64,
   "neutral": false,
+  "ot": false
+ },
+ "401929374": {
+  "as": 69,
+  "away": "Oral Roberts Golden Eagles",
+  "away_abbr": "ORU",
+  "date": "2026-12-05T21:00Z",
+  "h1a": 33,
+  "h1h": 40,
+  "home": "Arkansas Razorbacks",
+  "home_abbr": "ARK",
+  "hs": 80,
+  "neutral": true,
   "ot": false
  },
  "401929621": {
