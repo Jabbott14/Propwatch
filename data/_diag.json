@@ -1,37 +1,36 @@
 {
- "run_utc": "2026-12-06T06:11:17Z",
- "cycle": 3,
+ "run_utc": "2026-12-06T06:42:10Z",
+ "cycle": 6,
  "heavy": false,
  "games": 27,
  "rows": 4949,
- "props_gz": 51647,
+ "props_gz": 51649,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 35.2,
- "next_kickoff_h": 11.8,
+ "elapsed_min": 66.5,
+ "next_kickoff_h": 11.3,
  "cadence_min": 10,
  "closing_window": false,
  "pin_signals": 12,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 445514,
-   "gz": 24256
+   "bytes": 445517,
+   "gz": 24255
   },
   {
    "name": "pin_prices",
-   "bytes": 788979,
-   "gz": 38026
+   "bytes": 789004,
+   "gz": 38098
   },
   {
    "name": "pin_matchups",
    "bytes": 2098195,
-   "gz": 67767
+   "gz": 67991
   },
   {
    "name": "sbr",
-   "bytes": 495361,
-   "gz": 49774
+   "error": "TimeoutError: The read operation timed out"
   }
  ]
 }
