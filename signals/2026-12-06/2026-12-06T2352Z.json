@@ -1,0 +1,35 @@
+{
+ "ts": "2026-12-06T2352Z",
+ "signals": {
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Miami Dolphins @ Denver Broncos": {
+   "total": {
+    "pin_open": 37.0,
+    "pin_now": 44.5,
+    "pin_moved": 7.5,
+    "retail_open": 36.5,
+    "retail_now": 51.5,
+    "retail_moved": 15.0,
+    "gap": 7.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
