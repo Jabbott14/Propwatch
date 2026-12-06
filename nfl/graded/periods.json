@@ -40477,5 +40477,484 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "home": -154,
+     "away": 126
+    },
+    "odds": {
+     "home": -154,
+     "away": 126
+    },
+    "open": -176,
+    "open_odds": {
+     "home": -176,
+     "away": 142
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 22
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "home": -176,
+     "away": 142
+    },
+    "odds": {
+     "home": -176,
+     "away": 142
+    },
+    "open": -176,
+    "open_odds": {
+     "home": -176,
+     "away": 142
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 126,
+    "odds": 126,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 106,
+     "away": -128
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -108,
+     "away": -112
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -108,
+     "away": -112
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -108,
+     "away": -112
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -112
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -116
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -116
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -116
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 7.5,
+    "pin_lim": 2000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 8.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "home"
+    },
+    "move": 1.0,
+    "pin": -4.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 3.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 2.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-06T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-06T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T1922Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
  }
 ]
