@@ -1,0 +1,63 @@
+{
+ "ts": "2026-12-06T2218Z",
+ "signals": {
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Miami Dolphins @ Denver Broncos": {
+   "spread": {
+    "pin_open": -17.5,
+    "pin_now": -19.5,
+    "pin_moved": -2.0,
+    "retail_open": -16.5,
+    "retail_now": -22.5,
+    "retail_moved": -6.0,
+    "gap": -3.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Carolina Panthers @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -18.5,
+    "pin_moved": -11.5,
+    "retail_open": -7,
+    "retail_now": -20.5,
+    "retail_moved": -13.5,
+    "gap": -2.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 47.5,
+    "pin_moved": 3.0,
+    "retail_open": 44.5,
+    "retail_now": 46.5,
+    "retail_moved": 2.0,
+    "gap": -1.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
