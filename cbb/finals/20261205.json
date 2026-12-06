@@ -1377,6 +1377,19 @@
   "neutral": false,
   "ot": false
  },
+ "401926138": {
+  "as": 81,
+  "away": "Gonzaga Bulldogs",
+  "away_abbr": "GONZ",
+  "date": "2026-12-06T04:30Z",
+  "h1a": 25,
+  "h1h": 39,
+  "home": "UCLA Bruins",
+  "home_abbr": "UCLA",
+  "hs": 89,
+  "neutral": true,
+  "ot": true
+ },
  "401926147": {
   "as": 56,
   "away": "Denver Pioneers",
