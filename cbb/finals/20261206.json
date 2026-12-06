@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909732": {
+  "as": 88,
+  "away": "Wake Forest Demon Deacons",
+  "away_abbr": "WAKE",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 53,
+  "h1h": 28,
+  "home": "Massachusetts Minutemen",
+  "home_abbr": "MASS",
+  "hs": 59,
+  "neutral": true,
+  "ot": false
+ },
  "401912217": {
   "as": 58,
   "away": "American University Eagles",
@@ -38,6 +51,45 @@
   "neutral": false,
   "ot": false
  },
+ "401920240": {
+  "as": 61,
+  "away": "Maine Maritime Mariners",
+  "away_abbr": "UMMA",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 27,
+  "h1h": 43,
+  "home": "Dartmouth Big Green",
+  "home_abbr": "DART",
+  "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401920282": {
+  "as": 68,
+  "away": "Mount St. Mary's Mountaineers",
+  "away_abbr": "MSM",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 31,
+  "h1h": 25,
+  "home": "Canisius Golden Griffins",
+  "home_abbr": "CAN",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401920417": {
+  "as": 61,
+  "away": "William Peace Pacers",
+  "away_abbr": "WPEA",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 24,
+  "h1h": 60,
+  "home": "High Point Panthers",
+  "home_abbr": "HPU",
+  "hs": 127,
+  "neutral": false,
+  "ot": false
+ },
  "401920749": {
   "as": 72,
   "away": "Princeton Tigers",
@@ -48,6 +100,32 @@
   "home": "Northeastern Huskies",
   "home_abbr": "NE",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401921144": {
+  "as": 68,
+  "away": "North Carolina Wesleyan Battling Bishops",
+  "away_abbr": "NCW",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 29,
+  "h1h": 49,
+  "home": "Elon Phoenix",
+  "home_abbr": "ELON",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401921194": {
+  "as": 55,
+  "away": "Marist Red Foxes",
+  "away_abbr": "MRST",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 19,
+  "h1h": 22,
+  "home": "Iona Gaels",
+  "home_abbr": "IONA",
+  "hs": 57,
   "neutral": false,
   "ot": false
  },
@@ -77,6 +155,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922294": {
+  "as": 59,
+  "away": "Alice Lloyd Eagles",
+  "away_abbr": "AL",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 26,
+  "h1h": 54,
+  "home": "UNC Asheville Bulldogs",
+  "home_abbr": "UNCA",
+  "hs": 109,
+  "neutral": false,
+  "ot": false
+ },
  "401923396": {
   "as": 65,
   "away": "Southern Indiana Screaming Eagles",
@@ -100,6 +191,32 @@
   "home": "Merrimack Warriors",
   "home_abbr": "MRMK",
   "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
+ "401924860": {
+  "as": 99,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 51,
+  "h1h": 29,
+  "home": "Quinnipiac Bobcats",
+  "home_abbr": "QUIN",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401925776": {
+  "as": 98,
+  "away": "Davidson Wildcats",
+  "away_abbr": "DAV",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 51,
+  "h1h": 45,
+  "home": "Charleston Cougars",
+  "home_abbr": "COFC",
+  "hs": 79,
   "neutral": false,
   "ot": false
  }
