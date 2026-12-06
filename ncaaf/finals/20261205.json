@@ -58,5 +58,35 @@
    14,
    2
   ]
+ },
+ "401869545": {
+  "as": 17,
+  "away": "Texas Longhorns",
+  "away_abbr": "TEX",
+  "away_grp": null,
+  "date": "2026-12-05T21:00Z",
+  "h1a": 10,
+  "h1h": 24,
+  "h2a": 7,
+  "h2h": 10,
+  "home": "Georgia Bulldogs",
+  "home_abbr": "UGA",
+  "home_grp": null,
+  "hs": 34,
+  "neutral": true,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   3,
+   7,
+   0,
+   7
+  ],
+  "qh": [
+   10,
+   14,
+   0,
+   10
+  ]
  }
 }
