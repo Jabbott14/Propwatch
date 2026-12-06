@@ -17,6 +17,7 @@ Usage
 -----
     python3 cardlog.py gen                 # emit entries for upcoming games
     python3 cardlog.py grade < ledger.json # grade open entries, emit merged JSON
+    python3 cardlog.py merge < ledger.json # append gen() output, deduped on the PLAY
     python3 cardlog.py summary < ledger.json
 
 `gen` and `grade` both read the repo only. A caller (a session, or the
@@ -454,6 +455,43 @@ def summary(ledger):
     return "\n".join(lines)
 
 
+# ------------------------------------------------------------------------- merge
+
+def merge(ledger, fresh):
+    """Append gen() output to a ledger without logging the same bet twice.
+
+    An `id` carries the date it was generated, so it does NOT identify a play across
+    days: a total still open from Thursday's card re-qualifies on Sunday's board at a
+    new number and `gen` emits it with a new id. Appending that is two bets on one
+    game. On 2026-12-06 five of fourteen qualifiers were such re-emissions (WAS@TEN,
+    JAX@CHI, CIN@CLE, HOU@PIT and GB@NO unders, all logged 2026-12-03), and the
+    id-only rule in the card-grader prompt would have logged every one of them a
+    second time at a different line.
+
+    So dedupe on the PLAY -- (game, market, side) -- among entries still OPEN, and on
+    the id as well for anything already graded. Returns (merged, appended, skipped),
+    where skipped pairs each dropped entry with the open entry it duplicates, so the
+    caller can report the re-emission and the number it moved to.
+    """
+    ids = {e["id"] for e in ledger}
+    open_by_play = {}
+    for e in ledger:
+        if e.get("result") is None:
+            open_by_play[(e["game"], e["market"], e["side"])] = e
+    appended, skipped = [], []
+    for e in fresh:
+        play = (e["game"], e["market"], e["side"])
+        if e["id"] in ids:
+            skipped.append((e, None))
+        elif play in open_by_play:
+            skipped.append((e, open_by_play[play]))
+        else:
+            appended.append(e)
+            ids.add(e["id"])
+            open_by_play[play] = e
+    return ledger + appended, appended, skipped
+
+
 # -------------------------------------------------------------------------- cli
 
 if __name__ == "__main__":
@@ -464,7 +502,18 @@ if __name__ == "__main__":
         led, n = grade(json.load(sys.stdin))
         print(json.dumps(led, indent=1))
         print(f"\ngraded {n} newly decided entries", file=sys.stderr)
+    elif cmd == "merge":
+        led, app, skip = merge(json.load(sys.stdin), gen())
+        print(json.dumps(led, indent=1))
+        for e, prev in skip:
+            if prev is None:
+                print(f"skipped {e['id']}: id already in ledger", file=sys.stderr)
+            else:
+                print(f"skipped {e['id']}: same play already OPEN as {prev['id']} "
+                      f"(logged {prev.get('line')} {prev.get('price')}, "
+                      f"now {e.get('line')} {e.get('price')})", file=sys.stderr)
+        print(f"\nappended {len(app)}, skipped {len(skip)}", file=sys.stderr)
     elif cmd == "summary":
         print(summary(json.load(sys.stdin)))
     else:
-        sys.exit(f"usage: cardlog.py [gen|grade|summary]  (got {cmd!r})")
+        sys.exit(f"usage: cardlog.py [gen|grade|merge|summary]  (got {cmd!r})")
