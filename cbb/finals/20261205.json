@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909547": {
+  "as": 81,
+  "away": "Xavier Musketeers",
+  "away_abbr": "XAV",
+  "date": "2026-12-06T01:00Z",
+  "h1a": 33,
+  "h1h": 47,
+  "home": "Cincinnati Bearcats",
+  "home_abbr": "CIN",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
  "401909557": {
   "as": 59,
   "away": "UMass Lowell River Hawks",
@@ -246,6 +259,19 @@
   "neutral": false,
   "ot": true
  },
+ "401911350": {
+  "as": 78,
+  "away": "Santa Clara Broncos",
+  "away_abbr": "SCU",
+  "date": "2026-12-06T01:00Z",
+  "h1a": 40,
+  "h1h": 37,
+  "home": "Grand Canyon Lopes",
+  "home_abbr": "GCU",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401911383": {
   "as": 54,
   "away": "Charleston Southern Buccaneers",
@@ -415,6 +441,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913423": {
+  "as": 74,
+  "away": "Idaho State Bengals",
+  "away_abbr": "IDST",
+  "date": "2026-12-06T02:00Z",
+  "h1a": 43,
+  "h1h": 41,
+  "home": "Utah Tech Trailblazers",
+  "home_abbr": "UTU",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401913424": {
   "as": 61,
   "away": "Montana State Bobcats",
@@ -425,6 +464,32 @@
   "home": "Northern Arizona Lumberjacks",
   "home_abbr": "NAU",
   "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401913425": {
+  "as": 78,
+  "away": "Weber State Wildcats",
+  "away_abbr": "WEB",
+  "date": "2026-12-06T01:30Z",
+  "h1a": 43,
+  "h1h": 35,
+  "home": "Southern Utah Thunderbirds",
+  "home_abbr": "SUU",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401917380": {
+  "as": 56,
+  "away": "Cal Poly Mustangs",
+  "away_abbr": "CP",
+  "date": "2026-12-06T02:00Z",
+  "h1a": 19,
+  "h1h": 37,
+  "home": "UC Santa Barbara Gauchos",
+  "home_abbr": "UCSB",
+  "hs": 72,
   "neutral": false,
   "ot": false
  },
@@ -477,6 +542,19 @@
   "home": "Oklahoma State Cowboys",
   "home_abbr": "OKST",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401917559": {
+  "as": 67,
+  "away": "Florida Gulf Coast Eagles",
+  "away_abbr": "FGCU",
+  "date": "2026-12-06T01:00Z",
+  "h1a": 35,
+  "h1h": 35,
+  "home": "Pepperdine Waves",
+  "home_abbr": "PEPP",
+  "hs": 75,
   "neutral": false,
   "ot": false
  },
@@ -1374,6 +1452,19 @@
   "home": "Saint Joseph's Hawks",
   "home_abbr": "JOES",
   "hs": 68,
+  "neutral": true,
+  "ot": false
+ },
+ "401929290": {
+  "as": 60,
+  "away": "Hampton Pirates",
+  "away_abbr": "HAMP",
+  "date": "2026-12-06T01:30Z",
+  "h1a": 28,
+  "h1h": 28,
+  "home": "Howard Bison",
+  "home_abbr": "HOW",
+  "hs": 64,
   "neutral": true,
   "ot": false
  },
