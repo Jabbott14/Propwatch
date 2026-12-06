@@ -298,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911474": {
+  "as": 73,
+  "away": "Seattle U Redhawks",
+  "away_abbr": "SEA",
+  "date": "2026-12-06T02:00Z",
+  "h1a": 31,
+  "h1h": 31,
+  "home": "San Jos\u00e9 State Spartans",
+  "home_abbr": "SJSU",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
  "401911536": {
   "as": 79,
   "away": "North Dakota Fighting Hawks",
@@ -516,6 +529,32 @@
   "home": "Utah Valley Wolverines",
   "home_abbr": "UVU",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401917383": {
+  "as": 73,
+  "away": "California Baptist Lancers",
+  "away_abbr": "CBU",
+  "date": "2026-12-06T02:00Z",
+  "h1a": 23,
+  "h1h": 34,
+  "home": "UC Riverside Highlanders",
+  "home_abbr": "UCR",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401917384": {
+  "as": 57,
+  "away": "UC San Diego Tritons",
+  "away_abbr": "UCSD",
+  "date": "2026-12-06T03:00Z",
+  "h1a": 26,
+  "h1h": 41,
+  "home": "UC Irvine Anteaters",
+  "home_abbr": "UCI",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -1413,6 +1452,19 @@
   "home": "Lindenwood Lions",
   "home_abbr": "LIN",
   "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401929193": {
+  "as": 85,
+  "away": "Southern Miss Golden Eagles",
+  "away_abbr": "USM",
+  "date": "2026-12-06T01:30Z",
+  "h1a": 49,
+  "h1h": 38,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 99,
   "neutral": false,
   "ot": false
  },
