@@ -12,6 +12,45 @@
   "neutral": false,
   "ot": false
  },
+ "401912217": {
+  "as": 58,
+  "away": "American University Eagles",
+  "away_abbr": "AMER",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 35,
+  "h1h": 43,
+  "home": "UCF Knights",
+  "home_abbr": "UCF",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401918078": {
+  "as": 40,
+  "away": "Le Moyne Dolphins",
+  "away_abbr": "LEM",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 23,
+  "h1h": 26,
+  "home": "Clemson Tigers",
+  "home_abbr": "CLEM",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401920749": {
+  "as": 72,
+  "away": "Princeton Tigers",
+  "away_abbr": "PRIN",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 28,
+  "h1h": 36,
+  "home": "Northeastern Huskies",
+  "home_abbr": "NE",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401921822": {
   "as": 57,
   "away": "UT Martin Skyhawks",
@@ -22,6 +61,45 @@
   "home": "South Carolina Gamecocks",
   "home_abbr": "SC",
   "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401921881": {
+  "as": 66,
+  "away": "Maryland Terrapins",
+  "away_abbr": "MD",
+  "date": "2026-12-06T17:00Z",
+  "h1a": 33,
+  "h1h": 38,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401923396": {
+  "as": 65,
+  "away": "Southern Indiana Screaming Eagles",
+  "away_abbr": "USI",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 30,
+  "h1h": 33,
+  "home": "Indiana State Sycamores",
+  "home_abbr": "INST",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401924766": {
+  "as": 60,
+  "away": "Fairfield Stags",
+  "away_abbr": "FAIR",
+  "date": "2026-12-06T18:00Z",
+  "h1a": 22,
+  "h1h": 36,
+  "home": "Merrimack Warriors",
+  "home_abbr": "MRMK",
+  "hs": 67,
   "neutral": false,
   "ot": false
  }
