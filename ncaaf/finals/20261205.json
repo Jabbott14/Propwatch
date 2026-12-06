@@ -29,6 +29,36 @@
    0
   ]
  },
+ "401869534": {
+  "as": 21,
+  "away": "UCLA Bruins",
+  "away_abbr": "UCLA",
+  "away_grp": null,
+  "date": "2026-12-06T01:00Z",
+  "h1a": 14,
+  "h1h": 17,
+  "h2a": 7,
+  "h2h": 14,
+  "home": "Indiana Hoosiers",
+  "home_abbr": "IU",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": true,
+  "ot": false,
+  "phase": "champ",
+  "qa": [
+   7,
+   7,
+   0,
+   7
+  ],
+  "qh": [
+   3,
+   14,
+   7,
+   7
+  ]
+ },
  "401869536": {
   "as": 17,
   "away": "Toledo Rockets",
