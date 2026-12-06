@@ -142,6 +142,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909765": {
+  "as": 60,
+  "away": "Colorado State Rams",
+  "away_abbr": "CSU",
+  "date": "2026-12-06T03:00Z",
+  "h1a": 25,
+  "h1h": 35,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401909777": {
   "as": 43,
   "away": "Purdue Boilermakers",
