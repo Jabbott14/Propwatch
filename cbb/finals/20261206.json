@@ -25,6 +25,32 @@
   "neutral": true,
   "ot": false
  },
+ "401911257": {
+  "as": 73,
+  "away": "Southeast Missouri State Redhawks",
+  "away_abbr": "SEMO",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 41,
+  "h1h": 48,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401911340": {
+  "as": 74,
+  "away": "Navy Midshipmen",
+  "away_abbr": "NAVY",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 33,
+  "h1h": 46,
+  "home": "Air Force Falcons",
+  "home_abbr": "AF",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401912217": {
   "as": 58,
   "away": "American University Eagles",
@@ -48,6 +74,19 @@
   "home": "Clemson Tigers",
   "home_abbr": "CLEM",
   "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401919009": {
+  "as": 78,
+  "away": "Louisiana Ragin' Cajuns",
+  "away_abbr": "UL",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 36,
+  "h1h": 31,
+  "home": "Tulane Green Wave",
+  "home_abbr": "TULN",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -194,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924846": {
+  "as": 75,
+  "away": "Rider Broncs",
+  "away_abbr": "RID",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 29,
+  "h1h": 36,
+  "home": "Niagara Purple Eagles",
+  "home_abbr": "NIA",
+  "hs": 80,
+  "neutral": false,
+  "ot": true
+ },
  "401924860": {
   "as": 99,
   "away": "Siena Saints",
@@ -207,6 +259,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924878": {
+  "as": 64,
+  "away": "Sacred Heart Pioneers",
+  "away_abbr": "SHU",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 34,
+  "h1h": 37,
+  "home": "Saint Peter's Peacocks",
+  "home_abbr": "SPU",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401925776": {
   "as": 98,
   "away": "Davidson Wildcats",
@@ -217,6 +282,19 @@
   "home": "Charleston Cougars",
   "home_abbr": "COFC",
   "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401925823": {
+  "as": 78,
+  "away": "North Alabama Lions",
+  "away_abbr": "UNA",
+  "date": "2026-12-06T19:00Z",
+  "h1a": 38,
+  "h1h": 40,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "hs": 89,
   "neutral": false,
   "ot": false
  }
