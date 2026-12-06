@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909508": {
+  "as": 61,
+  "away": "SMU Mustangs",
+  "away_abbr": "SMU",
+  "date": "2026-12-05T22:30Z",
+  "h1a": 33,
+  "h1h": 19,
+  "home": "DePaul Blue Demons",
+  "home_abbr": "DEP",
+  "hs": 57,
+  "neutral": false,
+  "ot": false
+ },
  "401909529": {
   "as": 52,
   "away": "Wisconsin Badgers",
@@ -103,6 +116,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911039": {
+  "as": 72,
+  "away": "Kent State Golden Flashes",
+  "away_abbr": "KENT",
+  "date": "2026-12-05T23:00Z",
+  "h1a": 32,
+  "h1h": 30,
+  "home": "Toledo Rockets",
+  "home_abbr": "TOL",
+  "hs": 56,
+  "neutral": false,
+  "ot": false
+ },
  "401911040": {
   "as": 64,
   "away": "Western Michigan Broncos",
@@ -128,6 +154,19 @@
   "hs": 87,
   "neutral": false,
   "ot": true
+ },
+ "401911042": {
+  "as": 72,
+  "away": "Miami (OH) RedHawks",
+  "away_abbr": "M-OH",
+  "date": "2026-12-05T22:00Z",
+  "h1a": 40,
+  "h1h": 34,
+  "home": "Buffalo Bulls",
+  "home_abbr": "BUF",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
  },
  "401911043": {
   "as": 91,
@@ -207,6 +246,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911709": {
+  "as": 93,
+  "away": "Tennessee State Tigers",
+  "away_abbr": "TNST",
+  "date": "2026-12-05T23:00Z",
+  "h1a": 48,
+  "h1h": 29,
+  "home": "Florida A&M Rattlers",
+  "home_abbr": "FAMU",
+  "hs": 56,
+  "neutral": true,
+  "ot": false
+ },
  "401911820": {
   "as": 48,
   "away": "The Citadel Bulldogs",
@@ -258,6 +310,19 @@
   "hs": 74,
   "neutral": false,
   "ot": false
+ },
+ "401911824": {
+  "as": 101,
+  "away": "Samford Bulldogs",
+  "away_abbr": "SAM",
+  "date": "2026-12-05T22:00Z",
+  "h1a": 39,
+  "h1h": 35,
+  "home": "Tennessee Tech Golden Eagles",
+  "home_abbr": "TNTC",
+  "hs": 108,
+  "neutral": false,
+  "ot": true
  },
  "401911944": {
   "as": 80,
@@ -311,6 +376,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917385": {
+  "as": 90,
+  "away": "Cal State Northridge Matadors",
+  "away_abbr": "CSUN",
+  "date": "2026-12-05T22:00Z",
+  "h1a": 43,
+  "h1h": 34,
+  "home": "Cal State Bakersfield Roadrunners",
+  "home_abbr": "CSUB",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401917558": {
   "as": 65,
   "away": "Saint Mary's Gaels",
@@ -350,6 +428,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917956": {
+  "as": 84,
+  "away": "Kennesaw State Owls",
+  "away_abbr": "KENN",
+  "date": "2026-12-05T22:30Z",
+  "h1a": 41,
+  "h1h": 32,
+  "home": "Austin Peay Governors",
+  "home_abbr": "APSU",
+  "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
  "401918951": {
   "as": 74,
   "away": "Louisville Cardinals",
@@ -375,6 +466,19 @@
   "hs": 85,
   "neutral": false,
   "ot": true
+ },
+ "401919023": {
+  "as": 84,
+  "away": "UAB Blazers",
+  "away_abbr": "UAB",
+  "date": "2026-12-05T22:47Z",
+  "h1a": 43,
+  "h1h": 32,
+  "home": "Troy Trojans",
+  "home_abbr": "TROY",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
  },
  "401919051": {
   "as": 76,
@@ -870,6 +974,32 @@
   "neutral": false,
   "ot": false
  },
+ "401924956": {
+  "as": 72,
+  "away": "Houston Christian Huskies",
+  "away_abbr": "HCU",
+  "date": "2026-12-05T22:00Z",
+  "h1a": 38,
+  "h1h": 42,
+  "home": "McNeese Cowboys",
+  "home_abbr": "MCN",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401925051": {
+  "as": 78,
+  "away": "UT Rio Grande Valley Vaqueros",
+  "away_abbr": "RGV",
+  "date": "2026-12-05T23:00Z",
+  "h1a": 40,
+  "h1h": 36,
+  "home": "LSU New Orleans Privateers",
+  "home_abbr": "NOLA",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
  "401925069": {
   "as": 86,
   "away": "Texas A&M-Corpus Christi Islanders",
@@ -880,6 +1010,19 @@
   "home": "Nicholls Colonels",
   "home_abbr": "NICH",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401925704": {
+  "as": 51,
+  "away": "Texas State Bobcats",
+  "away_abbr": "TXST",
+  "date": "2026-12-05T22:30Z",
+  "h1a": 25,
+  "h1h": 26,
+  "home": "Houston Cougars",
+  "home_abbr": "HOU",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -998,6 +1141,19 @@
   "home_abbr": "DREX",
   "hs": 64,
   "neutral": false,
+  "ot": false
+ },
+ "401929279": {
+  "as": 88,
+  "away": "Temple Owls",
+  "away_abbr": "TEM",
+  "date": "2026-12-05T21:45Z",
+  "h1a": 49,
+  "h1h": 47,
+  "home": "Pennsylvania Quakers",
+  "home_abbr": "PENN",
+  "hs": 94,
+  "neutral": true,
   "ot": false
  },
  "401929374": {
