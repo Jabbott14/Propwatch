@@ -1,4 +1,17 @@
 {
+ "401902284": {
+  "as": 80,
+  "away": "Butler Bulldogs",
+  "away_abbr": "BTLR",
+  "date": "2026-12-06T20:00Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "North Carolina Tar Heels",
+  "home_abbr": "UNC",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401906776": {
   "as": 47,
   "away": "Vermont Catamounts",
@@ -295,6 +308,32 @@
   "home": "Charlotte 49ers",
   "home_abbr": "CLT",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401928860": {
+  "as": 47,
+  "away": "Calumet St. Joseph Crimson Wave",
+  "away_abbr": "CSJ",
+  "date": "2026-12-06T20:00Z",
+  "h1a": 22,
+  "h1h": 60,
+  "home": "UIC Flames",
+  "home_abbr": "UIC",
+  "hs": 131,
+  "neutral": false,
+  "ot": false
+ },
+ "401929382": {
+  "as": 77,
+  "away": "Little Rock Trojans",
+  "away_abbr": "LR",
+  "date": "2026-12-06T20:00Z",
+  "h1a": 44,
+  "h1h": 44,
+  "home": "Arkansas State Red Wolves",
+  "home_abbr": "ARST",
+  "hs": 88,
   "neutral": false,
   "ot": false
  }
