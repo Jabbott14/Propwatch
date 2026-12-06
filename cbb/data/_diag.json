@@ -1,41 +1,36 @@
 {
  "an_rows": 1379,
- "cycle": 27,
- "cycle_sec": 8.9,
+ "cycle": 30,
+ "cycle_sec": 10.7,
  "deferred_events": 0,
- "elapsed_min": 260.1,
+ "elapsed_min": 290.2,
  "errors": [],
- "event_rows": 637,
- "events_with_props": 105,
+ "event_rows": 766,
+ "events_with_props": 107,
  "gz": {
-  "pin": 3502,
-  "props": 591,
-  "raw_actionnet_d0": 50169,
-  "raw_actionnet_d1": 3984,
-  "raw_fanduel": 35937,
-  "raw_pin_matchups": 2316,
-  "raw_pin_prices": 21415,
-  "splits": 1975
+  "pin": 1963,
+  "props": 2316,
+  "splits": 2172
  },
- "gz_kb_total": 117.1,
+ "gz_kb_total": 6.3,
  "keyframe": false,
- "lobby_events": 39,
- "lobby_rows": 234,
- "new_openers_caught": 0,
+ "lobby_events": 48,
+ "lobby_rows": 274,
+ "new_openers_caught": 2,
  "pin_rows": 584,
  "pulls_fail": 0,
- "pulls_ok": 84,
- "raw": true,
+ "pulls_ok": 94,
+ "raw": false,
  "rows_written": {
-  "pin": 334,
-  "props": 24,
-  "splits": 108
+  "pin": 170,
+  "props": 153,
+  "splits": 122
  },
- "run_utc": "2026-12-06T15:04:57Z",
+ "run_utc": "2026-12-06T15:34:57Z",
  "tiers": {
-  "A": 27,
+  "A": 28,
   "B": 0,
   "C": 0,
-  "U": 0
+  "U": 2
  }
 }
