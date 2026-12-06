@@ -1,0 +1,106 @@
+{
+ "ts": "2026-12-06T2158Z",
+ "signals": {
+  "Buffalo Bills @ New England Patriots": {
+   "spread": {
+    "pin_open": 8.5,
+    "pin_now": 6.5,
+    "pin_moved": -2.0,
+    "retail_open": 8.5,
+    "retail_now": 4.5,
+    "retail_moved": -4.0,
+    "gap": -2.0,
+    "limit": 30000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 52.0,
+    "pin_moved": 7.5,
+    "retail_open": 44.5,
+    "retail_now": 50.5,
+    "retail_moved": 6.0,
+    "gap": -1.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Philadelphia Eagles @ Arizona Cardinals": {
+   "spread": {
+    "pin_open": 4.0,
+    "pin_now": 3.0,
+    "pin_moved": -1.0,
+    "retail_open": 3.5,
+    "retail_now": 3.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 55.5,
+    "pin_moved": 17.5,
+    "retail_open": 38.5,
+    "retail_now": 54.5,
+    "retail_moved": 16.0,
+    "gap": -1.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Carolina Panthers @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -12.5,
+    "pin_moved": -5.5,
+    "retail_open": -7,
+    "retail_now": -14.5,
+    "retail_moved": -7.5,
+    "gap": -2.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 47.0,
+    "pin_moved": 2.5,
+    "retail_open": 44.5,
+    "retail_now": 44.5,
+    "retail_moved": 0.0,
+    "gap": -2.5,
+    "limit": 3000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
