@@ -716,6 +716,15 @@ def maintain():
     led, graded = grade(led)
 
     have = {e["id"] for e in led}
+    # CBB joins the same ledger, so both sports accumulate a record side by side
+    # ("track every method in parallel"). One exclusion: a market demoted ONLY because
+    # the board's band is a sign artifact -- every agreeing signal money-losing forward
+    # -- is not a method anyone would bet, it is a known grader defect, and logging it
+    # would pad the ledger with entries whose outcome is already in the scorecard. Any
+    # other lean is logged and graded, so the gate stays measurable.
+    def _sign_artifact_only(e):
+        w = e.get("why_lean") or ""
+        return "sign artifact" in w
     # An UNDECIDED bet already on the books at the same number is not a new bet --
     # it is the same bet still sitting there, and re-logging it each day would
     # inflate the record with copies. A re-quote at a DIFFERENT line or price is a
@@ -724,7 +733,12 @@ def maintain():
     open_same = {(e["game"], e["market"], e["side"], e.get("line"), e.get("price"))
                  for e in led if e.get("result") is None}
     added, skipped = [], []
-    for e in gen():
+    cands = list(gen())
+    try:
+        cands += [e for e in gen_cbb() if not _sign_artifact_only(e)]
+    except FileNotFoundError:
+        pass                      # no CBB board in this checkout; NFL still maintained
+    for e in cands:
         key = (e["game"], e["market"], e["side"], e.get("line"), e.get("price"))
         if e["id"] in have:
             continue

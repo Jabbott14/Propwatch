@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-07T21:28Z
+Generated 2026-12-07T21:29Z
 
 ```
 
@@ -29,7 +29,9 @@ Generated 2026-12-07T21:28Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 2
+open: 4
+  2026-12-08T00:00  LEAN       2026-12-07-cbb-ETAM@LAM-total-under            under 153.5
+  2026-12-08T00:00  LEAN       2026-12-07-cbb-FDU@FOR-total-under             under 139.5
   2026-12-08T01:15  LEAN       2026-12-06-nfl-DAL@SEA-moneyline-away          away +260
   2026-12-08T01:15  LEAN       2026-12-06-nfl-DAL@SEA-spread-home             home -6.5
 
