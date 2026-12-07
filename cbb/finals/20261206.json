@@ -142,6 +142,19 @@
   "neutral": false,
   "ot": false
  },
+ "401918059": {
+  "as": 87,
+  "away": "Vanderbilt Commodores",
+  "away_abbr": "VAN",
+  "date": "2026-12-07T01:00Z",
+  "h1a": 38,
+  "h1h": 33,
+  "home": "California Golden Bears",
+  "home_abbr": "CAL",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
  "401918078": {
   "as": 40,
   "away": "Le Moyne Dolphins",
