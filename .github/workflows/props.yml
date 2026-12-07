@@ -1,0 +1,46 @@
+name: props
+# The props & periods watch, in code. Writes PROPS_WATCH.{json,md}. Free.
+#
+# WHY. The props watch ran 5x/day as a scheduled Claude session that rebuilt every
+# prop series by hand from the archive on every run -- ~1.6h/week of subscription
+# usage, the largest remaining scheduled cost after the line watch was moved here.
+# From 2026-12-04 those runs began failing with USAGE_LIMIT_REACHED and kept failing.
+# Series building is arithmetic, so it belongs here. `props.py` does it in ~27s.
+#
+# The scheduled session now reads PROPS_WATCH.json and only judges. Most runs should
+# cost almost nothing: PIN LEADING -- the only prop bucket backed by a positive
+# forward cell (pin_lead 47-36, +7.2% on n=1,359) -- is usually empty.
+#
+# Hourly at :51, offset from collect (:07), collect_ncaaf (:11), watch (:21),
+# collect_cbb (:37) and cards (:40) so it reads a settled snapshot.
+on:
+  schedule:
+    - cron: "51 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: props
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: props
+        # continue-on-error deliberately NOT set -- that flag on collect.yml is why the
+        # NFL collector died silently for 9.7 hours with nothing surfacing.
+        run: python3 props.py
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          git add PROPS_WATCH.json PROPS_WATCH.md
+          git diff --staged --quiet && exit 0
+          git commit -q -m "props $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 1
