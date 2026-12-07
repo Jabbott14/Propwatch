@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-07 12:30 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-07 22:31 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,9 +32,8 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PINNACLE moved vs public | Dallas Cowboys @ Seattle Seahawks | spread | home | Pinnacle | -6.5 -> -7 | — | -6.5 | 36% | 1.33 | 5-10 fit · 7-14 fwd |
-| PINNACLE moved vs public | Dallas Cowboys @ Seattle Seahawks | moneyline | away | Pinnacle | 248 -> 243 | — | 260 | 16% | 2.44 | 5-10 fit · 7-14 fwd |
-| FanDuel moved vs public | Dallas Cowboys @ Seattle Seahawks | moneyline | away | FanDuel | 265 -> 260 | — | 260 | 16% | 2.44 | 6-14 fit · 6-11 fwd |
+| PINNACLE moved vs public | Dallas Cowboys @ Seattle Seahawks | moneyline | away | Pinnacle | 248 -> 231 | **+0.9** | 215 | 18% | 2.22 | 5-10 fit · 7-14 fwd |
+| FanDuel moved vs public | Dallas Cowboys @ Seattle Seahawks | moneyline | away | FanDuel | 265 -> 215 | **+0.9** | 215 | 18% | 2.22 | 6-14 fit · 6-11 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -60,13 +59,13 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | spread | home | +9.7 | 6-1 | -6.5 (-115) | -6.5 |  | -7 ($50,000) | +0.5 |  | 36% / 48% | 32841 | pre_move->home (1-3 fit · 1-0 fwd); money_level->away (25-17 fit · 20-19-1 fwd*); sharp_gap->home (17-25 fit · 16-20-1 fwd*); book_lag->home (4-0 fit · 0-0 fwd); pin_value->home (16-3 fit · 10-9 fwd); pin_move->home (8-10 fit · 13-20 fwd*); pin_rlm->home (0-2 fit · 2-5 fwd) |
-| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | total | over | +7.9 | 2-1 | 51.5 (-105) | 51.5 |  | 51.5 ($10,000) |  |  | 73% / 74% | 32841 | money_level->over (23-19 fit · 23-18 fwd*); sharp_gap->over (21-22 fit · 20-17 fwd*); money_moving->under (15-18 fit · 20-19 fwd*) |
+| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | moneyline | away **SPLIT** | +5.3 | 9-2 | 215 (+215) | 265 | 4.5 | 231 ($75,000) |  | home 82% | 18% / 40% | 88039 | money_delta->away (4-5 fit · 4-5 fwd); follow_move->away (17-18 fit · 17-21 fwd*); rlm->away (4-16 fit · 6-13 fwd); rlm_ratio->away (3-7 fit · 1-6 fwd); rlm_quiet->away (2-15 fit · 6-12 fwd); money_level->home (35-7 fit · 29-12 fwd*); sharp_gap->away (21-19 fit · 11-26 fwd*); money_moving->home (14-19 fit · 19-19 fwd*); consensus_gap->away (13-30 fit · 15-26 fwd*); pin_move->away (15-11 fit · 13-20 fwd*); pin_rlm->away (2-7 fit · 1-8 fwd) |
+| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | total | over | +6.4 | 3-0 | 51.5 (-105) | 51.5 |  | 51.5 ($30,000) |  |  | 70% / 80% | 88039 | money_level->over (23-19 fit · 23-18 fwd*); sharp_gap->over (21-22 fit · 20-17 fwd*); money_moving->over (15-18 fit · 20-19 fwd*) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | tt_home | under | -3.3 | 1-0 | 29.5 (-108) | 30.5 | 1 | 29.5 ($2,000) |  |  | 0% / 0% | 32841 | follow_move->under (9-10 fit · 15-15 fwd*) |
-| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | moneyline | away | -54 | 9-1 | 260 (+260) | 265 | 0.6 | 243 ($30,000) |  | home 84% | 16% / 39% | 32841 | money_delta->away (4-5 fit · 4-5 fwd); follow_move->away (17-18 fit · 17-21 fwd*); rlm->away (4-16 fit · 6-13 fwd); rlm_ratio->away (3-7 fit · 1-6 fwd); rlm_quiet->away (2-15 fit · 6-12 fwd); money_level->home (35-7 fit · 29-12 fwd*); sharp_gap->away (21-19 fit · 11-26 fwd*); consensus_gap->away (13-30 fit · 15-26 fwd*); pin_value->away (2-7 fit · 4-10 fwd); pin_rlm->away (2-7 fit · 1-8 fwd) |
+| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | spread | away | +0 | 2-1 | 6.5 (-120) | 6.5 |  | 6.5 ($100,000) |  |  | 64% / 59% | 88039 | money_level->away (25-17 fit · 20-19-1 fwd*); sharp_gap->home (17-25 fit · 16-20-1 fwd*); money_moving->away (10-21 fit · 14-21-1 fwd*) |
+| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | tt_home | under | -4.6 | 1-1 | 28.5 (-111) | 30.5 | 2 | 29.5 ($3,000) | +1 |  | 0% / 0% | 88039 | follow_move->under (9-10 fit · 15-15 fwd*); pin_value->over (17-12 fit · 15-14 fwd) |
 
