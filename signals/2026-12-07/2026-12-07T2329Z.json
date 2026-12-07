@@ -1,0 +1,196 @@
+{
+ "ts": "2026-12-07T2329Z",
+ "signals": {
+  "Los Angeles Chargers @ Las Vegas Raiders": {
+   "total": {
+    "pin_open": 44.0,
+    "pin_now": 44.0,
+    "pin_moved": 0.0,
+    "retail_open": 44.5,
+    "retail_now": 44.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Indianapolis Colts @ Philadelphia Eagles": {
+   "total": {
+    "pin_open": 41.0,
+    "pin_now": 41.0,
+    "pin_moved": 0.0,
+    "retail_open": 41.5,
+    "retail_now": 41.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Atlanta Falcons @ Cleveland Browns": {
+   "spread": {
+    "pin_open": -4.0,
+    "pin_now": -4.0,
+    "pin_moved": 0.0,
+    "retail_open": -4.5,
+    "retail_now": -4.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Tampa Bay Buccaneers @ Baltimore Ravens": {
+   "spread": {
+    "pin_open": -2.0,
+    "pin_now": -2.0,
+    "pin_moved": 0.0,
+    "retail_open": -2.5,
+    "retail_now": -2.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Tennessee Titans @ Detroit Lions": {
+   "total": {
+    "pin_open": 54.5,
+    "pin_now": 54.5,
+    "pin_moved": 0.0,
+    "retail_open": 55.5,
+    "retail_now": 55.5,
+    "retail_moved": 0.0,
+    "gap": 1.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New Orleans Saints @ Carolina Panthers": {
+   "total": {
+    "pin_open": 45.5,
+    "pin_now": 45.5,
+    "pin_moved": 0.0,
+    "retail_open": 46.5,
+    "retail_now": 46.5,
+    "retail_moved": 0.0,
+    "gap": 1.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Minnesota Vikings @ New England Patriots": {
+   "spread": {
+    "pin_open": 5.0,
+    "pin_now": 5.0,
+    "pin_moved": 0.0,
+    "retail_open": 5.5,
+    "retail_now": 5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Denver Broncos @ New York Jets": {
+   "total": {
+    "pin_open": 41.5,
+    "pin_now": 41.5,
+    "pin_moved": 0.0,
+    "retail_open": 42.5,
+    "retail_now": 42.5,
+    "retail_moved": 0.0,
+    "gap": 1.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Kansas City Chiefs @ Cincinnati Bengals": {
+   "total": {
+    "pin_open": 48.5,
+    "pin_now": 48.5,
+    "pin_moved": 0.0,
+    "retail_open": 47.5,
+    "retail_now": 47.5,
+    "retail_moved": 0.0,
+    "gap": -1.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Los Angeles Rams @ San Francisco 49ers": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 47.5,
+    "pin_now": 47.5,
+    "pin_moved": 0.0,
+    "retail_open": 46.5,
+    "retail_now": 46.5,
+    "retail_moved": 0.0,
+    "gap": -1.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Houston Texans @ Washington Commanders": {
+   "spread": {
+    "pin_open": 3.0,
+    "pin_now": 3.0,
+    "pin_moved": 0.0,
+    "retail_open": 2.5,
+    "retail_now": 2.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 45.0,
+    "pin_now": 45.0,
+    "pin_moved": 0.0,
+    "retail_open": 45.5,
+    "retail_now": 45.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
