@@ -1755,5 +1755,9 @@ jobs:
           git add nfl/graded nfl/SCORECARD.md nfl/BOARD.md
           git diff --cached --quiet && echo "no change" && exit 0
           git commit -m "nfl grade $(date -u +%FT%TZ)"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep $((i * 7))
+          done
+          echo "::error::push lost the race 5 times; work computed this run is NOT saved"
+          exit 1

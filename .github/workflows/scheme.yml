@@ -176,5 +176,9 @@ jobs:
           git config user.email propwatch@users.noreply.github.com
           git add -A scheme/ || true
           git diff --staged --quiet || git commit -q -m "scheme $(date -u +%F)"
-          git pull -q --rebase --autostash || true
-          git push -q
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep $((i * 7))
+          done
+          echo "::error::push lost the race 5 times; work computed this run is NOT saved"
+          exit 1
