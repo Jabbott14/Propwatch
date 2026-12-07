@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401906855": {
+  "as": 79,
+  "away": "NC State Wolfpack",
+  "away_abbr": "NCSU",
+  "date": "2026-12-07T00:00Z",
+  "h1a": 35,
+  "h1h": 41,
+  "home": "Tennessee Volunteers",
+  "home_abbr": "TENN",
+  "hs": 78,
+  "neutral": true,
+  "ot": false
+ },
  "401909732": {
   "as": 88,
   "away": "Wake Forest Demon Deacons",
@@ -425,6 +438,19 @@
   "home": "North Texas Mean Green",
   "home_abbr": "UNT",
   "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
+ "401925868": {
+  "as": 75,
+  "away": "Tulsa Golden Hurricane",
+  "away_abbr": "TLSA",
+  "date": "2026-12-07T00:00Z",
+  "h1a": 23,
+  "h1h": 15,
+  "home": "Missouri State Bears",
+  "home_abbr": "MOST",
+  "hs": 50,
   "neutral": false,
   "ot": false
  },
