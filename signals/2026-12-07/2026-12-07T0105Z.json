@@ -1,0 +1,35 @@
+{
+ "ts": "2026-12-07T0105Z",
+ "signals": {
+  "Minnesota Vikings @ New England Patriots": {
+   "spread": {
+    "pin_open": 5.0,
+    "pin_now": 5.0,
+    "pin_moved": 0.0,
+    "retail_open": 5.5,
+    "retail_now": 5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Dallas Cowboys @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -7.0,
+    "pin_now": -7.0,
+    "pin_moved": 0.0,
+    "retail_open": -6.5,
+    "retail_now": -6.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
