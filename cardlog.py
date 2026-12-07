@@ -494,8 +494,82 @@ def merge(ledger, fresh):
 
 # -------------------------------------------------------------------------- cli
 
+LEDGER = "cards.json"
+LEDGER_MD = "CARDS.md"
+
+
+def maintain():
+    """The whole card ledger, in one command, with no Claude session involved.
+
+    WHY. The ledger used to live only in the claude.ai project doc, which only a
+    session can write -- so a scheduled Claude task had to run daily just to move
+    text between the repo and that doc. From 2026-12-04 those runs began failing on
+    USAGE_LIMIT_REACHED and kept failing: the card grader, the line watch and the
+    props watch all silently stopped, Sunday's card was never logged, and Thursday's
+    was never graded. An automation that competes with the user's own interactive
+    usage, and loses, is not automation.
+
+    So the ledger is now `cards.json` in the repo, maintained here and rendered to
+    CARDS.md. This runs in GitHub Actions, costs nothing, and cannot be rejected by a
+    usage cap. The project doc becomes an occasional mirror, not the system of record.
+
+    Order matters: grade BEFORE appending, so a game that kicked off since the last
+    run is graded at the line it was logged at rather than re-logged at a new one.
+    """
+    try:
+        with open(LEDGER) as fh:
+            led = json.load(fh)
+    except FileNotFoundError:
+        led = []
+    before = sum(1 for e in led if e.get("result") is not None)
+
+    led, graded = grade(led)
+
+    have = {e["id"] for e in led}
+    # An UNDECIDED bet already on the books at the same number is not a new bet --
+    # it is the same bet still sitting there, and re-logging it each day would
+    # inflate the record with copies. A re-quote at a DIFFERENT line or price is a
+    # genuinely different bet (2026-12-03 WAS@TEN u44.5 vs 2026-12-06 u42.5 are two
+    # decisions worth measuring separately), so only exact duplicates are skipped.
+    open_same = {(e["game"], e["market"], e["side"], e.get("line"), e.get("price"))
+                 for e in led if e.get("result") is None}
+    added, skipped = [], []
+    for e in gen():
+        key = (e["game"], e["market"], e["side"], e.get("line"), e.get("price"))
+        if e["id"] in have:
+            continue
+        if key in open_same:
+            skipped.append(e["id"])
+            continue
+        led.append(e)
+        have.add(e["id"])
+        open_same.add(key)
+        added.append(e["id"])
+
+    led.sort(key=lambda e: (e.get("kickoff") or "", e.get("id") or ""))
+    with open(LEDGER, "w") as fh:
+        json.dump(led, fh, indent=1)
+    with open(LEDGER_MD, "w") as fh:
+        fh.write("# Propwatch — card ledger\n\n")
+        fh.write("Maintained by `cardlog.py maintain` in `.github/workflows/cards.yml`.\n"
+                 "Not written by a Claude session, so it cannot be stopped by a usage\n"
+                 "limit. Every card is graded at the line and price it was LOGGED at,\n"
+                 "never at the close.\n\n")
+        fh.write("Generated " + dt.datetime.now(dt.timezone.utc)
+                 .strftime("%Y-%m-%dT%H:%MZ") + "\n\n```\n")
+        fh.write(summary(led))
+        fh.write("\n```\n")
+    print(f"graded {graded} (was {before} decided), added {len(added)}, "
+          f"skipped {len(skipped)} already open at the same number")
+    for i in added:
+        print("  + " + i)
+    return 0
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "gen"
+    if cmd == "maintain":
+        sys.exit(maintain())
     if cmd == "gen":
         print(json.dumps(gen(), indent=1))
     elif cmd == "grade":

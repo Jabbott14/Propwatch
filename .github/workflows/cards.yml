@@ -1,0 +1,54 @@
+name: cards
+# Grades the card ledger and logs new conviction plays. Free. No Claude session.
+#
+# WHY THIS EXISTS. The ledger used to live only in the claude.ai project doc, which
+# only a Claude session can write -- so a scheduled task ("Propwatch — card grader")
+# had to run daily just to move text between this repo and that doc.
+#
+# From 2026-12-04 every scheduled task on the account began failing with
+# USAGE_LIMIT_REACHED and kept failing: the card grader, the line watch and the props
+# watch all stopped. Sunday 12-06's card was never logged, Thursday's was never
+# graded, and the only symptom was silence. Justin: "I'm just trying to figure out
+# ways we can minimize using so much of my usage up bc I'm running out every week."
+#
+# An automation that competes with the user's own interactive usage, and loses, is
+# not automation. Everything this job does is arithmetic -- cardlog.py grades at the
+# logged line and price, applies the brain-doc §8 rule to nfl/BOARD.md, and reports
+# by market. So it runs here instead, where it costs nothing and no usage cap can
+# reject it. `cards.json` is now the system of record; the project doc is a mirror.
+#
+# Twice daily: 11:40 UTC catches overnight finals (after Monday night games), 23:40
+# UTC catches the afternoon slate. Offset off the hour so it is not queued behind
+# collect (:07), collect_ncaaf (:11), watch (:21) or collect_cbb (:37).
+on:
+  schedule:
+    - cron: "40 11,23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cards
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: maintain
+        # continue-on-error is deliberately NOT set. collect.yml sets it on its steps,
+        # which is why the NFL collector could die silently for 9.7 hours with nothing
+        # surfacing. A failure here should be visible in the Actions tab.
+        run: python3 cardlog.py maintain
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          git add cards.json CARDS.md
+          git diff --staged --quiet && exit 0
+          git commit -q -m "cards $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 1
