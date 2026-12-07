@@ -111505,6 +111505,1459 @@
  },
  {
   "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "mason rudolph",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 286.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 159.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 186.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 160.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5043,
+    "pin_gap": -1.0,
+    "move_pts": -27.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 186.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 186.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 159.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 159.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "cj stroud",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 192,
+     "under": -260
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 2000,
+    "fair_over": 0.309,
+    "juice_c": [
+     66,
+     -92
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 1.5,
+    "odds": {
+     "over": 126,
+     "under": -168
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -260,
+    "res": "W",
+    "units": 0.385
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "cj stroud",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 238.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 215.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 240.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 218.5,
+    "pin_lim": 250,
+    "fair_over": 0.5087,
+    "pin_gap": -3.0,
+    "move_pts": -25.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 240.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 240.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 215.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 215.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "mason rudolph",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -192,
+     "under": 146
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 2000,
+    "fair_over": 0.6023,
+    "juice_c": [
+     38,
+     -22
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 0.5,
+    "odds": {
+     "over": -230,
+     "under": 168
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 146,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "woody marks",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4721,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "marvin harrison jr",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -198,
+     "under": 146
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 250,
+    "fair_over": 0.5972,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 146,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "jaylen warren",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 24.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4795,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "dk metcalf",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 59.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 32.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 38.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 32.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5043,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 38.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 38.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 32.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "pat freiermuth",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 28.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "woody marks",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3496,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -172,
+    "res": "W",
+    "units": 0.581
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 128,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "dk metcalf",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5248,
+    "juice_c": [
+     50,
+     -236
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "marvin harrison jr",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 22.5,
+    "pin_lim": 250,
+    "fair_over": 0.5,
+    "pin_gap": 3.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "jaylen warren",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "juice_c": [
+     24,
+     -218
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "nico collins",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4752,
+    "juice_c": [
+     28,
+     -28
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 4.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "dalton schultz",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 23.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 23.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "tank dell",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4892,
+    "edge_pct": 6.64,
+    "juice_c": [
+     240,
+     -50
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -158,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "germie bernard",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5118,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 3.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "nico collins",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 56.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 63.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 57.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5,
+    "pin_gap": -1.0,
+    "move_pts": -7.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 63.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 63.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 56.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 56.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "germie bernard",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 23.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 23.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5075,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 23.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "david montgomery",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5205,
+    "juice_c": [
+     28,
+     -220
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 1.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "tank dell",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 30.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4935,
+    "pin_gap": -4.0,
+    "move_pts": -9.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "xavier hutchinson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 83.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 21.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5087,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "pat freiermuth",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -166,
+     "under": 124
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5758,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 124,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "cj stroud",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 12.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4848,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "david montgomery",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 10.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 40.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 43.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 40.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4848,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 43.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 43.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 40.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "jaylen warren",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 63.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 62.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 62.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 61.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4978,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 62.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 62.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 62.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 62.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "rico dowdle",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 36.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "woody marks",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 45.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4913,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "mason rudolph",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 6.5,
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 5.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.53,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T0605Z",
+    "line": 5.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
   "player": "dalton schultz",
   "stat": "anytime_td",
   "kickoff": "2026-12-07T01:20:00.000Z",
@@ -111559,7 +113012,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-07T01:20:00.000Z",
   "week": 13,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-07T0119Z",
@@ -111598,6 +113051,150 @@
     "side": "over",
     "line": 0.5,
     "odds": 550,
+    "res": "W",
+    "units": 5.5
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "darnell washington",
+  "stat": "receptions",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4548,
+    "juice_c": [
+     -204,
+     6
+    ]
+   },
+   "early": {
+    "t": "2026-12-03T0607Z",
+    "line": 1.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "darnell washington",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 54.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-03T0607Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Pittsburgh Steelers",
+  "player": "roman wilson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-07T01:20:00.000Z",
+  "week": 13,
+  "actual": 31.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-07T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4801,
+    "juice_c": [
+     204,
+     -2
+    ]
+   },
+   "early": {
+    "t": "2026-12-05T1835Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -128
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -130,
     "res": "L",
     "units": -1.0
    }
