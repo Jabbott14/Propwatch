@@ -1607,9 +1607,38 @@ jobs:
                   return v[3] if v else "fit"
 
               def score(calls, side, mkt):
+                  # ONLY POSITIVELY WEIGHTED SIGNALS COUNT, ON EITHER SIDE.
+                  #
+                  # This used to be `pos - neg` over ALL weights. Both are sums of SIGNED
+                  # weights, so where every weight is negative -- which is the normal case
+                  # on NFL spreads, where every divergence signal is negative forward --
+                  # subtracting a more-negative opposing side turned "everything on this
+                  # side loses money, but the other side loses more" into a large POSITIVE
+                  # score, and the band label says "weighted ROI".
+                  #
+                  # Measured on the real 2026-12-06 pre-kickoff board: 5 of 11
+                  # positive-scoring markets had EVERY agreeing signal negative forward,
+                  # and they were the top of the board -- PHI@ARI spread away at +64 on
+                  # money_level -3.0, sharp_gap -14.0, consensus_gap -5.9, pin_value -1.1
+                  # and pin_move -24.1; SF@NYG spread away at +53.8 on six negatives. The
+                  # two highest-ranked plays of that slate were arithmetic artifacts. On
+                  # the CBB board the same day, 3 of 5 band-C markets were the same shape.
+                  # It is the money_level trap again: a number that looks like an edge and
+                  # is not.
+                  #
+                  # A signal that loses money forward is not evidence for the side it
+                  # picks, and it is not evidence for the other side either -- it is just a
+                  # signal that loses money. So it contributes nothing in either direction,
+                  # and a market with no positively weighted agreeing signal now scores
+                  # <= 0 and lands in band D, where it belongs.
+                  #
+                  # NOT a signal change and the holdout does NOT move: score() and band()
+                  # are referenced only inside board_md(). summarize() grades each signal
+                  # independently from r["calls"], so no record, ROI or CLV figure moves.
+                  # This changes what the board RANKS, not what the scorecard measures.
                   keep = {g_ for g_ in calls if SUB.get(g_) not in calls}
-                  pos = sum(wt(g_, mkt) for g_ in keep if calls[g_] == side)
-                  neg = sum(wt(g_, mkt) for g_ in keep if calls[g_] != side)
+                  pos = sum(max(0.0, wt(g_, mkt)) for g_ in keep if calls[g_] == side)
+                  neg = sum(max(0.0, wt(g_, mkt)) for g_ in keep if calls[g_] != side)
                   return round(pos - neg, 1)
 
               def band(sc):
