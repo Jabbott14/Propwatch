@@ -349,19 +349,34 @@ def _units(odds, res):
     return round(odds / 100 if odds > 0 else 100 / -odds, 3)
 
 
-def grade_one(entry, game):
-    """Grade at the LOGGED line and price, never the close.
+def _score(fin):
+    """(away, home) from either grader's `final`, or None.
 
-    `final` in games.json is the string "away-home". Verified against a graded
-    close: LV@NYJ 38-33 with home -1.5 graded L, so away is first.
+    The two graders write it differently and a card ledger spans both sports:
+    NFL writes the STRING "away-home" (verified against a graded close -- LV@NYJ
+    38-33 with home -1.5 graded L, so away is first); CBB writes the DICT
+    {"as": 87, "hs": 70}. Reading one shape as the other is the same class of
+    defect as the swapped pin field order, so both are handled explicitly and
+    anything else returns None rather than a guess.
     """
-    fin = game.get("final")
-    if not fin:
+    if isinstance(fin, dict):
+        a, h = fin.get("as"), fin.get("hs")
+        return (int(a), int(h)) if a is not None and h is not None else None
+    if isinstance(fin, str):
+        try:
+            a, h = (int(x) for x in fin.split("-"))
+            return a, h
+        except ValueError:
+            return None
+    return None
+
+
+def grade_one(entry, game):
+    """Grade at the LOGGED line and price, never the close."""
+    sc = _score(game.get("final"))
+    if not sc:
         return None
-    try:
-        a, h = (int(x) for x in str(fin).split("-"))
-    except ValueError:
-        return None
+    a, h = sc
     mk, side, line = entry["market"], entry["side"], entry.get("line")
     price = entry.get("price")
     if mk == "total":
@@ -386,14 +401,32 @@ def grade_one(entry, game):
     return {"result": res, "final": shown, "units_pl": _units(price, res)}
 
 
+GAMES_BY_SPORT = {"nfl": GAMES, "cbb": "cbb/graded/games.json"}
+
+
 def grade(ledger):
-    with open(GAMES) as fh:
-        games = {g["game"]: g for g in json.load(fh)}
-    n = 0
+    """Grade every open entry, in EITHER sport.
+
+    CBB used to be skipped outright (`if e.get("sport") != "nfl": continue`), so a CBB
+    card logged to the ledger sat open forever -- the 2026-12-01 CBB card was still
+    ungraded here days later while its games had finished. The two graders write their
+    own games.json with different `final` shapes and different game keys (NFL full
+    names "Away @ Home"; CBB abbreviations "AWAY@HOME"), so each sport is loaded from
+    its own file and matched on its own key. A missing file is not an error: that sport
+    simply has nothing to grade from, and its entries stay open rather than guessed at.
+    """
+    loaded, n = {}, 0
+    for sport, path in GAMES_BY_SPORT.items():
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                   path)) as fh:
+                loaded[sport] = {g["game"]: g for g in json.load(fh)}
+        except (FileNotFoundError, json.JSONDecodeError):
+            loaded[sport] = {}
     for e in ledger:
-        if e.get("result") is not None or e.get("sport") != "nfl":
+        if e.get("result") is not None:
             continue
-        g = games.get(e["game"])
+        g = loaded.get(e.get("sport") or "nfl", {}).get(e["game"])
         if not g:
             continue
         r = grade_one(e, g)

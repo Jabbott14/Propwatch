@@ -122,9 +122,21 @@ it was assembled by hand in a chat and written to nothing. `picks.json` has had 
 since `2026-11-24T00:10Z` despite the brain doc saying conviction plays go there.
 
 **Never hand-classify a card.** `python3 cardlog.py gen` applies the brain-doc §8 rule to
-`nfl/BOARD.md`; `grade` scores open entries at the LOGGED line and price; `summary` reports
-by market. The Thursday and Sunday report tasks append to the ledger in the same run as the
-card, and "Propwatch — card grader" grades daily at 6:34am ET.
+`nfl/BOARD.md`; `grade` scores open entries at the LOGGED line and price **in either
+sport**; `summary` reports by market; `maintain` does all three and writes `CARDS.md`.
+`cards.yml` runs `maintain` twice daily in Actions, so nothing here depends on a Claude
+session. The "Propwatch — card grader" task is DISABLED — it existed only to copy text
+into the project doc.
+
+**`cardlog.py` grades both sports; it only GENERATES for NFL.** `gen` reads
+`nfl/BOARD.md` alone, so a CBB card is still built by hand from `cbb/BOARD.md` (which
+does its own weighted-ROI banding) and the entries added to `cards.json`. Grading is
+unified: each sport loads its own `graded/games.json`, matched on its own game key (NFL
+full names "Away @ Home"; CBB abbreviations "AWAY@HOME"). **The two graders write
+`final` in different shapes** — NFL the string `"away-home"`, CBB the dict
+`{"as":87,"hs":70}` — so `_score()` handles both explicitly and returns None for
+anything else rather than guessing. CBB entries were skipped outright until
+2026-12-07, which left the 12-01 CBB card open for a week after its games finished.
 
 Two parsing traps that each silently returned ZERO qualifiers on a board with fifteen, now
 encoded in `cardlog.py`:
