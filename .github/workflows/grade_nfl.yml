@@ -257,7 +257,7 @@ jobs:
               """Walk the raw archive. NFL keeps whole API responses, not a flattened layer, so
               this does the flattening the CBB collector does at write time."""
               ser = collections.defaultdict(list)      # (gid, mkt, side) -> [(t, v, o, tx, mn, nb)]
-              games, finals = {}, {}
+              games, finals, loose = {}, {}, {}
               for p in sorted(glob.glob(R("raw", "actionnet", "*", "*.json*"))):
                   try: d = jgz(p)
                   except Exception: continue
@@ -275,11 +275,31 @@ jobs:
                           "away_abbr": (tm.get(g.get("away_team_id")) or {}).get("abbr"),
                           "kickoff": ko, "week": g.get("week")})
                       # final score, straight off the boxscore -- no separate finals feed to join
-                      if g.get("status") in ("complete", "final") and gid not in finals:
-                          ls = ((g.get("boxscore") or {}).get("linescore")) or []
+                      # The feed flips status to "complete" transiently mid-game: WAS@TEN read
+                      # complete at 2026-12-06T2109Z in the 3rd quarter at 10-13, inprogress
+                      # again at 2112Z, and finished 20-27. Taking the FIRST complete froze the
+                      # wrong final, and the card ledger graded a losing total as a win off it.
+                      #
+                      # Two readings are kept instead. STRICT is a complete boxscore whose clock
+                      # has actually run out, which is what a real final looks like; the last one
+                      # wins. LOOSE is the complete reading with the most points scored, since a
+                      # score only goes up, so a mid-game flip can never beat the real final.
+                      # Four games (ARI@DAL, BAL@HOU, CLE@NO, TEN@CIN) have no clock-verified
+                      # snapshot at all, so STRICT alone would silently drop them -- it did, on
+                      # the first attempt at this fix, and 84 graded games became 80.
+                      bx = g.get("boxscore") or {}
+                      if g.get("status") in ("complete", "final"):
+                          ls = (bx.get("linescore")) or []
                           if ls:
-                              finals[gid] = {"as": sum(q.get("away_points") or 0 for q in ls),
-                                             "hs": sum(q.get("home_points") or 0 for q in ls)}
+                              sc = {"as": sum(q.get("away_points") or 0 for q in ls),
+                                    "hs": sum(q.get("home_points") or 0 for q in ls)}
+                              if str(bx.get("clock") or "").strip() in ("00:00", "0:00", "") \
+                                 and (bx.get("period") or 0) >= 4:
+                                  finals[gid] = sc
+                              elif gid not in finals:
+                                  prev = loose.get(gid)
+                                  if prev is None or sc["as"] + sc["hs"] > prev["as"] + prev["hs"]:
+                                      loose[gid] = sc
                       bm = (g.get("markets") or {}).get(str(FD)) or {}
                       ev = bm.get("event") or {}
                       nb = g.get("num_bets")
@@ -350,6 +370,9 @@ jobs:
                           pts = pr.get("price") if ty == "moneyline" else pr.get("points")
                           pin[k].append((t, ty, d_, pts, pr.get("price"), lim))
               for v in pin.values(): v.sort()
+              # a game with no clock-verified final falls back to its best loose reading
+              for gid, sc in loose.items():
+                  finals.setdefault(gid, sc)
               return games, ser, pin, finals
 
 

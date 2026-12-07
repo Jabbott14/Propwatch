@@ -69638,64 +69638,64 @@
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "rlm": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "rlm_ratio": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "money_level": {
       "side": "over",
       "line": 41.5,
       "odds": -110,
-      "res": "L",
-      "units": -1.0,
+      "res": "W",
+      "units": 0.909,
       "took_fav": true
      },
      "sharp_gap": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "money_moving": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "pin_move": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "pin_rlm": {
       "side": "under",
       "line": 41.5,
       "odds": -110,
-      "res": "W",
-      "units": 0.909,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      }
     }
@@ -70136,16 +70136,16 @@
       "side": "under",
       "line": 19.5,
       "odds": -122,
-      "res": "W",
-      "units": 0.82,
+      "res": "L",
+      "units": -1.0,
       "took_fav": false
      },
      "pin_value": {
       "side": "over",
       "line": 19.5,
       "odds": -104,
-      "res": "L",
-      "units": -1.0,
+      "res": "W",
+      "units": 0.962,
       "took_fav": true
      }
     }
@@ -70289,8 +70289,8 @@
     }
    }
   },
-  "final": "10-13",
-  "total_pts": 23
+  "final": "20-27",
+  "total_pts": 47
  },
  {
   "gid": "291011",
