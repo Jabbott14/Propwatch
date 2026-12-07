@@ -44,7 +44,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: collect loop
-        continue-on-error: true
+        # `continue-on-error: true` was here and it is why the NFL collector could die
+        # silently for 9.7 hours: a crash five minutes in produced a GREEN run, the next
+        # run was dispatched as normal, and the only symptom was a quiet-looking market
+        # downstream. A dead feed and a dead market are indistinguishable to every reader
+        # of this archive, which is the single most dangerous failure mode here.
+        #
+        # Removing it is safe for the chain: this step exits 0 on its normal path
+        # (`if left <= 0: break` then `commit(); sys.exit(0)`), and the self-dispatch
+        # step below carries `if: always()`, so a failed loop still starts its successor.
+        # What changes is only that a crash now shows RED in the Actions tab instead of
+        # green. audit.py section 0 reports feed staleness as the second line of defence.
         timeout-minutes: 340
         run: |
           python3 - <<'PY'

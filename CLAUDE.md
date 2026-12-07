@@ -153,16 +153,37 @@ NFL §8 rule — built on `pin_move`, `follow_move`, `rlm`, `rlm_quiet`, `pin_rl
 promote CBB plays off signals that lose money in that sport. Never port a gate across
 sports.
 
-**OPEN DEFECT in the CBB board's scoring — Justin's call, not fixed.** `score()` in
-`grade_cbb.yml` returns `pos - neg`, both sums of signal weights. When every weight is
-negative, subtracting a *more* negative opposing side yields a **positive** score: "every
-signal on this side loses money, but the other side loses more" prints as an edge and
-lands in a band labelled "weighted ROI 0 to +10%". On the 2026-12-07 09:00Z board, **3 of
-5 band-C markets had every agreeing signal negative forward**, scoring +9.1, +1.8 and
-+0.7. It is the `money_level` trap in a new shape. Fixing `score()` is a scoring change
-that moves `HOLDOUT_FROM`, so `gen_cbb` refuses those plays instead: at least one
-agreeing signal must have positive forward ROI in that market, and the demotion reason
-names the losing signals.
+**The board-scoring sign error — FIXED 2026-12-07 in BOTH graders.** `score()` was
+`pos - neg` over all signal weights. Both are sums of SIGNED weights, so wherever every
+weight is negative — the normal case on NFL spreads — subtracting a *more* negative
+opposing side turned "everything on this side loses money, but the other side loses
+more" into a large **positive** score, under a band labelled "weighted ROI".
+
+On the real 2026-12-06 pre-kickoff board, **5 of 11 positive-scoring markets had every
+agreeing signal negative forward, and they were the top of the board**: PHI@ARI spread
+away at **+64** on `money_level` −3.0, `sharp_gap` −14.0, `consensus_gap` −5.9,
+`pin_value` −1.1 and `pin_move` −24.1; SF@NYG spread away at **+53.8** on six negatives;
+then DAL@SEA +28.3, CAR@MIN +22.1, GB@NO +6.1. The two highest-ranked plays of that
+slate were arithmetic artifacts. The CBB board had 3 of 5 band-C markets the same shape.
+**Third sign error in this project, and like the other two it was caught by a number
+being absurd, not by care.**
+
+Both `pos` and `neg` now take `max(0, weight)`: a signal that loses money forward is not
+evidence for the side it picks, nor for the other side — it is just a signal that loses
+money. A market with no positively weighted agreeing signal scores ≤ 0 and lands in
+band D.
+
+**The holdout did NOT move, and that was verified rather than assumed.** `score()` and
+`band()` are referenced only inside `board_md()`; `summarize()` grades each signal
+independently from `r["calls"]`. Re-running the patched grader over all 84 graded games
+changed exactly two lines — the `Generated` timestamp in `nfl/SCORECARD.md` and
+`summary.json`. No record, hit rate, ROI, edge or CLV figure moved. It changes what the
+board RANKS, not what the scorecard MEASURES.
+
+**`MARKET_GATE` is why this never reached a conviction card** — all five affected markets
+were spreads, which the gate excludes. The board was wrong; the card was not. `gen_cbb`
+keeps an independent guard (an agreeing signal must have positive forward ROI) as defence
+in depth, so a regression here surfaces instead of propagating.
 
 Grading is
 unified: each sport loads its own `graded/games.json`, matched on its own game key (NFL
@@ -236,6 +257,14 @@ record is now in the repo, written by Actions, and a session only judges.
 - `props.yml` — hourly at :51. `props.py` builds every FanDuel prop/period series and
   the Pinnacle prop join, writes `PROPS_WATCH.{json,md}`. ~27s.
 - `watch.yml` — hourly at :21, commits `WATCH.md` + `WATCH.json`
+**`collect.yml`'s `continue-on-error: true` is GONE (2026-12-07).** It is why the NFL
+collector could die silently for 9.7 hours: a crash five minutes in produced a GREEN
+run, the successor was dispatched as normal, and the only symptom was a quiet-looking
+market. A dead feed and a dead market are indistinguishable to every reader of this
+archive. Safe to remove because the loop exits 0 on its normal path and the self-dispatch
+step carries `if: always()`, so the chain still continues — a crash just shows RED now.
+`audit.py` section 0 is the second line of defence.
+
 - `probe_an.yml` — daily, tests whether Action Network serves a line-movement history
   endpoint. The endpoint we collect (`/web/v2/scoreboard/nfl?period=game`) does **not**:
   an odds row is `{book_id, type, side, odds, value, bet_info{tickets,money}}` with no
