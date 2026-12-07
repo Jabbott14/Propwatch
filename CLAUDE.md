@@ -176,12 +176,69 @@ seconds, and `WATCH.json` lets the task exit in one read when `counts.broken` is
 Before adding any step to a scheduled task prompt, ask whether it is arithmetic. If it
 is, it belongs in code.
 
+**Nothing that costs usage may be load-bearing.** From 2026-12-04 every scheduled task
+on the account failed with `USAGE_LIMIT_REACHED` and kept failing — card grader, line
+watch, props watch. Sunday 12-06's card was never logged, Thursday's never graded, and
+the only symptom was silence. Justin: *"I'm just trying to figure out ways we can
+minimize using so much of my usage up bc I'm running out every week."* So the system of
+record is now in the repo, written by Actions, and a session only judges.
+
+- `cards.yml` — 11:40 and 23:40 UTC. `cardlog.py maintain` grades `cards.json` at each
+  entry's LOGGED line and price, appends new §8 qualifiers, writes `CARDS.md`.
+  **`cards.json` is the system of record; the project doc is a mirror.** The "Propwatch
+  — card grader" task is DISABLED — it existed only to move text into the project doc.
+- `props.yml` — hourly at :51. `props.py` builds every FanDuel prop/period series and
+  the Pinnacle prop join, writes `PROPS_WATCH.{json,md}`. ~27s.
 - `watch.yml` — hourly at :21, commits `WATCH.md` + `WATCH.json`
 - `probe_an.yml` — daily, tests whether Action Network serves a line-movement history
   endpoint. The endpoint we collect (`/web/v2/scoreboard/nfl?period=game`) does **not**:
   an odds row is `{book_id, type, side, odds, value, bet_info{tickets,money}}` with no
   timestamp and no history. Our own snapshot cadence is the only movement record we
   have. Results land in `data/_an_probe.json`; the candidate paths are guesses.
+
+## Props: the biggest forward sample in the project, and it says mostly no
+
+Justin, 2026-12-07: *"I feel like you never even feed me props either which we need to
+fix."* Five weeks of cards, zero props. The reason is measured, not an oversight.
+
+Props carry **n=1,359 forward** — against ~28 graded forward *games* on sides. It is the
+best-evidenced thing here. `nfl/PROPS_SCORECARD.md` FORWARD/CLOSE:
+
+| signal | forward | ROI | status |
+|---|---|---|---|
+| `pin_price` | 41-116 | **−27.3%** | DROP |
+| `td_steam` | 15-43 | −8.2% | DROP — anytime-TD steam, the popular one |
+| `fd_move` | 371-383 | −6.4% | DROP |
+| `pin_value` | 165-149 | −1.8% | no edge |
+| `fd_juice` | 215-169 | −1.2% | no edge — **56.0% hit rate and still loses** |
+| **`pin_lead`** | **47-36** | **+7.2%** | the only positive cell |
+
+So the one defensible prop read is **`pin_lead`: Pinnacle moved, FanDuel has not yet** —
+the PIN LEADING bucket in `PROPS_WATCH.json`, and the only read ahead of the market
+rather than chasing it. Separately `fd_move` is **36-24, +14.1% at EARLY** against −6.4%
+at CLOSE: *when* you take a prop move may matter more than that it moved. n=60, a
+hypothesis, unpromoted.
+
+`fd_juice` is the standing proof that hit rate is the wrong currency, alongside
+`money_level` on sides.
+
+**Pinnacle risks $1,000–$3,000 on a prop at kickoff against $75,000 on a side**, and
+$250–$500 earlier in the week. The sharpest book in the world is saying it is 25–75×
+less confident in its own prop number. Never size or frame a prop like a side.
+
+Three bugs in `props.py`, each caught by a number being absurd:
+- Measuring movement across the **whole week** flagged 4,380 of 9,953 markets. Over
+  seven days nearly every prop moves once, so "it moved" carries no information.
+  Windowed to 3h (MOVING) and 8h (PIN LEADING). RETRACED stays week-scale.
+- The Pinnacle join on **name and stat alone** made 6 of 6 PIN LEADING entries false:
+  *"Cooper Kupp Most Receiving Yards"* is a game-leader market at handicap 0, joined to
+  Pinnacle's *"Kupp Total Receiving Yards 26.5"*. **The numbers must agree too.**
+- `--at=` replay admitted points *after* the replay moment, giving 758 MOVING on a
+  Sunday replay against 48 live. Bounded to `0 <= age <= hours`.
+
+Use `python3 props.py --at=2026-12-06T1500Z` to replay a past moment and check an empty
+bucket is really empty rather than broken. On that Sunday it finds 13 PIN LEADING; a
+Monday-night board finds 0. `JUICE_PP=3.0` is a guess and should be set from data.
 
 ## The scheduled line watch
 
