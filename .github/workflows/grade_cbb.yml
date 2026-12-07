@@ -300,27 +300,119 @@ jobs:
 
 
           def match_final(g, finals):
+              """Join an Action Network game to an ESPN final. Exact names first; then fallbacks.
+
+              2026-12-07 (weekly review): 38 finished games were ungraded, all one class -- ESPN
+              renamed mascots AN still uses (GW Colonials->Revolutionaries, Grand Canyon
+              Antelopes->Lopes, Long Beach State 49ers->Beach) or spells the school differently
+              (Grambling State/Grambling, Nicholls State/Nicholls, Louisiana-Monroe/UL Monroe,
+              USC Upstate/South Carolina Upstate, Southeastern/SE Louisiana, San Jose/San Jose
+              with an accent, "Saint Joseph's (PA)"). 3 have no ESPN final at all.
+
+              Fallback 2 scores each side: 3 = same name after normalising (accents, anything in
+              parentheses, "St." -> "Saint"); 2 = same school with a renamed mascot, or same mascot
+              with one school's words a subset of the other's / sharing a distinctive word;
+              1 = mascot only. BOTH sides must score >= 2, tip must agree within 3h, and the best
+              candidate must be unique -- otherwise nothing. The old mascot-only fallback is now
+              also gated on tip +-3h and needs one side to score >= 2: with a game's true final
+              missing it latched onto a different game 32 times in 1,487 in a deletion test (0 after)."""
               a, h = g.get("away_name"), g.get("home_name")
-              if not a or not h: return None
               tip = g["tip"][:10]
               near = [f for f in finals
                       if abs((dt.date.fromisoformat(f["date"][:10]) - dt.date.fromisoformat(tip)).days) <= 1]
-              for f in near:
-                  if f["away"] == a and f["home"] == h:
-                      return {"as": f["as"], "hs": f["hs"]}
-                  if f["away"] == h and f["home"] == a:            # neutral site listed the other way
-                      return {"as": f["hs"], "hs": f["as"]}
-              # Fallback: ESPN and Action Network spell some schools differently ("SMU Mustangs" vs
-              # "Southern Methodist Mustangs"). Match on BOTH mascots, accept only a unique hit.
-              ma, mh = a.split()[-1].lower(), h.split()[-1].lower()
-              hits = [(f, False) for f in near if f["away"].split()[-1].lower() == ma
-                      and f["home"].split()[-1].lower() == mh]
-              hits += [(f, True) for f in near if f["away"].split()[-1].lower() == mh
-                       and f["home"].split()[-1].lower() == ma]
-              if len(hits) == 1:
-                  f, swap = hits[0]
+              def out(f, swap):
                   return {"as": f["hs"], "hs": f["as"]} if swap else {"as": f["as"], "hs": f["hs"]}
+              if a and h:
+                  for f in near:
+                      if f["away"] == a and f["home"] == h:
+                          return out(f, False)
+                      if f["away"] == h and f["home"] == a:            # neutral site listed the other way
+                          return out(f, True)
+              tip_dt = dt.datetime.strptime(g["tip"][:16], "%Y-%m-%dT%H:%M").replace(tzinfo=dt.timezone.utc)
+              def close_tip(f):
+                  try:
+                      fd = dt.datetime.strptime(f["date"][:16], "%Y-%m-%dT%H:%M").replace(tzinfo=dt.timezone.utc)
+                  except Exception:
+                      return False
+                  return abs((fd - tip_dt).total_seconds()) <= 3 * 3600
+              if a and h:
+                  # Fallback 1: ESPN and Action Network spell some schools differently ("SMU Mustangs" vs
+                  # "Southern Methodist Mustangs"). Match on BOTH mascots, accept only a unique hit.
+                  ma, mh = a.split()[-1].lower(), h.split()[-1].lower()
+                  hits = [(f, False) for f in near if f["away"].split()[-1].lower() == ma
+                          and f["home"].split()[-1].lower() == mh and close_tip(f)]
+                  hits += [(f, True) for f in near if f["away"].split()[-1].lower() == mh
+                           and f["home"].split()[-1].lower() == ma and close_tip(f)]
+                  # ...and at least one side must be better than a mascot-only hit, so two unrelated
+                  # "Eagles @ Bulldogs" games in the same window cannot pair up.
+                  hits = [(f, sw) for f, sw in hits
+                          if max(side_score(a, f["home"] if sw else f["away"]),
+                                 side_score(h, f["away"] if sw else f["home"])) >= 2]
+                  if len(hits) == 1:
+                      return out(*hits[0])
+              # Fallback 2: per-side name score, both sides required, tip within 3h, unique best.
+              cands = [f for f in near if close_tip(f)]
+              if a and h:
+                  scored = []
+                  for f in cands:
+                      for swap in (False, True):
+                          fa, fh = (f["home"], f["away"]) if swap else (f["away"], f["home"])
+                          sa, sh = side_score(a, fa), side_score(h, fh)
+                          if sa >= 2 and sh >= 2:
+                              scored.append((sa + sh, f, swap))
+                  if scored:
+                      scored.sort(key=lambda x: -x[0])
+                      if len(scored) == 1 or scored[0][0] > scored[1][0]:
+                          return out(scored[0][1], scored[0][2])
+                  return None
+              # One side blank (a non-D1 opponent AN has no name for): the named side must score >= 2
+              # and the blank side must match ESPN's abbreviation against AN's game code, tip within 3h.
+              if not (a or h): return None
+              code = (g.get("g") or "").split("@")
+              if len(code) != 2: return None
+              hits = []
+              for f in cands:
+                  for swap in (False, True):
+                      fa, fh = (f["home"], f["away"]) if swap else (f["away"], f["home"])
+                      ab_a, ab_h = ((f.get("home_abbr"), f.get("away_abbr")) if swap
+                                    else (f.get("away_abbr"), f.get("home_abbr")))
+                      if a and side_score(a, fa) >= 2 and (ab_h or "").upper() == code[1].upper():
+                          hits.append((f, swap))
+                      if h and side_score(h, fh) >= 2 and (ab_a or "").upper() == code[0].upper():
+                          hits.append((f, swap))
+              if len(hits) == 1:
+                  return out(*hits[0])
               return None
+
+
+          _GENERIC = {"state", "university", "college", "north", "south", "east", "west", "central",
+                      "southern", "northern", "eastern", "western", "saint", "the", "of", "and", "at",
+                      "texas", "california", "carolina", "florida", "new", "tech", "am", "a", "m"}
+
+
+          def _fold(s):
+              import unicodedata, re as _re
+              s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+              s = _re.sub(r"\([^)]*\)", " ", s)
+              s = _re.sub(r"\bst\.?(?=\s)", "saint", s.lower())
+              return toks(s)
+
+
+          def side_score(an, es):
+              """3 same name, 2 same school (renamed mascot) or same mascot + compatible school,
+              1 same mascot only, 0 otherwise. Used only by match_final's fallback 2."""
+              A, E = _fold(an), _fold(es)
+              if not A or not E: return 0
+              if A == E: return 3
+              if len(A) >= 2 and len(E) >= 2 and A[:-1] == E[:-1]: return 2   # mascot renamed
+              if A[-1] != E[-1]: return 0
+              sa, se = set(A), set(E)
+              if sa <= se or se <= sa: return 2
+              if {t for t in sa & se if len(t) >= 4 and t not in _GENERIC} - {A[-1]}: return 2
+              for X, Y in ((A, E), (E, A)):                                  # "LIU" / "Long Island University"
+                  if len(X) == 2 and 2 <= len(X[0]) <= 4 and "".join(t[0] for t in Y[:-1]) == X[0]:
+                      return 2
+              return 1
 
 
           def match_pin(g, pin_keys):
