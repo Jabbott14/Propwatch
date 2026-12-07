@@ -294,6 +294,163 @@ def classify(row, retrace, tiers, pseries=None):
 
 # ------------------------------------------------------------------------- gen
 
+CBB_BOARD = "cbb/BOARD.md"
+# The CBB board already groups every market into bands by WEIGHTED ROI, where each
+# agreeing signal contributes its own return per unit risked, shrunk by n/(n+25), and
+# earns positive weight only if it beats its own base rate AND makes money. Band A is
+# >= +20%, B is +10-20%, C is 0-10%, D is no weighted edge.
+#
+# CBB conviction is band A, and that is deliberately the grader's OWN threshold rather
+# than one derived here. Picking a signal list off the forward table would be fitting a
+# new gate to the numbers used to choose it -- and `CLAUDE.md` is explicit that changing
+# a threshold moves HOLDOUT_FROM and restarts the forward test. Consuming an existing
+# threshold costs nothing.
+CBB_CONVICTION_BANDS = ("A",)
+CBB_LEAN_BANDS = ("B", "C")
+CBB_SCORECARD = "cbb/SCORECARD.md"
+
+
+def cbb_fwd_roi():
+    """Forward CLOSE ROI per (signal, market) from cbb/SCORECARD.md. Primary source."""
+    roi, sec = {}, False
+    try:
+        fh = open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               CBB_SCORECARD))
+    except FileNotFoundError:
+        return roi
+    with fh:
+        for ln in fh:
+            if ln.startswith("## CLOSE  (fwd)"):
+                sec = True
+                continue
+            if sec and ln.startswith("# FIT"):
+                break
+            if sec and ln.startswith("|"):
+                c = [x.strip() for x in ln.strip("|\n").split("|")]
+                if len(c) > 7 and c[0] not in ("signal", "---"):
+                    try:
+                        roi[(c[0], c[1])] = float(c[7])
+                    except ValueError:
+                        pass
+    return roi
+
+
+def cbb_rows(txt):
+    """Band letter + row dicts from cbb/BOARD.md, addressed by header NAME.
+
+    The CBB board is 12 columns (tip, game, market, lean, wt ROI, raw, FD now, open,
+    Pin, tix/money, bets, calls) against the NFL board's 15, and its rows are split
+    across one table per band. Reading either by position is how zero qualifiers were
+    returned on a board with fifteen.
+    """
+    out, band = [], None
+    cur = None
+    for ln in txt.split("\n"):
+        s = ln.strip()
+        m = re.match(r"^##\s+([ABCD])\s", s)
+        if m:
+            band, cur = m.group(1), None
+            continue
+        if s.startswith("|") and s.endswith("|"):
+            cells = [c.strip() for c in s.strip("|").split("|")]
+            if set("".join(cells)) <= set("-: "):
+                continue
+            if cur is None:
+                cur = cells
+                continue
+            if len(cells) == len(cur) and cur[0].startswith("tip"):
+                out.append((band, dict(zip(cur, cells))))
+        else:
+            cur = None
+    return out
+
+
+def gen_cbb(now=None):
+    """CBB card entries from cbb/BOARD.md. Separate from gen() on purpose.
+
+    CBB IS NOT NFL AND THE SIGNALS DO NOT TRANSFER. From cbb/SCORECARD.md
+    FORWARD/CLOSE (1,452 graded games, holdout 2026-11-21), per market, ROI:
+
+      spread  pin_rlm +14.3% (27-18) · rlm_ratio +1.5% · pin_value +0.7% · others <= 0
+      total   money_delta +6.8% (152-121) · pin_rlm +5.9% · consensus_gap +4.9% ·
+              rlm_ratio +4.0% · pin_value +0.9% · pin_move -5.2% · money_level -7.5%
+      ml      pin_move +8.2% (160-162) and nothing else positive on both tests
+
+    `pin_move` is the best NFL totals signal in the project at +67.7% forward, and in
+    CBB it is NEGATIVE on totals (-5.2%) and spreads (-1.1%). `follow_move` is negative
+    in every CBB market. So running the NFL §8 rule here -- it is built on pin_move,
+    follow_move, rlm, rlm_quiet and pin_rlm -- would promote plays off signals that lose
+    money in this sport. Market before signal, and SPORT before signal too.
+
+    That is why this reads the board's bands instead of counting core signals: the
+    weighting already uses each signal's own CBB record.
+    """
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                           CBB_BOARD)) as fh:
+        txt = fh.read()
+    gen_at = board_generated(txt)
+    now = now or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    ROI = cbb_fwd_roi()
+    out = []
+    for band, row in cbb_rows(txt):
+        if band not in CBB_CONVICTION_BANDS + CBB_LEAN_BANDS:
+            continue
+        lean = row["lean"].replace("**SPLIT**", "").strip()
+        if not lean:
+            continue
+        tip = kickoff_utc(row.get("tip (ET)", ""), gen_at)
+        if tip and tip <= now:
+            continue
+        reasons = []
+        if band not in CBB_CONVICTION_BANDS:
+            reasons.append(f"band {band}: weighted ROI below +20%")
+
+        # THE BOARD'S BAND CAN BE POSITIVE WHILE EVERY AGREEING SIGNAL LOSES MONEY.
+        # `score()` in grade_cbb.yml returns `pos - neg`, both sums of signal weights.
+        # When all the weights are negative, subtracting a MORE negative opposing side
+        # yields a positive score: "everything on this side loses money, but the other
+        # side loses more" prints as an edge and lands in a band labelled "weighted ROI
+        # 0 to +10%". Measured on the 2026-12-07 09:00Z board: 3 of 5 band-C markets had
+        # EVERY agreeing signal negative forward, scoring +9.1, +1.8 and +0.7.
+        #
+        # It is the money_level trap in a new shape, and fixing `score()` is a scoring
+        # change that would move HOLDOUT_FROM, so that is Justin's call. This gate
+        # refuses the play instead: at least one agreeing signal must have a POSITIVE
+        # forward ROI in that market, read from cbb/SCORECARD.md. A signal with no
+        # forward row yet is neither support nor an objection.
+        agree = [s for s, sd in parse_calls(row.get("calls", "")).items() if sd == lean]
+        known = [(s, ROI[(s, row["market"])]) for s in agree
+                 if (s, row["market"]) in ROI]
+        if known and not any(v > 0 for _, v in known):
+            reasons.append("every agreeing signal is money-losing forward ("
+                           + ", ".join(f"{s} {v:+.1f}%" for s, v in known)
+                           + ") -- the band is a sign artifact")
+        elif not known:
+            reasons.append("no agreeing signal has a forward record yet")
+        # rule 3, as the CBB board reports it: the grader appends "retraced +N" to the
+        # Pin cell when Pinnacle's move has already come back >= 1.0 against itself.
+        pin = row.get("Pin", "") or ""
+        if "retrac" in pin.lower():
+            reasons.append("rule 3 retrace (via cbb board pin_bounce)")
+        if "**SPLIT**" in row["lean"]:
+            reasons.append("SPLIT: signals point both ways")
+        line = _num(row["FD now"])
+        price = _price(row["FD now"])
+        if row["market"] == "moneyline":
+            line = None
+        out.append({
+            "id": f"{now[:10]}-cbb-{row['game']}-{row['market']}-{lean}",
+            "given": now, "sport": "cbb", "game": row["game"], "kickoff": tip,
+            "market": row["market"], "side": lean, "line": line, "price": price,
+            "group": "CONVICTION" if not reasons else "LEAN",
+            "driver": (f"cbb band {band}, weighted ROI {row.get('wt ROI', '?')}, "
+                       f"raw {row.get('raw', '?')}; Pin {pin.split(' **')[0] or 'none'}"),
+            "condition": None, "units": 1.0, "result": None,
+            "why_lean": "; ".join(reasons) or None,
+        })
+    return out
+
+
 def gen(rev=None, now=None):
     txt = _board_text(rev)
     retrace, tiers = flagged_rows(txt)
@@ -601,6 +758,9 @@ def maintain():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "gen"
+    if cmd == "gen-cbb":
+        print(json.dumps(gen_cbb(), indent=1))
+        sys.exit(0)
     if cmd == "maintain":
         sys.exit(maintain())
     if cmd == "gen":

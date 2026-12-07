@@ -128,9 +128,43 @@ sport**; `summary` reports by market; `maintain` does all three and writes `CARD
 session. The "Propwatch — card grader" task is DISABLED — it existed only to copy text
 into the project doc.
 
-**`cardlog.py` grades both sports; it only GENERATES for NFL.** `gen` reads
-`nfl/BOARD.md` alone, so a CBB card is still built by hand from `cbb/BOARD.md` (which
-does its own weighted-ROI banding) and the entries added to `cards.json`. Grading is
+**`cardlog.py gen-cbb` builds the CBB card from `cbb/BOARD.md`.** CBB conviction is the
+board's own **band A** (weighted ROI ≥ +20%), deliberately an existing threshold rather
+than a signal list picked off the forward table — fitting a new gate to the numbers used
+to choose it would move `HOLDOUT_FROM`. Bands B and C are leans; D is dropped.
+
+**SPORT before signal, not just market before signal.** From `cbb/SCORECARD.md`
+FORWARD/CLOSE, 1,452 graded games, ROI per market:
+
+| | CBB spread | CBB total | CBB moneyline |
+|---|---|---|---|
+| `pin_rlm` | **+14.3%** (27-18) | +5.9% (80-65) | −7.8% |
+| `money_delta` | −6.7% | **+6.8%** (152-121) | −4.2% |
+| `consensus_gap` | +0.3% | +4.9% (91-73) | −5.2% |
+| `rlm_ratio` | +1.5% | +4.0% (129-109) | −8.7% |
+| `pin_value` | +0.7% | +0.9% | −7.3 edge, DROP |
+| `pin_move` | **−1.1%** | **−5.2%** | +8.2% (160-162) |
+| `follow_move` | −2.8% | −4.0% | −7.1% |
+| `money_level` | −3.4% | −7.5% | −7.0% |
+
+**`pin_move` is the best signal in the project on NFL totals at +67.7% forward, and it
+is NEGATIVE on CBB totals and spreads.** `follow_move` loses in every CBB market. So the
+NFL §8 rule — built on `pin_move`, `follow_move`, `rlm`, `rlm_quiet`, `pin_rlm` — would
+promote CBB plays off signals that lose money in that sport. Never port a gate across
+sports.
+
+**OPEN DEFECT in the CBB board's scoring — Justin's call, not fixed.** `score()` in
+`grade_cbb.yml` returns `pos - neg`, both sums of signal weights. When every weight is
+negative, subtracting a *more* negative opposing side yields a **positive** score: "every
+signal on this side loses money, but the other side loses more" prints as an edge and
+lands in a band labelled "weighted ROI 0 to +10%". On the 2026-12-07 09:00Z board, **3 of
+5 band-C markets had every agreeing signal negative forward**, scoring +9.1, +1.8 and
++0.7. It is the `money_level` trap in a new shape. Fixing `score()` is a scoring change
+that moves `HOLDOUT_FROM`, so `gen_cbb` refuses those plays instead: at least one
+agreeing signal must have positive forward ROI in that market, and the demotion reason
+names the losing signals.
+
+Grading is
 unified: each sport loads its own `graded/games.json`, matched on its own game key (NFL
 full names "Away @ Home"; CBB abbreviations "AWAY@HOME"). **The two graders write
 `final` in different shapes** — NFL the string `"away-home"`, CBB the dict
