@@ -1,24 +1,28 @@
 {
  "an_phases": {
-  "bowl": 726,
+  "bowl": 738,
   "cfp": 360,
   "champ": 0,
   "regular": 0
  },
- "an_rows": 1086,
- "cycle": 9,
- "cycle_sec": 1.0,
+ "an_rows": 1098,
+ "cycle": 12,
+ "cycle_sec": 0.8,
  "deferred_events": 0,
- "elapsed_min": 80.0,
+ "elapsed_min": 110.0,
  "errors": [],
  "event_rows": 0,
  "events_with_tabs": 10,
  "gz": {
   "pin": 0,
   "props": 0,
-  "splits": 852
+  "raw_actionnet_wk": 33249,
+  "raw_fanduel": 39708,
+  "raw_pin_matchups": 1281,
+  "raw_pin_prices": 2406,
+  "splits": 1029
  },
- "gz_kb_total": 0.8,
+ "gz_kb_total": 75.9,
  "keyframe": false,
  "lobby_events": 0,
  "lobby_rows": 0,
@@ -26,13 +30,13 @@
  "pin_rows": 50,
  "pulls_fail": 0,
  "pulls_ok": 0,
- "raw": false,
+ "raw": true,
  "rows_written": {
   "pin": 0,
   "props": 0,
-  "splits": 32
+  "splits": 36
  },
- "run_utc": "2026-12-07T14:37:39Z",
+ "run_utc": "2026-12-07T15:07:39Z",
  "tiers": {
   "A": 0,
   "B": 0,
