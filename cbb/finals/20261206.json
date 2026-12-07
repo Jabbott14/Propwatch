@@ -38,6 +38,19 @@
   "neutral": true,
   "ot": false
  },
+ "401909791": {
+  "as": 97,
+  "away": "Kansas Jayhawks",
+  "away_abbr": "KU",
+  "date": "2026-12-06T22:00Z",
+  "h1a": 43,
+  "h1h": 34,
+  "home": "Missouri Tigers",
+  "home_abbr": "MIZ",
+  "hs": 64,
+  "neutral": true,
+  "ot": false
+ },
  "401911257": {
   "as": 73,
   "away": "Southeast Missouri State Redhawks",
@@ -191,6 +204,19 @@
   "home": "Northeastern Huskies",
   "home_abbr": "NE",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401920800": {
+  "as": 60,
+  "away": "Eastern Kentucky Colonels",
+  "away_abbr": "EKU",
+  "date": "2026-12-06T21:00Z",
+  "h1a": 36,
+  "h1h": 57,
+  "home": "Auburn Tigers",
+  "home_abbr": "AUB",
+  "hs": 95,
   "neutral": false,
   "ot": false
  },
@@ -412,6 +438,19 @@
   "home": "UIC Flames",
   "home_abbr": "UIC",
   "hs": 131,
+  "neutral": false,
+  "ot": false
+ },
+ "401929037": {
+  "as": 45,
+  "away": "Medgar Evers Cougars",
+  "away_abbr": "MEC",
+  "date": "2026-12-06T22:00Z",
+  "h1a": 17,
+  "h1h": 43,
+  "home": "New Haven Chargers",
+  "home_abbr": "NHVN",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
