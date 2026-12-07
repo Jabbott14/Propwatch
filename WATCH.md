@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-07T02:40Z by `watch.py`.
+Generated 2026-12-07T13:47Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-07T02:40Z
+PROPWATCH WATCH   2026-12-07T13:47Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -12,16 +12,15 @@ PROPWATCH WATCH   2026-12-07T02:40Z
 
    none
 
-## LOADED — one-way money, number still on its opener  (2)
+## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   DAL@SEA    total   over   public  76%/ 76% (entry 77%/79%)  51.5 (-105) -> 51.5 (-105) [held 231/231s, line 231/231s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $10,000  books 51.5  26,525 bets  2026-12-08 01:15Z
-   DAL@SEA    spread  DAL    public  65%/ 64% (entry 68%/74%)  6.5 (-106) -> 6.5 (-104) [held 212/231s, line 231/231s]  =  -0.5pp (line +0.0 price -0.5)  Pin 7 $50,000  books 6.5/7  26,525 bets  2026-12-08 01:15Z
+   DAL@SEA    spread  DAL    public  64%/ 50% (entry 68%/74%)  6.5 (-106) -> 6.5 (-105) [held 9/244s, line 244/244s]  =  -0.2pp (line +0.0 price -0.2)  Pin ?  books 6.5  35,467 bets  2026-12-08 01:15Z
 
-## FOLLOWED — the number moved WITH the public  (0)
+## FOLLOWED — the number moved WITH the public  (1)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   none
+   DAL@SEA    total   over   public  73%/ 74% (entry 77%/79%)  51.5 (-105) -> 51.5 (-110) [held 2/244s, line 244/244s]  =  +1.2pp (line +0.0 price +1.2)  Pin ?  books 51.5  35,467 bets  2026-12-08 01:15Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
