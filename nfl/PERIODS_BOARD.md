@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-07 22:32 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-07 23:16 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -11,7 +11,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | 1h\|ml | away | 168 | -235 | -193 |  | $10000 | 168 | follow_move->away (91-87-10 fit · 185-132-7 fwd) |
+| Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | 1h\|ml | away | 168 | -235 | -194 |  | $10000 | 168 | follow_move->away (91-87-10 fit · 185-132-7 fwd) |
 | Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | 1h\|tt\|home | under | 14.5 | 14.5 | 14.5 |  | $2000 | -142 | fd_juice->under (37-40 fit · 60-49 fwd) |
 | Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | 2h\|ml | away | 164 | -215 |  |  |  | 164 | follow_move->away (91-87-10 fit · 185-132-7 fwd) |
 | Mon 20:15 | Dallas Cowboys @ Seattle Seahawks | 2h\|spread | away | 3.5 | -3.5 |  |  |  | -120 | fd_juice->away (37-40 fit · 60-49 fwd) |
