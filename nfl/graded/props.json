@@ -113199,5 +113199,271 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "dak prescott",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1373,
+    "edge_pct": 3.01,
+    "td_open_odds": 550,
+    "td_move_pp": -2.1
+   },
+   "early": {
+    "t": "2026-11-30T2005Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": -1.1
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 650,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "rashid shaheed",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 320,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2428,
+    "edge_pct": 1.99,
+    "td_open_odds": 260,
+    "td_move_pp": -4.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 260,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 320,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "brevyn spannford",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.157,
+    "edge_pct": 2.06,
+    "td_open_odds": 470,
+    "td_move_pp": -2.2
+   },
+   "early": {
+    "t": "2026-11-30T2036Z",
+    "line": 0.5,
+    "odds": {
+     "over": 470,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 470,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 550,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "emanuel wilson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 380,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over",
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2268,
+    "edge_pct": 8.85,
+    "td_open_odds": 1600,
+    "td_move_pp": 15.0
+   },
+   "early": {
+    "t": "2026-12-03T0206Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1600,
+    "td_move_pp": 0.4
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 380,
+    "res": "L",
+    "units": -1.0
+   },
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 380,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "kendre miller",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 2500,
+    "td_move_pp": 5.2
+   },
+   "early": {
+    "t": "2026-12-07T2142Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 2500,
+    "td_move_pp": 5.2
+   }
+  },
+  "early_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1000,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1000,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
