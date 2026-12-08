@@ -49225,5 +49225,601 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "home": -158,
+     "away": 128
+    },
+    "odds": {
+     "home": -158,
+     "away": 128
+    },
+    "open": -164,
+    "open_odds": {
+     "home": -164,
+     "away": 134
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 6
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "home": -168,
+     "away": 136
+    },
+    "odds": {
+     "home": -168,
+     "away": 136
+    },
+    "open": -164,
+    "open_odds": {
+     "home": -164,
+     "away": 134
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -4
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -168,
+    "odds": -168,
+    "res": "W",
+    "units": 0.595,
+    "took_default": true,
+    "clv": -1.4
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 128,
+    "odds": 128,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": -4.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -102,
+     "under": -125
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 14.5,
+    "pin_lim": 2000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -102,
+     "under": -125
+    },
+    "calls": {},
+    "pin": 14.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "home": -205,
+     "away": 166
+    },
+    "odds": {
+     "home": -205,
+     "away": 166
+    },
+    "open": -235,
+    "open_odds": {
+     "home": -235,
+     "away": 188
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 30,
+    "pin": -196,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "home": -235,
+     "away": 190
+    },
+    "odds": {
+     "home": -235,
+     "away": 190
+    },
+    "open": -235,
+    "open_odds": {
+     "home": -235,
+     "away": 188
+    },
+    "calls": {},
+    "pin": -226,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 166,
+    "odds": 166,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 26.5,
+    "pin_lim": 10000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {},
+    "pin": 26.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -125
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 104,
+     "under": -132
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 104,
+     "under": -132
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": 112,
+    "res": "W",
+    "units": 1.12,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": {
+     "home": -190,
+     "away": 160
+    },
+    "odds": {
+     "home": -190,
+     "away": 160
+    },
+    "open": -215,
+    "open_odds": {
+     "home": -215,
+     "away": 180
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 25
+   },
+   "early": {
+    "t": "2026-11-30T1955Z",
+    "line": {
+     "home": -220,
+     "away": 182
+    },
+    "odds": {
+     "home": -220,
+     "away": 182
+    },
+    "open": -215,
+    "open_odds": {
+     "home": -215,
+     "away": 180
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -5
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -220,
+    "odds": -220,
+    "res": "W",
+    "units": 0.455,
+    "took_default": true,
+    "clv": -3.2
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 160,
+    "odds": 160,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
  }
 ]
