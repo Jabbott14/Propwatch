@@ -113202,6 +113202,144 @@
  },
  {
   "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "sam darnold",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 137.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 245.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 241.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 245.5,
+    "pin_lim": 5000,
+    "fair_over": 0.527,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-11-30T2005Z",
+    "line": 241.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 241.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 245.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "dak prescott",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 193.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 252.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 253.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 252.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4826,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T2005Z",
+    "line": 253.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 253.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 252.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "sam darnold",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -210,
+     "under": 158
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.645,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T2005Z",
+    "line": 2.5,
+    "odds": {
+     "over": 152,
+     "under": -205
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 158,
+    "res": "W",
+    "units": 1.58
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
   "player": "dak prescott",
   "stat": "anytime_td",
   "kickoff": "2026-12-08T01:15:00.000Z",
@@ -113247,6 +113385,453 @@
     "odds": 650,
     "res": "L",
     "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "george pickens",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 23.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 64.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 63.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 63.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T2015Z",
+    "line": 63.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 63.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 64.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 64.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "jaxon smithnjigba",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 113.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 105.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 115.5,
+    "pin_lim": 5000,
+    "fair_over": 0.487,
+    "pin_gap": -2.0,
+    "move_pts": 8.0
+   },
+   "early": {
+    "t": "2026-11-30T2015Z",
+    "line": 105.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 105.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 113.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 113.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "jaxon smithnjigba",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5087,
+    "juice_c": [
+     -12,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-11-30T2015Z",
+    "line": 7.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "ryan flournoy",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 33.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "ryan flournoy",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "juice_c": [
+     -234,
+     42
+    ]
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -118,
+    "res": "W",
+    "units": 0.847
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "rashid shaheed",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 21.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 18.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4957,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 21.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 21.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "rashid shaheed",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5479,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "cooper kupp",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 24.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4805,
+    "pin_gap": -1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 24.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 24.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "zach charbonnet",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 111.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 75.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 68.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 75.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4978,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-11-30T2025Z",
+    "line": 68.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 68.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 75.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
    }
   }
  },
@@ -113352,6 +113937,327 @@
  },
  {
   "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "javonte williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4617,
+    "juice_c": [
+     -208,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-12-02T1606Z",
+    "line": 2.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 2.5,
+    "calls": {},
+    "pin": 2.5,
+    "pin_lim": 250,
+    "fair_over": 0.4542
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "javonte williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5383,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T1606Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {},
+    "pin": 10.5,
+    "pin_lim": 250,
+    "fair_over": 0.5
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "zach charbonnet",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6102,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-02T1606Z",
+    "line": 1.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 134,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "zach charbonnet",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "pin_gap": 1.0,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-12-02T1606Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 9.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "dak prescott",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 21.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 8.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5404,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-02T2106Z",
+    "line": 7.5,
+    "odds": {
+     "over": -110,
+     "under": -118
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "sam darnold",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5248,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-03T0006Z",
+    "line": 4.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
   "player": "emanuel wilson",
   "stat": "anytime_td",
   "kickoff": "2026-12-08T01:15:00.000Z",
@@ -113410,6 +114316,233 @@
  },
  {
   "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "emanuel wilson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 87.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 20.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5342,
+    "pin_gap": 1.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-05T2135Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "brevyn spannford",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5392,
+    "pin_gap": 2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-05T2336Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "brevyn spannford",
+  "stat": "receptions",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6083,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-05T2336Z",
+    "line": 1.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 134,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "rashid shaheed",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     11,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T2112Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     11,
+     -12
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "clv": -0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
   "player": "kendre miller",
   "stat": "anytime_td",
   "kickoff": "2026-12-08T01:15:00.000Z",
@@ -113461,6 +114594,49 @@
     "side": "over",
     "line": 0.5,
     "odds": 1000,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "player": "kendre miller",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-08T01:15:00.000Z",
+  "week": 13,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-08T0114Z",
+    "line": 8.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2222Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -113,
     "res": "L",
     "units": -1.0
    }
