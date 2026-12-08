@@ -1,42 +1,41 @@
 {
- "run_utc": "2026-12-08T12:33:27Z",
- "cycle": 5,
+ "run_utc": "2026-12-08T15:33:18Z",
+ "cycle": 3,
  "heavy": true,
  "games": 15,
  "rows": 1279,
- "props_gz": 12918,
+ "props_gz": 12915,
  "pulls_ok": 105,
  "pulls_fail": 0,
- "elapsed_min": 241.2,
- "next_kickoff_h": 60.7,
+ "elapsed_min": 120.3,
+ "next_kickoff_h": 57.7,
  "cadence_min": 60,
  "closing_window": false,
  "pin_signals": 9,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 449228,
-   "gz": 23927
+   "bytes": 455229,
+   "gz": 24135
   },
   {
    "name": "fanduel",
-   "bytes": 895444,
-   "gz": 73794
+   "bytes": 895121,
+   "gz": 73755
   },
   {
    "name": "pin_prices",
-   "bytes": 497739,
-   "gz": 19499
+   "bytes": 522613,
+   "gz": 20943
   },
   {
    "name": "pin_matchups",
-   "bytes": 362276,
-   "gz": 12073
+   "bytes": 490010,
+   "gz": 16261
   },
   {
    "name": "sbr",
-   "bytes": 510893,
-   "gz": 49440
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "vsin",
@@ -48,13 +47,12 @@
   },
   {
    "name": "sbr_totals",
-   "bytes": 510896,
-   "gz": 49159
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "espn",
-   "bytes": 243784,
-   "gz": 19510
+   "bytes": 243758,
+   "gz": 19515
   }
  ]
 }
