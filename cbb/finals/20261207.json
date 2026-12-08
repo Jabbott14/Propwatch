@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401918458": {
+  "as": 72,
+  "away": "William & Mary Tribe",
+  "away_abbr": "W&M",
+  "date": "2026-12-08T01:00Z",
+  "h1a": 31,
+  "h1h": 48,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401919832": {
   "as": 89,
   "away": "Mercyhurst Lakers",
@@ -178,6 +191,19 @@
   "home": "LSU New Orleans Privateers",
   "home_abbr": "NOLA",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401925882": {
+  "as": 49,
+  "away": "West Coast Baptist Eagles",
+  "away_abbr": "WCBC",
+  "date": "2026-12-08T02:00Z",
+  "h1a": 25,
+  "h1h": 61,
+  "home": "Montana State Bobcats",
+  "home_abbr": "MTST",
+  "hs": 121,
   "neutral": false,
   "ot": false
  },
