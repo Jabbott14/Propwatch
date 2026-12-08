@@ -1,4 +1,30 @@
 {
+ "401912235": {
+  "as": 36,
+  "away": "York (NY) Cardinals",
+  "away_abbr": "YUNY",
+  "date": "2026-12-07T23:00Z",
+  "h1a": 20,
+  "h1h": 48,
+  "home": "Army Black Knights",
+  "home_abbr": "ARMY",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401926204": {
+  "as": 41,
+  "away": "Christendom Crusaders",
+  "away_abbr": "CTDM",
+  "date": "2026-12-07T23:00Z",
+  "h1a": 33,
+  "h1h": 48,
+  "home": "VMI Keydets",
+  "home_abbr": "VMI",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
  "401926209": {
   "as": 45,
   "away": "Southern Virginia Knights",
