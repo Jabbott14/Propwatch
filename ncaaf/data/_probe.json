@@ -4,28 +4,21 @@
   "an_div": "",
   "an_ok": true,
   "fd_lobby": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaaf&_ak=<ak>",
-  "pin_league": 880,
-  "pin_name": "NCAA",
-  "pin_sport": 15,
+  "pin_league": null,
+  "pin_name": null,
+  "pin_sport": null,
   "vsin": null
  },
- "pin_leagues": [
-  {
-   "id": 880,
-   "n": 41,
-   "name": "NCAA"
-  }
- ],
  "pin_sports": [
   {
    "id": 15,
    "name": "Football"
   }
  ],
- "run_utc": "2026-12-07T23:59:59Z",
+ "run_utc": "2026-12-08T05:20:33Z",
  "tried": [
   {
-   "bytes": 550697,
+   "bytes": 550693,
    "kind": "fd_lobby",
    "score": 48,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaaf&_ak=<ak>"
@@ -49,22 +42,22 @@
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=cfb&_ak=<ak>"
   },
   {
-   "bytes": 688909,
+   "bytes": 717991,
    "kind": "actionnet",
    "score": 41,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game"
   },
   {
-   "bytes": 688909,
+   "bytes": 717991,
    "kind": "actionnet",
    "score": 41,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&date=20261207"
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&date=20261208"
   },
   {
-   "bytes": 688909,
+   "bytes": 717991,
    "kind": "actionnet",
    "score": 41,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&division=FBS&date=20261207"
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf?period=game&division=FBS&date=20261208"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
