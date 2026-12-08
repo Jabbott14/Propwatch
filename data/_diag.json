@@ -1,14 +1,14 @@
 {
- "run_utc": "2026-12-08T15:33:18Z",
- "cycle": 3,
+ "run_utc": "2026-12-08T17:33:34Z",
+ "cycle": 5,
  "heavy": true,
  "games": 15,
- "rows": 1279,
- "props_gz": 12915,
+ "rows": 1748,
+ "props_gz": 17389,
  "pulls_ok": 105,
  "pulls_fail": 0,
- "elapsed_min": 120.3,
- "next_kickoff_h": 57.7,
+ "elapsed_min": 240.6,
+ "next_kickoff_h": 55.7,
  "cadence_min": 60,
  "closing_window": false,
  "pin_signals": 9,
@@ -16,26 +16,27 @@
   {
    "name": "actionnet",
    "bytes": 455229,
-   "gz": 24135
+   "gz": 24096
   },
   {
    "name": "fanduel",
-   "bytes": 895121,
-   "gz": 73755
+   "bytes": 907936,
+   "gz": 74674
   },
   {
    "name": "pin_prices",
-   "bytes": 522613,
-   "gz": 20943
+   "bytes": 540960,
+   "gz": 22434
   },
   {
    "name": "pin_matchups",
-   "bytes": 490010,
-   "gz": 16261
+   "bytes": 583065,
+   "gz": 19379
   },
   {
    "name": "sbr",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "bytes": 511245,
+   "gz": 49737
   },
   {
    "name": "vsin",
@@ -47,12 +48,13 @@
   },
   {
    "name": "sbr_totals",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "bytes": 511109,
+   "gz": 49523
   },
   {
    "name": "espn",
    "bytes": 243758,
-   "gz": 19515
+   "gz": 19536
   }
  ]
 }
