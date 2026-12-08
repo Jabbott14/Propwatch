@@ -605,7 +605,9 @@
   "driver": "6 signals incl rlm_ratio; 86% tix on SEA; DAL 14% tix/32% money (2.3x); no pin_move",
   "condition": null,
   "units": 1.0,
-  "result": null
+  "result": "L",
+  "final": "10-36",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-06-nfl-DAL@SEA-spread-home",
@@ -621,6 +623,76 @@
   "driver": "pin_value, only positive fwd spread cell; Pin -7 so FD 0.5 better; $50k",
   "condition": null,
   "units": 1.0,
-  "result": null
+  "result": "W",
+  "final": "10-36 (home +26)",
+  "units_pl": 0.862
+ },
+ {
+  "id": "2026-12-08-cbb-HOU@ALA-total-under",
+  "given": "2026-12-08T08:36Z",
+  "sport": "cbb",
+  "game": "HOU@ALA",
+  "kickoff": "2026-12-08T23:30:00Z",
+  "market": "total",
+  "side": "under",
+  "line": 155.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +4.6, raw 2-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
+  "id": "2026-12-08-cbb-HOF@CLMB-total-over",
+  "given": "2026-12-08T08:36Z",
+  "sport": "cbb",
+  "game": "HOF@CLMB",
+  "kickoff": "2026-12-09T00:00:00Z",
+  "market": "total",
+  "side": "over",
+  "line": 134.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +4.6, raw 1-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
+  "id": "2026-12-08-cbb-ILL@MINN-total-over",
+  "given": "2026-12-08T08:36Z",
+  "sport": "cbb",
+  "game": "ILL@MINN",
+  "kickoff": "2026-12-09T00:00:00Z",
+  "market": "total",
+  "side": "over",
+  "line": 157.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +4.6, raw 2-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
+  "id": "2026-12-08-cbb-NDSU@IDHO-total-over",
+  "given": "2026-12-08T08:36Z",
+  "sport": "cbb",
+  "game": "NDSU@IDHO",
+  "kickoff": "2026-12-09T02:00:00Z",
+  "market": "total",
+  "side": "over",
+  "line": 149.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +4.6, raw 1-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  }
 ]
