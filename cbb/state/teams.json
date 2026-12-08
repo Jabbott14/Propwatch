@@ -665,6 +665,12 @@
   "div": "D2",
   "name": "Arkansas-Monticello Boll Weevils"
  },
+ "1558": {
+  "abbr": "WOU",
+  "conf": null,
+  "div": "D2",
+  "name": "Western Oregon Wolves"
+ },
  "1572": {
   "abbr": "TARL",
   "conf": "WAC",
@@ -737,6 +743,12 @@
   "div": "USCAA",
   "name": "Central Penn College Knights"
  },
+ "1716": {
+  "abbr": "OAKW",
+  "conf": null,
+  "div": "USCAA",
+  "name": "Oakwood University Ambassadors"
+ },
  "1760": {
   "abbr": "CCNJ",
   "conf": null,
@@ -802,6 +814,12 @@
   "conf": null,
   "div": "D3",
   "name": "Centenary College of Louisiana Gentlemen"
+ },
+ "1880": {
+  "abbr": "WCMA",
+  "conf": null,
+  "div": "D3",
+  "name": "Wheaton College Lyons"
  },
  "1886": {
   "abbr": "BER",
