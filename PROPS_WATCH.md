@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-08T07:19Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-08T19:50Z by `props.py` in GitHub Actions. No Claude session.
 
-9781 FanDuel prop/period markets tracked this week; 2149 joined to a Pinnacle number.
+10311 FanDuel prop/period markets tracked this week; 2281 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,26 +20,68 @@ Generated 2026-12-08T07:19Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (14)
-   New York Giants @ Seattle Seahawks 1st Half Total Touchdowns      Over                   1.5 (-205) -> 2.5 (166)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Seattle Seahawks 1st Half Total Touchdowns      Under                  1.5 (158) -> 2.5 (-215)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Seattle Seahawks 1st Half Total                 Under                  19.5 (110) -> 20.5 (-125)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Seattle Seahawks 2nd Half SEA Seahawks Total Po Over                   11.5 (-111) -> 11.5 (-115)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Seattle Seahawks 2nd Half SEA Seahawks Total Po Under                  11.5 (-115) -> 11.5 (-111)  pin O/U None/None  lim None  3 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half CLE Browns Total Poin Over                   9.5 (-156) -> 10.5 (124)  pin O/U None/None  lim None  2 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half CLE Browns Total Poin Under                  9.5 (122) -> 10.5 (-158)  pin O/U None/None  lim None  2 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half Spread                Atlanta Falcons        2.5 (105) -> 3.5 (-125)  pin O/U None/None  lim None  2 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half Spread                Cleveland Browns       -2.5 (-130) -> -3.5 (105)  pin O/U None/None  lim None  2 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half Total                 Over                   17.5 (-110) -> 18.5 (-110)  pin O/U None/None  lim None  2 chg
-   Atlanta Falcons @ Cleveland Browns 1st Half Total                 Under                  17.5 (-110) -> 18.5 (-110)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Seattle Seahawks 1st Half Total                 Over                   19.5 (-130) -> 20.5 (105)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Seattle Seahawks 2nd Half Total                 Over                   19.5 (-120) -> 20.5 (105)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Seattle Seahawks 2nd Half Total                 Under                  19.5 (100) -> 20.5 (-125)  pin O/U None/None  lim None  2 chg
+## MOVING (46)
+   Kansas City Chiefs @ Cincinnati Be 4th Quarter Total              Over                   13.5 (-108) -> 12.5 (-130)  pin O/U None/None  lim None  6 chg
+   Kansas City Chiefs @ Cincinnati Be 4th Quarter Total              Under                  13.5 (-114) -> 12.5 (108)  pin O/U None/None  lim None  6 chg
+   Kansas City Chiefs @ Cincinnati Be 1st Half CIN Bengals Total Poi Over                   11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  6 chg
+   Kansas City Chiefs @ Cincinnati Be 1st Half CIN Bengals Total Poi Under                  11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  6 chg
+   Tennessee Titans @ Detroit Lions   2nd Half TEN Titans Total Poin Over                   10.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   Tennessee Titans @ Detroit Lions   2nd Half TEN Titans Total Poin Under                  10.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   Kansas City Chiefs @ Cincinnati Be Joe Burrow - Passing Yds       Joe Burrow Over        271.5 (-114) -> 271.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Joe Burrow - Passing Yds       Joe Burrow Under       271.5 (-114) -> 271.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Rushing + Rec Emmett Johnson Over    37.5 (-118) -> 27.5 (-118)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Rushing + Rec Emmett Johnson Under   37.5 (-110) -> 27.5 (-110)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Rushing + Receiv Chase Brown Over       61.5 (-113) -> 50.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Rushing + Receiv Chase Brown Under      61.5 (-115) -> 50.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Patrick Mahomes - Passing Yds  Patrick Mahomes Over   266.5 (-114) -> 269.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Patrick Mahomes - Passing Yds  Patrick Mahomes Under  266.5 (-114) -> 269.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Rashee Rice - Receiving Yds    Rashee Rice Over       41.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Rashee Rice - Receiving Yds    Rashee Rice Under      41.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Receiving Kenneth Walker III Ove 20.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Receiving Kenneth Walker III Und 20.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Receiving Yds Emmett Johnson Over    19.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Receiving Yds Emmett Johnson Under   19.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Rashee Rice - Total Receptions Rashee Rice Over       3.5 (-172) -> 4.5 (124)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Rashee Rice - Total Receptions Rashee Rice Under      3.5 (128) -> 4.5 (-166)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Ja'Marr Chase - Receiving Yds  Ja'Marr Chase Over     89.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Ja'Marr Chase - Receiving Yds  Ja'Marr Chase Under    89.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Ja'Marr Chase - Total Receptio Ja'Marr Chase Over     7.5 (-108) -> 6.5 (-172)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Ja'Marr Chase - Total Receptio Ja'Marr Chase Under    7.5 (-122) -> 6.5 (128)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Rushing + Kenneth Walker III Ove 102.5 (-114) -> 107.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Rushing + Kenneth Walker III Und 102.5 (-114) -> 107.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Josh Downs - Receiving Yds     Josh Downs Over        45.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Josh Downs - Receiving Yds     Josh Downs Under       45.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Receiving Yds    Chase Brown Over       24.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Receiving Yds    Chase Brown Under      24.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Travis Kelce - Receiving Yds   Travis Kelce Over      40.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Travis Kelce - Receiving Yds   Travis Kelce Under     40.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Travis Kelce - Total Reception Travis Kelce Over      4.5 (130) -> 3.5 (-148)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Travis Kelce - Total Reception Travis Kelce Under     4.5 (-174) -> 3.5 (112)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Samaje Perine - Rushing Yds    Samaje Perine Over     30.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Samaje Perine - Rushing Yds    Samaje Perine Under    30.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Rushing Yds      Chase Brown Over       32.5 (-114) -> 27.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Rushing Yds      Chase Brown Under      32.5 (-114) -> 27.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Patrick Mahomes - Rushing Yds  Patrick Mahomes Over   11.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Patrick Mahomes - Rushing Yds  Patrick Mahomes Under  11.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Rushing Y Kenneth Walker III Ove 77.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Rushing Y Kenneth Walker III Und 77.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Rushing Yds   Emmett Johnson Over    14.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Rushing Yds   Emmett Johnson Under   14.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (11)
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Total Recepti Emmett Johnson Over    2.5 (-114) -> 2.5 (106)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Emmett Johnson - Total Recepti Emmett Johnson Under   2.5 (-114) -> 2.5 (-140)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Cincinnati Be Most Passing Yards             Joe Burrow             0 (-130) -> 0 (-115)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Most Passing Yards             Patrick Mahomes        0 (102) -> 0 (-111)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Total Receptions Chase Brown Over       3.5 (-140) -> 3.5 (-102)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Chase Brown - Total Receptions Chase Brown Under      3.5 (106) -> 3.5 (-130)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Total Rec Kenneth Walker III Ove 2.5 (-158) -> 2.5 (-130)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Kenneth Walker III - Total Rec Kenneth Walker III Und 2.5 (118) -> 2.5 (-102)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Josh Downs - Total Receptions  Josh Downs Over        4.5 (134) -> 4.5 (116)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Josh Downs - Total Receptions  Josh Downs Under       4.5 (-180) -> 4.5 (-154)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Cincinnati Be Any Time Touchdown Scorer      Emmett Johnson         0 (280) -> 0 (470)  pin O/U 0.5/0.5  lim 1000  2 chg
 
-## RETRACED (504)
+## RETRACED (508)
    San Francisco 49ers @ New York Gia Spread                         San Francisco 49ers    -6.5 (-105) -> -9.5 (None)  pin O/U None/None  lim None  71 chg
    San Francisco 49ers @ New York Gia Spread                         New York Giants        6.5 (-115) -> 9.5 (None)  pin O/U None/None  lim None  71 chg
    Detroit Lions @ Atlanta Falcons    Spread                         Detroit Lions          -5.5 (-106) -> -8.5 (1260)  pin O/U None/None  lim None  63 chg
