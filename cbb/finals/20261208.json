@@ -1,0 +1,41 @@
+{
+ "401921090": {
+  "as": 51,
+  "away": "Bucknell Bison",
+  "away_abbr": "BUCK",
+  "date": "2026-12-08T23:00Z",
+  "h1a": 22,
+  "h1h": 16,
+  "home": "UMBC Retrievers",
+  "home_abbr": "UMBC",
+  "hs": 49,
+  "neutral": false,
+  "ot": false
+ },
+ "401925713": {
+  "as": 66,
+  "away": "Bob Jones Bruins",
+  "away_abbr": "BOBJ",
+  "date": "2026-12-08T23:30Z",
+  "h1a": 35,
+  "h1h": 58,
+  "home": "Winthrop Eagles",
+  "home_abbr": "WIN",
+  "hs": 118,
+  "neutral": false,
+  "ot": false
+ },
+ "401926836": {
+  "as": 45,
+  "away": "SUNY Canton Roos",
+  "away_abbr": "NYCA",
+  "date": "2026-12-08T23:30Z",
+  "h1a": 26,
+  "h1h": 45,
+  "home": "Stony Brook Seawolves",
+  "home_abbr": "STBK",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ }
+}
