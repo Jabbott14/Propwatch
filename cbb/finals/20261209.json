@@ -11,5 +11,18 @@
   "hs": 62,
   "neutral": false,
   "ot": false
+ },
+ "401925951": {
+  "as": 75,
+  "away": "Washington State Cougars",
+  "away_abbr": "WSU",
+  "date": "2026-12-09T19:00Z",
+  "h1a": 31,
+  "h1h": 42,
+  "home": "Weber State Wildcats",
+  "home_abbr": "WEB",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
  }
 }
