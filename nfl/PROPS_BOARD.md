@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-09 04:36 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-09 09:37 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -23,13 +23,13 @@ This is analysis, not picks.
 |---|---|---|---|---|---|---|---|---|---|---|
 | Thu 20:15 | Corey Kiner | rush_yds | under | 19.5 | 19.5 | 19.5 |  | $250 | -114 | pin_price->under (51-57 fit · 41-120 fwd) |
 | Thu 20:15 | Hunter Henry | receptions | under | 3.5 | 3.5 | 3.5 |  | $250 | -140 | fd_juice->under (128-102 fit · 218-170 fwd) |
-| Thu 20:15 | Jordan Addison | receptions | over | 2.5 | 2.5 | 2.5 |  | $250 | -160 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Thu 20:15 | Justin Jefferson | recv_yds | over | 81.5 | 78.5 | 81.5 |  | $250 | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Kirk Cousins | pass_yds | under | 234.5 | 235.5 | 234.5 |  | $250 | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Mack Hollins | recv_yds | over | 26.5 | 23.5 | 26.5 |  | $250 | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Rhamondre Stevenson | rush_yds | under | 52.5 | 56.5 | 52.5 |  | $250 | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Tommy Devito | rush_yds | under | 15.5 | 17.5 | 15.5 |  | $250 | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Cam Ward | pass_yds | over | 238.5 | 229.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Cam Ward | pass_yds | over | 236.5 | 229.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Cam Ward | rush_yds | under | 16.5 | 17.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Carnell Tate | receptions | over | 5.5 | 5.5 |  |  |  | -138 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Carnell Tate | recv_yds | over | 75.5 | 73.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Chase Brown | receptions | under | 3.5 | 3.5 |  |  |  | -140 | fd_juice->under (128-102 fit · 218-170 fwd) |
@@ -37,19 +37,21 @@ This is analysis, not picks.
 | Sun 13:00 | Chase Brown | rush_yds | under | 27.5 | 32.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Emmett Johnson | receptions | under | 2.5 | 2.5 |  |  |  | -130 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Emmett Johnson | recv_yds | under | 15.5 | 19.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Emmett Johnson | rush_yds | under | 9.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Emmett Johnson | rush_yds | under | 8.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Jahmyr Gibbs | rush_yds | under | 94.5 | 95.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jamarr Chase | recv_yds | under | 85.5 | 89.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jamarr Chase | receptions | under | 6.5 | 7.5 |  |  |  | +128 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jameson Williams | receptions | over | 3.5 | 3.5 |  |  |  | -154 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Jameson Williams | recv_yds | over | 60.5 | 56.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jared Goff | pass_tds | under | 2.5 | 2.5 |  |  |  | -172 | fd_juice->under (128-102 fit · 218-170 fwd) |
-| Sun 13:00 | Jared Goff | pass_yds | over | 284.5 | 275.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Jared Goff | pass_yds | over | 283.5 | 275.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Joe Burrow | pass_tds | over | 1.5 | 1.5 |  |  |  | -146 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Josh Downs | recv_yds | over | 49.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Josh Downs | receptions | over | 4.5 | 4.5 |  |  |  | +116 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | recv_yds | under | 16.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | receptions | under | 2.5 | 2.5 |  |  |  | -108 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | rush_yds | over | 83.5 | 77.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Mike Gesicki | recv_yds | under | 21.5 | 23.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Noah Gray | anytime_td | over | 0.5 | 0.5 |  |  |  | +500 | td_steam->over (9-24 fit · 15-45 fwd) |
 | Sun 13:00 | Noah Gray | receptions | under | 1.5 | 2.5 |  |  |  | +128 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Noah Gray | recv_yds | under | 15.5 | 17.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
@@ -92,6 +94,7 @@ This is analysis, not picks.
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Thu 20:15 | Hunter Henry | recv_yds | over | 26.5 | 27.5 | 27.5 | -1.0 | $250 | -114 | pin_value->over (141-127 fit · 168-156 fwd); fd_move->under (240-231 fit · 381-392 fwd) |
+| Thu 20:15 | Jordan Addison | receptions | under | 3.5 | 2.5 | 2.5 | 1.0 | $250 | -200 | pin_value->under (141-127 fit · 168-156 fwd); fd_move->over (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Rhamondre Stevenson | receptions | under | 3.5 | 2.5 | 2.5 | 1.0 | $250 | -166 | pin_value->under (141-127 fit · 168-156 fwd); fd_move->over (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Tommy Devito | pass_yds | over | 179.5 | 180.5 | 180.5 | -1.0 | $250 | -114 | pin_value->over (141-127 fit · 168-156 fwd); fd_move->under (240-231 fit · 381-392 fwd) |
 
