@@ -12,6 +12,19 @@
   "neutral": true,
   "ot": false
  },
+ "401906871": {
+  "as": 41,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 19,
+  "h1h": 45,
+  "home": "Texas Longhorns",
+  "home_abbr": "TEX",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401909539": {
   "as": 56,
   "away": "Fairfield Stags",
@@ -64,6 +77,19 @@
   "neutral": false,
   "ot": false
  },
+ "401918974": {
+  "as": 46,
+  "away": "UTSA Roadrunners",
+  "away_abbr": "UTSA",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 24,
+  "h1h": 40,
+  "home": "SMU Mustangs",
+  "home_abbr": "SMU",
+  "hs": 103,
+  "neutral": false,
+  "ot": false
+ },
  "401919024": {
   "as": 68,
   "away": "Belmont Bruins",
@@ -74,6 +100,19 @@
   "home": "UAB Blazers",
   "home_abbr": "UAB",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401919052": {
+  "as": 51,
+  "away": "Alabama State Hornets",
+  "away_abbr": "ALST",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 25,
+  "h1h": 46,
+  "home": "TCU Horned Frogs",
+  "home_abbr": "TCU",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
@@ -259,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921884": {
+  "as": 98,
+  "away": "Nebraska Cornhuskers",
+  "away_abbr": "NEB",
+  "date": "2026-12-09T01:09Z",
+  "h1a": 44,
+  "h1h": 36,
+  "home": "Penn State Nittany Lions",
+  "home_abbr": "PSU",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
  "401923318": {
   "as": 70,
   "away": "UAlbany Great Danes",
@@ -295,6 +347,19 @@
   "home": "Princeton Tigers",
   "home_abbr": "PRIN",
   "hs": 103,
+  "neutral": false,
+  "ot": false
+ },
+ "401925110": {
+  "as": 51,
+  "away": "UT Rio Grande Valley Vaqueros",
+  "away_abbr": "RGV",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 26,
+  "h1h": 26,
+  "home": "Texas State Bobcats",
+  "home_abbr": "TXST",
+  "hs": 57,
   "neutral": false,
   "ot": false
  },
@@ -347,6 +412,32 @@
   "home": "Stony Brook Seawolves",
   "home_abbr": "STBK",
   "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401926870": {
+  "as": 76,
+  "away": "Milwaukee Panthers",
+  "away_abbr": "MILW",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 38,
+  "h1h": 30,
+  "home": "South Dakota State Jackrabbits",
+  "home_abbr": "SDST",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401927359": {
+  "as": 70,
+  "away": "Green Bay Phoenix",
+  "away_abbr": "GB",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 26,
+  "h1h": 24,
+  "home": "Bradley Braves",
+  "home_abbr": "BRAD",
+  "hs": 60,
   "neutral": false,
   "ot": false
  },
@@ -412,6 +503,19 @@
   "home": "Western Illinois Leathernecks",
   "home_abbr": "WIU",
   "hs": 96,
+  "neutral": false,
+  "ot": false
+ },
+ "401929369": {
+  "as": 64,
+  "away": "UNT Dallas Trailblazers",
+  "away_abbr": "UNTD",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 41,
+  "h1h": 35,
+  "home": "Tarleton State Texans",
+  "home_abbr": "TAR",
+  "hs": 81,
   "neutral": false,
   "ot": false
  }
