@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-08T23:21Z
+Generated 2026-12-09T07:57Z
 
 ```
 
@@ -30,7 +30,7 @@ Generated 2026-12-08T23:21Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 63
+open: 75
   2026-12-08T23:30  LEAN       2026-12-08-cbb-DEN@UMKC-total-over             over 141.5
   2026-12-08T23:30  LEAN       2026-12-08-cbb-DEN@UMKC-total-under            under 142.5
   2026-12-08T23:30  LEAN       2026-12-08-cbb-HOU@ALA-total-under             under 155.5
@@ -83,17 +83,29 @@ open: 63
   2026-12-09T03:00  LEAN       2026-12-08-cbb-SUU@WASH-total-over             over 148.5
   2026-12-09T23:00  LEAN       2026-12-08-cbb-GASO@WOF-total-under            under 165.5
   2026-12-10T00:00  LEAN       2026-12-08-cbb-PFW@XAV-total-over              over 155.5
+  2026-12-10T00:00  LEAN       2026-12-09-cbb-WMU@MASS-total-over             over 143.5
   2026-12-10T03:00  LEAN       2026-12-08-cbb-LMU@NEV-total-over              over 146.5
   2026-12-11T01:15  LEAN       2026-12-08-nfl-MIN@NE-moneyline-home           home +194
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             home 3.0
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              home -2.5
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          away +380
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-spread-away             away 8.5
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-ATL@CLE-moneyline-away          away +172
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-moneyline-home          home +124
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-spread-home             home 2.5
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-moneyline-away          away +124
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-spread-away             away 2.5
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-NO@CAR-spread-away              away 5.5
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-moneyline-away          away +350
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-spread-away             away 8.5
   2026-12-13T21:05  LEAN       2026-12-08-nfl-LAC@LV-spread-away              away 3.5
+  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-moneyline-away           away +132
+  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-spread-away              away 3.0
   2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           away +210
   2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           home +118
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-moneyline-away          away +230
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             away 6.5
+  2026-12-15T01:15  CONVICTION 2026-12-09-nfl-PIT@JAX-total-under             under 39.5
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
