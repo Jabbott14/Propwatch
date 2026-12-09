@@ -12,6 +12,19 @@
   "neutral": true,
   "ot": false
  },
+ "401906786": {
+  "as": 63,
+  "away": "Georgia Bulldogs",
+  "away_abbr": "UGA",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 34,
+  "h1h": 37,
+  "home": "Duke Blue Devils",
+  "home_abbr": "DUKE",
+  "hs": 74,
+  "neutral": true,
+  "ot": false
+ },
  "401906871": {
   "as": 41,
   "away": "Jackson State Tigers",
@@ -22,6 +35,19 @@
   "home": "Texas Longhorns",
   "home_abbr": "TEX",
   "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
+ "401909509": {
+  "as": 52,
+  "away": "Maine Black Bears",
+  "away_abbr": "ME",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 28,
+  "h1h": 23,
+  "home": "DePaul Blue Demons",
+  "home_abbr": "DEP",
+  "hs": 74,
   "neutral": false,
   "ot": false
  },
@@ -64,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909802": {
+  "as": 66,
+  "away": "IU Indianapolis Jaguars",
+  "away_abbr": "IUIN",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 31,
+  "h1h": 33,
+  "home": "Kansas State Wildcats",
+  "home_abbr": "KSU",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401911283": {
   "as": 57,
   "away": "Binghamton Bearcats",
@@ -74,6 +113,32 @@
   "home": "Delaware State Hornets",
   "home_abbr": "DSU",
   "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401911351": {
+  "as": 54,
+  "away": "Northwestern State Demons",
+  "away_abbr": "NWST",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 25,
+  "h1h": 29,
+  "home": "Grand Canyon Lopes",
+  "home_abbr": "GCU",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401917563": {
+  "as": 66,
+  "away": "USC Trojans",
+  "away_abbr": "USC",
+  "date": "2026-12-09T02:30Z",
+  "h1a": 28,
+  "h1h": 23,
+  "home": "San Diego Toreros",
+  "home_abbr": "USD",
+  "hs": 59,
   "neutral": false,
   "ot": false
  },
@@ -194,6 +259,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920723": {
+  "as": 84,
+  "away": "Northwest University Eagles",
+  "away_abbr": "NWWA",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 43,
+  "h1h": 55,
+  "home": "Eastern Washington Eagles",
+  "home_abbr": "EWU",
+  "hs": 111,
+  "neutral": false,
+  "ot": false
+ },
  "401920980": {
   "as": 53,
   "away": "Point Skyhawks",
@@ -311,6 +389,58 @@
   "neutral": false,
   "ot": false
  },
+ "401921885": {
+  "as": 65,
+  "away": "Purdue Boilermakers",
+  "away_abbr": "PUR",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 27,
+  "h1h": 31,
+  "home": "Wisconsin Badgers",
+  "home_abbr": "WIS",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401922034": {
+  "as": 65,
+  "away": "South Dakota Coyotes",
+  "away_abbr": "SDAK",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 27,
+  "h1h": 28,
+  "home": "Montana Grizzlies",
+  "home_abbr": "MONT",
+  "hs": 58,
+  "neutral": false,
+  "ot": false
+ },
+ "401922234": {
+  "as": 85,
+  "away": "Queens University Royals",
+  "away_abbr": "QUC",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 34,
+  "h1h": 47,
+  "home": "Colorado State Rams",
+  "home_abbr": "CSU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401922265": {
+  "as": 68,
+  "away": "North Dakota State Bison",
+  "away_abbr": "NDSU",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 42,
+  "h1h": 47,
+  "home": "Idaho Vandals",
+  "home_abbr": "IDHO",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401923318": {
   "as": 70,
   "away": "UAlbany Great Danes",
@@ -389,6 +519,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925918": {
+  "as": 48,
+  "away": "Evergreen State Geoducks",
+  "away_abbr": "ESC",
+  "date": "2026-12-09T03:00Z",
+  "h1a": 18,
+  "h1h": 53,
+  "home": "Portland State Vikings",
+  "home_abbr": "PRST",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401926108": {
   "as": 82,
   "away": "Presbyterian Blue Hose",
@@ -464,6 +607,19 @@
   "home": "Northern Kentucky Norse",
   "home_abbr": "NKU",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401928815": {
+  "as": 64,
+  "away": "Oakland Golden Grizzlies",
+  "away_abbr": "OAK",
+  "date": "2026-12-09T02:00Z",
+  "h1a": 37,
+  "h1h": 42,
+  "home": "Arkansas Razorbacks",
+  "home_abbr": "ARK",
+  "hs": 91,
   "neutral": false,
   "ot": false
  },
