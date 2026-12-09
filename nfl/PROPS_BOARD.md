@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-09 12:04 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-09 14:38 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -40,20 +40,19 @@ This is analysis, not picks.
 | Sun 13:00 | Emmett Johnson | rush_yds | under | 8.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jamarr Chase | recv_yds | under | 85.5 | 89.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Jamarr Chase | receptions | under | 6.5 | 7.5 |  |  |  | +128 | fd_move->under (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Jameson Williams | receptions | over | 3.5 | 3.5 |  |  |  | -154 | fd_juice->over (128-102 fit · 218-170 fwd) |
-| Sun 13:00 | Jameson Williams | recv_yds | over | 60.5 | 56.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Jared Goff | pass_tds | under | 2.5 | 2.5 |  |  |  | -168 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Sun 13:00 | Jameson Williams | receptions | over | 3.5 | 3.5 |  |  |  | -188 | fd_juice->over (128-102 fit · 218-170 fwd) |
+| Sun 13:00 | Jameson Williams | recv_yds | over | 61.5 | 56.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Jared Goff | pass_tds | under | 2.5 | 2.5 |  |  |  | -178 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Jared Goff | pass_yds | over | 283.5 | 275.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Joe Burrow | pass_tds | over | 1.5 | 1.5 |  |  |  | -146 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Josh Downs | recv_yds | over | 49.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Josh Downs | receptions | over | 4.5 | 4.5 |  |  |  | +116 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | recv_yds | under | 16.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | receptions | under | 2.5 | 2.5 |  |  |  | -108 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Kenneth Walker Iii | rush_yds | over | 83.5 | 77.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Mike Gesicki | recv_yds | under | 21.5 | 23.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
-| Sun 13:00 | Noah Gray | anytime_td | over | 0.5 | 0.5 |  |  |  | +500 | td_steam->over (9-24 fit · 15-45 fwd) |
 | Sun 13:00 | Noah Gray | receptions | under | 1.5 | 2.5 |  |  |  | +128 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Noah Gray | recv_yds | under | 15.5 | 17.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Patrick Mahomes | pass_tds | under | 1.5 | 1.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Patrick Mahomes | pass_yds | over | 267.5 | 266.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Rashee Rice | recv_yds | over | 42.5 | 41.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Rashee Rice | receptions | under | 3.5 | 3.5 |  |  |  | +118 | fd_juice->under (128-102 fit · 218-170 fwd) |
@@ -76,18 +75,20 @@ This is analysis, not picks.
 | Sun 16:25 | Jj Mccarthy | pass_tds | over | 0.5 | 0.5 |  |  |  | -210 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Jj Mccarthy | pass_yds | under | 211.5 | 216.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Kyren Williams | recv_yds | over | 13.5 | 12.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
-| Sun 16:25 | Matthew Stafford | pass_tds | under | 1.5 | 1.5 |  |  |  | -245 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Matthew Stafford | pass_yds | over | 202.5 | 198.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Max Klare | receptions | over | 1.5 | 1.5 |  |  |  | +130 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Xavier Smith | recv_yds | under | 5.5 | 6.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Xavier Smith | receptions | under | 0.5 | 0.5 |  |  |  | +152 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Sun 20:20 | Jordan Love | pass_tds | over | 1.5 | 1.5 |  |  |  | -160 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 20:20 | Jordan Love | pass_yds | under | 256.5 | 260.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 20:20 | Josh Allen | pass_yds | under | 217.5 | 226.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 20:20 | Josh Allen | pass_tds | over | 1.5 | 1.5 |  |  |  | +134 | fd_juice->over (128-102 fit · 218-170 fwd) |
-| Mon 20:15 | Mason Rudolph | pass_tds | under | 0.5 | 0.5 |  |  |  | +174 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Mon 20:15 | Germie Bernard | recv_yds | under | 18.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
+| Mon 20:15 | Germie Bernard | receptions | under | 2.5 | 2.5 |  |  |  | -138 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Mon 20:15 | Mason Rudolph | pass_tds | under | 0.5 | 0.5 |  |  |  | +178 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Mon 20:15 | Pat Freiermuth | recv_yds | over | 20.5 | 19.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Mon 20:15 | Trevor Lawrence | pass_yds | over | 231.5 | 224.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
-| Mon 20:15 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 |  |  |  | -138 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Mon 20:15 | Trevor Lawrence | pass_tds | under | 1.5 | 1.5 |  |  |  | -136 | fd_juice->under (128-102 fit · 218-170 fwd) |
 
 ## 1 signal agree, 1 against
 
