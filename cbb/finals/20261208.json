@@ -129,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911475": {
+  "as": 71,
+  "away": "Long Beach State Beach",
+  "away_abbr": "LBSU",
+  "date": "2026-12-09T03:00Z",
+  "h1a": 36,
+  "h1h": 42,
+  "home": "San Jos\u00e9 State Spartans",
+  "home_abbr": "SJSU",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401917563": {
   "as": 66,
   "away": "USC Trojans",
@@ -350,6 +363,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921736": {
+  "as": 63,
+  "away": "Mercer Bears",
+  "away_abbr": "MER",
+  "date": "2026-12-09T03:00Z",
+  "h1a": 31,
+  "h1h": 40,
+  "home": "Arizona State Sun Devils",
+  "home_abbr": "ASU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401921806": {
   "as": 42,
   "away": "Bryant Bulldogs",
@@ -532,6 +558,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925924": {
+  "as": 63,
+  "away": "Southern Utah Thunderbirds",
+  "away_abbr": "SUU",
+  "date": "2026-12-09T03:00Z",
+  "h1a": 31,
+  "h1h": 39,
+  "home": "Washington Huskies",
+  "home_abbr": "WASH",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
  "401926108": {
   "as": 82,
   "away": "Presbyterian Blue Hose",
@@ -672,6 +711,19 @@
   "home": "Tarleton State Texans",
   "home_abbr": "TAR",
   "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401929457": {
+  "as": 50,
+  "away": "Grace (CA) Talons",
+  "away_abbr": "GRCU",
+  "date": "2026-12-09T03:00Z",
+  "h1a": 15,
+  "h1h": 53,
+  "home": "San Francisco Dons",
+  "home_abbr": "SF",
+  "hs": 111,
   "neutral": false,
   "ot": false
  }
