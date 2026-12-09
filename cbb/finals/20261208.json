@@ -194,6 +194,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921135": {
+  "as": 38,
+  "away": "Omaha Mavericks",
+  "away_abbr": "OMA",
+  "date": "2026-12-09T00:30Z",
+  "h1a": 18,
+  "h1h": 31,
+  "home": "Texas Tech Red Raiders",
+  "home_abbr": "TTU",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401921269": {
   "as": 63,
   "away": "Loyola Maryland Greyhounds",
@@ -360,6 +373,19 @@
   "home": "Northern Kentucky Norse",
   "home_abbr": "NKU",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401929000": {
+  "as": 53,
+  "away": "Saint Xavier Cougars",
+  "away_abbr": "STX",
+  "date": "2026-12-09T01:00Z",
+  "h1a": 32,
+  "h1h": 52,
+  "home": "Valparaiso Beacons",
+  "home_abbr": "VAL",
+  "hs": 96,
   "neutral": false,
   "ot": false
  },
