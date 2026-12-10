@@ -155,6 +155,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911461": {
+  "as": 68,
+  "away": "Loyola Marymount Lions",
+  "away_abbr": "LMU",
+  "date": "2026-12-10T03:00Z",
+  "h1a": 28,
+  "h1h": 32,
+  "home": "Nevada Wolf Pack",
+  "home_abbr": "NEV",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401917564": {
   "as": 73,
   "away": "New Mexico State Aggies",
