@@ -155,6 +155,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917564": {
+  "as": 73,
+  "away": "New Mexico State Aggies",
+  "away_abbr": "NMSU",
+  "date": "2026-12-10T03:00Z",
+  "h1a": 32,
+  "h1h": 39,
+  "home": "Saint Mary's Gaels",
+  "home_abbr": "SMC",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401917971": {
   "as": 61,
   "away": "Hardin Simmons Cowboys",
@@ -207,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920300": {
+  "as": 75,
+  "away": "Cal State Northridge Matadors",
+  "away_abbr": "CSUN",
+  "date": "2026-12-10T02:00Z",
+  "h1a": 33,
+  "h1h": 44,
+  "home": "Fresno State Bulldogs",
+  "home_abbr": "FRES",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401920312": {
   "as": 62,
   "away": "The Citadel Bulldogs",
@@ -230,6 +256,19 @@
   "home": "Utah Utes",
   "home_abbr": "UTAH",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401920351": {
+  "as": 55,
+  "away": "Bethesda Flames",
+  "away_abbr": "BTHS",
+  "date": "2026-12-10T03:00Z",
+  "h1a": 21,
+  "h1h": 49,
+  "home": "Sacramento State Hornets",
+  "home_abbr": "SAC",
+  "hs": 116,
   "neutral": false,
   "ot": false
  },
@@ -335,6 +374,19 @@
   "home_abbr": "DUQ",
   "hs": 66,
   "neutral": true,
+  "ot": false
+ },
+ "401921743": {
+  "as": 95,
+  "away": "Utah State Aggies",
+  "away_abbr": "USU",
+  "date": "2026-12-10T03:00Z",
+  "h1a": 40,
+  "h1h": 40,
+  "home": "BYU Cougars",
+  "home_abbr": "BYU",
+  "hs": 82,
+  "neutral": false,
   "ot": false
  },
  "401921886": {
@@ -451,6 +503,19 @@
   "home": "Weber State Wildcats",
   "home_abbr": "WEB",
   "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401926120": {
+  "as": 68,
+  "away": "Prairie View A&M Panthers",
+  "away_abbr": "PV",
+  "date": "2026-12-10T02:30Z",
+  "h1a": 30,
+  "h1h": 44,
+  "home": "Pepperdine Waves",
+  "home_abbr": "PEPP",
+  "hs": 75,
   "neutral": false,
   "ot": false
  },
