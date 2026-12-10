@@ -1,4 +1,17 @@
 {
+ "401919010": {
+  "as": 46,
+  "away": "Dillard Blue Devils",
+  "away_abbr": "DLRD",
+  "date": "2026-12-09T22:00Z",
+  "h1a": 22,
+  "h1h": 41,
+  "home": "Tulane Green Wave",
+  "home_abbr": "TULN",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401923326": {
   "as": 63,
   "away": "UMass Lowell River Hawks",
