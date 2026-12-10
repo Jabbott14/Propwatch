@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-10 03:45 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-10 05:40 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -101,6 +101,7 @@ This is analysis, not picks.
 | Sun 13:00 | Sam Laporta | receptions | over | 3.5 | 3.5 |  |  |  | -138 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Sam Laporta | recv_yds | over | 41.5 | 40.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Samaje Perine | rush_yds | over | 31.5 | 30.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Saquon Barkley | rush_yds | under | 59.5 | 60.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Shedeur Sanders | pass_yds | over | 184.5 | 177.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Shedeur Sanders | rush_yds | over | 26.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Ted Hurst Iii | recv_yds | over | 27.5 | 24.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
@@ -113,6 +114,8 @@ This is analysis, not picks.
 | Sun 13:00 | Travis Etienne | rush_yds | over | 49.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Travis Kelce | recv_yds | over | 45.5 | 40.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Travis Kelce | receptions | under | 3.5 | 4.5 |  |  |  | +112 | fd_move->under (240-231 fit · 381-392 fwd) |
+| Sun 13:00 | Woody Marks | receptions | under | 2.5 | 2.5 |  |  |  | -140 | fd_juice->under (128-102 fit · 218-170 fwd) |
+| Sun 13:00 | Woody Marks | recv_yds | under | 15.5 | 16.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Xavier Worthy | recv_yds | over | 23.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 13:00 | Zay Flowers | receptions | over | 5.5 | 5.5 |  |  |  | -112 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 13:00 | Zay Flowers | recv_yds | over | 77.5 | 76.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
@@ -128,14 +131,13 @@ This is analysis, not picks.
 | Sun 16:25 | Christian Mccaffrey | recv_yds | over | 34.5 | 33.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Colby Parkinson | recv_yds | over | 21.5 | 19.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Colby Parkinson | receptions | over | 3.5 | 2.5 |  |  |  | +124 | fd_move->over (240-231 fit · 381-392 fwd) |
-| Sun 16:25 | Jj Mccarthy | pass_tds | over | 0.5 | 0.5 |  |  |  | -210 | fd_juice->over (128-102 fit · 218-170 fwd) |
+| Sun 16:25 | Jj Mccarthy | pass_tds | over | 0.5 | 0.5 |  |  |  | -205 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Jj Mccarthy | pass_yds | under | 211.5 | 216.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Jj Mccarthy | rush_yds | under | 13.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Kyren Williams | recv_yds | over | 13.5 | 12.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Matthew Stafford | pass_yds | over | 202.5 | 198.5 |  |  |  | -114 | fd_move->over (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Max Klare | receptions | over | 1.5 | 1.5 |  |  |  | +130 | fd_juice->over (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Rashid Shaheed | receptions | over | 1.5 | 1.5 |  |  |  | -160 | fd_juice->over (128-102 fit · 218-170 fwd) |
-| Sun 16:25 | Sam Darnold | pass_tds | under | 1.5 | 1.5 |  |  |  | -166 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Sun 16:25 | Sam Darnold | rush_yds | under | 7.5 | 8.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 16:25 | Velus Jones Jr | anytime_td | over | 0.5 | 0.5 |  |  |  | +550 | td_steam->over (9-24 fit · 15-45 fwd) |
 | Sun 16:25 | Xavier Smith | recv_yds | under | 5.5 | 6.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
@@ -143,6 +145,7 @@ This is analysis, not picks.
 | Sun 20:20 | Jordan Love | pass_yds | under | 256.5 | 260.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 20:20 | Josh Allen | pass_yds | under | 217.5 | 226.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Sun 20:20 | Josh Allen | pass_tds | over | 1.5 | 1.5 |  |  |  | +126 | fd_juice->over (128-102 fit · 218-170 fwd) |
+| Sun 20:20 | Kaleb Johnson | rush_yds | under | 6.5 | 8.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Mon 20:15 | Germie Bernard | recv_yds | under | 18.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 381-392 fwd) |
 | Mon 20:15 | Germie Bernard | receptions | under | 2.5 | 2.5 |  |  |  | -138 | fd_juice->under (128-102 fit · 218-170 fwd) |
 | Mon 20:15 | Mason Rudolph | pass_tds | under | 0.5 | 0.5 |  |  |  | +172 | fd_juice->under (128-102 fit · 218-170 fwd) |
@@ -154,7 +157,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | Aaron Jones | rush_yds | under | 36.5 | 34.5 | 34.5 | 2.0 | $500 | -113 | pin_value->under (141-127 fit · 168-156 fwd); fd_move->over (240-231 fit · 381-392 fwd) |
+| Thu 20:15 | Aaron Jones | rush_yds | under | 35.5 | 34.5 | 34.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 168-156 fwd); fd_move->over (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Demario Douglas | recv_yds | over | 28.5 | 29.5 | 29.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 168-156 fwd); fd_move->under (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Eli Raridon | recv_yds | over | 19.5 | 22.5 | 22.5 | -3.0 | $500 | -113 | pin_value->over (141-127 fit · 168-156 fwd); fd_move->under (240-231 fit · 381-392 fwd) |
 | Thu 20:15 | Hunter Henry | receptions | over | 2.5 | 3.5 | 3.5 | -1.0 | $500 | -158 | pin_value->over (141-127 fit · 168-156 fwd); fd_move->under (240-231 fit · 381-392 fwd) |
