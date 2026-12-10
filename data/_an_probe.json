@@ -1,14 +1,14 @@
 {
- "probed": "2026-12-08T22:38Z",
+ "probed": "2026-12-10T01:45Z",
  "game_id": 291022,
  "event_id": 291022,
  "results": [
   {
    "url": "https://api.actionnetwork.com/web/v2/markets/event/291022/history",
    "status": 200,
-   "bytes": 152914,
-   "timestamps": 1334,
-   "sample": "{\"15\":{\"event\":{\"core_bet_type_6_team_score\":[{\"outcome_id\":\"3303735291\",\"market_id\":\"29624093\",\"event_type\":\"game\",\"event_id\":291022,\"league_id\":1,\"book_id\":15,\"book_parent_id\":18,\"type\":\"core_bet_type_6_team_score\",\"option_type_id\":1,\"side\":\"over\",\"period\":\"event\",\"team_id\":129,\"odds\":-125,\"value\":16.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"tickets\":{\"value\":0,\"perc",
+   "bytes": 187866,
+   "timestamps": 1715,
+   "sample": "{\"15\":{\"event\":{\"core_bet_type_6_team_score\":[{\"outcome_id\":\"3303735291\",\"market_id\":\"29624093\",\"event_type\":\"game\",\"event_id\":291022,\"league_id\":1,\"book_id\":15,\"book_parent_id\":18,\"type\":\"core_bet_type_6_team_score\",\"option_type_id\":1,\"side\":\"over\",\"period\":\"event\",\"team_id\":129,\"odds\":-135,\"value\":16.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"tickets\":{\"value\":0,\"perc",
    "looks_like_history": true
   },
   {
