@@ -1,4 +1,30 @@
 {
+ "401909712": {
+  "as": 93,
+  "away": "West Virginia Mountaineers",
+  "away_abbr": "WVU",
+  "date": "2026-12-09T23:00Z",
+  "h1a": 44,
+  "h1h": 18,
+  "home": "Pittsburgh Panthers",
+  "home_abbr": "PITT",
+  "hs": 59,
+  "neutral": true,
+  "ot": false
+ },
+ "401911316": {
+  "as": 59,
+  "away": "Wheaton (MA) WHEATON (MA)",
+  "away_abbr": "WCMA",
+  "date": "2026-12-09T23:00Z",
+  "h1a": 31,
+  "h1h": 46,
+  "home": "Brown Bears",
+  "home_abbr": "BRWN",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401919010": {
   "as": 46,
   "away": "Dillard Blue Devils",
@@ -12,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921034": {
+  "as": 76,
+  "away": "Georgia Southern Eagles",
+  "away_abbr": "GASO",
+  "date": "2026-12-09T23:00Z",
+  "h1a": 34,
+  "h1h": 36,
+  "home": "Wofford Terriers",
+  "home_abbr": "WOF",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
  "401923326": {
   "as": 63,
   "away": "UMass Lowell River Hawks",
@@ -22,6 +61,19 @@
   "home": "Sacred Heart Pioneers",
   "home_abbr": "SHU",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401925859": {
+  "as": 54,
+  "away": "Cheyney (PA) Wolves",
+  "away_abbr": "CHEY",
+  "date": "2026-12-09T23:30Z",
+  "h1a": 18,
+  "h1h": 72,
+  "home": "Temple Owls",
+  "home_abbr": "TEM",
+  "hs": 142,
   "neutral": false,
   "ot": false
  },
