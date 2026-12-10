@@ -15,7 +15,9 @@
   "units": 1.0,
   "result": "L",
   "final": "87-75",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "AFA",
+  "pick": "AFA ML -172"
  },
  {
   "id": "2026-12-01-cbb-DUKE@FLA-total-under",
@@ -33,7 +35,9 @@
   "units": 1.0,
   "result": "W",
   "final": "74-63 (137)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": null,
+  "pick": "Under 151.5 (-105)"
  },
  {
   "id": "2026-12-01-cbb-MISS@VT-spread-home",
@@ -51,7 +55,9 @@
   "units": 1.0,
   "result": "L",
   "final": "72-66 (home -6)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "VT",
+  "pick": "VT -1.5 (-115)"
  },
  {
   "id": "2026-12-01-cbb-MISS@VT-total-under",
@@ -69,7 +75,9 @@
   "units": 1.0,
   "result": "W",
   "final": "72-66 (138)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": null,
+  "pick": "Under 145.5 (-105)"
  },
  {
   "id": "2026-12-01-cbb-PORT@UCD-total-under",
@@ -87,7 +95,9 @@
   "units": 1.0,
   "result": "W",
   "final": "66-60 (126)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 145.5 (-110)"
  },
  {
   "id": "2026-12-01-cbb-SYR@OKLA-total-under",
@@ -105,7 +115,9 @@
   "units": 1.0,
   "result": "W",
   "final": "66-62 (128)",
-  "units_pl": 0.877
+  "units_pl": 0.877,
+  "team": null,
+  "pick": "Under 145.5 (-114)"
  },
  {
   "id": "2026-12-01-cbb-TEX@LOU-moneyline-home",
@@ -123,7 +135,9 @@
   "units": 1.0,
   "result": "L",
   "final": "77-64",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "LOU",
+  "pick": "LOU ML -235"
  },
  {
   "id": "2026-12-01-cbb-WAKE@LSU-total-under",
@@ -141,7 +155,9 @@
   "units": 1.0,
   "result": "L",
   "final": "80-84 (164)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 149.5 (-110)"
  },
  {
   "id": "2026-12-01-cbb-WIS@NW-moneyline-home",
@@ -159,7 +175,9 @@
   "units": 1.0,
   "result": "L",
   "final": "82-73",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "NW",
+  "pick": "NW ML +209"
  },
  {
   "id": "2026-12-01-cbb-WIS@NW-total-under",
@@ -177,7 +195,9 @@
   "units": 1.0,
   "result": "L",
   "final": "82-73 (155)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 140.5 (-108)"
  },
  {
   "id": "2026-12-03-nfl-CIN@CLE-total-under",
@@ -195,7 +215,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-27 (37)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 41.5 (-110)"
  },
  {
   "id": "2026-12-03-nfl-DET@ATL-total-over",
@@ -213,7 +235,9 @@
   "units": 1.0,
   "result": "L",
   "final": "20-12 (32)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 54.5 (-110)"
  },
  {
   "id": "2026-12-03-nfl-GB@NO-total-under",
@@ -231,7 +255,9 @@
   "units": 1.0,
   "result": "L",
   "final": "33-20 (53)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 43.5 (-110)"
  },
  {
   "id": "2026-12-03-nfl-JAX@CHI-total-under",
@@ -249,7 +275,9 @@
   "units": 1.0,
   "result": "W",
   "final": "9-27 (36)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 44.5 (-110)"
  },
  {
   "id": "2026-12-03-nfl-WAS@TEN-total-under",
@@ -267,7 +295,9 @@
   "units": 1.0,
   "result": "L",
   "final": "20-27 (47)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 44.5 (-112)"
  },
  {
   "id": "2026-12-06-nfl-CIN@CLE-total-under",
@@ -285,7 +315,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-27 (37)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Under 40.5 (-115)"
  },
  {
   "id": "2026-12-06-nfl-GB@NO-spread-home",
@@ -303,7 +335,9 @@
   "units": 1.0,
   "result": "L",
   "final": "33-20 (home -13)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "New Orleans Saints",
+  "pick": "New Orleans Saints +6.5 (-116)"
  },
  {
   "id": "2026-12-06-nfl-JAX@CHI-total-under",
@@ -321,7 +355,9 @@
   "units": 1.0,
   "result": "W",
   "final": "9-27 (36)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 43.5 (-110)"
  },
  {
   "id": "2026-12-06-nfl-WAS@TEN-spread-home",
@@ -339,7 +375,9 @@
   "units": 1.0,
   "result": "W",
   "final": "20-27 (home +7)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans +3.5 (-105)"
  },
  {
   "id": "2026-12-06-nfl-WAS@TEN-total-under",
@@ -357,7 +395,9 @@
   "units": 1.0,
   "result": "L",
   "final": "20-27 (47)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 42.5 (-115)"
  },
  {
   "id": "2026-12-03-nfl-MIA@DEN-total-under",
@@ -375,7 +415,9 @@
   "units": 1.0,
   "result": "L",
   "final": "10-41 (51)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 36.5 (-115)"
  },
  {
   "id": "2026-12-06-nfl-MIA@DEN-spread-home",
@@ -393,7 +435,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-41 (home +31)",
-  "units_pl": 0.833
+  "units_pl": 0.833,
+  "team": "Denver Broncos",
+  "pick": "Denver Broncos -16.5 (-120)"
  },
  {
   "id": "2026-12-06-nfl-PHI@ARI-total-under",
@@ -411,7 +455,9 @@
   "units": 1.0,
   "result": "L",
   "final": "38-39 (77)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 38.5 (-120)"
  },
  {
   "id": "2026-12-03-nfl-BUF@NE-total-under",
@@ -429,7 +475,9 @@
   "units": 1.0,
   "result": "L",
   "final": "24-26 (50)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 43.5 (None)"
  },
  {
   "id": "2026-12-03-nfl-CAR@MIN-total-over",
@@ -447,7 +495,9 @@
   "units": 1.0,
   "result": "W",
   "final": "17-30 (47)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 43.5 (-115)"
  },
  {
   "id": "2026-12-06-nfl-BUF@NE-moneyline-home",
@@ -465,7 +515,9 @@
   "units": 1.0,
   "result": "W",
   "final": "24-26",
-  "units_pl": 3.6
+  "units_pl": 3.6,
+  "team": "New England Patriots",
+  "pick": "New England Patriots ML +360"
  },
  {
   "id": "2026-12-06-nfl-BUF@NE-spread-home",
@@ -483,7 +535,9 @@
   "units": 1.0,
   "result": "W",
   "final": "24-26 (home +2)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": "New England Patriots",
+  "pick": "New England Patriots +8.5 (-110)"
  },
  {
   "id": "2026-12-06-nfl-CAR@MIN-total-over",
@@ -501,7 +555,9 @@
   "units": 1.0,
   "result": "W",
   "final": "17-30 (47)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Over 44.5 (-110)"
  },
  {
   "id": "2026-12-03-nfl-HOU@PIT-total-under",
@@ -519,7 +575,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-13 (23)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Under 38.5 (-115)"
  },
  {
   "id": "2026-12-06-nfl-HOU@PIT-moneyline-home",
@@ -537,7 +595,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-13",
-  "units_pl": 1.06
+  "units_pl": 1.06,
+  "team": "Pittsburgh Steelers",
+  "pick": "Pittsburgh Steelers ML +106"
  },
  {
   "id": "2026-12-06-nfl-HOU@PIT-total-under",
@@ -555,7 +615,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-13 (23)",
-  "units_pl": 0.833
+  "units_pl": 0.833,
+  "team": null,
+  "pick": "Under 37.5 (-120)"
  },
  {
   "id": "2026-12-07-cbb-ETAM@LAM-total-under",
@@ -574,7 +636,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "74-90 (164)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 153.5 (-110)"
  },
  {
   "id": "2026-12-07-cbb-FDU@FOR-total-under",
@@ -593,7 +657,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "88-89 (177)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 139.5 (-110)"
  },
  {
   "id": "2026-12-06-nfl-DAL@SEA-moneyline-away",
@@ -611,7 +677,9 @@
   "units": 1.0,
   "result": "L",
   "final": "10-36",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "Dallas Cowboys",
+  "pick": "Dallas Cowboys ML +260"
  },
  {
   "id": "2026-12-06-nfl-DAL@SEA-spread-home",
@@ -629,7 +697,9 @@
   "units": 1.0,
   "result": "W",
   "final": "10-36 (home +26)",
-  "units_pl": 0.862
+  "units_pl": 0.862,
+  "team": "Seattle Seahawks",
+  "pick": "Seattle Seahawks -6.5 (-116)"
  },
  {
   "id": "2026-12-08-cbb-DEN@UMKC-total-over",
@@ -648,7 +718,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "77-74 (151)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 141.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-HOU@ALA-total-under",
@@ -667,7 +739,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "84-78 (162)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 155.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-WAG@SJU-total-under",
@@ -686,7 +760,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "55-85 (140)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 142.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-BEL@UAB-total-under",
@@ -705,7 +781,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "68-62 (130)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 147.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-BU@JOES-total-under",
@@ -724,7 +802,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "63-74 (137)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": null,
+  "pick": "Under 144.5 (-105)"
  },
  {
   "id": "2026-12-08-cbb-COOK@UVA-spread-away",
@@ -743,7 +823,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "42-70 (away -28)",
-  "units_pl": 0.962
+  "units_pl": 0.962,
+  "team": "COOK",
+  "pick": "COOK +31.5 (-104)"
  },
  {
   "id": "2026-12-08-cbb-EVAN@BALL-total-under",
@@ -762,7 +844,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "76-67 (143)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 138.5 (-105)"
  },
  {
   "id": "2026-12-08-cbb-FAIR@PROV-spread-home",
@@ -781,7 +865,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "56-93 (home +37)",
-  "units_pl": 0.833
+  "units_pl": 0.833,
+  "team": "PROV",
+  "pick": "PROV -23.5 (-120)"
  },
  {
   "id": "2026-12-08-cbb-FAIR@PROV-total-under",
@@ -800,7 +886,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "56-93 (149)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Under 139.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-HAMP@WAKE-spread-away",
@@ -819,7 +907,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "64-106 (away -42)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "HAMP",
+  "pick": "HAMP +22.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-HAMP@WAKE-total-over",
@@ -838,7 +928,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "64-106 (170)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 141.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-HOF@CLMB-moneyline-away",
@@ -857,7 +949,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways",
   "final": "69-59",
-  "units_pl": 1.76
+  "units_pl": 1.76,
+  "team": "HOF",
+  "pick": "HOF ML +176"
  },
  {
   "id": "2026-12-08-cbb-HOF@CLMB-spread-away",
@@ -876,7 +970,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "69-59 (away +10)",
-  "units_pl": 0.98
+  "units_pl": 0.98,
+  "team": "HOF",
+  "pick": "HOF +4.5 (-102)"
  },
  {
   "id": "2026-12-08-cbb-HOF@CLMB-total-over",
@@ -895,7 +991,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "69-59 (128)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 134.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-ILL@MINN-total-over",
@@ -914,7 +1012,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "91-77 (168)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 157.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-L-MD@MAN-total-under",
@@ -933,7 +1033,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "63-74 (137)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 143.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-LAS@MONM-moneyline-away",
@@ -952,7 +1054,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "73-68",
-  "units_pl": 0.82
+  "units_pl": 0.82,
+  "team": "LAS",
+  "pick": "LAS ML -122"
  },
  {
   "id": "2026-12-08-cbb-LAS@MONM-spread-away",
@@ -971,7 +1075,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "73-68 (away +5)",
-  "units_pl": 0.926
+  "units_pl": 0.926,
+  "team": "LAS",
+  "pick": "LAS -1.5 (-108)"
  },
  {
   "id": "2026-12-08-cbb-LIU@ND-spread-away",
@@ -990,7 +1096,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "46-80 (away -34)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "LIU",
+  "pick": "LIU +23.5 (-102)"
  },
  {
   "id": "2026-12-08-cbb-LIU@ND-total-under",
@@ -1009,7 +1117,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "46-80 (126)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 147.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-MORG@GMU-total-over",
@@ -1028,7 +1138,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "64-93 (157)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Over 140.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-MVSU@CONN-spread-away",
@@ -1047,7 +1159,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "50-86 (away -36)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": "MVSU",
+  "pick": "MVSU +42.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-BING@DSU-spread-home",
@@ -1066,7 +1180,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "57-74 (home +17)",
-  "units_pl": 0.893
+  "units_pl": 0.893,
+  "team": "DSU",
+  "pick": "DSU -1.5 (-112)"
  },
  {
   "id": "2026-12-08-cbb-BING@DSU-total-over",
@@ -1085,7 +1201,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "57-74 (131)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 135.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-BRY@UK-total-over",
@@ -1104,7 +1222,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "42-75 (117)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 142.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-NEOM@TTU-spread-away",
@@ -1123,7 +1243,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "38-79 (away -41)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "NEOM",
+  "pick": "NEOM +32.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-ALST@TCU-total-over",
@@ -1142,7 +1264,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "51-88 (139)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 144.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-GB@BRAD-total-under",
@@ -1161,7 +1285,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "70-60 (130)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 133.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-JKST@TEX-spread-away",
@@ -1180,7 +1306,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "41-83 (away -42)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "JKST",
+  "pick": "JKST +38.5 (-112)"
  },
  {
   "id": "2026-12-08-cbb-JKST@TEX-total-over",
@@ -1199,7 +1327,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "41-83 (124)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 154.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-NEB@PSU-total-over",
@@ -1218,7 +1348,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "98-69 (167)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 152.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-UTRGV@TXST-total-under",
@@ -1237,7 +1369,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "51-57 (108)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 138.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-IUIN@KSU-total-over",
@@ -1256,7 +1390,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "66-81 (147)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 162.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-ME@DEP-total-over",
@@ -1275,7 +1411,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "52-74 (126)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 132.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-NDSU@IDHO-total-over",
@@ -1294,7 +1432,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "68-93 (161)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 149.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-NWST@GC-spread-away",
@@ -1313,7 +1453,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "54-70 (away -16)",
-  "units_pl": 0.98
+  "units_pl": 0.98,
+  "team": "NWST",
+  "pick": "NWST +23.5 (-102)"
  },
  {
   "id": "2026-12-08-cbb-NWST@GC-total-over",
@@ -1332,7 +1474,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "54-70 (124)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 144.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-PUR@WIS-moneyline-home",
@@ -1351,7 +1495,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "65-62",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "WIS",
+  "pick": "WIS ML -140"
  },
  {
   "id": "2026-12-08-cbb-PUR@WIS-total-under",
@@ -1370,7 +1516,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "65-62 (127)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": null,
+  "pick": "Under 138.5 (-105)"
  },
  {
   "id": "2026-12-08-cbb-QUC@CSU-total-over",
@@ -1389,7 +1537,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "85-88 (173)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 165.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-SDAK@MONT-total-over",
@@ -1408,7 +1558,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways",
   "final": "65-58 (123)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 144.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-UGA@DUKE-moneyline-away",
@@ -1427,7 +1579,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "63-74",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "UGA",
+  "pick": "UGA ML +530"
  },
  {
   "id": "2026-12-08-cbb-UGA@DUKE-total-under",
@@ -1446,7 +1600,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "63-74 (137)",
-  "units_pl": 0.952
+  "units_pl": 0.952,
+  "team": null,
+  "pick": "Under 154.5 (-105)"
  },
  {
   "id": "2026-12-08-cbb-LBSU@SJSU-total-over",
@@ -1465,7 +1621,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "71-80 (151)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 145.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-SUU@WASH-spread-away",
@@ -1484,7 +1642,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "63-87 (away -24)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": "SUU",
+  "pick": "SUU +19.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-SUU@WASH-total-over",
@@ -1503,7 +1663,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "final": "63-87 (150)",
-  "units_pl": 0.87
+  "units_pl": 0.87,
+  "team": null,
+  "pick": "Over 148.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-GASO@WOF-total-under",
@@ -1522,7 +1684,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "76-71 (147)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Under 165.5 (-110)"
  },
  {
   "id": "2026-12-08-cbb-PFW@XAV-total-over",
@@ -1541,7 +1705,9 @@
   "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "55-95 (150)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "team": null,
+  "pick": "Over 155.5 (-110)"
  },
  {
   "id": "2026-12-09-cbb-WMU@MASS-total-over",
@@ -1560,7 +1726,9 @@
   "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "final": "74-77 (151)",
-  "units_pl": 0.909
+  "units_pl": 0.909,
+  "team": null,
+  "pick": "Over 143.5 (-110)"
  },
  {
   "id": "2026-12-10-cbb-CBU@UTAH-moneyline-away",
@@ -1577,7 +1745,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "team": "CBU",
+  "pick": "CBU ML +660"
  },
  {
   "id": "2026-12-10-cbb-CBU@UTAH-total-over",
@@ -1594,7 +1764,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "team": null,
+  "pick": "Over 134.5 (-115)"
  },
  {
   "id": "2026-12-08-cbb-LMU@NEV-total-over",
@@ -1611,7 +1783,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "why_lean": "band C: weighted ROI below +20%",
+  "team": null,
+  "pick": "Over 146.5 (-110)"
  },
  {
   "id": "2026-12-10-cbb-LAM@PORT-total-under",
@@ -1628,7 +1802,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "team": null,
+  "pick": "Under 162.5 (-110)"
  },
  {
   "id": "2026-12-10-cbb-ISU@IOWA-total-over",
@@ -1645,7 +1821,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "why_lean": "band C: weighted ROI below +20%",
+  "team": null,
+  "pick": "Over 132.5 (-115)"
  },
  {
   "id": "2026-12-10-cbb-LBSU@ILST-total-under",
@@ -1662,7 +1840,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "why_lean": "band C: weighted ROI below +20%",
+  "team": null,
+  "pick": "Under 140.5 (-114)"
  },
  {
   "id": "2026-12-10-cbb-WM@DEL-moneyline-away",
@@ -1679,7 +1859,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "why_lean": "band C: weighted ROI below +20%",
+  "team": "WM",
+  "pick": "WM ML -122"
  },
  {
   "id": "2026-12-10-cbb-AFA@PEAY-moneyline-home",
@@ -1696,7 +1878,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "team": "PEAY",
+  "pick": "PEAY ML -295"
  },
  {
   "id": "2026-12-10-cbb-AFA@PEAY-total-over",
@@ -1713,7 +1897,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "team": null,
+  "pick": "Over 165.5 (-110)"
  },
  {
   "id": "2026-12-08-nfl-MIN@NE-moneyline-home",
@@ -1731,7 +1917,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "New England Patriots",
+  "pick": "New England Patriots ML +194"
  },
  {
   "id": "2026-12-10-nfl-MIN@NE-spread-home",
@@ -1749,7 +1937,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "New England Patriots",
+  "pick": "New England Patriots +4.5 (-105)"
  },
  {
   "id": "2026-12-10-cbb-CSF@IDST-total-over",
@@ -1766,7 +1956,9 @@
   "condition": null,
   "units": 1.0,
   "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "why_lean": "band C: weighted ROI below +20%",
+  "team": null,
+  "pick": "Over 166.5 (-115)"
  },
  {
   "id": "2026-12-08-nfl-DEN@NYJ-spread-home",
@@ -1784,7 +1976,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "New York Jets",
+  "pick": "New York Jets +3 (-110)"
  },
  {
   "id": "2026-12-08-nfl-TB@BAL-spread-home",
@@ -1802,7 +1996,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Baltimore Ravens",
+  "pick": "Baltimore Ravens -2.5 (-105)"
  },
  {
   "id": "2026-12-08-nfl-TEN@DET-moneyline-away",
@@ -1820,7 +2016,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+0.8",
-  "why_lean": "rule 3 retrace +0.8 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.8 (via board); market gate: moneyline has no forward record",
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans ML +380"
  },
  {
   "id": "2026-12-08-nfl-TEN@DET-spread-away",
@@ -1838,7 +2036,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans +8.5 (-110)"
  },
  {
   "id": "2026-12-09-nfl-ATL@CLE-moneyline-away",
@@ -1856,7 +2056,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Atlanta Falcons",
+  "pick": "Atlanta Falcons ML +172"
  },
  {
   "id": "2026-12-09-nfl-DEN@NYJ-moneyline-home",
@@ -1874,7 +2076,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "New York Jets",
+  "pick": "New York Jets ML +124"
  },
  {
   "id": "2026-12-09-nfl-DEN@NYJ-spread-home",
@@ -1892,7 +2096,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "New York Jets",
+  "pick": "New York Jets +2.5 (-105)"
  },
  {
   "id": "2026-12-09-nfl-IND@PHI-moneyline-away",
@@ -1910,7 +2116,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts ML +124"
  },
  {
   "id": "2026-12-09-nfl-IND@PHI-spread-away",
@@ -1928,7 +2136,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts +2.5 (-105)"
  },
  {
   "id": "2026-12-09-nfl-NO@CAR-spread-away",
@@ -1946,7 +2156,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "New Orleans Saints",
+  "pick": "New Orleans Saints +5.5 (-110)"
  },
  {
   "id": "2026-12-09-nfl-TEN@DET-moneyline-away",
@@ -1964,7 +2176,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+0.5",
-  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record",
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans ML +350"
  },
  {
   "id": "2026-12-09-nfl-TEN@DET-spread-away",
@@ -1982,7 +2196,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans +8.5 (-120)"
  },
  {
   "id": "2026-12-10-nfl-ATL@CLE-moneyline-away",
@@ -2000,7 +2216,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Atlanta Falcons",
+  "pick": "Atlanta Falcons ML +160"
  },
  {
   "id": "2026-12-10-nfl-ATL@CLE-spread-away",
@@ -2018,7 +2236,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Atlanta Falcons",
+  "pick": "Atlanta Falcons +3.5 (-120)"
  },
  {
   "id": "2026-12-10-nfl-CHI@MIA-moneyline-home",
@@ -2036,7 +2256,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Miami Dolphins",
+  "pick": "Miami Dolphins ML +1040"
  },
  {
   "id": "2026-12-10-nfl-CHI@MIA-total-under",
@@ -2054,7 +2276,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "team": null,
+  "pick": "Under 40.5 (-105)"
  },
  {
   "id": "2026-12-10-nfl-DEN@NYJ-moneyline-home",
@@ -2072,7 +2296,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+2.4",
-  "why_lean": "rule 3 retrace +2.4 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +2.4 (via board); market gate: moneyline has no forward record",
+  "team": "New York Jets",
+  "pick": "New York Jets ML +128"
  },
  {
   "id": "2026-12-10-nfl-DEN@NYJ-spread-home",
@@ -2090,7 +2316,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "New York Jets",
+  "pick": "New York Jets +2.5 (-100)"
  },
  {
   "id": "2026-12-10-nfl-HOU@WAS-spread-home",
@@ -2108,7 +2336,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+1",
-  "why_lean": "rule 3 retrace 1 (via pin_series); market gate: spread has no forward record"
+  "why_lean": "rule 3 retrace 1 (via pin_series); market gate: spread has no forward record",
+  "team": "Washington Commanders",
+  "pick": "Washington Commanders +3 (-110)"
  },
  {
   "id": "2026-12-10-nfl-IND@PHI-moneyline-away",
@@ -2126,7 +2356,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts ML +114"
  },
  {
   "id": "2026-12-10-nfl-IND@PHI-spread-away",
@@ -2144,7 +2376,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts +2.5 (-110)"
  },
  {
   "id": "2026-12-10-nfl-KC@CIN-moneyline-home",
@@ -2162,7 +2396,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+1.1",
-  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record",
+  "team": "Cincinnati Bengals",
+  "pick": "Cincinnati Bengals ML +122"
  },
  {
   "id": "2026-12-10-nfl-NO@CAR-moneyline-away",
@@ -2180,7 +2416,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "New Orleans Saints",
+  "pick": "New Orleans Saints ML +200"
  },
  {
   "id": "2026-12-10-nfl-NO@CAR-total-under",
@@ -2198,7 +2436,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "team": null,
+  "pick": "Under 45.5 (-108)"
  },
  {
   "id": "2026-12-08-nfl-LAC@LV-spread-away",
@@ -2216,7 +2456,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Los Angeles Chargers",
+  "pick": "Los Angeles Chargers +3.5 (-120)"
  },
  {
   "id": "2026-12-09-nfl-LAC@LV-moneyline-away",
@@ -2234,7 +2476,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Los Angeles Chargers",
+  "pick": "Los Angeles Chargers ML +132"
  },
  {
   "id": "2026-12-09-nfl-LAC@LV-spread-away",
@@ -2252,7 +2496,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Los Angeles Chargers",
+  "pick": "Los Angeles Chargers +3 (-115)"
  },
  {
   "id": "2026-12-10-nfl-LAC@LV-moneyline-away",
@@ -2270,7 +2516,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Los Angeles Chargers",
+  "pick": "Los Angeles Chargers ML +130"
  },
  {
   "id": "2026-12-10-nfl-LAC@LV-spread-away",
@@ -2288,7 +2536,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Los Angeles Chargers",
+  "pick": "Los Angeles Chargers +2.5 (-100)"
  },
  {
   "id": "2026-12-08-nfl-LAR@SF-moneyline-away",
@@ -2306,7 +2556,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+0.8",
-  "why_lean": "rule 3 retrace +0.8 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.8 (via board); market gate: moneyline has no forward record",
+  "team": "Los Angeles Rams",
+  "pick": "Los Angeles Rams ML +210"
  },
  {
   "id": "2026-12-08-nfl-BUF@GB-moneyline-home",
@@ -2324,7 +2576,9 @@
   "units": 1.0,
   "result": null,
   "retrace": "+0.6",
-  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record",
+  "team": "Green Bay Packers",
+  "pick": "Green Bay Packers ML +118"
  },
  {
   "id": "2026-12-08-nfl-PIT@JAX-moneyline-away",
@@ -2342,7 +2596,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "team": "Pittsburgh Steelers",
+  "pick": "Pittsburgh Steelers ML +230"
  },
  {
   "id": "2026-12-08-nfl-PIT@JAX-spread-away",
@@ -2360,7 +2616,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "team": "Pittsburgh Steelers",
+  "pick": "Pittsburgh Steelers +6.5 (-110)"
  },
  {
   "id": "2026-12-09-nfl-PIT@JAX-total-under",
@@ -2378,7 +2636,9 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "team": null,
+  "pick": "Under 39.5 (-115)"
  },
  {
   "id": "2026-12-10-nfl-PIT@JAX-total-under",
@@ -2396,6 +2656,8 @@
   "units": 1.0,
   "result": null,
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "team": null,
+  "pick": "Under 39.5 (-120)"
  }
 ]

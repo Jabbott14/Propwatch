@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-10T08:05Z
+Generated 2026-12-10T08:11Z
 
 ```
 
@@ -31,53 +31,53 @@ Generated 2026-12-10T08:05Z
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
 open: 47
-  2026-12-10T02:00  LEAN       2026-12-10-cbb-CBU@UTAH-moneyline-away         away +660
-  2026-12-10T02:00  LEAN       2026-12-10-cbb-CBU@UTAH-total-over             over 134.5
-  2026-12-10T03:00  LEAN       2026-12-08-cbb-LMU@NEV-total-over              over 146.5
-  2026-12-10T21:00  LEAN       2026-12-10-cbb-LAM@PORT-total-under            under 162.5
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-ISU@IOWA-total-over             over 132.5
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-LBSU@ILST-total-under           under 140.5
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-WM@DEL-moneyline-away           away -122
-  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-moneyline-home         home -295
-  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-total-over             over 165.5
-  2026-12-11T01:15  LEAN       2026-12-08-nfl-MIN@NE-moneyline-home           home +194
-  2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-spread-home              home 4.5
-  2026-12-11T02:00  LEAN       2026-12-10-cbb-CSF@IDST-total-over             over 166.5
-  2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             home 3.0
-  2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              home -2.5
-  2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          away +380
-  2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-spread-away             away 8.5
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-ATL@CLE-moneyline-away          away +172
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-moneyline-home          home +124
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-spread-home             home 2.5
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-moneyline-away          away +124
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-spread-away             away 2.5
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-NO@CAR-spread-away              away 5.5
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-moneyline-away          away +350
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-spread-away             away 8.5
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-ATL@CLE-moneyline-away          away +160
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-ATL@CLE-spread-away             away 3.5
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-CHI@MIA-moneyline-home          home +1040
-  2026-12-13T18:00  CONVICTION 2026-12-10-nfl-CHI@MIA-total-under             under 40.5
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-moneyline-home          home +128
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-spread-home             home 2.5
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-HOU@WAS-spread-home             home 3.0
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-IND@PHI-moneyline-away          away +114
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-IND@PHI-spread-away             away 2.5
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-KC@CIN-moneyline-home           home +122
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-NO@CAR-moneyline-away           away +200
-  2026-12-13T18:00  CONVICTION 2026-12-10-nfl-NO@CAR-total-under              under 45.5
-  2026-12-13T21:05  LEAN       2026-12-08-nfl-LAC@LV-spread-away              away 3.5
-  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-moneyline-away           away +132
-  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-spread-away              away 3.0
-  2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-moneyline-away           away +130
-  2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-spread-away              away 2.5
-  2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           away +210
-  2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           home +118
-  2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-moneyline-away          away +230
-  2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             away 6.5
-  2026-12-15T01:15  CONVICTION 2026-12-09-nfl-PIT@JAX-total-under             under 39.5
-  2026-12-15T01:15  CONVICTION 2026-12-10-nfl-PIT@JAX-total-under             under 39.5
+  2026-12-10T02:00  LEAN       2026-12-10-cbb-CBU@UTAH-moneyline-away         CBU ML +660
+  2026-12-10T02:00  LEAN       2026-12-10-cbb-CBU@UTAH-total-over             Over 134.5 (-115)
+  2026-12-10T03:00  LEAN       2026-12-08-cbb-LMU@NEV-total-over              Over 146.5 (-110)
+  2026-12-10T21:00  LEAN       2026-12-10-cbb-LAM@PORT-total-under            Under 162.5 (-110)
+  2026-12-11T00:00  LEAN       2026-12-10-cbb-ISU@IOWA-total-over             Over 132.5 (-115)
+  2026-12-11T00:00  LEAN       2026-12-10-cbb-LBSU@ILST-total-under           Under 140.5 (-114)
+  2026-12-11T00:00  LEAN       2026-12-10-cbb-WM@DEL-moneyline-away           WM ML -122
+  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-moneyline-home         PEAY ML -295
+  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-total-over             Over 165.5 (-110)
+  2026-12-11T01:15  LEAN       2026-12-08-nfl-MIN@NE-moneyline-home           New England Patriots ML +194
+  2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-spread-home              New England Patriots +4.5 (-105)
+  2026-12-11T02:00  LEAN       2026-12-10-cbb-CSF@IDST-total-over             Over 166.5 (-115)
+  2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
+  2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              Baltimore Ravens -2.5 (-105)
+  2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          Tennessee Titans ML +380
+  2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-spread-away             Tennessee Titans +8.5 (-110)
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-ATL@CLE-moneyline-away          Atlanta Falcons ML +172
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-moneyline-home          New York Jets ML +124
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-spread-home             New York Jets +2.5 (-105)
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-moneyline-away          Indianapolis Colts ML +124
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-IND@PHI-spread-away             Indianapolis Colts +2.5 (-105)
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-NO@CAR-spread-away              New Orleans Saints +5.5 (-110)
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-moneyline-away          Tennessee Titans ML +350
+  2026-12-13T18:00  LEAN       2026-12-09-nfl-TEN@DET-spread-away             Tennessee Titans +8.5 (-120)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-ATL@CLE-moneyline-away          Atlanta Falcons ML +160
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-ATL@CLE-spread-away             Atlanta Falcons +3.5 (-120)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-CHI@MIA-moneyline-home          Miami Dolphins ML +1040
+  2026-12-13T18:00  CONVICTION 2026-12-10-nfl-CHI@MIA-total-under             Under 40.5 (-105)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-moneyline-home          New York Jets ML +128
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-spread-home             New York Jets +2.5 (-100)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-HOU@WAS-spread-home             Washington Commanders +3 (-110)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-IND@PHI-moneyline-away          Indianapolis Colts ML +114
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-IND@PHI-spread-away             Indianapolis Colts +2.5 (-110)
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-KC@CIN-moneyline-home           Cincinnati Bengals ML +122
+  2026-12-13T18:00  LEAN       2026-12-10-nfl-NO@CAR-moneyline-away           New Orleans Saints ML +200
+  2026-12-13T18:00  CONVICTION 2026-12-10-nfl-NO@CAR-total-under              Under 45.5 (-108)
+  2026-12-13T21:05  LEAN       2026-12-08-nfl-LAC@LV-spread-away              Los Angeles Chargers +3.5 (-120)
+  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +132
+  2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-spread-away              Los Angeles Chargers +3 (-115)
+  2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +130
+  2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-spread-away              Los Angeles Chargers +2.5 (-100)
+  2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +210
+  2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           Green Bay Packers ML +118
+  2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-moneyline-away          Pittsburgh Steelers ML +230
+  2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             Pittsburgh Steelers +6.5 (-110)
+  2026-12-15T01:15  CONVICTION 2026-12-09-nfl-PIT@JAX-total-under             Under 39.5 (-115)
+  2026-12-15T01:15  CONVICTION 2026-12-10-nfl-PIT@JAX-total-under             Under 39.5 (-120)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.

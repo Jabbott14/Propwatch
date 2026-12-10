@@ -365,6 +365,31 @@ def cbb_rows(txt):
     return out
 
 
+
+def pick_label(game, market, side, line, price, sep=" @ "):
+    """The bet in plain words, with the TEAM NAME resolved from home/away.
+
+    Exists because `side` is "home"/"away" for spreads and moneylines, and a reader
+    translating that label by hand wrote "CHI +1040" for an entry that was MIAMI +1040
+    (2026-12-10). Chicago was the favourite; the price alone should have caught it. No
+    one should ever map home/away to a team in their head again -- read `pick`.
+    """
+    away, _, home = game.partition(sep)
+    if not away or not home:
+        raise ValueError(f"pick_label: cannot split game {game!r} on {sep!r}")
+    pr = f"{price:+d}" if isinstance(price, int) else str(price)
+    if market == "total":
+        if side not in ("over", "under"):
+            raise ValueError(f"pick_label: total side {side!r}")
+        return None, f"{side.capitalize()} {line:g} ({pr})"
+    if side not in ("home", "away"):
+        raise ValueError(f"pick_label: {market} side {side!r} is not home/away")
+    team = home if side == "home" else away
+    if market == "moneyline":
+        return team, f"{team} ML {pr}"
+    return team, f"{team} {line:+g} ({pr})"
+
+
 def gen_cbb(now=None):
     """CBB card entries from cbb/BOARD.md. Separate from gen() on purpose.
 
@@ -441,7 +466,10 @@ def gen_cbb(now=None):
         out.append({
             "id": f"{now[:10]}-cbb-{row['game']}-{row['market']}-{lean}",
             "given": now, "sport": "cbb", "game": row["game"], "kickoff": tip,
-            "market": row["market"], "side": lean, "line": line, "price": price,
+            "market": row["market"], "side": lean,
+            "team": pick_label(row["game"], row["market"], lean, line, price, sep="@")[0],
+            "pick": pick_label(row["game"], row["market"], lean, line, price, sep="@")[1],
+            "line": line, "price": price,
             "group": "CONVICTION" if not reasons else "LEAN",
             "driver": (f"cbb band {band}, weighted ROI {row.get('wt ROI', '?')}, "
                        f"raw {row.get('raw', '?')}; Pin {pin.split(' **')[0] or 'none'}"),
@@ -487,7 +515,10 @@ def gen(rev=None, now=None):
             "id": f"{now[:10]}-nfl-{ABBR.get(away, away[:3])}@{ABBR.get(home, home[:3])}"
                   f"-{row['market']}-{lean}",
             "given": now, "sport": "nfl", "game": row["game"], "kickoff": kick,
-            "market": row["market"], "side": lean, "line": line, "price": price,
+            "market": row["market"], "side": lean,
+            "team": pick_label(row["game"], row["market"], lean, line, price)[0],
+            "pick": pick_label(row["game"], row["market"], lean, line, price)[1],
+            "line": line, "price": price,
             "group": v["group"], "driver": drv, "condition": None, "units": 1.0,
             "result": None, "retrace": v["retrace"], "why_lean": v["why_lean"],
         })
@@ -638,7 +669,7 @@ def summary(ledger):
         ln = e.get("line")
         shown = f"{ln}" if ln is not None else f"{e.get('price'):+d}"
         lines.append(f"  {e.get('kickoff', '')[:16]}  {e['group']:10} "
-                     f"{e['id']:46} {e['side']} {shown}")
+                     f"{e['id']:46} {e.get('pick') or (e['side'] + ' ' + shown)}")
     lines.append("\nMultiple comparisons: 806 graded cells with n>=30; chance alone "
                  "gives ~40 at z>=1.65.\nNo slice here is outside that band. "
                  "FIT is a hypothesis; only FORWARD is evidence.")
@@ -718,6 +749,19 @@ def maintain():
     before = sum(1 for e in led if e.get("result") is not None)
 
     led, graded = grade(led)
+
+    # Backfill `pick` on entries logged before it existed, so CARDS.md never shows a
+    # bare home/away for a team bet. A label that cannot be resolved stays absent and
+    # is reported rather than guessed.
+    for e in led:
+        if e.get("pick") or e.get("line") is None and e.get("market") != "moneyline":
+            continue
+        try:
+            sep = "@" if e.get("sport") == "cbb" else " @ "
+            e["team"], e["pick"] = pick_label(e["game"], e["market"], e["side"],
+                                              e.get("line"), e.get("price"), sep=sep)
+        except (ValueError, TypeError) as x:
+            print(f"warning: no pick label for {e.get('id')}: {x}", file=sys.stderr)
 
     have = {e["id"] for e in led}
     # CBB joins the same ledger, so both sports accumulate a record side by side
