@@ -809340,5 +809340,4975 @@
    "as": 67,
    "hs": 103
   }
+ },
+ {
+  "gid": "301576",
+  "game": "MSU@MD",
+  "away": "Michigan State Spartans",
+  "home": "Maryland Terrapins",
+  "tip": "2026-12-10T01:30:00.000Z",
+  "conf": [
+   "BIGTEN",
+   "BIGTEN"
+  ],
+  "first_seen": "2026-12-08T2020Z",
+  "caught": true,
+  "pin_match": "Michigan State @ Maryland",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0124Z",
+     "nb": 20674,
+     "line": {
+      "home": 4.5,
+      "away": -4.5
+     },
+     "odds": {
+      "home": -114,
+      "away": -106
+     },
+     "tix": {
+      "home": 27,
+      "away": 73
+     },
+     "mny": {
+      "home": 31,
+      "away": 69
+     },
+     "calls": {
+      "money_delta": "home",
+      "follow_move": "away",
+      "money_level": "away",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "consensus_gap": "home",
+      "pin_value": "home",
+      "pin_move": "home"
+     },
+     "open": 3.5,
+     "open_side": {
+      "home": 3.5,
+      "away": -3.5
+     },
+     "money_delta_pts": 27,
+     "mny_ratio": 0.95,
+     "gap": {
+      "home": 4,
+      "away": -4
+     },
+     "div": {
+      "home": 4,
+      "away": -4
+     },
+     "books": {
+      "books": 3,
+      "median": 3.5,
+      "books_up": 0,
+      "books_dn": 0
+     },
+     "pin": 4.0,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": 4.0,
+      "away": -4.0
+     },
+     "pin_move_to": "home",
+     "pin_move_pts": 0.5,
+     "path": {
+      "n_obs": 54,
+      "line_net": 0.0,
+      "line_gross": 2.0,
+      "line_eff": 0.0,
+      "line_revs": 0,
+      "mny_net": 31,
+      "mny_swing": 31,
+      "mny_last": 31,
+      "mny_crossings": 0,
+      "mny_gave_back": 0,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 4.0,
+     "pin_open": 4.5,
+     "pin_moved_to": "home",
+     "pin_mv_from": 4.5,
+     "pin_mv_to": 4.0
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": 80,
+     "line": {
+      "home": 4.5,
+      "away": -4.5
+     },
+     "odds": {
+      "home": -120,
+      "away": -102
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": 3.5,
+     "open_side": {
+      "home": 3.5,
+      "away": -3.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": -4.5,
+      "odds": -102,
+      "res": "W",
+      "units": 0.98,
+      "took_fav": true,
+      "clv": 0.0
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "away",
+      "line": -4.5,
+      "odds": -106,
+      "res": "W",
+      "units": 0.943,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "away",
+      "line": -4.5,
+      "odds": -106,
+      "res": "W",
+      "units": 0.943,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "consensus_gap": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "home",
+      "line": 4.5,
+      "odds": -114,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0114Z",
+     "nb": 19583,
+     "line": {
+      "over": 142.5,
+      "under": 142.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 90,
+      "under": 10
+     },
+     "mny": {
+      "over": 89,
+      "under": 11
+     },
+     "calls": {
+      "money_delta": "under",
+      "follow_move": "under",
+      "rlm_quiet": "under",
+      "money_level": "over",
+      "sharp_gap": "under",
+      "money_moving": "under",
+      "pin_value": "over",
+      "pin_move": "under"
+     },
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "money_delta_pts": 9,
+     "mny_ratio": 1.1,
+     "rlm_quiet_tix": 10,
+     "rlm_quiet_mny": 11,
+     "gap": {
+      "over": -1,
+      "under": 1
+     },
+     "div": {
+      "over": -1,
+      "under": 1
+     },
+     "pin": 143.0,
+     "pin_lim": 1500,
+     "pin_side": {
+      "over": 143.0,
+      "under": 143.0
+     },
+     "pin_move_to": "under",
+     "pin_move_pts": 2.0,
+     "path": {
+      "n_obs": 54,
+      "line_net": -2.0,
+      "line_gross": 8.0,
+      "line_eff": 0.25,
+      "line_revs": 1,
+      "mny_net": 89,
+      "mny_swing": 98,
+      "mny_last": 89,
+      "mny_crossings": 1,
+      "mny_gave_back": 9,
+      "lim_peak": 1500,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 143.0,
+     "pin_open": 145.0,
+     "pin_moved_to": "under",
+     "pin_mv_from": 145.0,
+     "pin_mv_to": 143.0
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": 80,
+     "line": {
+      "over": 144.5,
+      "under": 144.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {
+      "follow_move": "over"
+     },
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 144.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true,
+      "clv": -2.0
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "over",
+      "line": 142.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "over",
+      "line": 142.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "under",
+      "line": 142.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0124Z",
+     "nb": 20674,
+     "line": {
+      "home": 152,
+      "away": -182
+     },
+     "odds": {
+      "home": 152,
+      "away": -182
+     },
+     "tix": {
+      "home": 6,
+      "away": 94
+     },
+     "mny": {
+      "home": 9,
+      "away": 91
+     },
+     "calls": {
+      "money_delta": "home",
+      "follow_move": "away",
+      "money_level": "away",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "pin_rlm": "home"
+     },
+     "open": 142,
+     "open_side": {
+      "home": 142,
+      "away": -172
+     },
+     "money_delta_pts": 7,
+     "mny_ratio": 0.97,
+     "gap": {
+      "home": 3,
+      "away": -3
+     },
+     "div": {
+      "home": 3,
+      "away": -3
+     },
+     "books": {
+      "books": 3,
+      "median": 152,
+      "books_up": 1,
+      "books_dn": 0
+     },
+     "pin": 152,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": 152,
+      "away": -179
+     },
+     "fair": 38.2,
+     "path": {
+      "n_obs": 51,
+      "line_net": 10,
+      "line_gross": 78,
+      "line_eff": 0.128,
+      "line_revs": 2,
+      "mny_net": 9,
+      "mny_swing": 12,
+      "mny_last": 9,
+      "mny_crossings": 0,
+      "mny_gave_back": 3,
+      "sync": 0.0,
+      "n_sync": 1,
+      "against_money_pts": 4,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 2.2,
+     "pin_extreme": 41.8,
+     "pin_open": 155,
+     "pin_moved_to": "home",
+     "pin_mv_from": 155,
+     "pin_mv_to": 152,
+     "pin_rlm_tix": 6,
+     "pin_rlm_ratio": 1.5
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": 80,
+     "line": {
+      "home": 142,
+      "away": -172
+     },
+     "odds": {
+      "home": 142,
+      "away": -172
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": 142,
+     "open_side": {
+      "home": 142,
+      "away": -172
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "home",
+      "line": 152,
+      "odds": 152,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "away",
+      "line": -182,
+      "odds": -182,
+      "res": "W",
+      "units": 0.549,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "away",
+      "line": -182,
+      "odds": -182,
+      "res": "W",
+      "units": 0.549,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": 152,
+      "odds": 152,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "home",
+      "line": 152,
+      "odds": 152,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "home",
+      "line": 152,
+      "odds": 152,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 76,
+   "hs": 66
+  }
+ },
+ {
+  "gid": "301809",
+  "game": "RMU@DUQ",
+  "away": "Robert Morris Colonials",
+  "home": "Duquesne Dukes",
+  "tip": "2026-12-10T01:30:00.000Z",
+  "conf": [
+   "HORIZON",
+   "A10"
+  ],
+  "first_seen": "2026-12-08T2020Z",
+  "caught": true,
+  "pin_match": "Robert Morris @ Duquesne",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0114Z",
+     "nb": 2847,
+     "line": {
+      "home": -9.5,
+      "away": 9.5
+     },
+     "odds": {
+      "home": -118,
+      "away": -104
+     },
+     "tix": {
+      "home": 66,
+      "away": 34
+     },
+     "mny": {
+      "home": 76,
+      "away": 24
+     },
+     "calls": {
+      "follow_move": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "pin_value": "home"
+     },
+     "open": -10.5,
+     "open_side": {
+      "home": -10.5,
+      "away": 10.5
+     },
+     "mny_ratio": 0.71,
+     "rlm_quiet_tix": 34,
+     "rlm_quiet_mny": 24,
+     "gap": {
+      "home": 10,
+      "away": -10
+     },
+     "div": {
+      "home": 10,
+      "away": -10
+     },
+     "pin": -10.0,
+     "pin_lim": 1500,
+     "pin_side": {
+      "home": -10.0,
+      "away": 10.0
+     },
+     "path": {
+      "n_obs": 42,
+      "line_net": 1.0,
+      "line_gross": 1.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 76,
+      "mny_swing": 76,
+      "mny_last": 76,
+      "mny_crossings": 1,
+      "mny_gave_back": 0,
+      "lim_peak": 3000,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.5,
+      "lim_slashed": true
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -10.0
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": null,
+     "line": {
+      "home": -10.5,
+      "away": 10.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -10.5,
+     "open_side": {
+      "home": -10.5,
+      "away": 10.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     },
+     "books": {
+      "books": 3,
+      "median": -10.5,
+      "books_up": 0,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 9.5,
+      "odds": -104,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 9.5,
+      "odds": -104,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -9.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": -9.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "home",
+      "line": -9.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": true
+     },
+     "pin_value": {
+      "side": "home",
+      "line": -9.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": true
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0114Z",
+     "nb": 2847,
+     "line": {
+      "over": 132.5,
+      "under": 132.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 97,
+      "under": 3
+     },
+     "mny": {
+      "over": 80,
+      "under": 20
+     },
+     "calls": {
+      "money_delta": "under",
+      "follow_move": "under",
+      "rlm_ratio": "under",
+      "rlm_quiet": "under",
+      "money_level": "over",
+      "sharp_gap": "under",
+      "money_moving": "under"
+     },
+     "open": 133.5,
+     "open_side": {
+      "over": 133.5,
+      "under": 133.5
+     },
+     "money_delta_pts": 6,
+     "mny_ratio": 6.67,
+     "rlm_quiet_tix": 3,
+     "rlm_quiet_mny": 20,
+     "gap": {
+      "over": -17,
+      "under": 17
+     },
+     "div": {
+      "over": -17,
+      "under": 17
+     },
+     "pin": 132.5,
+     "pin_lim": 750,
+     "pin_side": {
+      "over": 132.5,
+      "under": 132.5
+     },
+     "path": {
+      "n_obs": 56,
+      "line_net": -1.0,
+      "line_gross": 5.0,
+      "line_eff": 0.2,
+      "line_revs": 0,
+      "mny_net": 80,
+      "mny_swing": 95,
+      "mny_last": 80,
+      "mny_crossings": 2,
+      "mny_gave_back": 15,
+      "lim_peak": 1500,
+      "lim_last": 750,
+      "lim_drop_frac": 0.5,
+      "lim_slashed": true
+     },
+     "pin_bounce": 2.0,
+     "pin_extreme": 130.5
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": null,
+     "line": {
+      "over": 133.5,
+      "under": 133.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 133.5,
+     "open_side": {
+      "over": 133.5,
+      "under": 133.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "over",
+      "line": 132.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 132.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0114Z",
+     "nb": 2847,
+     "line": {
+      "home": -500,
+      "away": 385
+     },
+     "odds": {
+      "home": -500,
+      "away": 385
+     },
+     "tix": {
+      "home": 99,
+      "away": 1
+     },
+     "mny": {
+      "home": 91,
+      "away": 9
+     },
+     "calls": {
+      "money_delta": "away",
+      "follow_move": "away",
+      "rlm_ratio": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_move": "away",
+      "pin_rlm": "away"
+     },
+     "open": -580,
+     "open_side": {
+      "home": -580,
+      "away": 430
+     },
+     "money_delta_pts": 8,
+     "mny_ratio": 9.0,
+     "rlm_quiet_tix": 1,
+     "rlm_quiet_mny": 9,
+     "gap": {
+      "home": -8,
+      "away": 8
+     },
+     "div": {
+      "home": -8,
+      "away": 8
+     },
+     "pin": -524,
+     "pin_lim": 1500,
+     "pin_side": {
+      "home": -524,
+      "away": 403
+     },
+     "fair": 80.9,
+     "pin_move_to": "away",
+     "pin_move_pts": -1.4,
+     "path": {
+      "n_obs": 48,
+      "line_net": 80,
+      "line_gross": 220,
+      "line_eff": 0.364,
+      "line_revs": 0,
+      "mny_net": 91,
+      "mny_swing": 100,
+      "mny_last": 91,
+      "mny_crossings": 1,
+      "mny_gave_back": 9,
+      "lim_peak": 3000,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.5,
+      "lim_slashed": true
+     },
+     "pin_bounce": 0.2,
+     "pin_extreme": 83.8,
+     "pin_open": -585,
+     "pin_moved_to": "away",
+     "pin_mv_from": 417,
+     "pin_mv_to": 403,
+     "pin_rlm_tix": 1,
+     "pin_rlm_ratio": 9.0
+    },
+    "early": {
+     "t": "2026-12-08T2110Z",
+     "nb": null,
+     "line": {
+      "home": -580,
+      "away": 430
+     },
+     "odds": {
+      "home": -580,
+      "away": 430
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -580,
+     "open_side": {
+      "home": -580,
+      "away": 430
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -500,
+      "odds": -500,
+      "res": "W",
+      "units": 0.2,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "away",
+      "line": 385,
+      "odds": 385,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 43,
+   "hs": 66
+  }
+ },
+ {
+  "gid": "299754",
+  "game": "CBU@UTAH",
+  "away": "California Baptist Lancers",
+  "home": "Utah Utes",
+  "tip": "2026-12-10T02:00:00.000Z",
+  "conf": [
+   "BIGWEST",
+   "BIG12"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": "California Baptist @ Utah",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 3983,
+     "line": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "odds": {
+      "home": -104,
+      "away": -118
+     },
+     "tix": {
+      "home": 66,
+      "away": 34
+     },
+     "mny": {
+      "home": 48,
+      "away": 52
+     },
+     "calls": {
+      "follow_move": "away",
+      "rlm_ratio": "away",
+      "money_level": "away",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_move": "away",
+      "pin_rlm": "away"
+     },
+     "open": -14.5,
+     "open_side": {
+      "home": -14.5,
+      "away": 14.5
+     },
+     "mny_ratio": 1.53,
+     "gap": {
+      "home": -18,
+      "away": 18
+     },
+     "div": {
+      "home": -18,
+      "away": 18
+     },
+     "books": {
+      "books": 6,
+      "median": -13.5,
+      "books_up": 1,
+      "books_dn": 0
+     },
+     "pin": -13.5,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "pin_move_to": "away",
+     "pin_move_pts": 0.5,
+     "path": {
+      "n_obs": 59,
+      "line_net": 1.0,
+      "line_gross": 11.0,
+      "line_eff": 0.091,
+      "line_revs": 2,
+      "mny_net": 48,
+      "mny_swing": 69,
+      "mny_last": 48,
+      "mny_crossings": 2,
+      "mny_gave_back": 21,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 2.0,
+     "pin_extreme": -11.5,
+     "pin_open": -14.0,
+     "pin_moved_to": "away",
+     "pin_mv_from": 14.0,
+     "pin_mv_to": 13.5,
+     "pin_rlm_tix": 34,
+     "pin_rlm_ratio": 1.53
+    },
+    "early": {
+     "t": "2026-12-08T2020Z",
+     "nb": 50,
+     "line": {
+      "home": -14.5,
+      "away": 14.5
+     },
+     "odds": {
+      "home": -120,
+      "away": -102
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -14.5,
+     "open_side": {
+      "home": -14.5,
+      "away": 14.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -118,
+      "res": "W",
+      "units": 0.847,
+      "took_fav": false
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 3983,
+     "line": {
+      "over": 136.5,
+      "under": 136.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 90,
+      "under": 10
+     },
+     "mny": {
+      "over": 90,
+      "under": 10
+     },
+     "calls": {
+      "money_delta": "under",
+      "follow_move": "over",
+      "money_level": "over",
+      "pin_move": "over"
+     },
+     "open": 134.5,
+     "open_side": {
+      "over": 134.5,
+      "under": 134.5
+     },
+     "money_delta_pts": 5,
+     "mny_ratio": 1.0,
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     },
+     "pin": 136.5,
+     "pin_lim": 1500,
+     "pin_side": {
+      "over": 136.5,
+      "under": 136.5
+     },
+     "pin_move_to": "over",
+     "pin_move_pts": 1.5,
+     "path": {
+      "n_obs": 53,
+      "line_net": 2.0,
+      "line_gross": 2.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 90,
+      "mny_swing": 96,
+      "mny_last": 90,
+      "mny_crossings": 1,
+      "mny_gave_back": 6,
+      "lim_peak": 1500,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 136.5,
+     "pin_open": 135.0,
+     "pin_moved_to": "over",
+     "pin_mv_from": 135.0,
+     "pin_mv_to": 136.5
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": 50,
+     "line": {
+      "over": 134.5,
+      "under": 134.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 134.5,
+     "open_side": {
+      "over": 134.5,
+      "under": 134.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "under",
+      "line": 136.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "over",
+      "line": 136.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 136.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "over",
+      "line": 136.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 3983,
+     "line": {
+      "home": -1000,
+      "away": 660
+     },
+     "odds": {
+      "home": -1000,
+      "away": 660
+     },
+     "tix": {
+      "home": 98,
+      "away": 2
+     },
+     "mny": {
+      "home": 85,
+      "away": 15
+     },
+     "calls": {
+      "money_delta": "away",
+      "follow_move": "away",
+      "rlm_ratio": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_move": "away",
+      "pin_rlm": "away"
+     },
+     "open": -1450,
+     "open_side": {
+      "home": -1450,
+      "away": 860
+     },
+     "money_delta_pts": 13,
+     "mny_ratio": 7.5,
+     "rlm_quiet_tix": 2,
+     "rlm_quiet_mny": 15,
+     "gap": {
+      "home": -13,
+      "away": 13
+     },
+     "div": {
+      "home": -13,
+      "away": 13
+     },
+     "pin": -1148,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -1148,
+      "away": 743
+     },
+     "fair": 88.6,
+     "pin_move_to": "away",
+     "pin_move_pts": -1.1,
+     "path": {
+      "n_obs": 60,
+      "line_net": 450,
+      "line_gross": 2510,
+      "line_eff": 0.179,
+      "line_revs": 3,
+      "mny_net": 85,
+      "mny_swing": 100,
+      "mny_last": 85,
+      "mny_crossings": 1,
+      "mny_gave_back": 15,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 2.1,
+     "pin_extreme": 89.9,
+     "pin_open": -1350,
+     "pin_moved_to": "away",
+     "pin_mv_from": 792,
+     "pin_mv_to": 743,
+     "pin_rlm_tix": 2,
+     "pin_rlm_ratio": 7.5
+    },
+    "early": {
+     "t": "2026-12-08T2020Z",
+     "nb": 50,
+     "line": {
+      "home": -1700,
+      "away": 920
+     },
+     "odds": {
+      "home": -1700,
+      "away": 920
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "home"
+     },
+     "open": -1450,
+     "open_side": {
+      "home": -1450,
+      "away": 860
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -1700,
+      "odds": -1700,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true,
+      "clv": -3.5
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -1000,
+      "odds": -1000,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "away",
+      "line": 660,
+      "odds": 660,
+      "res": "W",
+      "units": 6.6,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 80,
+   "hs": 77
+  }
+ },
+ {
+  "gid": "299762",
+  "game": "NE@BC",
+  "away": "Northeastern Huskies",
+  "home": "Boston College Eagles",
+  "tip": "2026-12-10T02:00:00.000Z",
+  "conf": [
+   "CAA",
+   "ACC"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": "Northeastern @ Boston College",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 2605,
+     "line": {
+      "home": -14.5,
+      "away": 14.5
+     },
+     "odds": {
+      "home": -120,
+      "away": -102
+     },
+     "tix": {
+      "home": 70,
+      "away": 30
+     },
+     "mny": {
+      "home": 78,
+      "away": 22
+     },
+     "calls": {
+      "follow_move": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "pin_value": "home",
+      "pin_move": "away"
+     },
+     "open": -15.5,
+     "open_side": {
+      "home": -15.5,
+      "away": 15.5
+     },
+     "mny_ratio": 0.73,
+     "rlm_quiet_tix": 30,
+     "rlm_quiet_mny": 22,
+     "gap": {
+      "home": 8,
+      "away": -8
+     },
+     "div": {
+      "home": 8,
+      "away": -8
+     },
+     "pin": -15.0,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -15.0,
+      "away": 15.0
+     },
+     "pin_move_to": "away",
+     "pin_move_pts": 1.0,
+     "path": {
+      "n_obs": 47,
+      "line_net": 0.0,
+      "line_gross": 2.0,
+      "line_eff": 0.0,
+      "line_revs": 0,
+      "mny_net": 78,
+      "mny_swing": 82,
+      "mny_last": 78,
+      "mny_crossings": 1,
+      "mny_gave_back": 4,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -15.0,
+     "pin_open": -16.0,
+     "pin_moved_to": "away",
+     "pin_mv_from": 16.0,
+     "pin_mv_to": 15.0
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -14.5,
+      "away": 14.5
+     },
+     "odds": {
+      "home": -120,
+      "away": -102
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -15.5,
+     "open_side": {
+      "home": -15.5,
+      "away": 15.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 14.5,
+      "odds": -102,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false,
+      "clv": 0.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 14.5,
+      "odds": -102,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 14.5,
+      "odds": -102,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -14.5,
+      "odds": -120,
+      "res": "W",
+      "units": 0.833,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": -14.5,
+      "odds": -120,
+      "res": "W",
+      "units": 0.833,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "home",
+      "line": -14.5,
+      "odds": -120,
+      "res": "W",
+      "units": 0.833,
+      "took_fav": true
+     },
+     "pin_value": {
+      "side": "home",
+      "line": -14.5,
+      "odds": -120,
+      "res": "W",
+      "units": 0.833,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 14.5,
+      "odds": -102,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0154Z",
+     "nb": 2706,
+     "line": {
+      "over": 140.5,
+      "under": 140.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 92,
+      "under": 8
+     },
+     "mny": {
+      "over": 41,
+      "under": 59
+     },
+     "calls": {
+      "money_delta": "under",
+      "follow_move": "under",
+      "rlm_ratio": "under",
+      "money_level": "under",
+      "sharp_gap": "under",
+      "money_moving": "under",
+      "pin_move": "under",
+      "pin_rlm": "under"
+     },
+     "open": 142.5,
+     "open_side": {
+      "over": 142.5,
+      "under": 142.5
+     },
+     "money_delta_pts": 55,
+     "mny_ratio": 7.38,
+     "gap": {
+      "over": -51,
+      "under": 51
+     },
+     "div": {
+      "over": -51,
+      "under": 51
+     },
+     "books": {
+      "books": 4,
+      "median": 140.5,
+      "books_up": 0,
+      "books_dn": 1
+     },
+     "pin": 140.5,
+     "pin_lim": 1500,
+     "pin_side": {
+      "over": 140.5,
+      "under": 140.5
+     },
+     "pin_move_to": "under",
+     "pin_move_pts": 2.0,
+     "path": {
+      "n_obs": 48,
+      "line_net": -2.0,
+      "line_gross": 2.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 41,
+      "mny_swing": 97,
+      "mny_last": 41,
+      "mny_crossings": 2,
+      "mny_gave_back": 56,
+      "lim_peak": 1500,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 140.5,
+     "pin_open": 142.5,
+     "pin_moved_to": "under",
+     "pin_mv_from": 142.5,
+     "pin_mv_to": 140.5,
+     "pin_rlm_tix": 8,
+     "pin_rlm_ratio": 7.38
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "over": 142.5,
+      "under": 142.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 142.5,
+     "open_side": {
+      "over": 142.5,
+      "under": 142.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "under",
+      "line": 140.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0154Z",
+     "nb": 2706,
+     "line": {
+      "home": -1700,
+      "away": 920
+     },
+     "odds": {
+      "home": -1700,
+      "away": 920
+     },
+     "tix": {
+      "home": 98,
+      "away": 2
+     },
+     "mny": {
+      "home": 96,
+      "away": 4
+     },
+     "calls": {
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_move": "away",
+      "pin_rlm": "away"
+     },
+     "open": -1450,
+     "open_side": {
+      "home": -1450,
+      "away": 920
+     },
+     "mny_ratio": 0.98,
+     "gap": {
+      "home": -2,
+      "away": 2
+     },
+     "div": {
+      "home": -2,
+      "away": 2
+     },
+     "pin": -1483,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -1483,
+      "away": 884
+     },
+     "fair": 90.2,
+     "pin_move_to": "away",
+     "pin_move_pts": -1.5,
+     "path": {
+      "n_obs": 46,
+      "line_net": -250,
+      "line_gross": 1350,
+      "line_eff": 0.185,
+      "line_revs": 0,
+      "mny_net": 96,
+      "mny_swing": 98,
+      "mny_last": 96,
+      "mny_crossings": 1,
+      "mny_gave_back": 2,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 93.7,
+     "pin_open": -1985,
+     "pin_moved_to": "away",
+     "pin_mv_from": 999,
+     "pin_mv_to": 884,
+     "pin_rlm_tix": 2,
+     "pin_rlm_ratio": 2.0
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -1450,
+      "away": 920
+     },
+     "odds": {
+      "home": -1450,
+      "away": 920
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -1450,
+     "open_side": {
+      "home": -1450,
+      "away": 920
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -1700,
+      "odds": -1700,
+      "res": "W",
+      "units": 0.059,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -1700,
+      "odds": -1700,
+      "res": "W",
+      "units": 0.059,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 920,
+      "odds": 920,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 920,
+      "odds": 920,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 920,
+      "odds": 920,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_rlm": {
+      "side": "away",
+      "line": 920,
+      "odds": 920,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 58,
+   "hs": 80
+  }
+ },
+ {
+  "gid": "302284",
+  "game": "CSN@FRES",
+  "away": "Cal State Northridge Matadors",
+  "home": "Fresno State Bulldogs",
+  "tip": "2026-12-10T02:00:00.000Z",
+  "conf": [
+   "BIGWEST",
+   "PAC12"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": "Cal State Northridge @ Fresno State",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 4922,
+     "line": {
+      "home": -2.5,
+      "away": 2.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 60,
+      "away": 40
+     },
+     "mny": {
+      "home": 51,
+      "away": 49
+     },
+     "calls": {
+      "money_delta": "away",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away"
+     },
+     "open": -2.5,
+     "open_side": {
+      "home": -2.5,
+      "away": 2.5
+     },
+     "money_delta_pts": 20,
+     "gap": {
+      "home": -9,
+      "away": 9
+     },
+     "div": {
+      "home": -9,
+      "away": 9
+     },
+     "pin": -2.5,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -2.5,
+      "away": 2.5
+     },
+     "path": {
+      "n_obs": 45,
+      "line_net": -1.0,
+      "line_gross": 1.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 51,
+      "mny_swing": 71,
+      "mny_last": 51,
+      "mny_crossings": 1,
+      "mny_gave_back": 20,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -2.5
+    },
+    "early": {
+     "t": "2026-12-08T2040Z",
+     "nb": null,
+     "line": {
+      "home": -1.5,
+      "away": 1.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -2.5,
+     "open_side": {
+      "home": -2.5,
+      "away": 2.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 1.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false,
+      "clv": -1.0
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 2.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -2.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 2.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 2.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0154Z",
+     "nb": 5144,
+     "line": {
+      "over": 166.5,
+      "under": 166.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 42,
+      "under": 58
+     },
+     "mny": {
+      "over": 82,
+      "under": 18
+     },
+     "calls": {
+      "money_delta": "over",
+      "follow_move": "over",
+      "rlm_ratio": "over",
+      "money_level": "over",
+      "sharp_gap": "over",
+      "money_moving": "over",
+      "pin_value": "over",
+      "pin_move": "over"
+     },
+     "open": 163.5,
+     "open_side": {
+      "over": 163.5,
+      "under": 163.5
+     },
+     "money_delta_pts": 26,
+     "mny_ratio": 1.95,
+     "gap": {
+      "over": 40,
+      "under": -40
+     },
+     "div": {
+      "over": 40,
+      "under": -40
+     },
+     "books": {
+      "books": 4,
+      "median": 166.5,
+      "books_up": 1,
+      "books_dn": 0
+     },
+     "pin": 167.0,
+     "pin_lim": 1500,
+     "pin_side": {
+      "over": 167.0,
+      "under": 167.0
+     },
+     "pin_move_to": "over",
+     "pin_move_pts": 2.5,
+     "path": {
+      "n_obs": 54,
+      "line_net": 3.0,
+      "line_gross": 3.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 82,
+      "mny_swing": 88,
+      "mny_last": 82,
+      "mny_crossings": 1,
+      "mny_gave_back": 6,
+      "lim_peak": 1500,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 167.0,
+     "pin_open": 164.5,
+     "pin_moved_to": "over",
+     "pin_mv_from": 164.5,
+     "pin_mv_to": 167.0
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "over": 163.5,
+      "under": 163.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 163.5,
+     "open_side": {
+      "over": 163.5,
+      "under": 163.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "follow_move": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "rlm_ratio": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_value": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "over",
+      "line": 166.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0154Z",
+     "nb": 5144,
+     "line": {
+      "home": -140,
+      "away": 118
+     },
+     "odds": {
+      "home": -140,
+      "away": 118
+     },
+     "tix": {
+      "home": 91,
+      "away": 9
+     },
+     "mny": {
+      "home": 92,
+      "away": 8
+     },
+     "calls": {
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "consensus_gap": "away",
+      "pin_move": "away"
+     },
+     "open": -132,
+     "open_side": {
+      "home": -132,
+      "away": 110
+     },
+     "mny_ratio": 1.01,
+     "gap": {
+      "home": 1,
+      "away": -1
+     },
+     "div": {
+      "home": 1,
+      "away": -1
+     },
+     "books": {
+      "books": 6,
+      "median": -139.0,
+      "books_up": 0,
+      "books_dn": 1
+     },
+     "pin": -130,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -130,
+      "away": 111
+     },
+     "fair": 54.4,
+     "pin_move_to": "away",
+     "pin_move_pts": -2.0,
+     "path": {
+      "n_obs": 56,
+      "line_net": -8,
+      "line_gross": 50,
+      "line_eff": 0.16,
+      "line_revs": 1,
+      "mny_net": 92,
+      "mny_swing": 94,
+      "mny_last": 92,
+      "mny_crossings": 1,
+      "mny_gave_back": 2,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 56.5,
+     "pin_open": -141,
+     "pin_moved_to": "away",
+     "pin_mv_from": 120,
+     "pin_mv_to": 111
+    },
+    "early": {
+     "t": "2026-12-08T2040Z",
+     "nb": null,
+     "line": {
+      "home": -122,
+      "away": 102
+     },
+     "odds": {
+      "home": -122,
+      "away": 102
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -132,
+     "open_side": {
+      "home": -132,
+      "away": 110
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 102,
+      "odds": 102,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false,
+      "clv": -3.6
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -140,
+      "odds": -140,
+      "res": "W",
+      "units": 0.714,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -140,
+      "odds": -140,
+      "res": "W",
+      "units": 0.714,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": -140,
+      "odds": -140,
+      "res": "W",
+      "units": 0.714,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "home",
+      "line": -140,
+      "odds": -140,
+      "res": "W",
+      "units": 0.714,
+      "took_fav": true
+     },
+     "consensus_gap": {
+      "side": "away",
+      "line": 118,
+      "odds": 118,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "away",
+      "line": 118,
+      "odds": 118,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 75,
+   "hs": 89
+  }
+ },
+ {
+  "gid": "303012",
+  "game": "IW@GONZ",
+  "away": "Incarnate Word Cardinals",
+  "home": "Gonzaga Bulldogs",
+  "tip": "2026-12-10T02:00:00.000Z",
+  "conf": [
+   "SOUTHLAND",
+   "PAC12"
+  ],
+  "first_seen": "2026-12-09T0451Z",
+  "caught": true,
+  "pin_match": "Incarnate Word @ Gonzaga",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 1938,
+     "line": {
+      "home": -36.5,
+      "away": 36.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 66,
+      "away": 34
+     },
+     "mny": {
+      "home": 72,
+      "away": 28
+     },
+     "calls": {
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "home",
+      "money_moving": "home",
+      "pin_move": "home"
+     },
+     "open": -35.5,
+     "open_side": {
+      "home": -35.5,
+      "away": 35.5
+     },
+     "mny_ratio": 1.09,
+     "gap": {
+      "home": 6,
+      "away": -6
+     },
+     "div": {
+      "home": 6,
+      "away": -6
+     },
+     "pin": -36.5,
+     "pin_lim": 1000,
+     "pin_side": {
+      "home": -36.5,
+      "away": 36.5
+     },
+     "pin_move_to": "home",
+     "pin_move_pts": 1.0,
+     "path": {
+      "n_obs": 37,
+      "line_net": -2.0,
+      "line_gross": 6.0,
+      "line_eff": 0.333,
+      "line_revs": 1,
+      "mny_net": 72,
+      "mny_swing": 72,
+      "mny_last": 72,
+      "mny_crossings": 1,
+      "mny_gave_back": 0,
+      "sync": 0.0,
+      "n_sync": 1,
+      "against_money_pts": 1.0,
+      "lim_peak": 1000,
+      "lim_last": 1000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -36.5,
+     "pin_open": -35.5,
+     "pin_moved_to": "home",
+     "pin_mv_from": -35.5,
+     "pin_mv_to": -36.5
+    },
+    "early": {
+     "t": "2026-12-09T0551Z",
+     "nb": 176,
+     "line": {
+      "home": -34.5,
+      "away": 34.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -35.5,
+     "open_side": {
+      "home": -35.5,
+      "away": 35.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     },
+     "books": {
+      "books": 6,
+      "median": -34.5,
+      "books_up": 3,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 34.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false,
+      "clv": -2.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -36.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -36.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": -36.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "home",
+      "line": -36.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "home",
+      "line": -36.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0134Z",
+     "nb": 1938,
+     "line": {
+      "over": 150.5,
+      "under": 150.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 76,
+      "under": 24
+     },
+     "mny": {
+      "over": 72,
+      "under": 28
+     },
+     "calls": {
+      "follow_move": "over",
+      "money_level": "over",
+      "sharp_gap": "under",
+      "money_moving": "under",
+      "pin_value": "over",
+      "pin_move": "over"
+     },
+     "open": 144.5,
+     "open_side": {
+      "over": 144.5,
+      "under": 144.5
+     },
+     "mny_ratio": 0.95,
+     "gap": {
+      "over": -4,
+      "under": 4
+     },
+     "div": {
+      "over": -4,
+      "under": 4
+     },
+     "books": {
+      "books": 6,
+      "median": 150.5,
+      "books_up": 3,
+      "books_dn": 0
+     },
+     "pin": 151.0,
+     "pin_lim": 500,
+     "pin_side": {
+      "over": 151.0,
+      "under": 151.0
+     },
+     "pin_move_to": "over",
+     "pin_move_pts": 2.0,
+     "path": {
+      "n_obs": 40,
+      "line_net": 2.0,
+      "line_gross": 2.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 72,
+      "mny_swing": 85,
+      "mny_last": 72,
+      "mny_crossings": 1,
+      "mny_gave_back": 13,
+      "lim_peak": 500,
+      "lim_last": 500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 151.0,
+     "pin_open": 149.0,
+     "pin_moved_to": "over",
+     "pin_mv_from": 149.0,
+     "pin_mv_to": 151.0
+    },
+    "early": {
+     "t": "2026-12-09T0551Z",
+     "nb": 176,
+     "line": {
+      "over": 148.5,
+      "under": 148.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {
+      "follow_move": "over"
+     },
+     "open": 144.5,
+     "open_side": {
+      "over": 144.5,
+      "under": 144.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     },
+     "books": {
+      "books": 6,
+      "median": 148.5,
+      "books_up": 3,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 148.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true,
+      "clv": 2.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 150.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 150.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 150.5,
+      "odds": -105,
+      "res": "W",
+      "units": 0.952,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 150.5,
+      "odds": -105,
+      "res": "W",
+      "units": 0.952,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "over",
+      "line": 150.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "over",
+      "line": 150.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 55,
+   "hs": 88
+  }
+ },
+ {
+  "gid": "303161",
+  "game": "PV@PEPP",
+  "away": "Prairie View A&M Panthers",
+  "home": "Pepperdine Waves",
+  "tip": "2026-12-10T02:30:00.000Z",
+  "conf": [
+   "SWAC",
+   "WCC"
+  ],
+  "first_seen": "2026-12-09T0521Z",
+  "caught": true,
+  "pin_match": "Prairie View A&M @ Pepperdine",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 1963,
+     "line": {
+      "home": -19.5,
+      "away": 19.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 67,
+      "away": 33
+     },
+     "mny": {
+      "home": 66,
+      "away": 34
+     },
+     "calls": {
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_move": "home"
+     },
+     "open": -17.5,
+     "open_side": {
+      "home": -17.5,
+      "away": 17.5
+     },
+     "mny_ratio": 0.99,
+     "gap": {
+      "home": -1,
+      "away": 1
+     },
+     "div": {
+      "home": -1,
+      "away": 1
+     },
+     "books": {
+      "books": 3,
+      "median": -19.5,
+      "books_up": 0,
+      "books_dn": 2
+     },
+     "pin": -19.5,
+     "pin_lim": 1000,
+     "pin_side": {
+      "home": -19.5,
+      "away": 19.5
+     },
+     "pin_move_to": "home",
+     "pin_move_pts": 1.5,
+     "path": {
+      "n_obs": 34,
+      "line_net": -3.0,
+      "line_gross": 3.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 66,
+      "mny_swing": 73,
+      "mny_last": 66,
+      "mny_crossings": 1,
+      "mny_gave_back": 7,
+      "lim_peak": 1000,
+      "lim_last": 1000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -19.5,
+     "pin_open": -18.0,
+     "pin_moved_to": "home",
+     "pin_mv_from": -18.0,
+     "pin_mv_to": -19.5
+    },
+    "early": {
+     "t": "2026-12-09T0551Z",
+     "nb": 186,
+     "line": {
+      "home": -16.5,
+      "away": 16.5
+     },
+     "odds": {
+      "home": -120,
+      "away": -102
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -17.5,
+     "open_side": {
+      "home": -17.5,
+      "away": 17.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     },
+     "books": {
+      "books": 6,
+      "median": -16.5,
+      "books_up": 0,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 16.5,
+      "odds": -102,
+      "res": "W",
+      "units": 0.98,
+      "took_fav": false,
+      "clv": -3.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -19.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -19.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 19.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 19.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "home",
+      "line": -19.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 1963,
+     "line": {
+      "over": 144.5,
+      "under": 144.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 93,
+      "under": 7
+     },
+     "mny": {
+      "over": 92,
+      "under": 8
+     },
+     "calls": {
+      "follow_move": "over",
+      "money_level": "over",
+      "sharp_gap": "under",
+      "money_moving": "under",
+      "pin_value": "under",
+      "pin_move": "under"
+     },
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "mny_ratio": 0.99,
+     "gap": {
+      "over": -1,
+      "under": 1
+     },
+     "div": {
+      "over": -1,
+      "under": 1
+     },
+     "books": {
+      "books": 6,
+      "median": 144.5,
+      "books_up": 2,
+      "books_dn": 0
+     },
+     "pin": 144.0,
+     "pin_lim": 500,
+     "pin_side": {
+      "over": 144.0,
+      "under": 144.0
+     },
+     "pin_move_to": "under",
+     "pin_move_pts": 1.5,
+     "path": {
+      "n_obs": 39,
+      "line_net": -1.0,
+      "line_gross": 1.0,
+      "line_eff": 1.0,
+      "line_revs": 0,
+      "mny_net": 92,
+      "mny_swing": 98,
+      "mny_last": 92,
+      "mny_crossings": 1,
+      "mny_gave_back": 6,
+      "lim_peak": 500,
+      "lim_last": 500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 144.0,
+     "pin_open": 145.5,
+     "pin_moved_to": "under",
+     "pin_mv_from": 145.5,
+     "pin_mv_to": 144.0
+    },
+    "early": {
+     "t": "2026-12-09T0551Z",
+     "nb": 186,
+     "line": {
+      "over": 145.5,
+      "under": 145.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {
+      "follow_move": "over"
+     },
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     },
+     "books": {
+      "books": 6,
+      "median": 145.5,
+      "books_up": 2,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 145.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true,
+      "clv": -1.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 144.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 144.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 144.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 144.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "under",
+      "line": 144.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "under",
+      "line": 144.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 1963,
+     "line": {
+      "home": -3500,
+      "away": 1400
+     },
+     "odds": {
+      "home": -3500,
+      "away": 1400
+     },
+     "tix": {
+      "home": 98,
+      "away": 2
+     },
+     "mny": {
+      "home": 90,
+      "away": 10
+     },
+     "calls": {
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away"
+     },
+     "open": -2500,
+     "open_side": {
+      "home": -2500,
+      "away": 1050
+     },
+     "mny_ratio": 0.92,
+     "gap": {
+      "home": -8,
+      "away": 8
+     },
+     "div": {
+      "home": -8,
+      "away": 8
+     }
+    },
+    "early": {
+     "t": "2026-12-09T0551Z",
+     "nb": 186,
+     "line": {
+      "home": -2500,
+      "away": 1100
+     },
+     "odds": {
+      "home": -2500,
+      "away": 1100
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -2500,
+     "open_side": {
+      "home": -2500,
+      "away": 1050
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     },
+     "books": {
+      "books": 6,
+      "median": -2500.0,
+      "books_up": 0,
+      "books_dn": 2
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -3500,
+      "odds": -3500,
+      "res": "W",
+      "units": 0.029,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -3500,
+      "odds": -3500,
+      "res": "W",
+      "units": 0.029,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 1400,
+      "odds": 1400,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 1400,
+      "odds": 1400,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 68,
+   "hs": 75
+  }
+ },
+ {
+  "gid": "299763",
+  "game": "USU@BYU",
+  "away": "Utah State Aggies",
+  "home": "BYU Cougars",
+  "tip": "2026-12-10T03:00:00.000Z",
+  "conf": [
+   "PAC12",
+   "BIG12"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": null,
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0234Z",
+     "nb": 19518,
+     "line": {
+      "home": -4.5,
+      "away": 4.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 52,
+      "away": 48
+     },
+     "mny": {
+      "home": 38,
+      "away": 62
+     },
+     "calls": {
+      "money_delta": "away",
+      "money_level": "away",
+      "sharp_gap": "away",
+      "money_moving": "away"
+     },
+     "open": -4.5,
+     "open_side": {
+      "home": -4.5,
+      "away": 4.5
+     },
+     "money_delta_pts": 13,
+     "gap": {
+      "home": -14,
+      "away": 14
+     },
+     "div": {
+      "home": -14,
+      "away": 14
+     },
+     "books": {
+      "books": 3,
+      "median": -4.5,
+      "books_up": 0,
+      "books_dn": 0
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2030Z",
+     "nb": 50,
+     "line": {
+      "home": -4.5,
+      "away": 4.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -4.5,
+     "open_side": {
+      "home": -4.5,
+      "away": 4.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 4.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "away",
+      "line": 4.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 4.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 4.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0254Z",
+     "nb": 20240,
+     "line": {
+      "over": 165.5,
+      "under": 165.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 50,
+      "under": 50
+     },
+     "mny": {
+      "over": 78,
+      "under": 22
+     },
+     "calls": {
+      "follow_move": "over",
+      "money_level": "over",
+      "sharp_gap": "over",
+      "money_moving": "over"
+     },
+     "open": 163.5,
+     "open_side": {
+      "over": 163.5,
+      "under": 163.5
+     },
+     "mny_ratio": 1.56,
+     "gap": {
+      "over": 28,
+      "under": -28
+     },
+     "div": {
+      "over": 28,
+      "under": -28
+     },
+     "books": {
+      "books": 4,
+      "median": 165.5,
+      "books_up": 1,
+      "books_dn": 0
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": 35,
+     "line": {
+      "over": 162.5,
+      "under": 162.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {
+      "follow_move": "under"
+     },
+     "open": 163.5,
+     "open_side": {
+      "over": 163.5,
+      "under": 163.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "under",
+      "line": 162.5,
+      "odds": -105,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false,
+      "clv": -3.0
+     }
+    },
+    "close_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 165.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 165.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "over",
+      "line": 165.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "over",
+      "line": 165.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": true
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0254Z",
+     "nb": 20240,
+     "line": {
+      "home": -200,
+      "away": 164
+     },
+     "odds": {
+      "home": -200,
+      "away": 164
+     },
+     "tix": {
+      "home": 91,
+      "away": 9
+     },
+     "mny": {
+      "home": 89,
+      "away": 11
+     },
+     "calls": {
+      "money_delta": "away",
+      "follow_move": "home",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "consensus_gap": "away"
+     },
+     "open": -176,
+     "open_side": {
+      "home": -176,
+      "away": 146
+     },
+     "money_delta_pts": 7,
+     "mny_ratio": 0.98,
+     "gap": {
+      "home": -2,
+      "away": 2
+     },
+     "div": {
+      "home": -2,
+      "away": 2
+     },
+     "books": {
+      "books": 5,
+      "median": -194,
+      "books_up": 0,
+      "books_dn": 1
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2030Z",
+     "nb": 50,
+     "line": {
+      "home": -188,
+      "away": 158
+     },
+     "odds": {
+      "home": -188,
+      "away": 158
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "home"
+     },
+     "open": -176,
+     "open_side": {
+      "home": -176,
+      "away": 146
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "home",
+      "line": -188,
+      "odds": -188,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true,
+      "clv": 1.4
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 164,
+      "odds": 164,
+      "res": "W",
+      "units": 1.64,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "home",
+      "line": -200,
+      "odds": -200,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "home",
+      "line": -200,
+      "odds": -200,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 164,
+      "odds": 164,
+      "res": "W",
+      "units": 1.64,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 164,
+      "odds": 164,
+      "res": "W",
+      "units": 1.64,
+      "took_fav": false
+     },
+     "consensus_gap": {
+      "side": "away",
+      "line": 164,
+      "odds": 164,
+      "res": "W",
+      "units": 1.64,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 95,
+   "hs": 82
+  }
+ },
+ {
+  "gid": "299764",
+  "game": "LMU@NEV",
+  "away": "Loyola Marymount Lions",
+  "home": "Nevada Wolf Pack",
+  "tip": "2026-12-10T03:00:00.000Z",
+  "conf": [
+   "WCC",
+   "MOUNTAINWEST"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": "Loyola Marymount @ Nevada",
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 2226,
+     "line": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 70,
+      "away": 30
+     },
+     "mny": {
+      "home": 62,
+      "away": 38
+     },
+     "calls": {
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "pin_value": "away",
+      "pin_move": "home"
+     },
+     "open": -13.5,
+     "open_side": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "gap": {
+      "home": -8,
+      "away": 8
+     },
+     "div": {
+      "home": -8,
+      "away": 8
+     },
+     "pin": -13.0,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -13.0,
+      "away": 13.0
+     },
+     "pin_move_to": "home",
+     "pin_move_pts": 0.5,
+     "path": {
+      "n_obs": 42,
+      "line_net": 0.0,
+      "line_gross": 2.0,
+      "line_eff": 0.0,
+      "line_revs": 0,
+      "mny_net": 62,
+      "mny_swing": 62,
+      "mny_last": 62,
+      "mny_crossings": 1,
+      "mny_gave_back": 0,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": -13.0,
+     "pin_open": -12.5,
+     "pin_moved_to": "home",
+     "pin_mv_from": -12.5,
+     "pin_mv_to": -13.0
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "odds": {
+      "home": -104,
+      "away": -118
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -13.5,
+     "open_side": {
+      "home": -13.5,
+      "away": 13.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "money_level": {
+      "side": "home",
+      "line": -13.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "away",
+      "line": 13.5,
+      "odds": -110,
+      "res": "W",
+      "units": 0.909,
+      "took_fav": false
+     },
+     "pin_move": {
+      "side": "home",
+      "line": -13.5,
+      "odds": -110,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 2226,
+     "line": {
+      "over": 149.5,
+      "under": 149.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 86,
+      "under": 14
+     },
+     "mny": {
+      "over": 66,
+      "under": 34
+     },
+     "calls": {
+      "follow_move": "over",
+      "money_level": "over",
+      "sharp_gap": "under",
+      "money_moving": "under",
+      "consensus_gap": "over",
+      "pin_value": "over",
+      "pin_move": "over"
+     },
+     "open": 145.5,
+     "open_side": {
+      "over": 145.5,
+      "under": 145.5
+     },
+     "mny_ratio": 0.77,
+     "gap": {
+      "over": -20,
+      "under": 20
+     },
+     "div": {
+      "over": -20,
+      "under": 20
+     },
+     "books": {
+      "books": 4,
+      "median": 150.5,
+      "books_up": 1,
+      "books_dn": 0
+     },
+     "pin": 150.0,
+     "pin_lim": 1500,
+     "pin_side": {
+      "over": 150.0,
+      "under": 150.0
+     },
+     "pin_move_to": "over",
+     "pin_move_pts": 3.0,
+     "path": {
+      "n_obs": 54,
+      "line_net": 4.0,
+      "line_gross": 6.0,
+      "line_eff": 0.667,
+      "line_revs": 0,
+      "mny_net": 66,
+      "mny_swing": 92,
+      "mny_last": 66,
+      "mny_crossings": 1,
+      "mny_gave_back": 26,
+      "sync": 0.0,
+      "n_sync": 1,
+      "against_money_pts": 1.0,
+      "lim_peak": 1500,
+      "lim_last": 1500,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 150.0,
+     "pin_open": 147.0,
+     "pin_moved_to": "over",
+     "pin_mv_from": 147.0,
+     "pin_mv_to": 150.0
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "over": 145.5,
+      "under": 145.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 145.5,
+     "open_side": {
+      "over": 145.5,
+      "under": 145.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 149.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 149.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "under",
+      "line": 149.5,
+      "odds": -105,
+      "res": "W",
+      "units": 0.952,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "under",
+      "line": 149.5,
+      "odds": -105,
+      "res": "W",
+      "units": 0.952,
+      "took_fav": false
+     },
+     "consensus_gap": {
+      "side": "over",
+      "line": 149.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_value": {
+      "side": "over",
+      "line": 149.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "pin_move": {
+      "side": "over",
+      "line": 149.5,
+      "odds": -115,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0214Z",
+     "nb": 2226,
+     "line": {
+      "home": -1050,
+      "away": 720
+     },
+     "odds": {
+      "home": -1050,
+      "away": 720
+     },
+     "tix": {
+      "home": 98,
+      "away": 2
+     },
+     "mny": {
+      "home": 93,
+      "away": 7
+     },
+     "calls": {
+      "money_delta": "away",
+      "follow_move": "away",
+      "rlm_ratio": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away",
+      "consensus_gap": "away",
+      "pin_value": "away"
+     },
+     "open": -1100,
+     "open_side": {
+      "home": -1100,
+      "away": 720
+     },
+     "money_delta_pts": 6,
+     "mny_ratio": 3.5,
+     "rlm_quiet_tix": 2,
+     "rlm_quiet_mny": 7,
+     "gap": {
+      "home": -5,
+      "away": 5
+     },
+     "div": {
+      "home": -5,
+      "away": 5
+     },
+     "books": {
+      "books": 6,
+      "median": -1037.0,
+      "books_up": 1,
+      "books_dn": 0
+     },
+     "pin": -1015,
+     "pin_lim": 3000,
+     "pin_side": {
+      "home": -1015,
+      "away": 680
+     },
+     "fair": 87.7,
+     "path": {
+      "n_obs": 55,
+      "line_net": 50,
+      "line_gross": 750,
+      "line_eff": 0.067,
+      "line_revs": 1,
+      "mny_net": 93,
+      "mny_swing": 99,
+      "mny_last": 93,
+      "mny_crossings": 1,
+      "mny_gave_back": 6,
+      "sync": 0.5,
+      "n_sync": 2,
+      "against_money_pts": 100,
+      "lim_peak": 3000,
+      "lim_last": 3000,
+      "lim_drop_frac": 0.0,
+      "lim_slashed": false
+     },
+     "pin_bounce": 0.0,
+     "pin_extreme": 91.0,
+     "pin_open": -947,
+     "pin_moved_to": "home",
+     "pin_mv_from": -947,
+     "pin_mv_to": -1015
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -1050,
+      "away": 720
+     },
+     "odds": {
+      "home": -1050,
+      "away": 720
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {
+      "follow_move": "away"
+     },
+     "open": -1100,
+     "open_side": {
+      "home": -1100,
+      "away": 720
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false,
+      "clv": 0.0
+     }
+    },
+    "close_graded": {
+     "money_delta": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "follow_move": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -1050,
+      "odds": -1050,
+      "res": "W",
+      "units": 0.095,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "consensus_gap": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "pin_value": {
+      "side": "away",
+      "line": 720,
+      "odds": 720,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 68,
+   "hs": 78
+  }
+ },
+ {
+  "gid": "299765",
+  "game": "NMSU@SMC",
+  "away": "New Mexico State Aggies",
+  "home": "Saint Mary's Gaels",
+  "tip": "2026-12-10T03:00:00.000Z",
+  "conf": [
+   "CONFERENCEUSA",
+   "WCC"
+  ],
+  "first_seen": "2026-12-08T1950Z",
+  "caught": true,
+  "pin_match": null,
+  "markets": {
+   "spread": {
+    "close": {
+     "t": "2026-12-10T0234Z",
+     "nb": 3145,
+     "line": {
+      "home": -17.5,
+      "away": 17.5
+     },
+     "odds": {
+      "home": -105,
+      "away": -115
+     },
+     "tix": {
+      "home": 70,
+      "away": 30
+     },
+     "mny": {
+      "home": 84,
+      "away": 16
+     },
+     "calls": {
+      "follow_move": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "home",
+      "money_moving": "home"
+     },
+     "open": -19.5,
+     "open_side": {
+      "home": -19.5,
+      "away": 19.5
+     },
+     "mny_ratio": 0.53,
+     "rlm_quiet_tix": 30,
+     "rlm_quiet_mny": 16,
+     "gap": {
+      "home": 14,
+      "away": -14
+     },
+     "div": {
+      "home": 14,
+      "away": -14
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -19.5,
+      "away": 19.5
+     },
+     "odds": {
+      "home": -110,
+      "away": -110
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -19.5,
+     "open_side": {
+      "home": -19.5,
+      "away": 19.5
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     },
+     "books": {
+      "books": 3,
+      "median": -19.5,
+      "books_up": 1,
+      "books_dn": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 17.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 17.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -17.5,
+      "odds": -105,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "home",
+      "line": -17.5,
+      "odds": -105,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "home",
+      "line": -17.5,
+      "odds": -105,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": true
+     }
+    }
+   },
+   "total": {
+    "close": {
+     "t": "2026-12-10T0234Z",
+     "nb": 3145,
+     "line": {
+      "over": 146.5,
+      "under": 146.5
+     },
+     "odds": {
+      "over": -115,
+      "under": -105
+     },
+     "tix": {
+      "over": 89,
+      "under": 11
+     },
+     "mny": {
+      "over": 90,
+      "under": 10
+     },
+     "calls": {
+      "follow_move": "over",
+      "money_level": "over",
+      "sharp_gap": "over",
+      "money_moving": "over"
+     },
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "mny_ratio": 1.01,
+     "gap": {
+      "over": 1,
+      "under": -1
+     },
+     "div": {
+      "over": 1,
+      "under": -1
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "odds": {
+      "over": -110,
+      "under": -110
+     },
+     "tix": {
+      "over": 0,
+      "under": 0
+     },
+     "mny": {
+      "over": 0,
+      "under": 0
+     },
+     "calls": {},
+     "open": 143.5,
+     "open_side": {
+      "over": 143.5,
+      "under": 143.5
+     },
+     "gap": {
+      "over": 0,
+      "under": 0
+     },
+     "div": {
+      "over": 0,
+      "under": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "over",
+      "line": 146.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": true
+     },
+     "money_level": {
+      "side": "over",
+      "line": 146.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "over",
+      "line": 146.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": true
+     },
+     "money_moving": {
+      "side": "over",
+      "line": 146.5,
+      "odds": -115,
+      "res": "W",
+      "units": 0.87,
+      "took_fav": true
+     }
+    }
+   },
+   "moneyline": {
+    "close": {
+     "t": "2026-12-10T0234Z",
+     "nb": 3145,
+     "line": {
+      "home": -2500,
+      "away": 1100
+     },
+     "odds": {
+      "home": -2500,
+      "away": 1100
+     },
+     "tix": {
+      "home": 98,
+      "away": 2
+     },
+     "mny": {
+      "home": 97,
+      "away": 3
+     },
+     "calls": {
+      "follow_move": "away",
+      "rlm_ratio": "away",
+      "rlm_quiet": "away",
+      "money_level": "home",
+      "sharp_gap": "away",
+      "money_moving": "away"
+     },
+     "open": -4000,
+     "open_side": {
+      "home": -4000,
+      "away": 1400
+     },
+     "mny_ratio": 1.5,
+     "rlm_quiet_tix": 2,
+     "rlm_quiet_mny": 3,
+     "gap": {
+      "home": -1,
+      "away": 1
+     },
+     "div": {
+      "home": -1,
+      "away": 1
+     },
+     "books": {
+      "books": 6,
+      "median": -2500.0,
+      "books_up": 1,
+      "books_dn": 0
+     }
+    },
+    "early": {
+     "t": "2026-12-08T2010Z",
+     "nb": null,
+     "line": {
+      "home": -4000,
+      "away": 1400
+     },
+     "odds": {
+      "home": -4000,
+      "away": 1400
+     },
+     "tix": {
+      "home": 0,
+      "away": 0
+     },
+     "mny": {
+      "home": 0,
+      "away": 0
+     },
+     "calls": {},
+     "open": -4000,
+     "open_side": {
+      "home": -4000,
+      "away": 1400
+     },
+     "gap": {
+      "home": 0,
+      "away": 0
+     },
+     "div": {
+      "home": 0,
+      "away": 0
+     }
+    },
+    "early_graded": {},
+    "close_graded": {
+     "follow_move": {
+      "side": "away",
+      "line": 1100,
+      "odds": 1100,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_ratio": {
+      "side": "away",
+      "line": 1100,
+      "odds": 1100,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "rlm_quiet": {
+      "side": "away",
+      "line": 1100,
+      "odds": 1100,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_level": {
+      "side": "home",
+      "line": -2500,
+      "odds": -2500,
+      "res": "W",
+      "units": 0.04,
+      "took_fav": true
+     },
+     "sharp_gap": {
+      "side": "away",
+      "line": 1100,
+      "odds": 1100,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     },
+     "money_moving": {
+      "side": "away",
+      "line": 1100,
+      "odds": 1100,
+      "res": "L",
+      "units": -1.0,
+      "took_fav": false
+     }
+    }
+   }
+  },
+  "final": {
+   "as": 73,
+   "hs": 77
+  }
  }
 ]
