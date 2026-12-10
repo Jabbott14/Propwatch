@@ -193,6 +193,11 @@ full names "Away @ Home"; CBB abbreviations "AWAY@HOME"). **The two graders writ
 anything else rather than guessing. CBB entries were skipped outright until
 2026-12-07, which left the 12-01 CBB card open for a week after its games finished.
 
+**Side flips are refused.** `maintain` and `merge` never log the opposite side of a market
+that is already open in `cards.json`; the first entry stands and the flip is printed. On
+2026-12-08 four CBB totals were logged on both sides as the board rebuilt between runs;
+the later-logged side of each was removed from the ledger 2026-12-10.
+
 Two parsing traps that each silently returned ZERO qualifiers on a board with fifteen, now
 encoded in `cardlog.py`:
 - The board has an **11-column FLAGGED table and a 15-column main board**. Address columns

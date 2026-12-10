@@ -664,10 +664,11 @@ def merge(ledger, fresh):
     caller can report the re-emission and the number it moved to.
     """
     ids = {e["id"] for e in ledger}
-    open_by_play = {}
+    open_by_play, open_by_mkt = {}, {}
     for e in ledger:
         if e.get("result") is None:
             open_by_play[(e["game"], e["market"], e["side"])] = e
+            open_by_mkt[(e["game"], e["market"])] = e
     appended, skipped = [], []
     for e in fresh:
         play = (e["game"], e["market"], e["side"])
@@ -675,10 +676,13 @@ def merge(ledger, fresh):
             skipped.append((e, None))
         elif play in open_by_play:
             skipped.append((e, open_by_play[play]))
+        elif (e["game"], e["market"]) in open_by_mkt:     # side flip on an open market
+            skipped.append((e, open_by_mkt[(e["game"], e["market"])]))
         else:
             appended.append(e)
             ids.add(e["id"])
             open_by_play[play] = e
+            open_by_mkt[(e["game"], e["market"])] = e
     return ledger + appended, appended, skipped
 
 
@@ -732,6 +736,14 @@ def maintain():
     # decisions worth measuring separately), so only exact duplicates are skipped.
     open_same = {(e["game"], e["market"], e["side"], e.get("line"), e.get("price"))
                  for e in led if e.get("result") is None}
+    # A board that FLIPS sides on a market already open in the ledger is not a new
+    # bet -- it is the same market with two contradictory entries, which nets to the
+    # vig and makes the record meaningless. On 2026-12-08 four CBB totals (DEN@UMKC,
+    # EVAN@BALL, ILL@MINN, SDAK@MONT) were logged on BOTH sides as the board rebuilt
+    # between runs. The first entry stands; a later flip is reported, never logged.
+    open_side = {(e["game"], e["market"]): e["side"]
+                 for e in led if e.get("result") is None}
+    flipped = []
     added, skipped = [], []
     cands = list(gen())
     try:
@@ -745,9 +757,14 @@ def maintain():
         if key in open_same:
             skipped.append(e["id"])
             continue
+        prior = open_side.get((e["game"], e["market"]))
+        if prior is not None and prior != e["side"]:
+            flipped.append(f'{e["id"]} (open on {prior})')
+            continue
         led.append(e)
         have.add(e["id"])
         open_same.add(key)
+        open_side[(e["game"], e["market"])] = e["side"]
         added.append(e["id"])
 
     led.sort(key=lambda e: (e.get("kickoff") or "", e.get("id") or ""))
@@ -764,7 +781,10 @@ def maintain():
         fh.write(summary(led))
         fh.write("\n```\n")
     print(f"graded {graded} (was {before} decided), added {len(added)}, "
-          f"skipped {len(skipped)} already open at the same number")
+          f"skipped {len(skipped)} already open at the same number, "
+          f"{len(flipped)} side flips on an open market")
+    for i in flipped:
+        print("  ~ flip not logged: " + i)
     for i in added:
         print("  + " + i)
     return 0
