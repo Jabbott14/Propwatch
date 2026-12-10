@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-10 05:40 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-10 10:40 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -11,28 +11,26 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|spread | home | 3.5 | 3.5 | 3.0 | 0.5 | $5000 | -120 | fd_juice->home (37-40 fit · 60-51 fwd); pin_value->home (53-47 fit · 41-58 fwd) |
 | Sun 13:00 | Tennessee Titans @ Detroit Lions | 1h\|ml | away | 300 | -430 | -330 |  | $500 | 300 | follow_move->away (91-87-10 fit · 187-137-7 fwd); pin_price->away (5-12 fit · 9-19 fwd) |
 | Sun 13:00 | Chicago Bears @ Miami Dolphins | 1h\|ml | home | 520 | 610 | 474 |  | $500 | 520 | follow_move->home (91-87-10 fit · 187-137-7 fwd); pin_price->home (5-12 fit · 9-19 fwd) |
 | Sun 13:00 | Houston Texans @ Washington Commanders | 1h\|total | over | 22.5 | 22.5 | 23.0 | -0.5 | $500 | -120 | fd_juice->over (37-40 fit · 60-51 fwd); pin_value->over (53-47 fit · 41-58 fwd) |
 | Sun 13:00 | Houston Texans @ Washington Commanders | 1h\|tt\|home | over | 9.5 | 9.5 | 10.5 | -1.0 | $500 | -156 | fd_juice->over (37-40 fit · 60-51 fwd); pin_value->over (53-47 fit · 41-58 fwd) |
 | Sun 13:00 | Tennessee Titans @ Detroit Lions | 1h\|tt\|home | under | 16.5 | 17.5 | 16.5 |  | $500 | 118 | follow_move->under (91-87-10 fit · 187-137-7 fwd); pin_price->under (5-12 fit · 9-19 fwd) |
-| Sun 13:00 | Kansas City Chiefs @ Cincinnati Bengals | 1h\|tt\|home | under | 10.5 | 11.5 | 10.5 |  | $500 | -115 | follow_move->under (91-87-10 fit · 187-137-7 fwd); pin_price->under (5-12 fit · 9-19 fwd) |
 
 ## 1 signal agree, 0 against
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|ml | home | 174 | 176 | 166 |  | $5000 | 174 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|spread | home | 3.5 | 3.5 | 3.0 | 0.5 | $5000 | -115 | pin_value->home (53-47 fit · 41-58 fwd) |
 | Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|total | under | 19.5 | 20.5 | 19.5 |  | $3000 | 100 | follow_move->under (91-87-10 fit · 187-137-7 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|tt\|away | under | 10.5 | 10.5 | 10.5 |  | $2000 | -130 | fd_juice->under (37-40 fit · 60-51 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|tt\|home | under | 7.5 | 7.5 | 7.5 |  | $2000 | -130 | fd_juice->under (37-40 fit · 60-51 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|tt\|away | under | 10.5 | 10.5 | 10.5 |  | $2000 | -125 | fd_juice->under (37-40 fit · 60-51 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|tt\|home | under | 7.5 | 7.5 | 7.5 |  | $2000 | -136 | fd_juice->under (37-40 fit · 60-51 fwd) |
 | Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|ml | home | 138 | 142 |  |  |  | 138 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|total | over | 19.5 | 18.5 |  |  |  | -115 | follow_move->over (91-87-10 fit · 187-137-7 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|tt\|away | over | 10.5 | 10.5 |  |  |  | 108 | fd_juice->over (37-40 fit · 60-51 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|tt\|home | over | 8.5 | 7.5 |  |  |  | -113 | follow_move->over (91-87-10 fit · 187-137-7 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|total | over | 19.5 | 18.5 |  |  |  | -120 | follow_move->over (91-87-10 fit · 187-137-7 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|tt\|away | over | 10.5 | 10.5 |  |  |  | 110 | fd_juice->over (37-40 fit · 60-51 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 2h\|tt\|home | over | 8.5 | 7.5 |  |  |  | -115 | follow_move->over (91-87-10 fit · 187-137-7 fwd) |
 | Thu 20:15 | Minnesota Vikings @ New England Patriots | q4\|ml | home | 122 | 124 |  |  |  | 122 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
-| Thu 20:15 | Minnesota Vikings @ New England Patriots | q4\|total | over | 10.5 | 10.5 |  |  |  | 100 | fd_juice->over (37-40 fit · 60-51 fwd) |
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | q4\|total | over | 10.5 | 10.5 |  |  |  | -102 | fd_juice->over (37-40 fit · 60-51 fwd) |
 | Sun 13:00 | Houston Texans @ Washington Commanders | 1h\|ml | home | 120 | 132 | 129 |  | $500 | 120 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Cleveland Browns | 1h\|ml | away | 130 | -194 | -158 |  | $500 | 130 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Denver Broncos @ New York Jets | 1h\|ml | home | 118 | 126 | 126 |  | $500 | 118 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
@@ -53,6 +51,7 @@ This is analysis, not picks.
 | Sun 13:00 | Chicago Bears @ Miami Dolphins | 1h\|tt\|home | under | 6.5 | 6.5 | 6.5 |  | $500 | -136 | fd_juice->under (37-40 fit · 60-51 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Cleveland Browns | 1h\|tt\|home | under | 9.5 | 9.5 | 9.5 |  | $500 | 104 | fd_juice->under (37-40 fit · 60-51 fwd) |
 | Sun 13:00 | Denver Broncos @ New York Jets | 1h\|tt\|home | over | 9.5 | 9.5 | 9.5 |  | $500 | -148 | fd_juice->over (37-40 fit · 60-51 fwd) |
+| Sun 13:00 | Kansas City Chiefs @ Cincinnati Bengals | 1h\|tt\|home | under | 10.5 | 11.5 | 10.5 |  | $500 | -115 | follow_move->under (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Houston Texans @ Washington Commanders | 2h\|ml | home | 118 | 128 |  |  |  | 118 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Tennessee Titans @ Detroit Lions | 2h\|ml | away | 192 | -240 |  |  |  | 192 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Chicago Bears @ Miami Dolphins | 2h\|ml | home | 340 | 370 |  |  |  | 340 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
@@ -98,7 +97,7 @@ This is analysis, not picks.
 | Sun 13:00 | Atlanta Falcons @ Cleveland Browns | q4\|total | over | 9.5 | 9.5 |  |  |  | -126 | fd_juice->over (37-40 fit · 60-51 fwd) |
 | Sun 13:00 | Denver Broncos @ New York Jets | q4\|total | over | 12.5 | 11.5 |  |  |  | -110 | follow_move->over (91-87-10 fit · 187-137-7 fwd) |
 | Sun 13:00 | Kansas City Chiefs @ Cincinnati Bengals | q4\|total | under | 12.5 | 13.5 |  |  |  | 106 | follow_move->under (91-87-10 fit · 187-137-7 fwd) |
-| Sun 16:05 | Los Angeles Chargers @ Las Vegas Raiders | 1h\|ml | away | 124 | -170 | -144 |  | $500 | 124 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
+| Sun 16:05 | Los Angeles Chargers @ Las Vegas Raiders | 1h\|ml | away | 124 | -170 | -145 |  | $500 | 124 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
 | Sun 16:05 | Los Angeles Chargers @ Las Vegas Raiders | 1h\|total | over | 21.5 | 21.5 | 22.5 | -1.0 | $500 | -110 | pin_value->over (53-47 fit · 41-58 fwd) |
 | Sun 16:05 | Los Angeles Chargers @ Las Vegas Raiders | 2h\|ml | away | 106 | -136 |  |  |  | 106 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
 | Sun 16:05 | Los Angeles Chargers @ Las Vegas Raiders | 2h\|tt\|home | under | 10.5 | 11.5 |  |  |  | -118 | follow_move->under (91-87-10 fit · 187-137-7 fwd) |
@@ -123,9 +122,9 @@ This is analysis, not picks.
 | Sun 20:20 | Buffalo Bills @ Green Bay Packers | 2h\|ml | away | -104 | -122 |  |  |  | -104 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
 | Sun 20:20 | Buffalo Bills @ Green Bay Packers | 2h\|total | over | 24.5 | 24.5 |  |  |  | -110 | fd_juice->over (37-40 fit · 60-51 fwd) |
 | Sun 20:20 | Buffalo Bills @ Green Bay Packers | 2h\|tt\|away | over | 12.5 | 12.5 |  |  |  | -128 | fd_juice->over (37-40 fit · 60-51 fwd) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|ml | away | -132 | -106 |  |  |  | -132 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|spread | away | -1.5 | 1.5 |  |  |  | 118 | fd_juice->away (37-40 fit · 60-51 fwd) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|total | over | 13.5 | 13.5 |  |  |  | -128 | fd_juice->over (37-40 fit · 60-51 fwd) |
+| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|ml | away | -122 | -106 |  |  |  | -122 | follow_move->away (91-87-10 fit · 187-137-7 fwd) |
+| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|spread | away | -1.5 | 1.5 |  |  |  | 124 | fd_juice->away (37-40 fit · 60-51 fwd) |
+| Sun 20:20 | Buffalo Bills @ Green Bay Packers | q4\|total | over | 13.5 | 13.5 |  |  |  | -124 | fd_juice->over (37-40 fit · 60-51 fwd) |
 | Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | 1h\|ml | home | -245 | -225 | -224 |  | $500 | -245 | follow_move->home (91-87-10 fit · 187-137-7 fwd) |
 | Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | 1h\|total | over | 19.5 | 19.5 | 20.5 | -1.0 | $500 | -120 | pin_value->over (53-47 fit · 41-58 fwd) |
 | Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | 1h\|tt\|away | under | 7.5 | 7.5 | 7.5 |  | $500 | -146 | fd_juice->under (37-40 fit · 60-51 fwd) |
@@ -141,6 +140,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Thu 20:15 | Minnesota Vikings @ New England Patriots | 1h\|ml | away | -230 | 176 | 166 |  | $5000 | -230 | follow_move->away (91-87-10 fit · 187-137-7 fwd); pin_price->home (5-12 fit · 9-19 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Cleveland Browns | 1h\|spread | away | 1.5 | -2.5 | -3.0 | 1.5 | $500 | -110 | follow_move->away (91-87-10 fit · 187-137-7 fwd); pin_value->home (53-47 fit · 41-58 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Philadelphia Eagles | 1h\|spread | away | 1.5 | -1.5 | -2.5 | 1.0 | $500 | -135 | fd_juice->away (37-40 fit · 60-51 fwd); pin_value->home (53-47 fit · 41-58 fwd) |
 | Sun 13:00 | Chicago Bears @ Miami Dolphins | 1h\|total | under | 20.5 | 22.5 | 21.5 | -1.0 | $500 | 100 | follow_move->under (91-87-10 fit · 187-137-7 fwd); pin_value->over (53-47 fit · 41-58 fwd) |
