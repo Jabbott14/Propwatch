@@ -24,5 +24,18 @@
   "hs": 76,
   "neutral": false,
   "ot": false
+ },
+ "401926230": {
+  "as": 77,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "date": "2026-12-09T21:00Z",
+  "h1a": 34,
+  "h1h": 33,
+  "home": "Denver Pioneers",
+  "home_abbr": "DEN",
+  "hs": 64,
+  "neutral": true,
+  "ot": false
  }
 }
