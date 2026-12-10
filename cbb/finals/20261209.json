@@ -623,6 +623,19 @@
   "neutral": false,
   "ot": false
  },
+ "401929006": {
+  "as": 70,
+  "away": "Hawai\u02bbi Hilo Vulcans",
+  "away_abbr": "HAWH",
+  "date": "2026-12-10T04:59Z",
+  "h1a": 28,
+  "h1h": 50,
+  "home": "Hawai'i Rainbow Warriors",
+  "home_abbr": "HAW",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
  "401929188": {
   "as": 55,
   "away": "Incarnate Word Cardinals",
