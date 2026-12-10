@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909558": {
+  "as": 58,
+  "away": "Northeastern Huskies",
+  "away_abbr": "NE",
+  "date": "2026-12-10T02:00Z",
+  "h1a": 21,
+  "h1h": 36,
+  "home": "Boston College Eagles",
+  "home_abbr": "BC",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401909712": {
   "as": 93,
   "away": "West Virginia Mountaineers",
@@ -207,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920346": {
+  "as": 80,
+  "away": "California Baptist Lancers",
+  "away_abbr": "CBU",
+  "date": "2026-12-10T02:00Z",
+  "h1a": 47,
+  "h1h": 34,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401920745": {
   "as": 70,
   "away": "Campbell Fighting Camels",
@@ -295,6 +321,32 @@
   "home": "North Carolina A&T Aggies",
   "home_abbr": "NCAT",
   "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401921688": {
+  "as": 43,
+  "away": "Robert Morris Colonials",
+  "away_abbr": "RMU",
+  "date": "2026-12-10T01:30Z",
+  "h1a": 15,
+  "h1h": 26,
+  "home": "Duquesne Dukes",
+  "home_abbr": "DUQ",
+  "hs": 66,
+  "neutral": true,
+  "ot": false
+ },
+ "401921886": {
+  "as": 76,
+  "away": "Michigan State Spartans",
+  "away_abbr": "MSU",
+  "date": "2026-12-10T01:42Z",
+  "h1a": 34,
+  "h1h": 29,
+  "home": "Maryland Terrapins",
+  "home_abbr": "MD",
+  "hs": 66,
   "neutral": false,
   "ot": false
  },
@@ -493,6 +545,19 @@
   "neutral": false,
   "ot": false
  },
+ "401929188": {
+  "as": 55,
+  "away": "Incarnate Word Cardinals",
+  "away_abbr": "UIW",
+  "date": "2026-12-10T02:00Z",
+  "h1a": 29,
+  "h1h": 45,
+  "home": "Gonzaga Bulldogs",
+  "home_abbr": "GONZ",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401931656": {
   "as": 65,
   "away": "Voorhees Tigers",
@@ -516,6 +581,19 @@
   "home": "Grambling Tigers",
   "home_abbr": "GRAM",
   "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401937682": {
+  "as": 59,
+  "away": "Western Oregon Wolves",
+  "away_abbr": "WORU",
+  "date": "2026-12-10T02:00Z",
+  "h1a": 27,
+  "h1h": 47,
+  "home": "Oregon Ducks",
+  "home_abbr": "ORE",
+  "hs": 92,
   "neutral": false,
   "ot": false
  },
