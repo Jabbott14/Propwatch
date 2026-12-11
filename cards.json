@@ -1744,10 +1744,12 @@
   "driver": "cbb band C, weighted ROI +6.2, raw 7-2; Pin 742 ($1,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "team": "CBU",
-  "pick": "CBU ML +660"
+  "pick": "CBU ML +660",
+  "final": "80-77",
+  "units_pl": 6.6
  },
  {
   "id": "2026-12-10-cbb-CBU@UTAH-total-over",
@@ -1763,10 +1765,12 @@
   "driver": "cbb band C, weighted ROI +5.1, raw 3-2; Pin 135 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "team": null,
-  "pick": "Over 134.5 (-115)"
+  "pick": "Over 134.5 (-115)",
+  "final": "80-77 (157)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-08-cbb-LMU@NEV-total-over",
@@ -1782,10 +1786,12 @@
   "driver": "cbb band C, weighted ROI +3.9, raw 2-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "team": null,
-  "pick": "Over 146.5 (-110)"
+  "pick": "Over 146.5 (-110)",
+  "final": "68-78 (146)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-cbb-LAM@PORT-total-under",
@@ -2459,6 +2465,46 @@
   "why_lean": null,
   "team": null,
   "pick": "Under 45.5 (-108)"
+ },
+ {
+  "id": "2026-12-11-nfl-CHI@MIA-moneyline-home",
+  "given": "2026-12-11T04:46Z",
+  "sport": "nfl",
+  "game": "Chicago Bears @ Miami Dolphins",
+  "kickoff": "2026-12-13T18:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Miami Dolphins",
+  "pick": "Miami Dolphins ML +980",
+  "line": null,
+  "price": 980,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 983",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-11-nfl-IND@PHI-moneyline-away",
+  "given": "2026-12-11T04:46Z",
+  "sport": "nfl",
+  "game": "Indianapolis Colts @ Philadelphia Eagles",
+  "kickoff": "2026-12-13T18:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts ML +116",
+  "line": null,
+  "price": 116,
+  "group": "LEAN",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 139",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+3.8",
+  "why_lean": "rule 3 retrace +3.8 (via board); market gate: moneyline has no forward record"
  },
  {
   "id": "2026-12-08-nfl-LAC@LV-spread-away",
