@@ -51,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401918060": {
+  "as": 62,
+  "away": "SE Louisiana Lions",
+  "away_abbr": "SELA",
+  "date": "2026-12-11T03:00Z",
+  "h1a": 26,
+  "h1h": 34,
+  "home": "California Golden Bears",
+  "home_abbr": "CAL",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401918459": {
   "as": 69,
   "away": "William & Mary Tribe",
@@ -61,6 +74,19 @@
   "home": "Delaware Blue Hens",
   "home_abbr": "DEL",
   "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401920161": {
+  "as": 81,
+  "away": "Cal State Fullerton Titans",
+  "away_abbr": "CSUF",
+  "date": "2026-12-11T02:00Z",
+  "h1a": 31,
+  "h1h": 24,
+  "home": "Idaho State Bengals",
+  "home_abbr": "IDST",
+  "hs": 51,
   "neutral": false,
   "ot": false
  },
