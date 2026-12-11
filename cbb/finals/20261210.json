@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911341": {
+  "as": 68,
+  "away": "Air Force Falcons",
+  "away_abbr": "AF",
+  "date": "2026-12-11T01:00Z",
+  "h1a": 27,
+  "h1h": 38,
+  "home": "Austin Peay Governors",
+  "home_abbr": "APSU",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
  "401917565": {
   "as": 79,
   "away": "Lamar Cardinals",
@@ -77,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920852": {
+  "as": 75,
+  "away": "UNC Asheville Bulldogs",
+  "away_abbr": "UNCA",
+  "date": "2026-12-11T01:00Z",
+  "h1a": 36,
+  "h1h": 40,
+  "home": "St. Thomas Tommies",
+  "home_abbr": "STMN",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401920926": {
   "as": 60,
   "away": "Mount St. Mary's Mountaineers",
@@ -87,6 +113,19 @@
   "home": "Coppin State Eagles",
   "home_abbr": "COPP",
   "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401921100": {
+  "as": 59,
+  "away": "Nicholls Colonels",
+  "away_abbr": "NICH",
+  "date": "2026-12-11T01:00Z",
+  "h1a": 35,
+  "h1h": 47,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
@@ -129,6 +168,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925944": {
+  "as": 79,
+  "away": "Justice Lions",
+  "away_abbr": "JUS",
+  "date": "2026-12-11T02:00Z",
+  "h1a": 37,
+  "h1h": 61,
+  "home": "Utah Tech Trailblazers",
+  "home_abbr": "UTU",
+  "hs": 110,
+  "neutral": false,
+  "ot": false
+ },
  "401926205": {
   "as": 46,
   "away": "Bluefield Ramblin' Rams",
@@ -139,6 +191,32 @@
   "home": "VMI Keydets",
   "home_abbr": "VMI",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401927394": {
+  "as": 71,
+  "away": "Loyola Chicago Ramblers",
+  "away_abbr": "LUC",
+  "date": "2026-12-11T01:00Z",
+  "h1a": 41,
+  "h1h": 26,
+  "home": "Howard Bison",
+  "home_abbr": "HOW",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
+ "401927868": {
+  "as": 68,
+  "away": "Nelson American Indian Warriors",
+  "away_abbr": "NAIC",
+  "date": "2026-12-11T01:00Z",
+  "h1a": 44,
+  "h1h": 40,
+  "home": "Northern Arizona Lumberjacks",
+  "home_abbr": "NAU",
+  "hs": 82,
   "neutral": false,
   "ot": false
  }
