@@ -11,5 +11,18 @@
   "hs": 88,
   "neutral": false,
   "ot": false
+ },
+ "401926205": {
+  "as": 46,
+  "away": "Bluefield Ramblin' Rams",
+  "away_abbr": "BLU",
+  "date": "2026-12-10T23:00Z",
+  "h1a": 23,
+  "h1h": 36,
+  "home": "VMI Keydets",
+  "home_abbr": "VMI",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
  }
 }
