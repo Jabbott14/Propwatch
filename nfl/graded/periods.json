@@ -49821,5 +49821,638 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -122
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 116,
+     "under": -140
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 116,
+     "under": -140
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 116,
+     "under": -140
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 10.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "home": 128,
+     "away": -158
+    },
+    "odds": {
+     "home": 128,
+     "away": -158
+    },
+    "open": 124,
+    "open_odds": {
+     "home": 124,
+     "away": -152
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "home": 124,
+     "away": -152
+    },
+    "odds": {
+     "home": 124,
+     "away": -152
+    },
+    "open": 124,
+    "open_odds": {
+     "home": 124,
+     "away": -152
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -158,
+    "odds": -158,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "home": 200,
+     "away": -250
+    },
+    "odds": {
+     "home": 200,
+     "away": -250
+    },
+    "open": 176,
+    "open_odds": {
+     "home": 176,
+     "away": -220
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_price": "home"
+    },
+    "move": 24,
+    "pin": 173,
+    "pin_lim": 10000,
+    "edge_pct": 6.5
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "home": 176,
+     "away": -220
+    },
+    "odds": {
+     "home": 176,
+     "away": -220
+    },
+    "open": 176,
+    "open_odds": {
+     "home": 176,
+     "away": -220
+    },
+    "calls": {
+     "pin_price": "home"
+    },
+    "pin": 164,
+    "pin_lim": 500,
+    "edge_pct": 1.47
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "home",
+    "line": 176,
+    "odds": 176,
+    "res": "W",
+    "units": 1.76,
+    "took_default": false,
+    "clv": -2.9
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -250,
+    "odds": -250,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 200,
+    "odds": 200,
+    "res": "W",
+    "units": 2.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 3.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -115,
+     "away": -105
+    },
+    "open": 3.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 3.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 3.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 3.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": 114,
+     "under": -146
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -104,
+     "under": -122
+    },
+    "calls": {},
+    "pin": 7.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -146,
+    "res": "W",
+    "units": 0.685,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0,
+    "pin": 19.5,
+    "pin_lim": 5000
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 110,
+     "under": -130
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 20.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "home": 130,
+     "away": -152
+    },
+    "odds": {
+     "home": 130,
+     "away": -152
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -166
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -12
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "home": 142,
+     "away": -166
+    },
+    "odds": {
+     "home": 142,
+     "away": -166
+    },
+    "open": 142,
+    "open_odds": {
+     "home": 142,
+     "away": -166
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 130,
+    "odds": 130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -118,
+     "under": -108
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 18.5,
+    "open_odds": {
+     "over": -115,
+     "under": -105
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": {
+     "over": 18.5,
+     "under": 18.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 18.5,
+    "open_odds": {
+     "over": -115,
+     "under": -105
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
  }
 ]
