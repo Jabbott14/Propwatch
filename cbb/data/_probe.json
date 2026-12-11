@@ -10,7 +10,7 @@
  "pin_leagues": [
   {
    "id": 493,
-   "n": 10,
+   "n": 14,
    "name": "NCAA"
   },
   {
@@ -19,12 +19,12 @@
    "name": "Philippines - NCAA"
   }
  ],
- "run_utc": "2026-12-11T13:38:42Z",
+ "run_utc": "2026-12-11T18:59:30Z",
  "tried": [
   {
-   "bytes": 362864,
+   "bytes": 414753,
    "kind": "fd_lobby",
-   "score": 20,
+   "score": 31,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>"
   },
   {
@@ -46,13 +46,13 @@
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaa-basketball-men&_ak=<ak>"
   },
   {
-   "bytes": 320535,
+   "bytes": 322617,
    "kind": "actionnet",
    "score": 14,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261211"
   },
   {
-   "bytes": 320535,
+   "bytes": 322617,
    "kind": "actionnet",
    "score": 14,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261211"
