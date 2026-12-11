@@ -1922,6 +1922,26 @@
   "pick": "New England Patriots ML +194"
  },
  {
+  "id": "2026-12-10-nfl-MIN@NE-1h_total-under",
+  "given": "2026-12-11T00:40Z",
+  "sport": "nfl",
+  "game": "Minnesota Vikings @ New England Patriots",
+  "kickoff": "2026-12-11T01:15:00Z",
+  "market": "1h|total",
+  "side": "under",
+  "team": null,
+  "pick": "1H Under 19.5 (+100)",
+  "line": 19.5,
+  "price": 100,
+  "group": "LEAN",
+  "driver": "HAND-BUILT from nfl/PERIODS_BOARD.md (cardlog.py gen covers full-game markets only). follow_move->under; periods FORWARD/CLOSE 187-137-7, +10.3% ROI, n=331. FanDuel 20.5 -> 19.5 onto Pinnacle 19.5, Pin limit $3,000. Single signal. Live FD 00:31Z 19.5 +100.",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "single-signal period market; Pinnacle limit $3,000; FanDuel already converged onto Pinnacle's number. cardlog.py cannot grade period markets -- grade by hand from the 1H score."
+ },
+ {
   "id": "2026-12-10-nfl-MIN@NE-spread-home",
   "given": "2026-12-10T01:45Z",
   "sport": "nfl",
