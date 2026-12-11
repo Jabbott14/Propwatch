@@ -114641,5 +114641,205 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tj hockenson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 250,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2894,
+    "edge_pct": 1.27,
+    "td_open_odds": 260,
+    "td_move_pp": 0.8
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 260,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 250,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tommy devito",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 850,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1168,
+    "edge_pct": 11.0,
+    "td_open_odds": 650,
+    "td_move_pp": -2.8
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 850,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "corey kiner",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 850,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1099,
+    "edge_pct": 4.43,
+    "td_open_odds": 700,
+    "td_move_pp": -2.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 700,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 850,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "kirk cousins",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1100,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.0946,
+    "edge_pct": 13.57,
+    "td_open_odds": 1100,
+    "td_move_pp": 0.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1100,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1100,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1100,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
