@@ -114644,6 +114644,848 @@
  },
  {
   "game": "Minnesota Vikings @ New England Patriots",
+  "player": "kirk cousins",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 112,
+     "under": -146
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4658,
+    "juice_c": [
+     -24,
+     36
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 1.5,
+    "odds": {
+     "over": 136,
+     "under": -182
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tommy devito",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 163.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 172.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 180.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 174.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4957,
+    "pin_gap": -2.0,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 180.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 180.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 172.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 172.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tommy devito",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -235,
+     "under": 175
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 3000,
+    "fair_over": 0.6516,
+    "juice_c": [
+     -15,
+     13
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 0.5,
+    "odds": {
+     "over": -220,
+     "under": 162
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -235,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "kirk cousins",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 266.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 238.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 235.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 240.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4913,
+    "pin_gap": -2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 235.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 235.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 238.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 238.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "justin jefferson",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 6.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4658,
+    "edge_pct": 1.54,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 6.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 7.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 7.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "aaron jones",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3632,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "aaron jones",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 33.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.47,
+    "pin_gap": -1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 8.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tj hockenson",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4355,
+    "juice_c": [
+     232,
+     -44
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 4.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -158,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "jordan addison",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 60.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 41.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 40.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4913,
+    "pin_gap": 1.0,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 41.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 41.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "jordan addison",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4208,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 2.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tj hockenson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 39.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 47.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 40.5,
+    "pin_lim": 5000,
+    "fair_over": 0.487,
+    "pin_gap": -1.0,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 47.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 47.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 39.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 39.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "justin jefferson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 83.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 86.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 78.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 88.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4978,
+    "pin_gap": -2.0,
+    "move_pts": 8.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 78.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 78.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 86.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 86.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "jordan mason",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 38.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 50.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 47.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 48.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5,
+    "pin_gap": 2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 47.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 47.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 50.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 50.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tommy devito",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "rhamondre stevenson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 56.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 55.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4752,
+    "pin_gap": -2.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 56.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 56.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 53.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 53.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "aaron jones",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 35.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 34.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 35.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0428Z",
+    "line": 34.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 34.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 35.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
   "player": "tj hockenson",
   "stat": "anytime_td",
   "kickoff": "2026-12-11T01:15:00.000Z",
@@ -114837,6 +115679,738 @@
     "side": "over",
     "line": 0.5,
     "odds": 1100,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "rhamondre stevenson",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 136,
+     "under": -182
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4113,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 2.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 136,
+    "res": "W",
+    "units": 1.36
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "mack hollins",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5798,
+    "juice_c": [
+     14,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 2.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "mack hollins",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 30.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 29.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5043,
+    "pin_gap": 1.0,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "demario douglas",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -152,
+     "under": 114
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5392,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 3.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 114,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "hunter henry",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5162,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 3.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 104,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "romeo doubs",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 128,
+     "under": -172
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4013,
+    "juice_c": [
+     26,
+     -36
+    ]
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 2.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -172,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "hunter henry",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 43.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 27.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 21.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5087,
+    "pin_gap": 1.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 27.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 27.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "demario douglas",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 51.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 24.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5205,
+    "pin_gap": 2.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "romeo doubs",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 54.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 23.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 24.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4978,
+    "pin_gap": -1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "rhamondre stevenson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4773,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T0529Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tai felton",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 11.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4242,
+    "pin_gap": -2.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-10T0538Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 11.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "tai felton",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.316,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-10T0538Z",
+    "line": 1.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -188,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 140,
+    "res": "W",
+    "units": 1.4
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "cody white",
+  "stat": "receptions",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 162,
+     "under": -220
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-10T1720Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -192
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 142,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": -3.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 162,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Minnesota Vikings @ New England Patriots",
+  "player": "cody white",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-11T01:15:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-11T0114Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-10T1720Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 4.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "clv": -2.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
     "res": "L",
     "units": -1.0
    }
