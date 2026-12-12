@@ -1,0 +1,41 @@
+{
+ "401909520": {
+  "as": 79,
+  "away": "North Carolina Tar Heels",
+  "away_abbr": "UNC",
+  "date": "2026-12-12T17:00Z",
+  "h1a": 36,
+  "h1h": 32,
+  "home": "Georgetown Hoyas",
+  "home_abbr": "GTWN",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401916293": {
+  "as": 80,
+  "away": "UCF Knights",
+  "away_abbr": "UCF",
+  "date": "2026-12-12T17:00Z",
+  "h1a": 36,
+  "h1h": 42,
+  "home": "Indiana Hoosiers",
+  "home_abbr": "IU",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401920897": {
+  "as": 52,
+  "away": "Wisconsin Badgers",
+  "away_abbr": "WIS",
+  "date": "2026-12-12T17:00Z",
+  "h1a": 29,
+  "h1h": 31,
+  "home": "Villanova Wildcats",
+  "home_abbr": "VILL",
+  "hs": 60,
+  "neutral": true,
+  "ot": false
+ }
+}
