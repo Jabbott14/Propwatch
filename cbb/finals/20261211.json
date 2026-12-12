@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401909803": {
+  "as": 69,
+  "away": "Wichita State Shockers",
+  "away_abbr": "WICH",
+  "date": "2026-12-12T01:30Z",
+  "h1a": 36,
+  "h1h": 36,
+  "home": "Kansas State Wildcats",
+  "home_abbr": "KSU",
+  "hs": 75,
+  "neutral": true,
+  "ot": false
+ },
+ "401911402": {
+  "as": 84,
+  "away": "Grand Canyon Lopes",
+  "away_abbr": "GCU",
+  "date": "2026-12-12T01:00Z",
+  "h1a": 38,
+  "h1h": 31,
+  "home": "Memphis Tigers",
+  "home_abbr": "MEM",
+  "hs": 78,
+  "neutral": false,
+  "ot": true
+ },
  "401911710": {
   "as": 70,
   "away": "Tennessee State Tigers",
@@ -50,6 +76,19 @@
   "hs": 80,
   "neutral": false,
   "ot": false
+ },
+ "401924923": {
+  "as": 84,
+  "away": "Wyoming Cowboys",
+  "away_abbr": "WYO",
+  "date": "2026-12-12T01:00Z",
+  "h1a": 38,
+  "h1h": 34,
+  "home": "Colorado State Rams",
+  "home_abbr": "CSU",
+  "hs": 88,
+  "neutral": false,
+  "ot": true
  },
  "401925928": {
   "as": 76,
