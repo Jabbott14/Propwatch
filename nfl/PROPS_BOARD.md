@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-12 06:12 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-12 08:13 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -61,7 +61,7 @@ This is analysis, not picks.
 | Sun 13:00 | Carnell Tate | receptions | over | 5.5 | 5.5 | 5.5 |  | $250 | -158 | fd_juice->over (128-102 fit · 219-174 fwd) |
 | Sun 13:00 | Carnell Tate | recv_yds | over | 77.5 | 73.5 | 77.5 |  | $250 | -114 | fd_move->over (240-231 fit · 392-404 fwd) |
 | Sun 13:00 | Charlie Woerner | anytime_td | over | 0.5 | 0.5 |  |  |  | +700 | td_steam->over (9-24 fit · 15-45 fwd) |
-| Sun 13:00 | Chase Brown | receptions | under | 3.5 | 3.5 | 3.5 |  | $250 | -130 | fd_juice->under (128-102 fit · 219-174 fwd) |
+| Sun 13:00 | Chase Brown | receptions | under | 3.5 | 3.5 | 3.5 |  | $250 | -120 | fd_juice->under (128-102 fit · 219-174 fwd) |
 | Sun 13:00 | Chase Brown | rush_yds | under | 27.5 | 32.5 | 27.5 |  | $250 | -114 | fd_move->under (240-231 fit · 392-404 fwd) |
 | Sun 13:00 | Chris Godwin | recv_yds | under | 19.5 | 23.5 |  |  |  | -114 | fd_move->under (240-231 fit · 392-404 fwd) |
 | Sun 13:00 | Chris Godwin | receptions | under | 2.5 | 2.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 219-174 fwd) |
