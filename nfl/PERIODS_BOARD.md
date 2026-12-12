@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-12 06:08 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-12 08:12 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -134,7 +134,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sun 13:00 | Tennessee Titans @ Detroit Lions | 1h\|ml | home | -440 | -430 | -345 |  | $500 | -440 | follow_move->home (91-87-10 fit · 188-143-7 fwd); pin_price->away (5-12 fit · 10-19 fwd) |
+| Sun 13:00 | Tennessee Titans @ Detroit Lions | 1h\|ml | home | -440 | -430 | -346 |  | $500 | -440 | follow_move->home (91-87-10 fit · 188-143-7 fwd); pin_price->away (5-12 fit · 10-19 fwd) |
 | Sun 13:00 | Tennessee Titans @ Detroit Lions | 1h\|spread | home | -7.5 | -6.5 | -6.5 | -1.0 | $500 | 105 | follow_move->home (91-87-10 fit · 188-143-7 fwd); pin_value->away (53-47 fit · 42-58 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Cleveland Browns | 1h\|spread | away | 1.5 | -2.5 | -3.0 | 1.5 | $500 | -110 | follow_move->away (91-87-10 fit · 188-143-7 fwd); pin_value->home (53-47 fit · 42-58 fwd) |
 | Sun 13:00 | Chicago Bears @ Miami Dolphins | 1h\|total | under | 20.5 | 22.5 | 21.5 | -1.0 | $500 | -110 | follow_move->under (91-87-10 fit · 188-143-7 fwd); pin_value->over (53-47 fit · 42-58 fwd) |
