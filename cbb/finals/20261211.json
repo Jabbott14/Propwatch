@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917566": {
+  "as": 66,
+  "away": "Prairie View A&M Panthers",
+  "away_abbr": "PV",
+  "date": "2026-12-12T02:30Z",
+  "h1a": 28,
+  "h1h": 37,
+  "home": "San Diego Toreros",
+  "home_abbr": "USD",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
  "401918963": {
   "as": 49,
   "away": "UNC Greensboro Spartans",
@@ -89,6 +102,32 @@
   "hs": 88,
   "neutral": false,
   "ot": true
+ },
+ "401925016": {
+  "as": 90,
+  "away": "Lamar Cardinals",
+  "away_abbr": "LAM",
+  "date": "2026-12-12T02:30Z",
+  "h1a": 46,
+  "h1h": 67,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 117,
+  "neutral": false,
+  "ot": false
+ },
+ "401925883": {
+  "as": 60,
+  "away": "Montana State Bobcats",
+  "away_abbr": "MTST",
+  "date": "2026-12-12T03:00Z",
+  "h1a": 28,
+  "h1h": 44,
+  "home": "San Diego State Aztecs",
+  "home_abbr": "SDSU",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
  },
  "401925928": {
   "as": 76,
@@ -152,6 +191,19 @@
   "home": "Evansville Purple Aces",
   "home_abbr": "EVAN",
   "hs": 105,
+  "neutral": false,
+  "ot": false
+ },
+ "401927391": {
+  "as": 79,
+  "away": "Northern Iowa Panthers",
+  "away_abbr": "UNI",
+  "date": "2026-12-12T03:00Z",
+  "h1a": 39,
+  "h1h": 41,
+  "home": "UC Irvine Anteaters",
+  "home_abbr": "UCI",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
