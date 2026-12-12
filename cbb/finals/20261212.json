@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909746": {
+  "as": 101,
+  "away": "Tennessee Tech Golden Eagles",
+  "away_abbr": "TNTC",
+  "date": "2026-12-12T19:30Z",
+  "h1a": 41,
+  "h1h": 71,
+  "home": "Arizona Wildcats",
+  "home_abbr": "ARIZ",
+  "hs": 132,
+  "neutral": false,
+  "ot": false
+ },
  "401911048": {
   "as": 45,
   "away": "Purdue Fort Wayne Mastodons",
@@ -115,6 +128,19 @@
   "hs": 85,
   "neutral": true,
   "ot": true
+ },
+ "401916321": {
+  "as": 85,
+  "away": "Ohio State Buckeyes",
+  "away_abbr": "OSU",
+  "date": "2026-12-12T19:30Z",
+  "h1a": 40,
+  "h1h": 43,
+  "home": "Notre Dame Fighting Irish",
+  "home_abbr": "ND",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
  },
  "401917908": {
   "as": 59,
@@ -298,6 +324,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922227": {
+  "as": 89,
+  "away": "North Florida Ospreys",
+  "away_abbr": "UNF",
+  "date": "2026-12-12T19:00Z",
+  "h1a": 47,
+  "h1h": 40,
+  "home": "South Dakota Coyotes",
+  "home_abbr": "SDAK",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401923309": {
   "as": 75,
   "away": "Boston University Terriers",
@@ -347,6 +386,19 @@
   "home": "Quinnipiac Bobcats",
   "home_abbr": "QUIN",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401925101": {
+  "as": 62,
+  "away": "Texas A&M-Corpus Christi Islanders",
+  "away_abbr": "AMCC",
+  "date": "2026-12-12T19:30Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "hs": 94,
   "neutral": false,
   "ot": false
  },
