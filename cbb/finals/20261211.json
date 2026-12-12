@@ -1,4 +1,17 @@
 {
+ "401906856": {
+  "as": 63,
+  "away": "Tennessee Volunteers",
+  "away_abbr": "TENN",
+  "date": "2026-12-12T01:00Z",
+  "h1a": 30,
+  "h1h": 39,
+  "home": "Purdue Boilermakers",
+  "home_abbr": "PUR",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
  "401911710": {
   "as": 70,
   "away": "Tennessee State Tigers",
@@ -38,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925928": {
+  "as": 76,
+  "away": "South Carolina State Bulldogs",
+  "away_abbr": "SCST",
+  "date": "2026-12-12T00:00Z",
+  "h1a": 29,
+  "h1h": 36,
+  "home": "Northern Kentucky Norse",
+  "home_abbr": "NKU",
+  "hs": 82,
+  "neutral": false,
+  "ot": true
+ },
  "401926231": {
   "as": 81,
   "away": "Denver Pioneers",
@@ -61,6 +87,19 @@
   "home": "Liberty Flames",
   "home_abbr": "LIB",
   "hs": 118,
+  "neutral": false,
+  "ot": false
+ },
+ "401927355": {
+  "as": 67,
+  "away": "North Carolina Central Eagles",
+  "away_abbr": "NCCU",
+  "date": "2026-12-12T00:30Z",
+  "h1a": 27,
+  "h1h": 40,
+  "home": "Drake Bulldogs",
+  "home_abbr": "DRKE",
+  "hs": 85,
   "neutral": false,
   "ot": false
  },
