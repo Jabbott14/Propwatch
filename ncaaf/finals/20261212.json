@@ -1,0 +1,32 @@
+{
+ "401862844": {
+  "as": 24,
+  "away": "Navy Midshipmen",
+  "away_abbr": "NAVY",
+  "away_grp": null,
+  "date": "2026-12-12T20:00Z",
+  "h1a": 17,
+  "h1h": 17,
+  "h2a": 7,
+  "h2h": 10,
+  "home": "Army Black Knights",
+  "home_abbr": "ARMY",
+  "home_grp": null,
+  "hs": 27,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   7,
+   10,
+   7,
+   0
+  ],
+  "qh": [
+   7,
+   10,
+   0,
+   10
+  ]
+ }
+}
