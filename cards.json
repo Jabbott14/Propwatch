@@ -1807,10 +1807,12 @@
   "driver": "cbb band C, weighted ROI +3.3, raw 4-2; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "team": null,
-  "pick": "Under 162.5 (-110)"
+  "pick": "Under 162.5 (-110)",
+  "final": "79-88 (167)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-cbb-ISU@IOWA-total-over",
@@ -1826,10 +1828,12 @@
   "driver": "cbb band C, weighted ROI +3.3, raw 2-0; Pin 133 ($250)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "team": null,
-  "pick": "Over 132.5 (-115)"
+  "pick": "Over 132.5 (-115)",
+  "final": "73-61 (134)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-10-cbb-LBSU@ILST-total-under",
@@ -1845,10 +1849,12 @@
   "driver": "cbb band C, weighted ROI +2.6, raw 5-1; Pin 140.5 ($250)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "why_lean": "band C: weighted ROI below +20%",
   "team": null,
-  "pick": "Under 140.5 (-114)"
+  "pick": "Under 140.5 (-114)",
+  "final": "54-78 (132)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-10-cbb-WM@DEL-moneyline-away",
@@ -1864,10 +1870,12 @@
   "driver": "cbb band C, weighted ROI +6.7, raw 3-0; Pin -140 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "team": "WM",
-  "pick": "WM ML -122"
+  "pick": "WM ML -122",
+  "final": "69-84",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-cbb-AFA@PEAY-moneyline-home",
@@ -1883,10 +1891,12 @@
   "driver": "cbb band C, weighted ROI +6.7, raw 3-2; Pin -338 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "team": "PEAY",
-  "pick": "PEAY ML -295"
+  "pick": "PEAY ML -295",
+  "final": "68-76",
+  "units_pl": 0.339
  },
  {
   "id": "2026-12-10-cbb-AFA@PEAY-total-over",
@@ -1902,10 +1912,12 @@
   "driver": "cbb band C, weighted ROI +4.5, raw 6-2; Pin 164.5 ($250)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
   "team": null,
-  "pick": "Over 165.5 (-110)"
+  "pick": "Over 165.5 (-110)",
+  "final": "68-76 (144)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-08-nfl-MIN@NE-moneyline-home",
@@ -1921,11 +1933,13 @@
   "driver": "\u00a78 4 core follow_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 203",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "team": "New England Patriots",
-  "pick": "New England Patriots ML +194"
+  "pick": "New England Patriots ML +194",
+  "final": "10-9",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-nfl-MIN@NE-1h_total-under",
@@ -1961,11 +1975,13 @@
   "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin 4.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "New England Patriots",
-  "pick": "New England Patriots +4.5 (-105)"
+  "pick": "New England Patriots +4.5 (-105)",
+  "final": "10-9 (home -1)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-10-cbb-CSF@IDST-total-over",
@@ -1981,10 +1997,12 @@
   "driver": "cbb band C, weighted ROI +5.2, raw 6-1; Pin 167 ($250)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "why_lean": "band C: weighted ROI below +20%",
   "team": null,
-  "pick": "Over 166.5 (-115)"
+  "pick": "Over 166.5 (-115)",
+  "final": "81-51 (132)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-08-nfl-DEN@NYJ-spread-home",

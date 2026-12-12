@@ -5,42 +5,33 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-11T04:46Z
+Generated 2026-12-12T04:31Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            24-18  +3.60u  ROI +8.6%  hit 57.1%  n=42  (break-even ~52.4%)
+  total                            26-21  +2.35u  ROI +5.0%  hit 55.3%  n=47  (break-even ~52.4%)
   spread                           7-6  +0.48u  ROI +3.7%  hit 53.8%  n=13  (break-even ~52.4%)
-  moneyline                        3-3  +6.18u  ROI +103.0%  hit 50.0%  n=6  (break-even ~varies by price)
+  moneyline                        4-4  +5.52u  ROI +69.0%  hit 50.0%  n=8  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             31-23  +11.53u  ROI +21.4%  hit 57.4%  n=54
+  LEAN                             34-27  +9.62u  ROI +15.8%  hit 55.7%  n=61
 
 == NFL — by market (never pooled) ==
   total                            8-7  +0.08u  ROI +0.5%  hit 53.3%  n=15  (break-even ~52.4%)
-  spread                           4-1  +2.56u  ROI +51.1%  hit 80.0%  n=5  (break-even ~52.4%)
-  moneyline                        2-1  +3.66u  ROI +122.0%  hit 66.7%  n=3  (break-even ~varies by price)
+  spread                           5-1  +3.51u  ROI +58.5%  hit 83.3%  n=6  (break-even ~52.4%)
+  moneyline                        2-2  +2.66u  ROI +66.5%  hit 50.0%  n=4  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       6-3  +2.30u  ROI +25.6%  hit 66.7%  n=9
-  LEAN                             8-6  +4.00u  ROI +28.5%  hit 57.1%  n=14
+  LEAN                             9-7  +3.95u  ROI +24.7%  hit 56.2%  n=16
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 47
-  2026-12-10T21:00  LEAN       2026-12-10-cbb-LAM@PORT-total-under            Under 162.5 (-110)
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-ISU@IOWA-total-over             Over 132.5 (-115)
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-LBSU@ILST-total-under           Under 140.5 (-114)
-  2026-12-11T00:00  LEAN       2026-12-10-cbb-WM@DEL-moneyline-away           WM ML -122
-  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-moneyline-home         PEAY ML -295
-  2026-12-11T01:00  LEAN       2026-12-10-cbb-AFA@PEAY-total-over             Over 165.5 (-110)
-  2026-12-11T01:15  LEAN       2026-12-08-nfl-MIN@NE-moneyline-home           New England Patriots ML +194
+open: 38
   2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
-  2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-spread-home              New England Patriots +4.5 (-105)
-  2026-12-11T02:00  LEAN       2026-12-10-cbb-CSF@IDST-total-over             Over 166.5 (-115)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              Baltimore Ravens -2.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          Tennessee Titans ML +380
