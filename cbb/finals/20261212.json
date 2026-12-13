@@ -272,6 +272,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911462": {
+  "as": 64,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "date": "2026-12-13T03:00Z",
+  "h1a": 34,
+  "h1h": 37,
+  "home": "Nevada Wolf Pack",
+  "home_abbr": "NEV",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401911476": {
   "as": 71,
   "away": "Southern Utah Thunderbirds",
@@ -519,6 +532,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920140": {
+  "as": 70,
+  "away": "Whittier Poets",
+  "away_abbr": "WHTR",
+  "date": "2026-12-13T02:30Z",
+  "h1a": 31,
+  "h1h": 51,
+  "home": "Cal State Bakersfield Roadrunners",
+  "home_abbr": "CSUB",
+  "hs": 101,
+  "neutral": false,
+  "ot": false
+ },
  "401920162": {
   "as": 57,
   "away": "Cal State Fullerton Titans",
@@ -568,6 +594,19 @@
   "home": "Duquesne Dukes",
   "home_abbr": "DUQ",
   "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401920301": {
+  "as": 72,
+  "away": "North Dakota Fighting Hawks",
+  "away_abbr": "UND",
+  "date": "2026-12-13T03:00Z",
+  "h1a": 30,
+  "h1h": 41,
+  "home": "Cal State Northridge Matadors",
+  "home_abbr": "CSUN",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
@@ -1036,6 +1075,19 @@
   "home": "Boise State Broncos",
   "home_abbr": "BOIS",
   "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401925714": {
+  "as": 72,
+  "away": "Winthrop Eagles",
+  "away_abbr": "WIN",
+  "date": "2026-12-13T03:00Z",
+  "h1a": 33,
+  "h1h": 68,
+  "home": "Utah State Aggies",
+  "home_abbr": "USU",
+  "hs": 127,
   "neutral": false,
   "ot": false
  },
