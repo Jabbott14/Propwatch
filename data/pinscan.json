@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 21:54 UTC",
+ "generated": "2026-12-13 22:04 UTC",
  "hits": [
   {
    "game": "Buffalo Bills @ Green Bay Packers",
@@ -11,7 +11,7 @@
    "pin_limit": 20000,
    "pin_changes": 16,
    "last_change": "2026-12-13T1814Z",
-   "hours_since": 3.7,
+   "hours_since": 3.8,
    "move": 1.5,
    "live": true,
    "fresh": false,
