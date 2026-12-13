@@ -389,6 +389,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917570": {
+  "as": 65,
+  "away": "Santa Clara Broncos",
+  "away_abbr": "SCU",
+  "date": "2026-12-13T04:59Z",
+  "h1a": 35,
+  "h1h": 47,
+  "home": "Murray State Racers",
+  "home_abbr": "MUR",
+  "hs": 83,
+  "neutral": true,
+  "ot": false
+ },
  "401917908": {
   "as": 59,
   "away": "West Georgia Wolves",
@@ -1257,6 +1270,19 @@
   "home": "Tarleton State Texans",
   "home_abbr": "TAR",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401929007": {
+  "as": 55,
+  "away": "SE Louisiana Lions",
+  "away_abbr": "SELA",
+  "date": "2026-12-13T04:59Z",
+  "h1a": 20,
+  "h1h": 37,
+  "home": "Hawai'i Rainbow Warriors",
+  "home_abbr": "HAW",
+  "hs": 81,
   "neutral": false,
   "ot": false
  },
