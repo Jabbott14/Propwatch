@@ -3156,5 +3156,25 @@
   "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce)",
   "final": "72-127 (199)",
   "units_pl": 0.87
+ },
+ {
+  "id": "2026-12-13-nfl-KC@CIN-total-over",
+  "given": "2026-12-13T17:47Z",
+  "sport": "nfl",
+  "game": "Kansas City Chiefs @ Cincinnati Bengals",
+  "kickoff": "2026-12-13T18:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 47.5 (-105)",
+  "line": 47.5,
+  "price": -105,
+  "group": "LEAN",
+  "driver": "HAND-BUILT, outside \u00a78: Pinnacle total 46.5 -> 48.5 (12-10) -> 50 (12-13 14:14Z), held 6 changes, limit $2k -> $20k, over -108; FanDuel still 47.5 -- 2.5 pts behind Pinnacle. Board signals SPLIT; money with the public (60% tix / 74% money over), so not RLM.",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "not a \u00a78 qualifier (board 14:16Z built as Pinnacle crossed 50); flagged at 12:44 ET when Justin asked about the Bengals"
  }
 ]
