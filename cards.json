@@ -2663,6 +2663,26 @@
   "pick": "Los Angeles Chargers +2.5 (-100)"
  },
  {
+  "id": "2026-12-13-nfl-LAC@LV-total-under",
+  "given": "2026-12-13T07:45Z",
+  "sport": "nfl",
+  "game": "Los Angeles Chargers @ Las Vegas Raiders",
+  "kickoff": "2026-12-13T21:05:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 43.5 (-110)",
+  "line": 43.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin 43.5",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-08-nfl-LAR@SF-moneyline-away",
   "given": "2026-12-08T22:38Z",
   "sport": "nfl",

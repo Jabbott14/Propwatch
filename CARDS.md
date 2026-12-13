@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-13T03:19Z
+Generated 2026-12-13T07:45Z
 
 ```
 
@@ -30,7 +30,7 @@ Generated 2026-12-13T03:19Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 44
+open: 45
   2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
   2026-12-13T05:00  LEAN       2026-12-13-cbb-MURR@SCU-total-over             Over 167.5 (-115)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
@@ -65,6 +65,7 @@ open: 44
   2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-spread-away              Los Angeles Chargers +3 (-115)
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +130
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-spread-away              Los Angeles Chargers +2.5 (-100)
+  2026-12-13T21:05  CONVICTION 2026-12-13-nfl-LAC@LV-total-under              Under 43.5 (-110)
   2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +210
   2026-12-13T22:00  LEAN       2026-12-13-cbb-PEPP@SAC-total-over             Over 152.5 (-110)
   2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           Green Bay Packers ML +118
