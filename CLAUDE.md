@@ -230,7 +230,10 @@ Covers NFL and CBB (`python3 hypotheses.py nfl cbb`), each with its OWN core sig
 list. `weather.py` (Open-Meteo, runs in Actions) feeds NFL wind/cold/precip rows; graded
 games use OBSERVED weather. `ml.py` is a walk-forward logistic regression per sport x
 market -- first read 2026-12-13: CBB totals -0.5%, spreads -5.3%, moneylines -16.4%
-(i.e. the model finds nothing beyond the vig in CBB; NFL n=86 is noise). All three run
+(i.e. the model finds nothing beyond the vig in CBB; NFL n=86 is noise). `injuries.py` snapshots ESPN's NFL
+injury report every run (raw kept in `raw/espn_injuries/`, summary in `INJURIES.md`);
+ESPN serves only the CURRENT report, so injury history starts 2026-12-13 and anything
+built on it is forward-only. All of it runs
 in `hypotheses.yml` after every grader. Each hypothesis is a named rule with a frozen date; games before that date are
 DISCOVERY (in-sample, never a reason to bet), games after are FORWARD. Runs after every
 grade-nfl via `hypotheses.yml`, writes `nfl/HYPOTHESES.md`. To test an idea Justin raises,
