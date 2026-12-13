@@ -191,6 +191,41 @@ def scan(now=None):
             "move": round(move, 3), "live": bool(live), "fresh": age_h <= FRESH_H,
             "gap": round(gap, 3), "fd_now": fd_str, "fd_val": fd_val, "fd_odds": fd_odds,
         })
+    # GAP ONLY: Pinnacle and FanDuel disagree by >= 1 point with no move inside the held
+    # window (the move happened earlier, e.g. PIT@JAX: Pinnacle 38 all window, FanDuel
+    # 39.5). Reported so it is never invisible; not added to the card as PIN-GAP.
+    seen = {(h["game"], h["market"]) for h in hits}
+    for (away, home, mk, side), seq in pin.items():
+        if mk == "moneyline" or (f"{away} @ {home}", mk) in seen:
+            continue
+        A, H = abbr.get(away), abbr.get(home)
+        d = hist.get((A, H, mk, side if mk == "total" else abbr.get(side)))
+        if not d:
+            continue
+        last = d[max(d)]
+        try:
+            if dt.datetime.fromisoformat(last["st"].replace("Z", "+00:00")) <= now:
+                continue
+        except Exception:
+            continue
+        cur = seq[-1]
+        if mk == "total":
+            gap = (cur[1] - last["v"]) if side == "over" else (last["v"] - cur[1])
+        else:
+            gap = last["v"] - cur[1]
+        if gap < 1:
+            continue
+        age_h = (now - ts_dt(cur[0])).total_seconds() / 3600
+        hits.append({
+            "game": f"{away} @ {home}", "market": mk, "side": side, "kickoff": last["st"],
+            "pin_path": f"{cur[1]:g} (no move in window)", "pin_now": cur[1],
+            "pin_limit": cur[3], "pin_changes": len(seq) - 1, "last_change": cur[0],
+            "hours_since": round(age_h, 1), "move": 0.0, "live": True, "fresh": False,
+            "gap": round(gap, 3), "fd_now": f"{last['v']:g} ({last.get('odds')})",
+            "fd_val": last["v"], "fd_odds": last.get("odds"), "gap_only": True,
+        })
+        seen.add((f"{away} @ {home}", mk))
+
     def rank(x):
         return (not x["live"], -(x["gap"] > 0), not x["fresh"], -x["gap"], -x["move"])
     hits.sort(key=rank)
@@ -207,6 +242,8 @@ def label(h):
 
 
 def status(h):
+    if h.get("gap_only"):
+        return "GAP ONLY (old move)"
     if not h["live"]:
         return "SPENT (retraced)"
     if h["gap"] > 0:
@@ -241,7 +278,7 @@ def card_entries(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     out = []
     for h in scan(now):
-        if not (h["live"] and h["gap"] > 0):
+        if not (h["live"] and h["gap"] > 0) or h.get("gap_only"):
             continue
         a, _, hm = h["game"].partition(" @ ")
         mk = h["market"]
