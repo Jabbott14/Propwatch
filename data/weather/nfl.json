@@ -686,7 +686,7 @@
  },
  "291022": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
   "gust_mph": 9.2,
   "kickoff": "2026-12-11T01:15:00.000Z",
   "precip_in": 0,
@@ -696,33 +696,33 @@
  },
  "291023": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 18.0,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 18.3,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 53.2,
-  "wind_mph": 9.6
+  "temp_f": 55.5,
+  "wind_mph": 10.5
  },
  "291024": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 22.5,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 16.8,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 55.6,
-  "wind_mph": 11.1
+  "temp_f": 56.7,
+  "wind_mph": 9.9
  },
  "291025": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 18.7,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 15.0,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 56.2,
-  "wind_mph": 9.9
+  "temp_f": 57.4,
+  "wind_mph": 9.1
  },
  "291026": {
   "dome": true,
@@ -731,43 +731,43 @@
  },
  "291027": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 16.3,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 8.0,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 58.9,
-  "wind_mph": 6.5
+  "temp_f": 56.2,
+  "wind_mph": 3.1
  },
  "291028": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 18.3,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 20.3,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 52.7,
-  "wind_mph": 8.3
+  "temp_f": 55.1,
+  "wind_mph": 9.9
  },
  "291029": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 26.0,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 25.9,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 81.1,
-  "wind_mph": 15.8
+  "temp_f": 80.9,
+  "wind_mph": 16.7
  },
  "291030": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 17.8,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 15.7,
   "kickoff": "2026-12-13T18:00:00.000Z",
-  "precip_in": 0.03,
+  "precip_in": 0,
   "src": "forecast",
-  "temp_f": 49.3,
-  "wind_mph": 9.0
+  "temp_f": 49.1,
+  "wind_mph": 8.9
  },
  "291031": {
   "dome": true,
@@ -776,53 +776,53 @@
  },
  "291032": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 11.5,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 11.0,
   "kickoff": "2026-12-13T21:25:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 58.2,
-  "wind_mph": 8.0
+  "temp_f": 57.7,
+  "wind_mph": 7.6
  },
  "291033": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 12.0,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 7.8,
   "kickoff": "2026-12-13T21:25:00.000Z",
-  "precip_in": 0.06,
+  "precip_in": 0,
   "src": "forecast",
-  "temp_f": 47.9,
-  "wind_mph": 5.3
+  "temp_f": 45.6,
+  "wind_mph": 5.0
  },
  "291034": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 14.1,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 8.1,
   "kickoff": "2026-12-13T18:00:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 49.0,
-  "wind_mph": 3.9
+  "temp_f": 48.0,
+  "wind_mph": 4.0
  },
  "291035": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 13.5,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 15.1,
   "kickoff": "2026-12-14T01:20:00.000Z",
   "precip_in": 0,
   "src": "forecast",
-  "temp_f": 25.3,
-  "wind_mph": 4.3
+  "temp_f": 30.8,
+  "wind_mph": 6.4
  },
  "291036": {
   "dome": false,
-  "fetched": "2026-12-13T13:56:30.661193+00:00",
-  "gust_mph": 12.7,
+  "fetched": "2026-12-13T21:18:51.559021+00:00",
+  "gust_mph": 6.3,
   "kickoff": "2026-12-15T01:15:00.000Z",
-  "precip_in": 0.18,
+  "precip_in": 0.12,
   "src": "forecast",
-  "temp_f": 62.2,
-  "wind_mph": 6.8
+  "temp_f": 64.9,
+  "wind_mph": 3.3
  },
  "291123": {
   "dome": true,
