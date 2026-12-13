@@ -1,48 +1,57 @@
-"""Named-hypothesis tracker for NFL sides and totals.
+"""Named-hypothesis tracker for NFL and CBB sides and totals.
 
-Why this exists: the scorecard grades the signals the system already has. Nothing
+    python3 hypotheses.py nfl     -> nfl/HYPOTHESES.md, nfl/graded/hypotheses.json
+    python3 hypotheses.py cbb     -> cbb/HYPOTHESES.md, cbb/graded/hypotheses.json
+
+Why this exists: the scorecards grade the signals the system already has. Nothing
 tested NEW ideas -- combinations (fade the public AND sharp money), splits (is the
-totals edge really an UNDER edge?), or timing (early vs close). This file is where a
-new idea gets written down, frozen, and then has to earn a forward record.
+totals edge really an UNDER edge?), timing (early vs close), or outside data (weather).
+This file is where a new idea gets written down, frozen, and then has to earn a
+forward record.
 
 Rules, so this does not become a machine for finding noise:
-  * A hypothesis is a named function, added to HYPOTHESES with the date it was frozen.
-  * Every game BEFORE its frozen date is DISCOVERY: the idea was written after seeing
-    those results, so they are in-sample no matter how good they look.
-  * Only games AFTER the frozen date are FORWARD. Only FORWARD can promote anything.
-  * Graded at the logged line and price of that snapshot, by market, never pooled.
-  * Changing a hypothesis's definition means a new name and a new frozen date.
-
-Reads nfl/graded/games.json. Writes nfl/HYPOTHESES.md and nfl/graded/hypotheses.json.
+  * A hypothesis is a named rule with the date it was frozen.
+  * Every game BEFORE its frozen date is DISCOVERY: the idea was written after those
+    results existed, so they are in-sample no matter how good they look.
+  * Only games ON OR AFTER the frozen date are FORWARD. Only FORWARD can promote.
+  * Graded at the snapshot's own line and price, by market, never pooled.
+  * Changing a definition means a new name and a new frozen date.
+  * Signals are per SPORT. pin_move is the best NFL totals signal and negative in CBB;
+    never port a list across sports (CLAUDE.md, "SPORT before signal").
 """
-import json, datetime as dt, collections, sys
+import json, os, sys, collections, datetime as dt
 
-GAMES = "nfl/graded/games.json"
-CORE = ("pin_move", "follow_move", "rlm", "rlm_quiet", "pin_rlm")
+SPORTS = {
+    "nfl": {"games": "nfl/graded/games.json", "out": "nfl",
+            "core": ("pin_move", "follow_move", "rlm", "rlm_quiet", "pin_rlm")},
+    # CBB core = the signals with positive forward ROI in some CBB market (CLAUDE.md
+    # table). follow_move and pin_move are deliberately absent: negative in CBB.
+    "cbb": {"games": "cbb/graded/games.json", "out": "cbb",
+            "core": ("pin_rlm", "money_delta", "consensus_gap", "rlm_ratio")},
+}
 MARKETS = ("total", "spread", "moneyline")
+WEATHER = "data/weather/nfl.json"
 
 
 # ------------------------------------------------------------------ helpers
-def sides(market):
-    return ("over", "under") if market == "total" else ("home", "away")
+def sides(mk):
+    return ("over", "under") if mk == "total" else ("home", "away")
 
 
-def other(market, s):
-    a, b = sides(market)
+def other(mk, s):
+    a, b = sides(mk)
     return b if s == a else a
 
 
-def public(snap, market, thresh):
-    """Side holding >= thresh % of TICKETS, or None."""
+def public(snap, mk, th):
     t = snap.get("tix") or {}
-    for s in sides(market):
-        if (t.get(s) or 0) >= thresh:
+    for s in sides(mk):
+        if (t.get(s) or 0) >= th:
             return s
     return None
 
 
 def sharp_gap(snap, s):
-    """Money % minus ticket % on side s. Positive = bigger bets than bettors."""
     m, t = snap.get("mny") or {}, snap.get("tix") or {}
     if m.get(s) is None or t.get(s) is None:
         return None
@@ -53,125 +62,167 @@ def calls(snap):
     return snap.get("calls") or {}
 
 
-def core_votes(snap, s):
-    return sum(1 for c in CORE if calls(snap).get(c) == s)
+def kickoff(g):
+    return g.get("kickoff") or g.get("tip") or ""
 
 
-# ------------------------------------------------------------------ hypotheses
-# Each: (name, frozen, markets, fn(snap, market) -> side or None, description)
-def h_side(side):
-    return lambda snap, mk: side if side in sides(mk) else None
+# ------------------------------------------------------------------ rule builders
+# Every rule is fn(ctx, game, snap, mk) -> side or None. ctx carries sport config.
+def r_side(side):
+    return lambda c, g, s, mk: side if side in sides(mk) else None
 
 
-def h_core_side(sig, side):
-    return lambda snap, mk: side if calls(snap).get(sig) == side else None
+def r_signal_side(sig, side):
+    return lambda c, g, s, mk: side if calls(s).get(sig) == side else None
 
 
-def h_fade_public(th):
-    def f(snap, mk):
-        p = public(snap, mk, th)
+def r_fade(th):
+    def f(c, g, s, mk):
+        p = public(s, mk, th)
         return other(mk, p) if p else None
     return f
 
 
-def h_fade_public_sharp(th, gap):
-    def f(snap, mk):
-        p = public(snap, mk, th)
-        if not p:
-            return None
-        s = other(mk, p)
-        g = sharp_gap(snap, s)
-        return s if g is not None and g >= gap else None
-    return f
-
-
-def h_sharp_buy(gap):
-    def f(snap, mk):
-        for s in sides(mk):
-            g = sharp_gap(snap, s)
-            if g is not None and g >= gap:
-                return s
+def r_sharp(gap):
+    def f(c, g, s, mk):
+        for sd in sides(mk):
+            x = sharp_gap(s, sd)
+            if x is not None and x >= gap:
+                return sd
         return None
     return f
 
 
-def h_sharp_buy_pin(gap):
-    def f(snap, mk):
-        s = h_sharp_buy(gap)(snap, mk)
-        return s if s and calls(snap).get("pin_move") == s else None
+def r_and(base, cond):
+    """base picks a side; cond(c, g, s, mk, side) must also hold."""
+    def f(c, g, s, mk):
+        sd = base(c, g, s, mk)
+        return sd if sd and cond(c, g, s, mk, sd) else None
     return f
 
 
-def h_fade_public_pin(th):
-    def f(snap, mk):
-        p = public(snap, mk, th)
-        if not p:
-            return None
-        s = other(mk, p)
-        return s if calls(snap).get("pin_move") == s else None
-    return f
+def c_signal(sig):
+    return lambda c, g, s, mk, sd: calls(s).get(sig) == sd
 
 
-def h_triple(th, gap):
-    """Fade the public + sharp money on the other side + Pinnacle moved there."""
-    def f(snap, mk):
-        s = h_fade_public_sharp(th, gap)(snap, mk)
-        return s if s and calls(snap).get("pin_move") == s else None
-    return f
+def c_sharp(gap):
+    return lambda c, g, s, mk, sd: (sharp_gap(s, sd) or -999) >= gap
 
 
-def h_consensus(k):
-    def f(snap, mk):
-        for s in sides(mk):
-            if core_votes(snap, s) >= k and core_votes(snap, other(mk, s)) == 0:
-                return s
+def r_consensus(k):
+    def f(c, g, s, mk):
+        for sd in sides(mk):
+            pro = sum(1 for x in c["core"] if calls(s).get(x) == sd)
+            con = sum(1 for x in c["core"] if calls(s).get(x) == other(mk, sd))
+            if pro >= k and con == 0:
+                return sd
         return None
     return f
 
 
+def r_steam(k):
+    """Totals: k+ other books moved the number one way, none the other. Market-wide
+    repricing, the classic definition of steam. Follow it."""
+    def f(c, g, s, mk):
+        b = s.get("books") or {}
+        up, dn = b.get("books_up") or 0, b.get("books_dn") or 0
+        if up >= k and dn == 0:
+            return "over"
+        if dn >= k and up == 0:
+            return "under"
+        return None
+    return f
+
+
+def r_weather(field, op, th, side):
+    def f(c, g, s, mk):
+        w = c["weather"].get(str(g.get("gid")))
+        if not w or w.get("dome") or w.get(field) is None:
+            return None
+        hit = w[field] >= th if op == ">=" else w[field] <= th
+        return side if hit else None
+    return f
+
+
+def r_dome(side):
+    def f(c, g, s, mk):
+        w = c["weather"].get(str(g.get("gid")))
+        return side if w and w.get("dome") else None
+    return f
+
+
+# ------------------------------------------------------------------ the register
 F0 = "2026-12-13"
-HYPOTHESES = [
-    # Base rates -- the sanity checks every other row is read against.
-    ("base_under", F0, ("total",), h_side("under"), "every under (base rate)"),
-    ("base_over", F0, ("total",), h_side("over"), "every over (base rate)"),
-    ("base_home", F0, ("spread", "moneyline"), h_side("home"), "every home side (base rate)"),
-    # Is the totals edge an UNDER edge?
-    *[(f"{c}_under", F0, ("total",), h_core_side(c, "under"), f"{c} when it says under")
-      for c in CORE],
-    *[(f"{c}_over", F0, ("total",), h_core_side(c, "over"), f"{c} when it says over")
-      for c in CORE],
-    # Fade the public.
-    ("fade_public_65", F0, MARKETS, h_fade_public(65), "against a side with >=65% of tickets"),
-    ("fade_public_75", F0, MARKETS, h_fade_public(75), "against a side with >=75% of tickets"),
-    # Sharp buys: money % well above ticket % on one side.
-    ("sharp_buy_10", F0, MARKETS, h_sharp_buy(10), "money% - tickets% >= 10 on a side"),
-    ("sharp_buy_15", F0, MARKETS, h_sharp_buy(15), "money% - tickets% >= 15 on a side"),
-    # Combinations.
-    ("fade65+sharp10", F0, MARKETS, h_fade_public_sharp(65, 10),
-     "fade >=65% public AND money-ticket gap >=10 on our side"),
-    ("fade65+pin", F0, MARKETS, h_fade_public_pin(65),
-     "fade >=65% public AND Pinnacle moved to our side"),
-    ("sharp10+pin", F0, MARKETS, h_sharp_buy_pin(10),
-     "money-ticket gap >=10 AND Pinnacle moved to that side"),
-    ("fade65+sharp10+pin", F0, MARKETS, h_triple(65, 10),
-     "all three: fade public, sharp money, Pinnacle moved"),
-    # How many core signals agree, with none against.
-    ("consensus_3", F0, MARKETS, h_consensus(3), ">=3 core signals agree, 0 against"),
-    ("consensus_4", F0, MARKETS, h_consensus(4), ">=4 core signals agree, 0 against"),
-]
+
+
+def hypotheses(sport, core):
+    H = [
+        ("base_under", F0, ("total",), r_side("under"), "every under (base rate)"),
+        ("base_over", F0, ("total",), r_side("over"), "every over (base rate)"),
+        ("base_home", F0, ("spread", "moneyline"), r_side("home"), "every home side (base rate)"),
+    ]
+    for c in core:
+        H += [(f"{c}_under", F0, ("total",), r_signal_side(c, "under"), f"{c} when it says under"),
+              (f"{c}_over", F0, ("total",), r_signal_side(c, "over"), f"{c} when it says over")]
+    H += [
+        ("fade_public_65", F0, MARKETS, r_fade(65), "against a side with >=65% of tickets"),
+        ("fade_public_75", F0, MARKETS, r_fade(75), "against a side with >=75% of tickets"),
+        ("sharp_buy_10", F0, MARKETS, r_sharp(10), "money% - tickets% >= 10 on a side"),
+        ("sharp_buy_15", F0, MARKETS, r_sharp(15), "money% - tickets% >= 15 on a side"),
+        ("fade65+sharp10", F0, MARKETS, r_and(r_fade(65), c_sharp(10)),
+         "fade >=65% public AND money-ticket gap >=10 on our side"),
+        ("fade65+pin", F0, MARKETS, r_and(r_fade(65), c_signal("pin_move")),
+         "fade >=65% public AND Pinnacle moved to our side"),
+        ("sharp10+pin", F0, MARKETS, r_and(r_sharp(10), c_signal("pin_move")),
+         "money-ticket gap >=10 AND Pinnacle moved to that side"),
+        ("fade65+sharp10+pin", F0, MARKETS,
+         r_and(r_and(r_fade(65), c_sharp(10)), c_signal("pin_move")),
+         "all three: fade public, sharp money, Pinnacle moved"),
+        ("consensus_3", F0, MARKETS, r_consensus(3), ">=3 core signals agree, 0 against"),
+        ("consensus_4", F0, MARKETS, r_consensus(4), ">=4 core signals agree, 0 against"),
+        # Claude's own, 2026-12-13, each with a stated mechanism.
+        ("steam_2", F0, ("total",), r_steam(2),
+         "2+ other books moved the total one way, none the other -- follow (market-wide repricing)"),
+        ("steam_3", F0, ("total",), r_steam(3), "same, 3+ books"),
+    ]
+    if sport == "nfl":
+        H += [
+            ("wind15_under", F0, ("total",), r_weather("wind_mph", ">=", 15, "under"),
+             "outdoor, sustained wind >=15 mph at kickoff -- under (passing and kicking suffer)"),
+            ("wind20_under", F0, ("total",), r_weather("wind_mph", ">=", 20, "under"), "same, >=20 mph"),
+            ("cold25_under", F0, ("total",), r_weather("temp_f", "<=", 25, "under"),
+             "outdoor, <=25F -- under"),
+            ("precip_under", F0, ("total",), r_weather("precip_in", ">=", 0.05, "under"),
+             "outdoor, measurable precipitation in the first 3 hours -- under"),
+            ("dome_over", F0, ("total",), r_dome("over"), "dome or closed roof -- over (base-rate check)"),
+            ("wind15+pin_under", F0, ("total",),
+             r_and(r_weather("wind_mph", ">=", 15, "under"), c_signal("pin_move")),
+             "wind >=15 mph AND Pinnacle moved the total down"),
+        ]
+    return H
 
 
 # ------------------------------------------------------------------ grading
-def american_units(odds, res):
+def score(g):
+    f = g.get("final")
+    if isinstance(f, dict):
+        return f.get("as"), f.get("hs")
+    try:
+        a, h = (int(x) for x in str(f).split("-"))
+        return a, h
+    except Exception:
+        return None, None
+
+
+def units(odds, res):
     if res == "W":
         return odds / 100 if odds > 0 else 100 / abs(odds)
     return -1.0 if res == "L" else 0.0
 
 
-def grade(game, mk, snap, side):
-    try:
-        a, h = (int(x) for x in str(game["final"]).split("-"))
-    except Exception:
+def grade(g, mk, snap, side):
+    a, h = score(g)
+    if a is None or h is None:
         return None
     line = (snap.get("line") or {}).get(side)
     odds = (snap.get("odds") or {}).get(side)
@@ -185,114 +236,106 @@ def grade(game, mk, snap, side):
     elif mk == "spread":
         if line is None:
             return None
-        marg = (h - a) if side == "home" else (a - h)
-        d = marg + line
+        d = ((h - a) if side == "home" else (a - h)) + line
         res = "P" if d == 0 else ("W" if d > 0 else "L")
     else:
-        if a == h:
-            res = "P"
-        else:
-            res = "W" if (h > a) == (side == "home") else "L"
-    return res, american_units(odds, res), odds
+        res = "P" if a == h else ("W" if (h > a) == (side == "home") else "L")
+    return res, units(odds, res), odds
 
 
-def breakeven(odds_list):
-    if not odds_list:
-        return None
-    imp = [(-o / (-o + 100)) if o < 0 else (100 / (o + 100)) for o in odds_list]
-    return 100 * sum(imp) / len(imp)
+def breakeven(odds):
+    imp = [(-o / (-o + 100)) if o < 0 else (100 / (o + 100)) for o in odds]
+    return 100 * sum(imp) / len(imp) if imp else None
 
 
-def run():
-    games = json.load(open(GAMES))
+def run(sport):
+    cfg = SPORTS[sport]
+    ctx = {"core": cfg["core"],
+           "weather": json.load(open(WEATHER)) if sport == "nfl" and os.path.exists(WEATHER) else {}}
+    H = hypotheses(sport, cfg["core"])
+    games = json.load(open(cfg["games"]))
     cells = collections.defaultdict(lambda: {"W": 0, "L": 0, "P": 0, "u": 0.0, "odds": []})
     for g in games:
-        if not g.get("final"):
+        if g.get("final") is None:
             continue
-        ko = (g.get("kickoff") or "")[:10]
-        for name, frozen, mks, fn, _ in HYPOTHESES:
+        ko = kickoff(g)[:10]
+        for name, frozen, mks, fn, _ in H:
             half = "FORWARD" if ko >= frozen else "DISCOVERY"
             for mk in mks:
                 for timing in ("close", "early"):
                     snap = (g["markets"].get(mk) or {}).get(timing)
                     if not snap:
                         continue
-                    side = fn(snap, mk)
-                    if not side:
-                        continue
-                    r = grade(g, mk, snap, side)
+                    sd = fn(ctx, g, snap, mk)
+                    r = grade(g, mk, snap, sd) if sd else None
                     if not r:
                         continue
-                    res, u, odds = r
+                    res, u, o = r
                     c = cells[(half, timing, name, mk)]
                     c[res] += 1
                     c["u"] += u
-                    c["odds"].append(odds)
-    return games, cells
+                    c["odds"].append(o)
+    return H, games, ctx, cells
 
 
-def fmt_rows(cells, half, timing):
-    rows = []
-    for (h, t, name, mk), c in cells.items():
-        if h != half or t != timing:
-            continue
-        n = c["W"] + c["L"]
-        if not n:
-            continue
-        hit = 100 * c["W"] / n
-        be = breakeven(c["odds"])
-        roi = 100 * c["u"] / (n + c["P"])
-        rows.append((mk, name, c, n, hit, be, roi))
-    order = {m: i for i, m in enumerate(MARKETS)}
-    names = [h[0] for h in HYPOTHESES]
-    rows.sort(key=lambda r: (order[r[0]], names.index(r[1])))
-    return rows
-
-
-def main():
-    games, cells = run()
+def write(sport, H, games, ctx, cells):
+    cfg = SPORTS[sport]
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    names = [h[0] for h in H]
     n_cells = len({(k[2], k[3]) for k in cells})
-    out = [
-        "# NFL hypotheses",
-        "",
-        f"Generated {now} from {len(games)} graded games. Written by `hypotheses.py`.",
-        "",
-        "New ideas, frozen on a date, graded at the snapshot's own line and price, by",
-        "market. **DISCOVERY rows are in-sample**: the idea was written after those games",
-        "were played, so a strong DISCOVERY row is a reason to watch, never to bet. Only",
-        "FORWARD rows (games after the frozen date) can promote anything.",
-        "",
-        f"**Multiple comparisons:** {n_cells} hypothesis x market cells here, each at two",
-        "timings. At z>=1.65 chance alone lights up about 1 in 20. Read accordingly.",
-        "",
-        "**Sanity check:** `base_under` + `base_over` must sum to the graded totals count and",
-        "sit near 50% each; `base_home` near 50% on spreads. If not, the grader is wrong.",
-        "",
-    ]
+    out = [f"# {sport.upper()} hypotheses", "",
+           f"Generated {now} from {len(games)} graded games. Written by `hypotheses.py {sport}`.", "",
+           "New ideas, frozen on a date, graded at the snapshot's own line and price, by market.",
+           "**DISCOVERY rows are in-sample** -- the idea was written after those games were",
+           "played. A strong DISCOVERY row is a reason to watch, never to bet. Only FORWARD rows",
+           "(games on or after the frozen date) can promote anything.", "",
+           f"**Multiple comparisons:** {n_cells} hypothesis x market cells, each at two timings.",
+           "At z>=1.65 chance alone lights up about 1 in 20.", "",
+           "**Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`",
+           "near 50% on spreads. If they do not, the grader is wrong, not the market.", ""]
+    if sport == "nfl":
+        w = ctx["weather"]
+        out += [f"Weather records held: {len(w)} "
+                f"({sum(1 for x in w.values() if x.get('dome'))} dome, "
+                f"{sum(1 for x in w.values() if x.get('src') == 'archive')} observed, "
+                f"{sum(1 for x in w.values() if x.get('src') == 'forecast')} forecast). "
+                "Graded games use OBSERVED weather, which is slightly better than a bettor "
+                "had at kickoff.", ""]
+    order = {m: i for i, m in enumerate(MARKETS)}
     for half in ("FORWARD", "DISCOVERY"):
         for timing in ("close", "early"):
-            rows = fmt_rows(cells, half, timing)
+            rows = []
+            for (h, t, name, mk), c in cells.items():
+                n = c["W"] + c["L"]
+                if h == half and t == timing and n:
+                    rows.append((order[mk], names.index(name), mk, name, c, n))
+            rows.sort()
             out += [f"## {half} -- {timing.upper()}", ""]
             if not rows:
                 out += ["_No graded games yet._", ""]
                 continue
             out += ["| market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |",
                     "|---|---|---|---|---|---|---|"]
-            for mk, name, c, n, hit, be, roi in rows:
-                out.append(f"| {mk} | {name} | {c['W']}-{c['L']}-{c['P']} | {hit:.1f} | "
-                           f"{be:.1f} | {c['u']:+.2f} | {roi:+.1f} |")
+            for _, _, mk, name, c, n in rows:
+                out.append(f"| {mk} | {name} | {c['W']}-{c['L']}-{c['P']} | {100*c['W']/n:.1f} | "
+                           f"{breakeven(c['odds']):.1f} | {c['u']:+.2f} | "
+                           f"{100*c['u']/(n+c['P']):+.1f} |")
             out.append("")
     out += ["## Definitions", "", "| hypothesis | frozen | markets | rule |", "|---|---|---|---|"]
-    for name, frozen, mks, _, desc in HYPOTHESES:
+    for name, frozen, mks, _, desc in H:
         out.append(f"| {name} | {frozen} | {', '.join(mks)} | {desc} |")
-    open("nfl/HYPOTHESES.md", "w").write("\n".join(out) + "\n")
-    json.dump({"generated": now,
-               "cells": [{"half": k[0], "timing": k[1], "hypothesis": k[2], "market": k[3],
-                          "W": v["W"], "L": v["L"], "P": v["P"], "units": round(v["u"], 3)}
-                         for k, v in sorted(cells.items())]},
-              open("nfl/graded/hypotheses.json", "w"), indent=1)
-    print(f"wrote nfl/HYPOTHESES.md ({len(cells)} cells)", file=sys.stderr)
+    open(f"{cfg['out']}/HYPOTHESES.md", "w").write("\n".join(out) + "\n")
+    json.dump({"generated": now, "cells": [
+        {"half": k[0], "timing": k[1], "hypothesis": k[2], "market": k[3],
+         "W": v["W"], "L": v["L"], "P": v["P"], "units": round(v["u"], 3)}
+        for k, v in sorted(cells.items())]},
+        open(f"{cfg['out']}/graded/hypotheses.json", "w"), indent=1)
+    print(f"{sport}: wrote {cfg['out']}/HYPOTHESES.md ({len(cells)} cells)", file=sys.stderr)
+
+
+def main():
+    for sport in (sys.argv[1:] or ["nfl", "cbb"]):
+        write(sport, *run(sport))
 
 
 if __name__ == "__main__":

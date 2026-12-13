@@ -1,14 +1,16 @@
 name: hypotheses
-# Grades every named hypothesis in hypotheses.py and commits nfl/HYPOTHESES.md. Free.
+# Weather collection, the named-hypothesis tracker and walk-forward ML. Free.
 #
-# Triggered by grade-nfl FINISHING (workflow_run), not by cron. watch.yml and props.yml
-# showed that GitHub delivers ~10% of hourly `schedule` events on this repo
-# (claude/propwatch-cron-delivery-defect-2026-12-11.md). workflow_run fires whenever the
-# grader does, so the table is never older than the graded games it reads.
+# Triggered by the graders FINISHING (workflow_run), not by cron: GitHub delivers ~10%
+# of hourly `schedule` events on this repo (claude/propwatch-cron-delivery-defect-
+# 2026-12-11.md). workflow_run fires whenever a grader does, so these tables are never
+# older than the graded games they read. One daily cron is a backstop only.
 on:
   workflow_run:
-    workflows: [grade-nfl]
+    workflows: [grade-nfl, grade-cbb]
     types: [completed]
+  schedule:
+    - cron: "17 14 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,16 +20,23 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: grade hypotheses
-        run: python3 hypotheses.py
+      - name: weather (Open-Meteo, NFL outdoor games)
+        run: python3 weather.py
+      - name: hypotheses
+        run: python3 hypotheses.py nfl cbb
+      - name: walk-forward ML
+        run: |
+          python3 -m pip install -q numpy
+          python3 ml.py
       - name: commit
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add nfl/HYPOTHESES.md nfl/graded/hypotheses.json
+          git add data/weather/nfl.json nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
+                  cbb/HYPOTHESES.md cbb/graded/hypotheses.json ML.md data/ml.json
           git diff --staged --quiet && exit 0
           git commit -q -m "hypotheses $(date -u +%FT%TZ)"
           for i in 1 2 3 4; do

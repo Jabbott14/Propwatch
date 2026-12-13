@@ -226,7 +226,12 @@ play" was wrong; run67's "won 38-20" was the *declined* side winning.
 ## New ideas go in `hypotheses.py`, frozen and dated
 
 Added 2026-12-13 because nothing tested NEW ideas -- only the signals already built.
-Each hypothesis is a named rule with a frozen date; games before that date are
+Covers NFL and CBB (`python3 hypotheses.py nfl cbb`), each with its OWN core signal
+list. `weather.py` (Open-Meteo, runs in Actions) feeds NFL wind/cold/precip rows; graded
+games use OBSERVED weather. `ml.py` is a walk-forward logistic regression per sport x
+market -- first read 2026-12-13: CBB totals -0.5%, spreads -5.3%, moneylines -16.4%
+(i.e. the model finds nothing beyond the vig in CBB; NFL n=86 is noise). All three run
+in `hypotheses.yml` after every grader. Each hypothesis is a named rule with a frozen date; games before that date are
 DISCOVERY (in-sample, never a reason to bet), games after are FORWARD. Runs after every
 grade-nfl via `hypotheses.yml`, writes `nfl/HYPOTHESES.md`. To test an idea Justin raises,
 add a row there -- never re-slice the scorecard by hand. Changing a definition means a

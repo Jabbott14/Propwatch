@@ -1,17 +1,19 @@
 # NFL hypotheses
 
-Generated 2026-12-13 07:55 UTC from 86 graded games. Written by `hypotheses.py`.
+Generated 2026-12-13 07:59 UTC from 86 graded games. Written by `hypotheses.py nfl`.
 
-New ideas, frozen on a date, graded at the snapshot's own line and price, by
-market. **DISCOVERY rows are in-sample**: the idea was written after those games
-were played, so a strong DISCOVERY row is a reason to watch, never to bet. Only
-FORWARD rows (games after the frozen date) can promote anything.
+New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
+**DISCOVERY rows are in-sample** -- the idea was written after those games were
+played. A strong DISCOVERY row is a reason to watch, never to bet. Only FORWARD rows
+(games on or after the frozen date) can promote anything.
 
-**Multiple comparisons:** 43 hypothesis x market cells here, each at two
-timings. At z>=1.65 chance alone lights up about 1 in 20. Read accordingly.
+**Multiple comparisons:** 43 hypothesis x market cells, each at two timings.
+At z>=1.65 chance alone lights up about 1 in 20.
 
-**Sanity check:** `base_under` + `base_over` must sum to the graded totals count and
-sit near 50% each; `base_home` near 50% on spreads. If not, the grader is wrong.
+**Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
+near 50% on spreads. If they do not, the grader is wrong, not the market.
+
+Weather records held: 0 (0 dome, 0 observed, 0 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
 
 ## FORWARD -- CLOSE
 
@@ -28,14 +30,14 @@ _No graded games yet._
 | total | base_under | 41-45-0 | 47.7 | 52.4 | -7.70 | -8.9 |
 | total | base_over | 45-41-0 | 52.3 | 52.3 | +0.09 | +0.1 |
 | total | pin_move_under | 21-10-0 | 67.7 | 52.5 | +8.93 | +28.8 |
-| total | follow_move_under | 19-9-0 | 67.9 | 52.5 | +8.20 | +29.3 |
-| total | rlm_under | 16-8-0 | 66.7 | 52.5 | +6.50 | +27.1 |
-| total | rlm_quiet_under | 14-6-0 | 70.0 | 52.4 | +6.72 | +33.6 |
-| total | pin_rlm_under | 7-2-0 | 77.8 | 52.8 | +4.28 | +47.5 |
 | total | pin_move_over | 21-10-0 | 67.7 | 52.6 | +9.11 | +29.4 |
+| total | follow_move_under | 19-9-0 | 67.9 | 52.5 | +8.20 | +29.3 |
 | total | follow_move_over | 16-7-0 | 69.6 | 52.4 | +7.70 | +33.5 |
+| total | rlm_under | 16-8-0 | 66.7 | 52.5 | +6.50 | +27.1 |
 | total | rlm_over | 1-1-0 | 50.0 | 52.2 | -0.07 | -3.7 |
+| total | rlm_quiet_under | 14-6-0 | 70.0 | 52.4 | +6.72 | +33.6 |
 | total | rlm_quiet_over | 1-1-0 | 50.0 | 52.2 | -0.07 | -3.7 |
+| total | pin_rlm_under | 7-2-0 | 77.8 | 52.8 | +4.28 | +47.5 |
 | total | fade_public_65 | 28-33-0 | 45.9 | 52.5 | -7.67 | -12.6 |
 | total | fade_public_75 | 10-15-0 | 40.0 | 52.5 | -5.97 | -23.9 |
 | total | sharp_buy_10 | 8-10-0 | 44.4 | 52.5 | -2.83 | -15.7 |
@@ -76,9 +78,9 @@ _No graded games yet._
 | total | base_under | 40-38-0 | 51.3 | 52.4 | -1.51 | -1.9 |
 | total | base_over | 38-40-0 | 48.7 | 52.3 | -5.21 | -6.7 |
 | total | pin_move_under | 5-7-0 | 41.7 | 52.8 | -2.54 | -21.2 |
-| total | pin_rlm_under | 1-0-0 | 100.0 | 51.2 | +0.95 | +95.2 |
 | total | pin_move_over | 3-6-0 | 33.3 | 52.5 | -3.23 | -35.9 |
 | total | follow_move_over | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
+| total | pin_rlm_under | 1-0-0 | 100.0 | 51.2 | +0.95 | +95.2 |
 | total | fade_public_65 | 23-32-0 | 41.8 | 52.4 | -10.99 | -20.0 |
 | total | fade_public_75 | 15-18-0 | 45.5 | 52.5 | -4.26 | -12.9 |
 | total | sharp_buy_10 | 13-11-0 | 54.2 | 52.5 | +0.63 | +2.6 |
@@ -115,14 +117,14 @@ _No graded games yet._
 | base_over | 2026-12-13 | total | every over (base rate) |
 | base_home | 2026-12-13 | spread, moneyline | every home side (base rate) |
 | pin_move_under | 2026-12-13 | total | pin_move when it says under |
-| follow_move_under | 2026-12-13 | total | follow_move when it says under |
-| rlm_under | 2026-12-13 | total | rlm when it says under |
-| rlm_quiet_under | 2026-12-13 | total | rlm_quiet when it says under |
-| pin_rlm_under | 2026-12-13 | total | pin_rlm when it says under |
 | pin_move_over | 2026-12-13 | total | pin_move when it says over |
+| follow_move_under | 2026-12-13 | total | follow_move when it says under |
 | follow_move_over | 2026-12-13 | total | follow_move when it says over |
+| rlm_under | 2026-12-13 | total | rlm when it says under |
 | rlm_over | 2026-12-13 | total | rlm when it says over |
+| rlm_quiet_under | 2026-12-13 | total | rlm_quiet when it says under |
 | rlm_quiet_over | 2026-12-13 | total | rlm_quiet when it says over |
+| pin_rlm_under | 2026-12-13 | total | pin_rlm when it says under |
 | pin_rlm_over | 2026-12-13 | total | pin_rlm when it says over |
 | fade_public_65 | 2026-12-13 | total, spread, moneyline | against a side with >=65% of tickets |
 | fade_public_75 | 2026-12-13 | total, spread, moneyline | against a side with >=75% of tickets |
@@ -134,3 +136,11 @@ _No graded games yet._
 | fade65+sharp10+pin | 2026-12-13 | total, spread, moneyline | all three: fade public, sharp money, Pinnacle moved |
 | consensus_3 | 2026-12-13 | total, spread, moneyline | >=3 core signals agree, 0 against |
 | consensus_4 | 2026-12-13 | total, spread, moneyline | >=4 core signals agree, 0 against |
+| steam_2 | 2026-12-13 | total | 2+ other books moved the total one way, none the other -- follow (market-wide repricing) |
+| steam_3 | 2026-12-13 | total | same, 3+ books |
+| wind15_under | 2026-12-13 | total | outdoor, sustained wind >=15 mph at kickoff -- under (passing and kicking suffer) |
+| wind20_under | 2026-12-13 | total | same, >=20 mph |
+| cold25_under | 2026-12-13 | total | outdoor, <=25F -- under |
+| precip_under | 2026-12-13 | total | outdoor, measurable precipitation in the first 3 hours -- under |
+| dome_over | 2026-12-13 | total | dome or closed roof -- over (base-rate check) |
+| wind15+pin_under | 2026-12-13 | total | wind >=15 mph AND Pinnacle moved the total down |
