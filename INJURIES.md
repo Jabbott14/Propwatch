@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-13 13:49 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -24,7 +24,7 @@ Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Beaux Collins | WR | Out | The Falcons ruled Collins (concussion) out for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports. |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports. |
 | Atlanta Falcons | Brian Robinson Jr. | RB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports. |
-| Atlanta Falcons | Kyle Pitts Sr. | TE | Questionable | Pitts (foot) was spotted at practice Friday after not practicing Thursday, Daniel Flick of The Atlanta Journal-Constitution reports. |
+| Atlanta Falcons | Kyle Pitts Sr. | TE | Questionable | Pitts (foot) is expected to play Sunday against the Browns, Ian Rapoport of NFL Network reports. |
 | Baltimore Ravens | Rashod Bateman | WR | Doubtful | Bateman (illness) is listed as doubtful for Sunday's game against the Buccaneers. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports. |
 | Baltimore Ravens | Olaivavega Ioane | G | Questionable | Ioane (hand) is questionable for Sunday's game against the Buccaneers. |
@@ -34,7 +34,7 @@ Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Darren Waller | TE | Questionable | Waller (knee) is listed as questionable for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports. |
 | Chicago Bears | Colston Loveland | TE | Out | Loveland (knee) has been ruled out for Sunday's contest in Miami. |
 | Chicago Bears | Hayden Large | TE | Injured Reserve | Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami. |
-| Chicago Bears | D'Andre Swift | RB | Questionable | Swift (knee) is listed as questionable for Sunday's contest at Miami. |
+| Chicago Bears | D'Andre Swift | RB | Questionable | Swift (knee) is not expected to play Sunday against the Dolphins, Adam Schefter of ESPN reports. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) remained sidelined at practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports. |
 | Dallas Cowboys | KaVontae Turpin | WR | Out | out |
 | Dallas Cowboys | Jonathan Mingo | WR | Out | out |
@@ -44,12 +44,12 @@ Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports. |
 | Denver Broncos | Caleb Lohner | TE | Injured Reserve | The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
-| Detroit Lions | Isiah Pacheco | RB | Questionable | The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans. |
-| Detroit Lions | Jahmyr Gibbs | RB | Questionable | Gibbs (ankle) is listed as questionable for Sunday's game against the Titans. |
+| Detroit Lions | Isiah Pacheco | RB | Questionable | With Jahmyr Gibbs (ankle) considered unlikely to play Sunday against the Titans, Ian Rapoport of NFL Network and Adam Schefter of ESPN note that Sione Vaki is expected to serve as the Lions' lead back, with Pacheco (back) -- who is listed as questionable for the contest -- also in line for carries if Gibbs is unavailable. |
+| Detroit Lions | Jahmyr Gibbs | RB | Questionable | Gibbs (ankle) is "unlikely to play" Sunday against the Titans, but the Lions "are holding out hope he feels good" during warmups, according to Ian Rapoport of NFL Network. |
 | Detroit Lions | DeAndre Carter | WR | Questionable | Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans. |
 | Detroit Lions | Seth McLaughlin | C | Questionable | questionable |
 | Green Bay Packers | Skyy Moore | WR | Out | Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports. |
-| Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (finger/ankle) is listed as questionable for Sunday's game against the Bills. |
+| Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (finger/ankle) is "good to go" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports. |
 | Green Bay Packers | Jacob Monk | C | Questionable | The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills. |
 | Green Bay Packers | Sean Rhyan | G | Questionable | Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports. |
 | Green Bay Packers | Aaron Banks | G | Questionable | Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports. |
@@ -66,7 +66,7 @@ Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Bhayshul Tuten | RB | Questionable | Tuten (ankle/foot) is listed as questionable for Monday's game versus the Steelers, Michael DiRocco of ESPN reports. |
 | Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs coach Andy Reid said Monday that Thornton is "doing good" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports. |
 | Las Vegas Raiders | Jackson Powers-Johnson | G | Injured Reserve | Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports. |
-| Las Vegas Raiders | Brock Bowers | TE | Questionable | Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports. |
+| Las Vegas Raiders | Brock Bowers | TE | Questionable | Bowers (ankle) "is expected to make his return and play" Sunday against the Chargers, Tom Pelissero of Netflix reports. |
 | Los Angeles Chargers | Kimani Vidal | RB | Out | Vidal (knee) has been ruled out for Sunday's game at Las Vegas. |
 | Los Angeles Chargers | Brenen Thompson | WR | Injured Reserve | The Chargers placed Thompson (hamstring) on injured reserve Saturday. |
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) didn't practice Friday and is listed as listed as questionable for Sunday's game against the Raiders. |
@@ -100,8 +100,8 @@ Fetched 2026-12-13 08:07 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday. |
 | Pittsburgh Steelers | Rico Dowdle | RB | Questionable | Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports. |
-| San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports. |
-| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports. |
+| San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | The 49ers are expecting Samuel (shoulder) to play Sunday against the Rams, per Adam Schefter of ESPN, but the wideout is slated to be tested pregame to make sure. |
+| San Francisco 49ers | Mike Evans | WR | Questionable | The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | Puni (knee) is questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports. |
 | Seattle Seahawks | Abraham Lucas | OT | Out | Lucas (ankle) has been ruled out for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Jadarian Price | RB | Injured Reserve | The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports. |
