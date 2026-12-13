@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-13 21:18 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-13 21:23 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -74,11 +74,11 @@ Fetched 2026-12-13 21:18 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Denver Broncos | Dallen Bentley | TE | Out | inactive |
 | Denver Broncos | Kage Casey | OT | Out | inactive |
 | Denver Broncos | Caleb Lohner | TE | Injured Reserve | The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports. |
-| Detroit Lions | Sione Vaki | RB | Out | Vaki (ribs/neck) won't return to Sunday's game against the Titans. |
 | Detroit Lions | Jahmyr Gibbs | RB | Out | Gibbs (ankle) is listed as inactive Sunday against the Titans. |
 | Detroit Lions | DeAndre Carter | WR | Out | Carter (abdomen) is inactive for Sunday's game against the Titans. |
 | Detroit Lions | Seth McLaughlin | C | Out | McLaughlin (back) is inactive for Sunday's game against the Titans. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
+| Detroit Lions | Sione Vaki | RB | Questionable | Vaki (ribs/neck) won't return to Sunday's game against the Titans. |
 | Detroit Lions | Blake Miller | OT | Questionable | Miller (knee) has been ruled out for the remainder of Sunday's game against the Titans. |
 | Green Bay Packers | Skyy Moore | WR | Out | Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports. |
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (finger/ankle) is "good to go" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports. |

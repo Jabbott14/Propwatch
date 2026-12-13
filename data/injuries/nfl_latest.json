@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T21:18:54.650656+00:00",
+ "fetched": "2026-12-13T21:23:10.636407+00:00",
  "n": 800,
  "rows": [
   {
@@ -2006,7 +2006,7 @@
    "team": "Detroit Lions",
    "player": "Sione Vaki",
    "pos": "RB",
-   "status": "Out",
+   "status": "Questionable",
    "detail": "Vaki (ribs/neck) won't return to Sunday's game against the Titans.",
    "date": "2026-12-13T21:01Z"
   },
@@ -4408,15 +4408,15 @@
    "pos": "WR",
    "status": "Out",
    "detail": "out",
-   "date": "2026-12-13T21:02Z"
+   "date": "2026-12-13T21:17Z"
   },
   {
    "team": "New Orleans Saints",
    "player": "Pete Werner",
    "pos": "LB",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-13T20:57Z"
+   "detail": "Werner (hamstring) is questionable to return to Sunday's game against the Panthers.",
+   "date": "2026-12-13T21:06Z"
   },
   {
    "team": "New Orleans Saints",
