@@ -1,0 +1,219 @@
+{
+ "ts": "2026-12-13T1834Z",
+ "signals": {
+  "Chicago Bears @ Miami Dolphins": {
+   "spread": {
+    "pin_open": 17.0,
+    "pin_now": 14.5,
+    "pin_moved": -2.5,
+    "retail_open": 16.5,
+    "retail_now": 20.5,
+    "retail_moved": 4.0,
+    "gap": 6.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 39.5,
+    "pin_now": 42.0,
+    "pin_moved": 2.5,
+    "retail_open": 40.5,
+    "retail_now": 46.5,
+    "retail_moved": 6.0,
+    "gap": 4.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Buffalo Bills @ Green Bay Packers": {
+   "total": {
+    "pin_open": 51.0,
+    "pin_now": 51.0,
+    "pin_moved": 0.0,
+    "retail_open": 51.5,
+    "retail_now": 51.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New Orleans Saints @ Carolina Panthers": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -17.5,
+    "pin_moved": -11.5,
+    "retail_open": -5.5,
+    "retail_now": -11.5,
+    "retail_moved": -6.0,
+    "gap": 6.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 45.5,
+    "pin_now": 51.5,
+    "pin_moved": 6.0,
+    "retail_open": 45.5,
+    "retail_now": 58.5,
+    "retail_moved": 13.0,
+    "gap": 7.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Seattle Seahawks": {
+   "spread": {
+    "pin_open": -10.0,
+    "pin_now": -10.0,
+    "pin_moved": 0.0,
+    "retail_open": -8.5,
+    "retail_now": -8.5,
+    "retail_moved": 0.0,
+    "gap": 1.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Denver Broncos @ New York Jets": {
+   "spread": {
+    "pin_open": 3.0,
+    "pin_now": -1.0,
+    "pin_moved": -4.0,
+    "retail_open": 2.5,
+    "retail_now": 2.5,
+    "retail_moved": 0.0,
+    "gap": 3.5,
+    "limit": 5000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 43.0,
+    "pin_now": 41.0,
+    "pin_moved": -2.0,
+    "retail_open": 43.5,
+    "retail_now": 41.5,
+    "retail_moved": -2.0,
+    "gap": 0.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Tampa Bay Buccaneers @ Baltimore Ravens": {
+   "spread": {
+    "pin_open": -2.5,
+    "pin_now": -4.0,
+    "pin_moved": -1.5,
+    "retail_open": -2.5,
+    "retail_now": -7.5,
+    "retail_moved": -5.0,
+    "gap": -3.5,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 43.5,
+    "pin_now": 45.0,
+    "pin_moved": 1.5,
+    "retail_open": 43.5,
+    "retail_now": 47.5,
+    "retail_moved": 4.0,
+    "gap": 2.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Pittsburgh Steelers @ Jacksonville Jaguars": {
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 38.0,
+    "pin_moved": 0.0,
+    "retail_open": 37.5,
+    "retail_now": 37.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Indianapolis Colts @ Philadelphia Eagles": {
+   "spread": {
+    "pin_open": -3.0,
+    "pin_now": 1.0,
+    "pin_moved": 4.0,
+    "retail_open": -2.5,
+    "retail_now": 1.5,
+    "retail_moved": 4.0,
+    "gap": 0.5,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 42.0,
+    "pin_now": 37.5,
+    "pin_moved": -4.5,
+    "retail_open": 42.5,
+    "retail_now": 36.5,
+    "retail_moved": -6.0,
+    "gap": -1.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Tennessee Titans @ Detroit Lions": {
+   "spread": {
+    "pin_open": -10.0,
+    "pin_now": -7.5,
+    "pin_moved": 2.5,
+    "retail_open": -9.5,
+    "retail_now": -11.5,
+    "retail_moved": -2.0,
+    "gap": -4.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 54.5,
+    "pin_now": 45.5,
+    "pin_moved": -9.0,
+    "retail_open": 53.5,
+    "retail_now": 49.5,
+    "retail_moved": -4.0,
+    "gap": 4.0,
+    "limit": 3333,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
