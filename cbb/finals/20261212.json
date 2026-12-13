@@ -64,6 +64,19 @@
   "neutral": true,
   "ot": false
  },
+ "401909722": {
+  "as": 51,
+  "away": "Mercyhurst Lakers",
+  "away_abbr": "MERC",
+  "date": "2026-12-12T22:00Z",
+  "h1a": 19,
+  "h1h": 48,
+  "home": "Syracuse Orange",
+  "home_abbr": "SYR",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401909746": {
   "as": 101,
   "away": "Tennessee Tech Golden Eagles",
@@ -178,6 +191,19 @@
   "home": "Notre Dame Fighting Irish",
   "home_abbr": "ND",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401917569": {
+  "as": 57,
+  "away": "Utah Valley Wolverines",
+  "away_abbr": "UVU",
+  "date": "2026-12-12T22:00Z",
+  "h1a": 28,
+  "h1h": 45,
+  "home": "Pacific Tigers",
+  "home_abbr": "PAC",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -311,6 +337,19 @@
   "neutral": false,
   "ot": true
  },
+ "401920126": {
+  "as": 61,
+  "away": "Montana Grizzlies",
+  "away_abbr": "MONT",
+  "date": "2026-12-12T22:30Z",
+  "h1a": 29,
+  "h1h": 26,
+  "home": "Cal Poly Mustangs",
+  "home_abbr": "CP",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
  "401920162": {
   "as": 57,
   "away": "Cal State Fullerton Titans",
@@ -415,6 +454,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920891": {
+  "as": 67,
+  "away": "Seton Hall Pirates",
+  "away_abbr": "HALL",
+  "date": "2026-12-12T21:30Z",
+  "h1a": 32,
+  "h1h": 25,
+  "home": "Rutgers Scarlet Knights",
+  "home_abbr": "RUTG",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
  "401920897": {
   "as": 52,
   "away": "Wisconsin Badgers",
@@ -451,6 +503,19 @@
   "home": "Southeast Missouri State Redhawks",
   "home_abbr": "SEMO",
   "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
+ "401921035": {
+  "as": 78,
+  "away": "UNC Wilmington Seahawks",
+  "away_abbr": "UNCW",
+  "date": "2026-12-12T22:00Z",
+  "h1a": 37,
+  "h1h": 32,
+  "home": "Georgia Southern Eagles",
+  "home_abbr": "GASO",
+  "hs": 68,
   "neutral": false,
   "ot": false
  },
@@ -701,6 +766,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925919": {
+  "as": 53,
+  "away": "George Fox Bruins",
+  "away_abbr": "GFU",
+  "date": "2026-12-12T22:00Z",
+  "h1a": 30,
+  "h1h": 54,
+  "home": "Portland State Vikings",
+  "home_abbr": "PRST",
+  "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
  "401926071": {
   "as": 47,
   "away": "Arkansas-Pine Bluff Golden Lions",
@@ -724,6 +802,19 @@
   "home": "Oregon Ducks",
   "home_abbr": "ORE",
   "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401926109": {
+  "as": 72,
+  "away": "East Tennessee State Buccaneers",
+  "away_abbr": "ETSU",
+  "date": "2026-12-12T22:00Z",
+  "h1a": 37,
+  "h1h": 38,
+  "home": "Jacksonville State Gamecocks",
+  "home_abbr": "JXST",
+  "hs": 75,
   "neutral": false,
   "ot": false
  },
