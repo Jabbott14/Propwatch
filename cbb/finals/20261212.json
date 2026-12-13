@@ -51,6 +51,19 @@
   "neutral": true,
   "ot": true
  },
+ "401909498": {
+  "as": 69,
+  "away": "Gonzaga Bulldogs",
+  "away_abbr": "GONZ",
+  "date": "2026-12-13T03:00Z",
+  "h1a": 32,
+  "h1h": 34,
+  "home": "Creighton Bluejays",
+  "home_abbr": "CREI",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
  "401909510": {
   "as": 84,
   "away": "DePaul Blue Demons",
