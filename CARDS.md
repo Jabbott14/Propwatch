@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-13T16:51Z
+Generated 2026-12-13T17:49Z
 
 ```
 
@@ -30,9 +30,12 @@ Generated 2026-12-13T16:51Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 53
+open: 60
   2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
   2026-12-13T17:00  LEAN       2026-12-13-cbb-WCU@UVA-total-under             Under 148.5 (-105)
+  2026-12-13T18:00  PIN-GAP    2026-12-13-nfl-ATL@CLE-total-over              Over 35.5 (-115)
+  2026-12-13T18:00  PIN-GAP    2026-12-13-nfl-CHI@MIA-spread-away             Chicago Bears -15.5 (-110)
+  2026-12-13T18:00  PIN-GAP    2026-12-13-nfl-IND@PHI-total-under             Under 42.5 (-115)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              Baltimore Ravens -2.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          Tennessee Titans ML +380
@@ -62,6 +65,7 @@ open: 53
   2026-12-13T18:00  LEAN       2026-12-13-cbb-ECU@APP-moneyline-away          ECU ML +172
   2026-12-13T18:00  LEAN       2026-12-13-cbb-ECU@APP-total-over              Over 138.5 (-110)
   2026-12-13T18:00  LEAN       2026-12-13-cbb-RAD@VT-total-under              Under 144.5 (-110)
+  2026-12-13T18:00  LEAN       2026-12-13-nfl-KC@CIN-total-over               Over 47.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-13-nfl-TEN@DET-total-under             Under 54.5 (-115)
   2026-12-13T20:00  LEAN       2026-12-13-cbb-AC@UTAH-total-under             Under 140.5 (-110)
   2026-12-13T20:00  LEAN       2026-12-13-cbb-COPP@WVU-total-under            Under 134.5 (-105)
@@ -72,6 +76,8 @@ open: 53
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +130
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-spread-away              Los Angeles Chargers +2.5 (-100)
   2026-12-13T21:05  CONVICTION 2026-12-13-nfl-LAC@LV-total-under              Under 43.5 (-110)
+  2026-12-13T21:25  PIN-GAP    2026-12-13-nfl-LAR@SF-spread-away              Los Angeles Rams +6.5 (-120)
+  2026-12-13T21:25  PIN-GAP    2026-12-13-nfl-NYG@SEA-spread-home             Seattle Seahawks -7.5 (-100)
   2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +210
   2026-12-13T21:30  LEAN       2026-12-13-cbb-TXST@UNT-moneyline-away         TXST ML -160
   2026-12-13T22:00  LEAN       2026-12-13-cbb-CCSU@L-MD-total-under           Under 129.5 (-110)
@@ -79,6 +85,7 @@ open: 53
   2026-12-13T22:00  LEAN       2026-12-13-cbb-UTA@ARK-total-over              Over 155.5 (-110)
   2026-12-13T23:00  LEAN       2026-12-13-cbb-NCCU@ISU-total-under            Under 137.5 (-110)
   2026-12-14T01:00  LEAN       2026-12-13-cbb-UCLA@WASH-total-under           Under 145.5 (-105)
+  2026-12-14T01:20  PIN-GAP    2026-12-13-nfl-BUF@GB-total-over               Over 49.5 (-110)
   2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           Green Bay Packers ML +118
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-moneyline-away          Pittsburgh Steelers ML +230
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             Pittsburgh Steelers +6.5 (-110)
