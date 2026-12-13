@@ -1,0 +1,81 @@
+{
+ "ts": "2026-12-13T2357Z",
+ "signals": {
+  "Los Angeles Rams @ San Francisco 49ers": {
+   "total": {
+    "pin_open": 46.5,
+    "pin_now": 43.0,
+    "pin_moved": -3.5,
+    "retail_open": 46.5,
+    "retail_now": 41.5,
+    "retail_moved": -5.0,
+    "gap": -1.5,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Seattle Seahawks": {
+   "total": {
+    "pin_open": 40.5,
+    "pin_now": 49.5,
+    "pin_moved": 9.0,
+    "retail_open": 40.5,
+    "retail_now": 47.5,
+    "retail_moved": 7.0,
+    "gap": -2.0,
+    "limit": 1200,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Los Angeles Chargers @ Las Vegas Raiders": {
+   "spread": {
+    "pin_open": -3.0,
+    "pin_now": 18.5,
+    "pin_moved": 21.5,
+    "retail_open": -3,
+    "retail_now": 22.5,
+    "retail_moved": 25.5,
+    "gap": 4.0,
+    "limit": 1000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Pittsburgh Steelers @ Jacksonville Jaguars": {
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 37.0,
+    "pin_moved": -1.0,
+    "retail_open": 37.5,
+    "retail_now": 37.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Buffalo Bills @ Green Bay Packers": {
+   "total": {
+    "pin_open": 51.0,
+    "pin_now": 51.5,
+    "pin_moved": 0.5,
+    "retail_open": 51.5,
+    "retail_now": 51.5,
+    "retail_moved": 0.0,
+    "gap": 0.0,
+    "limit": 20000,
+    "flags": [
+     "PIN_LEADING"
+    ]
+   }
+  }
+ }
+}
