@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-12T04:31Z
+Generated 2026-12-13T01:46Z
 
 ```
 
@@ -30,8 +30,9 @@ Generated 2026-12-12T04:31Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 38
+open: 46
   2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
+  2026-12-13T05:00  LEAN       2026-12-13-cbb-MURR@SCU-total-over             Over 167.5 (-115)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              Baltimore Ravens -2.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TEN@DET-moneyline-away          Tennessee Titans ML +380
@@ -58,17 +59,24 @@ open: 38
   2026-12-13T18:00  CONVICTION 2026-12-10-nfl-NO@CAR-total-under              Under 45.5 (-108)
   2026-12-13T18:00  LEAN       2026-12-11-nfl-CHI@MIA-moneyline-home          Miami Dolphins ML +980
   2026-12-13T18:00  LEAN       2026-12-11-nfl-IND@PHI-moneyline-away          Indianapolis Colts ML +116
+  2026-12-13T18:00  LEAN       2026-12-13-cbb-ECU@APP-total-over              Over 138.5 (-110)
   2026-12-13T21:05  LEAN       2026-12-08-nfl-LAC@LV-spread-away              Los Angeles Chargers +3.5 (-120)
   2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +132
   2026-12-13T21:05  LEAN       2026-12-09-nfl-LAC@LV-spread-away              Los Angeles Chargers +3 (-115)
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-moneyline-away           Los Angeles Chargers ML +130
   2026-12-13T21:05  LEAN       2026-12-10-nfl-LAC@LV-spread-away              Los Angeles Chargers +2.5 (-100)
   2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +210
+  2026-12-13T22:00  LEAN       2026-12-13-cbb-PEPP@SAC-total-over             Over 152.5 (-110)
   2026-12-14T01:20  LEAN       2026-12-08-nfl-BUF@GB-moneyline-home           Green Bay Packers ML +118
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-moneyline-away          Pittsburgh Steelers ML +230
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             Pittsburgh Steelers +6.5 (-110)
   2026-12-15T01:15  CONVICTION 2026-12-09-nfl-PIT@JAX-total-under             Under 39.5 (-115)
   2026-12-15T01:15  CONVICTION 2026-12-10-nfl-PIT@JAX-total-under             Under 39.5 (-120)
+  2026-12-20T02:00  LEAN       2026-12-13-cbb-SUU@SJSU-moneyline-away         SUU ML +590
+  2026-12-20T02:00  LEAN       2026-12-13-cbb-SUU@SJSU-spread-away            SUU +12.5 (-110)
+  2026-12-20T03:00  LEAN       2026-12-13-cbb-GONZ@CREI-moneyline-home        CREI ML -113
+  2026-12-20T03:00  LEAN       2026-12-13-cbb-GONZ@CREI-spread-home           CREI -1.5 (+100)
+  2026-12-20T03:00  LEAN       2026-12-13-cbb-WIN@USU-total-over              Over 172.5 (-115)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
