@@ -25,6 +25,19 @@
   "neutral": true,
   "ot": false
  },
+ "401906872": {
+  "as": 80,
+  "away": "Miami Hurricanes",
+  "away_abbr": "MIA",
+  "date": "2026-12-12T22:50Z",
+  "h1a": 39,
+  "h1h": 34,
+  "home": "Texas Longhorns",
+  "home_abbr": "TEX",
+  "hs": 85,
+  "neutral": true,
+  "ot": true
+ },
  "401909520": {
   "as": 79,
   "away": "North Carolina Tar Heels",
@@ -35,6 +48,19 @@
   "home": "Georgetown Hoyas",
   "home_abbr": "GTWN",
   "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401909549": {
+  "as": 73,
+  "away": "Florida International Panthers",
+  "away_abbr": "FIU",
+  "date": "2026-12-12T23:00Z",
+  "h1a": 17,
+  "h1h": 37,
+  "home": "Xavier Musketeers",
+  "home_abbr": "XAV",
+  "hs": 92,
   "neutral": false,
   "ot": false
  },
@@ -140,6 +166,19 @@
   "home_abbr": "HPU",
   "hs": 92,
   "neutral": true,
+  "ot": false
+ },
+ "401911245": {
+  "as": 68,
+  "away": "Elon Phoenix",
+  "away_abbr": "ELON",
+  "date": "2026-12-12T23:00Z",
+  "h1a": 32,
+  "h1h": 45,
+  "home": "Richmond Spiders",
+  "home_abbr": "RICH",
+  "hs": 87,
+  "neutral": false,
   "ot": false
  },
  "401911398": {
@@ -584,6 +623,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922025": {
+  "as": 81,
+  "away": "Justice Lions",
+  "away_abbr": "JUS",
+  "date": "2026-12-12T23:00Z",
+  "h1a": 45,
+  "h1h": 46,
+  "home": "Idaho State Bengals",
+  "home_abbr": "IDST",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
  "401922051": {
   "as": 80,
   "away": "Longwood Lancers",
@@ -609,6 +661,19 @@
   "hs": 82,
   "neutral": false,
   "ot": false
+ },
+ "401922266": {
+  "as": 87,
+  "away": "Idaho Vandals",
+  "away_abbr": "IDHO",
+  "date": "2026-12-12T22:30Z",
+  "h1a": 33,
+  "h1h": 36,
+  "home": "South Dakota State Jackrabbits",
+  "home_abbr": "SDST",
+  "hs": 94,
+  "neutral": false,
+  "ot": true
  },
  "401922287": {
   "as": 62,
