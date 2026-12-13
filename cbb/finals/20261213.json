@@ -103,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921769": {
+  "as": 47,
+  "away": "Coppin State Eagles",
+  "away_abbr": "COPP",
+  "date": "2026-12-13T20:00Z",
+  "h1a": 33,
+  "h1h": 52,
+  "home": "West Virginia Mountaineers",
+  "home_abbr": "WVU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401922214": {
   "as": 76,
   "away": "Alcorn State Braves",
@@ -129,6 +142,32 @@
   "neutral": false,
   "ot": false
  },
+ "401925053": {
+  "as": 80,
+  "away": "LSU New Orleans Privateers",
+  "away_abbr": "NOLA",
+  "date": "2026-12-13T20:00Z",
+  "h1a": 39,
+  "h1h": 37,
+  "home": "Grambling Tigers",
+  "home_abbr": "GRAM",
+  "hs": 81,
+  "neutral": false,
+  "ot": true
+ },
+ "401925824": {
+  "as": 51,
+  "away": "Johnson C. Smith Golden Bulls",
+  "away_abbr": "JCSU",
+  "date": "2026-12-13T20:00Z",
+  "h1a": 15,
+  "h1h": 41,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401926832": {
   "as": 57,
   "away": "Monmouth Hawks",
@@ -152,6 +191,19 @@
   "home": "Akron Zips",
   "home_abbr": "AKR",
   "hs": 124,
+  "neutral": false,
+  "ot": false
+ },
+ "401929448": {
+  "as": 49,
+  "away": "Carolina University Bruins",
+  "away_abbr": "CU",
+  "date": "2026-12-13T20:00Z",
+  "h1a": 14,
+  "h1h": 45,
+  "home": "Coastal Carolina Chanticleers",
+  "home_abbr": "CCU",
+  "hs": 91,
   "neutral": false,
   "ot": false
  }
