@@ -414,6 +414,13 @@ that shows up in the data is a finding.
   spreads / 97.4% of totals. Dec 11-12 split series are LOST (only one raw payload a day).
   The board now prints a FEED WARNING whenever FanDuel's last row trails the newest
   snapshot by > 6h -- an empty board must never again look like a quiet slate.
+- **Action Network's NFL FanDuel LINE froze at 2026-12-11T00:02Z** (rows kept arriving,
+  line/price never changed; the split stayed live). Found 12-13 when FanDuel's lobby had
+  PIT@JAX at 37.5 against AN's 39.5. Every card number and every follow_move/rlm call from
+  12-11 to 12-13 21:20Z read a frozen line, and several 12-13 card prices were never on
+  FanDuel (CHI@MIA quoted 40.5, lobby 39.5; KC@CIN 47.5 vs 49.5). `nfl_fdref.py` now splices
+  the lobby line into the grader, `watch.fd_series` and `pinscan` from the freeze on.
+  **Before quoting any FanDuel number, it must come from the lobby, not AN.**
 - CBB series must be truncated at tip. Not doing so contaminated 26.7% of series and
   changed 10% of graded closes.
 - Moneyline openers are `[handicap, price]`; index 0 is a literal 0 for a moneyline.
