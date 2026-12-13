@@ -1,7 +1,9 @@
 # CBB board
 
-Generated 2026-12-12 22:46 UTC. Upcoming games with a FanDuel line. Every game is listed;
+Generated 2026-12-13 00:54 UTC. Upcoming games with a FanDuel line. Every game is listed;
 nothing is cut.
+
+**FEED WARNING: Action Network has carried NO FanDuel (book 69) CBB rows since 2026-12-11T0457Z; newest snapshot 2026-12-13T0032Z. Games below use FanDuel's own lobby line + AN's consensus split (cbb/fdref.py).**
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A

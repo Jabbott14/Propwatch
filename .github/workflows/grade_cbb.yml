@@ -55,6 +55,8 @@ jobs:
             pin_value     the side FanDuel prices better than Pinnacle (Pinnacle = fair value)
           """
           import gzip, itertools, json, os, sys, glob, math, collections, datetime as dt
+          sys.path.insert(0, os.path.join(sys.argv[1] if len(sys.argv) > 1 else ".", "cbb"))
+          import fdref
 
           REPO = sys.argv[1] if len(sys.argv) > 1 else "."
           C = lambda *a: os.path.join(REPO, "cbb", *a)
@@ -191,6 +193,9 @@ jobs:
           _SEEN = set()
 
 
+          FEED_WARN = []
+
+
           def load():
               teams = jload(C("state", "teams.json"), {})
               openers = {}
@@ -203,8 +208,13 @@ jobs:
               # (69, 30, 15, 49, 68, 71, 75) and the grader only ever read FanDuel.
               bk = collections.defaultdict(lambda: collections.defaultdict(dict))  # (gid,mkt)->t->book->v
               games = {}
+              cons = collections.defaultdict(list)          # (gid, mkt, side) -> [(t, tx, mn, nb)]
+              last_by_book = {}
+              cgames = {}
               for r in rows(C("splits", "*", "*.jsonl.gz")):
                   _SEEN.update(r.keys())
+                  if r.get("t") and r["t"] > last_by_book.get(r.get("b"), ""):
+                      last_by_book[r.get("b")] = r["t"]
                   if r.get("m") not in MARKETS: continue
                   # Action Network labels its live in-game quote and its alternate lines; the
                   # collector now records both flags (2026-11-21). Rows written before that date
@@ -213,6 +223,16 @@ jobs:
                   # these two lines are the whole fix and the heuristic can go.
                   if r.get("lv") is True or r.get("alt") is True: continue
                   if r.get("per") not in (None, "event"): continue
+                  if r.get("b") == fdref.CONS and r.get("tx") is not None:
+                      # AN's consensus row carries the public split (identical to FanDuel's in 98.0%
+                      # of cells). Kept for games Action Network no longer prices with FanDuel --
+                      # see cbb/fdref.py. Its LINE is never used as the reference.
+                      gid_c = str(r["gid"])
+                      cons[(gid_c, r["m"], r["sd"])].append((r["t"], r.get("tx"), r.get("mn"), r.get("nb")))
+                      gc = cgames.setdefault(gid_c, {"gid": gid_c, "g": r["g"], "tip": r["st"],
+                                                     "ac": r.get("ac"), "hc": r.get("hc")})
+                      if r["m"] == "spread" and r.get("tid") is not None:
+                          gc[r["sd"] + "_name"] = (teams.get(str(r["tid"])) or {}).get("name")
                   if r.get("b") != FD:
                       if r.get("sd") == ("over" if r["m"] == "total" else "home"):
                           v = r.get("o") if r["m"] == "moneyline" else r.get("v")
@@ -239,6 +259,40 @@ jobs:
                   print(f"  !! UNUSED FIELDS IN THE DATA: {', '.join(_cov['unused'])}", flush=True)
                   print(f"     Each is something the system could use and does not.", flush=True)
 
+              # ---- FanDuel reference for games AN stopped pricing with FanDuel (2026-12-11).
+              # Line from FanDuel's own lobby (cbb/props), split from AN's consensus row.
+              missing = {g: v for g, v in cgames.items() if g not in games}
+              if missing:
+                  days = sorted({(dt.date.fromisoformat(v["tip"][:10]) + dt.timedelta(days=k)).isoformat()
+                                 for v in missing.values() for k in (-2, -1, 0)})
+                  fdser, fdmeta = fdref.load_fd(C(), days)
+                  for v in cons.values(): v.sort()
+                  hit = 0
+                  for gid, g in missing.items():
+                      m = fdref.match(g, fdmeta, name_match)
+                      if not m: continue
+                      got = fdref.synth(gid, g, m[0], m[1], fdser, fdmeta, cons)
+                      if not got: continue
+                      hit += 1
+                      g["ref"] = "fd_lobby+an_consensus"
+                      games[gid] = g
+                      for k, v in got.items(): ser[k] = v
+                  print(f"  FanDuel-direct reference: {hit}/{len(missing)} games without AN book 69 "
+                        f"joined to FanDuel's lobby", flush=True)
+                  if hit < 0.8 * len(missing):
+                      print(f"  !! FanDuel-direct join rate {hit}/{len(missing)} is below 80% -- "
+                            f"the matcher, not the slate, is the first suspect", flush=True)
+
+              # FEED HEALTH. AN dropped FanDuel from the CBB feed 2026-12-11T04:57Z and the board
+              # went blank for two days with no error -- an empty board looks like a quiet slate.
+              # If FanDuel's last row trails the newest snapshot by > 6h, say so on the board.
+              newest = max(last_by_book.values()) if last_by_book else ""
+              fd_last = last_by_book.get(FD, "")
+              if newest and (not fd_last or parse_ts(newest) - parse_ts(fd_last) > dt.timedelta(hours=6)):
+                  FEED_WARN.append(f"Action Network has carried NO FanDuel (book 69) CBB rows since "
+                                   f"{fd_last or 'ever'}; newest snapshot {newest}. Games below use "
+                                   f"FanDuel's own lobby line + AN's consensus split (cbb/fdref.py).")
+                  print("  !! " + FEED_WARN[-1], flush=True)
               for v in ser.values(): v.sort()
               dedupe_series(ser)
 
@@ -1553,7 +1607,9 @@ jobs:
 
               L = ["# CBB board", "",
                    f"Generated {gen}. Upcoming games with a FanDuel line. Every game is listed;",
-                   "nothing is cut.", "",
+                   "nothing is cut.", ""] + [f"**FEED WARNING: {w}**" for w in FEED_WARN] + [
+                   "" if FEED_WARN else None]
+              L = [x for x in L if x is not None] + [
                    "Ranked by **weighted ROI**: each agreeing signal contributes its own return per",
                    f"unit risked, and contributes nothing until it has {MIN_N} decided outcomes. A",
                    "signal earns positive weight only if it **both** beats its own base rate and",

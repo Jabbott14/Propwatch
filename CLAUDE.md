@@ -364,6 +364,16 @@ that shows up in the data is a finding.
 - **Books 15, 49, 68, 71 and 75 are unnamed anywhere in this codebase** — only 69
   (FanDuel) and 30 (the opener) are identified. The book that leads the market is
   therefore anonymous, which is the blocking step on the finding above.
+- **Action Network dropped FanDuel from the CBB feed after 2026-12-11T04:57Z** (NFL still
+  has it). Every CBB signal reads book 69, so the board went blank for Dec 11-12 with no
+  error. Fixed 2026-12-12: `collect.py` now keeps the split on book 15 (AN consensus,
+  identical to 69's split in 98.0% of cells) and `cbb/fdref.py` rebuilds the reference
+  from **FanDuel's own lobby line** + that split. Book 15's LINE is never the reference --
+  it equals FanDuel's only 79.5% (spreads) / 68.8% (totals). Join validated on 299 book-69
+  games 12-04..10: 278 matched, 0 side flips, closing line within 1 pt on 99.6% of
+  spreads / 97.4% of totals. Dec 11-12 split series are LOST (only one raw payload a day).
+  The board now prints a FEED WARNING whenever FanDuel's last row trails the newest
+  snapshot by > 6h -- an empty board must never again look like a quiet slate.
 - CBB series must be truncated at tip. Not doing so contaminated 26.7% of series and
   changed 10% of graded closes.
 - Moneyline openers are `[handicap, price]`; index 0 is a literal 0 for a moneyline.

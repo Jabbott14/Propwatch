@@ -57,6 +57,7 @@ PINB = "https://guest.api.arcadia.pinnacle.com/0.1"
 ESPN = ("https://site.api.espn.com/apis/site/v2/sports/basketball/"
         "mens-college-basketball/scoreboard?groups=50&limit=500&dates=")
 REFBOOK = "69"                     # FanDuel on Action Network (verified on NFL)
+CONSBOOK = "15"                    # AN consensus row: a median, NOT a book -- split only
 OPENBOOK = "30"                    # Action Network's opening line: never moves, no splits
 
 CYCLE    = int(os.environ.get("CYCLE", 600))       # 10 min
@@ -257,7 +258,11 @@ def an_rows(txt, ts, allbooks, teams):
                                               "alt": o.get("is_alt_market"),
                                               "per": o.get("period"),
                                               "ls": o.get("line_status")})
-                    if bid == REFBOOK:
+                    # 2026-12-12: AN dropped FanDuel (69) from the CBB feed after
+                    # 2026-12-11T04:57Z. The split is also on the consensus row (15),
+                    # identical to 69's in 98.0% of cells, and was being thrown away --
+                    # so Dec 11-12 have no split series at all. Keep both.
+                    if bid in (REFBOOK, CONSBOOK):
                         bi = o.get("bet_info") or {}
                         r["tx"] = (bi.get("tickets") or {}).get("percent")
                         r["mn"] = (bi.get("money") or {}).get("percent")
