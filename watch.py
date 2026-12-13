@@ -32,6 +32,7 @@ Two rules this file enforces mechanically, because prose has not held:
 
 Prints to stdout and writes WATCH.md. Exits 0 always -- a prompt, not a gate.
 """
+import sys
 import gzip, json, glob, os, sys, collections, datetime as dt
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -310,6 +311,23 @@ def fd_series(days=3):
                     hist[(a, h, mk, k2)][ts] = {
                         "v": x["value"], "odds": x.get("odds"), "tix": bi(x, "tickets"),
                         "mny": bi(x, "money"), "nb": g.get("num_bets"), "st": g.get("start_time")}
+    # AN's FanDuel LINE froze 2026-12-11T00:02Z (split still live). Rewrite v/odds from
+    # FanDuel's own lobby from the freeze on -- see nfl_fdref.py.
+    try:
+        import nfl_fdref
+        lob = nfl_fdref.load_lobby(os.path.dirname(os.path.abspath(__file__)), days=days + 1)
+        for (a, h_, mk, sd), d in hist.items():
+            game = f"{names.get(a, a)} @ {names.get(h_, h_)}"
+            side = sd if mk == "total" else ("home" if sd == h_ else "away")
+            for t, row in d.items():
+                tt = t if len(t) == 16 else t[:16]
+                if tt < nfl_fdref.FREEZE_FROM:
+                    continue
+                lb = nfl_fdref.lookup(lob, game, mk, side, tt)
+                if lb:
+                    row["v"], row["odds"] = lb[0], lb[1]
+    except Exception as e:
+        print(f"WARNING watch.fd_series lobby splice failed: {e}", file=sys.stderr)
     return hist, names, books_now
 
 

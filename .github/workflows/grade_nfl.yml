@@ -333,6 +333,15 @@ jobs:
               # Was: collapse duplicate timestamps keeping the LAST row, which at a tie picked
               # arbitrarily between the main line and Action Network's alternate quotes.
               dedupe_series(ser)
+              # AN's FanDuel LINE froze 2026-12-11T00:02Z while its split stayed live. Take the
+              # line from FanDuel's own lobby from then on (nfl_fdref.py). Rule 4: print coverage.
+              try:
+                  import sys as _sys; _sys.path.insert(0, R())
+                  import nfl_fdref
+                  _lob = nfl_fdref.load_lobby(R(), days=10)
+                  print("nfl_fdref splice:", nfl_fdref.splice(ser, games, _lob))
+              except Exception as _e:
+                  print(f"WARNING nfl_fdref splice failed: {type(_e).__name__}: {_e}")
 
               # Pinnacle: matchups name the game, prices carry the numbers. Same snapshot stamp.
               pin = collections.defaultdict(list)      # gid-agnostic key (home,away,kickoff-hour) -> rows

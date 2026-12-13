@@ -116,6 +116,34 @@ def fd_moneylines():
     return out
 
 
+def fd_lobby():
+    """FanDuel's OWN lobby lines (props/<day>/<ts>.jsonl.gz, written by the props
+    collector): {(game, market, side): (value, odds, ts)} for the main spread, total and
+    moneyline. Preferred over the Action Network FanDuel row, which on 12-13 lagged the
+    lobby by up to 2 points (NYG@SEA AN -7.5 vs lobby -9.5; BUF@GB AN 49.5 vs lobby
+    51.5) and made three PIN-GAP hits look live when FanDuel had already caught up."""
+    fs = sorted(glob.glob(os.path.join(ROOT, "props/*/*.jsonl.gz")))
+    if not fs:
+        return {}
+    out = {}
+    try:
+        with gzip.open(fs[-1], "rt") as f:
+            for line in f:
+                r = json.loads(line)
+                if r.get("s") != "ACTIVE" or r.get("mt", "").startswith("ALTERNATE"):
+                    continue
+                mn, g, run = r.get("mn"), r.get("g"), r.get("r")
+                if mn == "Spread" and r.get("mt") == "MATCH_HANDICAP_(2-WAY)":
+                    out[(g, "spread", run)] = (r.get("h"), r.get("o"), r.get("t"))
+                elif mn == "Total Points":
+                    out[(g, "total", (run or "").lower())] = (r.get("h"), r.get("o"), r.get("t"))
+                elif mn == "Moneyline":
+                    out[(g, "moneyline", run)] = (None, r.get("o"), r.get("t"))
+    except Exception as e:
+        print(f"warning: FanDuel lobby unreadable: {e}", file=sys.stderr)
+    return out
+
+
 def scan(now=None):
     w = _watch()
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -124,6 +152,7 @@ def scan(now=None):
     pin = w.pin_series()
     pin.update(pin_moneylines())
     fdml = fd_moneylines()
+    lobby = fd_lobby()
     hits = []
     for (away, home, mk, side), seq in pin.items():
         if len(seq) < 2:
@@ -148,6 +177,13 @@ def scan(now=None):
                 continue
         except Exception:
             continue
+        lb = lobby.get((f"{away} @ {home}", mk, side))
+        src = "AN"
+        if lb and lb[1] is not None:
+            fd_odds = lb[1]
+            if mk != "moneyline" and lb[0] is not None:
+                fd_val = lb[0]
+            src = "lobby"
 
         first, cur = seq[0], seq[-1]
         if mk == "moneyline":
@@ -190,6 +226,7 @@ def scan(now=None):
             "last_change": cur[0], "hours_since": round(age_h, 1),
             "move": round(move, 3), "live": bool(live), "fresh": age_h <= FRESH_H,
             "gap": round(gap, 3), "fd_now": fd_str, "fd_val": fd_val, "fd_odds": fd_odds,
+            "fd_src": src,
         })
     # GAP ONLY: Pinnacle and FanDuel disagree by >= 1 point with no move inside the held
     # window (the move happened earlier, e.g. PIT@JAX: Pinnacle 38 all window, FanDuel
@@ -209,6 +246,9 @@ def scan(now=None):
         except Exception:
             continue
         cur = seq[-1]
+        lb = lobby.get((f"{away} @ {home}", mk, side))
+        if lb and lb[0] is not None:
+            last = dict(last, v=lb[0], odds=lb[1])
         if mk == "total":
             gap = (cur[1] - last["v"]) if side == "over" else (last["v"] - cur[1])
         else:
