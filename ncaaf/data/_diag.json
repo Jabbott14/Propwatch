@@ -6,13 +6,13 @@
   "regular": 0
  },
  "an_rows": 1680,
- "cycle": 21,
- "cycle_sec": 0.9,
+ "cycle": 24,
+ "cycle_sec": 0.6,
  "deferred_events": 0,
- "elapsed_min": 200.0,
+ "elapsed_min": 230.0,
  "errors": [],
  "event_rows": 0,
- "events_with_tabs": 5,
+ "events_with_tabs": 6,
  "gz": {
   "pin": 0,
   "props": 0,
@@ -32,7 +32,7 @@
   "props": 0,
   "splits": 0
  },
- "run_utc": "2026-12-13T22:17:11Z",
+ "run_utc": "2026-12-13T22:47:11Z",
  "tiers": {
   "A": 0,
   "B": 0,
