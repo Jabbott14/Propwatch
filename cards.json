@@ -2855,8 +2855,10 @@
   "driver": "cbb band C, weighted ROI +6.9, raw 3-3; Pin -112 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways",
+  "final": "89-97",
+  "units_pl": 0.885
  },
  {
   "id": "2026-12-13-cbb-GONZ@CREI-spread-home",
@@ -2874,8 +2876,10 @@
   "driver": "cbb band C, weighted ROI +8.6, raw 5-1; Pin -1.5 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "89-97 (home +8)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-13-cbb-WIN@USU-total-over",
