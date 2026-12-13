@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T13:49:12.158112+00:00",
+ "fetched": "2026-12-13T13:56:32.927481+00:00",
  "n": 800,
  "rows": [
   {
@@ -1804,19 +1804,19 @@
   },
   {
    "team": "Denver Broncos",
+   "player": "Taylor Rapp",
+   "pos": "S",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-13T13:47Z"
+  },
+  {
+   "team": "Denver Broncos",
    "player": "Eyioma Uwazurike",
    "pos": "DE",
    "status": "Questionable",
    "detail": "The Broncos activated Uwazurike (shoulder) from injured reserve Saturday, but he remains questionable for Sunday's game at the Jets, Aric DiLalla of the team's official site reports.",
    "date": "2026-12-13T00:17Z"
-  },
-  {
-   "team": "Denver Broncos",
-   "player": "Taylor Rapp",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-12T01:17Z"
   },
   {
    "team": "Denver Broncos",

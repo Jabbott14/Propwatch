@@ -1,6 +1,6 @@
 # CBB hypotheses
 
-Generated 2026-12-13 13:49 UTC from 1596 graded games. Written by `hypotheses.py cbb`.
+Generated 2026-12-13 13:56 UTC from 1604 graded games. Written by `hypotheses.py cbb`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -15,11 +15,63 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 
 ## FORWARD -- CLOSE
 
-_No graded games yet._
+| market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
+|---|---|---|---|---|---|---|
+| total | base_under | 6-2-0 | 75.0 | 51.7 | +3.58 | +44.8 |
+| total | base_over | 2-6-0 | 25.0 | 53.1 | -4.26 | -53.3 |
+| total | money_delta_under | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
+| total | money_delta_over | 0-2-0 | 0.0 | 52.4 | -2.00 | -100.0 |
+| total | rlm_ratio_over | 1-1-0 | 50.0 | 52.9 | -0.13 | -6.5 |
+| total | fade_public_65 | 2-1-0 | 66.7 | 52.8 | +0.78 | +26.0 |
+| total | fade_public_75 | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
+| total | sharp_buy_10 | 2-2-0 | 50.0 | 52.9 | -0.22 | -5.5 |
+| total | sharp_buy_15 | 2-2-0 | 50.0 | 52.9 | -0.22 | -5.5 |
+| total | fade65+sharp10 | 2-0-0 | 100.0 | 52.9 | +1.78 | +88.9 |
+| total | sharp10+pin | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
+| spread | base_home | 3-5-0 | 37.5 | 52.9 | -2.41 | -30.1 |
+| spread | fade_public_65 | 1-1-0 | 50.0 | 52.4 | -0.09 | -4.5 |
+| spread | sharp_buy_10 | 3-2-0 | 60.0 | 52.7 | +0.67 | +13.3 |
+| spread | sharp_buy_15 | 3-1-0 | 75.0 | 52.8 | +1.67 | +41.6 |
+| spread | sharp10+pin | 3-1-0 | 75.0 | 52.8 | +1.67 | +41.6 |
+| spread | consensus_3 | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
+| moneyline | base_home | 6-2-0 | 75.0 | 81.0 | -0.75 | -9.3 |
+| moneyline | fade_public_65 | 1-6-0 | 14.3 | 16.2 | +0.10 | +1.4 |
+| moneyline | fade_public_75 | 1-6-0 | 14.3 | 16.2 | +0.10 | +1.4 |
+| moneyline | sharp_buy_10 | 0-4-0 | 0.0 | 30.5 | -4.00 | -100.0 |
+| moneyline | sharp_buy_15 | 0-2-0 | 0.0 | 32.0 | -2.00 | -100.0 |
+| moneyline | fade65+sharp10 | 0-3-0 | 0.0 | 24.4 | -3.00 | -100.0 |
+| moneyline | fade65+pin | 0-1-0 | 0.0 | 14.5 | -1.00 | -100.0 |
+| moneyline | consensus_3 | 0-1-0 | 0.0 | 16.1 | -1.00 | -100.0 |
 
 ## FORWARD -- EARLY
 
-_No graded games yet._
+| market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
+|---|---|---|---|---|---|---|
+| total | base_under | 5-1-0 | 83.3 | 51.6 | +3.68 | +61.3 |
+| total | base_over | 1-5-0 | 16.7 | 53.1 | -4.13 | -68.8 |
+| total | consensus_gap_over | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
+| total | rlm_ratio_over | 1-1-0 | 50.0 | 53.5 | -0.13 | -6.5 |
+| total | fade_public_65 | 2-1-0 | 66.7 | 52.8 | +0.78 | +26.0 |
+| total | fade_public_75 | 2-1-0 | 66.7 | 52.8 | +0.78 | +26.0 |
+| total | sharp_buy_10 | 3-2-0 | 60.0 | 53.0 | +0.69 | +13.8 |
+| total | sharp_buy_15 | 2-2-0 | 50.0 | 53.2 | -0.22 | -5.5 |
+| total | fade65+sharp10 | 2-0-0 | 100.0 | 52.9 | +1.78 | +88.9 |
+| total | sharp10+pin | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
+| total | steam_2 | 1-2-0 | 33.3 | 53.5 | -1.13 | -37.7 |
+| total | steam_3 | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
+| spread | base_home | 4-2-0 | 66.7 | 52.3 | +1.67 | +27.8 |
+| spread | fade_public_65 | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
+| spread | sharp_buy_10 | 2-0-0 | 100.0 | 52.1 | +1.85 | +92.4 |
+| spread | sharp_buy_15 | 1-0-0 | 100.0 | 50.0 | +1.00 | +100.0 |
+| spread | sharp10+pin | 2-0-0 | 100.0 | 52.1 | +1.85 | +92.4 |
+| spread | consensus_3 | 1-0-0 | 100.0 | 50.0 | +1.00 | +100.0 |
+| moneyline | base_home | 5-1-0 | 83.3 | 76.3 | +0.26 | +4.4 |
+| moneyline | fade_public_65 | 0-5-0 | 0.0 | 17.1 | -5.00 | -100.0 |
+| moneyline | fade_public_75 | 0-5-0 | 0.0 | 17.1 | -5.00 | -100.0 |
+| moneyline | sharp_buy_10 | 0-4-0 | 0.0 | 31.2 | -4.00 | -100.0 |
+| moneyline | sharp_buy_15 | 0-3-0 | 0.0 | 35.3 | -3.00 | -100.0 |
+| moneyline | fade65+sharp10 | 0-3-0 | 0.0 | 24.3 | -3.00 | -100.0 |
+| moneyline | consensus_3 | 0-1-0 | 0.0 | 18.9 | -1.00 | -100.0 |
 
 ## DISCOVERY -- CLOSE
 
