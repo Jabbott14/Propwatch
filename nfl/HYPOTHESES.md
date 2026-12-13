@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2026-12-13 08:03 UTC from 86 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-13 08:07 UTC from 86 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -13,7 +13,7 @@ At z>=1.65 chance alone lights up about 1 in 20.
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
 near 50% on spreads. If they do not, the grader is wrong, not the market.
 
-Weather records held: 96 (34 dome, 49 observed, 13 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
+Weather records held: 100 (34 dome, 53 observed, 13 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
 
 ## FORWARD -- CLOSE
 
@@ -48,10 +48,10 @@ _No graded games yet._
 | total | fade65+sharp10+pin | 1-1-0 | 50.0 | 52.4 | -0.09 | -4.5 |
 | total | consensus_3 | 17-9-0 | 65.4 | 52.4 | +6.43 | +24.7 |
 | total | consensus_4 | 17-7-0 | 70.8 | 52.4 | +8.43 | +35.1 |
-| total | wind15_under | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
-| total | precip_under | 6-4-0 | 60.0 | 52.8 | +1.40 | +14.0 |
+| total | wind15_under | 2-0-0 | 100.0 | 52.2 | +1.83 | +91.6 |
+| total | precip_under | 8-4-0 | 66.7 | 52.6 | +3.31 | +27.6 |
 | total | dome_over | 20-12-0 | 62.5 | 52.3 | +6.14 | +19.2 |
-| total | wind15+pin_under | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
+| total | wind15+pin_under | 2-0-0 | 100.0 | 52.2 | +1.83 | +91.6 |
 | spread | base_home | 42-43-1 | 49.4 | 52.3 | -4.92 | -5.7 |
 | spread | fade_public_65 | 14-30-0 | 31.8 | 52.0 | -16.98 | -38.6 |
 | spread | fade_public_75 | 4-15-0 | 21.1 | 52.2 | -11.28 | -59.4 |
@@ -92,9 +92,10 @@ _No graded games yet._
 | total | fade65+sharp10 | 4-3-0 | 57.1 | 52.4 | +0.56 | +8.1 |
 | total | fade65+pin | 3-8-0 | 27.3 | 52.9 | -5.27 | -47.9 |
 | total | sharp10+pin | 2-0-0 | 100.0 | 52.6 | +1.80 | +90.1 |
-| total | wind15_under | 1-0-0 | 100.0 | 50.0 | +1.00 | +100.0 |
-| total | precip_under | 6-2-0 | 75.0 | 52.0 | +3.59 | +44.9 |
+| total | wind15_under | 2-0-0 | 100.0 | 51.4 | +1.89 | +94.6 |
+| total | precip_under | 8-2-0 | 80.0 | 52.1 | +5.39 | +53.9 |
 | total | dome_over | 17-13-0 | 56.7 | 52.2 | +2.61 | +8.7 |
+| total | wind15+pin_under | 1-0-0 | 100.0 | 52.8 | +0.89 | +89.3 |
 | spread | base_home | 39-38-1 | 50.6 | 52.6 | -3.05 | -3.9 |
 | spread | fade_public_65 | 17-29-1 | 37.0 | 52.4 | -13.52 | -28.8 |
 | spread | fade_public_75 | 10-12-0 | 45.5 | 52.8 | -3.02 | -13.7 |

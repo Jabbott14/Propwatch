@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 08:03 UTC",
+ "generated": "2026-12-13 08:07 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -316,10 +316,10 @@
    "timing": "close",
    "hypothesis": "precip_under",
    "market": "total",
-   "W": 6,
+   "W": 8,
    "L": 4,
    "P": 0,
-   "units": 1.405
+   "units": 3.31
   },
   {
    "half": "DISCOVERY",
@@ -456,20 +456,20 @@
    "timing": "close",
    "hypothesis": "wind15+pin_under",
    "market": "total",
-   "W": 1,
+   "W": 2,
    "L": 0,
    "P": 0,
-   "units": 0.87
+   "units": 1.831
   },
   {
    "half": "DISCOVERY",
    "timing": "close",
    "hypothesis": "wind15_under",
    "market": "total",
-   "W": 1,
+   "W": 2,
    "L": 0,
    "P": 0,
-   "units": 0.87
+   "units": 1.831
   },
   {
    "half": "DISCOVERY",
@@ -726,10 +726,10 @@
    "timing": "early",
    "hypothesis": "precip_under",
    "market": "total",
-   "W": 6,
+   "W": 8,
    "L": 2,
    "P": 0,
-   "units": 3.593
+   "units": 5.394
   },
   {
    "half": "DISCOVERY",
@@ -824,12 +824,22 @@
   {
    "half": "DISCOVERY",
    "timing": "early",
-   "hypothesis": "wind15_under",
+   "hypothesis": "wind15+pin_under",
    "market": "total",
    "W": 1,
    "L": 0,
    "P": 0,
-   "units": 1.0
+   "units": 0.893
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "wind15_under",
+   "market": "total",
+   "W": 2,
+   "L": 0,
+   "P": 0,
+   "units": 1.893
   }
  ]
 }
