@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-13T21:12Z
+Generated 2026-12-13T21:23Z
 
 ```
 
@@ -20,29 +20,26 @@ Generated 2026-12-13T21:12Z
   LEAN                             38-29  +11.28u  ROI +16.8%  hit 56.7%  n=67
 
 == NFL — by market (never pooled) ==
-  total                            11-9  +0.77u  ROI +3.9%  hit 55.0%  n=20  (break-even ~52.4%)
-  spread                           10-3  +6.02u  ROI +46.3%  hit 76.9%  n=13  (break-even ~52.4%)
-  moneyline                        6-8  +1.42u  ROI +10.1%  hit 42.9%  n=14  (break-even ~varies by price)
+  total                            11-10  -0.23u  ROI -1.1%  hit 52.4%  n=21  (break-even ~52.4%)
+  spread                           10-4  +5.02u  ROI +35.9%  hit 71.4%  n=14  (break-even ~52.4%)
+  moneyline                        6-9  +0.42u  ROI +2.8%  hit 40.0%  n=15  (break-even ~varies by price)
 -- NFL — by group --
-  CONVICTION                       6-4  +1.30u  ROI +13.0%  hit 60.0%  n=10
-  LEAN                             19-15  +6.17u  ROI +18.2%  hit 55.9%  n=34
+  CONVICTION                       6-5  +0.30u  ROI +2.7%  hit 54.5%  n=11
+  LEAN                             19-17  +4.17u  ROI +11.6%  hit 52.8%  n=36
   PIN-GAP                          2-1  +0.74u  ROI +24.7%  hit 66.7%  n=3
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 39
+open: 38
   2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
   2026-12-13T17:00  LEAN       2026-12-13-cbb-WCU@UVA-total-under             Under 148.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-DEN@NYJ-spread-home             New York Jets +3 (-110)
   2026-12-13T18:00  LEAN       2026-12-08-nfl-TB@BAL-spread-home              Baltimore Ravens -2.5 (-105)
   2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-moneyline-home          New York Jets ML +124
   2026-12-13T18:00  LEAN       2026-12-09-nfl-DEN@NYJ-spread-home             New York Jets +2.5 (-105)
-  2026-12-13T18:00  LEAN       2026-12-09-nfl-NO@CAR-spread-away              New Orleans Saints +5.5 (-110)
   2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-moneyline-home          New York Jets ML +128
   2026-12-13T18:00  LEAN       2026-12-10-nfl-DEN@NYJ-spread-home             New York Jets +2.5 (-100)
-  2026-12-13T18:00  LEAN       2026-12-10-nfl-NO@CAR-moneyline-away           New Orleans Saints ML +200
-  2026-12-13T18:00  CONVICTION 2026-12-10-nfl-NO@CAR-total-under              Under 45.5 (-108)
   2026-12-13T18:00  LEAN       2026-12-13-cbb-ECU@APP-moneyline-away          ECU ML +172
   2026-12-13T18:00  LEAN       2026-12-13-cbb-ECU@APP-total-over              Over 138.5 (-110)
   2026-12-13T18:00  LEAN       2026-12-13-cbb-RAD@VT-total-under              Under 144.5 (-110)
@@ -59,6 +56,7 @@ open: 39
   2026-12-13T21:25  PIN-GAP    2026-12-13-nfl-NYG@SEA-moneyline-home          Seattle Seahawks ML -355
   2026-12-13T21:25  PIN-GAP    2026-12-13-nfl-NYG@SEA-spread-home             Seattle Seahawks -7.5 (-100)
   2026-12-13T21:25  LEAN       2026-12-08-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +210
+  2026-12-13T21:25  LEAN       2026-12-13-nfl-LAR@SF-moneyline-away           Los Angeles Rams ML +200
   2026-12-13T21:30  LEAN       2026-12-13-cbb-TXST@UNT-moneyline-away         TXST ML -160
   2026-12-13T22:00  LEAN       2026-12-13-cbb-CCSU@L-MD-total-under           Under 129.5 (-110)
   2026-12-13T22:00  LEAN       2026-12-13-cbb-PEPP@SAC-total-over             Over 152.5 (-110)
@@ -71,6 +69,7 @@ open: 39
   2026-12-15T01:15  LEAN       2026-12-08-nfl-PIT@JAX-spread-away             Pittsburgh Steelers +6.5 (-110)
   2026-12-15T01:15  CONVICTION 2026-12-09-nfl-PIT@JAX-total-under             Under 39.5 (-115)
   2026-12-15T01:15  CONVICTION 2026-12-10-nfl-PIT@JAX-total-under             Under 39.5 (-120)
+  2026-12-15T01:15  CONVICTION 2026-12-13-nfl-PIT@JAX-total-under             Under 37.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.

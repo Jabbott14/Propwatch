@@ -2314,11 +2314,13 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 5.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "New Orleans Saints",
-  "pick": "New Orleans Saints +5.5 (-110)"
+  "pick": "New Orleans Saints +5.5 (-110)",
+  "final": "35-52 (away -17)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-09-nfl-TEN@DET-moneyline-away",
@@ -2594,11 +2596,13 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 212",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "team": "New Orleans Saints",
-  "pick": "New Orleans Saints ML +200"
+  "pick": "New Orleans Saints ML +200",
+  "final": "35-52",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-nfl-NO@CAR-total-under",
@@ -2614,11 +2618,13 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 45.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": null,
   "team": null,
-  "pick": "Under 45.5 (-108)"
+  "pick": "Under 45.5 (-108)",
+  "final": "35-52 (87)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-11-nfl-CHI@MIA-moneyline-home",
@@ -3023,6 +3029,26 @@
   "pick": "Los Angeles Rams ML +210"
  },
  {
+  "id": "2026-12-13-nfl-LAR@SF-moneyline-away",
+  "given": "2026-12-13T21:23Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ San Francisco 49ers",
+  "kickoff": "2026-12-13T21:25:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Los Angeles Rams",
+  "pick": "Los Angeles Rams ML +200",
+  "line": null,
+  "price": 200,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 205",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+3.1",
+  "why_lean": "rule 3 retrace +3.1 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-13-cbb-TXST@UNT-moneyline-away",
   "given": "2026-12-13T16:51Z",
   "sport": "cbb",
@@ -3255,6 +3281,26 @@
   "why_lean": null,
   "team": null,
   "pick": "Under 39.5 (-120)"
+ },
+ {
+  "id": "2026-12-13-nfl-PIT@JAX-total-under",
+  "given": "2026-12-13T21:23Z",
+  "sport": "nfl",
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "kickoff": "2026-12-15T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 37.5 (-110)",
+  "line": 37.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 38",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  },
  {
   "id": "2026-12-13-cbb-SUU@SJSU-moneyline-away",
