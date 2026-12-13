@@ -1,22 +1,22 @@
 {
- "run_utc": "2026-12-13T23:43:54Z",
- "cycle": 53,
+ "run_utc": "2026-12-13T23:47:11Z",
+ "cycle": 54,
  "heavy": false,
  "games": 20,
- "rows": 1398,
- "props_gz": 15071,
+ "rows": 1455,
+ "props_gz": 15759,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 243.5,
+ "elapsed_min": 246.8,
  "next_kickoff_h": 1.6,
  "cadence_min": 3,
  "closing_window": true,
- "pin_signals": 5,
+ "pin_signals": 6,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 510448,
-   "gz": 32396
+   "bytes": 509363,
+   "gz": 32246
   },
   {
    "name": "pin_prices",
@@ -30,8 +30,8 @@
   },
   {
    "name": "sbr",
-   "bytes": 535799,
-   "gz": 50880
+   "bytes": 535798,
+   "gz": 50873
   }
  ]
 }
