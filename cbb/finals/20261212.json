@@ -285,6 +285,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917567": {
+  "as": 48,
+  "away": "Puget Sound Loggers",
+  "away_abbr": "PUG",
+  "date": "2026-12-13T01:00Z",
+  "h1a": 16,
+  "h1h": 46,
+  "home": "Seattle U Redhawks",
+  "home_abbr": "SEA",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
  "401917568": {
   "as": 91,
   "away": "Saint Mary's Gaels",
@@ -506,6 +519,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920283": {
+  "as": 67,
+  "away": "Canisius Golden Griffins",
+  "away_abbr": "CAN",
+  "date": "2026-12-13T00:30Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "Duquesne Dukes",
+  "home_abbr": "DUQ",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
  "401920313": {
   "as": 77,
   "away": "Georgia Tech Yellow Jackets",
@@ -636,6 +662,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920957": {
+  "as": 99,
+  "away": "Southern Illinois Salukis",
+  "away_abbr": "SIU",
+  "date": "2026-12-13T01:00Z",
+  "h1a": 46,
+  "h1h": 46,
+  "home": "Little Rock Trojans",
+  "home_abbr": "LR",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401921014": {
   "as": 66,
   "away": "Kansas City Roos",
@@ -700,6 +739,32 @@
   "hs": 91,
   "neutral": false,
   "ot": false
+ },
+ "401921178": {
+  "as": 66,
+  "away": "IU Indianapolis Jaguars",
+  "away_abbr": "IUIN",
+  "date": "2026-12-13T01:00Z",
+  "h1a": 38,
+  "h1h": 40,
+  "home": "Loyola Chicago Ramblers",
+  "home_abbr": "LUC",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
+ "401921690": {
+  "as": 75,
+  "away": "Missouri Tigers",
+  "away_abbr": "MIZ",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 35,
+  "h1h": 27,
+  "home": "Nebraska Cornhuskers",
+  "home_abbr": "NEB",
+  "hs": 83,
+  "neutral": true,
+  "ot": true
  },
  "401921888": {
   "as": 63,
@@ -816,6 +881,19 @@
   "home_abbr": "UALB",
   "hs": 72,
   "neutral": false,
+  "ot": false
+ },
+ "401924747": {
+  "as": 51,
+  "away": "Yale Bulldogs",
+  "away_abbr": "YALE",
+  "date": "2026-12-13T01:00Z",
+  "h1a": 20,
+  "h1h": 34,
+  "home": "UC Santa Barbara Gauchos",
+  "home_abbr": "UCSB",
+  "hs": 60,
+  "neutral": true,
   "ot": false
  },
  "401924781": {
