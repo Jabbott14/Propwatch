@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 07:59 UTC",
+ "generated": "2026-12-13 08:03 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -100,6 +100,16 @@
    "L": 7,
    "P": 0,
    "units": 8.428
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "dome_over",
+   "market": "total",
+   "W": 20,
+   "L": 12,
+   "P": 0,
+   "units": 6.136
   },
   {
    "half": "DISCOVERY",
@@ -304,6 +314,16 @@
   {
    "half": "DISCOVERY",
    "timing": "close",
+   "hypothesis": "precip_under",
+   "market": "total",
+   "W": 6,
+   "L": 4,
+   "P": 0,
+   "units": 1.405
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
    "hypothesis": "rlm_over",
    "market": "total",
    "W": 1,
@@ -433,6 +453,26 @@
   },
   {
    "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "wind15+pin_under",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.87
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "wind15_under",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.87
+  },
+  {
+   "half": "DISCOVERY",
    "timing": "early",
    "hypothesis": "base_home",
    "market": "moneyline",
@@ -500,6 +540,16 @@
    "L": 2,
    "P": 0,
    "units": -2.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "dome_over",
+   "market": "total",
+   "W": 17,
+   "L": 13,
+   "P": 0,
+   "units": 2.608
   },
   {
    "half": "DISCOVERY",
@@ -674,6 +724,16 @@
   {
    "half": "DISCOVERY",
    "timing": "early",
+   "hypothesis": "precip_under",
+   "market": "total",
+   "W": 6,
+   "L": 2,
+   "P": 0,
+   "units": 3.593
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
    "hypothesis": "sharp10+pin",
    "market": "moneyline",
    "W": 1,
@@ -760,6 +820,16 @@
    "L": 6,
    "P": 0,
    "units": 0.227
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "wind15_under",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 1.0
   }
  ]
 }
