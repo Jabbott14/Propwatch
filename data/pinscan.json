@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 22:15 UTC",
+ "generated": "2026-12-13 22:25 UTC",
  "hits": [
   {
    "game": "Buffalo Bills @ Green Bay Packers",
@@ -9,12 +9,12 @@
    "pin_path": "49.5 -> 51",
    "pin_now": 51.0,
    "pin_limit": 20000,
-   "pin_changes": 16,
-   "last_change": "2026-12-13T1814Z",
-   "hours_since": 4.0,
+   "pin_changes": 17,
+   "last_change": "2026-12-13T2217Z",
+   "hours_since": 0.1,
    "move": 1.5,
    "live": true,
-   "fresh": false,
+   "fresh": true,
    "gap": -0.5,
    "fd_now": "51.5 (-106)",
    "fd_val": 51.5,
