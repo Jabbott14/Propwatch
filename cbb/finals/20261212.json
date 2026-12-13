@@ -142,6 +142,32 @@
   "neutral": false,
   "ot": false
  },
+ "401909766": {
+  "as": 72,
+  "away": "Central Arkansas Bears",
+  "away_abbr": "CARK",
+  "date": "2026-12-13T02:00Z",
+  "h1a": 37,
+  "h1h": 25,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401909792": {
+  "as": 77,
+  "away": "Kansas Jayhawks",
+  "away_abbr": "KU",
+  "date": "2026-12-13T01:00Z",
+  "h1a": 29,
+  "h1h": 42,
+  "home": "UConn Huskies",
+  "home_abbr": "CONN",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401911048": {
   "as": 45,
   "away": "Purdue Fort Wayne Mastodons",
@@ -243,6 +269,19 @@
   "home": "Gardner-Webb Runnin' Bulldogs",
   "home_abbr": "GWEB",
   "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401911476": {
+  "as": 71,
+  "away": "Southern Utah Thunderbirds",
+  "away_abbr": "SUU",
+  "date": "2026-12-13T02:00Z",
+  "h1a": 29,
+  "h1h": 40,
+  "home": "San Jos\u00e9 State Spartans",
+  "home_abbr": "SJSU",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
@@ -543,6 +582,19 @@
   "home_abbr": "FLA",
   "hs": 92,
   "neutral": true,
+  "ot": false
+ },
+ "401920374": {
+  "as": 57,
+  "away": "Stanton Elks",
+  "away_abbr": "STN",
+  "date": "2026-12-13T02:00Z",
+  "h1a": 22,
+  "h1h": 46,
+  "home": "UC San Diego Tritons",
+  "home_abbr": "UCSD",
+  "hs": 91,
+  "neutral": false,
   "ot": false
  },
  "401920465": {
