@@ -1,0 +1,37 @@
+name: hypotheses
+# Grades every named hypothesis in hypotheses.py and commits nfl/HYPOTHESES.md. Free.
+#
+# Triggered by grade-nfl FINISHING (workflow_run), not by cron. watch.yml and props.yml
+# showed that GitHub delivers ~10% of hourly `schedule` events on this repo
+# (claude/propwatch-cron-delivery-defect-2026-12-11.md). workflow_run fires whenever the
+# grader does, so the table is never older than the graded games it reads.
+on:
+  workflow_run:
+    workflows: [grade-nfl]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hypotheses
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: grade hypotheses
+        run: python3 hypotheses.py
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          git add nfl/HYPOTHESES.md nfl/graded/hypotheses.json
+          git diff --staged --quiet && exit 0
+          git commit -q -m "hypotheses $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 1

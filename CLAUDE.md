@@ -223,6 +223,20 @@ declined it (`propwatch-line-value-run67.md`). Two systems disagreed on one game
 line-value rule was right. An earlier note in the ledger claiming CAR@TB "was never a card
 play" was wrong; run67's "won 38-20" was the *declined* side winning.
 
+## New ideas go in `hypotheses.py`, frozen and dated
+
+Added 2026-12-13 because nothing tested NEW ideas -- only the signals already built.
+Each hypothesis is a named rule with a frozen date; games before that date are
+DISCOVERY (in-sample, never a reason to bet), games after are FORWARD. Runs after every
+grade-nfl via `hypotheses.yml`, writes `nfl/HYPOTHESES.md`. To test an idea Justin raises,
+add a row there -- never re-slice the scorecard by hand. Changing a definition means a
+new name and a new date.
+
+First discovery read (86 games, all in-sample): the totals edge is NOT an under edge
+(`pin_move` 21-10 under, 21-10 over at close); fading the public ALONE loses in every
+market; fade-public-plus-Pinnacle on totals is 20-9, and the Pinnacle half is doing the
+work; every core signal is negative at EARLY on totals.
+
 ## The register
 
 `claude/propwatch-idea-register.md`, printed on every grader run. Items marked RECORDED
