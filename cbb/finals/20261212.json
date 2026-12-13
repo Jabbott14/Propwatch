@@ -12,6 +12,19 @@
   "neutral": true,
   "ot": false
  },
+ "401906797": {
+  "as": 59,
+  "away": "Mississippi State Bulldogs",
+  "away_abbr": "MSST",
+  "date": "2026-12-12T23:30Z",
+  "h1a": 24,
+  "h1h": 42,
+  "home": "Marquette Golden Eagles",
+  "home_abbr": "MARQ",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
  "401906811": {
   "as": 75,
   "away": "Oklahoma State Cowboys",
@@ -37,6 +50,19 @@
   "hs": 85,
   "neutral": true,
   "ot": true
+ },
+ "401909510": {
+  "as": 84,
+  "away": "DePaul Blue Demons",
+  "away_abbr": "DEP",
+  "date": "2026-12-12T23:30Z",
+  "h1a": 38,
+  "h1h": 46,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
  },
  "401909520": {
   "as": 79,
@@ -155,6 +181,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911051": {
+  "as": 71,
+  "away": "Massachusetts Minutemen",
+  "away_abbr": "MASS",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 27,
+  "h1h": 37,
+  "home": "Kent State Golden Flashes",
+  "home_abbr": "KENT",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401911052": {
   "as": 69,
   "away": "Miami (OH) RedHawks",
@@ -166,6 +205,19 @@
   "home_abbr": "HPU",
   "hs": 92,
   "neutral": true,
+  "ot": false
+ },
+ "401911191": {
+  "as": 81,
+  "away": "South Florida Bulls",
+  "away_abbr": "USF",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 35,
+  "h1h": 38,
+  "home": "Dayton Flyers",
+  "home_abbr": "DAY",
+  "hs": 77,
+  "neutral": false,
   "ot": false
  },
  "401911245": {
@@ -232,6 +284,19 @@
   "hs": 88,
   "neutral": false,
   "ot": false
+ },
+ "401917568": {
+  "as": 91,
+  "away": "Saint Mary's Gaels",
+  "away_abbr": "SMC",
+  "date": "2026-12-12T23:30Z",
+  "h1a": 38,
+  "h1h": 44,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "hs": 92,
+  "neutral": false,
+  "ot": true
  },
  "401917569": {
   "as": 57,
@@ -321,6 +386,19 @@
   "home": "Tulane Green Wave",
   "home_abbr": "TULN",
   "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401919025": {
+  "as": 68,
+  "away": "UAB Blazers",
+  "away_abbr": "UAB",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 31,
+  "h1h": 43,
+  "home": "Western Kentucky Hilltoppers",
+  "home_abbr": "WKU",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
@@ -467,6 +545,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920778": {
+  "as": 48,
+  "away": "Colgate Raiders",
+  "away_abbr": "COLG",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 27,
+  "h1h": 40,
+  "home": "Iona Gaels",
+  "home_abbr": "IONA",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
  "401920853": {
   "as": 84,
   "away": "Arkansas State Red Wolves",
@@ -477,6 +568,19 @@
   "home": "St. Thomas Tommies",
   "home_abbr": "STMN",
   "hs": 96,
+  "neutral": false,
+  "ot": false
+ },
+ "401920862": {
+  "as": 70,
+  "away": "Kentucky Christian Knights",
+  "away_abbr": "KCU",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 32,
+  "h1h": 52,
+  "home": "Marshall Thundering Herd",
+  "home_abbr": "MRSH",
+  "hs": 115,
   "neutral": false,
   "ot": false
  },
@@ -701,6 +805,19 @@
   "neutral": false,
   "ot": false
  },
+ "401923319": {
+  "as": 104,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 50,
+  "h1h": 23,
+  "home": "UAlbany Great Danes",
+  "home_abbr": "UALB",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401924781": {
   "as": 68,
   "away": "City College NY Beavers",
@@ -711,6 +828,19 @@
   "home": "Manhattan Jaspers",
   "home_abbr": "MAN",
   "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401924798": {
+  "as": 49,
+  "away": "SUNY Oneonta Red Dragons",
+  "away_abbr": "SNYO",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 22,
+  "h1h": 45,
+  "home": "Marist Red Foxes",
+  "home_abbr": "MRST",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -880,6 +1010,19 @@
   "home": "Jacksonville State Gamecocks",
   "home_abbr": "JXST",
   "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401926118": {
+  "as": 57,
+  "away": "Samford Bulldogs",
+  "away_abbr": "SAM",
+  "date": "2026-12-13T00:00Z",
+  "h1a": 27,
+  "h1h": 40,
+  "home": "Presbyterian Blue Hose",
+  "home_abbr": "PRES",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
