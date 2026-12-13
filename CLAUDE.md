@@ -223,6 +223,24 @@ declined it (`propwatch-line-value-run67.md`). Two systems disagreed on one game
 line-value rule was right. An earlier note in the ledger claiming CAR@TB "was never a card
 play" was wrong; run67's "won 38-20" was the *declined* side winning.
 
+## PIN-GAP: Pinnacle moved, FanDuel behind -- never miss it again (2026-12-13)
+
+`pinscan.py` reads the RAW archive (not the board) and lists every live NFL spread,
+total and moneyline where Pinnacle has moved >= 0.5 pt (ML: >= 2pp implied), whether the
+move is still at its extreme, and how far FanDuel trails. `pinscan.yml` commits
+`PINSCAN.md` every ~10 min via a self-dispatch loop (cron is unreliable here).
+`cardlog.py gen` appends every LIVE + FanDuel-behind hit as group **PIN-GAP** (0.5u),
+logged and graded separately from §8, so the threshold is measurable.
+
+Why: on 12-13 Pinnacle took KC@CIN's total 46.5 -> 50 (limit $2k -> $20k) with FanDuel on
+47.5, then moved the spread -2.5 -> -2 before kickoff. The board's signals on that game
+were SPLIT and it was built the same hour Pinnacle crossed 50, so the card never saw it.
+Justin found both. **Every card reads PINSCAN.md first.** A PIN-GAP hit on the opposite
+side of an open §8 lean is a CONFLICT and must be reported, not silently refused.
+`pin_series()` has no moneylines; `pinscan.pin_moneylines()` adds them.
+Known feed defect: Action Network's FanDuel row can disagree with FanDuel's own lobby
+(NYG@SEA 12-13: AN -7.5, lobby -8.5). Check `props/` lobby lines before quoting a gap.
+
 ## New ideas go in `hypotheses.py`, frozen and dated
 
 Added 2026-12-13 because nothing tested NEW ideas -- only the signals already built.

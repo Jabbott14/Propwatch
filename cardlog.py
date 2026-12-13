@@ -44,6 +44,7 @@ forward, n=24). Everything else that passes rules 1-3 is emitted as LEAN and
 graded, so the gate itself stays measurable. Widening MARKET_GATE moves the
 holdout and restarts the forward test — same cost as any threshold change.
 """
+import importlib.util
 import json
 import os
 import re
@@ -522,6 +523,36 @@ def gen(rev=None, now=None):
             "group": v["group"], "driver": drv, "condition": None, "units": 1.0,
             "result": None, "retrace": v["retrace"], "why_lean": v["why_lean"],
         })
+    # PIN-GAP: every live market where Pinnacle moved and FanDuel is behind, read from
+    # the raw archive by pinscan.py -- NOT from the board's signal vote. Added 2026-12-13
+    # after KC@CIN Over (Pinnacle 46.5 -> 50, FanDuel 47.5) and the KC@CIN spread move
+    # never reached the card because the board's signals on that game were split.
+    # Own group, so it is logged and graded apart from the §8 groups.
+    if rev is None:
+        try:
+            spec = importlib.util.spec_from_file_location(
+                "pinscan", os.path.join(os.path.dirname(os.path.abspath(__file__)), "pinscan.py"))
+            ps = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(ps)
+            have = {(e["game"], e["market"], e["side"]) for e in out}
+            for h in ps.card_entries():
+                if (h["game"], h["market"], h["side"]) in have:
+                    continue          # already on the card via §8; the §8 entry stands
+                away, _, home = h["game"].partition(" @ ")
+                line = None if h["market"] == "moneyline" else h["line"]
+                team, pick = pick_label(h["game"], h["market"], h["side"], line, h["price"])
+                out.append({
+                    "id": f"{now[:10]}-nfl-{ABBR.get(away, away[:3])}@{ABBR.get(home, home[:3])}"
+                          f"-{h['market']}-{h['side']}",
+                    "given": now, "sport": "nfl", "game": h["game"], "kickoff": h["kickoff"],
+                    "market": h["market"], "side": h["side"], "team": team, "pick": pick,
+                    "line": line, "price": h["price"], "group": "PIN-GAP",
+                    "driver": h["driver"], "condition": None, "units": 0.5,
+                    "result": None, "retrace": None, "why_lean": h["why_lean"],
+                })
+        except Exception as e:                       # never block the §8 card
+            print(f"WARNING: pinscan failed ({type(e).__name__}: {e}) -- PIN-GAP plays missing",
+                  file=sys.stderr)
     return out
 
 

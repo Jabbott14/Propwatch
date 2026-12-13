@@ -1,0 +1,47 @@
+name: pinscan
+# Pinnacle-gap scanner. Commits PINSCAN.md / data/pinscan.json every ~10 minutes.
+#
+# Why a self-dispatching loop and not cron: GitHub delivers ~10% of `schedule` events on
+# this repo (claude/propwatch-cron-delivery-defect-2026-12-11.md). The collectors stay
+# alive by dispatching their own successor with `if: always()`, so this does the same.
+# 2026-12-13: KC@CIN's total went 46.5 -> 50 at Pinnacle with FanDuel stuck on 47.5, and
+# nothing in the repo surfaced it. This exists so that cannot happen again.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */6 * * *"          # backstop only, in case the chain ever breaks
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: pinscan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: scan loop (~5h, every 10 min)
+        timeout-minutes: 320
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          end=$(( $(date +%s) + 300*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase --autostash || true
+            python3 pinscan.py
+            git add PINSCAN.md data/pinscan.json
+            if ! git diff --staged --quiet; then
+              git commit -q -m "pinscan $(date -u +%FT%TZ)"
+              for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+            fi
+            sleep 600
+          done
+      - name: start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pinscan.yml --ref "${{ github.ref_name }}"
