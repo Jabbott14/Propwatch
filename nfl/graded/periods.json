@@ -58113,5 +58113,776 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "home": 102,
+     "away": -122
+    },
+    "odds": {
+     "home": 102,
+     "away": -122
+    },
+    "open": -106,
+    "open_odds": {
+     "home": -106,
+     "away": -114
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 208
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "home": -106,
+     "away": -114
+    },
+    "odds": {
+     "home": -106,
+     "away": -114
+    },
+    "open": -106,
+    "open_odds": {
+     "home": -106,
+     "away": -114
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -122,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -118
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -120,
+     "under": -102
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -102
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -120,
+     "under": -102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -150,
+     "away": 124
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -166,
+     "away": 136
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -166,
+     "away": 136
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -166,
+     "away": 136
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 124,
+    "res": "W",
+    "units": 1.24,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "home": 132,
+     "away": -162
+    },
+    "odds": {
+     "home": 132,
+     "away": -162
+    },
+    "open": 122,
+    "open_odds": {
+     "home": 122,
+     "away": -148
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 10,
+    "pin": 135,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "home": 122,
+     "away": -148
+    },
+    "odds": {
+     "home": 122,
+     "away": -148
+    },
+    "open": 122,
+    "open_odds": {
+     "home": 122,
+     "away": -148
+    },
+    "calls": {},
+    "pin": 119,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -162,
+    "odds": -162,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 2.0,
+    "pin": 24.0,
+    "pin_lim": 20000,
+    "pin_gap": 1.5
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 24.0,
+    "pin_lim": 500,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true,
+    "clv": 2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -138,
+     "under": 108
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_price": "over"
+    },
+    "move": 1.0,
+    "pin": 13.5,
+    "pin_lim": 5000,
+    "edge_pct": 0.12
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -138,
+     "under": 108
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -138,
+     "under": 108
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 104,
+     "under": -132
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 5000
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 104,
+     "under": -132
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 104,
+     "under": -132
+    },
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 500,
+    "edge_pct": 0.16
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 10.5,
+    "odds": 104,
+    "res": "W",
+    "units": 1.04,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "home"
+    },
+    "move": 1.0,
+    "pin": 1.5,
+    "pin_lim": 30000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {},
+    "pin": 1.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -111,
+    "res": "W",
+    "units": 0.901,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "home": -108,
+     "away": -108
+    },
+    "odds": {
+     "home": -108,
+     "away": -108
+    },
+    "open": -122,
+    "open_odds": {
+     "home": -122,
+     "away": 104
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 14
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "home": -122,
+     "away": 104
+    },
+    "odds": {
+     "home": -122,
+     "away": 104
+    },
+    "open": -122,
+    "open_odds": {
+     "home": -122,
+     "away": 104
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -108,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2011Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": true
+   }
+  }
  }
 ]
