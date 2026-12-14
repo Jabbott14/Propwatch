@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-14 08:18 UTC",
+ "generated": "2026-12-14 08:28 UTC",
  "hits": [
-  {
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "market": "moneyline",
-   "side": "Pittsburgh Steelers",
-   "kickoff": "2026-12-15T01:15:00.000Z",
-   "pin_path": "+243 -> +220",
-   "pin_now": 220,
-   "pin_limit": 30000,
-   "pin_changes": 8,
-   "last_change": "2026-12-14T0526Z",
-   "hours_since": 2.9,
-   "move": 0.021,
-   "live": true,
-   "fresh": true,
-   "gap": 0.014,
-   "fd_now": "+235",
-   "fd_val": null,
-   "fd_odds": 235,
-   "fd_src": "lobby"
-  },
   {
    "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
    "market": "total",
@@ -31,7 +11,7 @@
    "pin_limit": 10000,
    "pin_changes": 10,
    "last_change": "2026-12-14T0225Z",
-   "hours_since": 5.9,
+   "hours_since": 6.1,
    "move": 1.0,
    "live": true,
    "fresh": false,
@@ -39,6 +19,26 @@
    "fd_now": "37.5 (-110)",
    "fd_val": 37.5,
    "fd_odds": -110,
+   "fd_src": "lobby"
+  },
+  {
+   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "market": "moneyline",
+   "side": "Pittsburgh Steelers",
+   "kickoff": "2026-12-15T01:15:00.000Z",
+   "pin_path": "+243 -> +220",
+   "pin_now": 220,
+   "pin_limit": 30000,
+   "pin_changes": 8,
+   "last_change": "2026-12-14T0526Z",
+   "hours_since": 3.0,
+   "move": 0.021,
+   "live": true,
+   "fresh": false,
+   "gap": 0.014,
+   "fd_now": "+235",
+   "fd_val": null,
+   "fd_odds": 235,
    "fd_src": "lobby"
   }
  ]
