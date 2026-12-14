@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-14 05:53 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-14 06:07 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,9 +32,10 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | Pinnacle | 40.5 -> 37 | — | 37.5 | 24% | 1.29 | 5-10 fit · 11-19 fwd |
-| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | Pinnacle | 236 -> 229 | — | 245 | 12% | 1.5 | 5-10 fit · 11-19 fwd |
-| FanDuel moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | FanDuel | 40.5 -> 37.5 | — | 37.5 | 24% | 1.29 | 6-14 fit · 10-17 fwd |
+| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | Pinnacle | 40.5 -> 37 | — | 37.5 | 23% | 1.22 | 5-10 fit · 11-19 fwd |
+| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | Pinnacle | 236 -> 220 | — | 230 | 13% | 1.62 | 5-10 fit · 11-19 fwd |
+| FanDuel moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | FanDuel | 40.5 -> 37.5 | — | 37.5 | 23% | 1.22 | 6-14 fit · 10-17 fwd |
+| FanDuel moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | FanDuel | 235 -> 230 | — | 230 | 13% | 1.62 | 6-14 fit · 10-17 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -60,18 +61,13 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | +27.7 | 8-1 | 37.5 (-110) | 40.5 | 3 | 37 ($10,000) | -0.5 | over 76% | 24% / 31% | 26142 | follow_move->under (10-9 fit · 29-12 fwd*); rlm->under (4-5 fit · 14-9 fwd); rlm_ratio->under (3-1 fit · 4-3 fwd); rlm_quiet->under (3-4 fit · 13-8 fwd); money_level->over (23-19 fit · 32-23 fwd*); sharp_gap->under (21-22 fit · 28-23 fwd*); pin_value->under (12-11 fit · 14-12 fwd); pin_move->under (14-13 fit · 33-10 fwd*); pin_rlm->under (3-1 fit · 4-2 fwd) |
-
-## C  weighted ROI 0 to +10%
-
-| kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away **SPLIT** | +0.8 | 4-3 | 245 (+245) | 235 | 0.6 | 229 ($30,000) |  |  | 12% / 18% | 26142 | follow_move->home (17-18 fit · 25-27 fwd*); money_level->home (35-7 fit · 38-17 fwd*); sharp_gap->away (21-19 fit · 17-33 fwd*); money_moving->home (14-19 fit · 21-30 fwd*); consensus_gap->away (13-30 fit · 20-35 fwd*); pin_value->away (2-7 fit · 4-14 fwd); pin_rlm->away (2-7 fit · 3-12 fwd) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | total | under **SPLIT** | +27.6 | 8-2 | 37.5 (-110) | 40.5 | 3 | 37 ($10,000) | -0.5 | over 77% | 23% / 28% | 28116 | follow_move->under (10-9 fit · 30-12 fwd*); rlm->under (4-5 fit · 14-9 fwd); rlm_ratio->under (3-1 fit · 4-3 fwd); rlm_quiet->under (3-4 fit · 13-8 fwd); money_level->over (23-19 fit · 33-23 fwd*); sharp_gap->under (21-22 fit · 29-23 fwd*); money_moving->over (15-18 fit · 29-24 fwd*); pin_value->under (12-11 fit · 14-12 fwd); pin_move->under (14-13 fit · 34-10 fwd*); pin_rlm->under (3-1 fit · 4-2 fwd) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | away **SPLIT** | -0.5 | 4-2 | 6.5 (-110) | 7 | 0.5 | 6.5 ($50,000) |  |  | 44% / 39% | 26142 | money_delta->away (3-14 fit · 9-8 fwd); follow_move->away (16-21 fit · 23-25-1 fwd*); rlm_quiet->away (1-9 fit · 9-13-1 fwd); money_level->home (25-17 fit · 25-28-1 fwd*); sharp_gap->home (17-25 fit · 25-23-1 fwd*); money_moving->away (10-21 fit · 20-29-1 fwd*) |
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | tt_home | under | +0 | 1-1 | 22.5 (+102) | 23.5 | 1 | 23.5 ($3,000) | +1 |  | 0% / 0% | 26142 | follow_move->under (9-10 fit · 18-20 fwd*); pin_value->over (17-12 fit · 19-17 fwd*) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | away **SPLIT** | -0.5 | 4-2 | 6.5 (-115) | 7 | 0.5 | 6.5 ($50,000) |  |  | 44% / 37% | 28116 | money_delta->away (3-14 fit · 9-9 fwd); follow_move->away (16-21 fit · 23-25-1 fwd*); rlm_quiet->away (1-9 fit · 9-13-1 fwd); money_level->home (25-17 fit · 26-28-1 fwd*); sharp_gap->home (17-25 fit · 25-23-1 fwd*); money_moving->away (10-21 fit · 20-30-1 fwd*) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | tt_home | under | +0 | 1-1 | 22.5 (+102) | 23.5 | 1 | 23.5 ($3,000) | +1 |  | 0% / 0% | 28116 | follow_move->under (9-10 fit · 18-20 fwd*); pin_value->over (17-12 fit · 19-17 fwd*) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | -1.3 | 8-1 | 230 (+230) | 235 | 0.7 | 220 ($30,000) |  | home 87% | 13% / 21% | 28116 | follow_move->away (17-18 fit · 26-27 fwd*); rlm->away (4-16 fit · 9-17 fwd); rlm_ratio->away (3-7 fit · 3-10 fwd); rlm_quiet->away (2-15 fit · 9-15 fwd); money_level->home (35-7 fit · 39-17 fwd*); sharp_gap->away (21-19 fit · 18-33 fwd*); consensus_gap->away (13-30 fit · 20-36 fwd*); pin_move->away (15-11 fit · 19-25 fwd*); pin_rlm->away (2-7 fit · 3-12 fwd) |
 
