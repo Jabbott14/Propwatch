@@ -77,6 +77,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920352": {
+  "as": 76,
+  "away": "Pepperdine Waves",
+  "away_abbr": "PEPP",
+  "date": "2026-12-13T22:00Z",
+  "h1a": 41,
+  "h1h": 35,
+  "home": "Sacramento State Hornets",
+  "home_abbr": "SAC",
+  "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
  "401920386": {
   "as": 48,
   "away": "Radford Highlanders",
@@ -194,6 +207,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921270": {
+  "as": 53,
+  "away": "Central Connecticut Blue Devils",
+  "away_abbr": "CCSU",
+  "date": "2026-12-13T22:00Z",
+  "h1a": 25,
+  "h1h": 30,
+  "home": "Loyola Maryland Greyhounds",
+  "home_abbr": "L-MD",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
+ "401921421": {
+  "as": 83,
+  "away": "Texas State Bobcats",
+  "away_abbr": "TXST",
+  "date": "2026-12-13T21:30Z",
+  "h1a": 41,
+  "h1h": 30,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 73,
+  "neutral": true,
+  "ot": false
+ },
  "401921705": {
   "as": 76,
   "away": "LSU Tigers",
@@ -298,6 +337,19 @@
   "neutral": false,
   "ot": false
  },
+ "401927376": {
+  "as": 73,
+  "away": "North Dakota State Bison",
+  "away_abbr": "NDSU",
+  "date": "2026-12-13T22:00Z",
+  "h1a": 31,
+  "h1h": 36,
+  "home": "Illinois State Redbirds",
+  "home_abbr": "ILST",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401928805": {
   "as": 66,
   "away": "Cleary University Cougars",
@@ -334,6 +386,19 @@
   "home": "Ohio Bobcats",
   "home_abbr": "OHIO",
   "hs": 113,
+  "neutral": false,
+  "ot": false
+ },
+ "401929360": {
+  "as": 71,
+  "away": "UT Arlington Mavericks",
+  "away_abbr": "UTA",
+  "date": "2026-12-13T22:00Z",
+  "h1a": 26,
+  "h1h": 48,
+  "home": "Arkansas Razorbacks",
+  "home_abbr": "ARK",
+  "hs": 101,
   "neutral": false,
   "ot": false
  },
