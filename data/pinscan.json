@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 19:34 UTC",
+ "generated": "2026-12-14 19:45 UTC",
  "hits": [
   {
    "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
@@ -11,10 +11,10 @@
    "pin_limit": 60000,
    "pin_changes": 8,
    "last_change": "2026-12-14T1638Z",
-   "hours_since": 2.9,
+   "hours_since": 3.1,
    "move": 0.5,
    "live": true,
-   "fresh": true,
+   "fresh": false,
    "gap": -0.5,
    "fd_now": "+5.5 (-105)",
    "fd_val": 5.5,
@@ -31,7 +31,7 @@
    "pin_limit": 20000,
    "pin_changes": 14,
    "last_change": "2026-12-14T1719Z",
-   "hours_since": 2.3,
+   "hours_since": 2.4,
    "move": 0.5,
    "live": false,
    "fresh": true,
