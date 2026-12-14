@@ -2124,11 +2124,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "New York Jets",
-  "pick": "New York Jets +3 (-110)"
+  "pick": "New York Jets +3 (-110)",
+  "final": "24-22 (home -2)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-08-nfl-TB@BAL-spread-home",
@@ -2144,11 +2146,13 @@
   "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin -2.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "Baltimore Ravens",
-  "pick": "Baltimore Ravens -2.5 (-105)"
+  "pick": "Baltimore Ravens -2.5 (-105)",
+  "final": "33-32 (home -1)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-08-nfl-TEN@DET-moneyline-away",
@@ -2230,11 +2234,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 124",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "team": "New York Jets",
-  "pick": "New York Jets ML +124"
+  "pick": "New York Jets ML +124",
+  "final": "24-22",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-09-nfl-DEN@NYJ-spread-home",
@@ -2250,11 +2256,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 2.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "New York Jets",
-  "pick": "New York Jets +2.5 (-105)"
+  "pick": "New York Jets +2.5 (-105)",
+  "final": "24-22 (home -2)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-09-nfl-IND@PHI-moneyline-away",
@@ -2468,11 +2476,13 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 137",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+2.4",
   "why_lean": "rule 3 retrace +2.4 (via board); market gate: moneyline has no forward record",
   "team": "New York Jets",
-  "pick": "New York Jets ML +128"
+  "pick": "New York Jets ML +128",
+  "final": "24-22",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-10-nfl-DEN@NYJ-spread-home",
@@ -2488,11 +2498,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 2.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "New York Jets",
-  "pick": "New York Jets +2.5 (-100)"
+  "pick": "New York Jets +2.5 (-100)",
+  "final": "24-22 (home -2)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-10-nfl-HOU@WAS-spread-home",
@@ -2842,11 +2854,13 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 3.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "Los Angeles Chargers",
-  "pick": "Los Angeles Chargers +3.5 (-120)"
+  "pick": "Los Angeles Chargers +3.5 (-120)",
+  "final": "41-18 (away +23)",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-09-nfl-LAC@LV-moneyline-away",
@@ -2862,11 +2876,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 141",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "team": "Los Angeles Chargers",
-  "pick": "Los Angeles Chargers ML +132"
+  "pick": "Los Angeles Chargers ML +132",
+  "final": "41-18",
+  "units_pl": 1.32
  },
  {
   "id": "2026-12-09-nfl-LAC@LV-spread-away",
@@ -2882,11 +2898,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "Los Angeles Chargers",
-  "pick": "Los Angeles Chargers +3 (-115)"
+  "pick": "Los Angeles Chargers +3 (-115)",
+  "final": "41-18 (away +23)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-10-nfl-LAC@LV-moneyline-away",
@@ -2902,11 +2920,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 125",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "team": "Los Angeles Chargers",
-  "pick": "Los Angeles Chargers ML +130"
+  "pick": "Los Angeles Chargers ML +130",
+  "final": "41-18",
+  "units_pl": 1.3
  },
  {
   "id": "2026-12-10-nfl-LAC@LV-spread-away",
@@ -2922,11 +2942,13 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 2.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "team": "Los Angeles Chargers",
-  "pick": "Los Angeles Chargers +2.5 (-100)"
+  "pick": "Los Angeles Chargers +2.5 (-100)",
+  "final": "41-18 (away +23)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-13-nfl-LAC@LV-total-under",
@@ -2944,9 +2966,11 @@
   "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin 43.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "41-18 (59)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-nfl-LAR@SF-spread-away",
@@ -2964,9 +2988,11 @@
   "driver": "pin_gap: Pinnacle +6 -> +5.5 (limit $50,000, 6 changes, last 4.5h ago); FanDuel +6.5 (-120), gap +1",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "12-27 (away -15)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-nfl-NYG@SEA-moneyline-home",
@@ -2984,9 +3010,11 @@
   "driver": "pin_gap: Pinnacle -334 -> -448 (limit $75,000, 17 changes, last 0.1h ago); FanDuel -355, gap +0.037",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "10-38",
+  "units_pl": 0.282
  },
  {
   "id": "2026-12-13-nfl-NYG@SEA-spread-home",
@@ -3004,9 +3032,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -10 (limit $75,000, 12 changes, last 1.4h ago); FanDuel -7.5 (-100), gap +2.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "10-38 (home +28)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-08-nfl-LAR@SF-moneyline-away",
@@ -3022,11 +3052,13 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 222",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.8",
   "why_lean": "rule 3 retrace +0.8 (via board); market gate: moneyline has no forward record",
   "team": "Los Angeles Rams",
-  "pick": "Los Angeles Rams ML +210"
+  "pick": "Los Angeles Rams ML +210",
+  "final": "12-27",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-nfl-LAR@SF-moneyline-away",
@@ -3044,9 +3076,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 205",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+3.1",
-  "why_lean": "rule 3 retrace +3.1 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +3.1 (via board); market gate: moneyline has no forward record",
+  "final": "12-27",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-cbb-TXST@UNT-moneyline-away",
