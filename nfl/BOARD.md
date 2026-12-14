@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-14 01:07 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-14 05:53 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,9 +32,9 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | Pinnacle | 40.5 -> 37 | — | 37.5 | 24% | 1.33 | 5-10 fit · 11-19 fwd |
-| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | Pinnacle | 236 -> 233 | — | 245 | 11% | 1.73 | 5-10 fit · 11-19 fwd |
-| FanDuel moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | FanDuel | 40.5 -> 37.5 | — | 37.5 | 24% | 1.33 | 6-14 fit · 10-17 fwd |
+| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | Pinnacle | 40.5 -> 37 | — | 37.5 | 24% | 1.29 | 5-10 fit · 11-19 fwd |
+| PINNACLE moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away | Pinnacle | 236 -> 229 | — | 245 | 12% | 1.5 | 5-10 fit · 11-19 fwd |
+| FanDuel moved vs public | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | FanDuel | 40.5 -> 37.5 | — | 37.5 | 24% | 1.29 | 6-14 fit · 10-17 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -60,22 +60,18 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | total | over | +64.4 | 5-0 | 51.5 (-110) | 49.5 | 2 | 51.5 ($50,000) |  |  | 64% / 74% | 118988 | follow_move->over (10-9 fit · 29-12 fwd*); money_level->over (23-19 fit · 32-23 fwd*); sharp_gap->over (21-22 fit · 28-23 fwd*); money_moving->over (15-18 fit · 28-24 fwd*); pin_move->over (14-13 fit · 33-10 fwd*) |
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | +27.7 | 9-1 | 37.5 (-110) | 40.5 | 3 | 37 ($10,000) | -0.5 | over 76% | 24% / 32% | 24763 | follow_move->under (10-9 fit · 29-12 fwd*); rlm->under (4-5 fit · 14-9 fwd); rlm_ratio->under (3-1 fit · 4-3 fwd); rlm_quiet->under (3-4 fit · 13-8 fwd); money_level->over (23-19 fit · 32-23 fwd*); sharp_gap->under (21-22 fit · 28-23 fwd*); money_moving->under (15-18 fit · 28-24 fwd*); pin_value->under (12-11 fit · 14-12 fwd); pin_move->under (14-13 fit · 33-10 fwd*); pin_rlm->under (3-1 fit · 4-2 fwd) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | total | under | +27.7 | 8-1 | 37.5 (-110) | 40.5 | 3 | 37 ($10,000) | -0.5 | over 76% | 24% / 31% | 26142 | follow_move->under (10-9 fit · 29-12 fwd*); rlm->under (4-5 fit · 14-9 fwd); rlm_ratio->under (3-1 fit · 4-3 fwd); rlm_quiet->under (3-4 fit · 13-8 fwd); money_level->over (23-19 fit · 32-23 fwd*); sharp_gap->under (21-22 fit · 28-23 fwd*); pin_value->under (12-11 fit · 14-12 fwd); pin_move->under (14-13 fit · 33-10 fwd*); pin_rlm->under (3-1 fit · 4-2 fwd) |
 
 ## C  weighted ROI 0 to +10%
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away **SPLIT** | +0.8 | 4-2 | 245 (+245) | 235 | 0.6 | 233 ($30,000) |  |  | 11% / 19% | 24763 | follow_move->home (17-18 fit · 25-27 fwd*); money_level->home (35-7 fit · 38-17 fwd*); sharp_gap->away (21-19 fit · 17-33 fwd*); consensus_gap->away (13-30 fit · 20-35 fwd*); pin_value->away (2-7 fit · 4-14 fwd); pin_rlm->away (2-7 fit · 3-12 fwd) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | away **SPLIT** | +0.8 | 4-3 | 245 (+245) | 235 | 0.6 | 229 ($30,000) |  |  | 12% / 18% | 26142 | follow_move->home (17-18 fit · 25-27 fwd*); money_level->home (35-7 fit · 38-17 fwd*); sharp_gap->away (21-19 fit · 17-33 fwd*); money_moving->home (14-19 fit · 21-30 fwd*); consensus_gap->away (13-30 fit · 20-35 fwd*); pin_value->away (2-7 fit · 4-14 fwd); pin_rlm->away (2-7 fit · 3-12 fwd) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | away **SPLIT** | -0.5 | 4-2 | 6.5 (-110) | 7 | 0.5 | 6.5 ($50,000) |  |  | 44% / 37% | 24763 | money_delta->away (3-14 fit · 9-8 fwd); follow_move->away (16-21 fit · 23-25-1 fwd*); rlm_quiet->away (1-9 fit · 9-13-1 fwd); money_level->home (25-17 fit · 25-28-1 fwd*); sharp_gap->home (17-25 fit · 25-23-1 fwd*); money_moving->away (10-21 fit · 20-29-1 fwd*) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | spread | home | +0 | 2-1 | 2.5 (+100) | 2.5 |  | 2.5 ($100,000) |  |  | 39% / 39% | 118988 | money_delta->home (3-14 fit · 9-8 fwd); money_level->away (25-17 fit · 25-28-1 fwd*); money_moving->home (10-21 fit · 20-29-1 fwd*) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | tt_away | over | +0 | 1-0 | 25.5 (-120) | 25.5 |  | 26.5 ($3,000) | -1 |  | 0% / 0% | 118988 | pin_value->over (14-12 fit · 14-21 fwd*) |
-| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | tt_home | under | +0 | 1-1 | 22.5 (+102) | 23.5 | 1 | 23.5 ($3,000) | +1 |  | 0% / 0% | 24763 | follow_move->under (9-10 fit · 18-20 fwd*); pin_value->over (17-12 fit · 19-17 fwd*) |
-| Sun 20:20 | Buffalo Bills @ Green Bay Packers | moneyline | away | -0.8 | 4-1 | -146 (-146) | -142 | 0.8 | -150 ($100,000) |  |  | 86% / 87% | 118988 | follow_move->away (17-18 fit · 25-27 fwd*); money_level->away (35-7 fit · 38-17 fwd*); sharp_gap->away (21-19 fit · 17-33 fwd*); money_moving->away (14-19 fit · 21-30 fwd*); consensus_gap->home (13-30 fit · 20-35 fwd*) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | away **SPLIT** | -0.5 | 4-2 | 6.5 (-110) | 7 | 0.5 | 6.5 ($50,000) |  |  | 44% / 39% | 26142 | money_delta->away (3-14 fit · 9-8 fwd); follow_move->away (16-21 fit · 23-25-1 fwd*); rlm_quiet->away (1-9 fit · 9-13-1 fwd); money_level->home (25-17 fit · 25-28-1 fwd*); sharp_gap->home (17-25 fit · 25-23-1 fwd*); money_moving->away (10-21 fit · 20-29-1 fwd*) |
+| Mon 20:15 | Pittsburgh Steelers @ Jacksonville Jaguars | tt_home | under | +0 | 1-1 | 22.5 (+102) | 23.5 | 1 | 23.5 ($3,000) | +1 |  | 0% / 0% | 26142 | follow_move->under (9-10 fit · 18-20 fwd*); pin_value->over (17-12 fit · 19-17 fwd*) |
 
