@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909779": {
+  "as": 42,
+  "away": "North Carolina Central Eagles",
+  "away_abbr": "NCCU",
+  "date": "2026-12-13T23:00Z",
+  "h1a": 14,
+  "h1h": 44,
+  "home": "Iowa State Cyclones",
+  "home_abbr": "ISU",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401912218": {
   "as": 75,
   "away": "American University Eagles",
@@ -141,6 +154,19 @@
   "hs": 105,
   "neutral": false,
   "ot": true
+ },
+ "401920729": {
+  "as": 49,
+  "away": "Western Illinois Leathernecks",
+  "away_abbr": "WIU",
+  "date": "2026-12-13T23:00Z",
+  "h1a": 21,
+  "h1h": 35,
+  "home": "Iowa Hawkeyes",
+  "home_abbr": "IOWA",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
  },
  "401920801": {
   "as": 44,
