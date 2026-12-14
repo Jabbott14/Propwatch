@@ -132968,5 +132968,1628 @@
     "units": 0.833
    }
   }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "jordan love",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -176,
+     "under": 134
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5716,
+    "edge_pct": 0.24,
+    "juice_c": [
+     -30,
+     24
+    ]
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 1.5,
+    "odds": {
+     "over": -146,
+     "under": 110
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 134,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -176,
+    "res": "W",
+    "units": 0.568
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "jordan love",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 282.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 263.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 260.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 269.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5022,
+    "pin_gap": -6.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 260.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 260.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 263.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 263.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh allen",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 256.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 222.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 226.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 226.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4957,
+    "pin_gap": -4.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 226.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 226.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 222.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 222.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 222.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh allen",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 118,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.47,
+    "edge_pct": 2.45,
+    "juice_c": [
+     -24,
+     38
+    ]
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -192
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh allen",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 49.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 30.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 30.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 31.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4892,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 30.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 30.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "james cook",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 96.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 93.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 92.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 93.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5022,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 92.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 92.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 93.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh allen",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -160,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5798,
+    "td_open_odds": -135,
+    "td_move_pp": 4.1
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 0.5,
+    "odds": {
+     "over": -135,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -135,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "james cook",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -170,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5919,
+    "td_open_odds": -135,
+    "td_move_pp": 5.5
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 0.5,
+    "odds": {
+     "over": -135,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -135,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -170,
+    "res": "W",
+    "units": 0.588
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "ty johnson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1199,
+    "edge_pct": 1.92,
+    "td_open_odds": 650,
+    "td_move_pp": -1.6
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "kaleb johnson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 800,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1168,
+    "edge_pct": 5.15,
+    "td_open_odds": 650,
+    "td_move_pp": -2.2
+   },
+   "early": {
+    "t": "2026-12-08T0632Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 800,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh jacobs",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 76.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 57.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 52.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": 1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-08T0732Z",
+    "line": 57.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 57.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "tucker kraft",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 47.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 32.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 34.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 32.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5065,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 34.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 34.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 32.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "matthew golden",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 5.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 5.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 5000,
+    "fair_over": 0.467,
+    "edge_pct": 0.87,
+    "juice_c": [
+     -8,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 5.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 5.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 5.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh jacobs",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4752,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "dalton kincaid",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -178,
+     "under": 132
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4013,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 3.5,
+    "odds": {
+     "over": 136,
+     "under": -182
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -178,
+    "res": "W",
+    "units": 0.562
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 132,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "ty johnson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "matthew golden",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 94.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 74.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 70.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 70.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5321,
+    "pin_gap": 4.0,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 70.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 70.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 74.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 74.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "dalton kincaid",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 38.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 34.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 37.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 35.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4913,
+    "pin_gap": -1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 37.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 37.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 34.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 34.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "dawson knox",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 10.5,
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 9.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4913,
+    "pin_gap": -1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 9.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "savion williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5383,
+    "edge_pct": 1.47,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "khalil shakir",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5583,
+    "juice_c": [
+     -36,
+     230
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 3.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -144,
+    "res": "W",
+    "units": 0.694
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "savion williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5432,
+    "juice_c": [
+     -12,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 1.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "christian watson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 75.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 72.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 72.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": 3.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 72.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 72.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 75.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 75.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "khalil shakir",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 68.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 41.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 36.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 41.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5022,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 36.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 36.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 41.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "keon coleman",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -110,
+     "under": -120
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4568,
+    "juice_c": [
+     20,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "tucker kraft",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": 104,
+     "under": -138
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4795,
+    "juice_c": [
+     212,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 3.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -138,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "josh jacobs",
+  "stat": "receptions",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -200,
+     "under": 148
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4168,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 3.5,
+    "odds": {
+     "over": 136,
+     "under": -182
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -200,
+    "res": "W",
+    "units": 0.5
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 148,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "keon coleman",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4817,
+    "pin_gap": -1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "dj moore",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 98.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 51.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 53.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 51.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5087,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 53.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 53.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 51.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "jordan love",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 3.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Buffalo Bills @ Green Bay Packers",
+  "player": "ty johnson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-14T01:20:00.000Z",
+  "week": 14,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-14T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": 114,
+     "under": -146
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.473,
+    "edge_pct": 1.22,
+    "juice_c": [
+     216,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-12-09T2337Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -128
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 114,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -146,
+    "res": "W",
+    "units": 0.685
+   }
+  }
  }
 ]
