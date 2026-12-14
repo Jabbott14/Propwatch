@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917572": {
+  "as": 89,
+  "away": "Eastern Washington Eagles",
+  "away_abbr": "EWU",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 52,
+  "h1h": 33,
+  "home": "Portland Pilots",
+  "home_abbr": "PORT",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401917972": {
   "as": 96,
   "away": "Abilene Christian Wildcats",
@@ -51,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919789": {
+  "as": 63,
+  "away": "Le Moyne Dolphins",
+  "away_abbr": "LEM",
+  "date": "2026-12-13T22:00Z",
+  "h1a": 25,
+  "h1h": 43,
+  "home": "Fairfield Stags",
+  "home_abbr": "FAIR",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401920386": {
   "as": 48,
   "away": "Radford Highlanders",
@@ -74,6 +100,58 @@
   "home": "Virginia Cavaliers",
   "home_abbr": "UVA",
   "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401920698": {
+  "as": 76,
+  "away": "Northeastern Huskies",
+  "away_abbr": "NE",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 43,
+  "h1h": 35,
+  "home": "Vermont Catamounts",
+  "home_abbr": "UVM",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
+ "401920712": {
+  "as": 103,
+  "away": "Lipscomb Bisons",
+  "away_abbr": "LIP",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 47,
+  "h1h": 42,
+  "home": "Eastern Kentucky Colonels",
+  "home_abbr": "EKU",
+  "hs": 105,
+  "neutral": false,
+  "ot": true
+ },
+ "401920801": {
+  "as": 44,
+  "away": "Alabama State Hornets",
+  "away_abbr": "ALST",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 25,
+  "h1h": 34,
+  "home": "Auburn Tigers",
+  "home_abbr": "AUB",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401920873": {
+  "as": 62,
+  "away": "Drexel Dragons",
+  "away_abbr": "DREX",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 34,
+  "h1h": 20,
+  "home": "NJIT Highlanders",
+  "home_abbr": "NJIT",
+  "hs": 50,
   "neutral": false,
   "ot": false
  },
@@ -114,6 +192,19 @@
   "home_abbr": "UWF",
   "hs": 73,
   "neutral": false,
+  "ot": false
+ },
+ "401921705": {
+  "as": 76,
+  "away": "LSU Tigers",
+  "away_abbr": "LSU",
+  "date": "2026-12-13T20:30Z",
+  "h1a": 34,
+  "h1h": 35,
+  "home": "Houston Cougars",
+  "home_abbr": "HOU",
+  "hs": 63,
+  "neutral": true,
   "ot": false
  },
  "401921769": {
@@ -230,6 +321,19 @@
   "home": "Akron Zips",
   "home_abbr": "AKR",
   "hs": 124,
+  "neutral": false,
+  "ot": false
+ },
+ "401928846": {
+  "as": 51,
+  "away": "Kent State Tuscarawas Golden Eagles",
+  "away_abbr": "KSUT",
+  "date": "2026-12-13T21:00Z",
+  "h1a": 29,
+  "h1h": 56,
+  "home": "Ohio Bobcats",
+  "home_abbr": "OHIO",
+  "hs": 113,
   "neutral": false,
   "ot": false
  },
