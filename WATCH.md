@@ -1,16 +1,16 @@
 # Propwatch watch
 
-Generated 2026-12-14T17:39Z by `watch.py`.
+Generated 2026-12-14T21:44Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-14T17:39Z
+PROPWATCH WATCH   2026-12-14T21:44Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (1)
    the setup. Only visible because the prior state was recorded.
 
-   PIT@JAC    total   over   public  76%/ 63% (entry 75%/69%)  38.5 (-105) -> 37.5 (-110) [held 243/269s, line 248/269s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37.5 $20,000  books 37.5/38  44,383 bets  2026-12-15 01:15Z
+   PIT@JAC    total   over   public  72%/ 60% (entry 75%/69%)  38.5 (-105) -> 37.5 (-110) [held 267/293s, line 272/293s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37.5 $20,000  books 37.5/38  65,799 bets  2026-12-15 01:15Z
 
 ## LOADED — one-way money, number still on its opener  (0)
    nothing has happened yet. Where to look, not what to bet.
@@ -52,7 +52,7 @@ that opened before our first snapshot shows less movement than it really had.
    back, and the limit. A retrace means the move is spent and you would be
    buying the wrong end of it. No rows matched is evidence about the JOIN first.
 
-   PIT@JAC    total   bet under (public on over)  15 changes over 2026-12-11T0002Z -> 2026-12-14T1719Z; path ... 38 -> 37 -> 37 -> 37 -> 37 -> 37.5 -> 37.5 -> 37.5; extreme 37; now 37.5; limit $20,000; RETRACED 0.5 off the extreme — a round trip is a finished move
+   PIT@JAC    total   bet under (public on over)  16 changes over 2026-12-11T0002Z -> 2026-12-14T1952Z; path ... 37 -> 37 -> 37 -> 37 -> 37.5 -> 37.5 -> 37.5 -> 37.5; extreme 37; now 37.5; limit $20,000; RETRACED 0.5 off the extreme — a round trip is a finished move
 
 ------------------------------------------------------------------------------------
 ```

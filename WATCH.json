@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:39Z",
+ "generated": "2026-12-14T21:44Z",
  "counts": {
   "broken": 1,
   "loaded": 0,
@@ -20,20 +20,20 @@
    "ppp": 1.16,
    "o_odds": -105,
    "odds": -110,
-   "tix": 76,
-   "mny": 63,
+   "tix": 72,
+   "mny": 60,
    "e_ts": "2026-12-12T0410Z",
    "e_tix": 75,
    "e_mny": 69,
-   "nb": 44383,
+   "nb": 65799,
    "st": "2026-12-15T01:15:00.000Z",
-   "snaps": 269,
-   "held": 243,
-   "lheld": 248,
+   "snaps": 293,
+   "held": 267,
+   "lheld": 272,
    "pin": 37.5,
    "lim": 20000,
    "bet_side": "under",
-   "pin_verdict": "15 changes over 2026-12-11T0002Z -> 2026-12-14T1719Z; path ... 38 -> 37 -> 37 -> 37 -> 37 -> 37.5 -> 37.5 -> 37.5; extreme 37; now 37.5; limit $20,000; RETRACED 0.5 off the extreme \u2014 a round trip is a finished move"
+   "pin_verdict": "16 changes over 2026-12-11T0002Z -> 2026-12-14T1952Z; path ... 37 -> 37 -> 37 -> 37 -> 37.5 -> 37.5 -> 37.5 -> 37.5; extreme 37; now 37.5; limit $20,000; RETRACED 0.5 off the extreme \u2014 a round trip is a finished move"
   }
  ]
 }
