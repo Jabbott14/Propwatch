@@ -1,26 +1,26 @@
 # Propwatch watch
 
-Generated 2026-12-13T21:44Z by `watch.py`.
+Generated 2026-12-14T02:00Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-13T21:44Z
+PROPWATCH WATCH   2026-12-14T02:00Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (1)
    the setup. Only visible because the prior state was recorded.
 
-   PIT@JAC    total   over   public  74%/ 66% (entry 79%/65%)  38.5 (-110) -> 37.5 (-110) [held 154/226s, line 159/226s]  =  -2.8pp (line -2.8 price +0.0)  Pin 38 $10,000  books 37.5  23,052 bets  2026-12-15 01:15Z
+   PIT@JAC    total   over   public  76%/ 69% (entry 75%/69%)  38.5 (-105) -> 37.5 (-110) [held 204/230s, line 209/230s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37 $10,000  books 37.5  25,253 bets  2026-12-15 01:15Z
 
 ## LOADED — one-way money, number still on its opener  (0)
    nothing has happened yet. Where to look, not what to bet.
 
    none
 
-## FOLLOWED — the number moved WITH the public  (1)
+## FOLLOWED — the number moved WITH the public  (0)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   BUF@GB     total   over   public  64%/ 70% (entry 68%/65%)  50.5 (-104) -> 51.5 (-106) [held 104/226s, line 104/226s]  =  +3.2pp (line +2.8 price +0.5)  Pin 51 $20,000  books 50.5/51.5  64,653 bets  2026-12-14 01:20Z
+   none
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
@@ -52,7 +52,7 @@ that opened before our first snapshot shows less movement than it really had.
    back, and the limit. A retrace means the move is spent and you would be
    buying the wrong end of it. No rows matched is evidence about the JOIN first.
 
-   PIT@JAC    total   bet under (public on over)  10 changes over 2026-12-10T0037Z -> 2026-12-13T1741Z; path ... 38 -> 38 -> 38 -> 38 -> 38 -> 38 -> 38 -> 38; extreme 38; now 38; limit $10,000; Pinnacle has NOT moved toward this side
+   PIT@JAC    total   bet under (public on over)  10 changes over 2026-12-11T0002Z -> 2026-12-13T2343Z; path ... 38 -> 38 -> 38 -> 38 -> 38 -> 38 -> 37 -> 37; extreme 37; now 37; limit $10,000; still at its extreme, held 2 change(s)
 
 ------------------------------------------------------------------------------------
 ```
