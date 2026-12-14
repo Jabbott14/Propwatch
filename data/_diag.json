@@ -1,42 +1,40 @@
 {
- "run_utc": "2026-12-14T10:07:44Z",
- "cycle": 5,
+ "run_utc": "2026-12-14T13:07:25Z",
+ "cycle": 3,
  "heavy": true,
  "games": 17,
  "rows": 748,
- "props_gz": 8343,
+ "props_gz": 8347,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 241.3,
- "next_kickoff_h": 15.1,
+ "elapsed_min": 120.2,
+ "next_kickoff_h": 12.1,
  "cadence_min": 60,
  "closing_window": false,
- "pin_signals": 13,
+ "pin_signals": 11,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 380670,
-   "gz": 25763
+   "bytes": 410318,
+   "gz": 27676
   },
   {
    "name": "fanduel",
-   "bytes": 790225,
-   "gz": 69023
+   "bytes": 790197,
+   "gz": 69172
   },
   {
    "name": "pin_prices",
-   "bytes": 424186,
-   "gz": 16532
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "pin_matchups",
-   "bytes": 310817,
-   "gz": 9960
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "sbr",
-   "bytes": 538396,
-   "gz": 50961
+   "bytes": 538390,
+   "gz": 50980
   },
   {
    "name": "vsin",
@@ -48,13 +46,13 @@
   },
   {
    "name": "sbr_totals",
-   "bytes": 538345,
-   "gz": 50546
+   "bytes": 538411,
+   "gz": 50550
   },
   {
    "name": "espn",
-   "bytes": 260533,
-   "gz": 21778
+   "bytes": 261584,
+   "gz": 22027
   }
  ]
 }
