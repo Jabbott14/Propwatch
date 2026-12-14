@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917571": {
+  "as": 75,
+  "away": "McNeese Cowboys",
+  "away_abbr": "MCN",
+  "date": "2026-12-14T00:00Z",
+  "h1a": 36,
+  "h1h": 27,
+  "home": "Loyola Marymount Lions",
+  "home_abbr": "LMU",
+  "hs": 56,
+  "neutral": true,
+  "ot": false
+ },
  "401917572": {
   "as": 89,
   "away": "Eastern Washington Eagles",
