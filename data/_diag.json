@@ -1,35 +1,37 @@
 {
- "run_utc": "2026-12-14T16:28:12Z",
- "cycle": 3,
+ "run_utc": "2026-12-14T16:58:48Z",
+ "cycle": 6,
  "heavy": false,
  "games": 17,
- "rows": 760,
- "props_gz": 8482,
+ "rows": 804,
+ "props_gz": 9028,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 20.6,
- "next_kickoff_h": 8.8,
+ "elapsed_min": 51.2,
+ "next_kickoff_h": 8.3,
  "cadence_min": 10,
  "closing_window": false,
- "pin_signals": 0,
+ "pin_signals": 13,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 406838,
-   "gz": 27690
+   "bytes": 406833,
+   "gz": 27686
   },
   {
    "name": "pin_prices",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "bytes": 424951,
+   "gz": 16613
   },
   {
    "name": "pin_matchups",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "bytes": 320336,
+   "gz": 10040
   },
   {
    "name": "sbr",
-   "bytes": 538105,
-   "gz": 50913
+   "bytes": 538104,
+   "gz": 50923
   }
  ]
 }
