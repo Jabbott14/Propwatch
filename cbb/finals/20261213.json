@@ -298,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921890": {
+  "as": 91,
+  "away": "UCLA Bruins",
+  "away_abbr": "UCLA",
+  "date": "2026-12-14T01:00Z",
+  "h1a": 55,
+  "h1h": 36,
+  "home": "Washington Huskies",
+  "home_abbr": "WASH",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401922214": {
   "as": 76,
   "away": "Alcorn State Braves",
