@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-14 06:07 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-14 11:09 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -8,6 +8,12 @@ against $75,000 on a side — treat every row here as weaker evidence than anyth
 on the main board, and size accordingly.
 
 This is analysis, not picks.
+
+## 2 signals agree, 0 against
+
+| kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mon 20:15 | Trevor Lawrence | pass_yds | over | 228.5 | 224.5 | 229.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 209-202 fwd); fd_move->over (240-231 fit · 493-500 fwd) |
 
 ## 1 signal agree, 0 against
 
@@ -32,12 +38,12 @@ This is analysis, not picks.
 | Mon 20:15 | Parker Washington | receptions | over | 4.5 | 4.5 |  |  |  | -102 | fd_juice->over (128-102 fit · 273-222 fwd) |
 | Mon 20:15 | Pat Freiermuth | recv_yds | over | 20.5 | 19.5 | 20.5 |  | $500 | -113 | fd_move->over (240-231 fit · 493-500 fwd) |
 | Mon 20:15 | Travis Hunter | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +126 | pin_price->under (51-57 fit · 59-153 fwd) |
-| Mon 20:15 | Trevor Lawrence | pass_yds | over | 229.5 | 224.5 | 229.5 |  | $500 | -113 | fd_move->over (240-231 fit · 493-500 fwd) |
 
 ## 1 signal agree, 1 against
 
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mon 20:15 | Germie Bernard | recv_yds | over | 19.5 | 20.5 | 19.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 63-54 fwd); fd_move->under (240-231 fit · 493-500 fwd) |
-| Mon 20:15 | Trevor Lawrence | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $500 | +130 | pin_price->over (51-57 fit · 59-153 fwd); fd_juice->under (128-102 fit · 273-222 fwd) |
+| Mon 20:15 | Trevor Lawrence | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $500 | +125 | pin_price->over (51-57 fit · 59-153 fwd); fd_juice->under (128-102 fit · 273-222 fwd) |
+| Mon 20:15 | Trevor Lawrence | rush_yds | under | 10.5 | 9.5 | 9.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 209-202 fwd); fd_move->over (240-231 fit · 493-500 fwd) |
 
