@@ -1,0 +1,36 @@
+{
+ "ts": "2026-12-14T0013Z",
+ "signals": {
+  "Buffalo Bills @ Green Bay Packers": {
+   "total": {
+    "pin_open": 51.0,
+    "pin_now": 51.5,
+    "pin_moved": 0.5,
+    "retail_open": 51.5,
+    "retail_now": 51.5,
+    "retail_moved": 0.0,
+    "gap": 0.0,
+    "limit": 20000,
+    "flags": [
+     "PIN_LEADING"
+    ]
+   }
+  },
+  "Pittsburgh Steelers @ Jacksonville Jaguars": {
+   "total": {
+    "pin_open": 38.0,
+    "pin_now": 37.0,
+    "pin_moved": -1.0,
+    "retail_open": 37.5,
+    "retail_now": 37.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
