@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-15T09:06Z
+Generated 2026-12-15T11:25Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-15T09:06Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 10
+open: 19
   2026-12-15T03:00  LEAN       2026-12-15-cbb-ASU@ORST-moneyline-away         ASU ML -106
   2026-12-15T22:00  LEAN       2026-12-15-cbb-SIE@MONM-total-over             Over 167.5 (-110)
   2026-12-16T00:00  LEAN       2026-12-15-cbb-DSU@CONN-total-over             Over 138.5 (-115)
@@ -44,6 +44,15 @@ open: 10
   2026-12-16T01:00  LEAN       2026-12-15-cbb-UCSD@UST-total-under            Under 156.5 (-110)
   2026-12-16T02:00  LEAN       2026-12-15-cbb-CLEM@SCAR-total-under           Under 135.5 (-105)
   2026-12-16T03:00  LEAN       2026-12-15-cbb-PEAY@SEA-total-over             Over 145.5 (-115)
+  2026-12-18T01:15  PIN-GAP    2026-12-15-nfl-SF@LAC-total-over               Over 49.5 (-110)
+  2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
+  2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
+  2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
+  2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
+  2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-NO@TB-total-under               Under 43.5 (-115)
+  2026-12-20T21:25  PIN-GAP    2026-12-15-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +180
+  2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -196
+  2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
   2026-12-22T03:00  LEAN       2026-12-15-cbb-UNCO@STAN-total-over            Over 144.5 (-115)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
