@@ -1,4 +1,30 @@
 {
+ "401911527": {
+  "as": 53,
+  "away": "California Baptist Lancers",
+  "away_abbr": "CBU",
+  "date": "2026-12-15T02:00Z",
+  "h1a": 17,
+  "h1h": 42,
+  "home": "UC Davis Aggies",
+  "home_abbr": "UCD",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401917573": {
+  "as": 84,
+  "away": "Santa Clara Broncos",
+  "away_abbr": "SCU",
+  "date": "2026-12-15T02:00Z",
+  "h1a": 44,
+  "h1h": 54,
+  "home": "McNeese Cowboys",
+  "home_abbr": "MCN",
+  "hs": 86,
+  "neutral": true,
+  "ot": false
+ },
  "401919036": {
   "as": 65,
   "away": "Cameron Aggies",
@@ -61,6 +87,32 @@
   "home": "Sacred Heart Pioneers",
   "home_abbr": "SHU",
   "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401924924": {
+  "as": 79,
+  "away": "Winthrop Eagles",
+  "away_abbr": "WIN",
+  "date": "2026-12-15T01:30Z",
+  "h1a": 38,
+  "h1h": 38,
+  "home": "Wyoming Cowboys",
+  "home_abbr": "WYO",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401925945": {
+  "as": 78,
+  "away": "Denver Pioneers",
+  "away_abbr": "DEN",
+  "date": "2026-12-15T02:00Z",
+  "h1a": 30,
+  "h1h": 37,
+  "home": "Utah Tech Trailblazers",
+  "home_abbr": "UTU",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
