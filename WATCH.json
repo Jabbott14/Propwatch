@@ -1,39 +1,9 @@
 {
- "generated": "2026-12-14T21:44Z",
+ "generated": "2026-12-15T14:07Z",
  "counts": {
-  "broken": 1,
-  "loaded": 0,
+  "broken": 0,
+  "loaded": 19,
   "followed": 0
  },
- "broken": [
-  {
-   "g": "PIT@JAC",
-   "a": "PIT",
-   "h": "JAC",
-   "mk": "total",
-   "side": "over",
-   "open": 38.5,
-   "now": 37.5,
-   "mv": -1.0,
-   "pp": -1.59,
-   "lpp": -2.75,
-   "ppp": 1.16,
-   "o_odds": -105,
-   "odds": -110,
-   "tix": 72,
-   "mny": 60,
-   "e_ts": "2026-12-12T0410Z",
-   "e_tix": 75,
-   "e_mny": 69,
-   "nb": 65799,
-   "st": "2026-12-15T01:15:00.000Z",
-   "snaps": 293,
-   "held": 267,
-   "lheld": 272,
-   "pin": 37.5,
-   "lim": 20000,
-   "bet_side": "under",
-   "pin_verdict": "16 changes over 2026-12-11T0002Z -> 2026-12-14T1952Z; path ... 37 -> 37 -> 37 -> 37 -> 37.5 -> 37.5 -> 37.5 -> 37.5; extreme 37; now 37.5; limit $20,000; RETRACED 0.5 off the extreme \u2014 a round trip is a finished move"
-  }
- ]
+ "broken": []
 }
