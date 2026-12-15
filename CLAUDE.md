@@ -241,6 +241,25 @@ side of an open §8 lean is a CONFLICT and must be reported, not silently refuse
 Known feed defect: Action Network's FanDuel row can disagree with FanDuel's own lobby
 (NYG@SEA 12-13: AN -7.5, lobby -8.5). Check `props/` lobby lines before quoting a gap.
 
+## Every play on every card is logged and graded (2026-12-15)
+
+Justin: *"Every play should be logged and every trend should be picked up and
+continuously tested."* Friend-text cards carry halves, quarters, team totals, props and TD
+scorers; none could be graded, so none were logged. Now:
+- `python3 cardlog.py add plays.json` logs hand-given plays. Markets:
+  `<1h|2h|q4>|<total|spread|ml>`, `<1h|2h|q4>|tt|<home|away>`,
+  `prop|<pass_yds|recv_yds|rush_yds|receptions|pass_tds>` (+ `player`),
+  `prop|anytime_td` (side `yes`, + `player`). Periods settle from the AN linescore;
+  props from `nfl/graded/props.json`; TDs from `data/td_scorers.json` (`tdscorers.py`, ESPN),
+  because props.json only records a TD when that market carried a signal.
+- **Every card a session gives must be logged with `add` in the same turn**, every
+  category. A play not in `cards.json` did not happen as far as the record is concerned.
+- `CARDS.md` reports by family (total / spread / moneyline / half-quarter-team total /
+  player prop / td scorer) and by group, never pooled.
+- `hypotheses.yml` runs `tdscorers.py` and `cardlog.py maintain` after every grader.
+- First retro-log (12-13/12-14 friend texts, 39 plays): halves/quarters 8-9, props 4-7,
+  TDs pending the scorer feed. Prices on the 12-13 props were not recorded; graded at -110.
+
 ## New ideas go in `hypotheses.py`, frozen and dated
 
 Added 2026-12-13 because nothing tested NEW ideas -- only the signals already built.

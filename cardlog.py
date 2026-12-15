@@ -620,6 +620,158 @@ def grade_one(entry, game):
     return {"result": res, "final": shown, "units_pl": _units(price, res)}
 
 
+# ------------------------------------------------------------ periods, props, TDs
+# Added 2026-12-15: Justin -- "Every play should be logged". Friend-text cards carry
+# halves, quarters, team totals, player props and TD scorers; none could be graded, so
+# none were logged. Periods settle from the Action Network boxscore linescore (same
+# source and slices as grade_periods.yml); props and TDs settle from
+# nfl/graded/props.json `actual` (written by grade_props.yml). Market names:
+#   "<1h|2h|q4>|total", "<1h|2h|q4>|spread", "<1h|2h|q4>|ml", "<1h|2h|q4>|tt|<home|away>"
+#   "prop|<pass_yds|recv_yds|rush_yds|receptions|pass_tds>"  side over/under, `player`
+#   "prop|anytime_td"  side "yes", `player`
+PERIOD_Q = {"1h": (0, 2), "2h": (2, 4), "q4": (3, 4)}
+_QCACHE = {}
+
+
+def _quarters(game, kickoff):
+    """[(away_pts, home_pts) per quarter] from the AN snapshots on and after kickoff day."""
+    if game in _QCACHE:
+        return _QCACHE[game]
+    root = os.path.dirname(os.path.abspath(__file__))
+    day = (kickoff or "")[:10]
+    import glob, gzip
+    files = []
+    for d in sorted(glob.glob(os.path.join(root, "raw", "actionnet", "*"))):
+        if os.path.basename(d) >= day:
+            files += sorted(glob.glob(os.path.join(d, "*.json*")))
+    q = None
+    for f in reversed(files[-400:]):
+        try:
+            with (gzip.open(f, "rt") if f.endswith(".gz") else open(f)) as fh:
+                d = json.load(fh)
+        except Exception:
+            continue
+        for x in d.get("games") or []:
+            tm = {t.get("id"): t.get("full_name") for t in (x.get("teams") or [])}
+            if f"{tm.get(x.get('away_team_id'))} @ {tm.get(x.get('home_team_id'))}" != game:
+                continue
+            if x.get("status") in ("complete", "final"):
+                ls = ((x.get("boxscore") or {}).get("linescore")) or []
+                if len(ls) >= 4:
+                    q = [(z.get("away_points") or 0, z.get("home_points") or 0) for z in ls]
+            break
+        if q:
+            break
+    _QCACHE[game] = q
+    return q
+
+
+def grade_period(e):
+    parts = e["market"].split("|")
+    per, kind = parts[0], parts[1]
+    if per not in PERIOD_Q:
+        return None
+    q = _quarters(e["game"], e.get("kickoff"))
+    if not q:
+        return None
+    lo, hi = PERIOD_Q[per]
+    a = sum(x[0] for x in q[lo:hi]); h = sum(x[1] for x in q[lo:hi])
+    side, line = e["side"], e.get("line")
+    if kind == "ml":
+        d = (h - a) if side == "home" else (a - h)
+    elif kind == "spread":
+        d = ((h - a) if side == "home" else (a - h)) + line
+    elif kind == "tt":
+        pts = h if parts[2] == "home" else a
+        d = (pts - line) if side == "over" else (line - pts)
+    elif kind == "total":
+        d = (a + h - line) if side == "over" else (line - a - h)
+    else:
+        return None
+    res = "W" if d > 0 else ("L" if d < 0 else "P")
+    return {"result": res, "final": f"{per} {a}-{h}", "units_pl": _units(e.get("price"), res)}
+
+
+_PROPS = None
+
+
+def grade_prop(e):
+    global _PROPS
+    if _PROPS is None:
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                   "nfl", "graded", "props.json")) as fh:
+                _PROPS = {}
+                for x in json.load(fh):
+                    if x.get("actual") is not None:     # never let a None overwrite a result
+                        _PROPS[(x["game"], x["player"].lower(), x["stat"])] = x["actual"]
+        except Exception:
+            _PROPS = {}
+    stat = e["market"].split("|", 1)[1]
+    act = _PROPS.get((e["game"], (e.get("player") or "").lower(), stat))
+    if act is None and stat == "anytime_td":
+        # props.json only holds TD results for markets that carried a signal call; the
+        # ESPN scorer feed (tdscorers.py) covers every finished game.
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                   "data", "td_scorers.json")) as fh:
+                g = json.load(fh).get(e["game"])
+            if g and g.get("final"):
+                sc = {k.lower(): v for k, v in g["scorers"].items()}
+                pl = (e.get("player") or "").lower()
+                act = float(sc.get(pl, 0) or next((v for k, v in sc.items()
+                                                   if k.startswith(pl + " ")), 0))
+        except (FileNotFoundError, json.JSONDecodeError):
+            pass
+    if act is None:
+        return None
+    if stat == "anytime_td":
+        res = "W" if act >= 1 else "L"
+    else:
+        d = (act - e["line"]) if e["side"] == "over" else (e["line"] - act)
+        res = "W" if d > 0 else ("L" if d < 0 else "P")
+    return {"result": res, "final": f"{e.get('player')} {stat} {act:g}",
+            "units_pl": _units(e.get("price"), res)}
+
+
+def market_family(mk):
+    if mk.startswith("prop|anytime_td"):
+        return "td scorer"
+    if mk.startswith("prop|"):
+        return "player prop"
+    if "|" in mk:
+        return "half/quarter/team total"
+    return mk
+
+
+def add(ledger, plays, given=None):
+    """Log hand-given plays (friend texts). Each needs game, kickoff, market, side,
+    pick, and line/price as applicable. Duplicate ids are skipped, never overwritten."""
+    have = {e["id"] for e in ledger}
+    given = given or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    added = []
+    for p in plays:
+        for k in ("game", "kickoff", "market", "side", "pick"):
+            if not p.get(k):
+                raise ValueError(f"play missing {k}: {p}")
+        away, _, home = p["game"].partition(" @ ")
+        tag = (p.get("player") or "").lower().replace(" ", "-")
+        pid = (f"{(p.get('given') or given)[:10]}-{p.get('sport', 'nfl')}-"
+               f"{ABBR.get(away, away[:3])}@{ABBR.get(home, home[:3])}-"
+               f"{p['market'].replace('|', '_')}-{p['side']}" + (f"-{tag}" if tag else ""))
+        if pid in have:
+            continue
+        e = {"id": pid, "given": p.get("given") or given, "sport": p.get("sport", "nfl"),
+             "game": p["game"], "kickoff": p["kickoff"], "market": p["market"],
+             "side": p["side"], "team": p.get("team"), "player": p.get("player"),
+             "pick": p["pick"], "line": p.get("line"), "price": p.get("price"),
+             "group": p.get("group", "LEAN"), "driver": p.get("driver", "friend-text card"),
+             "condition": None, "units": p.get("units", 0.25), "result": None,
+             "retrace": None, "why_lean": p.get("why_lean")}
+        ledger.append(e); have.add(pid); added.append(pid)
+    return ledger, added
+
+
 GAMES_BY_SPORT = {"nfl": GAMES, "cbb": "cbb/graded/games.json"}
 
 
@@ -645,10 +797,16 @@ def grade(ledger):
     for e in ledger:
         if e.get("result") is not None:
             continue
-        g = loaded.get(e.get("sport") or "nfl", {}).get(e["game"])
-        if not g:
-            continue
-        r = grade_one(e, g)
+        mk = e.get("market") or ""
+        if mk.startswith("prop|"):
+            r = grade_prop(e)
+        elif "|" in mk:
+            r = grade_period(e)
+        else:
+            g = loaded.get(e.get("sport") or "nfl", {}).get(e["game"])
+            if not g:
+                continue
+            r = grade_one(e, g)
         if r:
             e.update(r)
             n += 1
@@ -680,10 +838,12 @@ def summary(ledger):
     for sport in sorted({e["sport"] for e in graded}):
         s = [e for e in graded if e["sport"] == sport]
         lines.append(f"\n== {sport.upper()} — by market (never pooled) ==")
-        for mk in ("total", "spread", "moneyline"):
-            rows = [e for e in s if e["market"] == mk]
+        for mk in ("total", "spread", "moneyline", "half/quarter/team total",
+                   "player prop", "td scorer"):
+            rows = [e for e in s if market_family(e["market"]) == mk]
             if rows:
-                be = "52.4%" if mk != "moneyline" else "varies by price"
+                be = "52.4%" if mk in ("total", "spread", "half/quarter/team total",
+                                        "player prop") else "varies by price"
                 rec(rows, f"  {mk}", be)
         lines.append(f"-- {sport.upper()} — by group --")
         for grp in sorted({e.get("group") or "?" for e in s}):
@@ -889,6 +1049,16 @@ if __name__ == "__main__":
                       f"(logged {prev.get('line')} {prev.get('price')}, "
                       f"now {e.get('line')} {e.get('price')})", file=sys.stderr)
         print(f"\nappended {len(app)}, skipped {len(skip)}", file=sys.stderr)
+    elif cmd == "add":
+        # python3 cardlog.py add plays.json   -> appends to cards.json, rewrites CARDS.md
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards.json")
+        led = json.load(open(path))
+        led, added = add(led, json.load(open(sys.argv[2])))
+        led, n = grade(led)
+        json.dump(led, open(path, "w"), indent=1)
+        print(f"added {len(added)}, graded {n}", file=sys.stderr)
+        for i in added:
+            print("  + " + i, file=sys.stderr)
     elif cmd == "summary":
         print(summary(json.load(sys.stdin)))
     else:

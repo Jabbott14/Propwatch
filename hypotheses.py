@@ -151,6 +151,24 @@ def r_dome(side):
     return f
 
 
+def r_pin_gap(min_gap):
+    """Pinnacle moved toward a side (pin_move) AND FanDuel's number on that side is still
+    better than Pinnacle's by >= min_gap. The PIN-GAP card group (pinscan.py), backtested."""
+    def f(c, g, s, mk):
+        pin, line = s.get("pin_side") or {}, s.get("line") or {}
+        for sd in sides(mk):
+            if calls(s).get("pin_move") != sd or pin.get(sd) is None or line.get(sd) is None:
+                continue
+            if mk == "total":
+                gap = (pin[sd] - line[sd]) if sd == "over" else (line[sd] - pin[sd])
+            else:
+                gap = line[sd] - pin[sd]
+            if gap >= min_gap:
+                return sd
+        return None
+    return f
+
+
 # ------------------------------------------------------------------ the register
 F0 = "2026-12-13"
 
@@ -181,6 +199,9 @@ def hypotheses(sport, core):
         ("consensus_3", F0, MARKETS, r_consensus(3), ">=3 core signals agree, 0 against"),
         ("consensus_4", F0, MARKETS, r_consensus(4), ">=4 core signals agree, 0 against"),
         # Claude's own, 2026-12-13, each with a stated mechanism.
+        ("pin_gap_0.5", "2026-12-15", ("total", "spread"), r_pin_gap(0.5),
+         "Pinnacle moved toward a side and FanDuel is still >= 0.5 better there (PIN-GAP)"),
+        ("pin_gap_1", "2026-12-15", ("total", "spread"), r_pin_gap(1.0), "same, >= 1 point"),
         ("steam_2", F0, ("total",), r_steam(2),
          "2+ other books moved the total one way, none the other -- follow (market-wide repricing)"),
         ("steam_3", F0, ("total",), r_steam(3), "same, 3+ books"),

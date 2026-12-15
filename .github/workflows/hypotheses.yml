@@ -27,6 +27,10 @@ jobs:
         run: python3 weather.py
       - name: injuries (ESPN public API, NFL)
         run: python3 injuries.py
+      - name: TD scorers (ESPN public API, NFL)
+        run: python3 tdscorers.py
+      - name: grade every logged play (periods, props, TDs included)
+        run: python3 cardlog.py maintain
       - name: hypotheses
         run: python3 hypotheses.py nfl cbb
       - name: walk-forward ML
@@ -37,7 +41,7 @@ jobs:
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add data/weather/nfl.json data/injuries raw/espn_injuries INJURIES.md nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
+          git add cards.json CARDS.md data/td_scorers.json data/weather/nfl.json data/injuries raw/espn_injuries INJURIES.md nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
                   cbb/HYPOTHESES.md cbb/graded/hypotheses.json ML.md data/ml.json
           git diff --staged --quiet && exit 0
           git commit -q -m "hypotheses $(date -u +%FT%TZ)"
