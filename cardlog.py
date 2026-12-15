@@ -848,6 +848,31 @@ def summary(ledger):
         lines.append(f"-- {sport.upper()} — by group --")
         for grp in sorted({e.get("group") or "?" for e in s}):
             rec([e for e in s if (e.get("group") or "?") == grp], f"  {grp}")
+        # Distinct plays (weekly reviews 2026-12-08 and 12-15). maintain() logs a
+        # re-quote at a new number as a new entry -- a second decision -- but both share
+        # ONE game outcome. On 2026-12-15 the entry lines read NFL CONVICTION 9-6 +1.91u;
+        # first-entry-per-play it is 4-5 -1.44u (PIT@JAX under logged 3x, CIN@CLE,
+        # HOU@PIT, JAX@CHI, WAS@TEN 2x each). Reported BESIDE the entry lines, never
+        # instead. Markets fold across groups; groups fold only within the group.
+        def _k(e):
+            return (e["game"], (e.get("kickoff") or "")[:10], e["market"], e["side"],
+                    e.get("player") or "")
+        def _first(rows):
+            out = {}
+            for e in sorted(rows, key=lambda x: (x.get("given") or x.get("id") or "")):
+                out.setdefault(_k(e), e)
+            return list(out.values())
+        d = _first(s)
+        if len(d) != len(s):
+            lines.append(f"-- {sport.upper()} — distinct plays (first entry per "
+                         f"game/market/side; {len(s) - len(d)} re-quotes folded) --")
+            for mk in ("total", "spread", "moneyline", "half/quarter/team total",
+                       "player prop", "td scorer"):
+                rows = [e for e in d if market_family(e["market"]) == mk]
+                if rows:
+                    rec(rows, f"  {mk}")
+            for grp in sorted({e.get("group") or "?" for e in s}):
+                rec(_first([e for e in s if (e.get("group") or "?") == grp]), f"  {grp}")
 
     cond = [e for e in ledger if e.get("condition") and e.get("result")]
     if cond:
