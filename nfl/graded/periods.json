@@ -58884,5 +58884,845 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 116,
+     "away": -142
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -104,
+     "away": -118
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -102,
+     "away": -120
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -104,
+     "away": -118
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -142,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -138,
+     "under": 114
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -102,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -126
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -102,
+     "under": -120
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -126,
+    "res": "W",
+    "units": 0.794,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -140,
+     "away": 114
+    },
+    "odds": {
+     "home": -140,
+     "away": 114
+    },
+    "open": -170,
+    "open_odds": {
+     "home": -170,
+     "away": 138
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 30
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -168,
+     "away": 136
+    },
+    "odds": {
+     "home": -168,
+     "away": 136
+    },
+    "open": -170,
+    "open_odds": {
+     "home": -170,
+     "away": 138
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 2
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 136,
+    "odds": 136,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 4.4
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 114,
+    "odds": 114,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_price": "home"
+    },
+    "pin": -3.5,
+    "pin_lim": 50000,
+    "edge_pct": 3.66
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_price": "home"
+    },
+    "pin": -3.5,
+    "pin_lim": 500,
+    "edge_pct": 2.29
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   },
+   "pin_price": {
+    "side": "home",
+    "line": -3.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_price": {
+    "side": "home",
+    "line": -3.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -220,
+     "away": 178
+    },
+    "odds": {
+     "home": -220,
+     "away": 178
+    },
+    "open": -225,
+    "open_odds": {
+     "home": -225,
+     "away": 178
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 5,
+    "pin": -226,
+    "pin_lim": 30000
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -215,
+     "away": 174
+    },
+    "odds": {
+     "home": -215,
+     "away": 174
+    },
+    "open": -225,
+    "open_odds": {
+     "home": -225,
+     "away": 178
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 10,
+    "pin": -220,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 174,
+    "odds": 174,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -0.5
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 178,
+    "odds": 178,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 6.5,
+     "under": 6.5
+    },
+    "odds": {
+     "over": -140,
+     "under": 110
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 7.5,
+    "pin_lim": 2000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": 110,
+    "res": "W",
+    "units": 1.1,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -140,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 116,
+     "under": -148
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "fd_juice": "under",
+     "pin_value": "over"
+    },
+    "pin": 12.5,
+    "pin_lim": 2000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 12.5,
+    "pin_lim": 500,
+    "pin_gap": -2.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 18.5,
+     "under": 18.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 19.5,
+    "pin_lim": 20000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 110,
+     "under": -130
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0,
+    "pin": 20.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 110,
+    "res": "W",
+    "units": 1.1,
+    "took_default": true,
+    "clv": -2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -162,
+     "away": 138
+    },
+    "odds": {
+     "home": -162,
+     "away": 138
+    },
+    "open": -196,
+    "open_odds": {
+     "home": -196,
+     "away": 166
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 34
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -196,
+     "away": 164
+    },
+    "odds": {
+     "home": -196,
+     "away": 164
+    },
+    "open": -196,
+    "open_odds": {
+     "home": -196,
+     "away": 166
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 138,
+    "odds": 138,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 2.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 18.5,
+     "under": 18.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-15T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-15T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -148,
+     "under": 116
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-07T2001Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
  }
 ]
