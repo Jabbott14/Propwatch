@@ -64,6 +64,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921730": {
+  "as": 80,
+  "away": "Northern Colorado Bears",
+  "away_abbr": "UNCO",
+  "date": "2026-12-15T03:00Z",
+  "h1a": 35,
+  "h1h": 51,
+  "home": "Stanford Cardinal",
+  "home_abbr": "STAN",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401921737": {
+  "as": 81,
+  "away": "Arizona State Sun Devils",
+  "away_abbr": "ASU",
+  "date": "2026-12-15T03:00Z",
+  "h1a": 34,
+  "h1h": 39,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401921750": {
   "as": 64,
   "away": "Stetson Hatters",
