@@ -1,9 +1,7 @@
 # CBB board
 
-Generated 2026-12-14 05:55 UTC. Upcoming games with a FanDuel line. Every game is listed;
+Generated 2026-12-15 02:50 UTC. Upcoming games with a FanDuel line. Every game is listed;
 nothing is cut.
-
-**FEED WARNING: Action Network has carried NO FanDuel (book 69) CBB rows since 2026-12-11T0457Z; newest snapshot 2026-12-14T0526Z. Games below use FanDuel's own lobby line + AN's consensus split (cbb/fdref.py).**
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A
@@ -46,40 +44,91 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| FanDuel moved vs public | MCN@SCU | moneyline | away | FanDuel | 165 -> 150 |  | 150 | 12% | 3.33 | 203-228 fit · 271-351 fwd |
-| FanDuel moved vs public | UNCO@STAN | moneyline | away | FanDuel | 1900 -> 2000 |  | 2000 | 7% | 13.57 | 203-228 fit · 271-351 fwd |
+| PINNACLE moved vs public | ASU@ORST | moneyline | away | Pinnacle | 102 -> -112 | **+1** | -118 | 34% | 1.47 | 141-167 fit · 185-239 fwd |
+| FanDuel moved vs public | ETAM@CARK | moneyline | away | FanDuel | 760 -> 590 |  | 590 | 3% | 3.33 | 203-228 fit · 271-351 fwd |
+| FanDuel moved vs public | INST@UIC | moneyline | away | FanDuel | 570 -> 530 |  | 530 | 3% | 2.0 | 203-228 fit · 271-351 fwd |
+| FanDuel moved vs public | IONA@CHAR | moneyline | away | FanDuel | 810 -> 760 |  | 760 | 4% | 3.75 | 203-228 fit · 271-351 fwd |
+| FanDuel moved vs public | SIE@MONM | total | over | FanDuel | 166.5 -> 167.5 |  | 167.5 | 38% | 1.84 | 203-228 fit · 271-351 fwd |
 
 ## C  weighted ROI 0 to +10%
 
 | tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 22:00 | ASU@ORST | moneyline | away | +6.8 | 4-1 | -106 (-106) | -118 | -106 ($1,000) | 41% / 59% | 701 | follow_move->home (321-205 fit · 387-414 fwd*); money_level->away (423-160 fit · 590-275 fwd*); sharp_gap->away (206-331 fit · 330-462 fwd*); money_moving->away (214-321 fit · 338-452 fwd*); pin_move->away (104-106 fit · 187-190 fwd*) |
+| Mon 22:00 | ASU@ORST | moneyline | away | +6.8 | 4-1 | -118 (-118) | -118 | -112 ($3,000) **retraced +1** | 34% / 50% | 10541 | sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*); consensus_gap->away (141-279 fit · 237-188 fwd*); pin_move->away (104-106 fit · 187-190 fwd*); pin_rlm->away (39-77 fit · 56-138 fwd*) |
+| Mon 22:00 | UNCO@STAN | total | over | +4.7 | 6-0 | 144.5 (-115) | 139.5 | 144.5 ($1,500) | 48% / 70% | 2559 | money_delta->over (147-135 fit · 185-153 fwd*); follow_move->over (301-305 fit · 404-396 fwd*); money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->over (328-345 fit · 445-441 fwd*); money_moving->over (323-353 fit · 448-444 fwd*); pin_move->over (202-195 fit · 268-276 fwd*) |
+| Tue 17:00 | SIE@MONM | total | over | +4 | 5-0 | 167.5 (-110) | 166.5 |  | 38% / 70% | 161 | follow_move->over (301-305 fit · 404-396 fwd*); rlm_ratio->over (122-104 fit · 154-129 fwd*); money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->over (328-345 fit · 445-441 fwd*); money_moving->over (323-353 fit · 448-444 fwd*) |
+| Tue 19:00 | DSU@CONN | total | over | +2.3 | 1-0 | 138.5 (-115) | 138.5 |  | 0% / 0% | 95 | consensus_gap->over (107-102 fit · 109-92 fwd*) |
+| Tue 19:30 | MVSU@MSST | total | over | +2.3 | 1-0 | 145.5 (-115) | 145.5 |  | 0% / 0% | 90 | consensus_gap->over (107-102 fit · 109-92 fwd*) |
+| Tue 19:30 | IW@TTU | total | under | +2.3 | 2-0 | 139.5 (-110) | 141.5 |  | 0% / 0% | 171 | follow_move->under (301-305 fit · 404-396 fwd*); consensus_gap->under (107-102 fit · 109-92 fwd*) |
+| Tue 20:00 | UCSD@UST | total | under | +2.3 | 1-0 | 156.5 (-110) | 156.5 |  | 0% / 0% | 70 | consensus_gap->under (107-102 fit · 109-92 fwd*) |
+| Tue 20:00 | DRKE@EVAN | total | over | +2.3 | 1-0 | 143.5 (-115) | 143.5 |  | 0% / 0% | 287 | consensus_gap->over (107-102 fit · 109-92 fwd*) |
+| Tue 21:00 | CLEM@SCAR | total | under | +2.3 | 2-0 | 135.5 (-105) | 137.5 |  | 0% / 0% | 313 | follow_move->under (301-305 fit · 404-396 fwd*); consensus_gap->under (107-102 fit · 109-92 fwd*) |
+| Tue 22:00 | PEAY@SEA | total | over | +2.3 | 1-0 | 145.5 (-115) | 145.5 |  | 0% / 0% | 131 | consensus_gap->over (107-102 fit · 109-92 fwd*) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 11:00 | QUC@SHU | moneyline | home **SPLIT** | +0 | 3-2 | 188 (+188) | 155 |  | 10% / 20% | 732 | money_delta->home (50-169 fit · 95-206 fwd*); follow_move->away (321-205 fit · 387-414 fwd*); money_level->away (423-160 fit · 590-275 fwd*); sharp_gap->home (206-331 fit · 330-462 fwd*); money_moving->home (214-321 fit · 338-452 fwd*) |
-| Mon 19:00 | STET@CIN | total | over **SPLIT** | +0 | 3-2 | 147.5 (-114) | 148.5 |  | 59% / 64% | 242 | follow_move->under (301-305 fit · 403-393 fwd*); rlm_quiet->under (88-108 fit · 182-180 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->over (328-345 fit · 443-439 fwd*); money_moving->over (323-353 fit · 447-442 fwd*) |
-| Mon 19:00 | TOWS@HOW | total | over **SPLIT** | +0 | 2-2 | 137.5 (-105) | 136.5 |  | 87% / 76% | 302 | follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->under (328-345 fit · 443-439 fwd*); money_moving->under (323-353 fit · 447-442 fwd*) |
-| Mon 19:30 | COFC@BEL | moneyline | away **SPLIT** | +0 | 3-3 | -115 (-115) | -105 |  | 31% / 24% | 499 | money_delta->away (50-169 fit · 95-206 fwd*); follow_move->away (321-205 fit · 387-414 fwd*); rlm_quiet->away (54-110 fit · 111-270 fwd*); money_level->home (423-160 fit · 590-275 fwd*); sharp_gap->home (206-331 fit · 330-462 fwd*); money_moving->home (214-321 fit · 338-452 fwd*) |
-| Mon 21:00 | MCN@SCU | moneyline | away **SPLIT** | +0 | 5-2 | 150 (+150) | 165 |  | 12% / 40% | 338 | follow_move->away (321-205 fit · 387-414 fwd*); rlm_ratio->away (39-80 fit · 73-185 fwd*); rlm_quiet->away (54-110 fit · 111-270 fwd*); money_level->home (423-160 fit · 590-275 fwd*); sharp_gap->away (206-331 fit · 330-462 fwd*); money_moving->away (214-321 fit · 338-452 fwd*); consensus_gap->home (141-279 fit · 237-187 fwd*) |
-| Mon 21:00 | DEN@UTU | total | under **SPLIT** | +0 | 3-2 | 146.5 (-115) | 145.5 | 146 ($500) | 23% / 24% | 307 | follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->under (328-345 fit · 443-439 fwd*); money_moving->under (323-353 fit · 447-442 fwd*); pin_value->under (181-161 fit · 250-226 fwd*) |
-| Mon 22:00 | UNCO@STAN | total | over **SPLIT** | +0 | 2-2 | 140.5 (-110) | 139.5 |  | 81% / 56% | 302 | follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->under (328-345 fit · 443-439 fwd*); money_moving->under (323-353 fit · 447-442 fwd*) |
-| Mon 21:00 | DEN@UTU | moneyline | home **SPLIT** | -6.8 | 4-3 | -134 (-134) | -145 | -135 ($1,000) | 80% / 81% | 307 | follow_move->away (321-205 fit · 387-414 fwd*); rlm_quiet->away (54-110 fit · 111-270 fwd*); money_level->home (423-160 fit · 590-275 fwd*); sharp_gap->home (206-331 fit · 330-462 fwd*); money_moving->home (214-321 fit · 338-452 fwd*); consensus_gap->home (141-279 fit · 237-187 fwd*); pin_move->away (104-106 fit · 187-190 fwd*) |
-| Mon 11:00 | QUC@SHU | spread | away | +0 | 1-0 | -5.5 (-110) | -4.5 |  | 0% / 0% | 691 | follow_move->away (250-266 fit · 330-320 fwd*) |
-| Mon 19:00 | STET@CIN | moneyline | home | +0 | 1-0 | -50000 (-50000) | -10000 |  | 0% / 0% | 242 | follow_move->home (321-205 fit · 387-414 fwd*) |
-| Mon 19:00 | TOWS@HOW | moneyline | away | +0 | 1-1 | -115 (-115) | -110 |  | 0% / 0% | 302 | follow_move->away (321-205 fit · 387-414 fwd*); consensus_gap->home (141-279 fit · 237-187 fwd*) |
-| Mon 19:30 | COFC@BEL | spread | away | +0 | 1-0 | 0.5 (-118) | 1.5 |  | 0% / 0% | 545 | follow_move->away (250-266 fit · 330-320 fwd*) |
-| Mon 19:30 | COFC@BEL | total | under | +0 | 1-0 | 154.5 (-110) | 155.5 |  | 0% / 0% | 479 | follow_move->under (301-305 fit · 403-393 fwd*) |
-| Mon 20:30 | WIN@WYO | total | over | +0 | 4-0 | 160.5 (-108) | 159.5 |  | 52% / 78% | 348 | follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->over (328-345 fit · 443-439 fwd*); money_moving->over (323-353 fit · 447-442 fwd*) |
-| Mon 20:30 | WIN@WYO | moneyline | home | +0 | 4-1 | -7000 (-7000) | -5000 |  | 95% / 100% | 348 | follow_move->home (321-205 fit · 387-414 fwd*); money_level->home (423-160 fit · 590-275 fwd*); sharp_gap->home (206-331 fit · 330-462 fwd*); money_moving->home (214-321 fit · 338-452 fwd*); consensus_gap->away (141-279 fit · 237-187 fwd*) |
-| Mon 21:00 | CBU@UCD | spread | away | +0 | 2-1 | 3.5 (-120) | 1.5 | 3 ($1,000) | 0% / 0% | 338 | follow_move->home (250-266 fit · 330-320 fwd*); consensus_gap->away (86-75 fit · 81-74 fwd*); pin_value->away (163-150 fit · 223-199 fwd*) |
-| Mon 21:00 | CBU@UCD | total | over | +0 | 5-0 | 142.5 (-114) | 140.5 | 142.5 ($500) | 85% / 88% | 338 | follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->over (328-345 fit · 443-439 fwd*); money_moving->over (323-353 fit · 447-442 fwd*); pin_move->over (202-195 fit · 267-275 fwd*) |
-| Mon 21:00 | CBU@UCD | moneyline | home | +0 | 5-0 | -152 (-152) | -130 | -154 ($1,000) | 87% / 92% | 338 | follow_move->home (321-205 fit · 387-414 fwd*); money_level->home (423-160 fit · 590-275 fwd*); sharp_gap->home (206-331 fit · 330-462 fwd*); money_moving->home (214-321 fit · 338-452 fwd*); consensus_gap->home (141-279 fit · 237-187 fwd*) |
-| Mon 22:00 | UNCO@STAN | spread | away | +0 | 1-1 | 21.5 (-105) | 22.5 |  | 0% / 0% | 302 | follow_move->away (250-266 fit · 330-320 fwd*); consensus_gap->home (86-75 fit · 81-74 fwd*) |
-| Mon 22:00 | UNCO@STAN | moneyline | away | +0 | 5-1 | 2000 (+2000) | 1900 |  | 7% / 95% | 302 | follow_move->away (321-205 fit · 387-414 fwd*); rlm_ratio->away (39-80 fit · 73-185 fwd*); money_level->away (423-160 fit · 590-275 fwd*); sharp_gap->away (206-331 fit · 330-462 fwd*); money_moving->away (214-321 fit · 338-452 fwd*); consensus_gap->home (141-279 fit · 237-187 fwd*) |
-| Mon 22:00 | ASU@ORST | spread | home | +0 | 2-1 | -0.5 (-118) | 1.5 | -1 ($1,000) | 0% / 0% | 737 | follow_move->home (250-266 fit · 330-320 fwd*); pin_value->home (163-150 fit · 223-199 fwd*); pin_move->away (195-216 fit · 265-255 fwd*) |
-| Mon 22:00 | ASU@ORST | total | over | +0 | 1-1 | 154.5 (-106) | 151.5 | 153.5 ($500) | 0% / 0% | 737 | follow_move->over (301-305 fit · 403-393 fwd*); pin_value->under (181-161 fit · 250-226 fwd*) |
-| Mon 11:00 | QUC@SHU | total | over | -4.7 | 4-1 | 167.5 (-105) | 166.5 |  | 61% / 73% | 732 | money_delta->under (147-135 fit · 184-152 fwd*); follow_move->over (301-305 fit · 403-393 fwd*); money_level->over (358-329 fit · 450-477 fwd*); sharp_gap->over (328-345 fit · 443-439 fwd*); money_moving->over (323-353 fit · 447-442 fwd*) |
+| Mon 22:00 | UNCO@STAN | spread | home **SPLIT** | +0 | 3-2 | -21.5 (-110) | -22.5 | -22 ($3,000) | 51% / 51% | 2473 | money_delta->away (125-128 fit · 118-119 fwd*); follow_move->away (250-266 fit · 331-321 fwd*); money_level->home (320-335 fit · 419-389 fwd*); pin_value->home (163-150 fit · 225-200 fwd*); pin_move->home (195-216 fit · 266-255 fwd*) |
+| Mon 22:00 | UNCO@STAN | moneyline | home **SPLIT** | +0 | 4-2 | -7000 (-7000) | -10000 |  | 94% / 99% | 2473 | follow_move->away (321-205 fit · 390-414 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*); consensus_gap->home (141-279 fit · 237-188 fwd*) |
+| Tue 17:00 | SIE@MONM | moneyline | away **SPLIT** | +0 | 3-2 | -250 (-250) | -265 |  | 92% / 98% | 161 | follow_move->home (321-205 fit · 390-414 fwd*); rlm_quiet->home (54-110 fit · 112-270 fwd*); money_level->away (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | DREX@PITT | total | over **SPLIT** | +0 | 2-2 | 135.5 (-110) | 134.5 |  | 75% / 71% | 227 | follow_move->over (301-305 fit · 404-396 fwd*); money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->under (328-345 fit · 445-441 fwd*); money_moving->under (323-353 fit · 448-444 fwd*) |
+| Tue 19:00 | UTRGV@DAY | moneyline | home **SPLIT** | +0 | 2-2 | -900 (-900) | -750 |  | 97% / 74% | 126 | follow_move->home (321-205 fit · 390-414 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | NCCU@HP | total | over **SPLIT** | +0 | 2-2 | 145.5 (-110) | 144.5 |  | 57% / 56% | 85 | follow_move->over (301-305 fit · 404-396 fwd*); money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->under (328-345 fit · 445-441 fwd*); money_moving->under (323-353 fit · 448-444 fwd*) |
+| Tue 21:00 | CLEM@SCAR | moneyline | home **SPLIT** | +0 | 3-2 | -172 (-172) | -235 |  | 86% / 93% | 323 | follow_move->away (321-205 fit · 390-414 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*) |
+| Tue 22:00 | PEAY@SEA | moneyline | away **SPLIT** | +0 | 3-3 | 760 (+760) | 890 |  | 1% / 0% | 131 | follow_move->away (321-205 fit · 390-414 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*); consensus_gap->away (141-279 fit · 237-188 fwd*) |
+| Mon 22:00 | ASU@ORST | spread | away | +0 | 5-1 | 0.5 (-120) | -1.5 | -1 ($3,000) | 51% / 63% | 10314 | follow_move->home (250-266 fit · 331-321 fwd*); money_level->away (320-335 fit · 419-389 fwd*); sharp_gap->away (329-318 fit · 402-400 fwd*); money_moving->away (326-321 fit · 404-398 fwd*); pin_value->away (163-150 fit · 225-200 fwd*); pin_move->away (195-216 fit · 266-255 fwd*) |
+| Mon 22:00 | ASU@ORST | total | over | +0 | 4-1 | 156.5 (-110) | 151.5 | 157 ($1,500) | 85% / 85% | 10541 | follow_move->over (301-305 fit · 404-396 fwd*); money_level->over (358-329 fit · 452-479 fwd*); money_moving->under (323-353 fit · 448-444 fwd*); pin_value->over (181-161 fit · 252-226 fwd*); pin_move->over (202-195 fit · 268-276 fwd*) |
+| Tue 17:00 | UNA@MORE | total | over | +0 | 3-0 | 150.5 (-115) | 150.5 |  | 59% / 79% | 116 | money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->over (328-345 fit · 445-441 fwd*); money_moving->over (323-353 fit · 448-444 fwd*) |
+| Tue 17:00 | UNA@MORE | moneyline | home | +0 | 1-1 | -100 (-100) | 102 |  | 0% / 0% | 116 | follow_move->home (321-205 fit · 390-414 fwd*); consensus_gap->away (141-279 fit · 237-188 fwd*) |
+| Tue 18:00 | STON@OSU | moneyline | home | +0 | 3-0 | -4000 (-4000) | -4000 |  | 98% / 100% | 80 | money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | UNC@NCST | spread | home | +0 | 1-0 | 1.5 (-128) | 1.5 |  | 0% / 0% | 464 | consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | UNC@NCST | moneyline | home | +0 | 2-0 | -108 (-108) | -102 |  | 0% / 0% | 464 | follow_move->home (321-205 fit · 390-414 fwd*); consensus_gap->home (141-279 fit · 237-188 fwd*) |
+| Tue 19:00 | DSU@CONN | spread | home | +0 | 2-0 | -42.5 (-118) | -41.5 |  | 0% / 0% | 95 | follow_move->home (250-266 fit · 331-321 fwd*); consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | DREX@PITT | moneyline | home | +0 | 3-0 | -4500 (-4500) | -4500 |  | 97% / 100% | 227 | money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | CAMP@DUKE | spread | away | +0 | 1-0 | 33.5 (-104) | 36.5 |  | 0% / 0% | 106 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 19:00 | UNCG@HALL | total | over | +0 | 4-0 | 136.5 (-110) | 134.5 |  | 73% / 88% | 90 | follow_move->over (301-305 fit · 404-396 fwd*); money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->over (328-345 fit · 445-441 fwd*); money_moving->over (323-353 fit · 448-444 fwd*) |
+| Tue 19:00 | YSU@MISS | total | over | +0 | 3-0 | 146.5 (-110) | 146.5 |  | 54% / 60% | 100 | money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->over (328-345 fit · 445-441 fwd*); money_moving->over (323-353 fit · 448-444 fwd*) |
+| Tue 19:00 | IONA@CHAR | spread | away | +0 | 1-0 | 13.5 (-110) | 14.5 |  | 0% / 0% | 252 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 19:00 | IONA@CHAR | total | over | +0 | 1-0 | 134.5 (-110) | 133.5 |  | 0% / 0% | 252 | follow_move->over (301-305 fit · 404-396 fwd*) |
+| Tue 19:00 | IONA@CHAR | moneyline | away | +0 | 6-1 | 760 (+760) | 810 |  | 4% / 15% | 252 | money_delta->away (50-169 fit · 95-207 fwd*); follow_move->away (321-205 fit · 390-414 fwd*); rlm_ratio->away (39-80 fit · 73-185 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | UTRGV@DAY | spread | home | +0 | 1-0 | -12.5 (-114) | -10.5 |  | 0% / 0% | 111 | follow_move->home (250-266 fit · 331-321 fwd*) |
+| Tue 19:00 | NKU@ETSU | total | under | +0 | 1-0 | 144.5 (-110) | 146.5 |  | 0% / 0% | 146 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 19:00 | NKU@ETSU | moneyline | away | +0 | 3-1 | 235 (+235) | 220 |  | 5% / 68% | 161 | follow_move->home (321-205 fit · 390-414 fwd*); money_level->away (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | NCCU@HP | spread | home | +0 | 1-0 | -30.5 (-120) | -30.5 |  | 0% / 0% | 85 | consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | CCSU@VCU | spread | home | +0 | 1-0 | -27.5 (-120) | -27.5 |  | 0% / 0% | 65 | consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | CCSU@VCU | total | under | +0 | 2-1 | 138.5 (-105) | 138.5 |  | 31% / 46% | 65 | money_level->over (358-329 fit · 452-479 fwd*); sharp_gap->under (328-345 fit · 445-441 fwd*); money_moving->under (323-353 fit · 448-444 fwd*) |
+| Tue 19:00 | INST@UIC | spread | away | +0 | 1-0 | 11.5 (-110) | 12.5 |  | 0% / 0% | 75 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 19:00 | INST@UIC | total | over | +0 | 1-0 | 139.5 (-115) | 138.5 |  | 0% / 0% | 75 | follow_move->over (301-305 fit · 404-396 fwd*) |
+| Tue 19:00 | INST@UIC | moneyline | away | +0 | 5-1 | 530 (+530) | 570 |  | 3% / 6% | 75 | follow_move->away (321-205 fit · 390-414 fwd*); rlm_ratio->away (39-80 fit · 73-185 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 19:00 | DEL@DUQ | spread | away | +0 | 1-1 | 7.5 (-102) | 8.5 |  | 0% / 0% | 212 | follow_move->away (250-266 fit · 331-321 fwd*); consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | DEL@DUQ | moneyline | home | +0 | 3-0 | -350 (-350) | -350 |  | 98% / 100% | 227 | money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->home (206-331 fit · 330-465 fwd*); money_moving->home (214-321 fit · 339-454 fwd*) |
+| Tue 19:30 | ETAM@CARK | spread | away | +0 | 1-0 | 12.5 (-110) | 14.5 |  | 0% / 0% | 60 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 19:30 | ETAM@CARK | total | under | +0 | 1-0 | 144.5 (-105) | 146.5 |  | 0% / 0% | 60 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 19:30 | ETAM@CARK | moneyline | away | +0 | 6-1 | 590 (+590) | 760 |  | 3% / 10% | 60 | money_delta->away (50-169 fit · 95-207 fwd*); follow_move->away (321-205 fit · 390-414 fwd*); rlm_ratio->away (39-80 fit · 73-185 fwd*); rlm_quiet->away (54-110 fit · 112-270 fwd*); money_level->home (423-160 fit · 591-277 fwd*); sharp_gap->away (206-331 fit · 330-465 fwd*); money_moving->away (214-321 fit · 339-454 fwd*) |
+| Tue 20:00 | UCSD@UST | moneyline | home | +0 | 1-0 | -235 (-235) | -235 |  | 0% / 0% | 70 | consensus_gap->home (141-279 fit · 237-188 fwd*) |
+| Tue 20:00 | FAMU@SLU | spread | home | +0 | 1-0 | -39.5 (-118) | -39.5 |  | 0% / 0% | 85 | consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 20:00 | MILW@UALR | spread | away | +0 | 1-0 | 3.5 (-102) | 4.5 |  | 0% / 0% | 111 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 20:00 | MILW@UALR | total | under | +0 | 1-0 | 150.5 (-110) | 151.5 |  | 0% / 0% | 111 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 20:00 | MILW@UALR | moneyline | home | +0 | 2-0 | -178 (-178) | -172 |  | 0% / 0% | 111 | follow_move->home (321-205 fit · 390-414 fwd*); consensus_gap->home (141-279 fit · 237-188 fwd*) |
+| Tue 20:00 | MORG@MD | spread | away | +0 | 1-1 | 30.5 (-102) | 31.5 |  | 0% / 0% | 45 | follow_move->away (250-266 fit · 331-321 fwd*); consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 20:00 | MTU@AUB | total | under | +0 | 1-0 | 143.5 (-110) | 144.5 |  | 0% / 0% | 90 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 20:00 | MTU@AUB | moneyline | home | +0 | 1-0 | -8000 (-8000) | -8000 |  | 0% / 0% | 90 | consensus_gap->home (141-279 fit · 237-188 fwd*) |
+| Tue 20:00 | MSM@CREI | spread | away | +0 | 1-0 | 32.5 (-104) | 34.5 |  | 0% / 0% | 95 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 20:00 | DRKE@EVAN | moneyline | away | +0 | 1-0 | -160 (-160) | -160 |  | 0% / 0% | 287 | consensus_gap->away (141-279 fit · 237-188 fwd*) |
+| Tue 20:00 | JKST@TLSA | spread | home | +0 | 1-0 | -23.5 (-120) | -23.5 |  | 0% / 0% | 90 | consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 20:00 | JKST@TLSA | moneyline | home | +0 | 1-0 | -10000 (-10000) | -8000 |  | 0% / 0% | 90 | follow_move->home (321-205 fit · 390-414 fwd*) |
+| Tue 20:30 | PAC@NMSU | spread | away | +0 | 1-0 | 1.5 (-122) | 1.5 |  | 0% / 0% | 141 | consensus_gap->away (86-75 fit · 81-74 fwd*) |
+| Tue 20:30 | PAC@NMSU | total | over | +0 | 1-0 | 135.5 (-110) | 133.5 |  | 0% / 0% | 161 | follow_move->over (301-305 fit · 404-396 fwd*) |
+| Tue 20:30 | PAC@NMSU | moneyline | away | +0 | 2-0 | -110 (-110) | -104 |  | 0% / 0% | 141 | follow_move->away (321-205 fit · 390-414 fwd*); consensus_gap->away (141-279 fit · 237-188 fwd*) |
+| Tue 20:45 | SHSU@NEOM | spread | away | +0 | 1-0 | -4.5 (-115) | -3.5 |  | 0% / 0% | 121 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 20:45 | SHSU@NEOM | total | over | +0 | 1-0 | 150.5 (-110) | 149.5 |  | 0% / 0% | 121 | follow_move->over (301-305 fit · 404-396 fwd*) |
+| Tue 20:45 | SHSU@NEOM | moneyline | away | +0 | 1-0 | -205 (-205) | -160 |  | 0% / 0% | 121 | follow_move->away (321-205 fit · 390-414 fwd*) |
+| Tue 21:00 | CLEM@SCAR | spread | away | +0 | 1-0 | 3.5 (-102) | 6 |  | 0% / 0% | 313 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 21:00 | WEB@BYU | total | under | +0 | 1-0 | 170.5 (-110) | 171.5 |  | 0% / 0% | 80 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 21:00 | MER@UNM | spread | away | +0 | 1-0 | 21.5 (-102) | 23.5 |  | 0% / 0% | 80 | follow_move->away (250-266 fit · 331-321 fwd*) |
+| Tue 21:00 | WEBB@WAKE | total | under | +0 | 1-0 | 149.5 (-105) | 150.5 |  | 0% / 0% | 70 | follow_move->under (301-305 fit · 404-396 fwd*) |
+| Tue 22:00 | PEAY@SEA | spread | away | +0 | 1-1 | 13.5 (-102) | 14.5 |  | 0% / 0% | 131 | follow_move->away (250-266 fit · 331-321 fwd*); consensus_gap->home (86-75 fit · 81-74 fwd*) |
+| Tue 19:00 | UNC@NCST | total | under | -2.3 | 1-1 | 151.5 (-105) | 152.5 |  | 0% / 0% | 464 | follow_move->under (301-305 fit · 404-396 fwd*); consensus_gap->over (107-102 fit · 109-92 fwd*) |
+| Tue 19:00 | UTRGV@DAY | total | over | -2.3 | 1-1 | 140.5 (-110) | 138.5 |  | 0% / 0% | 111 | follow_move->over (301-305 fit · 404-396 fwd*); consensus_gap->under (107-102 fit · 109-92 fwd*) |
 
