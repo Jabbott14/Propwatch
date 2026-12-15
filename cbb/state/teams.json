@@ -719,6 +719,12 @@
   "div": "D2",
   "name": "Western New Mexico Mustangs"
  },
+ "1651": {
+  "abbr": "CCU",
+  "conf": null,
+  "div": "D2",
+  "name": "Colorado Christian Cougars"
+ },
  "1669": {
   "abbr": "PSBW",
   "conf": null,
@@ -1006,6 +1012,12 @@
   "conf": null,
   "div": null,
   "name": "Auburn Montgomery"
+ },
+ "4376": {
+  "abbr": "REIN",
+  "conf": null,
+  "div": null,
+  "name": "Reinhardt"
  },
  "4378": {
   "abbr": "EOU",
