@@ -1,45 +1,4 @@
 {
- "generated": "2026-12-15 01:05 UTC",
- "hits": [
-  {
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "market": "spread",
-   "side": "Pittsburgh Steelers",
-   "kickoff": "2026-12-15T01:15:00.000Z",
-   "pin_path": "+6.5 -> +6",
-   "pin_now": 6.0,
-   "pin_limit": 100000,
-   "pin_changes": 20,
-   "last_change": "2026-12-15T0036Z",
-   "hours_since": 0.5,
-   "move": 0.5,
-   "live": true,
-   "fresh": true,
-   "gap": -0.5,
-   "fd_now": "+5.5 (-106)",
-   "fd_val": 5.5,
-   "fd_odds": -106,
-   "fd_src": "lobby"
-  },
-  {
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "market": "total",
-   "side": "under",
-   "kickoff": "2026-12-15T01:15:00.000Z",
-   "pin_path": "38 -> 37.5",
-   "pin_now": 37.5,
-   "pin_limit": 30000,
-   "pin_changes": 20,
-   "last_change": "2026-12-15T0053Z",
-   "hours_since": 0.2,
-   "move": 0.5,
-   "live": false,
-   "fresh": true,
-   "gap": 0.0,
-   "fd_now": "37.5 (-115)",
-   "fd_val": 37.5,
-   "fd_odds": -115,
-   "fd_src": "lobby"
-  }
- ]
+ "generated": "2026-12-15 01:16 UTC",
+ "hits": []
 }
