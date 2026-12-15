@@ -1,12 +1,13 @@
 # NFL injuries
 
-Fetched 2026-12-15 02:50 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-15 09:06 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Carson Beck** -- Out (out)
 - Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.)
+- Jacksonville Jaguars: **Trevor Lawrence** -- Questionable (The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports.)
 - Kansas City Chiefs: **Patrick Mahomes** -- Questionable (Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports.)
 - Miami Dolphins: **Malik Willis** -- Injured Reserve (Dolphins head coach Jeff Hafley said Monday that Willis (groin) will be evaluated over the next few days before a decision is made on his availability for a Week 15 game against the Packers, Marcel Louis-Jacques of ESPN.com reports.)
 - New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.)
@@ -25,7 +26,7 @@ Fetched 2026-12-15 02:50 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Beaux Collins | WR | Out | out |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports. |
 | Atlanta Falcons | Brian Robinson Jr. | RB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports. |
-| Baltimore Ravens | Rashod Bateman | WR | Out | Head coach Jesse Minter said that Bateman (illness) returned to the Ravens' facility Monday and is expected to play Week 15 versus the Steelers, Jamison Hensley of ESPN.com reports. |
+| Baltimore Ravens | Rashod Bateman | WR | Out | Head coach Jesse Minter said that Bateman (illness) returned to the Ravens' facility Monday and is expected to play in Week 15 versus the Steelers, Jamison Hensley of ESPN.com reports. |
 | Baltimore Ravens | Olaivavega Ioane | G | Out | Ioane (hand) is inactive for Sunday's game against the Buccaneers. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports. |
 | Baltimore Ravens | Devontez Walker | WR | Questionable | Walker (knee) is questionable to return to Sunday's game against the Buccaneers. |
@@ -71,6 +72,7 @@ Fetched 2026-12-15 02:50 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Chris Rodriguez Jr. | RB | Out | Rodriguez (coach's decision) is inactive for Monday's game against the Steelers. |
 | Jacksonville Jaguars | CJ Williams | WR | Out | inactive |
 | Jacksonville Jaguars | Parker Washington | WR | Out | inactive |
+| Jacksonville Jaguars | Trevor Lawrence | QB | Questionable | The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports. |
 | Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs coach Andy Reid said Monday that Thornton is "doing good" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports. |
 | Kansas City Chiefs | Patrick Mahomes | QB | Questionable | Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports. |
 | Las Vegas Raiders | Jack Bech | WR | Questionable | Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports. |
@@ -82,7 +84,7 @@ Fetched 2026-12-15 02:50 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Travis Burke | OT | Questionable | questionable |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Out | McClendon ruptured his triceps in Sunday's loss to the 49ers and will miss the rest of the 2026 season, Stu Jackson of the Rams' official site reports. |
 | Los Angeles Rams | Puka Nacua | WR | Injured Reserve | The NFL has lifted the suspension of Nacua, who remains on IR due to knee and toe injuries, Aaron Wilson of KPRC 2 Houston r reports. |
-| Los Angeles Rams | Davante Adams | WR | Injured Reserve | When asked Monday whether the Rams plan to open Adams' (hamstring) practice window this week, coach Sean McVay replied, "not that I'm aware of,"  Nate Adkins of The Athletic reports. |
+| Los Angeles Rams | Davante Adams | WR | Injured Reserve | When asked Monday whether the Rams plan to open Adams' (hamstring) practice window this week, head coach Sean McVay replied, "Not that I'm aware of,"  Nate Atkins of The Athletic reports. |
 | Miami Dolphins | Ollie Gordon II | RB | Out | out |
 | Miami Dolphins | Jared Wayne | WR | Out | out |
 | Miami Dolphins | Austin Jackson | OT | Out | Jackson (elbow) is inactive for Sunday's game against the Bears. |
@@ -106,10 +108,10 @@ Fetched 2026-12-15 02:50 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Anez Cooper | G | Injured Reserve | The Jets didn't activate Cooper (shoulder) from injured reserve Saturday. |
 | Philadelphia Eagles | Dallas Goedert | TE | Out | out |
 | Pittsburgh Steelers | Drew Allar | QB | Out | Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Jaguars on Monday. |
-| Pittsburgh Steelers | Travis Homer | RB | Out | Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports. |
 | Pittsburgh Steelers | Eli Heidenreich | RB | Out | inactive |
 | Pittsburgh Steelers | Kaden Wetjen | WR | Out | inactive |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday. |
+| Pittsburgh Steelers | Travis Homer | RB | Questionable | Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports. |
 | San Francisco 49ers | Mac Jones | QB | Questionable | Jones (ankle) was listed as a limited participant on Monday's practice estimate, Cam Inman of The San Jose Mercury News reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) was listed as a limited participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports. |

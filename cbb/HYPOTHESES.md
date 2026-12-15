@@ -1,13 +1,13 @@
 # CBB hypotheses
 
-Generated 2026-12-15 02:50 UTC from 1634 graded games. Written by `hypotheses.py cbb`.
+Generated 2026-12-15 09:06 UTC from 1634 graded games. Written by `hypotheses.py cbb`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
 played. A strong DISCOVERY row is a reason to watch, never to bet. Only FORWARD rows
 (games on or after the frozen date) can promote anything.
 
-**Multiple comparisons:** 44 hypothesis x market cells, each at two timings.
+**Multiple comparisons:** 48 hypothesis x market cells, each at two timings.
 At z>=1.65 chance alone lights up about 1 in 20.
 
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
@@ -35,6 +35,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | total | sharp10+pin | 4-2-0 | 66.7 | 52.4 | +1.64 | +27.3 |
 | total | fade65+sharp10+pin | 3-1-0 | 75.0 | 52.1 | +1.73 | +43.2 |
 | total | consensus_3 | 1-1-0 | 50.0 | 51.8 | -0.09 | -4.5 |
+| total | pin_gap_0.5 | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
+| total | pin_gap_1 | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
 | total | steam_2 | 5-5-0 | 50.0 | 52.5 | -0.49 | -4.9 |
 | total | steam_3 | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
 | spread | base_home | 16-22-0 | 42.1 | 53.1 | -7.84 | -20.6 |
@@ -47,6 +49,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | sharp10+pin | 6-2-0 | 75.0 | 52.6 | +3.41 | +42.6 |
 | spread | fade65+sharp10+pin | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
 | spread | consensus_3 | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
+| spread | pin_gap_0.5 | 1-0-0 | 100.0 | 50.5 | +0.98 | +98.0 |
+| spread | pin_gap_1 | 1-0-0 | 100.0 | 50.5 | +0.98 | +98.0 |
 | moneyline | base_home | 20-15-0 | 57.1 | 71.3 | -10.05 | -28.7 |
 | moneyline | fade_public_65 | 8-24-0 | 25.0 | 22.0 | -2.18 | -6.8 |
 | moneyline | fade_public_75 | 7-24-0 | 22.6 | 21.2 | -3.28 | -10.6 |
@@ -112,6 +116,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | total | fade65+sharp10+pin | 109-92-0 | 54.2 | 52.1 | +8.05 | +4.0 |
 | total | consensus_3 | 86-61-0 | 58.5 | 52.2 | +17.53 | +11.9 |
 | total | consensus_4 | 10-4-0 | 71.4 | 52.9 | +4.95 | +35.4 |
+| total | pin_gap_0.5 | 196-184-0 | 51.6 | 52.6 | -7.56 | -2.0 |
+| total | pin_gap_1 | 77-71-0 | 52.0 | 52.8 | -2.10 | -1.4 |
 | total | steam_2 | 155-157-0 | 49.7 | 52.3 | -15.86 | -5.1 |
 | total | steam_3 | 40-44-0 | 47.6 | 52.3 | -7.55 | -9.0 |
 | spread | base_home | 774-819-0 | 48.6 | 53.0 | -133.72 | -8.4 |
@@ -125,6 +131,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | fade65+sharp10+pin | 31-24-0 | 56.4 | 52.5 | +4.20 | +7.6 |
 | spread | consensus_3 | 24-22-0 | 52.2 | 52.9 | -0.63 | -1.4 |
 | spread | consensus_4 | 1-1-0 | 50.0 | 54.5 | -0.17 | -8.3 |
+| spread | pin_gap_0.5 | 170-167-0 | 50.4 | 53.3 | -17.96 | -5.3 |
+| spread | pin_gap_1 | 36-40-0 | 47.4 | 54.1 | -9.53 | -12.5 |
 | moneyline | base_home | 949-482-0 | 66.3 | 69.3 | -56.54 | -4.0 |
 | moneyline | fade_public_65 | 361-970-0 | 27.1 | 27.5 | -176.01 | -13.2 |
 | moneyline | fade_public_75 | 329-943-0 | 25.9 | 26.5 | -180.93 | -14.2 |
@@ -156,6 +164,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | total | fade65+sharp10 | 21-11-0 | 65.6 | 52.3 | +8.26 | +25.8 |
 | total | fade65+pin | 1-0-0 | 100.0 | 51.2 | +0.95 | +95.2 |
 | total | consensus_3 | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
+| total | pin_gap_0.5 | 6-10-0 | 37.5 | 52.4 | -4.46 | -27.9 |
+| total | pin_gap_1 | 1-4-0 | 20.0 | 52.6 | -3.09 | -61.8 |
 | total | steam_2 | 118-138-0 | 46.1 | 52.4 | -30.60 | -12.0 |
 | total | steam_3 | 17-24-0 | 41.5 | 52.4 | -8.60 | -21.0 |
 | spread | base_home | 771-819-0 | 48.5 | 53.0 | -134.30 | -8.4 |
@@ -164,6 +174,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | sharp_buy_10 | 15-9-0 | 62.5 | 52.5 | +4.56 | +19.0 |
 | spread | sharp_buy_15 | 10-6-0 | 62.5 | 52.3 | +3.15 | +19.7 |
 | spread | fade65+sharp10 | 4-4-0 | 50.0 | 52.1 | -0.30 | -3.7 |
+| spread | pin_gap_0.5 | 3-8-0 | 27.3 | 53.4 | -5.41 | -49.2 |
+| spread | pin_gap_1 | 0-4-0 | 0.0 | 53.9 | -4.00 | -100.0 |
 | moneyline | base_home | 931-482-0 | 65.9 | 69.1 | -62.09 | -4.4 |
 | moneyline | fade_public_65 | 67-178-0 | 27.3 | 27.0 | +0.42 | +0.2 |
 | moneyline | fade_public_75 | 65-172-0 | 27.4 | 26.2 | +4.35 | +1.8 |
@@ -200,5 +212,7 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | fade65+sharp10+pin | 2026-12-13 | total, spread, moneyline | all three: fade public, sharp money, Pinnacle moved |
 | consensus_3 | 2026-12-13 | total, spread, moneyline | >=3 core signals agree, 0 against |
 | consensus_4 | 2026-12-13 | total, spread, moneyline | >=4 core signals agree, 0 against |
+| pin_gap_0.5 | 2026-12-15 | total, spread | Pinnacle moved toward a side and FanDuel is still >= 0.5 better there (PIN-GAP) |
+| pin_gap_1 | 2026-12-15 | total, spread | same, >= 1 point |
 | steam_2 | 2026-12-13 | total | 2+ other books moved the total one way, none the other -- follow (market-wide repricing) |
 | steam_3 | 2026-12-13 | total | same, 3+ books |

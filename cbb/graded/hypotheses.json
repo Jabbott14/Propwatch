@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 02:50 UTC",
+ "generated": "2026-12-15 09:06 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -290,6 +290,46 @@
    "L": 241,
    "P": 0,
    "units": 9.636
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_gap_0.5",
+   "market": "spread",
+   "W": 170,
+   "L": 167,
+   "P": 0,
+   "units": -17.963
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_gap_0.5",
+   "market": "total",
+   "W": 196,
+   "L": 184,
+   "P": 0,
+   "units": -7.555
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_gap_1",
+   "market": "spread",
+   "W": 36,
+   "L": 40,
+   "P": 0,
+   "units": -9.528
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_gap_1",
+   "market": "total",
+   "W": 77,
+   "L": 71,
+   "P": 0,
+   "units": -2.1
   },
   {
    "half": "DISCOVERY",
@@ -664,6 +704,46 @@
   {
    "half": "DISCOVERY",
    "timing": "early",
+   "hypothesis": "pin_gap_0.5",
+   "market": "spread",
+   "W": 3,
+   "L": 8,
+   "P": 0,
+   "units": -5.41
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "pin_gap_0.5",
+   "market": "total",
+   "W": 6,
+   "L": 10,
+   "P": 0,
+   "units": -4.459
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "pin_gap_1",
+   "market": "spread",
+   "W": 0,
+   "L": 4,
+   "P": 0,
+   "units": -4.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "pin_gap_1",
+   "market": "total",
+   "W": 1,
+   "L": 4,
+   "P": 0,
+   "units": -3.091
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
    "hypothesis": "rlm_ratio_over",
    "market": "total",
    "W": 1,
@@ -1020,6 +1100,46 @@
    "L": 5,
    "P": 0,
    "units": 0.541
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "pin_gap_0.5",
+   "market": "spread",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.98
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "pin_gap_0.5",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.87
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "pin_gap_1",
+   "market": "spread",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.98
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "pin_gap_1",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.87
   },
   {
    "half": "FORWARD",

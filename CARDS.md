@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-15T08:57Z
+Generated 2026-12-15T09:06Z
 
 ```
 
@@ -23,16 +23,18 @@ Generated 2026-12-15T08:57Z
   total                            15-11  +2.29u  ROI +8.8%  hit 57.7%  n=26  (break-even ~52.4%)
   spread                           17-7  +8.58u  ROI +35.8%  hit 70.8%  n=24  (break-even ~52.4%)
   moneyline                        9-15  -2.68u  ROI -11.2%  hit 37.5%  n=24  (break-even ~varies by price)
+  half/quarter/team total          9-9  +0.24u  ROI +1.3%  hit 50.0%  n=18  (break-even ~52.4%)
+  player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
+  td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       9-6  +1.91u  ROI +12.7%  hit 60.0%  n=15
-  LEAN                             27-25  +4.36u  ROI +8.4%  hit 51.9%  n=52
+  LEAN                             47-45  +4.41u  ROI +4.8%  hit 51.1%  n=92
   PIN-GAP                          5-2  +1.93u  ROI +27.6%  hit 71.4%  n=7
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 11
-  2026-12-11T01:15  LEAN       2026-12-10-nfl-MIN@NE-1h_total-under           1H Under 19.5 (+100)
+open: 10
   2026-12-15T03:00  LEAN       2026-12-15-cbb-ASU@ORST-moneyline-away         ASU ML -106
   2026-12-15T22:00  LEAN       2026-12-15-cbb-SIE@MONM-total-over             Over 167.5 (-110)
   2026-12-16T00:00  LEAN       2026-12-15-cbb-DSU@CONN-total-over             Over 138.5 (-115)
