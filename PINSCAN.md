@@ -1,35 +1,35 @@
 # Pinnacle scan
 
-Generated 2026-12-15 11:00 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-15 11:11 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| FANDUEL BEHIND | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Indianapolis Colts +1.5 (-115) | +2 -> -1 | $20,000 | +2.5 | 5.4h ago |
-| FANDUEL BEHIND | 12-18T01:15 | San Francisco 49ers @ Los Angeles Chargers | Over 49.5 (-110) | 47.5 -> 50.5 | $5,000 | +1 | 7.4h ago |
-| FANDUEL BEHIND | 12-19T22:00 | Seattle Seahawks @ Philadelphia Eagles | Seattle Seahawks -10.5 (-115) | -9.5 -> -11.5 | $20,000 | +1 | 8.7h ago |
-| FANDUEL BEHIND | 12-20T18:00 | New Orleans Saints @ Tampa Bay Buccaneers | Under 43.5 (-115) | 44.5 -> 42.5 | $5,000 | +1 | 10.1h ago |
-| FANDUEL BEHIND | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Over 55.5 (-114) | 54.5 -> 56.5 | $5,000 | +1 | 6.4h ago |
-| GAP ONLY (old move) | 12-20T18:00 | Miami Dolphins @ Green Bay Packers | Over 42.5 (-115) | 43.5 (no move in window) | $2,000 | +1 | 17.7h ago |
-| FANDUEL BEHIND | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings -3.5 (-105) | -3 -> -4 | $20,000 | +0.5 | 7.4h ago |
-| FANDUEL BEHIND | 12-20T21:25 | Dallas Cowboys @ Los Angeles Rams | Dallas Cowboys ML +180 | +214 -> +167 | $3,000 | +1.7pp | 11.6h ago |
-| FANDUEL BEHIND | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Indianapolis Colts ML +100 | +105 -> -107 | $10,000 | +1.7pp | 5.4h ago |
-| FANDUEL BEHIND | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings ML -196 | -157 -> -206 | $10,000 | +1.1pp | 7.4h ago |
-| FD caught up | 12-18T01:15 | San Francisco 49ers @ Los Angeles Chargers | Los Angeles Chargers +11.5 (-110) | +13.5 -> +11.5 | $10,000 | +0 | 15.1h ago |
-| FD caught up | 12-20T21:25 | Dallas Cowboys @ Los Angeles Rams | Dallas Cowboys +3.5 (-105) | +5.5 -> +3.5 | $20,000 | +0 | 11.4h ago |
-| FD caught up | 12-20T18:00 | Cleveland Browns @ New York Giants | Over 39.5 (-110) | 38 -> 39.5 | $2,000 | +0 | 30.6h ago |
-| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Denver Broncos -6.5 (-105) | -5 -> -6.5 | $20,000 | +0 | 11.4h ago |
-| FD caught up | 12-20T21:05 | New York Jets @ Arizona Cardinals | Under 44.5 (-116) | 45.5 -> 44.5 | $2,000 | +0 | 12.7h ago |
-| FD caught up | 12-20T18:00 | Atlanta Falcons @ Washington Commanders | Over 41.5 (-110) | 40.5 -> 41.5 | $2,000 | +0 | 14.1h ago |
-| FD caught up | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets -3.5 (+100) | -3 -> -3.5 | $20,000 | +0 | 11.4h ago |
-| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Over 44.5 (-110) | 44 -> 44.5 | $2,000 | +0 | 15.8h ago |
-| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Cincinnati Bengals -3.5 (-110) | -3 -> -3.5 | $5,000 | +0 | 14.6h ago |
-| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Denver Broncos ML -295 | -240 -> -290 | $10,000 | -0.3pp | 11.4h ago |
-| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Cincinnati Bengals ML -200 | -165 -> -195 | $3,000 | -0.6pp | 17.9h ago |
-| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans ML -120 | +131 -> -114 | $5,000 | -1.3pp | 4.4h ago |
-| FD caught up | 12-19T22:00 | Seattle Seahawks @ Philadelphia Eagles | Seattle Seahawks ML -800 | -460 -> -579 | $10,000 | -3.6pp | 8.7h ago |
-| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Over 56.5 (+100) | 52.5 -> 56 | $5,000 | -0.5 | 4.4h ago |
-| FD caught up | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Over 48.5 (-105) | 46.5 -> 48 | $5,000 | -0.5 | 5.4h ago |
-| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Under 44.5 (-110) | 46.5 -> 45 | $3,000 | -0.5 | 5.4h ago |
-| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans -1.5 (-110) | +2.5 -> +1 | $5,000 | -2.5 | 4.4h ago |
-| SPENT (retraced) | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets ML -178 | -164 -> -179 | $10,000 | +0.1pp | 11.4h ago |
+| FANDUEL BEHIND | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Indianapolis Colts +1.5 (-115) | +2 -> -1 | $20,000 | +2.5 | 5.6h ago |
+| FANDUEL BEHIND | 12-18T01:15 | San Francisco 49ers @ Los Angeles Chargers | Over 49.5 (-110) | 47.5 -> 50.5 | $5,000 | +1 | 7.6h ago |
+| FANDUEL BEHIND | 12-19T22:00 | Seattle Seahawks @ Philadelphia Eagles | Seattle Seahawks -10.5 (-115) | -9.5 -> -11.5 | $20,000 | +1 | 8.9h ago |
+| FANDUEL BEHIND | 12-20T18:00 | New Orleans Saints @ Tampa Bay Buccaneers | Under 43.5 (-115) | 44.5 -> 42.5 | $5,000 | +1 | 10.3h ago |
+| FANDUEL BEHIND | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Over 55.5 (-114) | 54.5 -> 56.5 | $5,000 | +1 | 6.6h ago |
+| GAP ONLY (old move) | 12-20T18:00 | Miami Dolphins @ Green Bay Packers | Over 42.5 (-115) | 43.5 (no move in window) | $2,000 | +1 | 17.9h ago |
+| FANDUEL BEHIND | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings -3.5 (-105) | -3 -> -4 | $20,000 | +0.5 | 7.6h ago |
+| FANDUEL BEHIND | 12-20T21:25 | Dallas Cowboys @ Los Angeles Rams | Dallas Cowboys ML +180 | +214 -> +167 | $3,000 | +1.7pp | 11.8h ago |
+| FANDUEL BEHIND | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Indianapolis Colts ML +100 | +105 -> -107 | $10,000 | +1.7pp | 5.6h ago |
+| FANDUEL BEHIND | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings ML -196 | -157 -> -206 | $10,000 | +1.1pp | 7.6h ago |
+| FD caught up | 12-18T01:15 | San Francisco 49ers @ Los Angeles Chargers | Los Angeles Chargers +11.5 (-110) | +13.5 -> +11.5 | $10,000 | +0 | 15.3h ago |
+| FD caught up | 12-20T21:25 | Dallas Cowboys @ Los Angeles Rams | Dallas Cowboys +3.5 (-105) | +5.5 -> +3.5 | $20,000 | +0 | 11.6h ago |
+| FD caught up | 12-20T18:00 | Cleveland Browns @ New York Giants | Over 39.5 (-110) | 38 -> 39.5 | $2,000 | +0 | 30.8h ago |
+| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Denver Broncos -6.5 (-105) | -5 -> -6.5 | $20,000 | +0 | 11.6h ago |
+| FD caught up | 12-20T21:05 | New York Jets @ Arizona Cardinals | Under 44.5 (-116) | 45.5 -> 44.5 | $2,000 | +0 | 12.9h ago |
+| FD caught up | 12-20T18:00 | Atlanta Falcons @ Washington Commanders | Over 41.5 (-110) | 40.5 -> 41.5 | $2,000 | +0 | 14.3h ago |
+| FD caught up | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets -3.5 (+100) | -3 -> -3.5 | $20,000 | +0 | 11.6h ago |
+| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Over 44.5 (-110) | 44 -> 44.5 | $2,000 | +0 | 16.0h ago |
+| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Cincinnati Bengals -3.5 (-110) | -3 -> -3.5 | $5,000 | +0 | 14.8h ago |
+| FD caught up | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Denver Broncos ML -295 | -240 -> -290 | $10,000 | -0.3pp | 11.6h ago |
+| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Cincinnati Bengals ML -200 | -165 -> -195 | $3,000 | -0.6pp | 18.0h ago |
+| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans ML -120 | +131 -> -114 | $5,000 | -1.3pp | 4.6h ago |
+| FD caught up | 12-19T22:00 | Seattle Seahawks @ Philadelphia Eagles | Seattle Seahawks ML -800 | -460 -> -579 | $10,000 | -3.6pp | 8.9h ago |
+| FD caught up | 12-20T18:00 | Cincinnati Bengals @ Carolina Panthers | Over 56.5 (+100) | 52.5 -> 56 | $5,000 | -0.5 | 4.6h ago |
+| FD caught up | 12-20T18:00 | Indianapolis Colts @ Tennessee Titans | Over 48.5 (-105) | 46.5 -> 48 | $5,000 | -0.5 | 5.6h ago |
+| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Under 44.5 (-110) | 46.5 -> 45 | $3,000 | -0.5 | 5.6h ago |
+| FD caught up | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans -1.5 (-110) | +2.5 -> +1 | $5,000 | -2.5 | 4.6h ago |
+| SPENT (retraced) | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets ML -178 | -164 -> -179 | $10,000 | +0.1pp | 11.6h ago |
