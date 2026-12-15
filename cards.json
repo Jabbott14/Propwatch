@@ -2041,8 +2041,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 5-2; Pin 149 ($1,500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "54-92 (146)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-13-nfl-ATL@CLE-total-over",
@@ -2698,8 +2700,10 @@
   "driver": "cbb band C, weighted ROI +6.8, raw 7-2; Pin 186 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "62-89",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-cbb-ECU@APP-total-over",
@@ -2717,8 +2721,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 1-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "62-89 (151)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-13-cbb-RAD@VT-total-under",
@@ -2736,8 +2742,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 5-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "48-86 (134)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-13-nfl-KC@CIN-total-over",
@@ -2799,8 +2807,10 @@
   "driver": "cbb band C, weighted ROI +4.9, raw 4-2; Pin 140 ($750)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "96-100 (196)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-cbb-COPP@WVU-total-under",
@@ -2818,8 +2828,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 5-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "47-89 (136)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-cbb-NE@UVM-total-under",
@@ -2837,8 +2849,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 3-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "76-69 (145)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-08-nfl-LAC@LV-spread-away",
@@ -3098,8 +3112,10 @@
   "driver": "cbb band C, weighted ROI +6.8, raw 6-0; Pin -170 ($1,500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "83-73",
+  "units_pl": 0.625
  },
  {
   "id": "2026-12-13-cbb-CCSU@L-MD-total-under",
@@ -3117,8 +3133,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 5-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "53-69 (122)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-13-cbb-PEPP@SAC-total-over",
@@ -3136,8 +3154,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 1-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "76-63 (139)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-cbb-UTA@ARK-total-over",
@@ -3155,8 +3175,10 @@
   "driver": "cbb band C, weighted ROI +3, raw 4-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "71-101 (172)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-13-cbb-NCCU@ISU-total-under",
@@ -3174,8 +3196,10 @@
   "driver": "cbb band C, weighted ROI +7.9, raw 2-2; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "42-93 (135)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-13-cbb-UCLA@WASH-total-under",
@@ -3193,8 +3217,10 @@
   "driver": "cbb band C, weighted ROI +4.9, raw 3-1; Pin 145.5 ($750)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "91-78 (169)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-13-nfl-BUF@GB-total-over",
@@ -3212,9 +3238,11 @@
   "driver": "pin_gap: Pinnacle 49.5 -> 51 (limit $10,000, 15 changes, last 3.9h ago); FanDuel 49.5 (-110), gap +1.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "40-37 (77)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-08-nfl-BUF@GB-moneyline-home",
@@ -3230,11 +3258,13 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 124",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.6",
   "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record",
   "team": "Green Bay Packers",
-  "pick": "Green Bay Packers ML +118"
+  "pick": "Green Bay Packers ML +118",
+  "final": "40-37",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-08-nfl-PIT@JAX-moneyline-away",
@@ -3335,6 +3365,25 @@
   "result": null,
   "retrace": null,
   "why_lean": null
+ },
+ {
+  "id": "2026-12-15-cbb-ASU@ORST-moneyline-away",
+  "given": "2026-12-15T02:34Z",
+  "sport": "cbb",
+  "game": "ASU@ORST",
+  "kickoff": "2026-12-15T03:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "ASU",
+  "pick": "ASU ML -106",
+  "line": null,
+  "price": -106,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +6.8, raw 4-1; Pin -106 ($1,000)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-13-cbb-SUU@SJSU-moneyline-away",
