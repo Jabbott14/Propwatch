@@ -11,5 +11,44 @@
   "hs": 100,
   "neutral": false,
   "ot": false
+ },
+ "401926119": {
+  "as": 51,
+  "away": "Bryan Lions",
+  "away_abbr": "BRYN",
+  "date": "2026-12-15T17:00Z",
+  "h1a": 12,
+  "h1h": 41,
+  "home": "Samford Bulldogs",
+  "home_abbr": "SAM",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401928349": {
+  "as": 65,
+  "away": "Allen Yellow Jackets",
+  "away_abbr": "ALNU",
+  "date": "2026-12-15T17:00Z",
+  "h1a": 35,
+  "h1h": 45,
+  "home": "Presbyterian Blue Hose",
+  "home_abbr": "PRES",
+  "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
+ "401929361": {
+  "as": 60,
+  "away": "LeTourneau Yellow Jackets",
+  "away_abbr": "LETU",
+  "date": "2026-12-15T17:00Z",
+  "h1a": 27,
+  "h1h": 45,
+  "home": "UT Arlington Mavericks",
+  "home_abbr": "UTA",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
  }
 }
