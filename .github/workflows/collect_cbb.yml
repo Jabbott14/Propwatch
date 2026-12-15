@@ -21,7 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: collect loop
-        continue-on-error: true
+        # continue-on-error removed 2026-12-15 (weekly review), as in collect.yml on
+        # 12-07: it turns a crashed collector into a GREEN run. The dispatch step below
+        # has `if: always()`, so the chain still continues; a crash now shows RED.
         run: python3 cbb/collect.py .
       - name: start the next run
         if: always()

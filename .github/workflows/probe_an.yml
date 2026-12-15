@@ -78,7 +78,7 @@ jobs:
                   rq = urllib.request.Request(url, headers={
                       "User-Agent": "Mozilla/5.0", "Accept": "application/json"})
                   with urllib.request.urlopen(rq, timeout=25) as r:
-                      body = r.read(400000).decode("utf-8", "replace")
+                      body = r.read(6000000).decode("utf-8", "replace")
                   rec.update(status=r.status, bytes=len(body),
                              timestamps=len(TS.findall(body)),
                              sample=body[:400])
@@ -86,12 +86,48 @@ jobs:
                   rec["looks_like_history"] = (rec["timestamps"] >= 5 and
                                                any(w in body.lower() for w in
                                                    ("odds", "value", "spread", "total")))
+                  # 2026-12-08 and every day since (2,974 timestamps on 12-15): the first
+                  # guess answers 200. Keep the whole body so its structure is read from the
+                  # repo, not re-probed in a metered session. One file per event.
+                  if rec["looks_like_history"]:
+                      os.makedirs("data/an_history", exist_ok=True)
+                      with gzip.open(f"data/an_history/{eid}.json.gz", "wt") as fh:
+                          fh.write(body)
               except Exception as e:
                   rec.update(status=None, error=f"{type(e).__name__}: {e}"[:200])
               print(json.dumps({k: v for k, v in rec.items() if k != "sample"}))
               out["results"].append(rec)
 
+          # Book names. Books 15, 49, 68, 71 and 75 are unnamed anywhere in this repo,
+          # and xbook.py's lead-lag finding (book 75 leads at z=+3.67) is blocked on
+          # knowing who 75 is. AN's book directory is a GUESSED path, recorded either way.
+          books = {"probed": out["probed"], "results": []}
+          for url in ("https://api.actionnetwork.com/web/v1/books",
+                      "https://api.actionnetwork.com/web/v2/books"):
+              rec = {"url": url}
+              try:
+                  rq = urllib.request.Request(url, headers={
+                      "User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+                  with urllib.request.urlopen(rq, timeout=25) as r:
+                      js = json.loads(r.read(2000000).decode("utf-8", "replace"))
+                      st = r.status
+                  rows = js.get("books", js) if isinstance(js, dict) else js
+                  names = {}
+                  for b in rows if isinstance(rows, list) else []:
+                      if isinstance(b, dict) and "id" in b:
+                          names[str(b["id"])] = (b.get("display_name") or b.get("name")
+                                                 or b.get("abbr"))
+                  rec.update(status=st, n=len(names),
+                             wanted={k: names.get(k) for k in
+                                     ("15", "30", "49", "68", "69", "71", "75")},
+                             names=names)
+              except Exception as e:
+                  rec.update(status=None, error=f"{type(e).__name__}: {e}"[:200])
+              print(json.dumps({k: v for k, v in rec.items() if k != "names"}))
+              books["results"].append(rec)
           os.makedirs("data", exist_ok=True)
+          with open("data/_an_books.json", "w") as f:
+              json.dump(books, f, indent=1)
           with open("data/_an_probe.json", "w") as f:
               json.dump(out, f, indent=1)
           hits = [r["url"] for r in out["results"] if r.get("looks_like_history")]
@@ -101,7 +137,8 @@ jobs:
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add data/_an_probe.json || exit 0
+          git add data/_an_probe.json data/_an_books.json || exit 0
+          [ -d data/an_history ] && git add data/an_history
           git diff --staged --quiet && exit 0
           git commit -q -m "an probe $(date -u +%FT%TZ)"
           for i in 1 2 3 4; do

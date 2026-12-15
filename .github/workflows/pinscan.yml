@@ -40,6 +40,15 @@ jobs:
             fi
             sleep 600
           done
+          # 2026-12-15: a commit whose 4 push attempts all failed stayed local; if no later
+          # cycle had a diff it was discarded with the runner. Push what is left, and fail
+          # RED rather than green if it still cannot land.
+          for i in 1 2 3 4 5; do
+            [ -z "$(git log origin/${{ github.ref_name }}..HEAD --oneline 2>/dev/null)" ] && exit 0
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep 9
+          done
+          exit 1
       - name: start the next run
         if: always()
         env:

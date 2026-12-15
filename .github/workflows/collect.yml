@@ -56,6 +56,8 @@ jobs:
         # What changes is only that a crash now shows RED in the Actions tab instead of
         # green. audit.py section 0 reports feed staleness as the second line of defence.
         timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
           import gzip, json, os, subprocess, sys, time
@@ -233,7 +235,7 @@ jobs:
                   if "@" in nm and od: KO[str(v.get("eventId") or k)]=od
           except Exception as e: print("KO seed failed:",e,flush=True)
           print(f"KO seeded: {len(KO)} events",flush=True)
-          t0=time.time(); cyc=0
+          t0=time.time(); cyc=0; LASTNUDGE=0.0
           while time.time()-t0 < RUNFOR:
               cyc+=1
               now=datetime.now(timezone.utc)
@@ -360,7 +362,22 @@ jobs:
                     f"{'CLOSE ' if close else ''}games={len(games)} rows={len(rows)} gz={gz_sz//1024}KB "
                     f"ok={ok} fail={fail} heavy={heavy}", flush=True)
 
-              if close or cyc % PUSH_N == 0: commit()
+              if close or cyc % PUSH_N == 0:
+                  commit()
+                  # Weekly reviews 2026-12-08 and 12-15: scheduled crons on this repo fire
+                  # hours late or not at all. 12-08..12-15: watch.yml (hourly) committed 22
+                  # times in 7 days with gaps up to 16.4h; props.yml (hourly) 11 times, gaps
+                  # up to 20.1h; cards.yml (2x/day) gaps up to 27h. The collector self-chains
+                  # reliably, so it nudges the watchers right after it pushes fresh data --
+                  # at most every 55 min. Their own concurrency groups stop overlaps; a
+                  # failure here never stops collection.
+                  if time.time()-LASTNUDGE >= 55*60:
+                      LASTNUDGE=time.time()
+                      for w in ("watch.yml","props.yml"):
+                          try:
+                              subprocess.run(["gh","workflow","run",w,"--ref",
+                                  os.environ.get("GITHUB_REF_NAME","main")],check=False,timeout=60)
+                          except Exception as e: print("nudge",w,e,flush=True)
               left=RUNFOR-(time.time()-t0)
               if left <= 0: break
               time.sleep(min(sleep_for(datetime.now(timezone.utc)), max(5,left)))
@@ -377,6 +394,6 @@ jobs:
           # The graders' 3-hourly crons are being dropped (2-4 of 8 fired per day, 11-17..11-24).
           # Each collect run ends ~every 5h; nudge the graders then as a backstop. Their own
           # concurrency groups stop overlaps. Failure here must never block the dispatch above.
-          for w in grade_nfl.yml grade_periods.yml grade_props.yml; do
+          for w in grade_nfl.yml grade_periods.yml grade_props.yml cards.yml; do
             gh workflow run "$w" --ref "${{ github.ref_name }}" || true
           done
