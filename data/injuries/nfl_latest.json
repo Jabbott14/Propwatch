@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T02:33:57.916903+00:00",
+ "fetched": "2026-12-15T02:50:42.054017+00:00",
  "n": 800,
  "rows": [
   {
@@ -204,6 +204,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Khalil Herbert",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Herbert caught three of his four targets for 29 yards and returned three kicks for 77 yards in Sunday's 27-13 loss to the Browns on Sunday.",
+   "date": "2026-12-15T02:43Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Jake Moody",
    "pos": "PK",
    "status": "Active",
@@ -393,14 +401,6 @@
    "status": "Injured Reserve",
    "detail": "Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",
    "date": "2026-12-09T18:27Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Chris Blair",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Blair caught two passes for 19 yards on four targets in Sunday's 20-12 loss to the Lions.",
-   "date": "2026-12-09T01:39Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -1204,6 +1204,14 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Colbie Young",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Young caught his lone pass for one yard during the Bengals' 30-20 win over the Chiefs on Sunday.",
+   "date": "2026-12-15T02:37Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Brian Parker II",
    "pos": "OT",
    "status": "Active",
@@ -1332,14 +1340,6 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Colbie Young",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Young caught one of three targets for 23 yards during Sunday's 27-10 loss to the Browns.",
-   "date": "2026-12-08T03:52Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "Dohnte Meyers",
    "pos": "WR",
    "status": "Active",
@@ -1401,6 +1401,14 @@
    "status": "Active",
    "detail": null,
    "date": "2026-11-30T16:12Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Tylan Wallace",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Wallace reeled in his only target for five yards during Sunday's 27-13 win over the Falcons.",
+   "date": "2026-12-15T02:42Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1585,14 +1593,6 @@
    "status": "Active",
    "detail": "Ward recorded six tackles (four solo), an interception on three pass breakups and one fumble recovery in Sunday's 27-10 win over the Bengals.",
    "date": "2026-12-10T03:33Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Tylan Wallace",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Wallace wasn't targeted in Sunday's 27-10 win over the Bengals.",
-   "date": "2026-12-09T01:52Z"
   },
   {
    "team": "Cleveland Browns",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Noah Gray",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the Bengals.",
+   "date": "2026-12-15T02:35Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Justin Tucker",
    "pos": "PK",
    "status": "Active",
@@ -3193,14 +3201,6 @@
    "status": "Injured Reserve",
    "detail": "Chiefs coach Andy Reid said Monday that Thornton is \"doing good\" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",
    "date": "2026-12-07T18:41Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "George Karlaftis",
-   "pos": "DE",
-   "status": "Active",
-   "detail": "Karlaftis made three tackles (two solo), including 1.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night.",
-   "date": "2026-12-05T04:00Z"
   },
   {
    "team": "Las Vegas Raiders",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Chase McLaughlin",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "McLaughlin made three of his four PATs and did not attempt any field goals in the Buccaneers' 33-32 win over the Ravens on Sunday.",
+   "date": "2026-12-15T02:25Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Alex Anzalone",
    "pos": "LB",
    "status": "Questionable",
@@ -5937,14 +5945,6 @@
    "status": "Active",
    "detail": "Smith recorded seven tackles (six solo) and two passes defensed, including an interception, during Sunday's 20-12 win versus the Chargers.",
    "date": "2026-12-10T02:32Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Chase McLaughlin",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-12 win over the Chargers.",
-   "date": "2026-12-08T01:27Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
