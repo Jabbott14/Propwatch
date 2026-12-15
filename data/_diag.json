@@ -1,37 +1,60 @@
 {
- "run_utc": "2026-12-15T00:49:38Z",
- "cycle": 42,
- "heavy": false,
+ "run_utc": "2026-12-15T00:53:23Z",
+ "cycle": 43,
+ "heavy": true,
  "games": 17,
- "rows": 2039,
- "props_gz": 20188,
- "pulls_ok": 111,
- "pulls_fail": 1,
- "elapsed_min": 222.2,
+ "rows": 2042,
+ "props_gz": 20224,
+ "pulls_ok": 112,
+ "pulls_fail": 0,
+ "elapsed_min": 225.5,
  "next_kickoff_h": 0.4,
  "cadence_min": 3,
  "closing_window": true,
- "pin_signals": 12,
+ "pin_signals": 13,
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 433724,
-   "gz": 28127
+   "bytes": 433726,
+   "gz": 28104
+  },
+  {
+   "name": "fanduel",
+   "bytes": 878419,
+   "gz": 73797
   },
   {
    "name": "pin_prices",
-   "bytes": 504318,
-   "gz": 20430
+   "bytes": 535229,
+   "gz": 21480
   },
   {
    "name": "pin_matchups",
-   "bytes": 411153,
-   "gz": 14094
+   "bytes": 413669,
+   "gz": 13881
   },
   {
    "name": "sbr",
-   "bytes": 538428,
+   "bytes": 538427,
    "gz": 50849
+  },
+  {
+   "name": "vsin",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "vsin_circa",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "sbr_totals",
+   "bytes": 538326,
+   "gz": 50443
+  },
+  {
+   "name": "espn",
+   "bytes": 260466,
+   "gz": 21770
   }
  ]
 }
