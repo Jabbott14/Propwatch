@@ -1,4 +1,17 @@
 {
+ "401919036": {
+  "as": 65,
+  "away": "Cameron Aggies",
+  "away_abbr": "CAMR",
+  "date": "2026-12-15T00:30Z",
+  "h1a": 27,
+  "h1h": 50,
+  "home": "Wichita State Shockers",
+  "home_abbr": "WICH",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401919833": {
   "as": 51,
   "away": "Mount Aloysius Mounties",
@@ -12,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921750": {
+  "as": 64,
+  "away": "Stetson Hatters",
+  "away_abbr": "STET",
+  "date": "2026-12-15T00:00Z",
+  "h1a": 21,
+  "h1h": 39,
+  "home": "Cincinnati Bearcats",
+  "home_abbr": "CIN",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401922235": {
   "as": 89,
   "away": "Queens University Royals",
@@ -22,6 +48,32 @@
   "home": "Sacred Heart Pioneers",
   "home_abbr": "SHU",
   "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401926737": {
+  "as": 72,
+  "away": "Northwestern State Demons",
+  "away_abbr": "NWST",
+  "date": "2026-12-15T00:00Z",
+  "h1a": 33,
+  "h1h": 34,
+  "home": "UT Martin Skyhawks",
+  "home_abbr": "UTM",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401926860": {
+  "as": 78,
+  "away": "Towson Tigers",
+  "away_abbr": "TOW",
+  "date": "2026-12-15T00:00Z",
+  "h1a": 35,
+  "h1h": 32,
+  "home": "Howard Bison",
+  "home_abbr": "HOW",
+  "hs": 49,
   "neutral": false,
   "ot": false
  },
