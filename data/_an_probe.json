@@ -1,14 +1,14 @@
 {
- "probed": "2026-12-14T02:40Z",
+ "probed": "2026-12-15T08:57Z",
  "game_id": 291022,
  "event_id": 291022,
  "results": [
   {
    "url": "https://api.actionnetwork.com/web/v2/markets/event/291022/history",
    "status": 200,
-   "bytes": 295594,
+   "bytes": 297206,
    "timestamps": 2974,
-   "sample": "{\"15\":{\"event\":{\"total\":[{\"outcome_id\":\"2670629732\",\"market_id\":\"21806018\",\"event_type\":\"game\",\"event_id\":291022,\"book_id\":15,\"type\":\"total\",\"side\":\"under\",\"period\":\"event\",\"odds\":-108,\"value\":39.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"money\":{\"value\":0,\"percent\":33},\"tickets\":{\"value\":0,\"percent\":31}},\"odds_coefficient_score\":-10000,\"history\":[{\"odds\":-110,\"value\":4",
+   "sample": "{\"15\":{\"event\":{\"total\":[{\"outcome_id\":\"2670629732\",\"market_id\":\"21806018\",\"event_type\":\"game\",\"event_id\":291022,\"book_id\":15,\"type\":\"total\",\"side\":\"under\",\"period\":\"event\",\"odds\":-108,\"value\":39.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"money\":{\"value\":0,\"percent\":33},\"tickets\":{\"value\":0,\"percent\":31}},\"odds_coefficient_score\":-10000,\"odds_display\":\"american\",\"histor",
    "looks_like_history": true
   },
   {
