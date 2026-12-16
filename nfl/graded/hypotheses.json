@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 23:54 UTC",
+ "generated": "2026-12-16 06:59 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -1217,9 +1217,9 @@
    "hypothesis": "precip_under",
    "market": "total",
    "W": 1,
-   "L": 0,
+   "L": 2,
    "P": 0,
-   "units": 0.87
+   "units": -1.13
   },
   {
    "half": "FORWARD",
@@ -1320,26 +1320,6 @@
    "L": 1,
    "P": 0,
    "units": -0.091
-  },
-  {
-   "half": "FORWARD",
-   "timing": "close",
-   "hypothesis": "wind15+pin_under",
-   "market": "total",
-   "W": 0,
-   "L": 1,
-   "P": 0,
-   "units": -1.0
-  },
-  {
-   "half": "FORWARD",
-   "timing": "close",
-   "hypothesis": "wind15_under",
-   "market": "total",
-   "W": 0,
-   "L": 1,
-   "P": 0,
-   "units": -1.0
   },
   {
    "half": "FORWARD",
@@ -1557,9 +1537,9 @@
    "hypothesis": "precip_under",
    "market": "total",
    "W": 1,
-   "L": 0,
+   "L": 2,
    "P": 0,
-   "units": 0.952
+   "units": -1.048
   },
   {
    "half": "FORWARD",
@@ -1635,16 +1615,6 @@
    "half": "FORWARD",
    "timing": "early",
    "hypothesis": "sharp_buy_15",
-   "market": "total",
-   "W": 0,
-   "L": 1,
-   "P": 0,
-   "units": -1.0
-  },
-  {
-   "half": "FORWARD",
-   "timing": "early",
-   "hypothesis": "wind15_under",
    "market": "total",
    "W": 0,
    "L": 1,
