@@ -142,6 +142,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917574": {
+  "as": 61,
+  "away": "Austin Peay Governors",
+  "away_abbr": "APSU",
+  "date": "2026-12-16T03:00Z",
+  "h1a": 27,
+  "h1h": 36,
+  "home": "Seattle U Redhawks",
+  "home_abbr": "SEA",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401917575": {
   "as": 52,
   "away": "Pacific Tigers",
