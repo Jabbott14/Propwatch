@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-16 08:39 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-16 11:57 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -42,7 +42,7 @@ This is analysis, not picks.
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|tt\|home | over | 13.5 | 13.5 |  |  |  | -142 | fd_juice->over (37-40 fit · 78-72 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|ml | home | -122 | -120 |  |  |  | -122 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|total | over | 15.5 | 14.5 |  |  |  | -116 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
-| Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|ml | home | -160 | 118 | -147 |  | $500 | -160 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
+| Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|ml | home | -160 | 118 | -146 |  | $500 | -160 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Tennessee Titans | 1h\|ml | away | -116 | -108 | -109 |  | $500 | -116 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|ml | away | 190 | -250 | -219 |  | $500 | 190 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | 1h\|ml | away | 158 | -210 | -201 |  | $500 | 158 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
