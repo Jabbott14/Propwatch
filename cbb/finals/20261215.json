@@ -1,4 +1,17 @@
 {
+ "401916322": {
+  "as": 76,
+  "away": "Stony Brook Seawolves",
+  "away_abbr": "STBK",
+  "date": "2026-12-15T23:00Z",
+  "h1a": 34,
+  "h1h": 39,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
  "401919854": {
   "as": 46,
   "away": "Regis College Pride",
@@ -12,6 +25,32 @@
   "neutral": false,
   "ot": false
  },
+ "401920418": {
+  "as": 58,
+  "away": "North Carolina Central Eagles",
+  "away_abbr": "NCCU",
+  "date": "2026-12-16T00:00Z",
+  "h1a": 21,
+  "h1h": 44,
+  "home": "High Point Panthers",
+  "home_abbr": "HPU",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401920754": {
+  "as": 64,
+  "away": "Youngstown State Penguins",
+  "away_abbr": "YSU",
+  "date": "2026-12-16T00:00Z",
+  "h1a": 31,
+  "h1h": 44,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401920968": {
   "as": 69,
   "away": "North Alabama Lions",
@@ -22,6 +61,32 @@
   "home": "Morehead State Eagles",
   "home_abbr": "MORE",
   "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401921290": {
+  "as": 42,
+  "away": "Lesley Lynx",
+  "away_abbr": "LESL",
+  "date": "2026-12-16T00:00Z",
+  "h1a": 26,
+  "h1h": 44,
+  "home": "Holy Cross Crusaders",
+  "home_abbr": "HC",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
+ "401922057": {
+  "as": 43,
+  "away": "Bluefield Ramblin' Rams",
+  "away_abbr": "BLU",
+  "date": "2026-12-16T00:00Z",
+  "h1a": 13,
+  "h1h": 43,
+  "home": "Radford Highlanders",
+  "home_abbr": "RAD",
+  "hs": 93,
   "neutral": false,
   "ot": false
  },
@@ -74,6 +139,19 @@
   "home": "Presbyterian Blue Hose",
   "home_abbr": "PRES",
   "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
+ "401929043": {
+  "as": 48,
+  "away": "Westminster (MO) Blue Jays",
+  "away_abbr": "WCMO",
+  "date": "2026-12-16T00:00Z",
+  "h1a": 21,
+  "h1h": 49,
+  "home": "Lindenwood Lions",
+  "home_abbr": "LIN",
+  "hs": 104,
   "neutral": false,
   "ot": false
  },
