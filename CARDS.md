@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-15T23:54Z
+Generated 2026-12-16T05:14Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-15T23:54Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 54
+open: 69
   2026-12-15T22:00  LEAN       2026-12-15-cbb-SIE@MONM-total-over             Over 167.5 (-110)
   2026-12-16T00:00  LEAN       2026-12-15-cbb-DEL@DUQ-total-under             Under 135.5 (-110)
   2026-12-16T00:00  LEAN       2026-12-15-cbb-DREX@PITT-total-over            Over 139.5 (-115)
@@ -71,6 +71,8 @@ open: 54
   2026-12-17T02:00  LEAN       2026-12-15-cbb-UVU@BSU-total-over              Over 160.5 (-110)
   2026-12-18T01:15  PIN-GAP    2026-12-15-nfl-SF@LAC-total-over               Over 49.5 (-110)
   2026-12-18T01:15  LEAN       2026-12-15-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +520
+  2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +540
+  2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-spread-home              Los Angeles Chargers +10.5 (-105)
   2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
   2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
@@ -79,16 +81,29 @@ open: 54
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-total-over              Over 47.5 (-115)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-NO@TB-total-under               Under 43.5 (-115)
+  2026-12-20T18:00  PIN-GAP    2026-12-16-nfl-CIN@CAR-total-over              Over 55.5 (-110)
+  2026-12-20T18:00  PIN-GAP    2026-12-16-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML -104
+  2026-12-20T18:00  PIN-GAP    2026-12-16-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-120)
   2026-12-20T18:00  LEAN       2026-12-15-nfl-ATL@WAS-moneyline-away          Atlanta Falcons ML +198
   2026-12-20T18:00  LEAN       2026-12-15-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +152
   2026-12-20T18:00  LEAN       2026-12-15-nfl-JAX@HOU-moneyline-home          Houston Texans ML -176
   2026-12-20T18:00  CONVICTION 2026-12-15-nfl-JAX@HOU-total-under             Under 42.5 (-110)
   2026-12-20T18:00  LEAN       2026-12-15-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-112)
+  2026-12-20T18:00  LEAN       2026-12-16-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +158
+  2026-12-20T18:00  LEAN       2026-12-16-nfl-JAX@HOU-moneyline-home          Houston Texans ML -180
+  2026-12-20T18:00  LEAN       2026-12-16-nfl-JAX@HOU-spread-home             Houston Texans -3.5 (-108)
+  2026-12-20T18:00  LEAN       2026-12-16-nfl-NO@TB-moneyline-away            New Orleans Saints ML +245
+  2026-12-20T18:00  CONVICTION 2026-12-16-nfl-NO@TB-total-under               Under 42.5 (-108)
+  2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
   2026-12-20T21:05  CONVICTION 2026-12-15-nfl-NYJ@ARI-total-under             Under 43.5 (-110)
   2026-12-20T21:25  PIN-GAP    2026-12-15-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +180
   2026-12-20T21:25  LEAN       2026-12-15-nfl-DEN@LV-moneyline-home           Las Vegas Raiders ML +220
+  2026-12-20T21:25  LEAN       2026-12-16-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +168
+  2026-12-20T21:25  LEAN       2026-12-16-nfl-DEN@LV-moneyline-home           Las Vegas Raiders ML +215
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -196
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
+  2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -220
+  2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
