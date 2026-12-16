@@ -51,6 +51,32 @@
   "neutral": false,
   "ot": false
  },
+ "401909734": {
+  "as": 61,
+  "away": "Gardner-Webb Runnin' Bulldogs",
+  "away_abbr": "GWEB",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 28,
+  "h1h": 49,
+  "home": "Wake Forest Demon Deacons",
+  "home_abbr": "WAKE",
+  "hs": 96,
+  "neutral": false,
+  "ot": false
+ },
+ "401909767": {
+  "as": 79,
+  "away": "Cal Poly Mustangs",
+  "away_abbr": "CP",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 33,
+  "h1h": 42,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
  "401911192": {
   "as": 55,
   "away": "UT Rio Grande Valley Vaqueros",
@@ -116,6 +142,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917575": {
+  "as": 52,
+  "away": "Pacific Tigers",
+  "away_abbr": "PAC",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 17,
+  "h1h": 24,
+  "home": "New Mexico State Aggies",
+  "home_abbr": "NMSU",
+  "hs": 55,
+  "neutral": false,
+  "ot": false
+ },
  "401917943": {
   "as": 87,
   "away": "East Texas A&M Lions",
@@ -126,6 +165,19 @@
   "home": "Central Arkansas Bears",
   "home_abbr": "CARK",
   "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401918080": {
+  "as": 66,
+  "away": "Clemson Tigers",
+  "away_abbr": "CLEM",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 27,
+  "h1h": 27,
+  "home": "South Carolina Gamecocks",
+  "home_abbr": "SC",
+  "hs": 57,
   "neutral": false,
   "ot": false
  },
@@ -311,6 +363,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921744": {
+  "as": 57,
+  "away": "Weber State Wildcats",
+  "away_abbr": "WEB",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 25,
+  "h1h": 56,
+  "home": "BYU Cougars",
+  "home_abbr": "BYU",
+  "hs": 106,
+  "neutral": false,
+  "ot": false
+ },
  "401922057": {
   "as": 43,
   "away": "Bluefield Ramblin' Rams",
@@ -360,6 +425,19 @@
   "home": "Monmouth Hawks",
   "home_abbr": "MONM",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401924900": {
+  "as": 77,
+  "away": "Mercer Bears",
+  "away_abbr": "MER",
+  "date": "2026-12-16T02:00Z",
+  "h1a": 41,
+  "h1h": 43,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "hs": 92,
   "neutral": false,
   "ot": false
  },
@@ -438,6 +516,19 @@
   "home": "Presbyterian Blue Hose",
   "home_abbr": "PRES",
   "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
+ "401928798": {
+  "as": 71,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "date": "2026-12-16T01:45Z",
+  "h1a": 23,
+  "h1h": 32,
+  "home": "Omaha Mavericks",
+  "home_abbr": "OMA",
+  "hs": 67,
   "neutral": false,
   "ot": false
  },
