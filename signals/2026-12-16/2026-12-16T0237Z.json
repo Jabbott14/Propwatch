@@ -1,0 +1,209 @@
+{
+ "ts": "2026-12-16T0237Z",
+ "signals": {
+  "Dallas Cowboys @ Los Angeles Rams": {
+   "total": {
+    "pin_open": 51.0,
+    "pin_now": 51.0,
+    "pin_moved": 0.0,
+    "retail_open": 51.5,
+    "retail_now": 51.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Jacksonville Jaguars @ Houston Texans": {
+   "spread": {
+    "pin_open": -3.0,
+    "pin_now": -3.5,
+    "pin_moved": -0.5,
+    "retail_open": -3.5,
+    "retail_now": -3.5,
+    "retail_moved": 0.0,
+    "gap": 0.0,
+    "limit": 3000,
+    "flags": [
+     "PIN_LEADING"
+    ]
+   },
+   "total": {
+    "pin_open": 43.0,
+    "pin_now": 43.0,
+    "pin_moved": 0.0,
+    "retail_open": 42.5,
+    "retail_now": 42.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Baltimore Ravens @ Pittsburgh Steelers": {
+   "total": {
+    "pin_open": 39.0,
+    "pin_now": 39.0,
+    "pin_moved": 0.0,
+    "retail_open": 38.5,
+    "retail_now": 38.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Atlanta Falcons @ Washington Commanders": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -5.5,
+    "retail_now": -5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Detroit Lions @ Minnesota Vikings": {
+   "total": {
+    "pin_open": 46.0,
+    "pin_now": 46.0,
+    "pin_moved": 0.0,
+    "retail_open": 45.5,
+    "retail_now": 45.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "San Francisco 49ers @ Los Angeles Chargers": {
+   "spread": {
+    "pin_open": 11.5,
+    "pin_now": 11.5,
+    "pin_moved": 0.0,
+    "retail_open": 10.5,
+    "retail_now": 10.5,
+    "retail_moved": 0.0,
+    "gap": -1.0,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Cleveland Browns @ New York Giants": {
+   "spread": {
+    "pin_open": -3.0,
+    "pin_now": -3.0,
+    "pin_moved": 0.0,
+    "retail_open": -2.5,
+    "retail_now": -2.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 40.5,
+    "pin_now": 40.5,
+    "pin_moved": 0.0,
+    "retail_open": 41.5,
+    "retail_now": 41.5,
+    "retail_moved": 0.0,
+    "gap": 1.0,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New England Patriots @ Kansas City Chiefs": {
+   "total": {
+    "pin_open": 39.0,
+    "pin_now": 39.0,
+    "pin_moved": 0.0,
+    "retail_open": 38.5,
+    "retail_now": 38.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Cincinnati Bengals @ Carolina Panthers": {
+   "total": {
+    "pin_open": 56.0,
+    "pin_now": 56.0,
+    "pin_moved": 0.0,
+    "retail_open": 55.5,
+    "retail_now": 55.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Seattle Seahawks @ Philadelphia Eagles": {
+   "spread": {
+    "pin_open": 11.5,
+    "pin_now": 11.5,
+    "pin_moved": 0.0,
+    "retail_open": 10.5,
+    "retail_now": 10.5,
+    "retail_moved": 0.0,
+    "gap": -1.0,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Indianapolis Colts @ Tennessee Titans": {
+   "spread": {
+    "pin_open": 1.0,
+    "pin_now": 1.0,
+    "pin_moved": 0.0,
+    "retail_open": -1.5,
+    "retail_now": -1.5,
+    "retail_moved": 0.0,
+    "gap": -2.5,
+    "limit": 20000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 48.0,
+    "pin_now": 48.0,
+    "pin_moved": 0.0,
+    "retail_open": 47.5,
+    "retail_now": 47.5,
+    "retail_moved": 0.0,
+    "gap": -0.5,
+    "limit": 5000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
