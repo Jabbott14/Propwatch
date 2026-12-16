@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401920968": {
+  "as": 69,
+  "away": "North Alabama Lions",
+  "away_abbr": "UNA",
+  "date": "2026-12-15T22:00Z",
+  "h1a": 26,
+  "h1h": 42,
+  "home": "Morehead State Eagles",
+  "home_abbr": "MORE",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401924885": {
+  "as": 78,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-12-15T22:00Z",
+  "h1a": 40,
+  "h1h": 40,
+  "home": "Monmouth Hawks",
+  "home_abbr": "MONM",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401926119": {
   "as": 51,
   "away": "Bryan Lions",
