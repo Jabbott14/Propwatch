@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911258": {
+  "as": 51,
+  "away": "Florida A&M Rattlers",
+  "away_abbr": "FAMU",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 32,
+  "h1h": 50,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401912713": {
   "as": 86,
   "away": "North Carolina Tar Heels",
@@ -75,6 +88,19 @@
   "home_abbr": "NCSU",
   "hs": 84,
   "neutral": true,
+  "ot": false
+ },
+ "401916300": {
+  "as": 51,
+  "away": "Morgan State Bears",
+  "away_abbr": "MORG",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 34,
+  "h1h": 31,
+  "home": "Maryland Terrapins",
+  "home_abbr": "MD",
+  "hs": 95,
+  "neutral": false,
   "ot": false
  },
  "401916322": {
@@ -129,6 +155,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920375": {
+  "as": 63,
+  "away": "UC San Diego Tritons",
+  "away_abbr": "UCSD",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 24,
+  "h1h": 36,
+  "home": "St. Thomas Tommies",
+  "home_abbr": "STMN",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401920418": {
   "as": 58,
   "away": "North Carolina Central Eagles",
@@ -168,6 +207,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920802": {
+  "as": 87,
+  "away": "Auburn Tigers",
+  "away_abbr": "AUB",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 59,
+  "h1h": 30,
+  "home": "Middle Tennessee Blue Raiders",
+  "home_abbr": "MTSU",
+  "hs": 64,
+  "neutral": true,
+  "ot": false
+ },
  "401920892": {
   "as": 61,
   "away": "UNC Greensboro Spartans",
@@ -204,6 +256,19 @@
   "home": "Morehead State Eagles",
   "home_abbr": "MORE",
   "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401921039": {
+  "as": 66,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 31,
+  "h1h": 44,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 86,
   "neutral": false,
   "ot": false
  },
@@ -259,6 +324,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922511": {
+  "as": 79,
+  "away": "Drake Bulldogs",
+  "away_abbr": "DRKE",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 29,
+  "h1h": 32,
+  "home": "Evansville Purple Aces",
+  "home_abbr": "EVAN",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
  "401922512": {
   "as": 64,
   "away": "Indiana State Sycamores",
@@ -282,6 +360,19 @@
   "home": "Monmouth Hawks",
   "home_abbr": "MONM",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401925643": {
+  "as": 34,
+  "away": "LeMoyne-Owen Magicians",
+  "away_abbr": "LEMO",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 10,
+  "h1h": 37,
+  "home": "Alabama A&M Bulldogs",
+  "home_abbr": "AAMU",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
@@ -321,6 +412,19 @@
   "home": "Prairie View A&M Panthers",
   "home_abbr": "PV",
   "hs": 103,
+  "neutral": false,
+  "ot": false
+ },
+ "401926872": {
+  "as": 69,
+  "away": "Milwaukee Panthers",
+  "away_abbr": "MILW",
+  "date": "2026-12-16T01:00Z",
+  "h1a": 35,
+  "h1h": 47,
+  "home": "Little Rock Trojans",
+  "home_abbr": "LR",
+  "hs": 84,
   "neutral": false,
   "ot": false
  },
