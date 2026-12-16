@@ -1,0 +1,32 @@
+{
+ "401874403": {
+  "as": 23,
+  "away": "Kennesaw State Owls",
+  "away_abbr": "KENN",
+  "away_grp": null,
+  "date": "2026-12-15T22:30Z",
+  "h1a": 17,
+  "h1h": 14,
+  "h2a": 6,
+  "h2h": 15,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "home_grp": null,
+  "hs": 29,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   10,
+   7,
+   3,
+   3
+  ],
+  "qh": [
+   7,
+   7,
+   7,
+   8
+  ]
+ }
+}
