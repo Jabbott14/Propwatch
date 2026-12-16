@@ -28,5 +28,35 @@
    7,
    8
   ]
+ },
+ "401874404": {
+  "as": 35,
+  "away": "Buffalo Bulls",
+  "away_abbr": "BUFF",
+  "away_grp": null,
+  "date": "2026-12-16T02:00Z",
+  "h1a": 20,
+  "h1h": 28,
+  "h2a": 15,
+  "h2h": 16,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "home_grp": null,
+  "hs": 44,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   3,
+   17,
+   9,
+   6
+  ],
+  "qh": [
+   14,
+   14,
+   0,
+   16
+  ]
  }
 }
