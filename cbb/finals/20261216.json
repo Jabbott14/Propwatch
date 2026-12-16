@@ -1,4 +1,17 @@
 {
+ "401921101": {
+  "as": 64,
+  "away": "College of Biblical Studies Ambassadors",
+  "away_abbr": "CBS",
+  "date": "2026-12-16T17:00Z",
+  "h1a": 23,
+  "h1h": 32,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
  "401926786": {
   "as": 50,
   "away": "Reinhardt Eagles",
@@ -9,6 +22,19 @@
   "home": "Jacksonville State Gamecocks",
   "home_abbr": "JXST",
   "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401928400": {
+  "as": 70,
+  "away": "Ecclesia Royals",
+  "away_abbr": "ECCL",
+  "date": "2026-12-16T17:00Z",
+  "h1a": 37,
+  "h1h": 67,
+  "home": "Arkansas-Pine Bluff Golden Lions",
+  "home_abbr": "UAPB",
+  "hs": 128,
   "neutral": false,
   "ot": false
  }
