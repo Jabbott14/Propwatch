@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-16T11:57Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-16T21:26Z by `props.py` in GitHub Actions. No Claude session.
 
-12555 FanDuel prop/period markets tracked this week; 2962 joined to a Pinnacle number.
+12942 FanDuel prop/period markets tracked this week; 3018 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,13 +20,58 @@ Generated 2026-12-16T11:57Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (0)
-   none
+## MOVING (42)
+   Seattle Seahawks @ Philadelphia Ea 2nd Half SEA Seahawks Total Po Over                   11.5 (-113) -> 12.5 (-111)  pin O/U None/None  lim None  10 chg
+   Seattle Seahawks @ Philadelphia Ea 2nd Half SEA Seahawks Total Po Under                  11.5 (-113) -> 12.5 (-115)  pin O/U None/None  lim None  10 chg
+   San Francisco 49ers @ Los Angeles  1st Half Total                 Over                   25.5 (-110) -> 25.5 (-115)  pin O/U None/None  lim None  9 chg
+   San Francisco 49ers @ Los Angeles  1st Half Total                 Under                  25.5 (-110) -> 25.5 (-105)  pin O/U None/None  lim None  9 chg
+   Cincinnati Bengals @ Carolina Pant 2nd Half CIN Bengals Total Poi Over                   13.5 (-138) -> 13.5 (-148)  pin O/U None/None  lim None  9 chg
+   Cincinnati Bengals @ Carolina Pant 2nd Half CIN Bengals Total Poi Under                  13.5 (108) -> 13.5 (116)  pin O/U None/None  lim None  9 chg
+   New York Jets @ Arizona Cardinals  4th Quarter Total              Over                   12.5 (-122) -> 11.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Jets @ Arizona Cardinals  4th Quarter Total              Under                  12.5 (100) -> 11.5 (-108)  pin O/U None/None  lim None  8 chg
+   Cincinnati Bengals @ Carolina Pant 1st Half Total                 Over                   27.5 (-105) -> 27.5 (-115)  pin O/U None/None  lim None  7 chg
+   Cincinnati Bengals @ Carolina Pant 1st Half Total                 Under                  27.5 (-115) -> 27.5 (-105)  pin O/U None/None  lim None  7 chg
+   New York Jets @ Arizona Cardinals  1st Half Spread                New York Jets          -2.5 (-110) -> -3.5 (100)  pin O/U None/None  lim None  7 chg
+   New York Jets @ Arizona Cardinals  1st Half Spread                Arizona Cardinals      2.5 (-110) -> 3.5 (-120)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Tennessee Tit Spread                         Indianapolis Colts     1.5 (-115) -> -1.5 (100)  pin O/U None/None  lim None  6 chg
+   Indianapolis Colts @ Tennessee Tit Spread                         Tennessee Titans       -1.5 (-105) -> 1.5 (-120)  pin O/U None/None  lim None  6 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Over    31.5 (-115) -> 31.5 (-110)  pin O/U None/None  lim None  6 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Under   31.5 (-113) -> 31.5 (-118)  pin O/U None/None  lim None  6 chg
+   Cleveland Browns @ New York Giants Spread                         Cleveland Browns       2.5 (-110) -> 3 (-115)  pin O/U None/None  lim None  5 chg
+   Cleveland Browns @ New York Giants Spread                         New York Giants        -2.5 (-110) -> -3 (-105)  pin O/U None/None  lim None  5 chg
+   New York Jets @ Arizona Cardinals  1st Half Total                 Over                   22.5 (-120) -> 21.5 (-110)  pin O/U None/None  lim None  5 chg
+   New York Jets @ Arizona Cardinals  1st Half Total                 Under                  22.5 (100) -> 21.5 (-110)  pin O/U None/None  lim None  5 chg
+   Denver Broncos @ Las Vegas Raiders 1st Half Total                 Over                   22.5 (-120) -> 23.5 (105)  pin O/U None/None  lim None  5 chg
+   Denver Broncos @ Las Vegas Raiders 1st Half Total                 Under                  22.5 (100) -> 23.5 (-125)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 74.5 (-113) -> 66.5 (-115)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 66.5 (-113)  pin O/U None/None  lim None  5 chg
+   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing Yds   Justin Herbert Over    213.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  4 chg
+   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing Yds   Justin Herbert Under   213.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  4 chg
+   New Orleans Saints @ Tampa Bay Buc 4th Quarter Total              Over                   12.5 (-122) -> 10.5 (-114)  pin O/U None/None  lim None  4 chg
+   New Orleans Saints @ Tampa Bay Buc 4th Quarter Total              Under                  12.5 (100) -> 10.5 (-108)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Tennessee Tit Cam Ward - Passing Yds         Cam Ward Over          245.5 (-114) -> 242.5 (-114)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Tennessee Tit Cam Ward - Passing Yds         Cam Ward Under         245.5 (-114) -> 242.5 (-114)  pin O/U None/None  lim None  4 chg
+   New York Jets @ Arizona Cardinals  Breece Hall - Rushing + Receiv Breece Hall Over       73.5 (-115) -> 72.5 (-113)  pin O/U None/None  lim None  4 chg
+   New York Jets @ Arizona Cardinals  Breece Hall - Rushing + Receiv Breece Hall Under      73.5 (-113) -> 72.5 (-115)  pin O/U None/None  lim None  4 chg
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 50.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 50.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ Las Vegas Raiders Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     76.5 (-114) -> 76.5 (-114)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ Las Vegas Raiders Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    76.5 (-114) -> 76.5 (-114)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ New York Giants Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   29.5 (-113) -> 32.5 (-118)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ New York Giants Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  29.5 (-115) -> 32.5 (-110)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ New York Giants Tyrone Tracy Jr - Rushing Yds  Tyrone Tracy Jr Over   17.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ New York Giants Tyrone Tracy Jr - Rushing Yds  Tyrone Tracy Jr Under  17.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Breece Hall - Receiving Yds    Breece Hall Over       24.5 (-114) -> 22.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Breece Hall - Receiving Yds    Breece Hall Under      24.5 (-114) -> 22.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (5)
+   New York Jets @ Arizona Cardinals  Moneyline                      Arizona Cardinals      0 (158) -> 0 (205)  pin O/U None/None  lim None  15 chg
+   New York Jets @ Arizona Cardinals  Moneyline                      New York Jets          0 (-188) -> 0 (-250)  pin O/U None/None  lim None  14 chg
+   Atlanta Falcons @ Washington Comma Any Time Touchdown Scorer      Van Jefferson          0 (950) -> 0 (410)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Kenyon Sadiq - Total Reception Kenyon Sadiq Over      1.5 (-148) -> 1.5 (-130)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Kenyon Sadiq - Total Reception Kenyon Sadiq Under     1.5 (112) -> 1.5 (-102)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (578)
+## RETRACED (586)
    New Orleans Saints @ Carolina Pant Spread                         New Orleans Saints     5.5 (-110) -> 17.5 (-1100)  pin O/U None/None  lim None  62 chg
    New Orleans Saints @ Carolina Pant Spread                         Carolina Panthers      -5.5 (-110) -> -17.5 (550)  pin O/U None/None  lim None  62 chg
    Tampa Bay Buccaneers @ Baltimore R Total Points                   Over                   43.5 (-108) -> 59.5 (136)  pin O/U None/None  lim None  55 chg
