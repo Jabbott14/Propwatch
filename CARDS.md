@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-16T11:58Z
+Generated 2026-12-16T20:26Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-16T11:58Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 64
+open: 68
   2026-12-16T23:00  LEAN       2026-12-16-cbb-UWG@UGA-total-over              Over 161.5 (-110)
   2026-12-16T23:30  LEAN       2026-12-16-cbb-AKR@BUFF-moneyline-home         BUFF ML +142
   2026-12-16T23:30  LEAN       2026-12-16-cbb-AKR@BUFF-total-over             Over 140.5 (-115)
@@ -90,8 +90,11 @@ open: 64
   2026-12-20T18:00  LEAN       2026-12-16-nfl-NO@TB-moneyline-away            New Orleans Saints ML +245
   2026-12-20T18:00  CONVICTION 2026-12-16-nfl-NO@TB-total-under               Under 42.5 (-108)
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
+  2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-105)
   2026-12-20T21:05  CONVICTION 2026-12-15-nfl-NYJ@ARI-total-under             Under 43.5 (-110)
   2026-12-20T21:25  PIN-GAP    2026-12-15-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +180
+  2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-spread-away              Denver Broncos -6.5 (-120)
+  2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-total-over               Over 44.5 (-112)
   2026-12-20T21:25  LEAN       2026-12-15-nfl-DEN@LV-moneyline-home           Las Vegas Raiders ML +220
   2026-12-20T21:25  LEAN       2026-12-16-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +168
   2026-12-20T21:25  LEAN       2026-12-16-nfl-DEN@LV-moneyline-home           Las Vegas Raiders ML +215
@@ -99,6 +102,7 @@ open: 64
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
   2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -220
   2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
+  2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
