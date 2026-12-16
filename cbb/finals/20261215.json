@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401926121": {
+  "as": 51,
+  "away": "Texas College Steers",
+  "away_abbr": "TXCL",
+  "date": "2026-12-15T22:00Z",
+  "h1a": 27,
+  "h1h": 46,
+  "home": "Prairie View A&M Panthers",
+  "home_abbr": "PV",
+  "hs": 103,
+  "neutral": false,
+  "ot": false
+ },
  "401928349": {
   "as": 65,
   "away": "Allen Yellow Jackets",
