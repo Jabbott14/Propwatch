@@ -5,19 +5,19 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-17T01:55Z
+Generated 2026-12-17T01:57Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            43-34  +4.76u  ROI +6.2%  hit 55.8%  n=77  (break-even ~52.4%)
-  spread                           13-10  +2.05u  ROI +8.9%  hit 56.5%  n=23  (break-even ~52.4%)
-  moneyline                        9-9  +4.48u  ROI +24.9%  hit 50.0%  n=18  (break-even ~varies by price)
+  total                            46-37  +4.45u  ROI +5.4%  hit 55.4%  n=83  (break-even ~52.4%)
+  spread                           14-10  +2.96u  ROI +12.3%  hit 58.3%  n=24  (break-even ~52.4%)
+  moneyline                        10-11  +2.68u  ROI +12.8%  hit 47.6%  n=21  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             62-49  +12.54u  ROI +11.3%  hit 55.9%  n=111
+  LEAN                             67-54  +11.35u  ROI +9.4%  hit 55.4%  n=121
 
 == NFL — by market (never pooled) ==
   total                            15-11  +2.29u  ROI +8.8%  hit 57.7%  n=26  (break-even ~52.4%)
@@ -34,18 +34,8 @@ Generated 2026-12-17T01:55Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 114
-  2026-12-16T23:00  LEAN       2026-12-16-cbb-NORF@CLMB-total-under           Under 143.5 (-105)
-  2026-12-16T23:00  LEAN       2026-12-16-cbb-UWG@UGA-spread-away             UWG +27.5 (-110)
-  2026-12-16T23:00  LEAN       2026-12-16-cbb-UWG@UGA-total-over              Over 161.5 (-110)
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-AKR@BUFF-moneyline-home         BUFF ML +142
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-AKR@BUFF-total-over             Over 140.5 (-115)
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-DART@TEM-moneyline-away         DART ML +420
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-DART@TEM-total-under            Under 148.5 (-105)
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-SHU@GTWN-total-over             Over 161.5 (-115)
+open: 109
   2026-12-16T23:30  LEAN       2026-12-16-cbb-SPC@RUTG-total-over             Over 134.5 (-115)
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-UTM@PSU-moneyline-home          PSU ML -480
-  2026-12-16T23:30  LEAN       2026-12-16-cbb-UTM@PSU-total-under             Under 147.5 (-105)
   2026-12-17T00:00  LEAN       2026-12-15-cbb-SCUS@BUT-total-over             Over 153.5 (-115)
   2026-12-17T00:00  LEAN       2026-12-16-cbb-ALA@USF-moneyline-away          ALA ML -360
   2026-12-17T00:00  LEAN       2026-12-16-cbb-ALA@USF-total-over              Over 176.5 (-110)
@@ -96,6 +86,7 @@ open: 114
   2026-12-17T02:00  LEAN       2026-12-16-cbb-PORT@UTAH-total-over            Over 150.5 (-115)
   2026-12-17T02:00  LEAN       2026-12-16-cbb-UVU@BSU-total-over              Over 161.5 (-110)
   2026-12-17T03:30  LEAN       2026-12-16-cbb-SOU@ORE-total-over              Over 152.5 (-115)
+  2026-12-18T00:00  LEAN       2026-12-17-cbb-MSM@NEB-total-over              Over 144.5 (-115)
   2026-12-18T01:15  PIN-GAP    2026-12-15-nfl-SF@LAC-total-over               Over 49.5 (-110)
   2026-12-18T01:15  PIN-GAP    2026-12-17-nfl-SF@LAC-total-over               Over 50.5 (-115)
   2026-12-18T01:15  LEAN       2026-12-15-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +520
@@ -149,6 +140,10 @@ open: 114
   2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-total-under             Under 45.5 (-115)
   2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
+  2026-12-24T02:00  LEAN       2026-12-17-cbb-LIU@LOU-total-under             Under 148.5 (-110)
+  2026-12-24T02:00  LEAN       2026-12-17-cbb-MEM@TEX-total-over              Over 159.5 (-110)
+  2026-12-24T02:00  LEAN       2026-12-17-cbb-PORT@UTAH-total-over            Over 151.5 (-110)
+  2026-12-24T02:00  LEAN       2026-12-17-cbb-UVU@BSU-total-over              Over 162.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
