@@ -233,6 +233,19 @@
   "neutral": false,
   "ot": true
  },
+ "401911950": {
+  "as": 73,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 25,
+  "h1h": 21,
+  "home": "Troy Trojans",
+  "home_abbr": "TROY",
+  "hs": 70,
+  "neutral": false,
+  "ot": true
+ },
  "401916310": {
   "as": 55,
   "away": "Texas Southern Tigers",
