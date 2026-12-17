@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401906857": {
+  "as": 41,
+  "away": "Morehead State Eagles",
+  "away_abbr": "MORE",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 16,
+  "h1h": 47,
+  "home": "Tennessee Volunteers",
+  "home_abbr": "TENN",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401909521": {
   "as": 79,
   "away": "Sacred Heart Pioneers",
@@ -181,6 +194,32 @@
   "neutral": false,
   "ot": false
  },
+ "401911948": {
+  "as": 53,
+  "away": "South Alabama Jaguars",
+  "away_abbr": "USA",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 25,
+  "h1h": 35,
+  "home": "Arkansas State Red Wolves",
+  "home_abbr": "ARST",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
+ "401911949": {
+  "as": 58,
+  "away": "UL Monroe Warhawks",
+  "away_abbr": "ULM",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 29,
+  "h1h": 26,
+  "home": "Louisiana Ragin' Cajuns",
+  "home_abbr": "UL",
+  "hs": 56,
+  "neutral": false,
+  "ot": true
+ },
  "401917180": {
   "as": 67,
   "away": "UT Martin Skyhawks",
@@ -193,6 +232,32 @@
   "hs": 85,
   "neutral": false,
   "ot": false
+ },
+ "401919044": {
+  "as": 64,
+  "away": "Oral Roberts Golden Eagles",
+  "away_abbr": "ORU",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 39,
+  "h1h": 37,
+  "home": "Oklahoma State Cowboys",
+  "home_abbr": "OKST",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
+ "401919834": {
+  "as": 67,
+  "away": "Mercyhurst Lakers",
+  "away_abbr": "MERC",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 23,
+  "h1h": 32,
+  "home": "Northwestern Wildcats",
+  "home_abbr": "NU",
+  "hs": 75,
+  "neutral": false,
+  "ot": true
  },
  "401920199": {
   "as": 41,
@@ -233,6 +298,32 @@
   "neutral": false,
   "ot": false
  },
+ "401920981": {
+  "as": 63,
+  "away": "South Carolina State Bulldogs",
+  "away_abbr": "SCST",
+  "date": "2026-12-17T00:30Z",
+  "h1a": 23,
+  "h1h": 33,
+  "home": "Chattanooga Mocs",
+  "home_abbr": "UTC",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401921069": {
+  "as": 64,
+  "away": "San Francisco Dons",
+  "away_abbr": "SF",
+  "date": "2026-12-17T01:30Z",
+  "h1a": 27,
+  "h1h": 28,
+  "home": "Texas State Bobcats",
+  "home_abbr": "TXST",
+  "hs": 52,
+  "neutral": false,
+  "ot": false
+ },
  "401921101": {
   "as": 64,
   "away": "College of Biblical Studies Ambassadors",
@@ -242,6 +333,19 @@
   "h1h": 32,
   "home": "Rice Owls",
   "home_abbr": "RICE",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401921111": {
+  "as": 67,
+  "away": "Bellarmine Knights",
+  "away_abbr": "BELL",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 26,
+  "h1h": 29,
+  "home": "Southern Indiana Screaming Eagles",
+  "home_abbr": "USI",
   "hs": 74,
   "neutral": false,
   "ot": false
@@ -360,6 +464,19 @@
   "home": "Columbia Lions",
   "home_abbr": "COLU",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401925834": {
+  "as": 67,
+  "away": "Winthrop Eagles",
+  "away_abbr": "WIN",
+  "date": "2026-12-17T01:00Z",
+  "h1a": 33,
+  "h1h": 35,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 74,
   "neutral": false,
   "ot": false
  },
