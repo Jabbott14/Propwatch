@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T22:27:16.964630+00:00",
+ "fetched": "2026-12-17T22:33:10.688615+00:00",
  "n": 800,
  "rows": [
   {
@@ -4608,7 +4608,7 @@
    "pos": "OT",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-17T22:14Z"
+   "date": "2026-12-17T22:28Z"
   },
   {
    "team": "New York Giants",
@@ -5638,7 +5638,7 @@
    "team": "Seattle Seahawks",
    "player": "Irv Charles",
    "pos": "WR",
-   "status": "Questionable",
+   "status": "Active",
    "detail": "Charles (concussion/knee) was a full participant at practice Wednesday, John Boyle of the Seahawks' official site reports.",
    "date": "2026-12-17T01:28Z"
   },

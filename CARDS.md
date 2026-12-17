@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-17T22:27Z
+Generated 2026-12-17T22:33Z
 
 ```
 
@@ -34,7 +34,8 @@ Generated 2026-12-17T22:27Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 81
+open: 88
+  2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-moneyline-away        ILST ML +310
   2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-spread-home           MURR -8.5 (-120)
   2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-total-over            Over 153.5 (-110)
   2026-12-18T00:00  LEAN       2026-12-17-cbb-COPP@LIB-total-over             Over 134.5 (-110)
@@ -47,6 +48,7 @@ open: 81
   2026-12-18T01:00  LEAN       2026-12-17-cbb-GRAM@DUKE-total-under           Under 147.5 (-105)
   2026-12-18T01:00  LEAN       2026-12-17-cbb-NCAT@HOW-moneyline-away         NCAT ML +245
   2026-12-18T01:00  LEAN       2026-12-17-cbb-NCAT@HOW-spread-home            HOW -7.5 (-105)
+  2026-12-18T01:00  LEAN       2026-12-17-cbb-NCAT@HOW-total-under            Under 143.5 (-110)
   2026-12-18T01:15  PIN-GAP    2026-12-15-nfl-SF@LAC-total-over               Over 49.5 (-110)
   2026-12-18T01:15  PIN-GAP    2026-12-17-nfl-SF@LAC-total-over               Over 50.5 (-115)
   2026-12-18T01:15  LEAN       2026-12-15-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +520
@@ -61,6 +63,11 @@ open: 81
   2026-12-18T02:00  LEAN       2026-12-17-cbb-JKST@OKLA-total-under           Under 143.5 (-105)
   2026-12-18T02:30  LEAN       2026-12-17-cbb-CLEV@ORST-spread-home           ORST -21.5 (-120)
   2026-12-18T02:30  LEAN       2026-12-17-cbb-CLEV@ORST-total-over            Over 157.5 (-115)
+  2026-12-18T22:30  LEAN       2026-12-17-cbb-MIZZ@IND-total-under            Under 150.5 (-110)
+  2026-12-19T01:00  LEAN       2026-12-17-cbb-BEL@BRAD-spread-home            BRAD +3.5 (-120)
+  2026-12-19T01:00  LEAN       2026-12-17-cbb-UTU@UCRV-total-over             Over 154.5 (-110)
+  2026-12-19T02:00  LEAN       2026-12-17-cbb-WEB@UCSB-spread-home            UCSB -19.5 (-110)
+  2026-12-19T03:00  LEAN       2026-12-17-cbb-IONA@SMC-spread-away            IONA +23.5 (-110)
   2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
   2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)

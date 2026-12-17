@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-17 22:27 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-17 22:33 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -137,7 +137,6 @@ Fetched 2026-12-17 22:27 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Jadarian Price | RB | Injured Reserve | The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports. |
 | Seattle Seahawks | Anthony Bradford | G | Injured Reserve | The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a "not-major" knee injury, but he's expected to play, Gregg Bell of The Tacoma News Tribune reports. |
-| Seattle Seahawks | Irv Charles | WR | Questionable | Charles (concussion/knee) was a full participant at practice Wednesday, John Boyle of the Seahawks' official site reports. |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Questionable | Irving (ankle/personal) officially didn't practice Thursday, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Justin Skule | OT | Questionable | questionable |
 | Tennessee Titans | Peter Skoronski | G | Injured Reserve | Skoronski (hamstring) was designated to return from injured reserve Wednesday, Jim Wyatt of the Titans' official site reports. |
