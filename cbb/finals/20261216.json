@@ -12,6 +12,58 @@
   "neutral": false,
   "ot": false
  },
+ "401909521": {
+  "as": 79,
+  "away": "Sacred Heart Pioneers",
+  "away_abbr": "SHU",
+  "date": "2026-12-16T23:30Z",
+  "h1a": 44,
+  "h1h": 42,
+  "home": "Georgetown Hoyas",
+  "home_abbr": "GTWN",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401911053": {
+  "as": 85,
+  "away": "Akron Zips",
+  "away_abbr": "AKR",
+  "date": "2026-12-16T23:30Z",
+  "h1a": 39,
+  "h1h": 31,
+  "home": "Buffalo Bulls",
+  "home_abbr": "BUF",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401917180": {
+  "as": 67,
+  "away": "UT Martin Skyhawks",
+  "away_abbr": "UTM",
+  "date": "2026-12-16T23:30Z",
+  "h1a": 28,
+  "h1h": 41,
+  "home": "Penn State Nittany Lions",
+  "home_abbr": "PSU",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401920242": {
+  "as": 66,
+  "away": "Dartmouth Big Green",
+  "away_abbr": "DART",
+  "date": "2026-12-16T23:30Z",
+  "h1a": 34,
+  "h1h": 37,
+  "home": "Temple Owls",
+  "home_abbr": "TEM",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401921101": {
   "as": 64,
   "away": "College of Biblical Studies Ambassadors",
