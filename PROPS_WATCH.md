@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-17T01:57Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-17T08:57Z by `props.py` in GitHub Actions. No Claude session.
 
 13127 FanDuel prop/period markets tracked this week; 3049 joined to a Pinnacle number.
 
@@ -20,71 +20,11 @@ Generated 2026-12-17T01:57Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (42)
-   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Under                  0.5 (210) -> 1.5 (-290)  pin O/U None/None  lim None  10 chg
-   Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Over                   10.5 (124) -> 10.5 (126)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Under                  10.5 (-160) -> 10.5 (-162)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Over                   0.5 (-280) -> 1.5 (215)  pin O/U None/None  lim None  8 chg
-   Indianapolis Colts @ Tennessee Tit 4th Quarter Spread             Indianapolis Colts     1.5 (-164) -> -1.5 (136)  pin O/U None/None  lim None  8 chg
-   Indianapolis Colts @ Tennessee Tit 4th Quarter Spread             Tennessee Titans       -1.5 (134) -> 1.5 (-166)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Over   0.5 (-270) -> 1.5 (200)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Under  0.5 (194) -> 1.5 (-280)  pin O/U None/None  lim None  8 chg
-   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Over                   12.5 (-120) -> 10.5 (-113)  pin O/U None/None  lim None  7 chg
-   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Under                  12.5 (-106) -> 10.5 (-113)  pin O/U None/None  lim None  7 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Rushing + Rece Jonah Coleman Over     82.5 (-115) -> 83.5 (-115)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Receiving Yds   Keenan Allen Over      29.5 (-114) -> 33.5 (-113)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Receiving Yds   Keenan Allen Under     29.5 (-114) -> 33.5 (-113)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Total Reception Keenan Allen Over      2.5 (-172) -> 3.5 (118)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Total Reception Keenan Allen Under     2.5 (128) -> 3.5 (-158)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Quentin Johnston - Receiving Y Quentin Johnston Over  31.5 (-114) -> 40.5 (-113)  pin O/U None/None  lim None  3 chg
-   San Francisco 49ers @ Los Angeles  Quentin Johnston - Receiving Y Quentin Johnston Under 31.5 (-114) -> 40.5 (-113)  pin O/U None/None  lim None  3 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Rushing + Rece Jonah Coleman Under    82.5 (-114) -> 83.5 (-113)  pin O/U None/None  lim None  3 chg
-   Cincinnati Bengals @ Carolina Pant Jalen Coker - Receiving Yds    Jalen Coker Over       51.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  3 chg
-   Cincinnati Bengals @ Carolina Pant Jalen Coker - Receiving Yds    Jalen Coker Under      51.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  3 chg
-   Miami Dolphins @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Over       85.5 (-114) -> 88.5 (-113)  pin O/U None/None  lim None  3 chg
-   Miami Dolphins @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Under      85.5 (-114) -> 88.5 (-115)  pin O/U None/None  lim None  3 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Rushing + Receivi James Cook Over        103.5 (-114) -> 104.5 (-114)  pin O/U None/None  lim None  2 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Rushing + Receivi James Cook Under       103.5 (-114) -> 104.5 (-114)  pin O/U None/None  lim None  2 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Receiving Yds     James Cook Over        8.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Receiving Yds     James Cook Under       8.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Receiving Yds T.J. Hockenson Over    42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Receiving Yds  Jaylen Waddle Over     44.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Receiving Yds  Jaylen Waddle Under    44.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Rushing Yds    Jonah Coleman Over     70.5 (-114) -> 71.5 (-114)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Rushing Yds    Jonah Coleman Under    70.5 (-114) -> 71.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Zay Flowers - Receiving Yds    Zay Flowers Over       76.5 (-114) -> 78.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Zay Flowers - Receiving Yds    Zay Flowers Under      76.5 (-114) -> 78.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Receiving Yds    Simi Fehoko Over       20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Receiving Yds    Simi Fehoko Under      20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  2 chg
-   New Orleans Saints @ Tampa Bay Buc Emeka Egbuka - Receiving Yds   Emeka Egbuka Over      51.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   New Orleans Saints @ Tampa Bay Buc Emeka Egbuka - Receiving Yds   Emeka Egbuka Under     51.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Over     77.5 (-114) -> 73.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Under    77.5 (-114) -> 73.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Receiving Yds  Derrick Henry Over     10.5 (-114) -> 6.5 (-120)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Receiving Yds  Derrick Henry Under    10.5 (-114) -> 6.5 (-106)  pin O/U None/None  lim None  2 chg
+## MOVING (0)
+   none
 
-## HELD, JUICE DRIFTING (20)
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Xavier Hutchinson      0 (330) -> 0 (440)  pin O/U None/None  lim None  7 chg
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Jakobi Meyers          0 (230) -> 0 (330)  pin O/U 0.5/0.5  lim 1000  5 chg
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Josh Cameron           0 (490) -> 0 (650)  pin O/U 0.5/0.5  lim 1000  5 chg
-   Baltimore Ravens @ Pittsburgh Stee Any Time Touchdown Scorer      Ja'Kobi Lane           0 (460) -> 0 (700)  pin O/U None/None  lim None  5 chg
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Ameer Abdullah         0 (850) -> 0 (1300)  pin O/U 0.5/0.5  lim 1000  4 chg
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Chris Rodriguez Jr.    0 (850) -> 0 (1300)  pin O/U 0.5/0.5  lim 1000  4 chg
-   Baltimore Ravens @ Pittsburgh Stee Zay Flowers - Total Receptions Zay Flowers Over       4.5 (-162) -> 5.5 (-114)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Pittsburgh Stee Zay Flowers - Total Receptions Zay Flowers Under      4.5 (122) -> 5.5 (-114)  pin O/U None/None  lim None  4 chg
-   Cincinnati Bengals @ Carolina Pant Bryce Young - Rushing Yds      Bryce Young Over       2.5 (-108) -> 2.5 (-146)  pin O/U None/None  lim None  3 chg
-   Cincinnati Bengals @ Carolina Pant Bryce Young - Rushing Yds      Bryce Young Under      2.5 (-120) -> 2.5 (112)  pin O/U None/None  lim None  3 chg
-   Miami Dolphins @ Green Bay Packers Jonnu Smith - Total Receptions Jonnu Smith Over       1.5 (116) -> 1.5 (-112)  pin O/U None/None  lim None  3 chg
-   Miami Dolphins @ Green Bay Packers Jonnu Smith - Total Receptions Jonnu Smith Under      1.5 (-154) -> 1.5 (-118)  pin O/U None/None  lim None  3 chg
-   Indianapolis Colts @ Tennessee Tit Anthony Gould - Total Receptio Anthony Gould Over     2.5 (-102) -> 2.5 (-108)  pin O/U None/None  lim None  3 chg
-   Indianapolis Colts @ Tennessee Tit Anthony Gould - Total Receptio Anthony Gould Under    2.5 (-130) -> 2.5 (-122)  pin O/U None/None  lim None  3 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Total Receptions  James Cook Under       1.5 (-130) -> 1.5 (-114)  pin O/U None/None  lim None  2 chg
-   Cincinnati Bengals @ Carolina Pant Tetairoa McMillan - Total Rece Tetairoa McMillan Over 4.5 (-148) -> 4.5 (-172)  pin O/U None/None  lim None  2 chg
-   Cincinnati Bengals @ Carolina Pant Tetairoa McMillan - Total Rece Tetairoa McMillan Unde 4.5 (112) -> 4.5 (128)  pin O/U None/None  lim None  2 chg
-   Jacksonville Jaguars @ Houston Tex 1st JAX Jaguars TD Scorer      Jakobi Meyers          0 (550) -> 0 (750)  pin O/U 0.5/0.5  lim 1000  2 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Total Receptions Simi Fehoko Over       2.5 (106) -> 2.5 (124)  pin O/U None/None  lim None  2 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Total Receptions Simi Fehoko Under      2.5 (-140) -> 2.5 (-166)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
 ## RETRACED (576)
    New Orleans Saints @ Carolina Pant Spread                         New Orleans Saints     5.5 (-110) -> 17.5 (-1100)  pin O/U None/None  lim None  62 chg
