@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-17T03:33Z
+Generated 2026-12-17T10:28Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-17T03:33Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 109
+open: 112
   2026-12-16T23:30  LEAN       2026-12-16-cbb-SPC@RUTG-total-over             Over 134.5 (-115)
   2026-12-17T00:00  LEAN       2026-12-15-cbb-SCUS@BUT-total-over             Over 153.5 (-115)
   2026-12-17T00:00  LEAN       2026-12-16-cbb-ALA@USF-moneyline-away          ALA ML -360
@@ -92,9 +92,11 @@ open: 109
   2026-12-18T01:15  LEAN       2026-12-15-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +520
   2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +540
   2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-spread-home              Los Angeles Chargers +10.5 (-105)
+  2026-12-18T01:15  LEAN       2026-12-17-nfl-SF@LAC-spread-home              Los Angeles Chargers +10.5 (-108)
   2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
   2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
+  2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
@@ -116,6 +118,7 @@ open: 109
   2026-12-20T18:00  LEAN       2026-12-16-nfl-JAX@HOU-spread-home             Houston Texans -3.5 (-108)
   2026-12-20T18:00  LEAN       2026-12-16-nfl-NO@TB-moneyline-away            New Orleans Saints ML +245
   2026-12-20T18:00  CONVICTION 2026-12-16-nfl-NO@TB-total-under               Under 42.5 (-108)
+  2026-12-20T18:00  LEAN       2026-12-17-nfl-ATL@WAS-moneyline-away          Atlanta Falcons ML +215
   2026-12-20T18:00  LEAN       2026-12-17-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +166
   2026-12-20T18:00  LEAN       2026-12-17-nfl-JAX@HOU-moneyline-home          Houston Texans ML -154
   2026-12-20T18:00  LEAN       2026-12-17-nfl-JAX@HOU-spread-home             Houston Texans -3 (-105)
