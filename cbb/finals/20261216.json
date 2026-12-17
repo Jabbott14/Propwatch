@@ -1,4 +1,17 @@
 {
+ "401906788": {
+  "as": 71,
+  "away": "West Georgia Wolves",
+  "away_abbr": "WGA",
+  "date": "2026-12-16T23:00Z",
+  "h1a": 34,
+  "h1h": 41,
+  "home": "Georgia Bulldogs",
+  "home_abbr": "UGA",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
  "401921101": {
   "as": 64,
   "away": "College of Biblical Studies Ambassadors",
@@ -9,6 +22,45 @@
   "home": "Rice Owls",
   "home_abbr": "RICE",
   "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401923450": {
+  "as": 56,
+  "away": "Fisher Eagles",
+  "away_abbr": "FISH",
+  "date": "2026-12-16T23:00Z",
+  "h1a": 19,
+  "h1h": 62,
+  "home": "UMass Lowell River Hawks",
+  "home_abbr": "UML",
+  "hs": 133,
+  "neutral": false,
+  "ot": false
+ },
+ "401924708": {
+  "as": 77,
+  "away": "Norfolk State Spartans",
+  "away_abbr": "NORF",
+  "date": "2026-12-16T23:00Z",
+  "h1a": 35,
+  "h1h": 41,
+  "home": "Columbia Lions",
+  "home_abbr": "COLU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401926115": {
+  "as": 67,
+  "away": "Tennessee Wesleyan Bulldogs",
+  "away_abbr": "TWU",
+  "date": "2026-12-16T23:30Z",
+  "h1a": 23,
+  "h1h": 51,
+  "home": "Furman Paladins",
+  "home_abbr": "FUR",
+  "hs": 106,
   "neutral": false,
   "ot": false
  },
