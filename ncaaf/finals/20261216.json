@@ -1,0 +1,32 @@
+{
+ "401932016": {
+  "as": 7,
+  "away": "South Alabama Jaguars",
+  "away_abbr": "USA",
+  "away_grp": null,
+  "date": "2026-12-17T00:30Z",
+  "h1a": 0,
+  "h1h": 17,
+  "h2a": 7,
+  "h2h": 21,
+  "home": "Fresno State Bulldogs",
+  "home_abbr": "FRES",
+  "home_grp": null,
+  "hs": 38,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   0,
+   7,
+   0
+  ],
+  "qh": [
+   7,
+   10,
+   14,
+   7
+  ]
+ }
+}
