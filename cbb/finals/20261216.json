@@ -51,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401906873": {
+  "as": 76,
+  "away": "Memphis Tigers",
+  "away_abbr": "MEM",
+  "date": "2026-12-17T02:10Z",
+  "h1a": 32,
+  "h1h": 43,
+  "home": "Texas Longhorns",
+  "home_abbr": "TEX",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401909521": {
   "as": 79,
   "away": "Sacred Heart Pioneers",
@@ -220,6 +233,19 @@
   "neutral": false,
   "ot": true
  },
+ "401916310": {
+  "as": 55,
+  "away": "Texas Southern Tigers",
+  "away_abbr": "TXSO",
+  "date": "2026-12-17T01:30Z",
+  "h1a": 33,
+  "h1h": 26,
+  "home": "Minnesota Golden Gophers",
+  "home_abbr": "MINN",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401917180": {
   "as": 67,
   "away": "UT Martin Skyhawks",
@@ -230,6 +256,32 @@
   "home": "Penn State Nittany Lions",
   "home_abbr": "PSU",
   "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401917576": {
+  "as": 68,
+  "away": "Portland Pilots",
+  "away_abbr": "PORT",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 26,
+  "h1h": 36,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401918953": {
+  "as": 57,
+  "away": "Long Island University Sharks",
+  "away_abbr": "LIU",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 26,
+  "h1h": 37,
+  "home": "Louisville Cardinals",
+  "home_abbr": "LOU",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -282,6 +334,19 @@
   "home": "Temple Owls",
   "home_abbr": "TEM",
   "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401920437": {
+  "as": 53,
+  "away": "Utah Valley Wolverines",
+  "away_abbr": "UVU",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 20,
+  "h1h": 41,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "hs": 87,
   "neutral": false,
   "ot": false
  },
@@ -519,6 +584,19 @@
   "neutral": false,
   "ot": false
  },
+ "401926232": {
+  "as": 40,
+  "away": "Colorado Christian Cougars",
+  "away_abbr": "COCU",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 22,
+  "h1h": 33,
+  "home": "Denver Pioneers",
+  "home_abbr": "DEN",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
  "401926786": {
   "as": 50,
   "away": "Reinhardt Eagles",
@@ -568,6 +646,19 @@
   "home": "Toledo Rockets",
   "home_abbr": "TOL",
   "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401930159": {
+  "as": 63,
+  "away": "UT Permian Basin Falcons",
+  "away_abbr": "UTPB",
+  "date": "2026-12-17T02:00Z",
+  "h1a": 34,
+  "h1h": 41,
+  "home": "UTEP Miners",
+  "home_abbr": "UTEP",
+  "hs": 87,
   "neutral": false,
   "ot": false
  }
