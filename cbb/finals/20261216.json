@@ -558,6 +558,19 @@
   "neutral": false,
   "ot": false
  },
+ "401926075": {
+  "as": 85,
+  "away": "Southern Jaguars",
+  "away_abbr": "SOU",
+  "date": "2026-12-17T03:30Z",
+  "h1a": 39,
+  "h1h": 49,
+  "home": "Oregon Ducks",
+  "home_abbr": "ORE",
+  "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
  "401926115": {
   "as": 67,
   "away": "Tennessee Wesleyan Bulldogs",
