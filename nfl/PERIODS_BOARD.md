@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-18 13:20 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-18 16:10 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -29,17 +29,15 @@ This is analysis, not picks.
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 2h\|ml | away | -310 | 240 |  |  |  | -310 | follow_move->away (91-87-10 fit · 240-189-11 fwd) |
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 2h\|tt\|away | over | 12.5 | 11.5 |  |  |  | -111 | follow_move->over (91-87-10 fit · 240-189-11 fwd) |
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | q4\|ml | home | 184 | 190 |  |  |  | 184 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|ml | home | -156 | -150 | -154 |  | $5000 | -156 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|ml | home | -120 | -108 |  |  |  | -120 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|spread | home | -1.5 | -1.5 |  |  |  | 110 | fd_juice->home (37-40 fit · 79-72 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|ml | home | -158 | -150 | -154 |  | $5000 | -158 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|ml | home | -114 | -108 |  |  |  | -114 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|total | over | 27.5 | 26.5 |  |  |  | -110 | follow_move->over (91-87-10 fit · 240-189-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|tt\|away | over | 13.5 | 13.5 |  |  |  | -128 | fd_juice->over (37-40 fit · 79-72 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|tt\|home | over | 14.5 | 13.5 |  |  |  | 110 | follow_move->over (91-87-10 fit · 240-189-11 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|ml | home | -132 | -120 |  |  |  | -132 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|spread | home | -1.5 | -1.5 |  |  |  | 116 | fd_juice->home (37-40 fit · 79-72 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|tt\|home | over | 13.5 | 13.5 |  |  |  | -142 | fd_juice->over (37-40 fit · 79-72 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|ml | home | -128 | -120 |  |  |  | -128 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | q4\|total | over | 15.5 | 14.5 |  |  |  | -112 | follow_move->over (91-87-10 fit · 240-189-11 fwd) |
 | Sun 13:00 | Baltimore Ravens @ Pittsburgh Steelers | 1h\|ml | home | -144 | -142 | -129 |  | $500 | -144 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|ml | home | -148 | 118 | -146 |  | $500 | -148 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
+| Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|ml | home | -148 | 118 | -148 |  | $500 | -148 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Carolina Panthers | 1h\|ml | home | 154 | 158 | 148 |  | $500 | 154 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Tennessee Titans | 1h\|ml | away | -122 | -108 | -106 |  | $500 | -122 | follow_move->away (91-87-10 fit · 240-189-11 fwd) |
 | Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|ml | away | 190 | -250 | -219 |  | $500 | 190 | follow_move->away (91-87-10 fit · 240-189-11 fwd) |
@@ -135,8 +133,8 @@ This is analysis, not picks.
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|ml | away | -480 | 270 | 307 |  | $5000 | -480 | follow_move->away (91-87-10 fit · 240-189-11 fwd); pin_price->home (5-12 fit · 15-26 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|total | over | 28.5 | 27.5 | 27.5 | 1.0 | $5000 | 100 | follow_move->over (91-87-10 fit · 240-189-11 fwd); pin_value->under (53-47 fit · 58-77 fwd) |
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|tt\|home | over | 14.5 | 14.5 | 13.5 | 1.0 | $3000 | -106 | fd_juice->over (37-40 fit · 79-72 fwd); pin_value->under (53-47 fit · 58-77 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|total | over | 28.5 | 27.5 | 27.5 | 1.0 | $5000 | -105 | follow_move->over (91-87-10 fit · 240-189-11 fwd); pin_value->under (53-47 fit · 58-77 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|tt\|home | over | 14.5 | 14.5 | 13.5 | 1.0 | $3000 | -108 | fd_juice->over (37-40 fit · 79-72 fwd); pin_value->under (53-47 fit · 58-77 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 1h\|ml | home | -600 | -500 | -484 |  | $500 | -600 | follow_move->home (91-87-10 fit · 240-189-11 fwd); pin_price->away (5-12 fit · 15-26 fwd) |
 | Sun 13:00 | Baltimore Ravens @ Pittsburgh Steelers | 1h\|spread | home | -1.5 | -1.5 | -0.5 | -1.0 | $500 | -105 | fd_juice->home (37-40 fit · 79-72 fwd); pin_value->away (53-47 fit · 58-77 fwd) |
 | Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|spread | home | -1.5 | 1.5 | -0.5 | -1.0 | $500 | -110 | follow_move->home (91-87-10 fit · 240-189-11 fwd); pin_value->away (53-47 fit · 58-77 fwd) |
