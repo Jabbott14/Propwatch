@@ -1,6 +1,6 @@
 # CBB hypotheses
 
-Generated 2026-12-17 22:33 UTC from 1720 graded games. Written by `hypotheses.py cbb`.
+Generated 2026-12-18 05:52 UTC from 1720 graded games. Written by `hypotheses.py cbb`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were

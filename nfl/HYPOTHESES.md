@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2026-12-17 22:33 UTC from 100 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-18 05:52 UTC from 100 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -13,7 +13,7 @@ At z>=1.65 chance alone lights up about 1 in 20.
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
 near 50% on spreads. If they do not, the grader is wrong, not the market.
 
-Weather records held: 116 (40 dome, 65 observed, 11 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
+Weather records held: 116 (40 dome, 66 observed, 10 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
 
 ## FORWARD -- CLOSE
 
