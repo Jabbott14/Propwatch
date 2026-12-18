@@ -59724,5 +59724,978 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 156,
+     "away": -194
+    },
+    "odds": {
+     "home": 156,
+     "away": -194
+    },
+    "open": 176,
+    "open_odds": {
+     "home": 176,
+     "away": -220
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -20
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 184,
+     "away": -230
+    },
+    "odds": {
+     "home": 184,
+     "away": -230
+    },
+    "open": 176,
+    "open_odds": {
+     "home": 176,
+     "away": -220
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 8
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -230,
+    "odds": -230,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -3.7
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 156,
+    "odds": 156,
+    "res": "W",
+    "units": 1.56,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -122
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 104,
+     "away": -126
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -122
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -122,
+     "under": 100
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -116
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 15.5,
+     "under": 15.5
+    },
+    "odds": {
+     "over": -118,
+     "under": -108
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0,
+    "pin": 15.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 16.5,
+     "under": 16.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "fd_juice": "under",
+     "pin_value": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 500,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 1.0
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 6.5,
+     "away": -6.5
+    },
+    "odds": {
+     "home": -115,
+     "away": -105
+    },
+    "open": 7.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": 7.0,
+    "pin_lim": 20000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 7.5,
+     "away": -7.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 7.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "fd_juice": "home"
+    },
+    "pin": 7.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": 7.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 6.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "away",
+    "line": -6.5,
+    "odds": -105,
+    "res": "W",
+    "units": 0.952,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 7.5,
+    "pin_lim": 2000,
+    "pin_gap": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0,
+    "pin": 7.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": false,
+    "clv": -2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 102,
+    "res": "W",
+    "units": 1.02,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 260,
+     "away": -340
+    },
+    "odds": {
+     "home": 260,
+     "away": -340
+    },
+    "open": 370,
+    "open_odds": {
+     "home": 370,
+     "away": -550
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_price": "home"
+    },
+    "move": -110,
+    "pin": 240,
+    "pin_lim": 20000,
+    "edge_pct": 2.36
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 380,
+     "away": -550
+    },
+    "odds": {
+     "home": 380,
+     "away": -550
+    },
+    "open": 370,
+    "open_odds": {
+     "home": 370,
+     "away": -550
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_price": "home"
+    },
+    "move": 10,
+    "pin": 333,
+    "pin_lim": 500,
+    "edge_pct": 6.88
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -550,
+    "odds": -550,
+    "res": "W",
+    "units": 0.182,
+    "took_default": true,
+    "clv": -7.3
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 380,
+    "odds": 380,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 6.9
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 260,
+    "odds": 260,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 260,
+    "odds": 260,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 25.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "over"
+    },
+    "pin": 24.5,
+    "pin_lim": 10000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 25.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "under"
+    },
+    "move": -1.0,
+    "pin": 24.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 4.5,
+     "away": -4.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 5.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 5.5,
+     "away": -5.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": 5.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 4.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "home": 230,
+     "away": -290
+    },
+    "odds": {
+     "home": 230,
+     "away": -290
+    },
+    "open": 260,
+    "open_odds": {
+     "home": 260,
+     "away": -330
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -30
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "home": 270,
+     "away": -330
+    },
+    "odds": {
+     "home": 270,
+     "away": -330
+    },
+    "open": 260,
+    "open_odds": {
+     "home": 260,
+     "away": -330
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 10
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -330,
+    "odds": -330,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": -2.4
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 230,
+    "odds": 230,
+    "res": "W",
+    "units": 2.3,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 23.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 24.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 7.5,
+    "open_odds": {
+     "over": -106,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -111,
+    "res": "W",
+    "units": 0.901,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Los Angeles Chargers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-18T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-18T0114Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T0426Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
  }
 ]
