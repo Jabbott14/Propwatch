@@ -1,0 +1,41 @@
+{
+ "401920755": {
+  "as": 56,
+  "away": "Penn State Shenango Nittany Lions",
+  "away_abbr": "PSSH",
+  "date": "2026-12-18T16:00Z",
+  "h1a": 24,
+  "h1h": 56,
+  "home": "Youngstown State Penguins",
+  "home_abbr": "YSU",
+  "hs": 127,
+  "neutral": false,
+  "ot": false
+ },
+ "401925825": {
+  "as": 67,
+  "away": "Charlotte 49ers",
+  "away_abbr": "CLT",
+  "date": "2026-12-18T17:00Z",
+  "h1a": 21,
+  "h1h": 33,
+  "home": "UIC Flames",
+  "home_abbr": "UIC",
+  "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401928401": {
+  "as": 56,
+  "away": "Champion Christian Tigers",
+  "away_abbr": "CHCC",
+  "date": "2026-12-18T17:00Z",
+  "h1a": 23,
+  "h1h": 52,
+  "home": "Arkansas-Pine Bluff Golden Lions",
+  "home_abbr": "UAPB",
+  "hs": 109,
+  "neutral": false,
+  "ot": false
+ }
+}
