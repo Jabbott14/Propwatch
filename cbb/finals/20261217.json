@@ -129,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921172": {
+  "as": 76,
+  "away": "Cleveland State Vikings",
+  "away_abbr": "CLE",
+  "date": "2026-12-18T02:30Z",
+  "h1a": 29,
+  "h1h": 49,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
  "401921179": {
   "as": 61,
   "away": "Judson Eagles",
