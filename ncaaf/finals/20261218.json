@@ -1,0 +1,32 @@
+{
+ "401874405": {
+  "as": 42,
+  "away": "UConn Huskies",
+  "away_abbr": "CONN",
+  "away_grp": null,
+  "date": "2026-12-18T16:00Z",
+  "h1a": 28,
+  "h1h": 0,
+  "h2a": 14,
+  "h2h": 17,
+  "home": "Florida Atlantic Owls",
+  "home_abbr": "FAU",
+  "home_grp": null,
+  "hs": 17,
+  "neutral": false,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   14,
+   14,
+   7,
+   7
+  ],
+  "qh": [
+   0,
+   0,
+   7,
+   10
+  ]
+ }
+}
