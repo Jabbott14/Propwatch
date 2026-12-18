@@ -1,4 +1,30 @@
 {
+ "401919026": {
+  "as": 83,
+  "away": "Middle Tennessee Blue Raiders",
+  "away_abbr": "MTSU",
+  "date": "2026-12-18T00:30Z",
+  "h1a": 42,
+  "h1h": 33,
+  "home": "UAB Blazers",
+  "home_abbr": "UAB",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401920813": {
+  "as": 70,
+  "away": "Holy Cross Crusaders",
+  "away_abbr": "HC",
+  "date": "2026-12-18T00:00Z",
+  "h1a": 36,
+  "h1h": 42,
+  "home": "Texas A&M Aggies",
+  "home_abbr": "TA&M",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401920927": {
   "as": 47,
   "away": "Mount St. Mary's Mountaineers",
@@ -37,6 +63,19 @@
   "hs": 95,
   "neutral": false,
   "ot": false
+ },
+ "401924782": {
+  "as": 81,
+  "away": "Manhattan Jaspers",
+  "away_abbr": "MAN",
+  "date": "2026-12-18T00:00Z",
+  "h1a": 33,
+  "h1h": 27,
+  "home": "Wagner Seahawks",
+  "home_abbr": "WAG",
+  "hs": 71,
+  "neutral": false,
+  "ot": true
  },
  "401925634": {
   "as": 62,
