@@ -1,4 +1,17 @@
 {
+ "401920927": {
+  "as": 47,
+  "away": "Mount St. Mary's Mountaineers",
+  "away_abbr": "MSM",
+  "date": "2026-12-18T00:00Z",
+  "h1a": 20,
+  "h1h": 57,
+  "home": "Nebraska Cornhuskers",
+  "home_abbr": "NEB",
+  "hs": 105,
+  "neutral": false,
+  "ot": false
+ },
  "401921179": {
   "as": 61,
   "away": "Judson Eagles",
@@ -9,6 +22,32 @@
   "home": "IU Indianapolis Jaguars",
   "home_abbr": "IUIN",
   "hs": 122,
+  "neutral": false,
+  "ot": false
+ },
+ "401922513": {
+  "as": 69,
+  "away": "Illinois State Redbirds",
+  "away_abbr": "ILST",
+  "date": "2026-12-17T23:00Z",
+  "h1a": 32,
+  "h1h": 39,
+  "home": "Murray State Racers",
+  "home_abbr": "MUR",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401925634": {
+  "as": 62,
+  "away": "Coppin State Eagles",
+  "away_abbr": "COPP",
+  "date": "2026-12-18T00:00Z",
+  "h1a": 32,
+  "h1h": 41,
+  "home": "Liberty Flames",
+  "home_abbr": "LIB",
+  "hs": 81,
   "neutral": false,
   "ot": false
  }
