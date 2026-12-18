@@ -1,4 +1,30 @@
 {
+ "401911235": {
+  "as": 50,
+  "away": "Florida Atlantic Owls",
+  "away_abbr": "FAU",
+  "date": "2026-12-18T19:00Z",
+  "h1a": 28,
+  "h1h": 25,
+  "home": "Loyola Chicago Ramblers",
+  "home_abbr": "LUC",
+  "hs": 72,
+  "neutral": true,
+  "ot": false
+ },
+ "401911386": {
+  "as": 65,
+  "away": "Piedmont Lions",
+  "away_abbr": "PDMT",
+  "date": "2026-12-18T19:00Z",
+  "h1a": 36,
+  "h1h": 44,
+  "home": "Charleston Southern Buccaneers",
+  "home_abbr": "CHSO",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401920755": {
   "as": 56,
   "away": "Penn State Shenango Nittany Lions",
