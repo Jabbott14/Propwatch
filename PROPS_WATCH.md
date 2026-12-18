@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-18T05:58Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-18T13:27Z by `props.py` in GitHub Actions. No Claude session.
 
-13511 FanDuel prop/period markets tracked this week; 3100 joined to a Pinnacle number.
+13541 FanDuel prop/period markets tracked this week; 3100 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,119 +20,14 @@ Generated 2026-12-18T05:58Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (48)
-   San Francisco 49ers @ Los Angeles  2nd Half SF 49ers Total Points Over                   13.5 (-128) -> 16.5 (-140)  pin O/U None/None  lim None  32 chg
-   San Francisco 49ers @ Los Angeles  2nd Half SF 49ers Total Points Under                  13.5 (100) -> 16.5 (106)  pin O/U None/None  lim None  32 chg
-   San Francisco 49ers @ Los Angeles  2nd Half LA Chargers Total Poi Over                   7.5 (-106) -> 7.5 (106)  pin O/U None/None  lim None  30 chg
-   San Francisco 49ers @ Los Angeles  2nd Half LA Chargers Total Poi Under                  7.5 (-120) -> 7.5 (-140)  pin O/U None/None  lim None  29 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Total                 Over                   22.5 (-110) -> 25.5 (-116)  pin O/U None/None  lim None  18 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Total                 Under                  22.5 (-110) -> 25.5 (-116)  pin O/U None/None  lim None  18 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Spread                Los Angeles Chargers   5.5 (-105) -> 7.5 (-120)  pin O/U None/None  lim None  13 chg
-   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing Yds   Justin Herbert Over    213.5 (-114) -> 251.5 (-114)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing Yds   Justin Herbert Under   213.5 (-114) -> 251.5 (-114)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Spread                San Francisco 49ers    -5.5 (-115) -> -7.5 (-110)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  Quentin Johnston - Total Recep Quentin Johnston Over  2.5 (116) -> 4.5 (116)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  Quentin Johnston - Total Recep Quentin Johnston Under 2.5 (-154) -> 4.5 (-154)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Receiving Yds   Keenan Allen Over      29.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  9 chg
-   San Francisco 49ers @ Los Angeles  Keenan Allen - Receiving Yds   Keenan Allen Under     29.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  9 chg
-   San Francisco 49ers @ Los Angeles  David Njoku - Total Receptions David Njoku Over       2.5 (-138) -> 4.5 (-102)  pin O/U None/None  lim None  9 chg
-   San Francisco 49ers @ Los Angeles  David Njoku - Total Receptions David Njoku Under      2.5 (104) -> 4.5 (-130)  pin O/U None/None  lim None  9 chg
-   San Francisco 49ers @ Los Angeles  David Njoku - Receiving Yds    David Njoku Over       23.5 (-114) -> 46.5 (-120)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  David Njoku - Receiving Yds    David Njoku Under      23.5 (-114) -> 46.5 (-110)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Mike Evans - Receiving Yds     Mike Evans Over        55.5 (-114) -> 114.5 (-120)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Mike Evans - Receiving Yds     Mike Evans Under       55.5 (-114) -> 114.5 (-110)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Deebo Samuel - Total Reception Deebo Samuel Over      3.5 (102) -> 2.5 (-148)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Deebo Samuel - Total Reception Deebo Samuel Under     3.5 (-136) -> 2.5 (114)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Omarion Hampton - Receiving Yd Omarion Hampton Over   6.5 (-114) -> 1.5 (-114)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Omarion Hampton - Receiving Yd Omarion Hampton Under  6.5 (-114) -> 1.5 (-114)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Deebo Samuel - Rushing Yds     Deebo Samuel Over      8.5 (-114) -> 4.5 (168)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Deebo Samuel - Rushing Yds     Deebo Samuel Under     8.5 (-114) -> 4.5 (-230)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Omarion Hampton - Total Recept Omarion Hampton Over   1.5 (-102) -> 0.5 (-152)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Omarion Hampton - Total Recept Omarion Hampton Under  1.5 (-130) -> 0.5 (114)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Christian McCaffrey - Rushing  Christian McCaffrey Ov 64.5 (-114) -> 39.5 (-120)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Christian McCaffrey - Rushing  Christian McCaffrey Un 64.5 (-114) -> 39.5 (-110)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Derius Davis - Receiving Yds   Derius Davis Over      11.5 (-113) -> 3.5 (-112)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Derius Davis - Receiving Yds   Derius Davis Under     11.5 (-113) -> 3.5 (-118)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  George Kittle - Receiving Yds  George Kittle Over     53.5 (-114) -> 33.5 (-110)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Los Angeles  George Kittle - Receiving Yds  George Kittle Under    53.5 (-114) -> 33.5 (-118)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Los Angeles  Charlie Kolar - Receiving Yds  Charlie Kolar Over     8.5 (-113) -> 47.5 (-114)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Los Angeles  Charlie Kolar - Receiving Yds  Charlie Kolar Under    8.5 (-113) -> 47.5 (-114)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Los Angeles  Charlie Kolar - Total Receptio Charlie Kolar Over     1.5 (124) -> 4.5 (-154)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Charlie Kolar - Total Receptio Charlie Kolar Under    1.5 (-166) -> 4.5 (116)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Oronde Gadsden - Receiving Yds Oronde Gadsden Over    8.5 (-113) -> 7.5 (-108)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  Oronde Gadsden - Receiving Yds Oronde Gadsden Under   8.5 (-113) -> 7.5 (-122)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Los Angeles  George Kittle - Total Receptio George Kittle Over     4.5 (120) -> 2.5 (-220)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Los Angeles  George Kittle - Total Receptio George Kittle Under    4.5 (-160) -> 2.5 (162)  pin O/U None/None  lim None  4 chg
-   Dallas Cowboys @ Los Angeles Rams  Kyren Williams - Rushing + Rec Kyren Williams Over    56.5 (-114) -> 57.5 (-114)  pin O/U None/None  lim None  3 chg
-   Dallas Cowboys @ Los Angeles Rams  Kyren Williams - Rushing + Rec Kyren Williams Under   56.5 (-114) -> 57.5 (-114)  pin O/U None/None  lim None  3 chg
-   San Francisco 49ers @ Los Angeles  Keaton Mitchell - Receiving Yd Keaton Mitchell Over   4.5 (-102) -> 0.5 (106)  pin O/U None/None  lim None  3 chg
-   San Francisco 49ers @ Los Angeles  Keaton Mitchell - Receiving Yd Keaton Mitchell Under  4.5 (-125) -> 0.5 (-140)  pin O/U None/None  lim None  3 chg
-   Dallas Cowboys @ Los Angeles Rams  Kyren Williams - Receiving Yds Kyren Williams Over    14.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
-   Dallas Cowboys @ Los Angeles Rams  Kyren Williams - Receiving Yds Kyren Williams Under   14.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (2)
+   Atlanta Falcons @ Washington Comma Austin Ekeler - Rushing + Rece Austin Ekeler Over     33.5 (-114) -> 32.5 (-118)  pin O/U None/None  lim None  6 chg
+   Atlanta Falcons @ Washington Comma Austin Ekeler - Rushing + Rece Austin Ekeler Under    33.5 (-114) -> 32.5 (-110)  pin O/U None/None  lim None  4 chg
 
-## HELD, JUICE DRIFTING (67)
-   San Francisco 49ers @ Los Angeles  Brock Purdy - Passing TDs      Brock Purdy Under      1.5 (158) -> 3.5 (-132)  pin O/U None/None  lim None  41 chg
-   San Francisco 49ers @ Los Angeles  Brock Purdy - Passing TDs      Brock Purdy Over       1.5 (-215) -> 3.5 (100)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Los Angeles  2nd LA Chargers TD Scorer      Ladd McConkey          0 (460) -> 0 (650)  pin O/U 0.5/0.5  lim 1000  33 chg
-   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing TDs   Justin Herbert Over    0.5 (-250) -> 1.5 (-120)  pin O/U None/None  lim None  32 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           Christian McCaffrey    0 (290) -> 0 (550)  pin O/U 0.5/0.5  lim 2000  32 chg
-   San Francisco 49ers @ Los Angeles  To Score 2+ Touchdowns         Christian McCaffrey    0 (185) -> 0 (240)  pin O/U 0.5/0.5  lim 2000  31 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, G 0 (440) -> 0 (500)  pin O/U None/None  lim None  31 chg
-   San Francisco 49ers @ Los Angeles  Justin Herbert - Passing TDs   Justin Herbert Under   0.5 (182) -> 1.5 (-110)  pin O/U None/None  lim None  30 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Quentin Johnston       0 (400) -> 0 (600)  pin O/U 0.5/0.5  lim 1000  29 chg
-   San Francisco 49ers @ Los Angeles  To Score 3+ Touchdowns         George Kittle          0 (6500) -> 0 (8000)  pin O/U 0.5/0.5  lim 1000  28 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Winner                Los Angeles Chargers   0 (260) -> 0 (430)  pin O/U None/None  lim None  28 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Justin Herbert         0 (550) -> 0 (800)  pin O/U 0.5/0.5  lim 1000  27 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Rushing        Christian McCaffrey to 0 (390) -> 0 (360)  pin O/U None/None  lim None  27 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, L 0 (420) -> 0 (1900)  pin O/U None/None  lim None  27 chg
-   San Francisco 49ers @ Los Angeles  Spread                         San Francisco 49ers    -13.5 (-110) -> -21.5 (-122)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Los Angeles  Spread                         Los Angeles Chargers   13.5 (-110) -> 21.5 (-106)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Ladd McConkey          0 (230) -> 0 (420)  pin O/U 0.5/0.5  lim 1000  26 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Brock Purdy            0 (360) -> 0 (1900)  pin O/U 0.5/0.5  lim 1000  26 chg
-   San Francisco 49ers @ Los Angeles  Most Rushing Yards             Omarion Hampton        0 (115) -> 0 (-155)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      George Kittle and Ladd 0 (550) -> 0 (6000)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      Mike Evans to record 1 0 (420) -> 0 (110)  pin O/U None/None  lim None  25 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      George Kittle and Quen 0 (1600) -> 0 (7500)  pin O/U None/None  lim None  25 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, K 0 (500) -> 0 (310)  pin O/U None/None  lim None  25 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Deebo Samuel           0 (230) -> 0 (950)  pin O/U 0.5/0.5  lim 1000  24 chg
-   San Francisco 49ers @ Los Angeles  5th SF 49ers TD Scorer         George Kittle          0 (500) -> 0 (750)  pin O/U 0.5/0.5  lim 1000  24 chg
-   San Francisco 49ers @ Los Angeles  5th SF 49ers TD Scorer         Kaelon Black           0 (1200) -> 0 (420)  pin O/U 0.5/0.5  lim 500  23 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           Mike Evans             0 (850) -> 0 (1400)  pin O/U 0.5/0.5  lim 1000  22 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           Omarion Hampton        0 (900) -> 0 (750)  pin O/U 0.5/0.5  lim 1000  22 chg
-   San Francisco 49ers @ Los Angeles  To Score 2+ Touchdowns         Kyle Juszczyk          0 (17500) -> 0 (2500)  pin O/U None/None  lim None  22 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, G 0 (350) -> 0 (460)  pin O/U None/None  lim None  22 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, L 0 (1200) -> 0 (10000)  pin O/U None/None  lim None  22 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Omarion Hampton        0 (115) -> 0 (320)  pin O/U 0.5/0.5  lim 1000  21 chg
-   San Francisco 49ers @ Los Angeles  5th SF 49ers TD Scorer         Christian McCaffrey    0 (200) -> 0 (350)  pin O/U 0.5/0.5  lim 2000  21 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      Christian McCaffrey to 0 (600) -> 0 (500)  pin O/U None/None  lim None  20 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, G 0 (1000) -> 0 (2500)  pin O/U None/None  lim None  20 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           Kaelon Black           0 (1400) -> 0 (700)  pin O/U 0.5/0.5  lim 500  19 chg
-   San Francisco 49ers @ Los Angeles  To Score 2+ Touchdowns         George Kittle          0 (1000) -> 0 (550)  pin O/U 0.5/0.5  lim 1000  19 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Mike Evans             0 (150) -> 0 (700)  pin O/U 0.5/0.5  lim 1000  19 chg
-   San Francisco 49ers @ Los Angeles  To Score 3+ Touchdowns         Christian McCaffrey    0 (800) -> 0 (3000)  pin O/U 0.5/0.5  lim 2000  18 chg
-   San Francisco 49ers @ Los Angeles  5th SF 49ers TD Scorer         Deebo Samuel           0 (850) -> 0 (1300)  pin O/U 0.5/0.5  lim 1000  18 chg
-   San Francisco 49ers @ Los Angeles  2nd LA Chargers TD Scorer      Omarion Hampton        0 (290) -> 0 (460)  pin O/U 0.5/0.5  lim 1000  18 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      Mike Evans to record 1 0 (1100) -> 0 (175)  pin O/U None/None  lim None  18 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      Keenan Allen           0 (300) -> 0 (950)  pin O/U 0.5/0.5  lim 1000  17 chg
-   San Francisco 49ers @ Los Angeles  Most Rushing Yards             Christian McCaffrey    0 (100) -> 0 (300)  pin O/U None/None  lim None  17 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Rushing        Christian McCaffrey to 0 (125) -> 0 (155)  pin O/U None/None  lim None  17 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     George Kittle, Ladd Mc 0 (1000) -> 0 (3000)  pin O/U None/None  lim None  17 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, K 0 (1500) -> 0 (1800)  pin O/U None/None  lim None  17 chg
-   San Francisco 49ers @ Los Angeles  2nd Half Winner                San Francisco 49ers    0 (-330) -> 0 (-750)  pin O/U None/None  lim None  16 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Receiving      Christian McCaffrey to 0 (2700) -> 0 (1200)  pin O/U None/None  lim None  16 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           George Kittle          0 (800) -> 0 (1100)  pin O/U 0.5/0.5  lim 1000  15 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Rushing        Omarion Hampton to rec 0 (160) -> 0 (310)  pin O/U None/None  lim None  12 chg
-   San Francisco 49ers @ Los Angeles  6th Touchdown Scorer           Deebo Samuel           0 (1200) -> 0 (1900)  pin O/U 0.5/0.5  lim 1000  11 chg
-   San Francisco 49ers @ Los Angeles  Any Time Touchdown Scorer      LA Chargers Defense    0 (850) -> 0 (1700)  pin O/U None/None  lim None  11 chg
-   San Francisco 49ers @ Los Angeles  5th SF 49ers TD Scorer         Mike Evans             0 (550) -> 0 (950)  pin O/U 0.5/0.5  lim 1000  10 chg
-   San Francisco 49ers @ Los Angeles  Game Specials - Touchdowns     Christian McCaffrey, G 0 (1300) -> 0 (2700)  pin O/U None/None  lim None  10 chg
-   San Francisco 49ers @ Los Angeles  Ladd McConkey - Total Receptio Ladd McConkey Over     4.5 (-102) -> 3.5 (140)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Ladd McConkey - Total Receptio Ladd McConkey Under    4.5 (-130) -> 3.5 (-188)  pin O/U None/None  lim None  8 chg
-   San Francisco 49ers @ Los Angeles  Mike Evans - Total Receptions  Mike Evans Over        3.5 (-158) -> 5.5 (-198)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Mike Evans - Total Receptions  Mike Evans Under       3.5 (118) -> 5.5 (146)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Los Angeles  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-148) -> 6.5 (-158)  pin O/U None/None  lim None  7 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
-## RETRACED (594)
+## RETRACED (596)
    New Orleans Saints @ Carolina Pant Spread                         New Orleans Saints     5.5 (-110) -> 17.5 (-1100)  pin O/U None/None  lim None  62 chg
    New Orleans Saints @ Carolina Pant Spread                         Carolina Panthers      -5.5 (-110) -> -17.5 (550)  pin O/U None/None  lim None  62 chg
    Tampa Bay Buccaneers @ Baltimore R Total Points                   Over                   43.5 (-108) -> 59.5 (136)  pin O/U None/None  lim None  55 chg
