@@ -6496,9 +6496,11 @@
   "driver": "pin_gap: Pinnacle 47.5 -> 50.5 (limit $5,000, 5 changes, last 7.9h ago); FanDuel 49.5 (-110), gap +1",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "31-21 (52)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-17-nfl-SF@LAC-total-over",
@@ -6516,9 +6518,11 @@
   "driver": "pin_gap: Pinnacle 47.5 -> 51 (limit $5,000, 14 changes, last 0.3h ago); FanDuel 50.5 (-115), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "31-21 (52)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-15-nfl-SF@LAC-moneyline-home",
@@ -6536,9 +6540,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 533",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "31-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-16-nfl-SF@LAC-moneyline-home",
@@ -6556,9 +6562,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 533",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "31-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-16-nfl-SF@LAC-spread-home",
@@ -6576,9 +6584,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 11.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "31-21 (home -10)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-17-nfl-SF@LAC-moneyline-home",
@@ -6596,9 +6606,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 471",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "31-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-17-nfl-SF@LAC-spread-home",
@@ -6616,9 +6628,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 11.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "31-21 (home -10)",
+  "units_pl": 0.926
  },
  {
   "id": "2026-12-17-cbb-NICH@HCU-total-under",
@@ -8650,9 +8664,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 348",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "31-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-18-nfl-SF@LAC-spread-home",
@@ -8670,8 +8686,10 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 9.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "31-21 (home -10)",
+  "units_pl": -1.0
  }
 ]

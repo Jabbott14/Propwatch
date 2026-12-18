@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T05:58:05.598934+00:00",
+ "fetched": "2026-12-18T13:17:57.288335+00:00",
  "n": 800,
  "rows": [
   {
@@ -4408,7 +4408,7 @@
    "pos": "WR",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-18T05:03Z"
+   "date": "2026-12-18T13:01Z"
   },
   {
    "team": "New Orleans Saints",
@@ -4608,7 +4608,7 @@
    "pos": "OT",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-18T05:03Z"
+   "date": "2026-12-18T13:01Z"
   },
   {
    "team": "New York Giants",
@@ -5436,14 +5436,6 @@
   },
   {
    "team": "San Francisco 49ers",
-   "player": "Mike Evans",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Head coach Kyle Shanahan said after Thursday's win at the Chargers that Evans injured his left Achilles, and his status is \"wait and see,\" Cam Inman of The San Jose Mercury News reports.",
-   "date": "2026-12-18T04:47Z"
-  },
-  {
-   "team": "San Francisco 49ers",
    "player": "Brock Purdy",
    "pos": "QB",
    "status": "Active",
@@ -5457,6 +5449,14 @@
    "status": "Active",
    "detail": "McCaffrey rushed 15 times for 39 yards and brought in all seven targets for 113 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday.",
    "date": "2026-12-18T04:34Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Evans (Achilles) has been ruled out for the remainder of Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports.",
+   "date": "2026-12-18T04:01Z"
   },
   {
    "team": "San Francisco 49ers",

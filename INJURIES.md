@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-18 05:58 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-18 13:17 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -137,7 +137,7 @@ Fetched 2026-12-18 05:58 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | San Francisco 49ers | Brandin Cooks | WR | Out | Cooks (coach's decision) is listed as inactive Thursday at the Chargers, Brooke Evans of the 49ers' official site reports. |
 | San Francisco 49ers | Enrique Cruz Jr. | OT | Out | inactive |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel aggravated his right shoulder injury during Thursday's win at the Chargers, but head coach Kyle Shanahan wasn't concerned about it afterward, Vic Tafur of The Athletic reports. |
-| San Francisco 49ers | Mike Evans | WR | Questionable | Head coach Kyle Shanahan said after Thursday's win at the Chargers that Evans injured his left Achilles, and his status is "wait and see," Cam Inman of The San Jose Mercury News reports. |
+| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) has been ruled out for the remainder of Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports. |
 | Seattle Seahawks | Jadarian Price | RB | Injured Reserve | The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports. |
 | Seattle Seahawks | Anthony Bradford | G | Injured Reserve | The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a "not-major" knee injury, but he's expected to play, Gregg Bell of The Tacoma News Tribune reports. |

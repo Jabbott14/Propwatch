@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-18T05:58Z
+Generated 2026-12-18T13:18Z
 
 ```
 
@@ -20,28 +20,21 @@ Generated 2026-12-18T05:58Z
   LEAN                             115-82  +26.98u  ROI +13.7%  hit 58.4%  n=197
 
 == NFL — by market (never pooled) ==
-  total                            15-11  +2.29u  ROI +8.8%  hit 57.7%  n=26  (break-even ~52.4%)
-  spread                           17-7  +8.58u  ROI +35.8%  hit 70.8%  n=24  (break-even ~52.4%)
-  moneyline                        9-15  -2.68u  ROI -11.2%  hit 37.5%  n=24  (break-even ~varies by price)
+  total                            17-11  +4.07u  ROI +14.5%  hit 60.7%  n=28  (break-even ~52.4%)
+  spread                           19-8  +9.46u  ROI +35.0%  hit 70.4%  n=27  (break-even ~52.4%)
+  moneyline                        9-19  -6.68u  ROI -23.8%  hit 32.1%  n=28  (break-even ~varies by price)
   half/quarter/team total          9-9  +0.24u  ROI +1.3%  hit 50.0%  n=18  (break-even ~52.4%)
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       9-6  +1.91u  ROI +12.7%  hit 60.0%  n=15
-  LEAN                             47-45  +4.41u  ROI +4.8%  hit 51.1%  n=92
-  PIN-GAP                          5-2  +1.93u  ROI +27.6%  hit 71.4%  n=7
+  LEAN                             49-50  +1.29u  ROI +1.3%  hit 49.5%  n=99
+  PIN-GAP                          7-2  +3.71u  ROI +41.2%  hit 77.8%  n=9
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 93
-  2026-12-18T01:15  PIN-GAP    2026-12-15-nfl-SF@LAC-total-over               Over 49.5 (-110)
-  2026-12-18T01:15  PIN-GAP    2026-12-17-nfl-SF@LAC-total-over               Over 50.5 (-115)
-  2026-12-18T01:15  LEAN       2026-12-15-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +520
-  2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +540
-  2026-12-18T01:15  LEAN       2026-12-16-nfl-SF@LAC-spread-home              Los Angeles Chargers +10.5 (-105)
-  2026-12-18T01:15  LEAN       2026-12-17-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +530
-  2026-12-18T01:15  LEAN       2026-12-17-nfl-SF@LAC-spread-home              Los Angeles Chargers +10.5 (-108)
+open: 84
   2026-12-18T19:00  LEAN       2026-12-18-cbb-L-IL@FAU-total-under            Under 149.5 (-115)
   2026-12-18T21:30  LEAN       2026-12-18-cbb-CSU@NEV-total-over              Over 149.5 (-115)
   2026-12-18T22:00  LEAN       2026-12-18-cbb-USI@VAN-spread-home             VAN -38.5 (-110)
@@ -126,8 +119,6 @@ open: 93
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
-  2026-12-25T01:15  LEAN       2026-12-18-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +410
-  2026-12-25T01:15  LEAN       2026-12-18-nfl-SF@LAC-spread-home              Los Angeles Chargers +9.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
