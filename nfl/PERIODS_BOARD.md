@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-18 01:08 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-18 05:53 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -17,22 +17,12 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 1h\|ml | home | 260 | 370 | 240 |  | $20000 | 260 | follow_move->home (91-87-10 fit · 235-183-11 fwd); pin_price->home (5-12 fit · 15-25 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|spread | home | -2.5 | -1.5 | -3.0 | 0.5 | $10000 | -110 | follow_move->home (91-87-10 fit · 235-183-11 fwd); pin_value->home (53-47 fit · 56-76 fwd) |
 
 ## 1 signal agree, 0 against
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 1h\|tt\|away | under | 15.5 | 16.5 | 15.5 |  | $2000 | -108 | follow_move->under (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 2h\|ml | home | 230 | 260 |  |  |  | 230 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 2h\|spread | home | 4.5 | 5.5 |  |  |  | -110 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 2h\|total | over | 24.5 | 22.5 |  |  |  | -105 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 2h\|tt\|away | over | 14.5 | 13.5 |  |  |  | -104 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 2h\|tt\|home | over | 9.5 | 7.5 |  |  |  | -128 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | q4\|ml | home | 156 | 176 |  |  |  | 156 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | q4\|spread | home | 2.5 | 2.5 |  |  |  | -110 | fd_juice->home (37-40 fit · 78-72 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | q4\|total | over | 13.5 | 12.5 |  |  |  | -122 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|total | over | 19.5 | 19.5 | 20.0 | -0.5 | $5000 | -120 | pin_value->over (53-47 fit · 56-76 fwd) |
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|tt\|away | over | 13.5 | 12.5 | 13.5 |  | $3000 | 100 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
 | Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|tt\|home | under | 6.5 | 6.5 | 6.5 |  | $3000 | -118 | fd_juice->under (37-40 fit · 78-72 fwd) |
@@ -52,7 +42,7 @@ This is analysis, not picks.
 | Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 1h\|ml | home | -140 | 118 | -146 |  | $500 | -140 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Carolina Panthers | 1h\|ml | home | 154 | 158 | 148 |  | $500 | 154 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Tennessee Titans | 1h\|ml | away | -122 | -108 | -106 |  | $500 | -122 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
-| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|ml | away | 192 | -250 | -216 |  | $500 | 192 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
+| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|ml | away | 190 | -250 | -216 |  | $500 | 190 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | 1h\|ml | away | 166 | -210 | -202 |  | $500 | 166 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | 1h\|ml | home | -144 | -132 | -137 |  | $500 | -144 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Carolina Panthers | 1h\|spread | home | 3.5 | 3.5 | 2.5 | 1.0 | $500 | -120 | pin_value->home (53-47 fit · 56-76 fwd) |
@@ -80,7 +70,7 @@ This is analysis, not picks.
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 2h\|spread | away | 5.5 | -6.5 |  |  |  | 100 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Jacksonville Jaguars @ Houston Texans | 2h\|total | under | 20.5 | 22.5 |  |  |  | -120 | follow_move->under (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Carolina Panthers | 2h\|total | over | 27.5 | 27.5 |  |  |  | -105 | fd_juice->over (37-40 fit · 78-72 fwd) |
-| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 2h\|total | under | 20.5 | 21.5 |  |  |  | -110 | follow_move->under (91-87-10 fit · 235-183-11 fwd) |
+| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 2h\|total | under | 20.5 | 21.5 |  |  |  | -115 | follow_move->under (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | 2h\|total | over | 20.5 | 19.5 |  |  |  | 100 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 2h\|total | under | 19.5 | 20.5 |  |  |  | 100 | follow_move->under (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | 2h\|total | over | 20.5 | 19.5 |  |  |  | 100 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
@@ -90,14 +80,14 @@ This is analysis, not picks.
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | 2h\|tt\|away | over | 8.5 | 7.5 |  |  |  | -113 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 2h\|tt\|away | under | 6.5 | 6.5 |  |  |  | 108 | fd_juice->under (37-40 fit · 78-72 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | 2h\|tt\|away | over | 9.5 | 9.5 |  |  |  | -120 | fd_juice->over (37-40 fit · 78-72 fwd) |
-| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 2h\|tt\|home | under | 12.5 | 12.5 |  |  |  | -115 | fd_juice->under (37-40 fit · 78-72 fwd) |
+| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 2h\|tt\|home | under | 12.5 | 12.5 |  |  |  | -118 | fd_juice->under (37-40 fit · 78-72 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 2h\|tt\|home | under | 13.5 | 13.5 |  |  |  | -136 | fd_juice->under (37-40 fit · 78-72 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | 2h\|tt\|home | over | 10.5 | 9.5 |  |  |  | 104 | follow_move->over (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Baltimore Ravens @ Pittsburgh Steelers | q4\|ml | away | 104 | -134 |  |  |  | 104 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Jacksonville Jaguars @ Houston Texans | q4\|ml | home | -128 | 104 |  |  |  | -128 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cincinnati Bengals @ Carolina Panthers | q4\|ml | home | 106 | 114 |  |  |  | 106 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Tennessee Titans | q4\|ml | away | -110 | -114 |  |  |  | -110 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
-| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | q4\|ml | home | -164 | -160 |  |  |  | -164 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
+| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | q4\|ml | home | -162 | -160 |  |  |  | -162 | follow_move->home (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | q4\|ml | away | 132 | -170 |  |  |  | 132 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | q4\|ml | away | 190 | -260 |  |  |  | 190 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | q4\|ml | away | -104 | -130 |  |  |  | -104 | follow_move->away (91-87-10 fit · 235-183-11 fwd) |
@@ -143,10 +133,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 1h\|spread | home | 6.5 | 7.5 | 7.0 | -0.5 | $20000 | -115 | follow_move->home (91-87-10 fit · 235-183-11 fwd); pin_value->away (53-47 fit · 56-76 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 1h\|total | under | 25.5 | 25.5 | 24.5 | 1.0 | $10000 | -110 | pin_value->under (53-47 fit · 56-76 fwd); pin_lead->over (1-0 fit · 2-1 fwd) |
-| Thu 20:15 | San Francisco 49ers @ Los Angeles Chargers | 1h\|tt\|home | over | 9.5 | 8.5 | 7.5 | 2.0 | $2000 | -130 | follow_move->over (91-87-10 fit · 235-183-11 fwd); pin_value->under (53-47 fit · 56-76 fwd) |
-| Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|ml | away | -480 | 270 | 307 |  | $5000 | -480 | follow_move->away (91-87-10 fit · 235-183-11 fwd); pin_price->home (5-12 fit · 15-25 fwd) |
+| Sat 17:00 | Seattle Seahawks @ Philadelphia Eagles | 1h\|ml | away | -480 | 270 | 302 |  | $5000 | -480 | follow_move->away (91-87-10 fit · 235-183-11 fwd); pin_price->home (5-12 fit · 15-25 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|total | over | 28.5 | 27.5 | 27.5 | 1.0 | $5000 | 100 | follow_move->over (91-87-10 fit · 235-183-11 fwd); pin_value->under (53-47 fit · 56-76 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|tt\|home | over | 14.5 | 14.5 | 13.5 | 1.0 | $3000 | -106 | fd_juice->over (37-40 fit · 78-72 fwd); pin_value->under (53-47 fit · 56-76 fwd) |
 | Sun 13:00 | Miami Dolphins @ Green Bay Packers | 1h\|ml | home | -600 | -500 | -484 |  | $500 | -600 | follow_move->home (91-87-10 fit · 235-183-11 fwd); pin_price->away (5-12 fit · 15-25 fwd) |
@@ -160,7 +147,7 @@ This is analysis, not picks.
 | Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|tt\|away | under | 8.5 | 9.5 | 9.5 | -1.0 | $500 | -106 | follow_move->under (91-87-10 fit · 235-183-11 fwd); pin_value->over (53-47 fit · 56-76 fwd) |
 | Sun 13:00 | Atlanta Falcons @ Washington Commanders | 1h\|tt\|away | over | 8.5 | 7.5 | 7.5 | 1.0 | $500 | -122 | follow_move->over (91-87-10 fit · 235-183-11 fwd); pin_value->under (53-47 fit · 56-76 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Tennessee Titans | 1h\|tt\|home | under | 10.5 | 12.5 | 12.5 | -2.0 | $500 | -115 | follow_move->under (91-87-10 fit · 235-183-11 fwd); pin_value->over (53-47 fit · 56-76 fwd) |
-| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|tt\|home | under | 12.5 | 13.5 | 13.5 | -1.0 | $500 | 108 | follow_move->under (91-87-10 fit · 235-183-11 fwd); pin_value->over (53-47 fit · 56-76 fwd) |
+| Sun 13:00 | New Orleans Saints @ Tampa Bay Buccaneers | 1h\|tt\|home | under | 12.5 | 13.5 | 13.5 | -1.0 | $500 | 106 | follow_move->under (91-87-10 fit · 235-183-11 fwd); pin_value->over (53-47 fit · 56-76 fwd) |
 | Sun 13:00 | Cleveland Browns @ New York Giants | 1h\|tt\|home | over | 10.5 | 9.5 | 9.5 | 1.0 | $500 | 114 | follow_move->over (91-87-10 fit · 235-183-11 fwd); pin_value->under (53-47 fit · 56-76 fwd) |
 | Sun 16:05 | New York Jets @ Arizona Cardinals | 1h\|spread | away | -3.5 | 2.5 | 1.5 | 2.0 | $500 | 100 | follow_move->away (91-87-10 fit · 235-183-11 fwd); pin_value->home (53-47 fit · 56-76 fwd) |
 | Sun 16:05 | New York Jets @ Arizona Cardinals | 1h\|total | under | 21.5 | 22.5 | 23.5 | -2.0 | $500 | -110 | follow_move->under (91-87-10 fit · 235-183-11 fwd); pin_value->over (53-47 fit · 56-76 fwd) |
