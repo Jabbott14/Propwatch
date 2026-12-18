@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-17T22:33Z
+Generated 2026-12-18T02:44Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-17T22:33Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 88
+open: 96
   2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-moneyline-away        ILST ML +310
   2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-spread-home           MURR -8.5 (-120)
   2026-12-17T23:00  LEAN       2026-12-17-cbb-ILST@MURR-total-over            Over 153.5 (-110)
@@ -73,6 +73,7 @@ open: 88
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-spread-home             Buffalo Bills -2.5 (-122)
+  2026-12-20T01:20  LEAN       2026-12-18-nfl-CHI@BUF-spread-home             Buffalo Bills -3 (-105)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
@@ -102,6 +103,9 @@ open: 88
   2026-12-20T18:00  CONVICTION 2026-12-17-nfl-JAX@HOU-total-under             Under 42.5 (-105)
   2026-12-20T18:00  LEAN       2026-12-17-nfl-NO@TB-moneyline-away            New Orleans Saints ML +240
   2026-12-20T18:00  CONVICTION 2026-12-17-nfl-NO@TB-total-under               Under 42.5 (-105)
+  2026-12-20T18:00  LEAN       2026-12-18-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +146
+  2026-12-20T18:00  LEAN       2026-12-18-nfl-JAX@HOU-spread-home             Houston Texans -3.5 (+100)
+  2026-12-20T18:00  CONVICTION 2026-12-18-nfl-JAX@HOU-total-under             Under 41.5 (-110)
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-105)
   2026-12-20T21:05  PIN-GAP    2026-12-17-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-115)
@@ -116,13 +120,17 @@ open: 88
   2026-12-20T21:25  LEAN       2026-12-16-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +168
   2026-12-20T21:25  LEAN       2026-12-16-nfl-DEN@LV-moneyline-home           Las Vegas Raiders ML +215
   2026-12-20T21:25  LEAN       2026-12-17-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +162
+  2026-12-20T21:25  LEAN       2026-12-18-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +172
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -196
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
   2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -220
   2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-total-under             Under 45.5 (-115)
   2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
+  2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
+  2026-12-25T01:15  LEAN       2026-12-18-nfl-SF@LAC-moneyline-home           Los Angeles Chargers ML +410
+  2026-12-25T01:15  LEAN       2026-12-18-nfl-SF@LAC-spread-home              Los Angeles Chargers +9.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
