@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-19T07:04Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-19T13:38Z by `props.py` in GitHub Actions. No Claude session.
 
-14194 FanDuel prop/period markets tracked this week; 3405 joined to a Pinnacle number.
+14196 FanDuel prop/period markets tracked this week; 3405 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -17,27 +17,56 @@ Generated 2026-12-19T07:04Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` is the only bucket backed by a positive forward cell. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (12)
-   Los Angeles Rams @ San Francisco 4 1st LA Rams TD Scorer          CJ Daniels             0 (1900) -> 0 (3300)  pin O/U 1.5/1.5  lim 250  19 chg
-   Dallas Cowboys @ Los Angeles Rams  1st LA Rams TD Scorer          CJ Daniels             0 (1700) -> 0 (1900)  pin O/U 1.5/1.5  lim 250  6 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 8th Drive - To Score a CJ Daniels             0 (7000) -> 0 (4000)  pin O/U 1.5/1.5  lim 250  5 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 1st Drive - To Score a CJ Daniels             0 (7500) -> 0 (8000)  pin O/U 1.5/1.5  lim 250  4 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 6th Drive - To Score a CJ Daniels             0 (7500) -> 0 (6000)  pin O/U 1.5/1.5  lim 250  3 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 7th Drive - To Score a CJ Daniels             0 (4500) -> 0 (10000)  pin O/U 1.5/1.5  lim 250  3 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 3rd Drive - To Score a CJ Daniels             0 (8000) -> 0 (5000)  pin O/U 1.5/1.5  lim 250  2 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 4th Drive - To Score a CJ Daniels             0 (8000) -> 0 (None)  pin O/U 1.5/1.5  lim 250  2 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 5th Drive - To Score a CJ Daniels             0 (8000) -> 0 (12500)  pin O/U 1.5/1.5  lim 250  2 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 9th Drive - To Score a CJ Daniels             0 (5000) -> 0 (4500)  pin O/U 1.5/1.5  lim 250  2 chg
-   Los Angeles Rams @ San Francisco 4 LA Rams 2nd Drive - To Score a CJ Daniels             0 (5500) -> 0 (5500)  pin O/U 1.5/1.5  lim 250  1 chg
-   Dallas Cowboys @ Los Angeles Rams  LA Rams 1st Drive - To Score a CJ Daniels             0 (4500) -> 0 (4500)  pin O/U 1.5/1.5  lim 250  1 chg
-
-## MOVING (0)
+## PIN LEADING (0)
    none
 
-## HELD, JUICE DRIFTING (0)
-   none
+## MOVING (38)
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Rushing + Re Zach Charbonnet Over   91.5 (-115) -> 85.5 (-113)  pin O/U None/None  lim None  22 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Rushing + Re Zach Charbonnet Under  91.5 (-113) -> 85.5 (-113)  pin O/U None/None  lim None  22 chg
+   Seattle Seahawks @ Philadelphia Ea 1st Half Total Touchdowns      Over                   1.5 (-205) -> 2.5 (166)  pin O/U None/None  lim None  15 chg
+   Seattle Seahawks @ Philadelphia Ea 2nd Half SEA Seahawks Total Po Over                   11.5 (-113) -> 11.5 (-115)  pin O/U None/None  lim None  14 chg
+   Seattle Seahawks @ Philadelphia Ea 2nd Half SEA Seahawks Total Po Under                  11.5 (-113) -> 11.5 (-111)  pin O/U None/None  lim None  14 chg
+   Seattle Seahawks @ Philadelphia Ea 1st Half Total Touchdowns      Under                  1.5 (156) -> 2.5 (-215)  pin O/U None/None  lim None  11 chg
+   Seattle Seahawks @ Philadelphia Ea 2nd Half Spread                Seattle Seahawks       -4.5 (-110) -> -5.5 (-105)  pin O/U None/None  lim None  8 chg
+   Seattle Seahawks @ Philadelphia Ea 2nd Half Spread                Philadelphia Eagles    4.5 (-110) -> 5.5 (-115)  pin O/U None/None  lim None  8 chg
+   New Orleans Saints @ Tampa Bay Buc 1st Half TB Buccaneers Total P Over                   13.5 (-113) -> 13.5 (108)  pin O/U None/None  lim None  8 chg
+   New Orleans Saints @ Tampa Bay Buc 1st Half TB Buccaneers Total P Under                  13.5 (-113) -> 13.5 (-138)  pin O/U None/None  lim None  8 chg
+   Seattle Seahawks @ Philadelphia Ea Sam Darnold - Passing Yds      Sam Darnold Over       224.5 (-114) -> 210.5 (-113)  pin O/U None/None  lim None  8 chg
+   Seattle Seahawks @ Philadelphia Ea Sam Darnold - Passing Yds      Sam Darnold Under      224.5 (-114) -> 210.5 (-113)  pin O/U None/None  lim None  8 chg
+   New Orleans Saints @ Tampa Bay Buc 2nd Half Spread                New Orleans Saints     3.5 (-125) -> 3.5 (-125)  pin O/U None/None  lim None  7 chg
+   New Orleans Saints @ Tampa Bay Buc 2nd Half Spread                Tampa Bay Buccaneers   -3.5 (105) -> -3.5 (105)  pin O/U None/None  lim None  7 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Total Recept Zach Charbonnet Over   2.5 (116) -> 1.5 (-188)  pin O/U None/None  lim None  6 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Total Recept Zach Charbonnet Under  2.5 (-154) -> 1.5 (140)  pin O/U None/None  lim None  6 chg
+   Seattle Seahawks @ Philadelphia Ea Joe Milton III - Passing Yds   Joe Milton III Over    175.5 (-114) -> 167.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Joe Milton III - Passing Yds   Joe Milton III Under   175.5 (-114) -> 167.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Receiving Yd Zach Charbonnet Over   12.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Charbonnet - Receiving Yd Zach Charbonnet Under  12.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   New York Jets @ Arizona Cardinals  Kedon Slovis - Rushing Yds     Kedon Slovis Over      8.5 (-108) -> 9.5 (-125)  pin O/U None/None  lim None  5 chg
+   New York Jets @ Arizona Cardinals  Kedon Slovis - Rushing Yds     Kedon Slovis Under     8.5 (-120) -> 9.5 (-104)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Elijah Moore - Receiving Yds   Elijah Moore Over      10.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Elijah Moore - Receiving Yds   Elijah Moore Under     10.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Eli Stowers - Receiving Yds    Eli Stowers Over       13.5 (-114) -> 13.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Philadelphia Ea Eli Stowers - Receiving Yds    Eli Stowers Under      13.5 (-114) -> 13.5 (-113)  pin O/U None/None  lim None  5 chg
+   New Orleans Saints @ Tampa Bay Buc Jalen McMillan - Receiving Yds Jalen McMillan Over    17.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  4 chg
+   New Orleans Saints @ Tampa Bay Buc Jalen McMillan - Receiving Yds Jalen McMillan Under   17.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Ertz - Receiving Yds      Zach Ertz Over         8.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Philadelphia Ea Zach Ertz - Receiving Yds      Zach Ertz Under        8.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Philadelphia Ea Joe Milton III - Rushing Yds   Joe Milton III Over    17.5 (-114) -> 18.5 (-113)  pin O/U None/None  lim None  3 chg
+   Seattle Seahawks @ Philadelphia Ea Joe Milton III - Rushing Yds   Joe Milton III Under   17.5 (-114) -> 18.5 (-113)  pin O/U None/None  lim None  3 chg
+   New York Jets @ Arizona Cardinals  Braelon Allen - Rushing + Rece Braelon Allen Over     72.5 (-114) -> 70.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Braelon Allen - Rushing + Rece Braelon Allen Under    72.5 (-114) -> 70.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Braelon Allen - Rushing Yds    Braelon Allen Over     59.5 (-114) -> 57.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Jets @ Arizona Cardinals  Braelon Allen - Rushing Yds    Braelon Allen Under    59.5 (-114) -> 57.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Tampa Bay Buc Baker Mayfield - Passing Yds   Baker Mayfield Over    234.5 (-114) -> 231.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Tampa Bay Buc Baker Mayfield - Passing Yds   Baker Mayfield Under   234.5 (-114) -> 231.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (620)
+## HELD, JUICE DRIFTING (4)
+   New Orleans Saints @ Tampa Bay Buc Josh Williams - Total Receptio Josh Williams Over     1.5 (-198) -> 1.5 (-158)  pin O/U None/None  lim None  4 chg
+   New Orleans Saints @ Tampa Bay Buc Josh Williams - Total Receptio Josh Williams Under    1.5 (146) -> 1.5 (118)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Philadelphia Ea Tory Horton - Receiving Yds    Tory Horton Over       0.5 (-102) -> 0.5 (-102)  pin O/U None/None  lim None  3 chg
+   Seattle Seahawks @ Philadelphia Ea Tory Horton - Receiving Yds    Tory Horton Under      0.5 (-128) -> 0.5 (-125)  pin O/U None/None  lim None  3 chg
+
+## RETRACED (626)
    New Orleans Saints @ Carolina Pant Spread                         New Orleans Saints     5.5 (-110) -> 17.5 (-1100)  pin O/U None/None  lim None  62 chg
    New Orleans Saints @ Carolina Pant Spread                         Carolina Panthers      -5.5 (-110) -> -17.5 (550)  pin O/U None/None  lim None  62 chg
    Tampa Bay Buccaneers @ Baltimore R Total Points                   Over                   43.5 (-108) -> 59.5 (136)  pin O/U None/None  lim None  55 chg
