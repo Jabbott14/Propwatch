@@ -1,4 +1,34 @@
 {
+ "401874295": {
+  "as": 21,
+  "away": "Indiana Hoosiers",
+  "away_abbr": "IU",
+  "away_grp": null,
+  "date": "2026-12-19T01:00Z",
+  "h1a": 14,
+  "h1h": 28,
+  "h2a": 7,
+  "h2h": 3,
+  "home": "BYU Cougars",
+  "home_abbr": "BYU",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": false,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   14,
+   7,
+   0
+  ],
+  "qh": [
+   14,
+   14,
+   0,
+   3
+  ]
+ },
  "401874405": {
   "as": 42,
   "away": "UConn Huskies",
