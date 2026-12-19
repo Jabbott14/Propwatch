@@ -1,16 +1,15 @@
 # NFL injuries
 
-Fetched 2026-12-19 15:13 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-19 18:23 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Carson Beck** -- Questionable (Beck (back) is listed as questionable for Sunday's contest against the Jets, Zach Gershman of the Cardinals' official site reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.)
-- Jacksonville Jaguars: **Trevor Lawrence** -- Out (According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports.)
+- Jacksonville Jaguars: **Trevor Lawrence** -- Out (The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports.)
 - Los Angeles Chargers: **Jake Browning** -- Out (Browning (coach's decision) is inactive but will serve as the Chargers' emergency third quarterback for Thursday's game versus San Francisco.)
-- Miami Dolphins: **Malik Willis** -- Injured Reserve (Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.)
 - New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.)
-- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.)
+- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so "in the next week or two," Jeff Nowak of The Big 870 New Orleans reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.)
 - San Francisco 49ers: **Kurtis Rourke** -- Out (inactive)
@@ -59,9 +58,9 @@ Fetched 2026-12-19 15:13 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Aireontae Ersery | OT | Questionable | Ersery (groin) is questionable for Sunday's game against the Jaguars. |
 | Houston Texans | Trent Brown | OT | Questionable | Brown (finger) is questionable for Sunday's game against the Jaguars. |
 | Indianapolis Colts | Drew Ogletree | TE | Out | Ogletree (knee) has been ruled out for Sunday's game against the Titans. |
-| Indianapolis Colts | Will Mallory | TE | Out | Mallory (hamstring) has been ruled out for Sunday's game against the Titans. |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports. |
-| Jacksonville Jaguars | Trevor Lawrence | QB | Out | According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports. |
+| Indianapolis Colts | Will Mallory | TE | Injured Reserve | Mallory (hamstring) has been ruled out for Sunday's game against the Titans. |
+| Jacksonville Jaguars | Trevor Lawrence | QB | Out | The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports. |
 | Kansas City Chiefs | Jaydn Ott | RB | Questionable | Ott (illness) did not participate in Friday's practice, Matt Derrick of ChiefsDigest.com reports. |
 | Kansas City Chiefs | Jaylon Moore | OT | Questionable | questionable |
 | Las Vegas Raiders | Jack Bech | WR | Questionable | Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports. |
@@ -73,7 +72,6 @@ Fetched 2026-12-19 15:13 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, but he "wouldn't rule out next week," Gary Klein of the Los Angeles Times reports. |
 | Los Angeles Rams | Puka Nacua | WR | Injured Reserve | Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
-| Miami Dolphins | Malik Willis | QB | Injured Reserve | Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports. |
 | Miami Dolphins | Chukwuebuka Godrick | OT | Injured Reserve | The Dolphins placed Godrick (elbow) on injured reserve Monday. |
 | Miami Dolphins | Ollie Gordon II | RB | Questionable | Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports. |
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
@@ -83,7 +81,7 @@ Fetched 2026-12-19 15:13 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Caleb Lomu | OT | Doubtful | Lomu (knee) is expected to miss time moving forward, Ian Rapoport of NFL Network reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) was listed as a limited participant on Friday's injury report. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
-| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. |
+| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports. |
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. |
 | New England Patriots | DeMario Douglas | WR | Questionable | Douglas (ankle) remained limited in Friday's practice. |
 | New England Patriots | Matt Pryor | OT | Questionable | questionable |

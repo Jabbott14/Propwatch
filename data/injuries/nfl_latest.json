@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T15:13:59.955558+00:00",
+ "fetched": "2026-12-19T18:23:37.416981+00:00",
  "n": 800,
  "rows": [
   {
@@ -604,19 +604,19 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "Greg Rousseau",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports.",
+   "date": "2026-12-19T16:09Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "Keleki Latu",
    "pos": "TE",
    "status": "Out",
    "detail": "Latu (thumb) has been ruled out for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",
    "date": "2026-12-17T18:27Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Greg Rousseau",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Rousseau (knee) is questionable for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",
-   "date": "2026-12-17T18:25Z"
   },
   {
    "team": "Buffalo Bills",
@@ -2604,9 +2604,25 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Micheal Clemons",
+   "pos": "DE",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T17:07Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "Spencer Shrader",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "The Colts signed Shrader to a contract extension Saturday, JJ Stankevitz of the team's official site reports.",
+   "date": "2026-12-19T17:05Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Justin Walley",
    "pos": "CB",
-   "status": "Questionable",
+   "status": "Active",
    "detail": "Walley (hip) is listed as questionable for Sunday's game against Tennessee.",
    "date": "2026-12-19T00:48Z"
   },
@@ -2638,7 +2654,7 @@
    "team": "Indianapolis Colts",
    "player": "Will Mallory",
    "pos": "TE",
-   "status": "Out",
+   "status": "Injured Reserve",
    "detail": "Mallory (hamstring) has been ruled out for Sunday's game against the Titans.",
    "date": "2026-12-18T22:23Z"
   },
@@ -2697,14 +2713,6 @@
    "status": "Active",
    "detail": "Giddens rushed three times for three yards and caught one pass for five yards on one target in Sunday's 27-0 win over the Eagles.",
    "date": "2026-12-16T02:56Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Spencer Shrader",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Shrader went 2-for-4 on field-goal tries and made all three of his PATs during Sunday's 27-0 win over the Eagles.",
-   "date": "2026-12-15T01:51Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -2788,19 +2796,19 @@
   },
   {
    "team": "Indianapolis Colts",
-   "player": "Micheal Clemons",
-   "pos": "DE",
-   "status": "Injured Reserve",
-   "detail": "The Colts have downgraded Clemons (toe) to out ahead of Sunday's game in Philadelphia.",
-   "date": "2026-12-13T00:22Z"
-  },
-  {
-   "team": "Indianapolis Colts",
    "player": "Jalen Travis",
    "pos": "OT",
    "status": "Active",
    "detail": "Travis (knee) was a full participant in Wednesday's practice.",
    "date": "2026-12-10T02:04Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
+   "player": "Trevor Lawrence",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "The Jaguars are \"hopeful\" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports.",
+   "date": "2026-12-19T17:17Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -2865,14 +2873,6 @@
    "status": "Active",
    "detail": "Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com reports.",
    "date": "2026-12-18T15:59Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Trevor Lawrence",
-   "pos": "QB",
-   "status": "Out",
-   "detail": "According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports.",
-   "date": "2026-12-18T15:42Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -3804,6 +3804,14 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Malik Willis",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-19T18:05Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Will Kacmarek",
    "pos": "TE",
    "status": "Active",
@@ -3857,14 +3865,6 @@
    "status": "Questionable",
    "detail": "Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",
    "date": "2026-12-18T21:17Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Malik Willis",
-   "pos": "QB",
-   "status": "Injured Reserve",
-   "detail": "Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",
-   "date": "2026-12-18T21:16Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Tommy DeVito",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports.",
+   "date": "2026-12-19T16:59Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Marcus Jones",
    "pos": "CB",
    "status": "Active",
@@ -4225,14 +4233,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T21:41Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Tommy DeVito",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",
-   "date": "2026-12-18T21:35Z"
   },
   {
    "team": "New England Patriots",
@@ -4408,7 +4408,7 @@
    "pos": "WR",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-19T15:01Z"
+   "date": "2026-12-19T18:13Z"
   },
   {
    "team": "New Orleans Saints",
