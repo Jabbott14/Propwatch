@@ -28,5 +28,35 @@
    7,
    10
   ]
+ },
+ "401874406": {
+  "as": 27,
+  "away": "Cincinnati Bearcats",
+  "away_abbr": "CIN",
+  "away_grp": null,
+  "date": "2026-12-18T19:30Z",
+  "h1a": 3,
+  "h1h": 13,
+  "h2a": 24,
+  "h2h": 24,
+  "home": "Alabama Crimson Tide",
+  "home_abbr": "ALA",
+  "home_grp": null,
+  "hs": 37,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   3,
+   14,
+   10
+  ],
+  "qh": [
+   6,
+   7,
+   14,
+   10
+  ]
  }
 }
