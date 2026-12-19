@@ -1,0 +1,67 @@
+{
+ "401909540": {
+  "as": 60,
+  "away": "Providence Friars",
+  "away_abbr": "PROV",
+  "date": "2026-12-19T17:00Z",
+  "h1a": 22,
+  "h1h": 38,
+  "home": "Syracuse Orange",
+  "home_abbr": "SYR",
+  "hs": 80,
+  "neutral": true,
+  "ot": false
+ },
+ "401909793": {
+  "as": 90,
+  "away": "Kansas Jayhawks",
+  "away_abbr": "KU",
+  "date": "2026-12-19T17:00Z",
+  "h1a": 40,
+  "h1h": 34,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 82,
+  "neutral": true,
+  "ot": false
+ },
+ "401911268": {
+  "as": 67,
+  "away": "Mercyhurst Lakers",
+  "away_abbr": "MERC",
+  "date": "2026-12-19T17:00Z",
+  "h1a": 29,
+  "h1h": 34,
+  "home": "St. Bonaventure Bonnies",
+  "home_abbr": "SBU",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401919741": {
+  "as": 53,
+  "away": "Chicago State Cougars",
+  "away_abbr": "CHST",
+  "date": "2026-12-19T17:00Z",
+  "h1a": 19,
+  "h1h": 34,
+  "home": "South Dakota Coyotes",
+  "home_abbr": "SDAK",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401920571": {
+  "as": 69,
+  "away": "Seton Hall Pirates",
+  "away_abbr": "HALL",
+  "date": "2026-12-19T17:00Z",
+  "h1a": 27,
+  "h1h": 36,
+  "home": "Georgetown Hoyas",
+  "home_abbr": "GTWN",
+  "hs": 66,
+  "neutral": false,
+  "ot": false
+ }
+}
