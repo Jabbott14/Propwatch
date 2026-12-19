@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-19 19:17 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-19 19:21 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -36,7 +36,7 @@ Fetched 2026-12-19 19:17 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Stephen Carlson | TE | Injured Reserve | The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. |
-| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. |
+| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. |
 | Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
 | Dallas Cowboys | KaVontae Turpin | WR | Questionable | Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Jake Ferguson | TE | Questionable | Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports. |

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T19:17:44.503063+00:00",
+ "fetched": "2026-12-19T19:21:50.927599+00:00",
  "n": 800,
  "rows": [
   {
@@ -1404,14 +1404,6 @@
   },
   {
    "team": "Cleveland Browns",
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants.",
-   "date": "2026-12-19T19:07Z"
-  },
-  {
-   "team": "Cleveland Browns",
    "player": "Mike Hall Jr.",
    "pos": "DT",
    "status": "Out",
@@ -1465,6 +1457,14 @@
    "status": "Active",
    "detail": "With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sanders is again expected to handle lead-back duties for Cleveland, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
    "date": "2026-12-18T18:58Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",
+   "date": "2026-12-18T18:25Z"
   },
   {
    "team": "Cleveland Browns",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Patrick Mahomes",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) \"will be able to do everything\" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports.",
+   "date": "2026-12-19T19:16Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Bryson Eason",
    "pos": "DT",
    "status": "Questionable",
@@ -3033,14 +3041,6 @@
    "status": "Questionable",
    "detail": "Bassa (ankle) was limited in practice Thursday.",
    "date": "2026-12-17T22:07Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Patrick Mahomes",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Mahomes (knee/hamstring) was listed as a full participant in Thursday's practice.",
-   "date": "2026-12-17T21:35Z"
   },
   {
    "team": "Kansas City Chiefs",
