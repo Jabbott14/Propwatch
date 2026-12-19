@@ -1,6 +1,6 @@
 # NFL period scorecard — halves, quarters, team totals
 
-Generated 2026-12-19 19:17 UTC. 954 graded period markets.
+Generated 2026-12-19 22:40 UTC. 954 graded period markets.
 
 ## Read this first: fit vs forward
 
