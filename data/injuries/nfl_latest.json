@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T00:53:58.618827+00:00",
+ "fetched": "2026-12-19T00:55:38.792238+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,6 +404,22 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Mike Green",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Green (foot) is officially listed as questionable for Sunday's game against the Steelers.",
+   "date": "2026-12-19T00:38Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Nnamdi Madubuike",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Madubuike (hamstring) does not carry an injury designation into Sunday's game against the Steelers.",
+   "date": "2026-12-19T00:37Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Riley Patterson",
    "pos": "PK",
    "status": "Active",
@@ -436,14 +452,6 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Nnamdi Madubuike",
-   "pos": "DT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T20:33Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Zay Flowers",
    "pos": "WR",
    "status": "Active",
@@ -473,14 +481,6 @@
    "status": "Out",
    "detail": "out",
    "date": "2026-12-18T18:37Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Mike Green",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Green (foot) did not practice Thursday, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-   "date": "2026-12-17T21:51Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Justin Walley",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Walley (hip) is listed as questionable for Sunday's game against Tennessee.",
+   "date": "2026-12-19T00:48Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Johnathan Edwards",
    "pos": "CB",
    "status": "Questionable",
@@ -2641,14 +2649,6 @@
    "status": "Active",
    "detail": "McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.",
    "date": "2026-12-18T20:39Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Justin Walley",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-18T20:37Z"
   },
   {
    "team": "Indianapolis Colts",
