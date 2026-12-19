@@ -8256,6 +8256,26 @@
   "why_lean": "band C: weighted ROI below +20%"
  },
  {
+  "id": "2026-12-19-nfl-SEA@PHI-moneyline-home",
+  "given": "2026-12-19T15:11Z",
+  "sport": "nfl",
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "kickoff": "2026-12-19T22:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Philadelphia Eagles",
+  "pick": "Philadelphia Eagles ML +520",
+  "line": null,
+  "price": 520,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 442",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+0.5",
+  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-19-cbb-COLO@PUR-spread-home",
   "given": "2026-12-19T09:41Z",
   "sport": "cbb",

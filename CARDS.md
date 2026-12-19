@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-19T09:41Z
+Generated 2026-12-19T15:11Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-19T09:41Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 125
+open: 126
   2026-12-19T17:00  LEAN       2026-12-19-cbb-KU@OSU-total-under              Under 159.5 (-110)
   2026-12-19T17:00  LEAN       2026-12-19-cbb-MHU@SBON-total-under            Under 133.5 (-110)
   2026-12-19T17:00  LEAN       2026-12-19-cbb-PROV@SYR-spread-home            SYR +3.5 (-120)
@@ -76,6 +76,7 @@ open: 125
   2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
   2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-spread-away            GONZ +0.5 (-104)
   2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-total-over             Over 148.5 (-115)
+  2026-12-19T22:00  LEAN       2026-12-19-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +520
   2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-spread-home            PUR -6.5 (-120)
   2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-total-over             Over 140.5 (-110)
   2026-12-19T23:00  LEAN       2026-12-19-cbb-DAY@LIB-spread-away             DAY +1.5 (-120)
