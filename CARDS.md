@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-19T02:40Z
+Generated 2026-12-19T09:38Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-19T02:40Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 117
+open: 119
   2026-12-18T22:30  LEAN       2026-12-17-cbb-MIZZ@IND-total-under            Under 150.5 (-110)
   2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-moneyline-home         IND ML -450
   2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-total-under            Under 149.5 (-110)
@@ -119,6 +119,7 @@ open: 117
   2026-12-20T18:00  LEAN       2026-12-19-nfl-JAX@HOU-spread-home             Houston Texans -3.5 (-115)
   2026-12-20T18:00  CONVICTION 2026-12-19-nfl-JAX@HOU-total-under             Under 40.5 (-115)
   2026-12-20T18:00  LEAN       2026-12-19-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-105)
+  2026-12-20T18:00  LEAN       2026-12-19-nfl-NO@TB-moneyline-away            New Orleans Saints ML +250
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-105)
   2026-12-20T21:05  PIN-GAP    2026-12-17-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-115)
@@ -142,6 +143,7 @@ open: 117
   2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
+  2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
   2026-12-26T01:00  LEAN       2026-12-19-cbb-BEL@BRAD-total-under            Under 130.5 (-105)
   2026-12-26T01:00  LEAN       2026-12-19-cbb-HP@LSU-spread-away              HP +7.5 (-102)

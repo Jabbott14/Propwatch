@@ -8634,6 +8634,26 @@
   "why_lean": "market gate: spread has no forward record"
  },
  {
+  "id": "2026-12-19-nfl-NO@TB-moneyline-away",
+  "given": "2026-12-19T09:37Z",
+  "sport": "nfl",
+  "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+  "kickoff": "2026-12-20T18:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "New Orleans Saints",
+  "pick": "New Orleans Saints ML +250",
+  "line": null,
+  "price": 250,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 250",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-16-nfl-NYJ@ARI-moneyline-away",
   "given": "2026-12-16T05:14Z",
   "sport": "nfl",
@@ -9092,6 +9112,26 @@
   "result": null,
   "retrace": null,
   "why_lean": "market gate: spread has no forward record"
+ },
+ {
+  "id": "2026-12-19-nfl-DET@MIN-total-under",
+  "given": "2026-12-19T09:37Z",
+  "sport": "nfl",
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "kickoff": "2026-12-21T01:20:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 44.5 (-104)",
+  "line": 44.5,
+  "price": -104,
+  "group": "CONVICTION",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 44.5",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  },
  {
   "id": "2026-12-16-nfl-NE@KC-total-under",
