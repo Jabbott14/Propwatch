@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-19 18:23 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-19 19:17 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -9,7 +9,7 @@ Fetched 2026-12-19 18:23 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Jacksonville Jaguars: **Trevor Lawrence** -- Out (The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports.)
 - Los Angeles Chargers: **Jake Browning** -- Out (Browning (coach's decision) is inactive but will serve as the Chargers' emergency third quarterback for Thursday's game versus San Francisco.)
 - New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.)
-- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports.)
+- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so "in the next week or two," Jeff Nowak of The Big 870 New Orleans reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.)
 - San Francisco 49ers: **Kurtis Rourke** -- Out (inactive)
@@ -36,7 +36,7 @@ Fetched 2026-12-19 18:23 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Stephen Carlson | TE | Injured Reserve | The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. |
-| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. |
+| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. |
 | Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
 | Dallas Cowboys | KaVontae Turpin | WR | Questionable | Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Jake Ferguson | TE | Questionable | Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports. |
@@ -78,10 +78,10 @@ Fetched 2026-12-19 18:23 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports. |
 | Minnesota Vikings | T.J. Hockenson | TE | Questionable | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
-| New England Patriots | Caleb Lomu | OT | Doubtful | Lomu (knee) is expected to miss time moving forward, Ian Rapoport of NFL Network reports. |
+| New England Patriots | Caleb Lomu | OT | Out | out |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) was listed as a limited participant on Friday's injury report. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
-| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports. |
+| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. |
 | New England Patriots | DeMario Douglas | WR | Questionable | Douglas (ankle) remained limited in Friday's practice. |
 | New England Patriots | Matt Pryor | OT | Questionable | questionable |
