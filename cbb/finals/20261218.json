@@ -12,6 +12,32 @@
   "neutral": true,
   "ot": false
  },
+ "401911284": {
+  "as": 91,
+  "away": "Binghamton Bearcats",
+  "away_abbr": "BING",
+  "date": "2026-12-18T23:30Z",
+  "h1a": 53,
+  "h1h": 50,
+  "home": "Niagara Purple Eagles",
+  "home_abbr": "NIA",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401911353": {
+  "as": 88,
+  "away": "Grand Canyon Lopes",
+  "away_abbr": "GCU",
+  "date": "2026-12-18T23:00Z",
+  "h1a": 39,
+  "h1h": 38,
+  "home": "Florida Gators",
+  "home_abbr": "FLA",
+  "hs": 92,
+  "neutral": true,
+  "ot": false
+ },
  "401911386": {
   "as": 65,
   "away": "Piedmont Lions",
@@ -100,6 +126,19 @@
   "home": "UIC Flames",
   "home_abbr": "UIC",
   "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401925902": {
+  "as": 72,
+  "away": "Virginia Lynchburg Dragons",
+  "away_abbr": "VUL",
+  "date": "2026-12-19T00:00Z",
+  "h1a": 38,
+  "h1h": 61,
+  "home": "Norfolk State Spartans",
+  "home_abbr": "NORF",
+  "hs": 124,
   "neutral": false,
   "ot": false
  },
