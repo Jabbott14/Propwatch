@@ -259,6 +259,32 @@
   "neutral": false,
   "ot": false
  },
+ "401922035": {
+  "as": 71,
+  "away": "Pepperdine Waves",
+  "away_abbr": "PEPP",
+  "date": "2026-12-19T02:00Z",
+  "h1a": 32,
+  "h1h": 28,
+  "home": "Montana Grizzlies",
+  "home_abbr": "MONT",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
+ "401922267": {
+  "as": 52,
+  "away": "Northwest Indian RedHawks",
+  "away_abbr": "NWIC",
+  "date": "2026-12-19T02:00Z",
+  "h1a": 21,
+  "h1h": 52,
+  "home": "Idaho Vandals",
+  "home_abbr": "IDHO",
+  "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
  "401922514": {
   "as": 75,
   "away": "Belmont Bruins",
@@ -362,6 +388,19 @@
   "hs": 93,
   "neutral": false,
   "ot": true
+ },
+ "401925952": {
+  "as": 79,
+  "away": "Weber State Wildcats",
+  "away_abbr": "WEB",
+  "date": "2026-12-19T02:00Z",
+  "h1a": 41,
+  "h1h": 54,
+  "home": "UC Santa Barbara Gauchos",
+  "home_abbr": "UCSB",
+  "hs": 103,
+  "neutral": false,
+  "ot": false
  },
  "401926150": {
   "as": 70,
