@@ -138701,5 +138701,153 @@
     "units": 0.465
    }
   }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "jaxon smithnjigba",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 0.5,
+    "odds": {
+     "over": -150,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5479,
+    "td_open_odds": -120,
+    "td_move_pp": 5.5
+   },
+   "early": {
+    "t": "2026-12-14T2239Z",
+    "line": 0.5,
+    "odds": {
+     "over": -120,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -120,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -150,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "aj barner",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 0.5,
+    "odds": {
+     "over": 125,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3879,
+    "td_open_odds": 210,
+    "td_move_pp": 12.2
+   },
+   "early": {
+    "t": "2026-12-14T2239Z",
+    "line": 0.5,
+    "odds": {
+     "over": 220,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 210,
+    "td_move_pp": -1.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "joe milton iii",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 0.5,
+    "odds": {
+     "over": 450,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1857,
+    "edge_pct": 2.13,
+    "td_open_odds": 550,
+    "td_move_pp": 2.8
+   },
+   "early": {
+    "t": "2026-12-14T2239Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 450,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]

@@ -1,10 +1,10 @@
 # NFL prop scorecard
 
-Generated 2026-12-19 19:23 UTC. 2746 graded props (305 had no nflverse result and are not graded).
+Generated 2026-12-19 22:40 UTC. 2749 graded props (344 had no nflverse result and are not graded).
 
 ## Read this first: fit vs forward
 
-**890 props before 2026-11-17 (fit) · 1856 on or after it (forward).**
+**890 props before 2026-11-17 (fit) · 1859 on or after it (forward).**
 
 Every signal and threshold here was chosen by looking at the props before
 2026-11-17. `pin_lead` read 17-8 on Nov 15 and 22-22 a week later; the only
@@ -31,7 +31,7 @@ price moves 12+ cents one way. Break-even at -110 is 52.4%.
 numbers never move. **CLV price** is the real one: percentage points of implied
 probability gained on the taken side between the early read and the close.
 
-Base rate: the over hit **46.9%** of 2746 graded props, but `expected %`
+Base rate: the over hit **46.9%** of 2749 graded props, but `expected %`
 uses **each stat's own rate**, not that pooled one. A yardage over is near a coin
 flip; an anytime-TD over 0.5 is a longshot. Scored against one pooled number every
 anytime-TD signal would be charged an expectation it could never meet:
@@ -39,7 +39,7 @@ anytime-TD signal would be charged an expectation it could never meet:
 - **recv_yds**: over hit 52.0% of 922
 - **receptions**: over hit 47.0% of 771
 - **rush_yds**: over hit 48.8% of 457
-- **anytime_td**: over hit 22.4% of 286
+- **anytime_td**: over hit 22.1% of 289
 - **pass_yds**: over hit 57.6% of 172
 - **pass_tds**: over hit 44.2% of 138
 
@@ -47,35 +47,35 @@ Proposals appear at 50 decided props. Nothing changes automatically.
 
 # FORWARD (out-of-sample — this is the evidence)
 
-Props for games kicking off on or after 2026-11-17. n=1856, over rate 47.8% of 1856.
+Props for games kicking off on or after 2026-11-17. n=1859, over rate 47.8% of 1859.
 
 ## EARLY  (fwd)
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV pts | CLV price | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pin_value | 3-1 | 75.0 | 51.2 | 23.8 | +1.65 | 41.2 | 0.5 | -0.05 | 0.0 | keep collecting (4/50) |
-| pin_price | 1-2 | 33.3 | 40.3 | -7.0 | -1.02 | -34.0 | 0.0 | 3.6 | 66.7 | keep collecting (3/50) |
+| pin_price | 1-2 | 33.3 | 40.3 | -6.9 | -1.02 | -34.0 | 0.0 | 3.6 | 66.7 | keep collecting (3/50) |
 | fd_move | 54-38 | 58.7 | 51.1 | 7.6 | +11.68 | 12.7 | 0.87 | 0.22 | 5.4 | no edge shown yet |
 | fd_juice | 29-23 | 55.8 | 50.0 | 5.7 | +0.35 | 0.7 | 0.06 | -0.27 | 42.3 | no edge shown yet |
-| td_steam | 0-1 | 0.0 | 19.7 | -19.7 | -1.0 | -100.0 | 0.0 | 0.0 | 0.0 | keep collecting (1/50) |
+| td_steam | 0-1 | 0.0 | 19.5 | -19.5 | -1.0 | -100.0 | 0.0 | 0.0 | 0.0 | keep collecting (1/50) |
 
 ## CLOSE  (fwd)
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV pts | CLV price | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pin_value | 216-221 | 49.4 | 50.1 | -0.7 | -34.95 | -8.0 |  |  |  | no edge shown yet |
-| pin_price | 60-168 | 26.3 | 32.0 | -5.6 | -63.19 | -27.7 |  |  |  | DROP: below break-even |
+| pin_price | 60-169 | 26.2 | 31.7 | -5.5 | -64.19 | -28.0 |  |  |  | DROP: below break-even |
 | fd_move | 513-519 | 49.7 | 49.7 | 0.0 | -54.07 | -5.2 |  |  |  | DROP: below break-even |
 | fd_juice | 284-228 | 55.5 | 50.2 | 5.3 | -7.02 | -1.4 |  |  |  | no edge shown yet |
 | pin_lead | 65-55 | 54.2 | 50.5 | 3.7 | +2.1 | 1.7 |  |  |  | no edge shown yet |
-| td_steam | 24-58 | 29.3 | 19.7 | 9.5 | +3.99 | 4.9 |  |  |  | DROP: below break-even |
+| td_steam | 24-60 | 28.6 | 19.5 | 9.1 | +1.99 | 2.4 |  |  |  | DROP: below break-even |
 | fd_move+pin_value | 54-55 | 49.5 | 49.9 | -0.4 | -7.21 | -6.6 |  |  |  | no edge shown yet |
 | pin_lead+pin_value | 36-35 | 50.7 | 50.2 | 0.5 | -4.53 | -6.4 |  |  |  | no edge shown yet |
 | fd_juice+pin_price | 4-6 | 40.0 | 49.6 | -9.6 | -2.49 | -24.9 |  |  |  | keep collecting (10/50) |
 | fd_move+pin_price | 8-8 | 50.0 | 50.6 | -0.6 | -0.93 | -5.8 |  |  |  | keep collecting (16/50) |
 | fd_juice+pin_lead | 1-1 | 50.0 | 49.1 | 0.9 | -0.42 | -21.0 |  |  |  | keep collecting (2/50) |
 | fd_juice+pin_value | 1-1 | 50.0 | 49.1 | 0.9 | -0.42 | -21.0 |  |  |  | keep collecting (2/50) |
-| pin_price+td_steam | 0-2 | 0.0 | 19.7 | -19.7 | -2.0 | -100.0 |  |  |  | keep collecting (2/50) |
+| pin_price+td_steam | 0-2 | 0.0 | 19.5 | -19.5 | -2.0 | -100.0 |  |  |  | keep collecting (2/50) |
 | pin_lead+pin_price | 1-0 | 100.0 | 53.7 | 46.3 | +0.89 | 88.5 |  |  |  | keep collecting (1/50) |
 
 # FIT (in-sample — this is the hypothesis)
@@ -119,28 +119,28 @@ chosen on with the props testing them.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV pts | CLV price | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pin_value | 20-13 | 60.6 | 50.5 | 10.1 | +4.45 | 13.5 | -0.42 | -0.03 | 0.0 | keep collecting (33/50) |
-| pin_price | 7-5 | 58.3 | 38.9 | 19.4 | +5.07 | 42.3 | 0.0 | 1.27 | 50.0 | keep collecting (12/50) |
+| pin_price | 7-5 | 58.3 | 38.8 | 19.5 | +5.07 | 42.3 | 0.0 | 1.27 | 50.0 | keep collecting (12/50) |
 | fd_move | 71-45 | 61.2 | 50.3 | 10.9 | +19.52 | 16.8 | 1.37 | 0.14 | 4.3 | PROMOTE: beats break-even and its own base rate |
 | fd_juice | 43-27 | 61.4 | 50.0 | 11.5 | +10.14 | 14.5 | 0.03 | 0.8 | 47.1 | PROMOTE: beats break-even and its own base rate |
-| td_steam | 0-2 | 0.0 | 22.4 | -22.4 | -2.0 | -100.0 | 0.0 | 4.15 | 50.0 | keep collecting (2/50) |
+| td_steam | 0-2 | 0.0 | 22.1 | -22.1 | -2.0 | -100.0 | 0.0 | 4.15 | 50.0 | keep collecting (2/50) |
 
 ## CLOSE  (pooled)
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV pts | CLV price | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pin_value | 357-348 | 50.6 | 50.1 | 0.5 | -39.4 | -5.6 |  |  |  | no edge shown yet |
-| pin_price | 111-225 | 33.0 | 36.0 | -3.0 | -55.15 | -16.4 |  |  |  | DROP: below break-even |
+| pin_price | 111-226 | 32.9 | 35.9 | -2.9 | -56.15 | -16.7 |  |  |  | DROP: below break-even |
 | fd_move | 753-750 | 50.1 | 49.9 | 0.2 | -68.05 | -4.5 |  |  |  | DROP: below break-even |
 | fd_juice | 412-330 | 55.5 | 50.7 | 4.8 | -1.94 | -0.3 |  |  |  | beats break-even but not its base rate -- directional bias, not signal |
 | pin_lead | 87-77 | 53.0 | 50.1 | 3.0 | -0.86 | -0.5 |  |  |  | no edge shown yet |
-| td_steam | 33-82 | 28.7 | 22.4 | 6.3 | +3.81 | 3.3 |  |  |  | DROP: below break-even |
+| td_steam | 33-84 | 28.2 | 22.1 | 6.1 | +1.81 | 1.5 |  |  |  | DROP: below break-even |
 | pin_lead+pin_value | 54-51 | 51.4 | 50.0 | 1.4 | -5.03 | -4.8 |  |  |  | no edge shown yet |
 | fd_juice+pin_price | 9-8 | 52.9 | 50.2 | 2.7 | -0.54 | -3.2 |  |  |  | keep collecting (17/50) |
 | fd_move+pin_value | 78-72 | 52.0 | 50.1 | 1.9 | -2.97 | -2.0 |  |  |  | no edge shown yet |
 | fd_move+pin_price | 18-15 | 54.5 | 49.6 | 5.0 | +2.56 | 7.8 |  |  |  | keep collecting (33/50) |
 | fd_juice+pin_lead | 1-2 | 33.3 | 50.5 | -17.2 | -1.42 | -47.3 |  |  |  | keep collecting (3/50) |
 | fd_juice+pin_value | 1-2 | 33.3 | 50.5 | -17.2 | -1.42 | -47.3 |  |  |  | keep collecting (3/50) |
-| pin_price+td_steam | 0-2 | 0.0 | 22.4 | -22.4 | -2.0 | -100.0 |  |  |  | keep collecting (2/50) |
+| pin_price+td_steam | 0-2 | 0.0 | 22.1 | -22.1 | -2.0 | -100.0 |  |  |  | keep collecting (2/50) |
 | pin_lead+pin_price | 1-0 | 100.0 | 52.0 | 48.0 | +0.89 | 88.5 |  |  |  | keep collecting (1/50) |
 
 ## By Pinnacle limit and by stat (pooled)
@@ -155,12 +155,12 @@ chosen on with the props testing them.
 | pin_value | close | receptions | 19-10 | 65.5 | 16.3 | 3.7 |
 | pin_value | close | recv_yds | 200-198 | 50.3 | 0.2 | -5.2 |
 | pin_value | close | rush_yds | 97-95 | 50.5 | 0.6 | -4.6 |
-| pin_price | close | anytime_td | 31-142 | 17.9 | -4.5 | -30.0 |
+| pin_price | close | anytime_td | 31-143 | 17.8 | -4.3 | -30.4 |
 | pin_price | close | pass_tds | 8-15 | 34.8 | -16.5 | -21.1 |
 | pin_price | close | pass_yds | 5-5 | 50.0 | -1.5 | -5.8 |
-| pin_price | close | pin $1k+ | 67-137 | 32.8 | -2.5 | -16.6 |
-| pin_price | close | pin $400-1k | 42-83 | 33.6 | -3.4 | -15.0 |
-| pin_price | close | pin limit <$400 | 2-5 | 28.6 | -8.7 | -38.4 |
+| pin_price | close | pin $1k+ | 67-138 | 32.7 | -2.5 | -17.0 |
+| pin_price | close | pin $400-1k | 42-83 | 33.6 | -3.3 | -15.0 |
+| pin_price | close | pin limit <$400 | 2-5 | 28.6 | -8.6 | -38.4 |
 | pin_price | close | receptions | 32-38 | 45.7 | -4.2 | -7.0 |
 | pin_price | close | recv_yds | 20-18 | 52.6 | 1.5 | -0.8 |
 | pin_price | close | rush_yds | 15-7 | 68.2 | 18.3 | 33.7 |
@@ -186,11 +186,11 @@ chosen on with the props testing them.
 | pin_lead | close | receptions | 3-1 | 75.0 | 28.0 | 19.6 |
 | pin_lead | close | recv_yds | 48-40 | 54.5 | 4.1 | 2.8 |
 | pin_lead | close | rush_yds | 23-24 | 48.9 | -0.6 | -8.0 |
-| td_steam | close | anytime_td | 33-82 | 28.7 | 6.3 | 3.3 |
-| td_steam | close | pin $1k+ | 10-16 | 38.5 | 16.1 | -14.9 |
-| td_steam | close | pin $400-1k | 3-4 | 42.9 | 20.5 | -12.8 |
-| td_steam | close | pin limit <$400 | 1-1 | 50.0 | 27.6 | -33.4 |
-| pin_price+td_steam | close | anytime_td | 0-2 | 0.0 | -22.4 | -100.0 |
+| td_steam | close | anytime_td | 33-84 | 28.2 | 6.1 | 1.5 |
+| td_steam | close | pin $1k+ | 10-18 | 35.7 | 13.6 | -21.0 |
+| td_steam | close | pin $400-1k | 3-4 | 42.9 | 20.7 | -12.8 |
+| td_steam | close | pin limit <$400 | 1-1 | 50.0 | 27.9 | -33.4 |
+| pin_price+td_steam | close | anytime_td | 0-2 | 0.0 | -22.1 | -100.0 |
 | pin_lead+pin_value | close | pass_tds | 2-1 | 66.7 | 10.9 | -5.8 |
 | fd_juice+pin_lead | close | pass_tds | 0-1 | 0.0 | -55.8 | -100.0 |
 | fd_juice+pin_value | close | pass_tds | 0-1 | 0.0 | -55.8 | -100.0 |
@@ -204,7 +204,7 @@ chosen on with the props testing them.
 | fd_move+pin_price | close | pin $1k+ | 11-10 | 52.4 | 3.0 | -1.3 |
 | fd_juice+pin_lead | close | pin $1k+ | 1-1 | 50.0 | 2.1 | -21.0 |
 | fd_juice+pin_value | close | pin $1k+ | 1-1 | 50.0 | 2.1 | -21.0 |
-| pin_price+td_steam | close | pin $1k+ | 0-2 | 0.0 | -22.4 | -100.0 |
+| pin_price+td_steam | close | pin $1k+ | 0-2 | 0.0 | -22.1 | -100.0 |
 | pin_lead+pin_price | close | pin $1k+ | 1-0 | 100.0 | 48.0 | 88.5 |
 | pin_lead+pin_value | close | pin $400-1k | 12-24 | 33.3 | -16.3 | -38.6 |
 | fd_move+pin_price | close | pin $400-1k | 6-3 | 66.7 | 16.2 | 40.7 |
@@ -235,9 +235,9 @@ chosen on with the props testing them.
 | pin_value | early | receptions | 1-0 | 100.0 | 47.0 | 64.9 |
 | pin_value | early | recv_yds | 10-7 | 58.8 | 8.7 | 10.8 |
 | pin_value | early | rush_yds | 8-5 | 61.5 | 11.8 | 15.9 |
-| pin_price | early | anytime_td | 2-3 | 40.0 | 17.6 | 46.0 |
-| pin_price | early | pin $1k+ | 6-1 | 85.7 | 47.3 | 115.6 |
-| pin_price | early | pin $400-1k | 0-3 | 0.0 | -30.6 | -100.0 |
+| pin_price | early | anytime_td | 2-3 | 40.0 | 17.9 | 46.0 |
+| pin_price | early | pin $1k+ | 6-1 | 85.7 | 47.4 | 115.6 |
+| pin_price | early | pin $400-1k | 0-3 | 0.0 | -30.4 | -100.0 |
 | pin_price | early | pin limit <$400 | 1-1 | 50.0 | -3.0 | -1.0 |
 | pin_price | early | receptions | 4-2 | 66.7 | 15.7 | 27.2 |
 | pin_price | early | rush_yds | 1-0 | 100.0 | 51.2 | 114.0 |
@@ -253,4 +253,4 @@ chosen on with the props testing them.
 | fd_juice | early | receptions | 34-21 | 61.8 | 11.8 | 15.3 |
 | fd_juice | early | recv_yds | 1-0 | 100.0 | 52.0 | 76.9 |
 | fd_juice | early | rush_yds | 1-0 | 100.0 | 48.8 | 80.0 |
-| td_steam | early | anytime_td | 0-2 | 0.0 | -22.4 | -100.0 |
+| td_steam | early | anytime_td | 0-2 | 0.0 | -22.1 | -100.0 |
