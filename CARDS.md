@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-19T00:55Z
+Generated 2026-12-19T02:40Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-19T00:55Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 115
+open: 117
   2026-12-18T22:30  LEAN       2026-12-17-cbb-MIZZ@IND-total-under            Under 150.5 (-110)
   2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-moneyline-home         IND ML -450
   2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-total-under            Under 149.5 (-110)
@@ -78,7 +78,9 @@ open: 115
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-spread-home             Buffalo Bills -2.5 (-122)
+  2026-12-20T01:20  PIN-GAP    2026-12-19-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -174
   2026-12-20T01:20  LEAN       2026-12-18-nfl-CHI@BUF-spread-home             Buffalo Bills -3 (-105)
+  2026-12-20T01:20  LEAN       2026-12-19-nfl-CHI@BUF-spread-home             Buffalo Bills -3.5 (+100)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
