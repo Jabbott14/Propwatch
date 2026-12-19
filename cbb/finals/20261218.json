@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909780": {
+  "as": 55,
+  "away": "Missouri State Bears",
+  "away_abbr": "MOST",
+  "date": "2026-12-19T02:30Z",
+  "h1a": 32,
+  "h1h": 35,
+  "home": "Iowa State Cyclones",
+  "home_abbr": "ISU",
+  "hs": 69,
+  "neutral": true,
+  "ot": false
+ },
  "401909804": {
   "as": 76,
   "away": "Little Rock Trojans",
@@ -129,6 +142,19 @@
   "neutral": true,
   "ot": false
  },
+ "401911477": {
+  "as": 55,
+  "away": "San Jos\u00e9 State Spartans",
+  "away_abbr": "SJSU",
+  "date": "2026-12-19T03:00Z",
+  "h1a": 31,
+  "h1h": 29,
+  "home": "Stanford Cardinal",
+  "home_abbr": "STAN",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
  "401916294": {
   "as": 57,
   "away": "Missouri Tigers",
@@ -139,6 +165,19 @@
   "home": "Indiana Hoosiers",
   "home_abbr": "IU",
   "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401917577": {
+  "as": 75,
+  "away": "Iona Gaels",
+  "away_abbr": "IONA",
+  "date": "2026-12-19T03:00Z",
+  "h1a": 42,
+  "h1h": 45,
+  "home": "Saint Mary's Gaels",
+  "home_abbr": "SMC",
+  "hs": 83,
   "neutral": false,
   "ot": false
  },
@@ -464,6 +503,19 @@
   "home": "Eastern Kentucky Colonels",
   "home_abbr": "EKU",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401929626": {
+  "as": 79,
+  "away": "New Mexico Lobos",
+  "away_abbr": "UNM",
+  "date": "2026-12-19T03:00Z",
+  "h1a": 28,
+  "h1h": 38,
+  "home": "UC Irvine Anteaters",
+  "home_abbr": "UCI",
+  "hs": 88,
   "neutral": false,
   "ot": false
  }
