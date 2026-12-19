@@ -1,45 +1,53 @@
 {
- "fetched": "2026-12-19T00:55:38.792238+00:00",
+ "fetched": "2026-12-19T09:41:18.634412+00:00",
  "n": 800,
  "rows": [
   {
    "team": "Arizona Cardinals",
-   "player": "Teagan Quitoriano",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-18T22:08Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Cody Simon",
-   "pos": "LB",
+   "player": "Jon Gaines II",
+   "pos": "G",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:08Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Max Melton",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:08Z"
+   "detail": "Gaines (ankle) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
+   "date": "2026-12-19T03:01Z"
   },
   {
    "team": "Arizona Cardinals",
    "player": "Eku Leota",
    "pos": "LB",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:08Z"
+   "detail": "Leota (ribs) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
+   "date": "2026-12-19T02:56Z"
   },
   {
    "team": "Arizona Cardinals",
-   "player": "Jon Gaines II",
-   "pos": "G",
+   "player": "Cody Simon",
+   "pos": "LB",
    "status": "Active",
-   "detail": null,
+   "detail": "Simon (shoulder) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
+   "date": "2026-12-19T02:52Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Max Melton",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Melton (foot) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
+   "date": "2026-12-19T01:43Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Wydett Williams Jr.",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Williams (knee) is officially listed as questionable for Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
+   "date": "2026-12-19T01:39Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Teagan Quitoriano",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "questionable",
    "date": "2026-12-18T22:08Z"
   },
   {
@@ -65,14 +73,6 @@
    "status": "Injured Reserve",
    "detail": "Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals' official site.",
    "date": "2026-12-18T21:30Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Wydett Williams Jr.",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Williams (knee) was a limited participant at practice Thursday, Darren Urban of the Cardinals' official site reports.",
-   "date": "2026-12-18T00:52Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -204,6 +204,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Billy Bowman Jr.",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Bowman (hamstring) is officially listed as out for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports.",
+   "date": "2026-12-19T01:53Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "LaCale London",
    "pos": "DE",
    "status": "Questionable",
@@ -297,14 +305,6 @@
    "status": "Active",
    "detail": "Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports.",
    "date": "2026-12-18T18:27Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Billy Bowman Jr.",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T18:15Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -404,6 +404,22 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Chuma Edoga",
+   "pos": "OT",
+   "status": "Active",
+   "detail": "Edoga (knee) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.",
+   "date": "2026-12-19T02:27Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Keyon Martin",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Martin (concussion) is out for Sunday's game at Pittsburgh, Jeff Zrebiec of The Athletic reports.",
+   "date": "2026-12-19T02:04Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Mike Green",
    "pos": "LB",
    "status": "Questionable",
@@ -417,14 +433,6 @@
    "status": "Active",
    "detail": "Madubuike (hamstring) does not carry an injury designation into Sunday's game against the Steelers.",
    "date": "2026-12-19T00:37Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Riley Patterson",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "The Ravens are in line to to release Patterson due to the looming activation of Tyler Loop (groin) from injured reserve, Adam Schefter of ESPN reports.",
-   "date": "2026-12-18T23:36Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -444,19 +452,19 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Chuma Edoga",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T20:34Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Zay Flowers",
    "pos": "WR",
    "status": "Active",
    "detail": "Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers.",
    "date": "2026-12-18T20:30Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Riley Patterson",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "With Tyler Loop (groin) set to return from injured reserve for Sunday's game against the Steelers, Patterson is not expected to kick for Baltimore in Week 15, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+   "date": "2026-12-18T19:17Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -473,14 +481,6 @@
    "status": "Injured Reserve",
    "detail": "Loop (right groin) is in line to be activated from injured reserve ahead of Sunday's game against the Steelers, Jeff Zrebiec of The Athletic reports.",
    "date": "2026-12-18T18:44Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Keyon Martin",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T18:37Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -804,6 +804,30 @@
   },
   {
    "team": "Carolina Panthers",
+   "player": "Damien Lewis",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "Lewis (ankle) is questionable for Sunday's game against the Bengals.",
+   "date": "2026-12-19T02:11Z"
+  },
+  {
+   "team": "Carolina Panthers",
+   "player": "Ikem Ekwonu",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Ekwonu (knee) is listed as questionable for Sunday's game against the Bengals.",
+   "date": "2026-12-19T02:07Z"
+  },
+  {
+   "team": "Carolina Panthers",
+   "player": "Patrick Jones II",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Jones (ankle) is officially listed as out for Sunday's game versus Cincinnati.",
+   "date": "2026-12-19T01:47Z"
+  },
+  {
+   "team": "Carolina Panthers",
    "player": "Jonathon Brooks",
    "pos": "RB",
    "status": "Active",
@@ -849,30 +873,6 @@
    "status": "Doubtful",
    "detail": "Waller (knee) is listed as doubtful but being treated as a game-time decision for Sunday's matchup with Cincinnati, Joe Person of The Athletic reports.",
    "date": "2026-12-18T18:03Z"
-  },
-  {
-   "team": "Carolina Panthers",
-   "player": "Patrick Jones II",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T17:35Z"
-  },
-  {
-   "team": "Carolina Panthers",
-   "player": "Damien Lewis",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Lewis (ankle) remained a non-participant at Thursday's practice after sitting out Wednesday's practice, Mike Kaye of ESPN.com reports.",
-   "date": "2026-12-17T20:25Z"
-  },
-  {
-   "team": "Carolina Panthers",
-   "player": "Ikem Ekwonu",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "Ekwonu (knee) remained a limited participant at Thursday's practice, Mike Kaye of ESPN.com reports.",
-   "date": "2026-12-17T20:22Z"
   },
   {
    "team": "Carolina Panthers",
@@ -1404,6 +1404,14 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Mike Hall Jr.",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "Hall (concussion) is out for Sunday's game against the Giants, Zac Jackson of The Athletic reports.",
+   "date": "2026-12-19T01:59Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Harold Fannin Jr.",
    "pos": "TE",
    "status": "Active",
@@ -1465,14 +1473,6 @@
    "status": "Out",
    "detail": "Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",
    "date": "2026-12-18T17:14Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Mike Hall Jr.",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "Hall (concussion) did not participate at practice Thursday.",
-   "date": "2026-12-18T01:39Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1607,8 +1607,16 @@
    "player": "Jonathan Mingo",
    "pos": "WR",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T21:59Z"
+   "detail": "Mingo (ankle) does not carry an official injury designation ahead of Sunday's game against the Rams, Todd Archer of ESPN.com reports.",
+   "date": "2026-12-19T01:34Z"
+  },
+  {
+   "team": "Dallas Cowboys",
+   "player": "KaVontae Turpin",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports.",
+   "date": "2026-12-19T01:30Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -1625,14 +1633,6 @@
    "status": "Active",
    "detail": "Ogbonnia (ankle) was not listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the team's official site.",
    "date": "2026-12-17T00:55Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "KaVontae Turpin",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Turpin (toe) did not participate at the Cowboys' practice Wednesday, Tommy Yarrish of the team's official site reports.",
-   "date": "2026-12-17T00:49Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -1804,19 +1804,19 @@
   },
   {
    "team": "Denver Broncos",
-   "player": "Jonathon Cooper",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T23:33Z"
-  },
-  {
-   "team": "Denver Broncos",
    "player": "Taylor Rapp",
    "pos": "S",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T21:54Z"
+   "detail": "Rapp (personal) does not have an injury designation for Sunday's game against the Raiders.",
+   "date": "2026-12-19T02:40Z"
+  },
+  {
+   "team": "Denver Broncos",
+   "player": "Jonathon Cooper",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Cooper (ankle) is officially listed as out for Sunday's game against the Raiders.",
+   "date": "2026-12-19T01:25Z"
   },
   {
    "team": "Denver Broncos",
@@ -2004,6 +2004,46 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Seth McLaughlin",
+   "pos": "C",
+   "status": "Active",
+   "detail": "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
+   "date": "2026-12-19T02:47Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Giovanni Manu",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Manu (knee) is officially listed as out for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
+   "date": "2026-12-19T02:42Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Ennis Rakestraw Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
+   "date": "2026-12-19T02:39Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Tyler Lacy",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "Lacy (shoulder) is officially listed as out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
+   "date": "2026-12-19T02:33Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Thomas Harper",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "detail": "Harper (ankle) has been ruled out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
+   "date": "2026-12-19T00:53Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "DeAndre Carter",
    "pos": "WR",
    "status": "Questionable",
@@ -2028,26 +2068,10 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Seth McLaughlin",
-   "pos": "C",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T20:56Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Tyler Lacy",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T20:55Z"
-  },
-  {
-   "team": "Detroit Lions",
    "player": "Sione Vaki",
    "pos": "RB",
    "status": "Out",
-   "detail": "Vaki (concussion) and Isiah Pacheco (concussion) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports.",
+   "detail": "Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports.",
    "date": "2026-12-18T20:54Z"
   },
   {
@@ -2068,22 +2092,6 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Thomas Harper",
-   "pos": "S",
-   "status": "Injured Reserve",
-   "detail": "The Lions designated Harper (ankle) to return from injured reserve Wednesday, Benjamin Raven of mlive.com reports.",
-   "date": "2026-12-17T02:10Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Giovanni Manu",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "The Lions designated Manu (knee) for return to practice from the reserve/non-football injury list Wednesday, Aaron Wilson of KPRC 2 Houston reports.",
-   "date": "2026-12-17T02:06Z"
-  },
-  {
-   "team": "Detroit Lions",
    "player": "Devin Cochran",
    "pos": "OT",
    "status": "Out",
@@ -2097,14 +2105,6 @@
    "status": "Suspension",
    "detail": "The NFL upheld Clark's one-game suspension Wednesday, Dave Birkett of the Detroit Free Press reports.",
    "date": "2026-12-17T00:24Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
   },
   {
    "team": "Detroit Lions",
@@ -2204,19 +2204,51 @@
   },
   {
    "team": "Green Bay Packers",
+   "player": "Aaron Banks",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "Banks (elbow) is questionable for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
+   "date": "2026-12-19T02:49Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Collin Oliver",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "detail": "Oliver (calf) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
+   "date": "2026-12-19T02:48Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Warren Brinson",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "detail": "Brinson (groin) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
+   "date": "2026-12-19T02:45Z"
+  },
+  {
+   "team": "Green Bay Packers",
    "player": "Lukas Van Ness",
    "pos": "DE",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:03Z"
+   "detail": "Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Dolphins.",
+   "date": "2026-12-19T01:38Z"
   },
   {
    "team": "Green Bay Packers",
    "player": "Micah Parsons",
    "pos": "DE",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:03Z"
+   "detail": "Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.",
+   "date": "2026-12-19T01:32Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Skyy Moore",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Moore (ribs) is questionable for Sunday's game against the Dolphins.",
+   "date": "2026-12-19T01:31Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2244,14 +2276,6 @@
   },
   {
    "team": "Green Bay Packers",
-   "player": "Skyy Moore",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Moore (ribs) was a limited participant at practice Thursday.",
-   "date": "2026-12-18T00:33Z"
-  },
-  {
-   "team": "Green Bay Packers",
    "player": "Christian Watson",
    "pos": "WR",
    "status": "Active",
@@ -2265,14 +2289,6 @@
    "status": "Injured Reserve",
    "detail": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
    "date": "2026-12-17T16:58Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Warren Brinson",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Packers designated Brinson (groin) for return to practice from injured reserve Wednesday, Rob Demovsky of ESPN.com reports.",
-   "date": "2026-12-17T02:00Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2313,14 +2329,6 @@
    "status": "Active",
    "detail": "Brooks gained nine yards on his lone carry and recorded three receptions for nine yards on three targets during Sunday's 40-37 loss to the Bills.",
    "date": "2026-12-15T16:29Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Aaron Banks",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2395,12 +2403,60 @@
    "date": "2026-12-14T05:02Z"
   },
   {
-   "team": "Green Bay Packers",
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Golden caught four of six targets for 94 yards and two touchdowns in Sunday's 40-37 loss to the Bills.",
-   "date": "2026-12-14T05:00Z"
+   "team": "Houston Texans",
+   "player": "Aireontae Ersery",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "Ersery (groin) is questionable for Sunday's game against the Jaguars.",
+   "date": "2026-12-19T02:34Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Trent Brown",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "Brown (finger) is questionable for Sunday's game against the Jaguars.",
+   "date": "2026-12-19T02:33Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Ed Ingram",
+   "pos": "G",
+   "status": "Out",
+   "detail": "Ingram (ankle) has been ruled out for Sunday's game against the Jaguars.",
+   "date": "2026-12-19T02:32Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Christian Barmore",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "Barmore (knee) is listed as questionable for Sunday's game against the Jaguars.",
+   "date": "2026-12-19T01:05Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Jake Hansen",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Hansen (back) is officially listed as questionable for Sunday's game versus Jacksonville.",
+   "date": "2026-12-19T01:01Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Henry To'oTo'o",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "To'oTo'o (hand) is listed as questionable for Sunday's game against the Jaguars.",
+   "date": "2026-12-19T00:56Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Marlin Klein",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "Klein (concussion) is officially listed as out for Sunday's game versus Jacksonville.",
+   "date": "2026-12-19T00:48Z"
   },
   {
    "team": "Houston Texans",
@@ -2409,14 +2465,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T21:10Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Ed Ingram",
-   "pos": "G",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T21:07Z"
   },
   {
    "team": "Houston Texans",
@@ -2433,30 +2481,6 @@
    "status": "Active",
    "detail": "Dell (shoulder) doesn't have an injury designation for Sunday's game against the Jaguars.",
    "date": "2026-12-18T21:02Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Marlin Klein",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T20:53Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Henry To'oTo'o",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "To'oTo'o (hand) was limited in practice Thursday.",
-   "date": "2026-12-17T22:54Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Christian Barmore",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "Barmore (knee) was a limited participant in practice Thursday.",
-   "date": "2026-12-17T22:47Z"
   },
   {
    "team": "Houston Texans",
@@ -2497,30 +2521,6 @@
    "status": "Injured Reserve",
    "detail": "The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",
    "date": "2026-12-16T01:54Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Trent Brown",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Aireontae Ersery",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Jake Hansen",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
   },
   {
    "team": "Houston Texans",
@@ -3204,6 +3204,30 @@
   },
   {
    "team": "Las Vegas Raiders",
+   "player": "Darrell Luter Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Luter (hamstring) is questionable for Sunday's game against Denver, Sam Warren of The Athletic reports.",
+   "date": "2026-12-19T02:56Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
+   "player": "Spencer Burford",
+   "pos": "G",
+   "status": "Active",
+   "detail": "Burford (concussion) does not have an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports.",
+   "date": "2026-12-19T02:53Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
+   "player": "Trey Zuhn III",
+   "pos": "C",
+   "status": "Questionable",
+   "detail": "Zuhn (illness) is questionable for Sunday's game against Denver, Sam Warren of The Athletic reports.",
+   "date": "2026-12-19T02:51Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
    "player": "Jalen Nailor",
    "pos": "WR",
    "status": "Active",
@@ -3236,35 +3260,11 @@
   },
   {
    "team": "Las Vegas Raiders",
-   "player": "Spencer Burford",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T22:17Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
    "player": "Jack Bech",
    "pos": "WR",
    "status": "Questionable",
    "detail": "Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports.",
    "date": "2026-12-18T20:38Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
-   "player": "Trey Zuhn III",
-   "pos": "C",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T22:28Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
-   "player": "Darrell Luter Jr.",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-15T12:03Z"
   },
   {
    "team": "Las Vegas Raiders",
@@ -3404,6 +3404,70 @@
   },
   {
    "team": "Los Angeles Chargers",
+   "player": "Khalil Mack",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Mack registered three tackles (two solo), including 1.0 sacks, one pass defense and one forced fumble during Thursday's 31-21 loss to San Francisco.",
+   "date": "2026-12-19T04:23Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Del'Shawn Phillips",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Phillips posted eight tackles (three solo) during Thursday's 31-21 loss to the 49ers.",
+   "date": "2026-12-19T04:18Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Elijah Molden",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Molden posted 10 tackles (six solo) during the Chargers' 31-21 loss to the 49ers on Thursday.",
+   "date": "2026-12-19T04:15Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Marlowe Wax",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Wax posted 12 tackles (seven solo) during the Chargers' 31-21 loss to the 49ers on Thursday.",
+   "date": "2026-12-19T04:11Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "KeAndre Lambert-Smith",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Lambert-Smith caught one of two passes for 20 yards during the Chargers' 31-21 loss to the 49ers on Sunday. He also recorded one tackle on special teams.",
+   "date": "2026-12-19T02:00Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Cameron Dicker",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Dicker missed his lone field-goal attempt and made his only extra-point try during the Chargers' 31-21 loss to the 49ers on Thursday.",
+   "date": "2026-12-19T01:52Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Keaton Mitchell",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Mitchell carried once for six yards and caught one of two targets for three yards Thursday in a loss to the 49ers. He gained 54 yards on two kickoff returns.",
+   "date": "2026-12-19T01:11Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Oronde Gadsden",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Gadsden recorded one catch (on three targets) for seven yards against San Francisco in Thursday's loss.",
+   "date": "2026-12-19T00:59Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
    "player": "Derius Davis",
    "pos": "WR",
    "status": "Active",
@@ -3537,70 +3601,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-17T23:50Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Luke Grimm",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "The Chargers elevated Grimm from the practice squad ahead of Thursday night's game against the 49ers.",
-   "date": "2026-12-17T21:07Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Tuli Tuipulotu",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Tuipulotu finished Sunday's 41-18 win over the Raiders with seven tackles (two solo), including 1.0 sacks, and one pass defense.",
-   "date": "2026-12-17T02:34Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Del'Shawn Phillips",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Phillips recorded seven tackles (six solo), including 1.0 sacks, and one pass defense in a 41-18 win over the Raiders on Sunday.",
-   "date": "2026-12-17T02:28Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Khalil Mack",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Mack recorded four tackles (three solo), including 2.0 sacks, and one forced fumble during the Chargers' 41-18 win over the Raiders on Sunday.",
-   "date": "2026-12-17T02:20Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Troy Dye",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Dye posted four tackles (three solo), a pass defense and a 38-yard kickoff return for a touchdown during the Chargers' 41-18 win over the Raiders on Sunday.",
-   "date": "2026-12-17T02:12Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Daiyan Henley",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "Henley (knee) has been ruled out ahead of Thursday's game against the 49ers.",
-   "date": "2026-12-17T00:31Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Scott Matlock",
-   "pos": "FB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-16T21:40Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "KeAndre Lambert-Smith",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Lambert-Smith failed to catch his only target during Sunday's 41-18 win over the Raiders.",
-   "date": "2026-12-16T03:36Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -3804,6 +3804,22 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Will Kacmarek",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2026-12-19T01:10Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Dante Trader Jr.",
+   "pos": "S",
+   "status": "Doubtful",
+   "detail": "Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2026-12-19T01:08Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Caleb Douglas",
    "pos": "WR",
    "status": "Active",
@@ -3828,14 +3844,6 @@
   },
   {
    "team": "Miami Dolphins",
-   "player": "Will Kacmarek",
-   "pos": "TE",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T21:19Z"
-  },
-  {
-   "team": "Miami Dolphins",
    "player": "Zayne Anderson",
    "pos": "S",
    "status": "Questionable",
@@ -3848,14 +3856,6 @@
    "pos": "RB",
    "status": "Questionable",
    "detail": "Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",
-   "date": "2026-12-18T21:17Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Dante Trader Jr.",
-   "pos": "S",
-   "status": "Doubtful",
-   "detail": "doubtful",
    "date": "2026-12-18T21:17Z"
   },
   {
@@ -4204,18 +4204,18 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Marcus Jones",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Jones (chest) was not listed on the Patriots' injury report Friday.",
+   "date": "2026-12-19T01:16Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "DeMario Douglas",
    "pos": "WR",
    "status": "Questionable",
    "detail": "Douglas (ankle) remained limited in Friday's practice.",
-   "date": "2026-12-18T21:41Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Marcus Jones",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
    "date": "2026-12-18T21:41Z"
   },
   {
@@ -4404,6 +4404,22 @@
   },
   {
    "team": "New Orleans Saints",
+   "player": "Jalen Moreno-Cropper",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-19T09:01Z"
+  },
+  {
+   "team": "New Orleans Saints",
+   "player": "Kelvin Banks Jr.",
+   "pos": "OT",
+   "status": "Active",
+   "detail": "Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.",
+   "date": "2026-12-19T02:12Z"
+  },
+  {
+   "team": "New Orleans Saints",
    "player": "Martin Emerson Jr.",
    "pos": "CB",
    "status": "Out",
@@ -4444,14 +4460,6 @@
   },
   {
    "team": "New Orleans Saints",
-   "player": "Jalen Moreno-Cropper",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-19T00:01Z"
-  },
-  {
-   "team": "New Orleans Saints",
    "player": "Alvin Kamara",
    "pos": "RB",
    "status": "Active",
@@ -4465,14 +4473,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T19:04Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Kelvin Banks Jr.",
-   "pos": "OT",
-   "status": "Active",
-   "detail": "Banks (toe) was a limited participant at practice Thursday.",
-   "date": "2026-12-18T01:56Z"
   },
   {
    "team": "New Orleans Saints",
@@ -4604,19 +4604,27 @@
   },
   {
    "team": "New York Giants",
-   "player": "Jevon Holland",
-   "pos": "S",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T21:55Z"
+   "player": "Francis Mauigoa",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Mauigoa (shoulder) has been ruled out for Sunday's game against the Browns.",
+   "date": "2026-12-19T02:41Z"
   },
   {
    "team": "New York Giants",
    "player": "Xavier Gipson",
    "pos": "WR",
    "status": "Active",
+   "detail": "Gipson (knee) does not have an injury designation for Sunday's game against the Browns.",
+   "date": "2026-12-19T01:27Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Jevon Holland",
+   "pos": "S",
+   "status": "Active",
    "detail": null,
-   "date": "2026-12-18T21:54Z"
+   "date": "2026-12-18T21:55Z"
   },
   {
    "team": "New York Giants",
@@ -4633,14 +4641,6 @@
    "status": "Out",
    "detail": "Mooney (knee) has been ruled out  for Sunday's game against the Browns.",
    "date": "2026-12-18T21:13Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Francis Mauigoa",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T21:08Z"
   },
   {
    "team": "New York Giants",
@@ -4804,6 +4804,14 @@
   },
   {
    "team": "New York Jets",
+   "player": "Tyler Baron",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "Baron (knee) has been ruled out for Sunday's game against the Cardinals.",
+   "date": "2026-12-19T02:26Z"
+  },
+  {
+   "team": "New York Jets",
    "player": "Harrison Phillips",
    "pos": "DT",
    "status": "Active",
@@ -4817,14 +4825,6 @@
    "status": "Active",
    "detail": "Mitchell (hip) was a full participant in Thursday's practice.",
    "date": "2026-12-17T22:33Z"
-  },
-  {
-   "team": "New York Jets",
-   "player": "Tyler Baron",
-   "pos": "DE",
-   "status": "Out",
-   "detail": "The Jets designated Baron (knee) to return from the reserve/PUP list Wednesday.",
-   "date": "2026-12-17T01:43Z"
   },
   {
    "team": "New York Jets",
@@ -5004,10 +5004,18 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Erik Ezukanma",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "The Eagles elevated Ezukanma from the practice squad to the active roster Friday.",
+   "date": "2026-12-19T01:13Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Zach Ertz",
    "pos": "TE",
    "status": "Active",
-   "detail": "Ertz should continue to see more involvement in the Eagles' offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
+   "detail": "Ertz should continue to see more involvement in the Eagles offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
    "date": "2026-12-18T23:43Z"
   },
   {
@@ -5195,12 +5203,28 @@
    "date": "2026-12-13T22:07Z"
   },
   {
-   "team": "Philadelphia Eagles",
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Smith failed to catch any of his four targets in Sunday's 27-0 loss to the Colts.",
-   "date": "2026-12-13T21:52Z"
+   "team": "Pittsburgh Steelers",
+   "player": "Jack Sawyer",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Sawyer (knee) is officially listed as out for Sunday's game versus Baltimore, Brooke Pryor of ESPN.com reports.",
+   "date": "2026-12-19T02:17Z"
+  },
+  {
+   "team": "Pittsburgh Steelers",
+   "player": "Donte Kent",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Kent (knee) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
+   "date": "2026-12-19T02:17Z"
+  },
+  {
+   "team": "Pittsburgh Steelers",
+   "player": "Sean Murphy-Bunting",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
+   "date": "2026-12-19T02:13Z"
   },
   {
    "team": "Pittsburgh Steelers",
@@ -5209,22 +5233,6 @@
    "status": "Questionable",
    "detail": "Boswell (back) is questionable for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
    "date": "2026-12-18T20:22Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
-   "player": "Sean Murphy-Bunting",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T20:09Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
-   "player": "Jack Sawyer",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T20:08Z"
   },
   {
    "team": "Pittsburgh Steelers",
@@ -5388,19 +5396,91 @@
   },
   {
    "team": "Pittsburgh Steelers",
-   "player": "Donte Kent",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",
-   "date": "2026-12-12T20:41Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
    "player": "Robert Tonyan",
    "pos": "TE",
    "status": "Active",
    "detail": "Tonyan (illness) doesn't have a designation for Monday's contest in Jacksonville, Mike DeFabo of The Athletic reports.",
    "date": "2026-12-12T20:30Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Ji'Ayir Brown",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Brown posted five tackles (four solo), one pass defense and a fumble recovery during Thursday's 31-21 win over the Chargers.",
+   "date": "2026-12-19T03:25Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Nick Bosa",
+   "pos": "DE",
+   "status": "Active",
+   "detail": "Bosa registered three solo tackles, including 1.0 sacks, and a fumble recovery during Thursday's 31-21 win over the Chargers.",
+   "date": "2026-12-19T03:23Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Osa Odighizuwa",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Odighizuwa produced two tackles (one solo), including 1.5 sacks, in Thursday's 31-21 win over the Chargers.",
+   "date": "2026-12-19T03:19Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "DeForest Buckner",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Buckner posted two tackles (one solo), including 1.5 sacks, in Thursday's 31-21 win over the Chargers.",
+   "date": "2026-12-19T03:16Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Dre Greenlaw",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Greenlaw posted six tackles (four solo) during Thursday's 31-21 win over the Chargers.",
+   "date": "2026-12-19T03:10Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Fred Warner",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Warner posted three solo tackles and a pass defense during the 49ers' 31-21 win over the Chargers on Sunday.",
+   "date": "2026-12-19T03:05Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Jordan James",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.",
+   "date": "2026-12-19T02:04Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Kyle Juszczyk",
+   "pos": "FB",
+   "status": "Active",
+   "detail": "Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.",
+   "date": "2026-12-19T01:54Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Eddy Pineiro",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Pineiro went 1-for-3 on field-goal attempts and made all four of his extra-point tries during the 49ers' 31-21 win over the Chargers on Thursday.",
+   "date": "2026-12-19T01:50Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Jordan Watkins",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Watkins did not catch his only target and rushed once for 14 yards Thursday in a 31-21 win over the Chargers. He returned one punt for minus-6 yards.",
+   "date": "2026-12-19T00:52Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5492,14 +5572,6 @@
   },
   {
    "team": "San Francisco 49ers",
-   "player": "Dre Greenlaw",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Greenlaw (neck) is active for Thursday's game against the Chargers, Brooke Evans of the 49ers' official site reports.",
-   "date": "2026-12-18T00:24Z"
-  },
-  {
-   "team": "San Francisco 49ers",
    "player": "Dominick Puni",
    "pos": "G",
    "status": "Active",
@@ -5529,78 +5601,6 @@
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-17T23:49Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Enrique Cruz Jr.",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-17T23:49Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Fred Warner",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Warner recorded seven total tackles (six solo) and two passes defensed during Sunday's 27-12 win over the Rams.",
-   "date": "2026-12-17T02:19Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Marques Sigle",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Sigle recorded seven total tackles (four solo), including 1.0 sacks, during Sunday's 27-12 win over the Rams.",
-   "date": "2026-12-17T02:14Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Ji'Ayir Brown",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Brown recorded eight total tackles (five solo) and an interception during Sunday's 27-12 win over the Rams.",
-   "date": "2026-12-17T02:09Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Upton Stout",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Stout (shoulder) does not have any injury designation ahead of Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-17T01:18Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Garret Wallow",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-16T23:05Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Siran Neal",
-   "pos": "S",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-16T23:05Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Luke Gifford",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-16T23:05Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Mac Jones",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Jones (ankle) doesn't have an injury designation for Thursday's game against the Chargers, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-16T22:37Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Justin Skule",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Skule (calf) is officially listed as out for Sunday's game versus New Orleans.",
+   "date": "2026-12-19T02:09Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Alex Anzalone",
    "pos": "LB",
    "status": "Questionable",
@@ -5841,14 +5849,6 @@
    "status": "Active",
    "detail": "Tucker is slated to start Sunday's game against the Saints after Bucky Irving (ankle/personal) was ruled out for the Week 15 contest, Gabriel Kahaian of the Bucs' official site reports.",
    "date": "2026-12-18T18:22Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Justin Skule",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T17:30Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -6004,19 +6004,27 @@
   },
   {
    "team": "Tennessee Titans",
-   "player": "Truman Jones",
-   "pos": "DE",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T20:14Z"
-  },
-  {
-   "team": "Tennessee Titans",
    "player": "Dan Moore Jr.",
    "pos": "OT",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T20:14Z"
+   "detail": "Moore (biceps) does not have an injury designation for Sunday's game against Indianapolis.",
+   "date": "2026-12-19T02:24Z"
+  },
+  {
+   "team": "Tennessee Titans",
+   "player": "JC Latham",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "Latham (shoulder) is officially listed as questionable for Sunday's game versus the Colts.",
+   "date": "2026-12-19T02:22Z"
+  },
+  {
+   "team": "Tennessee Titans",
+   "player": "Truman Jones",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "Jones (hamstring) has been ruled out for Sunday's game against the Colts.",
+   "date": "2026-12-19T02:20Z"
   },
   {
    "team": "Tennessee Titans",
@@ -6195,20 +6203,28 @@
    "date": "2026-12-13T22:05Z"
   },
   {
-   "team": "Tennessee Titans",
-   "player": "JC Latham",
-   "pos": "OT",
+   "team": "Washington Commanders",
+   "player": "Sam Cosmi",
+   "pos": "G",
    "status": "Questionable",
-   "detail": "Latham (shoulder) has been ruled out for the remainder of Sunday's game against the Lions.",
-   "date": "2026-12-13T20:46Z"
+   "detail": "Cosmi (ankle) is listed as questionable for Sunday's game against the Falcons.",
+   "date": "2026-12-19T02:38Z"
   },
   {
    "team": "Washington Commanders",
    "player": "Charles Omenihu",
    "pos": "DE",
    "status": "Out",
-   "detail": "out",
-   "date": "2026-12-18T21:50Z"
+   "detail": "Omenihu (calf) has been ruled out for Sunday's game against Atlanta.",
+   "date": "2026-12-19T01:22Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Amik Robertson",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Robertson (ankle) does not have an injury designation for Sunday's game against the Falcons.",
+   "date": "2026-12-19T01:20Z"
   },
   {
    "team": "Washington Commanders",
@@ -6222,14 +6238,6 @@
    "team": "Washington Commanders",
    "player": "Lucas Patrick",
    "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-18T21:50Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Amik Robertson",
-   "pos": "CB",
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T21:50Z"
@@ -6297,14 +6305,6 @@
    "status": "Active",
    "detail": "Burks failed to catch his only target during Sunday's 22-19 overtime win against Houston.",
    "date": "2026-12-15T03:39Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Sam Cosmi",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Cosmi (ankle) underwent an MRI on his left ankle following Sunday's overtime win over the Texans, Tashan Reed of The Washington Post reports.",
-   "date": "2026-12-15T01:36Z"
   },
   {
    "team": "Washington Commanders",

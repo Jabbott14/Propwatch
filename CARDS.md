@@ -5,19 +5,19 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-19T09:38Z
+Generated 2026-12-19T09:41Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            84-57  +18.53u  ROI +13.1%  hit 59.6%  n=141  (break-even ~52.4%)
-  spread                           21-14  +5.14u  ROI +14.7%  hit 60.0%  n=35  (break-even ~52.4%)
-  moneyline                        17-16  +4.61u  ROI +14.0%  hit 51.5%  n=33  (break-even ~varies by price)
+  total                            95-66  +19.38u  ROI +12.0%  hit 59.0%  n=161  (break-even ~52.4%)
+  spread                           25-20  +2.63u  ROI +5.8%  hit 55.6%  n=45  (break-even ~52.4%)
+  moneyline                        22-18  +6.65u  ROI +16.6%  hit 55.0%  n=40  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             119-83  +29.55u  ROI +14.6%  hit 58.9%  n=202
+  LEAN                             139-100  +29.92u  ROI +12.5%  hit 58.2%  n=239
 
 == NFL — by market (never pooled) ==
   total                            17-11  +4.07u  ROI +14.5%  hit 60.7%  n=28  (break-even ~52.4%)
@@ -34,53 +34,68 @@ Generated 2026-12-19T09:38Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 119
-  2026-12-18T22:30  LEAN       2026-12-17-cbb-MIZZ@IND-total-under            Under 150.5 (-110)
-  2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-moneyline-home         IND ML -450
-  2026-12-18T22:30  LEAN       2026-12-18-cbb-MIZZ@IND-total-under            Under 149.5 (-110)
-  2026-12-18T23:30  LEAN       2026-12-18-cbb-BING@NIAG-total-over            Over 139.5 (-115)
-  2026-12-18T23:31  LEAN       2026-12-18-cbb-NHC@STON-total-over             Over 128.5 (-110)
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-CAMP@ECU-moneyline-away         CAMP ML -111
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-CAMP@ECU-total-over             Over 147.5 (-115)
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-DAV@DRKE-spread-home            DRKE +4.5 (-120)
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-DAV@DRKE-total-under            Under 136.5 (-110)
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-GAST@PITT-total-under           Under 148.5 (-105)
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-WM@RICH-moneyline-away          WM ML +205
-  2026-12-19T00:00  LEAN       2026-12-18-cbb-WM@RICH-total-over              Over 162.5 (-115)
-  2026-12-19T00:30  LEAN       2026-12-18-cbb-MVSU@TULN-total-over            Over 145.5 (-115)
-  2026-12-19T01:00  LEAN       2026-12-17-cbb-BEL@BRAD-spread-home            BRAD +3.5 (-120)
-  2026-12-19T01:00  LEAN       2026-12-17-cbb-UTU@UCRV-total-over             Over 154.5 (-110)
-  2026-12-19T01:00  LEAN       2026-12-18-cbb-BEL@BRAD-moneyline-away         BEL ML -150
-  2026-12-19T01:00  LEAN       2026-12-18-cbb-BEL@BRAD-total-under            Under 129.5 (-105)
-  2026-12-19T01:00  LEAN       2026-12-18-cbb-HP@LSU-spread-away              HP +7.5 (-110)
-  2026-12-19T01:00  LEAN       2026-12-18-cbb-UNI@SIU-spread-home             SIU -7.5 (-120)
-  2026-12-19T01:00  LEAN       2026-12-18-cbb-UNI@SIU-total-over              Over 154.5 (-115)
-  2026-12-19T01:30  LEAN       2026-12-18-cbb-ALST@AFA-spread-home            AFA -8.5 (-120)
-  2026-12-19T02:00  LEAN       2026-12-17-cbb-WEB@UCSB-spread-home            UCSB -19.5 (-110)
-  2026-12-19T02:00  LEAN       2026-12-18-cbb-PEPP@MONT-spread-home           MONT +4.5 (-120)
-  2026-12-19T02:00  LEAN       2026-12-18-cbb-PEPP@MONT-total-over            Over 138.5 (-115)
-  2026-12-19T02:00  LEAN       2026-12-18-cbb-WEB@UCSB-total-over             Over 148.5 (-115)
-  2026-12-19T02:30  LEAN       2026-12-18-cbb-ISU@MOSU-spread-home            MOSU +31.5 (-120)
-  2026-12-19T03:00  LEAN       2026-12-17-cbb-IONA@SMC-spread-away            IONA +23.5 (-110)
-  2026-12-19T03:00  LEAN       2026-12-18-cbb-SJSU@STAN-total-over            Over 143.5 (-110)
+open: 125
+  2026-12-19T17:00  LEAN       2026-12-19-cbb-KU@OSU-total-under              Under 159.5 (-110)
+  2026-12-19T17:00  LEAN       2026-12-19-cbb-MHU@SBON-total-under            Under 133.5 (-110)
   2026-12-19T17:00  LEAN       2026-12-19-cbb-PROV@SYR-spread-home            SYR +3.5 (-120)
+  2026-12-19T18:00  LEAN       2026-12-19-cbb-BALL@M-OH-total-under           Under 152.5 (-110)
   2026-12-19T18:00  LEAN       2026-12-19-cbb-SCAR@MD-total-under             Under 140.5 (-110)
+  2026-12-19T18:00  LEAN       2026-12-19-cbb-STNH@MASS-spread-home           MASS -12.5 (-120)
+  2026-12-19T18:00  LEAN       2026-12-19-cbb-STNH@MASS-total-over            Over 142.5 (-115)
+  2026-12-19T18:00  LEAN       2026-12-19-cbb-TNTC@CIT-spread-home            CIT +13.5 (-115)
   2026-12-19T18:00  LEAN       2026-12-19-cbb-URI@NE-spread-home              NE +4.5 (-120)
+  2026-12-19T18:00  LEAN       2026-12-19-cbb-URI@NE-total-over               Over 148.5 (-115)
+  2026-12-19T18:30  LEAN       2026-12-19-cbb-EMU@LOU-total-over              Over 139.5 (-110)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-AC@STET-total-over              Over 149.5 (-115)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-BGSU@AKR-total-over             Over 150.5 (-110)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-KENN@USF-total-over             Over 163.5 (-110)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-MER@CHAT-total-over             Over 158.5 (-115)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-UMES@HAMP-total-over            Over 125.5 (-115)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-WRST@TEM-spread-home            TEM +0.5 (-108)
+  2026-12-19T19:00  LEAN       2026-12-19-cbb-WRST@TEM-total-over             Over 151.5 (-110)
+  2026-12-19T19:30  LEAN       2026-12-19-cbb-LAF@PSU-total-over              Over 151.5 (-115)
+  2026-12-19T19:30  LEAN       2026-12-19-cbb-UNC@UK-total-over               Over 150.5 (-115)
+  2026-12-19T20:00  LEAN       2026-12-19-cbb-BELL@PEAY-total-over            Over 141.5 (-115)
+  2026-12-19T20:00  LEAN       2026-12-19-cbb-EIU@NIU-moneyline-away          EIU ML +760
   2026-12-19T20:00  LEAN       2026-12-19-cbb-EIU@NIU-total-over              Over 137.5 (-110)
+  2026-12-19T20:00  LEAN       2026-12-19-cbb-GT@BUT-moneyline-away           GT ML +280
+  2026-12-19T20:00  LEAN       2026-12-19-cbb-GT@BUT-total-over               Over 163.5 (-110)
   2026-12-19T20:00  LEAN       2026-12-19-cbb-RICE@DEN-total-over             Over 146.5 (-110)
+  2026-12-19T20:30  LEAN       2026-12-19-cbb-GMU@TOWS-total-over             Over 129.5 (-115)
+  2026-12-19T20:30  LEAN       2026-12-19-cbb-UNLV@SMU-spread-home            SMU -6.5 (-120)
   2026-12-19T20:45  LEAN       2026-12-19-cbb-WVU@WAKE-spread-home            WAKE +7.5 (-120)
+  2026-12-19T21:00  LEAN       2026-12-19-cbb-MRSH@UL-spread-home             UL +3.5 (-120)
   2026-12-19T21:00  LEAN       2026-12-19-cbb-UNCG@ETSU-total-over            Over 141.5 (-110)
+  2026-12-19T21:30  LEAN       2026-12-19-cbb-AAMU@TNST-total-under           Under 146.5 (-110)
+  2026-12-19T21:30  LEAN       2026-12-19-cbb-MORE@UNCA-total-over            Over 143.5 (-115)
+  2026-12-19T21:30  LEAN       2026-12-19-cbb-QUIN@UCLA-spread-away           QUIN +34.5 (-110)
+  2026-12-19T21:30  LEAN       2026-12-19-cbb-QUIN@UCLA-total-under           Under 146.5 (-110)
+  2026-12-19T21:30  LEAN       2026-12-19-cbb-SAC@FRES-total-over             Over 153.5 (-115)
   2026-12-19T21:30  LEAN       2026-12-19-cbb-VT@UCF-spread-home              UCF +2.5 (-120)
   2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
   2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
+  2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-spread-away            GONZ +0.5 (-104)
+  2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-total-over             Over 148.5 (-115)
+  2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-spread-home            PUR -6.5 (-120)
+  2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-total-over             Over 140.5 (-110)
+  2026-12-19T23:00  LEAN       2026-12-19-cbb-DAY@LIB-spread-away             DAY +1.5 (-120)
+  2026-12-19T23:00  LEAN       2026-12-19-cbb-SF@GW-moneyline-away            SF ML +240
   2026-12-19T23:00  LEAN       2026-12-19-cbb-SF@GW-total-over                Over 140.5 (-110)
+  2026-12-19T23:30  LEAN       2026-12-19-cbb-XAV@MARQ-moneyline-away         XAV ML +215
+  2026-12-19T23:30  LEAN       2026-12-19-cbb-XAV@MARQ-total-over             Over 150.5 (-110)
   2026-12-20T00:00  LEAN       2026-12-19-cbb-SHSU@UTAH-total-over            Over 147.5 (-115)
+  2026-12-20T01:00  LEAN       2026-12-19-cbb-VILL@CREI-moneyline-away        VILL ML +190
+  2026-12-20T01:00  LEAN       2026-12-19-cbb-VILL@CREI-total-over            Over 148.5 (-110)
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-spread-home             Buffalo Bills -2.5 (-122)
   2026-12-20T01:20  PIN-GAP    2026-12-19-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -174
   2026-12-20T01:20  LEAN       2026-12-18-nfl-CHI@BUF-spread-home             Buffalo Bills -3 (-105)
   2026-12-20T01:20  LEAN       2026-12-19-nfl-CHI@BUF-spread-home             Buffalo Bills -3.5 (+100)
+  2026-12-20T01:30  LEAN       2026-12-19-cbb-DEP@SJU-total-over              Over 144.5 (-115)
+  2026-12-20T01:30  LEAN       2026-12-19-cbb-USU@TLSA-total-over             Over 153.5 (-114)
+  2026-12-20T02:00  LEAN       2026-12-19-cbb-CLEM@CIN-total-over             Over 139.5 (-110)
+  2026-12-20T03:00  LEAN       2026-12-19-cbb-BAY@WASH-spread-home            WASH +8.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
@@ -145,15 +160,6 @@ open: 119
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
-  2026-12-26T01:00  LEAN       2026-12-19-cbb-BEL@BRAD-total-under            Under 130.5 (-105)
-  2026-12-26T01:00  LEAN       2026-12-19-cbb-HP@LSU-spread-away              HP +7.5 (-102)
-  2026-12-26T01:30  LEAN       2026-12-19-cbb-ALST@AFA-moneyline-home         AFA ML -500
-  2026-12-26T01:30  LEAN       2026-12-19-cbb-ALST@AFA-total-over             Over 156.5 (-115)
-  2026-12-26T02:00  LEAN       2026-12-19-cbb-PEPP@MONT-moneyline-home        MONT ML +125
-  2026-12-26T02:30  LEAN       2026-12-19-cbb-ISU@MOSU-total-over             Over 133.5 (-115)
-  2026-12-26T03:00  LEAN       2026-12-19-cbb-SJSU@STAN-moneyline-away        SJSU ML +500
-  2026-12-26T03:00  LEAN       2026-12-19-cbb-UNM@UCI-total-under             Under 149.5 (-110)
-  2026-12-26T04:00  LEAN       2026-12-19-cbb-SOU@PAC-total-under             Under 144.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
