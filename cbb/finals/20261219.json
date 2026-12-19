@@ -25,6 +25,32 @@
   "neutral": true,
   "ot": false
  },
+ "401911058": {
+  "as": 54,
+  "away": "Ball State Cardinals",
+  "away_abbr": "BALL",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 21,
+  "h1h": 46,
+  "home": "Miami (OH) RedHawks",
+  "home_abbr": "M-OH",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401911059": {
+  "as": 57,
+  "away": "Stonehill Skyhawks",
+  "away_abbr": "STO",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 26,
+  "h1h": 36,
+  "home": "Massachusetts Minutemen",
+  "home_abbr": "MASS",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
  "401911268": {
   "as": 67,
   "away": "Mercyhurst Lakers",
@@ -36,6 +62,32 @@
   "home_abbr": "SBU",
   "hs": 64,
   "neutral": false,
+  "ot": false
+ },
+ "401911825": {
+  "as": 109,
+  "away": "Tennessee Tech Golden Eagles",
+  "away_abbr": "TNTC",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 55,
+  "h1h": 32,
+  "home": "The Citadel Bulldogs",
+  "home_abbr": "CIT",
+  "hs": 57,
+  "neutral": false,
+  "ot": false
+ },
+ "401916301": {
+  "as": 75,
+  "away": "South Carolina Gamecocks",
+  "away_abbr": "SC",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 34,
+  "h1h": 29,
+  "home": "Maryland Terrapins",
+  "home_abbr": "MD",
+  "hs": 66,
+  "neutral": true,
   "ot": false
  },
  "401919741": {
@@ -51,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920068": {
+  "as": 87,
+  "away": "Rhode Island Rams",
+  "away_abbr": "URI",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 36,
+  "h1h": 32,
+  "home": "Northeastern Huskies",
+  "home_abbr": "NE",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
  "401920571": {
   "as": 69,
   "away": "Seton Hall Pirates",
@@ -61,6 +126,45 @@
   "home": "Georgetown Hoyas",
   "home_abbr": "GTWN",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401921189": {
+  "as": 59,
+  "away": "Monmouth Hawks",
+  "away_abbr": "MONM",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 29,
+  "h1h": 31,
+  "home": "Pennsylvania Quakers",
+  "home_abbr": "PENN",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401922516": {
+  "as": 99,
+  "away": "Murray State Racers",
+  "away_abbr": "MUR",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 50,
+  "h1h": 30,
+  "home": "Indiana State Sycamores",
+  "home_abbr": "INST",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401927344": {
+  "as": 68,
+  "away": "Franklin Pierce Ravens",
+  "away_abbr": "FP",
+  "date": "2026-12-19T18:00Z",
+  "h1a": 29,
+  "h1h": 46,
+  "home": "Delaware State Hornets",
+  "home_abbr": "DSU",
+  "hs": 77,
   "neutral": false,
   "ot": false
  }
