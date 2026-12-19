@@ -1,0 +1,32 @@
+{
+ "401874296": {
+  "as": 25,
+  "away": "Iowa Hawkeyes",
+  "away_abbr": "IOWA",
+  "away_grp": null,
+  "date": "2026-12-19T17:00Z",
+  "h1a": 16,
+  "h1h": 7,
+  "h2a": 9,
+  "h2h": 17,
+  "home": "Tennessee Volunteers",
+  "home_abbr": "TENN",
+  "home_grp": null,
+  "hs": 24,
+  "neutral": false,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   9,
+   7,
+   0,
+   9
+  ],
+  "qh": [
+   0,
+   7,
+   10,
+   7
+  ]
+ }
+}
