@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911463": {
+  "as": 83,
+  "away": "Colorado State Rams",
+  "away_abbr": "CSU",
+  "date": "2026-12-18T21:30Z",
+  "h1a": 33,
+  "h1h": 56,
+  "home": "Nevada Wolf Pack",
+  "home_abbr": "NEV",
+  "hs": 96,
+  "neutral": true,
+  "ot": false
+ },
  "401920755": {
   "as": 56,
   "away": "Penn State Shenango Nittany Lions",
@@ -35,6 +48,19 @@
   "home": "Youngstown State Penguins",
   "home_abbr": "YSU",
   "hs": 127,
+  "neutral": false,
+  "ot": false
+ },
+ "401921828": {
+  "as": 66,
+  "away": "Southern Indiana Screaming Eagles",
+  "away_abbr": "USI",
+  "date": "2026-12-18T22:00Z",
+  "h1a": 20,
+  "h1h": 43,
+  "home": "Vanderbilt Commodores",
+  "home_abbr": "VAN",
+  "hs": 93,
   "neutral": false,
   "ot": false
  },
