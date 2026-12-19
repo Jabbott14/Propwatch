@@ -1,45 +1,45 @@
 # Propwatch watch
 
-Generated 2026-12-19T17:44Z by `watch.py`.
+Generated 2026-12-19T18:33Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-19T17:44Z
+PROPWATCH WATCH   2026-12-19T18:33Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (3)
    the setup. Only visible because the prior state was recorded.
 
-   SEA@PHI    total   over   public  82%/ 83% (entry 75%/82%)  39.5 (-110) -> 39.5 (-105) [held 171/188s, line 188/188s]  =  -1.2pp (line +0.0 price -1.2)  Pin 39.5 $20,000  books 38.5/39/39.5  48,810 bets  2026-12-19 22:00Z
-   JAC@HOU    spread  JAC    public  72%/ 63% (entry 81%/88%)  3 (-115) -> 3.5 (-105) [held 64/188s, line 123/188s]  =  -3.6pp (line -1.4 price -2.3)  Pin 4 $20,000  books 3.5/4/4.5  12,677 bets  2026-12-20 18:00Z
-   CHI@BUF    total   over   public  66%/ 66% (entry 65%/79%)  56.5 (-110) -> 55.5 (-114) [held 31/188s, line 31/188s]  =  -1.9pp (line -2.8 price +0.9)  Pin 56 $20,000  books 55.5/56/56.5  57,514 bets  2026-12-20 01:20Z
+   SEA@PHI    total   over   public  82%/ 83% (entry 75%/82%)  39.5 (-110) -> 39.5 (-105) [held 174/191s, line 191/191s]  =  -1.2pp (line +0.0 price -1.2)  Pin 39.5 $20,000  books 38.5/39/39.5  50,709 bets  2026-12-19 22:00Z
+   JAC@HOU    spread  JAC    public  72%/ 63% (entry 81%/88%)  3 (-115) -> 3.5 (-105) [held 67/191s, line 126/191s]  =  -3.6pp (line -1.4 price -2.3)  Pin 4 $20,000  books 3.5/4/4.5  12,758 bets  2026-12-20 18:00Z
+   CHI@BUF    total   over   public  66%/ 66% (entry 65%/79%)  56.5 (-110) -> 55.5 (-114) [held 34/191s, line 34/191s]  =  -1.9pp (line -2.8 price +0.9)  Pin 56 $20,000  books 55.5/56/56.5  59,918 bets  2026-12-20 01:20Z
 
-## LOADED — one-way money, number still on its opener  (17)
+## LOADED — one-way money, number still on its opener  (16)
    nothing has happened yet. Where to look, not what to bet.
 
-   SEA@PHI    spread  SEA    public  88%/ 92% (entry 84%/90%)  -11.5 (-110) -> -11.5 (-110) [held 9/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin -11.5 $75,000  books -11.5  48,810 bets  2026-12-19 22:00Z
-   MIA@GB     spread  GB     public  87%/ 88% (entry 81%/84%)  -13.5 (-108) -> -14.5 (+100) [held 10/188s, line 10/188s]  =  +0.8pp (line +2.8 price -1.9)  Pin -14 $20,000  books -14/-13.5  11,707 bets  2026-12-20 18:00Z
-   NE@KC      total   over   public  83%/ 76% (entry 82%/72%)  37.5 (-105) -> 37.5 (-105) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 37.5 $3,000  books 37/37.5/38  10,854 bets  2026-12-22 01:15Z
-   CLE@NYG    total   over   public  79%/ 79% (entry 80%/81%)  41.5 (-105) -> 41.5 (-108) [held 61/188s, line 188/188s]  =  +0.7pp (line +0.0 price +0.7)  Pin 41.5 $5,000  books 41/41.5  17,650 bets  2026-12-20 18:00Z
-   DET@MIN    spread  DET    public  79%/ 76% (entry 75%/77%)  4.5 (-116) -> 4.5 (-120) [held 95/188s, line 188/188s]  =  +0.8pp (line +0.0 price +0.8)  Pin 4.5 $30,000  books 4/4.5  19,149 bets  2026-12-21 01:20Z
-   NO@TB      total   over   public  77%/ 82% (entry 79%/79%)  42.5 (-115) -> 42.5 (-115) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 42.5 $5,000  books 42.5  11,329 bets  2026-12-20 18:00Z
-   MIA@GB     total   over   public  76%/ 82% (entry 80%/82%)  42.5 (-110) -> 42.5 (-110) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 42.5 $5,000  books 42.5  11,707 bets  2026-12-20 18:00Z
-   DAL@LA     total   over   public  76%/ 83% (entry 66%/70%)  51.5 (-108) -> 51.5 (-108) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51 $5,000  books 51.5/52.5  12,369 bets  2026-12-20 21:25Z
-   CLE@NYG    spread  CLE    public  75%/ 73% (entry 71%/70%)  3 (-115) -> 3 (-115) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $20,000  books 3/3.5  17,650 bets  2026-12-20 18:00Z
-   DEN@LV     total   over   public  74%/ 74% (entry 69%/71%)  44.5 (-116) -> 44.5 (-116) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 45.5 $5,000  books 45/45.5  16,585 bets  2026-12-20 21:25Z
-   ATL@WAS    spread  WAS    public  73%/ 76% (entry 71%/65%)  -5.5 (-110) -> -5.5 (-110) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin -5.5 $20,000  books -5.5/-5  9,577 bets  2026-12-20 18:00Z
-   ATL@WAS    total   over   public  73%/ 79% (entry 70%/75%)  41.5 (-112) -> 41.5 (-110) [held 10/188s, line 188/188s]  =  -0.5pp (line +0.0 price -0.5)  Pin 41.5 $5,000  books 41.5/42  9,577 bets  2026-12-20 18:00Z
-   DEN@LV     spread  DEN    public  73%/ 76% (entry 65%/72%)  -6.5 (-120) -> -6.5 (-120) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin -7 $20,000  books -7/-6.5  16,585 bets  2026-12-20 21:25Z
-   DET@MIN    total   over   public  73%/ 73% (entry 69%/65%)  45.5 (-105) -> 44.5 (-116) [held 53/188s, line 53/188s]  =  -0.3pp (line -2.8 price +2.5)  Pin 44.5 $5,000  books 44.5/45/45.5  19,149 bets  2026-12-21 01:20Z
-   CIN@CAR    total   over   public  72%/ 79% (entry 66%/72%)  55.5 (-114) -> 55.5 (-114) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 56 $5,000  books 55.5/56/56.5  19,907 bets  2026-12-20 18:00Z
-   NYJ@ARI    total   over   public  72%/ 78% (entry 74%/77%)  43.5 (-105) -> 42.5 (-115) [held 128/188s, line 128/188s]  =  -0.5pp (line -2.8 price +2.3)  Pin 43.5 $5,000  books 43/43.5  9,102 bets  2026-12-20 21:05Z
-   IND@TEN    total   over   public  70%/ 75% (entry 72%/81%)  47.5 (-115) -> 47.5 (-115) [held 188/188s, line 188/188s]  =  +0.0pp (line +0.0 price +0.0)  Pin 48 $5,000  books 47.5/48/48.5  15,009 bets  2026-12-20 18:00Z
+   SEA@PHI    spread  SEA    public  88%/ 92% (entry 84%/90%)  -11.5 (-110) -> -11.5 (-110) [held 12/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin -11.5 $75,000  books -11.5  50,709 bets  2026-12-19 22:00Z
+   MIA@GB     spread  GB     public  87%/ 88% (entry 81%/84%)  -13.5 (-108) -> -13.5 (-105) [held 1/191s, line 1/191s]  =  -0.7pp (line +0.0 price -0.7)  Pin ?  books -14/-13.5  11,788 bets  2026-12-20 18:00Z
+   NE@KC      total   over   public  83%/ 76% (entry 82%/72%)  37.5 (-105) -> 37.5 (-105) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 37.5 $3,000  books 37/37.5/38  10,910 bets  2026-12-22 01:15Z
+   CLE@NYG    total   over   public  79%/ 79% (entry 80%/81%)  41.5 (-105) -> 41.5 (-108) [held 64/191s, line 191/191s]  =  +0.7pp (line +0.0 price +0.7)  Pin 41.5 $5,000  books 41/41.5  17,776 bets  2026-12-20 18:00Z
+   DET@MIN    spread  DET    public  79%/ 76% (entry 75%/77%)  4.5 (-116) -> 4.5 (-120) [held 98/191s, line 191/191s]  =  +0.8pp (line +0.0 price +0.8)  Pin 4.5 $30,000  books 4/4.5  19,301 bets  2026-12-21 01:20Z
+   NO@TB      total   over   public  77%/ 82% (entry 79%/79%)  42.5 (-115) -> 42.5 (-115) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 42.5 $5,000  books 42.5  11,410 bets  2026-12-20 18:00Z
+   DAL@LA     total   over   public  76%/ 83% (entry 66%/70%)  51.5 (-108) -> 51.5 (-108) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51 $5,000  books 51.5/52.5  12,490 bets  2026-12-20 21:25Z
+   CLE@NYG    spread  CLE    public  75%/ 73% (entry 71%/70%)  3 (-115) -> 3 (-115) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $20,000  books 3/3.5  17,776 bets  2026-12-20 18:00Z
+   DEN@LV     total   over   public  74%/ 74% (entry 69%/71%)  44.5 (-116) -> 44.5 (-116) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 45.5 $5,000  books 45/45.5  16,706 bets  2026-12-20 21:25Z
+   ATL@WAS    spread  WAS    public  73%/ 76% (entry 71%/65%)  -5.5 (-110) -> -5.5 (-110) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin -5.5 $20,000  books -5.5/-5  9,688 bets  2026-12-20 18:00Z
+   ATL@WAS    total   over   public  73%/ 79% (entry 70%/75%)  41.5 (-112) -> 41.5 (-110) [held 13/191s, line 191/191s]  =  -0.5pp (line +0.0 price -0.5)  Pin 41.5 $5,000  books 41.5/42  9,688 bets  2026-12-20 18:00Z
+   DEN@LV     spread  DEN    public  73%/ 76% (entry 65%/72%)  -6.5 (-120) -> -6.5 (-120) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin -7 $20,000  books -7/-6.5  16,706 bets  2026-12-20 21:25Z
+   DET@MIN    total   over   public  73%/ 73% (entry 69%/65%)  45.5 (-105) -> 44.5 (-116) [held 56/191s, line 56/191s]  =  -0.3pp (line -2.8 price +2.5)  Pin 44.5 $5,000  books 44.5/45/45.5  19,301 bets  2026-12-21 01:20Z
+   CIN@CAR    total   over   public  72%/ 79% (entry 66%/72%)  55.5 (-114) -> 55.5 (-114) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 56 $5,000  books 55.5/56/56.5  20,114 bets  2026-12-20 18:00Z
+   NYJ@ARI    total   over   public  72%/ 78% (entry 74%/77%)  43.5 (-105) -> 42.5 (-115) [held 131/191s, line 131/191s]  =  -0.5pp (line -2.8 price +2.3)  Pin 43.5 $5,000  books 43/43.5  9,128 bets  2026-12-20 21:05Z
+   IND@TEN    total   over   public  70%/ 75% (entry 72%/81%)  47.5 (-115) -> 47.5 (-115) [held 191/191s, line 191/191s]  =  +0.0pp (line +0.0 price +0.0)  Pin 48 $5,000  books 47.5/48/48.5  15,130 bets  2026-12-20 18:00Z
 
-## FOLLOWED — the number moved WITH the public  (2)
+## FOLLOWED — the number moved WITH the public  (3)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   BAL@PIT    total   over   public  73%/ 65% (entry 74%/68%)  39.5 (-110) -> 39.5 (-115) [held 58/188s, line 188/188s]  =  +1.1pp (line +0.0 price +1.1)  Pin 40 $5,000  books 39.5/40  13,207 bets  2026-12-20 18:00Z
-   CHI@BUF    spread  CHI    public  69%/ 67% (entry 69%/65%)  2.5 (+100) -> 3.5 (-120) [held 55/188s, line 55/188s]  =  +1.8pp (line -2.8 price +4.5)  Pin 3.5 $75,000  books 3/3.5  57,514 bets  2026-12-20 01:20Z
+   MIA@GB     total   over   public  76%/ 82% (entry 80%/82%)  42.5 (-110) -> 42.5 (-120) [held 1/191s, line 191/191s]  =  +2.2pp (line +0.0 price +2.2)  Pin ?  books 42.5  11,788 bets  2026-12-20 18:00Z
+   BAL@PIT    total   over   public  73%/ 65% (entry 74%/68%)  39.5 (-110) -> 39.5 (-115) [held 61/191s, line 191/191s]  =  +1.1pp (line +0.0 price +1.1)  Pin 40 $5,000  books 39.5/40  13,368 bets  2026-12-20 18:00Z
+   CHI@BUF    spread  CHI    public  69%/ 67% (entry 69%/65%)  2.5 (+100) -> 3.5 (-120) [held 58/191s, line 58/191s]  =  +1.8pp (line -2.8 price +4.5)  Pin 3.5 $75,000  books 3/3.5  59,918 bets  2026-12-20 01:20Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
