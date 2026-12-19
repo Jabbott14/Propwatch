@@ -25,6 +25,19 @@
   "neutral": true,
   "ot": false
  },
+ "401909735": {
+  "as": 83,
+  "away": "West Virginia Mountaineers",
+  "away_abbr": "WVU",
+  "date": "2026-12-19T20:45Z",
+  "h1a": 40,
+  "h1h": 38,
+  "home": "Wake Forest Demon Deacons",
+  "home_abbr": "WAKE",
+  "hs": 69,
+  "neutral": true,
+  "ot": false
+ },
  "401909793": {
   "as": 90,
   "away": "Kansas Jayhawks",
@@ -116,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911827": {
+  "as": 60,
+  "away": "Western Carolina Catamounts",
+  "away_abbr": "WCU",
+  "date": "2026-12-19T21:00Z",
+  "h1a": 31,
+  "h1h": 45,
+  "home": "Furman Paladins",
+  "home_abbr": "FUR",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401911828": {
   "as": 79,
   "away": "Mercer Bears",
@@ -126,6 +152,19 @@
   "home": "Chattanooga Mocs",
   "home_abbr": "UTC",
   "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401911951": {
+  "as": 51,
+  "away": "App State Mountaineers",
+  "away_abbr": "APP",
+  "date": "2026-12-19T21:00Z",
+  "h1a": 21,
+  "h1h": 27,
+  "home": "Louisiana Tech Bulldogs",
+  "home_abbr": "LT",
+  "hs": 47,
   "neutral": false,
   "ot": false
  },
@@ -246,6 +285,19 @@
   "neutral": false,
   "ot": false
  },
+ "401918975": {
+  "as": 73,
+  "away": "SMU Mustangs",
+  "away_abbr": "SMU",
+  "date": "2026-12-19T20:30Z",
+  "h1a": 42,
+  "h1h": 34,
+  "home": "UNLV Rebels",
+  "home_abbr": "UNLV",
+  "hs": 68,
+  "neutral": true,
+  "ot": false
+ },
  "401918999": {
   "as": 90,
   "away": "Kennesaw State Owls",
@@ -283,6 +335,19 @@
   "home_abbr": "NE",
   "hs": 76,
   "neutral": false,
+  "ot": false
+ },
+ "401920081": {
+  "as": 66,
+  "away": "George Mason Patriots",
+  "away_abbr": "GMU",
+  "date": "2026-12-19T20:30Z",
+  "h1a": 34,
+  "h1h": 28,
+  "home": "Towson Tigers",
+  "home_abbr": "TOW",
+  "hs": 56,
+  "neutral": true,
   "ot": false
  },
  "401920200": {
@@ -438,6 +503,19 @@
   "home": "Indiana State Sycamores",
   "home_abbr": "INST",
   "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401924748": {
+  "as": 50,
+  "away": "St. Joseph's Brooklyn Bears",
+  "away_abbr": "SJBK",
+  "date": "2026-12-19T21:00Z",
+  "h1a": 24,
+  "h1h": 46,
+  "home": "Yale Bulldogs",
+  "home_abbr": "YALE",
+  "hs": 100,
   "neutral": false,
   "ot": false
  },
