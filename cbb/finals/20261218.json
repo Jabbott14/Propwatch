@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911399": {
+  "as": 68,
+  "away": "Toccoa Falls Eagles",
+  "away_abbr": "TOCC",
+  "date": "2026-12-18T23:00Z",
+  "h1a": 35,
+  "h1h": 47,
+  "home": "Gardner-Webb Runnin' Bulldogs",
+  "home_abbr": "GWEB",
+  "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
  "401911463": {
   "as": 83,
   "away": "Colorado State Rams",
@@ -36,6 +49,19 @@
   "home_abbr": "NEV",
   "hs": 96,
   "neutral": true,
+  "ot": false
+ },
+ "401916294": {
+  "as": 57,
+  "away": "Missouri Tigers",
+  "away_abbr": "MIZ",
+  "date": "2026-12-18T22:30Z",
+  "h1a": 20,
+  "h1h": 46,
+  "home": "Indiana Hoosiers",
+  "home_abbr": "IU",
+  "hs": 92,
+  "neutral": false,
   "ot": false
  },
  "401920755": {
@@ -74,6 +100,19 @@
   "home": "UIC Flames",
   "home_abbr": "UIC",
   "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401926837": {
+  "as": 53,
+  "away": "New Haven Chargers",
+  "away_abbr": "NHVN",
+  "date": "2026-12-18T23:30Z",
+  "h1a": 24,
+  "h1h": 44,
+  "home": "Stony Brook Seawolves",
+  "home_abbr": "STBK",
+  "hs": 86,
   "neutral": false,
   "ot": false
  },
