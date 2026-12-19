@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909804": {
+  "as": 76,
+  "away": "Little Rock Trojans",
+  "away_abbr": "LR",
+  "date": "2026-12-19T01:00Z",
+  "h1a": 30,
+  "h1h": 41,
+  "home": "Kansas State Wildcats",
+  "home_abbr": "KSU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401911235": {
   "as": 50,
   "away": "Florida Atlantic Owls",
@@ -48,6 +61,19 @@
   "home": "Niagara Purple Eagles",
   "home_abbr": "NIA",
   "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401911342": {
+  "as": 81,
+  "away": "Alabama State Hornets",
+  "away_abbr": "ALST",
+  "date": "2026-12-19T01:30Z",
+  "h1a": 46,
+  "h1h": 58,
+  "home": "Air Force Falcons",
+  "home_abbr": "AF",
+  "hs": 114,
   "neutral": false,
   "ot": false
  },
@@ -181,6 +207,19 @@
   "neutral": false,
   "ot": true
  },
+ "401920419": {
+  "as": 74,
+  "away": "High Point Panthers",
+  "away_abbr": "HPU",
+  "date": "2026-12-19T01:00Z",
+  "h1a": 39,
+  "h1h": 54,
+  "home": "LSU Tigers",
+  "home_abbr": "LSU",
+  "hs": 113,
+  "neutral": false,
+  "ot": false
+ },
  "401920562": {
   "as": 80,
   "away": "Northern Colorado Bears",
@@ -217,6 +256,32 @@
   "home": "Vanderbilt Commodores",
   "home_abbr": "VAN",
   "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401922514": {
+  "as": 75,
+  "away": "Belmont Bruins",
+  "away_abbr": "BEL",
+  "date": "2026-12-19T01:00Z",
+  "h1a": 35,
+  "h1h": 40,
+  "home": "Bradley Braves",
+  "home_abbr": "BRAD",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401922515": {
+  "as": 63,
+  "away": "Northern Iowa Panthers",
+  "away_abbr": "UNI",
+  "date": "2026-12-19T01:00Z",
+  "h1a": 30,
+  "h1h": 28,
+  "home": "Southern Illinois Salukis",
+  "home_abbr": "SIU",
+  "hs": 66,
   "neutral": false,
   "ot": false
  },
@@ -284,6 +349,19 @@
   "hs": 124,
   "neutral": false,
   "ot": false
+ },
+ "401925946": {
+  "as": 97,
+  "away": "Utah Tech Trailblazers",
+  "away_abbr": "UTU",
+  "date": "2026-12-19T01:00Z",
+  "h1a": 28,
+  "h1h": 35,
+  "home": "UC Riverside Highlanders",
+  "home_abbr": "UCR",
+  "hs": 93,
+  "neutral": false,
+  "ot": true
  },
  "401926150": {
   "as": 70,
