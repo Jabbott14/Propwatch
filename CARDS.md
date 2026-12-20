@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-20T16:20Z
+Generated 2026-12-20T18:21Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-20T16:20Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 101
+open: 111
   2026-12-20T17:00  LEAN       2026-12-20-cbb-ARMY@RUTG-total-under           Under 149.5 (-110)
   2026-12-20T17:00  LEAN       2026-12-20-cbb-SIE@COLG-spread-home            COLG +4.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
@@ -100,9 +100,16 @@ open: 101
   2026-12-20T18:00  LEAN       2026-12-20-cbb-HOU@FSU-total-under             Under 150.5 (-110)
   2026-12-20T18:00  LEAN       2026-12-20-cbb-NW@OKST-total-over              Over 147.5 (-115)
   2026-12-20T18:00  LEAN       2026-12-20-nfl-ATL@WAS-2h_total-over           ATL@WAS 2H Over 20.5 (+100)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +150
   2026-12-20T18:00  LEAN       2026-12-20-nfl-CLE@NYG-2h_total-over           CLE@NYG 2H Over 20.5 (-110)
+  2026-12-20T18:00  CONVICTION 2026-12-20-nfl-IND@TEN-total-under             Under 46.5 (-110)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-JAX@HOU-spread-home             Houston Texans -3.5 (-116)
+  2026-12-20T18:00  CONVICTION 2026-12-20-nfl-JAX@HOU-total-under             Under 40.5 (-112)
   2026-12-20T18:00  LEAN       2026-12-20-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-110)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-MIA@GB-spread-away-lean-13.5_-115 Miami Dolphins +13.5 (-115)
+  2026-12-20T18:00  PIN-GAP    2026-12-20-nfl-MIA@GB-total-over               Over 44.5 (-115)
   2026-12-20T18:00  LEAN       2026-12-20-nfl-NO@TB-2h_total-under            NO@TB 2H Under 20.5 (-115)
+  2026-12-20T18:00  PIN-GAP    2026-12-20-nfl-NO@TB-spread-home-pin-gap--6.5_-110 Tampa Bay Buccaneers -6.5 (-110)
   2026-12-20T19:00  LEAN       2026-12-20-cbb-ALCN@MINN-spread-home           MINN -35.5 (-118)
   2026-12-20T19:00  LEAN       2026-12-20-cbb-IDST@NDSU-moneyline-home        NDSU ML -350
   2026-12-20T19:00  LEAN       2026-12-20-cbb-IDST@NDSU-total-over            Over 153.5 (-110)
@@ -123,6 +130,7 @@ open: 101
   2026-12-20T21:05  CONVICTION 2026-12-17-nfl-NYJ@ARI-total-under             Under 42.5 (-105)
   2026-12-20T21:05  LEAN       2026-12-20-nfl-NYJ@ARI-2h_total-under          NYJ@ARI 2H Under 20.5 (-110)
   2026-12-20T21:05  CONVICTION 2026-12-20-nfl-NYJ@ARI-total-under             Under 43.5 (-112)
+  2026-12-20T21:05  CONVICTION 2026-12-20-nfl-NYJ@ARI-total-under-conviction-43.5_-115 Under 43.5 (-115)
   2026-12-20T21:25  PIN-GAP    2026-12-15-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +180
   2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-spread-away              Denver Broncos -6.5 (-120)
   2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-total-over               Over 44.5 (-112)
@@ -133,6 +141,7 @@ open: 101
   2026-12-20T21:25  LEAN       2026-12-17-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +162
   2026-12-20T21:25  LEAN       2026-12-18-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +172
   2026-12-20T21:25  LEAN       2026-12-19-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +176
+  2026-12-20T21:25  LEAN       2026-12-20-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +172
   2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-spread-home            ORE -13.5 (-120)
   2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-total-over             Over 155.5 (-110)
   2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-moneyline-home          CSF ML -450
@@ -149,6 +158,7 @@ open: 101
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
+  2026-12-21T01:20  PIN-GAP    2026-12-20-nfl-DET@MIN-total-over              Over 45.5 (-112)
   2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
   2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-spread-home            L-IL +8.5 (-120)
   2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-total-under            Under 141.5 (-110)
