@@ -61476,5 +61476,775 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 114,
+     "away": -138
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 128,
+     "away": -156
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 126,
+     "away": -154
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 128,
+     "away": -156
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -1.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -132,
+     "away": 110
+    },
+    "odds": {
+     "home": -132,
+     "away": 110
+    },
+    "open": -120,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -12
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -120,
+     "away": -102
+    },
+    "odds": {
+     "home": -120,
+     "away": -102
+    },
+    "open": -120,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -132,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 15.5,
+     "under": 15.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -116
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -116,
+     "under": -106
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -112,
+     "under": -108
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -116,
+     "under": -106
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "fd_juice": "over",
+     "pin_value": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -174,
+     "away": 142
+    },
+    "odds": {
+     "home": -174,
+     "away": 142
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 124
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -24,
+    "pin": -189,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -150,
+     "away": 124
+    },
+    "odds": {
+     "home": -150,
+     "away": 124
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 124
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -126,
+    "pin_lim": 500,
+    "edge_pct": 2.66
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 124,
+    "odds": 124,
+    "res": "W",
+    "units": 1.24,
+    "took_default": false,
+    "clv": -3.3
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -174,
+    "odds": -174,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": 104,
+     "under": -132
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 3000
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {},
+    "pin": 13.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -132,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 27.5,
+     "under": 27.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 27.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_lead": "over"
+    },
+    "pin": 27.5,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 27.5,
+     "under": 27.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 27.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 27.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 27.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "home"
+    },
+    "move": -1.0,
+    "pin": -3.0,
+    "pin_lim": 30000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -2.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -2.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -136,
+     "under": 106
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -136,
+    "res": "W",
+    "units": 0.735,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "over": 27.5,
+     "under": 27.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -115,
+     "under": -105
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -115,
+     "under": -105
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 27.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 110,
+     "away": -130
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 125,
+     "away": -145
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 125,
+     "away": -145
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 125,
+     "away": -145
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -1.5,
+    "odds": 110,
+    "res": "W",
+    "units": 1.1,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": {
+     "home": -124,
+     "away": 106
+    },
+    "odds": {
+     "home": -124,
+     "away": 106
+    },
+    "open": -108,
+    "open_odds": {
+     "home": -108,
+     "away": -108
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -16
+   },
+   "early": {
+    "t": "2026-12-14T1748Z",
+    "line": {
+     "home": -108,
+     "away": -108
+    },
+    "odds": {
+     "home": -108,
+     "away": -108
+    },
+    "open": -108,
+    "open_odds": {
+     "home": -108,
+     "away": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -124,
+    "odds": -124,
+    "res": "W",
+    "units": 0.806,
+    "took_default": true
+   }
+  }
  }
 ]
