@@ -350,6 +350,32 @@
   "neutral": false,
   "ot": false
  },
+ "401917579": {
+  "as": 48,
+  "away": "Washington State Cougars",
+  "away_abbr": "WSU",
+  "date": "2026-12-20T00:30Z",
+  "h1a": 23,
+  "h1h": 37,
+  "home": "Seattle U Redhawks",
+  "home_abbr": "SEA",
+  "hs": 78,
+  "neutral": true,
+  "ot": false
+ },
+ "401917580": {
+  "as": 63,
+  "away": "Wyoming Cowboys",
+  "away_abbr": "WYO",
+  "date": "2026-12-20T01:00Z",
+  "h1a": 27,
+  "h1h": 26,
+  "home": "Portland Pilots",
+  "home_abbr": "PORT",
+  "hs": 59,
+  "neutral": false,
+  "ot": false
+ },
  "401917909": {
   "as": 66,
   "away": "West Florida Argonauts",
@@ -400,6 +426,19 @@
   "home_abbr": "LOU",
   "hs": 61,
   "neutral": false,
+  "ot": false
+ },
+ "401918964": {
+  "as": 66,
+  "away": "NC State Wolfpack",
+  "away_abbr": "NCSU",
+  "date": "2026-12-20T00:00Z",
+  "h1a": 32,
+  "h1h": 41,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "hs": 84,
+  "neutral": true,
   "ot": false
  },
  "401918975": {
