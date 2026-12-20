@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909703": {
+  "as": 81,
+  "away": "Houston Cougars",
+  "away_abbr": "HOU",
+  "date": "2026-12-20T18:00Z",
+  "h1a": 48,
+  "h1h": 35,
+  "home": "Florida State Seminoles",
+  "home_abbr": "FSU",
+  "hs": 70,
+  "neutral": true,
+  "ot": false
+ },
  "401912237": {
   "as": 54,
   "away": "Army Black Knights",
