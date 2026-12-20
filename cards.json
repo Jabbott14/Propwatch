@@ -8823,9 +8823,11 @@
   "driver": "pin_gap: Pinnacle -9.5 -> -11.5 (limit $20,000, 8 changes, last 9.1h ago); FanDuel -10.5 (-115), gap +1",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "25-17 (away +8)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-15-nfl-SEA@PHI-moneyline-home",
@@ -8843,9 +8845,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 441",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "25-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-19-cbb-GONZ@MSU-moneyline-away",
@@ -8996,9 +9000,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 442",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.5",
-  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record",
+  "final": "25-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-19-cbb-COLO@PUR-moneyline-away",
@@ -10104,6 +10110,26 @@
   "price": -115,
   "group": "PIN-GAP",
   "driver": "pin_gap: Pinnacle 39 -> 40 (limit $5,000, 6 changes, last 1.7h ago); FanDuel 39.5 (-115), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
+  "id": "2026-12-20-nfl-NO@TB-spread-home",
+  "given": "2026-12-20T05:35Z",
+  "sport": "nfl",
+  "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+  "kickoff": "2026-12-20T18:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Tampa Bay Buccaneers",
+  "pick": "Tampa Bay Buccaneers -6.5 (-110)",
+  "line": -6.5,
+  "price": -110,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -6.5 -> -7 (limit $30,000, 2 changes, last 4.2h ago); FanDuel -6.5 (-110), gap +0.5",
   "condition": null,
   "units": 0.5,
   "result": null,

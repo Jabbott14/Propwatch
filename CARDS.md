@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-20T02:23Z
+Generated 2026-12-20T05:35Z
 
 ```
 
@@ -21,20 +21,20 @@ Generated 2026-12-20T02:23Z
 
 == NFL — by market (never pooled) ==
   total                            17-11  +4.07u  ROI +14.5%  hit 60.7%  n=28  (break-even ~52.4%)
-  spread                           19-8  +9.46u  ROI +35.0%  hit 70.4%  n=27  (break-even ~52.4%)
-  moneyline                        9-19  -6.68u  ROI -23.8%  hit 32.1%  n=28  (break-even ~varies by price)
+  spread                           19-9  +8.46u  ROI +30.2%  hit 67.9%  n=28  (break-even ~52.4%)
+  moneyline                        9-21  -8.68u  ROI -28.9%  hit 30.0%  n=30  (break-even ~varies by price)
   half/quarter/team total          9-9  +0.24u  ROI +1.3%  hit 50.0%  n=18  (break-even ~52.4%)
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       9-6  +1.91u  ROI +12.7%  hit 60.0%  n=15
-  LEAN                             49-50  +1.29u  ROI +1.3%  hit 49.5%  n=99
-  PIN-GAP                          7-2  +3.71u  ROI +41.2%  hit 77.8%  n=9
+  LEAN                             49-52  -0.71u  ROI -0.7%  hit 48.5%  n=101
+  PIN-GAP                          7-3  +2.71u  ROI +27.1%  hit 70.0%  n=10
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 143
+open: 141
   2026-12-19T21:00  LEAN       2026-12-19-cbb-MRSH@UL-spread-home             UL +3.5 (-120)
   2026-12-19T21:00  LEAN       2026-12-19-cbb-QUC@UNA-total-over              Over 165.5 (-110)
   2026-12-19T21:00  LEAN       2026-12-19-cbb-UNCG@ETSU-spread-home           ETSU -8.5 (-120)
@@ -51,8 +51,6 @@ open: 143
   2026-12-19T21:30  LEAN       2026-12-19-cbb-VT@UCF-spread-home              UCF +2.5 (-120)
   2026-12-19T21:30  LEAN       2026-12-19-cbb-VT@UCF-total-over               Over 152.5 (-115)
   2026-12-19T21:33  LEAN       2026-12-19-cbb-CCAR@TROY-total-under           Under 136.5 (-105)
-  2026-12-19T22:00  PIN-GAP    2026-12-15-nfl-SEA@PHI-spread-away             Seattle Seahawks -10.5 (-115)
-  2026-12-19T22:00  LEAN       2026-12-15-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +540
   2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-moneyline-away         GONZ ML -108
   2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-spread-away            GONZ +0.5 (-104)
   2026-12-19T22:00  LEAN       2026-12-19-cbb-GONZ@MSU-total-over             Over 148.5 (-115)
@@ -60,7 +58,6 @@ open: 143
   2026-12-19T22:00  LEAN       2026-12-19-cbb-NICH@IW-total-over              Over 139.5 (-110)
   2026-12-19T22:00  LEAN       2026-12-19-cbb-WOF@SAM-moneyline-away          WOF ML +162
   2026-12-19T22:00  LEAN       2026-12-19-cbb-WOF@SAM-total-over              Over 156.5 (-110)
-  2026-12-19T22:00  LEAN       2026-12-19-nfl-SEA@PHI-moneyline-home          Philadelphia Eagles ML +520
   2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-moneyline-away         COLO ML +205
   2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-spread-home            PUR -6.5 (-120)
   2026-12-19T22:30  LEAN       2026-12-19-cbb-COLO@PUR-total-over             Over 140.5 (-110)
@@ -113,6 +110,7 @@ open: 143
   2026-12-20T18:00  PIN-GAP    2026-12-17-nfl-CIN@CAR-total-over              Over 55.5 (-114)
   2026-12-20T18:00  PIN-GAP    2026-12-17-nfl-CLE@NYG-moneyline-home          New York Giants ML -154
   2026-12-20T18:00  PIN-GAP    2026-12-19-nfl-BAL@PIT-total-over              Over 39.5 (-115)
+  2026-12-20T18:00  PIN-GAP    2026-12-20-nfl-NO@TB-spread-home               Tampa Bay Buccaneers -6.5 (-110)
   2026-12-20T18:00  LEAN       2026-12-15-nfl-ATL@WAS-moneyline-away          Atlanta Falcons ML +198
   2026-12-20T18:00  LEAN       2026-12-15-nfl-CIN@CAR-moneyline-home          Carolina Panthers ML +152
   2026-12-20T18:00  LEAN       2026-12-15-nfl-JAX@HOU-moneyline-home          Houston Texans ML -176
