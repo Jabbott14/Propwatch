@@ -1,40 +1,11 @@
 {
- "generated": "2026-12-20T01:07Z",
+ "generated": "2026-12-20T06:34Z",
  "counts": {
-  "broken": 2,
+  "broken": 1,
   "loaded": 16,
   "followed": 2
  },
  "broken": [
-  {
-   "g": "CHI@BUF",
-   "a": "CHI",
-   "h": "BUF",
-   "mk": "total",
-   "side": "over",
-   "open": 56.5,
-   "now": 55.5,
-   "mv": -1.0,
-   "pp": -3.66,
-   "lpp": -2.75,
-   "ppp": -0.91,
-   "o_odds": -112,
-   "odds": -108,
-   "tix": 69,
-   "mny": 69,
-   "e_ts": "2026-12-18T0000Z",
-   "e_tix": 65,
-   "e_mny": 79,
-   "nb": 134255,
-   "st": "2026-12-20T01:20:00.000Z",
-   "snaps": 195,
-   "held": 7,
-   "lheld": 124,
-   "pin": 55.0,
-   "lim": 50000,
-   "bet_side": "under",
-   "pin_verdict": "23 changes over 2026-12-17T0039Z -> 2026-12-20T0105Z; path ... 56 -> 56 -> 56 -> 56 -> 56 -> 56 -> 55 -> 55; extreme 55; now 55; limit $50,000; still at its extreme, held 2 change(s)"
-  },
   {
    "g": "JAC@HOU",
    "a": "JAC",
@@ -49,20 +20,20 @@
    "ppp": -3.33,
    "o_odds": -120,
    "odds": -105,
-   "tix": 70,
-   "mny": 63,
+   "tix": 68,
+   "mny": 57,
    "e_ts": "2026-12-18T0000Z",
    "e_tix": 78,
    "e_mny": 86,
-   "nb": 15590,
+   "nb": 18978,
    "st": "2026-12-20T18:00:00.000Z",
-   "snaps": 195,
-   "held": 157,
-   "lheld": 195,
+   "snaps": 208,
+   "held": 170,
+   "lheld": 208,
    "pin": 4.0,
    "lim": 30000,
    "bet_side": "HOU",
-   "pin_verdict": "13 changes over 2026-12-17T0039Z -> 2026-12-19T1926Z; path ... -3.5 -> -3.5 -> -3.5 -> -4 -> -4 -> -4 -> -4 -> -4; extreme -4; now -4; limit $30,000; still at its extreme, held 5 change(s)"
+   "pin_verdict": "14 changes over 2026-12-17T0039Z -> 2026-12-20T0322Z; path ... -3.5 -> -3.5 -> -4 -> -4 -> -4 -> -4 -> -4 -> -4; extreme -4; now -4; limit $30,000; still at its extreme, held 6 change(s)"
   }
  ]
 }
