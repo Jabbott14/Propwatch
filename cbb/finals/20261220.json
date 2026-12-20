@@ -51,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911259": {
+  "as": 63,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-20T20:00Z",
+  "h1a": 17,
+  "h1h": 36,
+  "home": "Saint Louis Billikens",
+  "home_abbr": "SLU",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401912237": {
   "as": 54,
   "away": "Army Black Knights",
@@ -74,6 +87,19 @@
   "home": "Minnesota Golden Gophers",
   "home_abbr": "MINN",
   "hs": 113,
+  "neutral": false,
+  "ot": false
+ },
+ "401918062": {
+  "as": 57,
+  "away": "Southern Jaguars",
+  "away_abbr": "SOU",
+  "date": "2026-12-20T20:00Z",
+  "h1a": 21,
+  "h1h": 53,
+  "home": "California Golden Bears",
+  "home_abbr": "CAL",
+  "hs": 101,
   "neutral": false,
   "ot": false
  },
@@ -101,6 +127,19 @@
   "home_abbr": "DART",
   "hs": 89,
   "neutral": false,
+  "ot": false
+ },
+ "401920433": {
+  "as": 59,
+  "away": "UConn Huskies",
+  "away_abbr": "CONN",
+  "date": "2026-12-20T20:00Z",
+  "h1a": 27,
+  "h1h": 32,
+  "home": "Virginia Cavaliers",
+  "home_abbr": "UVA",
+  "hs": 70,
+  "neutral": true,
   "ot": false
  },
  "401920699": {
@@ -217,6 +256,19 @@
   "home": "Duquesne Dukes",
   "home_abbr": "DUQ",
   "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401926014": {
+  "as": 49,
+  "away": "UT Southern Firehawks",
+  "away_abbr": "UTSO",
+  "date": "2026-12-20T20:00Z",
+  "h1a": 20,
+  "h1h": 47,
+  "home": "Middle Tennessee Blue Raiders",
+  "home_abbr": "MTSU",
+  "hs": 97,
   "neutral": false,
   "ot": false
  },
