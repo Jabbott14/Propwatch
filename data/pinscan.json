@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 22:01 UTC",
+ "generated": "2026-12-20 22:11 UTC",
  "hits": [
   {
    "game": "Detroit Lions @ Minnesota Vikings",
@@ -9,9 +9,9 @@
    "pin_path": "44.5 -> 46",
    "pin_now": 46.0,
    "pin_limit": 20000,
-   "pin_changes": 9,
-   "last_change": "2026-12-20T2137Z",
-   "hours_since": 0.4,
+   "pin_changes": 10,
+   "last_change": "2026-12-20T2207Z",
+   "hours_since": 0.1,
    "move": 1.5,
    "live": true,
    "fresh": true,
@@ -31,7 +31,7 @@
    "pin_limit": 10000,
    "pin_changes": 6,
    "last_change": "2026-12-20T1843Z",
-   "hours_since": 3.3,
+   "hours_since": 3.5,
    "move": 0.0,
    "live": true,
    "fresh": false,
