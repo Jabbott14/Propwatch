@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 21:20 UTC",
+ "generated": "2026-12-20 21:30 UTC",
  "hits": [
   {
    "game": "New England Patriots @ Kansas City Chiefs",
@@ -11,7 +11,7 @@
    "pin_limit": 10000,
    "pin_changes": 6,
    "last_change": "2026-12-20T1843Z",
-   "hours_since": 2.6,
+   "hours_since": 2.8,
    "move": 0.0,
    "live": true,
    "fresh": false,
@@ -31,7 +31,7 @@
    "pin_limit": 10000,
    "pin_changes": 8,
    "last_change": "2026-12-20T1534Z",
-   "hours_since": 5.8,
+   "hours_since": 5.9,
    "move": 1.5,
    "live": true,
    "fresh": false,
@@ -39,46 +39,6 @@
    "fd_now": "45.5 (-112)",
    "fd_val": 45.5,
    "fd_odds": -112,
-   "fd_src": "lobby"
-  },
-  {
-   "game": "Denver Broncos @ Las Vegas Raiders",
-   "market": "total",
-   "side": "under",
-   "kickoff": "2026-12-20T21:25:00.000Z",
-   "pin_path": "45.5 -> 44.5",
-   "pin_now": 44.5,
-   "pin_limit": 20000,
-   "pin_changes": 8,
-   "last_change": "2026-12-20T2114Z",
-   "hours_since": 0.1,
-   "move": 1.0,
-   "live": true,
-   "fresh": true,
-   "gap": 0.0,
-   "fd_now": "44.5 (-108)",
-   "fd_val": 44.5,
-   "fd_odds": -108,
-   "fd_src": "lobby"
-  },
-  {
-   "game": "Dallas Cowboys @ Los Angeles Rams",
-   "market": "total",
-   "side": "over",
-   "kickoff": "2026-12-20T21:25:00.000Z",
-   "pin_path": "51 -> 51.5",
-   "pin_now": 51.5,
-   "pin_limit": 20000,
-   "pin_changes": 10,
-   "last_change": "2026-12-20T2114Z",
-   "hours_since": 0.1,
-   "move": 0.5,
-   "live": true,
-   "fresh": true,
-   "gap": 0.0,
-   "fd_now": "51.5 (-114)",
-   "fd_val": 51.5,
-   "fd_odds": -114,
    "fd_src": "lobby"
   }
  ]
