@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-20 21:30 UTC",
+ "generated": "2026-12-20 21:41 UTC",
  "hits": [
+  {
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "market": "total",
+   "side": "over",
+   "kickoff": "2026-12-21T01:20:00.000Z",
+   "pin_path": "44.5 -> 46",
+   "pin_now": 46.0,
+   "pin_limit": 20000,
+   "pin_changes": 9,
+   "last_change": "2026-12-20T2137Z",
+   "hours_since": 0.1,
+   "move": 1.5,
+   "live": true,
+   "fresh": true,
+   "gap": 0.5,
+   "fd_now": "45.5 (-112)",
+   "fd_val": 45.5,
+   "fd_odds": -112,
+   "fd_src": "lobby"
+  },
   {
    "game": "New England Patriots @ Kansas City Chiefs",
    "market": "total",
@@ -11,7 +31,7 @@
    "pin_limit": 10000,
    "pin_changes": 6,
    "last_change": "2026-12-20T1843Z",
-   "hours_since": 2.8,
+   "hours_since": 3.0,
    "move": 0.0,
    "live": true,
    "fresh": false,
@@ -20,26 +40,6 @@
    "fd_val": 36.5,
    "fd_odds": -115,
    "gap_only": true
-  },
-  {
-   "game": "Detroit Lions @ Minnesota Vikings",
-   "market": "total",
-   "side": "over",
-   "kickoff": "2026-12-21T01:20:00.000Z",
-   "pin_path": "44.5 -> 46",
-   "pin_now": 46.0,
-   "pin_limit": 10000,
-   "pin_changes": 8,
-   "last_change": "2026-12-20T1534Z",
-   "hours_since": 5.9,
-   "move": 1.5,
-   "live": true,
-   "fresh": false,
-   "gap": 0.5,
-   "fd_now": "45.5 (-112)",
-   "fd_val": 45.5,
-   "fd_odds": -112,
-   "fd_src": "lobby"
   }
  ]
 }
