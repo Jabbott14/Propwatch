@@ -1,0 +1,64 @@
+{
+ "ts": "2026-12-20T2258Z",
+ "signals": {
+  "Denver Broncos @ Las Vegas Raiders": {
+   "total": {
+    "pin_open": 44.5,
+    "pin_now": 61.0,
+    "pin_moved": 16.5,
+    "retail_open": 44.5,
+    "retail_now": 60.5,
+    "retail_moved": 16.0,
+    "gap": -0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Detroit Lions @ Minnesota Vikings": {
+   "spread": {
+    "pin_open": -4.0,
+    "pin_now": -4.0,
+    "pin_moved": 0.0,
+    "retail_open": -3.5,
+    "retail_now": -3.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 100000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 46.0,
+    "pin_now": 47.0,
+    "pin_moved": 1.0,
+    "retail_open": 45.5,
+    "retail_now": 45.5,
+    "retail_moved": 0.0,
+    "gap": -1.5,
+    "limit": 30000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New England Patriots @ Kansas City Chiefs": {
+   "total": {
+    "pin_open": 37.5,
+    "pin_now": 37.5,
+    "pin_moved": 0.0,
+    "retail_open": 36.5,
+    "retail_now": 36.5,
+    "retail_moved": 0.0,
+    "gap": -1.0,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
