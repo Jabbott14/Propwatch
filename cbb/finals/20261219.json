@@ -38,6 +38,19 @@
   "neutral": true,
   "ot": false
  },
+ "401909747": {
+  "as": 72,
+  "away": "Arkansas Razorbacks",
+  "away_abbr": "ARK",
+  "date": "2026-12-19T23:30Z",
+  "h1a": 37,
+  "h1h": 44,
+  "home": "Arizona Wildcats",
+  "home_abbr": "ARIZ",
+  "hs": 81,
+  "neutral": true,
+  "ot": false
+ },
  "401909768": {
   "as": 70,
   "away": "Colorado Buffaloes",
@@ -128,6 +141,19 @@
   "hs": 85,
   "neutral": false,
   "ot": false
+ },
+ "401911215": {
+  "as": 75,
+  "away": "San Francisco Dons",
+  "away_abbr": "SF",
+  "date": "2026-12-19T23:00Z",
+  "h1a": 24,
+  "h1h": 31,
+  "home": "George Washington Revolutionaries",
+  "home_abbr": "GW",
+  "hs": 79,
+  "neutral": true,
+  "ot": true
  },
  "401911268": {
   "as": 67,
@@ -519,6 +545,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920573": {
+  "as": 53,
+  "away": "Xavier Musketeers",
+  "away_abbr": "XAV",
+  "date": "2026-12-19T23:30Z",
+  "h1a": 19,
+  "h1h": 40,
+  "home": "Marquette Golden Eagles",
+  "home_abbr": "MARQ",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401920714": {
   "as": 84,
   "away": "Southeast Missouri State Redhawks",
@@ -636,6 +675,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921146": {
+  "as": 56,
+  "away": "Montreat Cavaliers",
+  "away_abbr": "MNTT",
+  "date": "2026-12-20T00:00Z",
+  "h1a": 20,
+  "h1h": 46,
+  "home": "Elon Phoenix",
+  "home_abbr": "ELON",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401921189": {
   "as": 59,
   "away": "Monmouth Hawks",
@@ -675,6 +727,19 @@
   "neutral": true,
   "ot": false
  },
+ "401921761": {
+  "as": 79,
+  "away": "Sam Houston Bearkats",
+  "away_abbr": "SHSU",
+  "date": "2026-12-20T00:00Z",
+  "h1a": 38,
+  "h1h": 34,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
  "401922052": {
   "as": 68,
   "away": "Morgan State Bears",
@@ -711,6 +776,19 @@
   "home": "Florida Gulf Coast Eagles",
   "home_abbr": "FGCU",
   "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
+ "401922228": {
+  "as": 100,
+  "away": "North Florida Ospreys",
+  "away_abbr": "UNF",
+  "date": "2026-12-19T23:00Z",
+  "h1a": 49,
+  "h1h": 26,
+  "home": "UT Arlington Mavericks",
+  "home_abbr": "UTA",
+  "hs": 79,
   "neutral": false,
   "ot": false
  },
