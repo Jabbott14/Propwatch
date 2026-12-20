@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-19 22:40 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-20 00:01 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -19,7 +19,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|ml | home | -178 | -150 | -184 |  | $10000 | -178 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
+| Sat 20:20 | Chicago Bears @ Buffalo Bills | 1h\|ml | home | -178 | -150 | -182 |  | $10000 | -178 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|ml | home | -122 | -108 |  |  |  | -122 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|spread | home | -1.5 | -1.5 |  |  |  | 110 | fd_juice->home (37-40 fit · 79-72 fwd) |
 | Sat 20:20 | Chicago Bears @ Buffalo Bills | 2h\|total | over | 27.5 | 26.5 |  |  |  | -110 | follow_move->over (91-87-10 fit · 240-189-11 fwd) |
@@ -96,6 +96,7 @@ This is analysis, not picks.
 | Sun 16:05 | New York Jets @ Arizona Cardinals | q4\|ml | away | -148 | 110 |  |  |  | -148 | follow_move->away (91-87-10 fit · 240-189-11 fwd) |
 | Sun 16:05 | New York Jets @ Arizona Cardinals | q4\|spread | away | -1.5 | 1.5 |  |  |  | 108 | fd_juice->away (37-40 fit · 79-72 fwd) |
 | Sun 16:05 | New York Jets @ Arizona Cardinals | q4\|total | under | 11.5 | 12.5 |  |  |  | -110 | follow_move->under (91-87-10 fit · 240-189-11 fwd) |
+| Sun 16:25 | Denver Broncos @ Las Vegas Raiders | 1h\|ml | home | 194 | 194 | 184 |  | $500 | 194 | pin_price->home (5-12 fit · 15-26 fwd) |
 | Sun 16:25 | Dallas Cowboys @ Los Angeles Rams | 1h\|ml | home | -170 | -166 | -167 |  | $500 | -170 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sun 16:25 | Dallas Cowboys @ Los Angeles Rams | 1h\|tt\|away | under | 10.5 | 11.5 | 10.5 |  | $500 | -113 | follow_move->under (91-87-10 fit · 240-189-11 fwd) |
 | Sun 16:25 | Dallas Cowboys @ Los Angeles Rams | 1h\|tt\|home | over | 13.5 | 13.5 | 14.5 | -1.0 | $500 | -132 | pin_value->over (53-47 fit · 58-77 fwd) |
@@ -110,7 +111,7 @@ This is analysis, not picks.
 | Sun 20:20 | Detroit Lions @ Minnesota Vikings | 1h\|ml | home | -164 | -156 | -171 |  | $500 | -164 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Sun 20:20 | Detroit Lions @ Minnesota Vikings | 1h\|tt\|home | under | 12.5 | 12.5 | 12.5 |  | $500 | -106 | fd_juice->under (37-40 fit · 79-72 fwd) |
 | Sun 20:20 | Detroit Lions @ Minnesota Vikings | 2h\|ml | home | -158 | -152 |  |  |  | -158 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | 1h\|ml | home | -410 | -390 | -375 |  | $500 | -410 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | 1h\|ml | home | -410 | -390 | -374 |  | $500 | -410 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | 1h\|tt\|home | over | 12.5 | 12.5 | 13.5 | -1.0 | $500 | -136 | pin_value->over (53-47 fit · 58-77 fwd) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | 2h\|ml | home | -330 | -320 |  |  |  | -330 | follow_move->home (91-87-10 fit · 240-189-11 fwd) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | 2h\|total | under | 17.5 | 17.5 |  |  |  | -125 | fd_juice->under (37-40 fit · 79-72 fwd) |
