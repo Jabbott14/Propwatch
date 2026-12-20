@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-20 05:35 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 05:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -40,7 +40,7 @@ Fetched 2026-12-20 05:35 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Colston Loveland | TE | Out | inactive |
 | Chicago Bears | Cole Kmet | TE | Injured Reserve | Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Stephen Carlson | TE | Injured Reserve | The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports. |
-| Chicago Bears | Ozzy Trapilo | OT | Injured Reserve | The Bears placed Trapilo (foot) on injured reserve Saturday. |
+| Chicago Bears | Ozzy Trapilo | OT | Injured Reserve | Trapilo is done for the 2026 campaign, including the playoffs, due to his foot injury, Courtney Cronin of ESPN.com reports. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. |
 | Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. |

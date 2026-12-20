@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T05:35:02.669016+00:00",
+ "fetched": "2026-12-20T05:43:09.859520+00:00",
  "n": 800,
  "rows": [
   {
@@ -1004,6 +1004,30 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "D'Andre Swift",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+   "date": "2026-12-20T05:31Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Ozzy Trapilo",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "detail": "Trapilo is done for the 2026 campaign, including the playoffs, due to his foot injury, Courtney Cronin of ESPN.com reports.",
+   "date": "2026-12-20T05:24Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Caleb Williams",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
+   "date": "2026-12-20T05:22Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Elijah Hicks",
    "pos": "S",
    "status": "Questionable",
@@ -1092,14 +1116,6 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Ozzy Trapilo",
-   "pos": "OT",
-   "status": "Injured Reserve",
-   "detail": "The Bears placed Trapilo (foot) on injured reserve Saturday.",
-   "date": "2026-12-19T21:52Z"
-  },
-  {
-   "team": "Chicago Bears",
    "player": "Coby Bryant",
    "pos": "S",
    "status": "Injured Reserve",
@@ -1113,14 +1129,6 @@
    "status": "Active",
    "detail": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
    "date": "2026-12-17T20:29Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Swift (knee) doesn't have a designation for Saturday's game at Buffalo.",
-   "date": "2026-12-17T19:36Z"
   },
   {
    "team": "Chicago Bears",
@@ -1193,14 +1201,6 @@
    "status": "Active",
    "detail": "Roush caught his lone target for 28 yards in Sunday's 29-23 win over the Dolphins.",
    "date": "2026-12-14T16:19Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Cairo Santos",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Santos made all three of his field-goal attempts and went 2-for-3 on extra-point tries during Sunday's 29-23 win over the Dolphins.",
-   "date": "2026-12-14T05:20Z"
   },
   {
    "team": "Cincinnati Bengals",
