@@ -1052,6 +1052,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925870": {
+  "as": 80,
+  "away": "Utah State Aggies",
+  "away_abbr": "USU",
+  "date": "2026-12-20T02:00Z",
+  "h1a": 39,
+  "h1h": 27,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 69,
+  "neutral": true,
+  "ot": false
+ },
  "401926738": {
   "as": 35,
   "away": "Champion Christian Tigers",
