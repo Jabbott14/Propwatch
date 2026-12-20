@@ -138849,5 +138849,305 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kalif raymond",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 290,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2631,
+    "edge_pct": 2.6,
+    "td_open_odds": 270,
+    "td_move_pp": -1.4
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 270,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 270,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 290,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "khalil shakir",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2858,
+    "edge_pct": 8.61,
+    "td_open_odds": 280,
+    "td_move_pp": 0.0
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 280,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 280,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "sam roush",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.2225,
+    "edge_pct": 2.36,
+    "td_open_odds": 320,
+    "td_move_pp": -2.1
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 310,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 320,
+    "td_move_pp": 0.6
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 360,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "caleb williams",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1689,
+    "edge_pct": 1.37,
+    "td_open_odds": 470,
+    "td_move_pp": -0.9
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 470,
+    "td_move_pp": -0.9
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 500,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dawson knox",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1557,
+    "edge_pct": 1.21,
+    "td_open_odds": 500,
+    "td_move_pp": -1.3
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 500,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 550,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "keon coleman",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.1771,
+    "edge_pct": 6.24,
+    "td_open_odds": 500,
+    "td_move_pp": 0.0
+   },
+   "early": {
+    "t": "2026-12-14T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": 500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 500,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 500,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
