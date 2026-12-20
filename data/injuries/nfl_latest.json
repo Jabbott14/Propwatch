@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T12:49:38.017091+00:00",
+ "fetched": "2026-12-20T12:55:45.778866+00:00",
  "n": 800,
  "rows": [
   {
@@ -6204,6 +6204,14 @@
   },
   {
    "team": "Washington Commanders",
+   "player": "Antonio Williams",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Williams (knee) is considered \"likely to play\" Sunday against the Falcons, according to  Ian Rapoport of NFL Network.",
+   "date": "2026-12-20T12:49Z"
+  },
+  {
+   "team": "Washington Commanders",
    "player": "Jaden Bradley",
    "pos": "WR",
    "status": "Active",
@@ -6273,14 +6281,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T21:50Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Williams (knee) is listed as questionable for Sunday's game against the Falcons.",
-   "date": "2026-12-18T21:06Z"
   },
   {
    "team": "Washington Commanders",

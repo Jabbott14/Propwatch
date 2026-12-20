@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-20 12:49 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 12:55 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -124,5 +124,5 @@ Fetched 2026-12-20 12:49 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tennessee Titans | JC Latham | OT | Questionable | Latham (shoulder) is officially listed as questionable for Sunday's game versus the Colts. |
 | Tennessee Titans | Peter Skoronski | G | Questionable | The Titans activated Skoronski (hamstring) from injured reserve Saturday, Jim Wyatt of the team's official site reports. |
 | Washington Commanders | Dyami Brown | WR | Injured Reserve | The Commanders placed Brown (knee) on injured reserve Saturday. |
-| Washington Commanders | Antonio Williams | WR | Questionable | Williams (knee) is listed as questionable for Sunday's game against the Falcons. |
+| Washington Commanders | Antonio Williams | WR | Questionable | Williams (knee) is considered "likely to play" Sunday against the Falcons, according to  Ian Rapoport of NFL Network. |
 | Washington Commanders | Sam Cosmi | G | Questionable | Cosmi (ankle) is listed as questionable for Sunday's game against the Falcons. |
