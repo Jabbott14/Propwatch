@@ -193,7 +193,7 @@
    "where": "every public/fade signal reads Action Network book 69 only",
    "recorded": "2026-11-22",
    "source": "claude",
-   "note": "MATERIAL LIMIT ON THE WHOLE FADE-THE-PUBLIC THESIS, found 2026-11-22 by cross-checking Justin's Everson post. Prime listed 'Dolphins +16.5' as a top public play while our Action Network data read 60% of tickets on BUFFALO -- the opposite side. Prime listed public on Ravens +2.5 where we read 49/50, no lean at all. rlm, rlm_quiet, rlm_ratio, sharp_gap and the volume slices all define 'the public' as FanDuel's ticket split via Action Network. If two books disagree about which side the public is on, then a fade signal is fading one book's customers, and its record is a statement about that book, not about public money. Nothing in the archive can currently test this because we have only ever had one source of splits."
+   "note": "MATERIAL LIMIT ON THE WHOLE FADE-THE-PUBLIC THESIS, found 2026-11-22 by cross-checking Justin's Everson post. Prime listed 'Dolphins +16.5' as a top public play while our Action Network data read 60% of tickets on BUFFALO -- the opposite side. Prime listed public on Ravens +2.5 where we read 49/50, no lean at all. rlm, rlm_quiet, rlm_ratio, sharp_gap and the volume slices all define 'the public' as FanDuel's ticket split via Action Network. If two books disagree about which side the public is on, then a fade signal is fading one book's customers, and its record is a statement about that book, not about public money. Nothing in the archive can currently test this because we have only ever had one source of splits. || 2026-12-18, THE PREMISE OF THIS ITEM IS WRONG IN A WAY THAT MATTERS, and the correction is bigger than the item. The splits in this archive are NOT FanDuel's. Action Network attaches ONE bet_info block to EVERY book row in a cell: over 3,240 snapshots the tickets/money percentages are identical to book 69's in 97.2-98.0% of cells for ids 15, 49, 68, 71 AND 75 alike, and bk30 carries none. Verified on individual cells too -- 23/36 on all six ids of the same game. An outside source reading this feed says the splits live on the consensus row (15). So every fade/RLM signal reads an ACTION NETWORK AGGREGATE of undisclosed composition, not one book's clientele. NOTHING NEEDS REGRADING -- the numbers are the same numbers and no record changes -- but the framing changes: the Everson/Prime disagreement is no longer 'two books' clienteles differ', it is 'we do not know what our splits aggregate'. Also closes the cheap hope that bk15's bet_info was a second source of splits: there is exactly one source, and there never was a per-book one."
   },
   {
    "id": "second_book_splits",
@@ -231,16 +231,17 @@
    "recorded": "2026-11-24",
    "tested": "2026-11-24",
    "source": "claude",
-   "note": "CORRECTS A CLAIM THE PROJECT TREATED AS SETTLED. CLAUDE.md and the brain doc said cross-book lead-lag was 'permanently unmeasurable'. Books share a timestamp WITHIN a snapshot -- true -- but which snapshot a book FIRST shows a new number is recorded for all 7 books in every snapshot, which is ordering at 3/10/60 min resolution. The overstatement closed this line of analysis 2026-11-22 to 2026-11-24. Measured over 1227 snapshots, 1110 multi-book move events, scored against a null set by the SIZE of the groups each book appeared in (raw lead rates are meaningless -- a book mostly in 2-book events has a 50% baseline, one in 6-book events has 17%; comparing raw rates is the market-mix confound again). Result: FanDuel 38.7% actual vs 49.1% null, z=-3.49 (LAGS); book 75 58.5% vs 52.1%, z=+3.67 (LEADS); the other four flat at |z|<=1.05. Six books tested, chance gives ~0.3 at |z|>=2. Does NOT reopen rule 22 in propwatch-line-value-state (0-for-17) -- that tested Pinnacle vs FanDuel and is still closed."
+   "note": "CORRECTS A CLAIM THE PROJECT TREATED AS SETTLED. CLAUDE.md and the brain doc said cross-book lead-lag was 'permanently unmeasurable'. Books share a timestamp WITHIN a snapshot -- true -- but which snapshot a book FIRST shows a new number is recorded for all 7 books in every snapshot, which is ordering at 3/10/60 min resolution. The overstatement closed this line of analysis 2026-11-22 to 2026-11-24. Measured over 1227 snapshots, 1110 multi-book move events, scored against a null set by the SIZE of the groups each book appeared in (raw lead rates are meaningless -- a book mostly in 2-book events has a 50% baseline, one in 6-book events has 17%; comparing raw rates is the market-mix confound again). Result: FanDuel 38.7% actual vs 49.1% null, z=-3.49 (LAGS); book 75 58.5% vs 52.1%, z=+3.67 (LEADS); the other four flat at |z|<=1.05. Six books tested, chance gives ~0.3 at |z|>=2. Does NOT reopen rule 22 in propwatch-line-value-state (0-for-17) -- that tested Pinnacle vs FanDuel and is still closed. || 2026-12-11, re-verified 2026-12-18 on 3,240 snapshots: THE FIRST RUN INCLUDED bk15, WHICH IS NOT A BOOK (see book_names). With derived rows 15 and 30 excluded, verified against `git show origin/main:xbook.py` on the identical archive: BetMGM(75) +8.2 z=+6.87, b49 +1.3 z=+0.98, BetRivers(71) -3.6 z=-2.67, DraftKings(68) -4.4 z=-2.98, FanDuel(69) -10.1 z=-5.05. Five real books tested. NOTE b49's lead effect has DECAYED as n grew -- it was +3.2/z=+2.28 on 2,718 snapshots and is +1.3/z=+0.98 on 3,240 -- so the 12-11 sensitivity worry about dropping it is moot. Mechanism for BetMGM leading is documented and is NOT sharp money: Entain bought Angstrom Sports (~$266m, 2023) to price BetMGM off models, and a model-priced book reprices on news before money arrives. Predicts BetMGM leads NEWS-driven moves and not flow-driven ones. UNTESTED, and ordering still says nothing about the close."
   },
   {
    "id": "book_names",
-   "idea": "name Action Network books 15, 49, 68, 71, 75",
-   "state": "OPEN",
-   "where": "nowhere -- only 69 (FanDuel) and 30 (opener) are identified in the codebase",
+   "idea": "name Action Network books 15, 49, 68, 71, 75 -- 15 turned out not to be a book",
+   "state": "TESTED",
+   "where": "xbook.py BOOKS map; bookaudit.py; CLAUDE.md known-traps; watch_prices.EXCLUDE_BOOKS",
    "recorded": "2026-11-24",
    "source": "claude",
-   "note": "BLOCKING. xbook.py found that book 75 leads the market at z=+3.67 and nobody knows what book 75 is. The AN payload carries no book metadata -- no names, no books array. Identify by cross-referencing a known line at a known time against a named sportsbook, or by finding AN's book-list endpoint. Until then the strongest cross-book result in the project points at an anonymous book."
+   "note": "RESOLVED 2026-12-11, RE-VERIFIED AND PARTLY CORRECTED 2026-12-18, except the NAME of 49. Four independent outside catalogues that read this same feed agree: 15 = Action Network's CONSENSUS row, 30 = opener, 68 = DraftKings, 69 = FanDuel, 71 = BetRivers, 75 = BetMGM. 49 is named by NONE of the four. Ids are STATE-SPECIFIC; ours are the New Jersey instances. SETTLED FROM BEHAVIOUR, bookaudit.py over 3,240 snapshots / 191,698 cells: outside-field rate consensus(15) 0.03%, b49 2.44%, BetMGM 4.14%, DraftKings 4.33%, FanDuel 6.10%, BetRivers 10.50%, opener(30) 87.60%. 15 is DERIVED; 49 is a REAL TRADED BOOK (69.4% coverage). xbook.py and watch_prices.py corrected (applied 2026-12-20). Measures who moves first, not whether it predicts the close. The 12-11 splits argument for bk15 is void (see splits_are_consensus).",
+   "tested": "2026-12-18"
   },
   {
    "id": "cbb_coverage",
@@ -251,6 +252,16 @@
    "tested": "2026-11-24",
    "source": "claude",
    "note": "RESOLVES the '~200 unjoined CBB finals' item, whose framing was wrong. ALL 822 graded games have a final -- there is no missing-result defect. The real situation is the other direction: we hold 1,269 D-I finals and 645 of them never had odds collected at all (the team pair appears nowhere in graded, at any date, so it is not a matcher bug). AND THEY ARE SYSTEMATICALLY DIFFERENT GAMES: uncollected median margin 25 with 51.0% blowouts (>=25 pts); collected median margin 12 with 21.4% blowouts. Total points are identical (151 vs 150), so it is competitiveness, not pace. FanDuel posts splits for games people bet, and nobody bets a 40-point November mismatch. This is a SELECTION STATEMENT, not a defect: every base rate and every signal record in this project describes games that drew a betting market, which are the competitive half. It is benign for betting (you cannot bet a game with no line) but it means no claim here generalises to 'CBB' -- only to CBB games with a market. Two of my three join attempts while establishing this were wrong (ESPN ids vs Action Network gids, then abbreviations vs full names, both returning 0 matches); rule 4 -- an empty filter is evidence about the filter first -- caught both."
+  },
+  {
+   "id": "splits_are_consensus",
+   "idea": "the tickets/money splits are AN's consensus-row aggregate, repeated on every book row -- not FanDuel's",
+   "state": "TESTED",
+   "where": "bookaudit.py; CLAUDE.md known-traps; public_is_book_specific",
+   "recorded": "2026-12-18",
+   "tested": "2026-12-18",
+   "source": "claude",
+   "note": "Found while settling q_bk49. bet_info is byte-identical across ids 15/49/68/69/71/75 within a cell -- 97.2-98.0% of cells for every id, not just bk15 -- and bk30 has none. Confirmed outside: a developer reading the same feed reports the splits live on book 15, the consensus row. This project has described the splits as FanDuel's all season. No measured record changes; the INTERPRETATION of every fade signal does. It also retires the 12-11 argument that bk15 was derived because it matched FanDuel's splits -- that test cannot discriminate, since everything matches. Second source of splits remains unavailable (see second_book_splits)."
   }
  ],
  "questions": [
@@ -260,7 +271,7 @@
    "owner": "unassigned",
    "q": "Is the low-limit CBB totals cell real or is it where this dataset's noise concentrates?",
    "why": "pin_value reads 60.4% there vs 47.7% at high limits (totals only, spreads flat), and pin_rlm and rlm_ratio are ALSO better under $1k. The same corner keeps reappearing across unrelated signals. Either thin markets where Pinnacle has not done the work and FanDuel copies a lazy number, or noise. They look identical and it has never survived forward.",
-   "next": "forward-only test; the plausibility guard already flags it"
+   "next": "forward-only test; the plausibility guard already flags it OUTSIDE RESEARCH 2026-11-27 (claude/propwatch-microstructure.md): the only peer-reviewed mechanism found (Krieger & Fodor 2013, CBB) points at game PROMINENCE, not the limit, and predicts the effect on SPREADS where we read nothing -- and the Pinnacle limit is substantially a clock. Pre-declared test there is a per-game power-conference prominence field, not another limit slice."
   },
   {
    "id": "q_steam",
@@ -333,6 +344,23 @@
    "q": "Does line_reversed hold forward as n grows? It is the only path feature on both sides of the holdout in both sports.",
    "why": "CBB fit totals 58.2% n=402 ROI +11.3 (z=+3.43); CBB FORWARD moneylines 55.2% n=192 ROI +17.0 (z=+1.85); NFL fit moneylines z=+2.05. A number that reverses at least once behaving differently from one that travels straight is also mechanically plausible -- a reversal means two opposing flows rather than one, so the close is a contested number rather than a settled one. 44 comparisons were made and ~2.2 were expected at |z|>=2, and the cells are not independent.",
    "next": "forward only, let n grow. Do not promote to a SIGNAL yet -- that moves the holdout."
+  },
+  {
+   "id": "q_bk49_name",
+   "asked": "2026-12-11",
+   "answered": "2026-12-18",
+   "owner": "unassigned",
+   "q": "What is Action Network book 49, and is it a derived row like book 15 rather than a sportsbook?",
+   "why": "Outside research named 15/30/68/69/71/75 and no catalogue names 49.",
+   "next": "SUBSTANCE ANSWERED 2026-12-18, NAME STILL OPEN. bookaudit.py: 49 sits strictly outside the field in 2.44% of cells against consensus(15) at 0.03%. 49 is a TRADED book with narrow coverage (69.4% of cells); it stays in xbook.py. Lead effect decayed to +1.3/z=+0.98. Do not spend another session on the name; if AN's directory ever becomes reachable (probe_an.yml writes data/_an_books.json daily), read it for free."
+  },
+  {
+   "id": "q_lead_predicts",
+   "asked": "2026-12-11",
+   "owner": "unassigned",
+   "q": "Does BetMGM moving first predict the CLOSE, or is leading only a property of how its prices are produced?",
+   "why": "xbook.py reads BetMGM(75) +8.2pp over null, z=+6.87, and FanDuel(69) -10.1pp, z=-5.05, on 3,240 snapshots with the derived rows removed. The measurement is WHO MOVES FIRST and there is no ROI figure attached. The documented mechanism is model pricing (Entain/Angstrom), not sharp money.",
+   "next": "score each lead event by whether the leader's direction matched the eventual CLOSE, split by market -- NEVER pooled. Secondary: split lead events into NEWS-driven and FLOW-driven."
   }
  ]
 }

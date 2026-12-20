@@ -444,7 +444,9 @@ def main():
         for r in sorted(rows, key=lambda x: -(x["tix"] or 0)):
             pin_s = f"Pin {r['pin']:g}" + (f" ${r['lim']:,}" if r['lim'] else "") if r['pin'] is not None else "Pin ?"
             bs = r.get("books") or {}
-            others = sorted({v for b, v in bs.items() if b not in ("69", "30")})
+            # 69 is FanDuel (the subject), 30 the frozen opener, 15 AN's CONSENSUS row
+            # -- a median of the others, not a seventh opinion (2026-12-11).
+            others = sorted({v for b, v in bs.items() if b not in ("69", "30", "15")})
             ostr = ("books " + "/".join(f"{v:g}" for v in others)) if others else ""
             alone = len(others) == 1 and abs(others[0] - r["now"]) > 1e-9
             dec = "" if (r["e_tix"], r["e_mny"]) == (r["tix"], r["mny"]) else \

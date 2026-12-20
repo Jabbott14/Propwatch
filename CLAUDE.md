@@ -417,12 +417,50 @@ that shows up in the data is a finding.
   book first showed a new number is recorded for every book in every snapshot. That is
   ordering at 3 min (inside 2h of kickoff) / 10 min / 60 min resolution. **This file
   previously called it "permanently unmeasurable", which was wrong and closed the line
-  of analysis for two days.** `xbook.py` measures it: FanDuel lags at z = −3.49 and an
-  unnamed book 75 leads at z = +3.67, both after correcting for group size, on 1,110
-  multi-book move events. Steam as breadth is still valid and still unbuilt.
-- **Books 15, 49, 68, 71 and 75 are unnamed anywhere in this codebase** — only 69
-  (FanDuel) and 30 (the opener) are identified. The book that leads the market is
-  therefore anonymous, which is the blocking step on the finding above.
+  of analysis for two days.** `xbook.py` measures it. Steam as breadth is still valid
+  and still unbuilt.
+- **The books are NAMED, and one of them was never a book** (2026-12-11, re-verified
+  2026-12-18). Four independent outside catalogues reading the same AN feed give
+  **15 = Action Network's CONSENSUS row, 30 = the opener, 68 = DraftKings,
+  69 = FanDuel, 71 = BetRivers, 75 = BetMGM**. **49 is named by none of the four** and
+  is still unnamed, but it is a real traded book (below). Ids are **state-specific** —
+  these are the New Jersey instances, so no price here is necessarily available in
+  Florida (Hard Rock FL is id 2725 and we do not collect it).
+- **`bookaudit.py` is the test that tells a book from a derived row**, and it must be
+  run before any id is scored as a book. Over 3,240 snapshots / 191,698 cells with ≥3
+  books, how often an id sits strictly OUTSIDE [min,max] of the others:
+  **consensus(15) 0.03%, b49 2.44%, BetMGM 4.14%, DraftKings 4.33%, FanDuel 6.10%,
+  BetRivers 10.50%, opener(30) 87.60%**. A median is pinned between its inputs and
+  essentially cannot leave the field; a trader disagrees with everyone sometimes. So
+  **15 is derived and 49 is a real book with narrow coverage** (present in 69.4% of
+  cells). `xbook.py` scored 15 as a book until 12-11 and a derived row cannot lead, so
+  it tied for the lead in every event it joined and inflated the null for every real
+  book. Excluding 15 and 30, verified against `git show origin/main:xbook.py` on the
+  identical 3,240-snapshot archive: **BetMGM +5.3/z+4.73 → +8.2/z+6.87; FanDuel
+  −8.8/z−4.42 → −10.1/z−5.05; DraftKings −3.3/−2.27 → −4.4/−2.98; BetRivers
+  −1.5/−1.15 → −3.6/−2.67; b49 +0.6/+0.48 → +1.3/+0.98.** Every real book moved away
+  from zero. **This measures who moves FIRST and says nothing about whether moving
+  first predicts the close. There is no ROI figure.** BetMGM's mechanism is documented
+  and is NOT sharp money: Entain bought Angstrom Sports (~$266m, 2023) to price it off
+  models, and a model-priced book reprices on news before money arrives — so it should
+  lead NEWS-driven moves and not flow-driven ones. Untested.
+- **THE SPLITS ARE NOT FANDUEL'S. They are Action Network's consensus-row aggregate,
+  copied onto every book row** (2026-12-18). Within a cell, `bet_info` is byte-identical
+  across ids 15/49/68/69/71/75 — 97.2–98.0% of cells for every one of them, not just
+  bk15 — and bk30 carries none. An outside source reading the same feed says the splits
+  live on the consensus row. **Consequences:** (1) the 12-11 argument that bk15 was
+  derived *because* its `bet_info` matched FanDuel's in 98.0% of cells was not evidence
+  — every book matches — and must not be quoted again; the bk15 finding stands on the
+  outside-field measure instead. (2) `rlm`, `rlm_quiet`, `rlm_ratio`, `sharp_gap`,
+  `money_*` and every volume slice are **not** fading FanDuel's customers, as this file
+  and the register have said all season; they fade an Action Network aggregate of
+  undisclosed composition. No record changes and nothing needs regrading — the numbers
+  are the same numbers — but the Everson/Prime disagreement is no longer "two books'
+  clienteles differ", it is "we do not know what our splits aggregate".
+- **`watch_prices.py` priced bk15 as a bettable rung.** `price_board` takes the max EV
+  across books, so the top of the price board could be a price available at no
+  sportsbook. Both 15 and 30 are now in `EXCLUDE_BOOKS`, and bk15 is out of `watch.py`'s
+  books column.
 - **Action Network dropped FanDuel from the CBB feed after 2026-12-11T04:57Z** (NFL still
   has it). Every CBB signal reads book 69, so the board went blank for Dec 11-12 with no
   error. Fixed 2026-12-12: `collect.py` now keeps the split on book 15 (AN consensus,

@@ -33,21 +33,70 @@ FIRST RUN, 1227 snapshots, 1110 multi-book events:
     b71      288    601    47.9%    50.0%   -2.1    -1.03
     FanDuel  110    284    38.7%    49.1%  -10.3    -3.49
 
-Six books tested; chance gives ~0.3 at |z|>=2. Two sit past 3.4, in opposite directions,
-with the middle four flat -- the shape of a real effect rather than an artifact, and the
-group-size correction has already been applied.
+BOOK 15 IS NOT A BOOK, AND IT WAS IN THE MEASUREMENT ABOVE (2026-12-11 outside
+research, re-verified and partly CORRECTED 2026-12-18). Four independent sources that
+read this same feed agree on the ids: 15 = Action Network's CONSENSUS row, 30 = the
+opener, 68 = DraftKings NJ, 69 = FanDuel NJ, 71 = BetRivers NJ, 75 = BetMGM NJ. The
+same catalogues also carry 79 = bet365 NJ, 123 = Caesars NJ, 2725 = Hard Rock FL,
+4727 = Kalshi and 4795 = Polymarket, which we do not collect. **49 is named by none of
+the four** and is still unnamed -- but it is a TRADED book, settled from behaviour
+(see bookaudit.py). The ids are STATE-SPECIFIC; ours are the New Jersey instances, so
+no price here is necessarily available to Justin in Florida.
 
-FanDuel lagging is mechanistically unsurprising: it is the retail book, and every signal
-in this project reads its number. Book 75 leading is the useful half, and book 75 is
-ANONYMOUS -- only 69 (FanDuel) and 30 (opener) are identified anywhere in this codebase.
-Naming 15, 49, 68, 71 and 75 is now the blocking step, not the measurement.
+THE TEST THAT DECIDES IT, from `bookaudit.py`, 3,240 snapshots / 191,698 cells with
+>=3 books. How often an id posts a value NO other book posts (ALONE), and how often
+it sits strictly outside [min,max] of the others (OUTSIDE):
+
+    id              cells    ALONE   OUTSIDE
+    opener(30)    191,695   88.06%    87.60%   <- not the live field at all
+    BetRivers     191,694   23.46%    10.50%
+    FanDuel       191,523   13.21%     6.10%
+    BetMGM        191,689   13.06%     4.14%
+    DraftKings    191,695    8.12%     4.33%
+    b49           133,045    3.84%     2.44%   <- TRADED, low coverage
+    consensus(15) 191,694    1.12%     0.03%   <- cannot leave the field: derived
+
+A median of the field is pinned between its inputs and essentially cannot sit outside
+them: bk15 does so in 0.03% of cells. A traded book disagrees with everyone some of
+the time. b49 does, in 2.44% -- eighty times bk15's rate -- so it is a real book with
+narrow coverage (present in 69.4% of cells), not a second derived row. register q_bk49
+is answered on substance and still open on the NAME.
+
+A derived row CANNOT lead: it changes only once enough of the field has changed, so at
+our snapshot resolution it ties for the lead in every event it joins -- which inflates
+the leading-set size and therefore the null for every real book, flattening the table.
+
+CORRECTION TO THE 2026-12-11 REASONING, and it matters beyond this file. That work also
+argued bk15 was derived because "its bet_info is identical to FanDuel's in 98.0% of
+cells". **That was not evidence.** bookaudit.py shows EVERY book row reads 97.2-98.0%
+identical to FanDuel's, b49 and DraftKings and BetMGM included, because Action Network
+attaches ONE bet_info block to every book row in a cell. The splits are the consensus
+row's, not FanDuel's. The bk15 conclusion stands on the OUTSIDE measure above, which is
+decisive on its own; the splits half must not be quoted again.
+
+FanDuel lagging is mechanistically unsurprising: it is the retail book with the most
+flow to absorb before it moves. BetMGM leading has a documented cause that is NOT sharp
+money -- Entain bought Angstrom Sports (~$266m, 2023) to price BetMGM off models, and a
+model-priced book reprices when its MODEL updates (injury, lineup, weather), which can
+precede any money arriving. That predicts something narrow and testable: BetMGM should
+lead NEWS-driven moves and not flow-driven ones. Untested (register q_lead_predicts).
+
+WHAT THIS IS NOT. This measures who moves FIRST. It does not measure whether moving
+first predicts the close, and no ROI figure exists for it.
 
 This does NOT reopen rule 22 in propwatch-line-value-state.md (0-for-17 on "line moved
 against the money" without checking whether Pinnacle led). That tested Pinnacle against
 FanDuel and is still closed. This is a different and finer instrument.
 """
 import gzip,json,glob,collections
-BOOKS={'15':'b15','30':'opener','49':'b49','68':'b68','69':'FanDuel','71':'b71','75':'b75'}
+# 2026-12-11/18: ids named from four independent outside catalogues, confirmed against
+# the archive by bookaudit.py (header). DERIVED rows are not traders and must not be
+# scored as books -- 15 is AN's consensus row (outside the field in 0.03% of cells) and
+# 30 is the frozen opener. 49 is UNNAMED but its 2.44% outside-field rate makes it a
+# traded book, so it stays IN.
+BOOKS={'15':'consensus','30':'opener','49':'b49','68':'DraftKings','69':'FanDuel',
+       '71':'BetRivers','75':'BetMGM'}
+DERIVED={'15','30'}
 fs=sorted(glob.glob('raw/actionnet/*/*.json.gz'))
 ser=collections.defaultdict(dict)
 for f in fs:
@@ -60,6 +109,7 @@ for f in fs:
             for mk in ('spread','total'):
                 for x in (ev.get(mk) or []):
                     if x.get('is_alt_market') or x.get('is_live') or x.get('value') is None: continue
+                    if bid in DERIVED: continue
                     ser[(g.get('id'),mk,x.get('side'),bid)][ts]=x['value']
 firstmap=collections.defaultdict(lambda: collections.defaultdict(list))
 for (gid,mk,sd,bid),d in ser.items():
@@ -106,4 +156,6 @@ for b in sorted(part, key=lambda x:-(lead[x]-exp[x])/max(math.sqrt(exp[x]),1)):
     z=(lead[b]-exp[b])/math.sqrt(exp[b]*(1-exp[b]/part[b])) if exp[b]>0 else 0
     print(f'{BOOKS.get(b,b):10} {lead[b]:>5} {part[b]:>6} {a:>7.1f}% {e:>7.1f}% {a-e:>+6.1f} {z:>6.2f}')
 print()
-print("Multiple comparisons: 6 books tested. Chance gives ~1 at |z|>=1.65, ~0.3 at |z|>=2.")
+print("Multiple comparisons: 5 real books tested (15 and 30 are derived rows, excluded).")
+print("Chance gives ~0.8 at |z|>=1.65 and ~0.2 at |z|>=2. This measures who moves FIRST,")
+print("NOT whether moving first predicts the close. No ROI figure exists for it.")

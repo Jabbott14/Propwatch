@@ -31,7 +31,7 @@ Standing reads this file does NOT make, and must not be read as making:
   * the laggard-book category (defect 23 cat 1) is FALSIFIED and RETIRED, and
     the per-book latency correction is still unwritten -- so no EV figure here
     may be quoted as an edge.
-  * bk30 is frozen (defect 15) and is excluded.
+  * bk30 (frozen opener) and bk15 (AN consensus row, not a book) are excluded.
 """
 import collections
 import glob
@@ -40,7 +40,14 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-EXCLUDE_BOOKS = {"30"}          # defect 15: frozen feed
+# defect 15: bk30 is the frozen opener. bk15 is AN's CONSENSUS row, not a sportsbook
+# (2026-12-11 outside research, re-verified 2026-12-18 by bookaudit.py over 3,240
+# snapshots: it sits strictly outside the field of the other books in 0.03% of cells,
+# against 2.4-10.5% for the five real books -- a median is pinned between its inputs).
+# price_board takes the MAX EV across books, so with bk15 in, the top rung of this
+# board can be a price that exists at no sportsbook. Both are derived rows; neither is
+# a place a bet can be made.
+EXCLUDE_BOOKS = {"30", "15"}
 
 
 def load_gz(p):
