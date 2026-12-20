@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-19T19:22Z
+Generated 2026-12-20T00:00Z
 
 ```
 
@@ -34,7 +34,7 @@ Generated 2026-12-19T19:22Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 178
+open: 182
   2026-12-19T17:00  LEAN       2026-12-19-cbb-KU@OSU-total-under              Under 159.5 (-110)
   2026-12-19T17:00  LEAN       2026-12-19-cbb-MHU@SBON-total-under            Under 133.5 (-110)
   2026-12-19T17:00  LEAN       2026-12-19-cbb-PROV@SYR-spread-home            SYR +3.5 (-120)
@@ -134,6 +134,7 @@ open: 178
   2026-12-20T01:00  LEAN       2026-12-19-cbb-VILL@CREI-total-over            Over 148.5 (-110)
   2026-12-20T01:00  LEAN       2026-12-19-cbb-WYO@PORT-moneyline-away         WYO ML -580
   2026-12-20T01:00  LEAN       2026-12-19-cbb-WYO@PORT-total-under            Under 150.5 (-110)
+  2026-12-20T01:00  LEAN       2026-12-20-cbb-VILL@CREI-total-over            Over 148.5 (-115)
   2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
   2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-spread-home             Buffalo Bills -2.5 (-122)
@@ -143,6 +144,7 @@ open: 178
   2026-12-20T01:30  LEAN       2026-12-19-cbb-DEP@SJU-spread-home             SJU -10.5 (-120)
   2026-12-20T01:30  LEAN       2026-12-19-cbb-DEP@SJU-total-over              Over 144.5 (-115)
   2026-12-20T01:30  LEAN       2026-12-19-cbb-USU@TLSA-total-over             Over 153.5 (-114)
+  2026-12-20T01:30  LEAN       2026-12-20-cbb-USU@TLSA-total-over             Over 152.5 (-115)
   2026-12-20T02:00  LEAN       2026-12-19-cbb-CLEM@CIN-total-over             Over 139.5 (-110)
   2026-12-20T02:00  LEAN       2026-12-19-cbb-CSB@LMU-moneyline-home          LMU ML -295
   2026-12-20T02:00  LEAN       2026-12-19-cbb-CSB@LMU-spread-home             LMU -6.5 (-120)
@@ -188,6 +190,7 @@ open: 178
   2026-12-20T18:00  CONVICTION 2026-12-19-nfl-JAX@HOU-total-under             Under 40.5 (-115)
   2026-12-20T18:00  LEAN       2026-12-19-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-105)
   2026-12-20T18:00  LEAN       2026-12-19-nfl-NO@TB-moneyline-away            New Orleans Saints ML +250
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-110)
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-105)
   2026-12-20T21:05  PIN-GAP    2026-12-17-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-115)
@@ -212,6 +215,7 @@ open: 178
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
+  2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
