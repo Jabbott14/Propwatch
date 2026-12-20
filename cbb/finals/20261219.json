@@ -51,6 +51,19 @@
   "neutral": true,
   "ot": false
  },
+ "401909756": {
+  "as": 79,
+  "away": "Baylor Bears",
+  "away_abbr": "BAY",
+  "date": "2026-12-20T03:00Z",
+  "h1a": 28,
+  "h1h": 29,
+  "home": "Washington Huskies",
+  "home_abbr": "WASH",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
  "401909768": {
   "as": 70,
   "away": "Colorado Buffaloes",
@@ -584,6 +597,19 @@
   "neutral": true,
   "ot": false
  },
+ "401920302": {
+  "as": 65,
+  "away": "La Sierra Golden Eagles",
+  "away_abbr": "LSIU",
+  "date": "2026-12-20T03:00Z",
+  "h1a": 31,
+  "h1h": 65,
+  "home": "Cal State Northridge Matadors",
+  "home_abbr": "CSUN",
+  "hs": 123,
+  "neutral": false,
+  "ot": false
+ },
  "401920353": {
   "as": 88,
   "away": "Sacramento State Hornets",
@@ -828,6 +854,19 @@
   "home": "Michigan State Spartans",
   "home_abbr": "MSU",
   "hs": 76,
+  "neutral": true,
+  "ot": false
+ },
+ "401921677": {
+  "as": 69,
+  "away": "BYU Cougars",
+  "away_abbr": "BYU",
+  "date": "2026-12-20T03:00Z",
+  "h1a": 33,
+  "h1h": 37,
+  "home": "San Diego State Aztecs",
+  "home_abbr": "SDSU",
+  "hs": 70,
   "neutral": true,
   "ot": false
  },
