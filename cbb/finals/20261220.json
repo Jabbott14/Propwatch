@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919045": {
+  "as": 71,
+  "away": "Northwestern Wildcats",
+  "away_abbr": "NU",
+  "date": "2026-12-20T18:00Z",
+  "h1a": 38,
+  "h1h": 35,
+  "home": "Oklahoma State Cowboys",
+  "home_abbr": "OKST",
+  "hs": 96,
+  "neutral": true,
+  "ot": false
+ },
  "401920779": {
   "as": 82,
   "away": "Siena Saints",
@@ -48,6 +61,32 @@
   "home": "Mount St. Mary's Mountaineers",
   "home_abbr": "MSM",
   "hs": 122,
+  "neutral": false,
+  "ot": false
+ },
+ "401923313": {
+  "as": 64,
+  "away": "Manhattan Jaspers",
+  "away_abbr": "MAN",
+  "date": "2026-12-20T18:00Z",
+  "h1a": 28,
+  "h1h": 23,
+  "home": "New Hampshire Wildcats",
+  "home_abbr": "UNH",
+  "hs": 55,
+  "neutral": false,
+  "ot": false
+ },
+ "401923404": {
+  "as": 84,
+  "away": "Boston University Terriers",
+  "away_abbr": "BU",
+  "date": "2026-12-20T18:00Z",
+  "h1a": 48,
+  "h1h": 29,
+  "home": "UMass Lowell River Hawks",
+  "home_abbr": "UML",
+  "hs": 61,
   "neutral": false,
   "ot": false
  }
