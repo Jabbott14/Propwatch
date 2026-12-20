@@ -12653,5 +12653,26 @@
   "result": null,
   "retrace": null,
   "why_lean": null
+ },
+ {
+  "id": "2026-12-20-nfl-MIA@GB-total-over",
+  "given": "2026-12-20T17:55Z",
+  "sport": "nfl",
+  "game": "Miami Dolphins @ Green Bay Packers",
+  "kickoff": "2026-12-20T18:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "player": null,
+  "pick": "Over 44.5 (-115)",
+  "line": 44.5,
+  "price": -115,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 42.5 -> 45.5 (limit $20,000), FanDuel 44.5 behind +1 (PINSCAN 17:53Z); hand-logged pre-kickoff",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  }
 ]
