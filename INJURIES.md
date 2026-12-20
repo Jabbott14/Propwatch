@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 19:34 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -32,6 +32,7 @@ Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Teagan Quitoriano | TE | Questionable | questionable |
 | Atlanta Falcons | Jack Strand | QB | Out | inactive |
 | Atlanta Falcons | Jam Miller | RB | Out | inactive |
+| Atlanta Falcons | Drake London | WR | Out | London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports. |
 | Atlanta Falcons | Olamide Zaccheaus | WR | Out | Zaccheaus (coach's decision) is listed as inactive Sunday at Washington, Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Cameron Williams | OT | Out | inactive |
 | Baltimore Ravens | Adam Randall | RB | Out | Randall (coach's decision) is inactive for Sunday's game against the Steelers. |
@@ -61,6 +62,7 @@ Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cleveland Browns | Quinshon Judkins | RB | Out | inactive |
 | Cleveland Browns | Isaiah Bond | WR | Out | Bond (coach's decision) is inactive for Sunday's game against the Giants. |
 | Cleveland Browns | Parker Brailsford | C | Out | inactive |
+| Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
 | Dallas Cowboys | KaVontae Turpin | WR | Questionable | Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Jake Ferguson | TE | Questionable | Ferguson (knee/ankle) "is not a slam dunk" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com. |
@@ -92,6 +94,7 @@ Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Indianapolis Colts | Will Mallory | TE | Injured Reserve | Mallory (hamstring) was placed on IR on Saturday. |
 | Jacksonville Jaguars | Trevor Lawrence | QB | Out | The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports. |
 | Jacksonville Jaguars | CJ Williams | WR | Out | Williams (coach's decision) is inactive for Sunday's game against Houston. |
+| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) is questionable to return to Sunday's game against the Texans. |
 | Kansas City Chiefs | Jaylon Moore | OT | Questionable | Moore (ankle) is listed as questionable for Monday's game against the Patriots, Matt McMullen of the Chiefs' official site reports. |
 | Las Vegas Raiders | Jack Bech | WR | Questionable | Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports. |
 | Las Vegas Raiders | Trey Zuhn III | C | Questionable | Zuhn (illness) is questionable for Sunday's game against Denver, Sam Warren of The Athletic reports. |
@@ -103,15 +106,16 @@ Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Rams | Puka Nacua | WR | Injured Reserve | Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Miami Dolphins | Brady Cook | QB | Out | Cook (coach's decision) is inactive but will serve as the emergency third quarterback against the Packers. |
-| Miami Dolphins | Ollie Gordon II | RB | Out | Gordon (ankle) is inactive for Sunday's game against the Packers. |
+| Miami Dolphins | Ollie Gordon II | RB | Out | Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports. |
 | Miami Dolphins | Christian Haynes | G | Out | inactive |
 | Miami Dolphins | Chukwuebuka Godrick | OT | Injured Reserve | The Dolphins placed Godrick (elbow) on injured reserve Monday. |
+| Miami Dolphins | Jaylen Wright | RB | Questionable | Wright (shoulder) is questionable to return to Sunday's game against the Packers. |
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports. |
 | Minnesota Vikings | T.J. Hockenson | TE | Questionable | Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
-| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports. |
+| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | DeMario Douglas | WR | Questionable | Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs. |
@@ -153,6 +157,7 @@ Fetched 2026-12-20 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Justin Skule | OT | Out | inactive |
 | Tennessee Titans | Chandler Zavala | G | Out | Zavala (coach's decision) is a healthy inactive for Sunday's game against the Colts. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Tate is questionable to return to Sunday's game against the Colts after exiting in the first quarter with an ankle injury. |
 | Washington Commanders | Athan Kaliakmanis | QB | Out | Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday. |
 | Washington Commanders | Robert Henry Jr. | RB | Out | inactive |
 | Washington Commanders | Esa Pole | OT | Out | inactive |

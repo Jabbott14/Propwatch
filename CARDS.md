@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-20T19:07Z
+Generated 2026-12-20T19:34Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-20T19:07Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 111
+open: 113
   2026-12-20T17:00  LEAN       2026-12-20-cbb-ARMY@RUTG-total-under           Under 149.5 (-110)
   2026-12-20T17:00  LEAN       2026-12-20-cbb-SIE@COLG-spread-home            COLG +4.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
@@ -158,12 +158,14 @@ open: 111
   2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
   2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
   2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
+  2026-12-21T01:20  LEAN       2026-12-20-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-115)
   2026-12-21T01:20  PIN-GAP    2026-12-20-nfl-DET@MIN-total-over              Over 45.5 (-112)
   2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
   2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-spread-home            L-IL +8.5 (-120)
   2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-total-under            Under 141.5 (-110)
   2026-12-21T03:00  LEAN       2026-12-20-cbb-UCI@HAW-total-over              Over 141.5 (-106)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
+  2026-12-22T01:15  CONVICTION 2026-12-20-nfl-NE@KC-total-under               Under 36.5 (-105)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
