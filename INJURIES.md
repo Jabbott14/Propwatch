@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-20 05:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 12:49 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -43,7 +43,7 @@ Fetched 2026-12-20 05:43 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Ozzy Trapilo | OT | Injured Reserve | Trapilo is done for the 2026 campaign, including the playoffs, due to his foot injury, Courtney Cronin of ESPN.com reports. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. |
-| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. |
+| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quad) is expected to play Sunday against the Giants, Tom Pelissero of Netflix reports. |
 | Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
 | Dallas Cowboys | KaVontae Turpin | WR | Questionable | Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Jake Ferguson | TE | Questionable | Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports. |
@@ -80,10 +80,10 @@ Fetched 2026-12-20 05:43 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Miami Dolphins | Chukwuebuka Godrick | OT | Injured Reserve | The Dolphins placed Godrick (elbow) on injured reserve Monday. |
 | Miami Dolphins | Malik Willis | QB | Questionable | The Dolphins activated Willis (groin) from injured reserve Saturday. |
-| Miami Dolphins | Ollie Gordon II | RB | Questionable | Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports. |
+| Miami Dolphins | Ollie Gordon II | RB | Questionable | Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports. |
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports. |
-| Minnesota Vikings | T.J. Hockenson | TE | Questionable | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. |
+| Minnesota Vikings | T.J. Hockenson | TE | Questionable | Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports. |
@@ -117,7 +117,7 @@ Fetched 2026-12-20 05:43 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Nick Mullens | QB | Out | Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday. |
 | Seattle Seahawks | Chase Lundt | OT | Out | inactive |
 | Seattle Seahawks | Bobby Hart | OT | Out | inactive |
-| Seattle Seahawks | Zach Charbonnet | RB | Questionable | questionable |
+| Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (knee) is listed as active Saturday at Philadelphia. |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Mike Garafolo of NFL Network reported Saturday that there has been "positive communication" between Irving (ankle/personal) and the Buccaneers "over the last day or so." |
 | Tampa Bay Buccaneers | Justin Skule | OT | Out | Skule (calf) is officially listed as out for Sunday's game versus New Orleans. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports. |

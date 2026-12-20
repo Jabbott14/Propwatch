@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2026-12-20 05:43 UTC from 102 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-20 12:50 UTC from 103 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -19,16 +19,16 @@ Weather records held: 116 (40 dome, 66 observed, 10 forecast). Graded games use 
 
 | market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|
-| total | base_under | 4-12-0 | 25.0 | 52.5 | -8.40 | -52.5 |
-| total | base_over | 12-4-0 | 75.0 | 52.2 | +6.96 | +43.5 |
+| total | base_under | 4-13-0 | 23.5 | 52.5 | -9.40 | -55.3 |
+| total | base_over | 13-4-0 | 76.5 | 52.2 | +7.89 | +46.4 |
 | total | pin_move_under | 3-3-0 | 50.0 | 52.7 | -0.31 | -5.2 |
-| total | pin_move_over | 6-0-0 | 100.0 | 52.0 | +5.55 | +92.5 |
+| total | pin_move_over | 7-0-0 | 100.0 | 52.0 | +6.48 | +92.5 |
 | total | follow_move_under | 2-5-0 | 28.6 | 52.5 | -3.22 | -46.0 |
 | total | follow_move_over | 6-0-0 | 100.0 | 52.0 | +5.55 | +92.5 |
 | total | rlm_under | 2-5-0 | 28.6 | 52.5 | -3.22 | -46.0 |
 | total | rlm_quiet_under | 1-5-0 | 16.7 | 52.3 | -4.09 | -68.2 |
 | total | pin_rlm_under | 1-1-0 | 50.0 | 52.9 | -0.13 | -6.5 |
-| total | fade_public_65 | 4-7-0 | 36.4 | 52.3 | -3.40 | -30.9 |
+| total | fade_public_65 | 4-8-0 | 33.3 | 52.4 | -4.40 | -36.7 |
 | total | fade_public_75 | 2-3-0 | 40.0 | 51.9 | -1.18 | -23.6 |
 | total | sharp_buy_10 | 4-2-0 | 66.7 | 52.4 | +1.60 | +26.6 |
 | total | sharp_buy_15 | 1-1-0 | 50.0 | 52.4 | -0.09 | -4.5 |
@@ -40,23 +40,23 @@ Weather records held: 116 (40 dome, 66 observed, 10 forecast). Graded games use 
 | total | consensus_4 | 1-3-0 | 25.0 | 52.8 | -2.13 | -53.3 |
 | total | precip_under | 1-2-0 | 33.3 | 52.8 | -1.13 | -37.7 |
 | total | dome_over | 3-0-0 | 100.0 | 52.1 | +2.75 | +91.8 |
-| spread | base_home | 10-6-0 | 62.5 | 52.3 | +3.12 | +19.5 |
-| spread | fade_public_65 | 6-3-0 | 66.7 | 52.3 | +2.59 | +28.8 |
+| spread | base_home | 11-6-0 | 64.7 | 52.2 | +4.12 | +24.3 |
+| spread | fade_public_65 | 7-3-0 | 70.0 | 52.1 | +3.59 | +35.9 |
 | spread | fade_public_75 | 3-1-0 | 75.0 | 52.2 | +1.75 | +43.9 |
 | spread | sharp_buy_10 | 1-1-0 | 50.0 | 52.9 | -0.13 | -6.5 |
 | spread | sharp_buy_15 | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
 | spread | fade65+sharp10 | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
-| spread | fade65+pin | 2-2-0 | 50.0 | 52.6 | -0.14 | -3.5 |
+| spread | fade65+pin | 3-2-0 | 60.0 | 52.1 | +0.86 | +17.2 |
 | spread | sharp10+pin | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
 | spread | fade65+sharp10+pin | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
-| spread | consensus_3 | 3-4-0 | 42.9 | 51.9 | -1.14 | -16.3 |
-| spread | consensus_4 | 2-3-0 | 40.0 | 52.4 | -1.14 | -22.8 |
-| moneyline | base_home | 8-8-0 | 50.0 | 53.1 | -3.52 | -22.0 |
-| moneyline | fade_public_65 | 4-11-0 | 26.7 | 32.0 | -5.90 | -39.3 |
+| spread | consensus_3 | 4-4-0 | 50.0 | 51.7 | -0.14 | -1.7 |
+| spread | consensus_4 | 3-3-0 | 50.0 | 52.0 | -0.14 | -2.3 |
+| moneyline | base_home | 9-8-0 | 52.9 | 53.7 | -2.95 | -17.3 |
+| moneyline | fade_public_65 | 4-12-0 | 25.0 | 32.6 | -6.90 | -43.1 |
 | moneyline | fade_public_75 | 4-11-0 | 26.7 | 32.0 | -5.90 | -39.3 |
-| moneyline | sharp_buy_10 | 2-7-0 | 22.2 | 31.2 | -4.50 | -50.0 |
-| moneyline | sharp_buy_15 | 1-2-0 | 33.3 | 29.7 | -0.62 | -20.7 |
-| moneyline | fade65+sharp10 | 1-6-0 | 14.3 | 25.4 | -4.62 | -66.0 |
+| moneyline | sharp_buy_10 | 2-8-0 | 20.0 | 32.1 | -5.50 | -55.0 |
+| moneyline | sharp_buy_15 | 1-3-0 | 25.0 | 32.5 | -1.62 | -40.5 |
+| moneyline | fade65+sharp10 | 1-7-0 | 12.5 | 27.3 | -5.62 | -70.2 |
 | moneyline | fade65+pin | 3-6-0 | 33.3 | 32.7 | -2.22 | -24.7 |
 | moneyline | sharp10+pin | 1-4-0 | 20.0 | 28.5 | -2.62 | -52.4 |
 | moneyline | fade65+sharp10+pin | 1-4-0 | 20.0 | 28.5 | -2.62 | -52.4 |
@@ -67,21 +67,22 @@ Weather records held: 116 (40 dome, 66 observed, 10 forecast). Graded games use 
 
 | market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|
-| total | base_under | 5-11-0 | 31.2 | 52.9 | -6.52 | -40.8 |
-| total | base_over | 11-5-0 | 68.8 | 51.8 | +5.26 | +32.9 |
+| total | base_under | 5-12-0 | 29.4 | 52.8 | -7.52 | -44.3 |
+| total | base_over | 12-5-0 | 70.6 | 51.9 | +6.14 | +36.1 |
 | total | pin_move_under | 1-1-0 | 50.0 | 52.9 | -0.13 | -6.5 |
-| total | pin_move_over | 2-0-0 | 100.0 | 51.7 | +1.87 | +93.5 |
+| total | pin_move_over | 3-0-0 | 100.0 | 52.2 | +2.75 | +91.6 |
 | total | fade_public_65 | 4-10-0 | 28.6 | 52.8 | -6.36 | -45.4 |
 | total | fade_public_75 | 2-4-0 | 33.3 | 52.2 | -2.18 | -36.3 |
-| total | sharp_buy_10 | 2-1-0 | 66.7 | 53.2 | +0.78 | +26.0 |
-| total | sharp_buy_15 | 0-1-0 | 0.0 | 53.7 | -1.00 | -100.0 |
+| total | sharp_buy_10 | 3-1-0 | 75.0 | 53.2 | +1.66 | +41.4 |
+| total | sharp_buy_15 | 1-1-0 | 50.0 | 53.5 | -0.12 | -6.1 |
 | total | fade65+sharp10 | 1-1-0 | 50.0 | 53.6 | -0.13 | -6.5 |
 | total | fade65+pin | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
-| total | pin_gap_0.5 | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
-| total | pin_gap_1 | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
+| total | sharp10+pin | 1-0-0 | 100.0 | 53.3 | +0.88 | +87.7 |
+| total | pin_gap_0.5 | 2-0-0 | 100.0 | 52.8 | +1.79 | +89.3 |
+| total | pin_gap_1 | 2-0-0 | 100.0 | 52.8 | +1.79 | +89.3 |
 | total | precip_under | 1-2-0 | 33.3 | 52.4 | -1.05 | -34.9 |
 | total | dome_over | 2-1-0 | 66.7 | 51.2 | +0.86 | +28.7 |
-| spread | base_home | 11-5-0 | 68.8 | 52.1 | +5.10 | +31.9 |
+| spread | base_home | 12-5-0 | 70.6 | 52.2 | +5.97 | +35.1 |
 | spread | fade_public_65 | 7-2-0 | 77.8 | 52.7 | +4.30 | +47.8 |
 | spread | fade_public_75 | 5-0-0 | 100.0 | 52.6 | +4.51 | +90.3 |
 | spread | sharp_buy_10 | 4-1-0 | 80.0 | 52.5 | +2.61 | +52.3 |
@@ -92,12 +93,12 @@ Weather records held: 116 (40 dome, 66 observed, 10 forecast). Graded games use 
 | spread | consensus_4 | 3-0-0 | 100.0 | 52.4 | +2.73 | +90.9 |
 | spread | pin_gap_0.5 | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
 | spread | pin_gap_1 | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
-| moneyline | base_home | 8-8-0 | 50.0 | 52.9 | -3.51 | -21.9 |
-| moneyline | fade_public_65 | 5-11-0 | 31.2 | 32.6 | -4.56 | -28.5 |
+| moneyline | base_home | 9-8-0 | 52.9 | 53.3 | -2.81 | -16.5 |
+| moneyline | fade_public_65 | 5-12-0 | 29.4 | 33.3 | -5.56 | -32.7 |
 | moneyline | fade_public_75 | 4-11-0 | 26.7 | 31.6 | -5.66 | -37.7 |
-| moneyline | sharp_buy_10 | 3-3-0 | 50.0 | 35.1 | +0.76 | +12.7 |
-| moneyline | sharp_buy_15 | 2-1-0 | 66.7 | 33.7 | +1.66 | +55.3 |
-| moneyline | fade65+sharp10 | 3-3-0 | 50.0 | 35.1 | +0.76 | +12.7 |
+| moneyline | sharp_buy_10 | 3-4-0 | 42.9 | 36.5 | -0.24 | -3.4 |
+| moneyline | sharp_buy_15 | 2-2-0 | 50.0 | 36.5 | +0.66 | +16.5 |
+| moneyline | fade65+sharp10 | 3-4-0 | 42.9 | 36.5 | -0.24 | -3.4 |
 | moneyline | fade65+pin | 3-3-0 | 50.0 | 39.2 | +1.10 | +18.3 |
 | moneyline | sharp10+pin | 1-0-0 | 100.0 | 41.3 | +1.42 | +142.0 |
 | moneyline | fade65+sharp10+pin | 1-0-0 | 100.0 | 41.3 | +1.42 | +142.0 |

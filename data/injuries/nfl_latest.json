@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T05:43:09.859520+00:00",
+ "fetched": "2026-12-20T12:49:38.017091+00:00",
  "n": 800,
  "rows": [
   {
@@ -604,6 +604,22 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "Khalil Shakir",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.",
+   "date": "2026-12-20T06:46Z"
+  },
+  {
+   "team": "Buffalo Bills",
+   "player": "DJ Moore",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.",
+   "date": "2026-12-20T05:37Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "James Cook III",
    "pos": "RB",
    "status": "Active",
@@ -753,22 +769,6 @@
    "status": "Active",
    "detail": "Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers.",
    "date": "2026-12-14T05:27Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Khalil Shakir",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards.",
-   "date": "2026-12-14T05:25Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "DJ Moore",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Moore caught seven of eight targets for 98 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-8 yards and lost a fumble.",
-   "date": "2026-12-14T05:22Z"
   },
   {
    "team": "Buffalo Bills",
@@ -1004,6 +1004,30 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Kyle Monangai",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+   "date": "2026-12-20T05:49Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Rome Odunze",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+   "date": "2026-12-20T05:44Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Luther Burden III",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.",
+   "date": "2026-12-20T05:41Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "D'Andre Swift",
    "pos": "RB",
    "status": "Active",
@@ -1124,14 +1148,6 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Kyle Monangai",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
-   "date": "2026-12-17T20:29Z"
-  },
-  {
-   "team": "Chicago Bears",
    "player": "Zavion Thomas",
    "pos": "WR",
    "status": "Active",
@@ -1185,22 +1201,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-14T16:29Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Keyshaun Elliott",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:29Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Sam Roush",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Roush caught his lone target for 28 yards in Sunday's 29-23 win over the Dolphins.",
-   "date": "2026-12-14T16:19Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1404,19 +1404,19 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Boston (quad) is expected to play Sunday against the Giants, Tom Pelissero of Netflix reports.",
+   "date": "2026-12-20T12:08Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Hassan Haskins",
    "pos": "RB",
    "status": "Active",
    "detail": "Haskins was elevated from the Browns' practice squad to their active roster Saturday.",
    "date": "2026-12-19T22:56Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants.",
-   "date": "2026-12-19T19:07Z"
   },
   {
    "team": "Cleveland Browns",
@@ -3804,6 +3804,14 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Ollie Gordon II",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-20T12:32Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Trey Moore",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -3873,14 +3881,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-18T21:19Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Ollie Gordon II",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports.",
-   "date": "2026-12-18T21:17Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4004,19 +4004,19 @@
   },
   {
    "team": "Minnesota Vikings",
+   "player": "T.J. Hockenson",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports.",
+   "date": "2026-12-20T12:20Z"
+  },
+  {
+   "team": "Minnesota Vikings",
    "player": "Myles Price",
    "pos": "WR",
    "status": "Active",
    "detail": "Price (groin) does not have an injury designation for Sunday's game against the Lions, Craig Peters of the Vikings' official site reports.",
    "date": "2026-12-18T23:50Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "T.J. Hockenson",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions.",
-   "date": "2026-12-18T19:16Z"
   },
   {
    "team": "Minnesota Vikings",
@@ -5644,14 +5644,6 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Zach Charbonnet",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-20T00:58Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Tyrice Knight",
    "pos": "LB",
    "status": "Questionable",
@@ -5721,6 +5713,14 @@
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Charbonnet (knee) is listed as active Saturday at Philadelphia.",
+   "date": "2026-12-19T20:35Z"
   },
   {
    "team": "Seattle Seahawks",

@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-20T05:43Z
+Generated 2026-12-20T12:50Z
 
 ```
 
@@ -18,29 +18,41 @@ Generated 2026-12-20T05:43Z
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
   LEAN                             182-165  +7.75u  ROI +2.2%  hit 52.4%  n=347
+-- CBB — distinct plays (first entry per game/market/side; 7 re-quotes folded) --
+  total                            117-97  +8.18u  ROI +3.8%  hit 54.7%  n=214
+  spread                           33-37  -7.61u  ROI -10.9%  hit 47.1%  n=70
+  moneyline                        31-32  +5.39u  ROI +8.6%  hit 49.2%  n=63
+  A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
+  B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
+  C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
+  LEAN                             178-162  +7.23u  ROI +2.1%  hit 52.4%  n=340
 
 == NFL — by market (never pooled) ==
-  total                            17-11  +4.07u  ROI +14.5%  hit 60.7%  n=28  (break-even ~52.4%)
-  spread                           19-9  +8.46u  ROI +30.2%  hit 67.9%  n=28  (break-even ~52.4%)
-  moneyline                        9-21  -8.68u  ROI -28.9%  hit 30.0%  n=30  (break-even ~varies by price)
+  total                            18-11  +4.95u  ROI +17.1%  hit 62.1%  n=29  (break-even ~52.4%)
+  spread                           22-9  +11.23u  ROI +36.2%  hit 71.0%  n=31  (break-even ~52.4%)
+  moneyline                        11-22  -8.45u  ROI -25.6%  hit 33.3%  n=33  (break-even ~varies by price)
   half/quarter/team total          9-9  +0.24u  ROI +1.3%  hit 50.0%  n=18  (break-even ~52.4%)
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       9-6  +1.91u  ROI +12.7%  hit 60.0%  n=15
-  LEAN                             49-52  -0.71u  ROI -0.7%  hit 48.5%  n=101
-  PIN-GAP                          7-3  +2.71u  ROI +27.1%  hit 70.0%  n=10
+  LEAN                             51-52  +1.24u  ROI +1.2%  hit 49.5%  n=103
+  PIN-GAP                          11-4  +4.63u  ROI +30.9%  hit 73.3%  n=15
+-- NFL — distinct plays (first entry per game/market/side; 30 re-quotes folded) --
+  total                            11-10  -0.18u  ROI -0.9%  hit 52.4%  n=21
+  spread                           13-9  +2.79u  ROI +12.7%  hit 59.1%  n=22
+  moneyline                        7-13  -3.63u  ROI -18.1%  hit 35.0%  n=20
+  half/quarter/team total          9-9  +0.24u  ROI +1.3%  hit 50.0%  n=18
+  player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11
+  td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11
+  CONVICTION                       4-5  -1.44u  ROI -16.0%  hit 44.4%  n=9
+  LEAN                             39-44  -2.76u  ROI -3.3%  hit 47.0%  n=83
+  PIN-GAP                          9-4  +3.19u  ROI +24.5%  hit 69.2%  n=13
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 96
-  2026-12-20T01:20  PIN-GAP    2026-12-15-nfl-CHI@BUF-total-over              Over 55.5 (-114)
-  2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -154
-  2026-12-20T01:20  PIN-GAP    2026-12-17-nfl-CHI@BUF-spread-home             Buffalo Bills -2.5 (-122)
-  2026-12-20T01:20  PIN-GAP    2026-12-19-nfl-CHI@BUF-moneyline-home          Buffalo Bills ML -174
-  2026-12-20T01:20  LEAN       2026-12-18-nfl-CHI@BUF-spread-home             Buffalo Bills -3 (-105)
-  2026-12-20T01:20  LEAN       2026-12-19-nfl-CHI@BUF-spread-home             Buffalo Bills -3.5 (+100)
+open: 95
   2026-12-20T03:00  LEAN       2026-12-19-cbb-BAY@WASH-spread-home            WASH +8.5 (-120)
   2026-12-20T03:00  LEAN       2026-12-19-cbb-BAY@WASH-total-over             Over 148.5 (-106)
   2026-12-20T17:00  LEAN       2026-12-20-cbb-ARMY@RUTG-total-under           Under 149.5 (-110)
@@ -87,7 +99,10 @@ open: 96
   2026-12-20T18:00  LEAN       2026-12-20-cbb-DEL@BRY-total-over              Over 135.5 (-115)
   2026-12-20T18:00  LEAN       2026-12-20-cbb-HOU@FSU-total-under             Under 150.5 (-110)
   2026-12-20T18:00  LEAN       2026-12-20-cbb-NW@OKST-total-over              Over 147.5 (-115)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-ATL@WAS-2h_total-over           ATL@WAS 2H Over 20.5 (+100)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-CLE@NYG-2h_total-over           CLE@NYG 2H Over 20.5 (-110)
   2026-12-20T18:00  LEAN       2026-12-20-nfl-MIA@GB-spread-away              Miami Dolphins +13.5 (-110)
+  2026-12-20T18:00  LEAN       2026-12-20-nfl-NO@TB-2h_total-under            NO@TB 2H Under 20.5 (-115)
   2026-12-20T19:00  LEAN       2026-12-20-cbb-IDST@NDSU-moneyline-home        NDSU ML -350
   2026-12-20T19:00  LEAN       2026-12-20-cbb-NIAG@DUQ-spread-home            DUQ -16.5 (-120)
   2026-12-20T19:00  LEAN       2026-12-20-cbb-SHU@DART-moneyline-away         SHU ML +150
@@ -101,6 +116,8 @@ open: 96
   2026-12-20T21:05  CONVICTION 2026-12-15-nfl-NYJ@ARI-total-under             Under 43.5 (-110)
   2026-12-20T21:05  CONVICTION 2026-12-16-nfl-NYJ@ARI-total-under             Under 43.5 (-115)
   2026-12-20T21:05  CONVICTION 2026-12-17-nfl-NYJ@ARI-total-under             Under 42.5 (-105)
+  2026-12-20T21:05  LEAN       2026-12-20-nfl-NYJ@ARI-2h_total-under          NYJ@ARI 2H Under 20.5 (-110)
+  2026-12-20T21:05  CONVICTION 2026-12-20-nfl-NYJ@ARI-total-under             Under 43.5 (-112)
   2026-12-20T21:25  PIN-GAP    2026-12-15-nfl-DAL@LAR-moneyline-away          Dallas Cowboys ML +180
   2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-spread-away              Denver Broncos -6.5 (-120)
   2026-12-20T21:25  PIN-GAP    2026-12-16-nfl-DEN@LV-total-over               Over 44.5 (-112)
