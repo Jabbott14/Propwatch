@@ -1,12 +1,12 @@
 # NFL injuries
 
-Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 05:35 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Carson Beck** -- Questionable (Beck (back) is listed as questionable for Sunday's contest against the Jets, Zach Gershman of the Cardinals' official site reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.)
-- Chicago Bears: **Case Keenum** -- Out (inactive)
+- Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo.)
 - Jacksonville Jaguars: **Trevor Lawrence** -- Out (The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports.)
 - Los Angeles Chargers: **Jake Browning** -- Out (Browning (coach's decision) is inactive but will serve as the Chargers' emergency third quarterback for Thursday's game versus San Francisco.)
 - Miami Dolphins: **Malik Willis** -- Questionable (The Dolphins activated Willis (groin) from injured reserve Saturday.)
@@ -15,6 +15,7 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New Orleans Saints: **Tyler Shough** -- Out (Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so "in the next week or two," Jeff Nowak of The Big 870 New Orleans reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.)
 - Philadelphia Eagles: **Cole Payton** -- Out (Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.)
+- Philadelphia Eagles: **Joe Milton III** -- Questionable (Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports.)
 - San Francisco 49ers: **Kurtis Rourke** -- Out (inactive)
 - Seattle Seahawks: **Nick Mullens** -- Out (Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday.)
 
@@ -24,23 +25,22 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Carson Beck | QB | Questionable | Beck (back) is listed as questionable for Sunday's contest against the Jets, Zach Gershman of the Cardinals' official site reports. |
 | Arizona Cardinals | Teagan Quitoriano | TE | Questionable | questionable |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. |
-| Baltimore Ravens | Devontez Walker | WR | Injured Reserve | ir |
+| Baltimore Ravens | Devontez Walker | WR | Injured Reserve | The Ravens placed Walker (knee) on injured reserve Saturday, Ryan Mink of the team's official site reports. |
 | Buffalo Bills | Skyler Bell | WR | Out | inactive |
 | Buffalo Bills | Keleki Latu | TE | Out | inactive |
 | Buffalo Bills | Jude Bowry | OT | Out | inactive |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
-| Carolina Panthers | Ikem Ekwonu | OT | Out | Ekwonu (knee) is listed as questionable for Sunday's game against the Bengals. |
+| Carolina Panthers | Ikem Ekwonu | OT | Out | Ekwonu (knee) was not activated from the reserve/PUP list Saturday and has been ruled out for Sunday's game against Cincinnati, Joe Person of The Athletic reports. |
 | Carolina Panthers | Darren Waller | TE | Doubtful | Waller (knee) is listed as doubtful but being treated as a game-time decision for Sunday's matchup with Cincinnati, Joe Person of The Athletic reports. |
 | Carolina Panthers | Xavier Legette | WR | Injured Reserve | Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports. |
-| Carolina Panthers | Feleipe Franks | TE | Injured Reserve | Franks (wrist) has been ruled out for Sunday's game against the Bengals. |
+| Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Damien Lewis | G | Questionable | Lewis (ankle) is questionable for Sunday's game against the Bengals. |
-| Chicago Bears | Case Keenum | QB | Out | inactive |
-| Chicago Bears | Salvon Ahmed | RB | Out | inactive |
+| Chicago Bears | Case Keenum | QB | Out | Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo. |
+| Chicago Bears | Salvon Ahmed | RB | Out | Ahmed (coach's decision) is inactive for Saturday night's battle against Buffalo. |
 | Chicago Bears | Colston Loveland | TE | Out | inactive |
 | Chicago Bears | Cole Kmet | TE | Injured Reserve | Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Stephen Carlson | TE | Injured Reserve | The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports. |
 | Chicago Bears | Ozzy Trapilo | OT | Injured Reserve | The Bears placed Trapilo (foot) on injured reserve Saturday. |
-| Chicago Bears | Hayden Large | TE | Questionable | The Bears activated Large (abdomen) from injured reserve Saturday. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com. |
 | Cleveland Browns | Quinshon Judkins | RB | Out | Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. |
 | Cleveland Browns | Denzel Boston | WR | Questionable | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. |
@@ -68,7 +68,7 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports. |
 | Indianapolis Colts | Will Mallory | TE | Injured Reserve | Mallory (hamstring) was placed on IR on Saturday. |
 | Jacksonville Jaguars | Trevor Lawrence | QB | Out | The Jaguars are "hopeful" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports. |
-| Kansas City Chiefs | Jaylon Moore | OT | Questionable | questionable |
+| Kansas City Chiefs | Jaylon Moore | OT | Questionable | Moore (ankle) is listed as questionable for Monday's game against the Patriots, Matt McMullen of the Chiefs' official site reports. |
 | Las Vegas Raiders | Jack Bech | WR | Questionable | Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports. |
 | Las Vegas Raiders | Trey Zuhn III | C | Questionable | Zuhn (illness) is questionable for Sunday's game against Denver, Sam Warren of The Athletic reports. |
 | Los Angeles Chargers | Jake Browning | QB | Out | Browning (coach's decision) is inactive but will serve as the Chargers' emergency third quarterback for Thursday's game versus San Francisco. |
@@ -85,7 +85,7 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports. |
 | Minnesota Vikings | T.J. Hockenson | TE | Questionable | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
-| New England Patriots | Caleb Lomu | OT | Out | out |
+| New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. |
@@ -98,12 +98,14 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Bryan Hudson | C | Injured Reserve | The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports. |
 | New York Jets | Blake Freeland | OT | Injured Reserve | The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports. |
 | New York Jets | Anez Cooper | G | Injured Reserve | The Jets didn't activate Cooper (shoulder) from injured reserve Saturday. |
-| New York Jets | Max Mitchell | OT | Questionable | questionable |
+| New York Jets | Max Mitchell | OT | Questionable | The Jets activated Mitchell (concussion) from injured reserve Saturday. |
 | Philadelphia Eagles | Cole Payton | QB | Out | Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday. |
-| Philadelphia Eagles | Saquon Barkley | RB | Out | Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks. |
 | Philadelphia Eagles | Darius Cooper | WR | Out | inactive |
 | Philadelphia Eagles | Dallas Goedert | TE | Out | inactive |
 | Philadelphia Eagles | Ajani Cornelius | OT | Out | inactive |
+| Philadelphia Eagles | Joe Milton III | QB | Questionable | Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports. |
+| Philadelphia Eagles | Saquon Barkley | RB | Questionable | questionable |
+| Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (oblique) is questionable to return to Saturday's game against the Seahawks. |
 | Pittsburgh Steelers | Travis Homer | RB | Injured Reserve | Homer (ankle) was placed on injured reserve Wednesday. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's game against the Ravens, Ray Fittipaldo of the Pittsburgh Post-Gazette reports. |
 | San Francisco 49ers | Kurtis Rourke | QB | Out | inactive |
@@ -115,10 +117,12 @@ Fetched 2026-12-20 00:06 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Nick Mullens | QB | Out | Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday. |
 | Seattle Seahawks | Chase Lundt | OT | Out | inactive |
 | Seattle Seahawks | Bobby Hart | OT | Out | inactive |
+| Seattle Seahawks | Zach Charbonnet | RB | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Mike Garafolo of NFL Network reported Saturday that there has been "positive communication" between Irving (ankle/personal) and the Buccaneers "over the last day or so." |
 | Tampa Bay Buccaneers | Justin Skule | OT | Out | Skule (calf) is officially listed as out for Sunday's game versus New Orleans. |
+| Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | JC Latham | OT | Questionable | Latham (shoulder) is officially listed as questionable for Sunday's game versus the Colts. |
-| Tennessee Titans | Peter Skoronski | G | Questionable | questionable |
+| Tennessee Titans | Peter Skoronski | G | Questionable | The Titans activated Skoronski (hamstring) from injured reserve Saturday, Jim Wyatt of the team's official site reports. |
 | Washington Commanders | Dyami Brown | WR | Injured Reserve | The Commanders placed Brown (knee) on injured reserve Saturday. |
 | Washington Commanders | Antonio Williams | WR | Questionable | Williams (knee) is listed as questionable for Sunday's game against the Falcons. |
 | Washington Commanders | Sam Cosmi | G | Questionable | Cosmi (ankle) is listed as questionable for Sunday's game against the Falcons. |

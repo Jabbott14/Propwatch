@@ -46,6 +46,19 @@
    "Tetairoa McMillan": 1
   }
  },
+ "Chicago Bears @ Buffalo Bills": {
+  "final": true,
+  "kickoff": "2026-12-20T01:20Z",
+  "scorers": {
+   "Caleb Williams": 1,
+   "D'Andre Swift": 1,
+   "DJ Moore": 2,
+   "Keon Coleman": 1,
+   "Khalil Shakir": 1,
+   "Kyle Monangai": 1,
+   "Luther Burden III": 1
+  }
+ },
  "Chicago Bears @ Miami Dolphins": {
   "final": true,
   "kickoff": "2026-12-13T18:00Z",
@@ -268,6 +281,16 @@
    "Jameis Winston": 1,
    "Keenan Allen": 1,
    "Luke Farrell": 1
+  }
+ },
+ "Seattle Seahawks @ Philadelphia Eagles": {
+  "final": true,
+  "kickoff": "2026-12-19T22:00Z",
+  "scorers": {
+   "Cooper Kupp": 1,
+   "DeVonta Smith": 1,
+   "Jaxon Smith-Njigba": 1,
+   "Joe Milton III": 1
   }
  },
  "Tampa Bay Buccaneers @ Baltimore Ravens": {
