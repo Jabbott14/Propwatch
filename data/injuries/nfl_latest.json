@@ -1,7 +1,15 @@
 {
- "fetched": "2026-12-19T19:21:50.927599+00:00",
+ "fetched": "2026-12-20T00:06:03.498947+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
+   "date": "2026-12-19T21:06Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Jon Gaines II",
@@ -65,14 +73,6 @@
    "status": "Questionable",
    "detail": "Beck (back) is listed as questionable for Sunday's contest against the Jets, Zach Gershman of the Cardinals' official site reports.",
    "date": "2026-12-18T21:38Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Jeremiyah Love",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals' official site.",
-   "date": "2026-12-18T21:30Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -204,6 +204,22 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Daniel Jones",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Jones was elevated from the Falcons' practice squad to their active roster Saturday.",
+   "date": "2026-12-19T22:12Z"
+  },
+  {
+   "team": "Atlanta Falcons",
+   "player": "Brian Robinson Jr.",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden of the team's official site reports.",
+   "date": "2026-12-19T21:26Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Billy Bowman Jr.",
    "pos": "CB",
    "status": "Out",
@@ -289,14 +305,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T18:50Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Brian Robinson Jr.",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Robinson (hamstring) is listed as questionable for Sunday's game in Washington, but he remains on injured reserve for the time being, Marc Raimondi of ESPN.com reports.",
-   "date": "2026-12-18T18:34Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -395,12 +403,28 @@
    "date": "2026-12-13T21:48Z"
   },
   {
-   "team": "Atlanta Falcons",
-   "player": "Samson Ebukam",
-   "pos": "DE",
+   "team": "Baltimore Ravens",
+   "player": "Tyler Loop",
+   "pos": "PK",
+   "status": "Questionable",
+   "detail": "The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports.",
+   "date": "2026-12-19T21:33Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Adisa Isaac",
+   "pos": "LB",
    "status": "Active",
-   "detail": "Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",
-   "date": "2026-12-13T18:06Z"
+   "detail": null,
+   "date": "2026-12-19T21:19Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Devontez Walker",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-19T21:13Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -436,14 +460,6 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Devontez Walker",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "Walker (knee) has been ruled out for Sunday's game against the Steelers.",
-   "date": "2026-12-18T23:03Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Nate Wiggins",
    "pos": "CB",
    "status": "Out",
@@ -460,27 +476,11 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Riley Patterson",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "With Tyler Loop (groin) set to return from injured reserve for Sunday's game against the Steelers, Patterson is not expected to kick for Baltimore in Week 15, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-   "date": "2026-12-18T19:17Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Trey Hendrickson",
    "pos": "LB",
    "status": "Injured Reserve",
    "detail": "The Ravens placed Hendrickson (elbow) on injured reserve Friday.",
    "date": "2026-12-18T19:10Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Tyler Loop",
-   "pos": "PK",
-   "status": "Injured Reserve",
-   "detail": "Loop (right groin) is in line to be activated from injured reserve ahead of Sunday's game against the Steelers, Jeff Zrebiec of The Athletic reports.",
-   "date": "2026-12-18T18:44Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -604,19 +604,51 @@
   },
   {
    "team": "Buffalo Bills",
-   "player": "Greg Rousseau",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports.",
-   "date": "2026-12-19T16:09Z"
+   "player": "T.J. Sanders",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:54Z"
   },
   {
    "team": "Buffalo Bills",
    "player": "Keleki Latu",
    "pos": "TE",
    "status": "Out",
-   "detail": "Latu (thumb) has been ruled out for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",
-   "date": "2026-12-17T18:27Z"
+   "detail": "inactive",
+   "date": "2026-12-19T23:54Z"
+  },
+  {
+   "team": "Buffalo Bills",
+   "player": "Jalon Kilgore",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:54Z"
+  },
+  {
+   "team": "Buffalo Bills",
+   "player": "Skyler Bell",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:54Z"
+  },
+  {
+   "team": "Buffalo Bills",
+   "player": "Jude Bowry",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:54Z"
+  },
+  {
+   "team": "Buffalo Bills",
+   "player": "Greg Rousseau",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports.",
+   "date": "2026-12-19T16:09Z"
   },
   {
    "team": "Buffalo Bills",
@@ -692,30 +724,6 @@
   },
   {
    "team": "Buffalo Bills",
-   "player": "Skyler Bell",
-   "pos": "WR",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:28Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Jude Bowry",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:28Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Jalon Kilgore",
-   "pos": "S",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:28Z"
-  },
-  {
-   "team": "Buffalo Bills",
    "player": "Landon Jackson",
    "pos": "DE",
    "status": "Active",
@@ -788,14 +796,6 @@
   },
   {
    "team": "Buffalo Bills",
-   "player": "T.J. Sanders",
-   "pos": "DT",
-   "status": "Active",
-   "detail": "Sanders (shoulder) was a full participant at the Bills' practice Wednesday.",
-   "date": "2026-12-10T00:54Z"
-  },
-  {
-   "team": "Buffalo Bills",
    "player": "Greg Dortch",
    "pos": "WR",
    "status": "Active",
@@ -854,7 +854,7 @@
    "team": "Carolina Panthers",
    "player": "Feleipe Franks",
    "pos": "TE",
-   "status": "Out",
+   "status": "Injured Reserve",
    "detail": "Franks (wrist) has been ruled out for Sunday's game against the Bengals.",
    "date": "2026-12-18T22:15Z"
   },
@@ -1004,51 +1004,91 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Kyle Monangai",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
-   "date": "2026-12-17T20:29Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Coby Bryant",
-   "pos": "S",
-   "status": "Injured Reserve",
-   "detail": "Bryant (knee) is listed as questionable for Saturday's game against the Bills.",
-   "date": "2026-12-17T19:51Z"
+   "player": "Jordan van den Berg",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
   },
   {
    "team": "Chicago Bears",
    "player": "Cam Lewis",
    "pos": "CB",
    "status": "Out",
-   "detail": "Lewis (ankle) has been ruled out for Saturday's game against the Bills.",
-   "date": "2026-12-17T19:46Z"
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
   },
   {
    "team": "Chicago Bears",
-   "player": "Ozzy Trapilo",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "Trapilo (foot) has been ruled out for Saturday night's game against the Bills.",
-   "date": "2026-12-17T19:42Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Hayden Large",
+   "player": "Colston Loveland",
    "pos": "TE",
-   "status": "Injured Reserve",
-   "detail": "Large (abdomen) is listed as questionable for Saturday's game against the Bills.",
-   "date": "2026-12-17T19:40Z"
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
   },
   {
    "team": "Chicago Bears",
    "player": "Clark Phillips III",
    "pos": "CB",
    "status": "Out",
-   "detail": "Phillips (knee) has been ruled out for Saturday night's game against the Bills.",
-   "date": "2026-12-17T19:39Z"
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Case Keenum",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Austin Booker",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Salvon Ahmed",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T23:52Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Ozzy Trapilo",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "detail": "The Bears placed Trapilo (foot) on injured reserve Saturday.",
+   "date": "2026-12-19T21:52Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Coby Bryant",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "detail": "Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo.",
+   "date": "2026-12-19T21:47Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Hayden Large",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "The Bears activated Large (abdomen) from injured reserve Saturday.",
+   "date": "2026-12-19T21:45Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Kyle Monangai",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Monangai is expected to move back into the No. 2 role out of the Bears backfield during Saturday's game in Buffalo with D'Andre Swift (knee) having been cleared to play in Week 15, Patrick Finley of the Chicago Sun-Times reports.",
+   "date": "2026-12-17T20:29Z"
   },
   {
    "team": "Chicago Bears",
@@ -1060,27 +1100,11 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Austin Booker",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Bears head coach Ben Johnson said Thursday that Booker (oblique) will be listed as questionable and is expected to be a game-time decision for Saturday's matchup with the Bills, Courtney Cronin of ESPN.com reports.",
-   "date": "2026-12-17T18:18Z"
-  },
-  {
-   "team": "Chicago Bears",
    "player": "Zavion Thomas",
    "pos": "WR",
    "status": "Active",
    "detail": "Thomas played 25 snaps (17 on offense, eight on special teams) but did not show up in the box score otherwise in the Bears' 29-23 win over the Dolphins on Sunday.",
    "date": "2026-12-16T02:44Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Salvon Ahmed",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Ahmed turned four carries into 15 yards and caught his lone target for five yards during the Bears' 29-23 win over the Dolphins on Sunday.",
-   "date": "2026-12-16T02:36Z"
   },
   {
    "team": "Chicago Bears",
@@ -1113,14 +1137,6 @@
    "status": "Injured Reserve",
    "detail": "The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
    "date": "2026-12-15T22:18Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Colston Loveland",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "Bears head coach Ben Johnson said Tuesday that Loveland (knee) won't practice this week, Courtney Cronin of ESPN.com reports.",
-   "date": "2026-12-15T19:44Z"
   },
   {
    "team": "Chicago Bears",
@@ -1187,20 +1203,12 @@
    "date": "2026-12-14T01:23Z"
   },
   {
-   "team": "Chicago Bears",
-   "player": "Luther Burden III",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Burden brought in two of five targets for 61 yards and a touchdown in the Bears' 29-23 win over the Dolphins on Sunday.",
-   "date": "2026-12-13T23:30Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Case Keenum",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Dolphins.",
-   "date": "2026-12-13T17:40Z"
+   "team": "Cincinnati Bengals",
+   "player": "Samaje Perine",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com.",
+   "date": "2026-12-19T22:20Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1209,14 +1217,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T19:40Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Samaje Perine",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports.",
-   "date": "2026-12-18T17:44Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1404,6 +1404,22 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Hassan Haskins",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Haskins was elevated from the Browns' practice squad to their active roster Saturday.",
+   "date": "2026-12-19T22:56Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants.",
+   "date": "2026-12-19T19:07Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Mike Hall Jr.",
    "pos": "DT",
    "status": "Out",
@@ -1457,14 +1473,6 @@
    "status": "Active",
    "detail": "With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giants, Sanders is again expected to handle lead-back duties for Cleveland, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
    "date": "2026-12-18T18:58Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Boston (concussion/quadriceps) is listed as questionable for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports.",
-   "date": "2026-12-18T18:25Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1593,14 +1601,6 @@
    "status": "Active",
    "detail": "Barnett (hamstring) does not have any injury designation ahead of Sunday's game against the Falcons, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
    "date": "2026-12-12T01:25Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Quincy Williams",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Williams (ankle) does not have an injury designation for Sunday's game against Atlanta, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
-   "date": "2026-12-11T22:56Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -2004,11 +2004,11 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Seth McLaughlin",
-   "pos": "C",
-   "status": "Active",
-   "detail": "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
-   "date": "2026-12-19T02:47Z"
+   "player": "DeAndre Carter",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "Carter (abdomen) has been downgraded to out for Sunday's Week 15 clash versus the Vikings.",
+   "date": "2026-12-19T23:16Z"
   },
   {
    "team": "Detroit Lions",
@@ -2041,14 +2041,6 @@
    "status": "Injured Reserve",
    "detail": "Harper (ankle) has been ruled out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
    "date": "2026-12-19T00:53Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "DeAndre Carter",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Carter (abdomen) is listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
-   "date": "2026-12-19T00:50Z"
   },
   {
    "team": "Detroit Lions",
@@ -2203,6 +2195,22 @@
    "date": "2026-12-11T18:53Z"
   },
   {
+   "team": "Detroit Lions",
+   "player": "Devin White",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "White recorded seven tackles (five solo), including 1.0 sacks, and an interception in Sunday's 20-12 win over the Falcons.",
+   "date": "2026-12-10T03:39Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Karl Brooks",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-19T21:33Z"
+  },
+  {
    "team": "Green Bay Packers",
    "player": "Aaron Banks",
    "pos": "G",
@@ -2265,14 +2273,6 @@
    "status": "Active",
    "detail": "Jacobs (finger/quadriceps/illness) doesn't have a designation for Sunday's game versus the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
    "date": "2026-12-18T21:19Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Karl Brooks",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "Brooks (knee) has been ruled out for Sunday's game against the Dolphins, Weston Hodkiewicz of the Packers' official site reports.",
-   "date": "2026-12-18T19:47Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2604,6 +2604,30 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Sean McKeon",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "The Colts elevated McKeon from their practice squad to their active roster Saturday.",
+   "date": "2026-12-19T22:42Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "Will Mallory",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "detail": "Mallory (hamstring) was placed on IR on Saturday.",
+   "date": "2026-12-19T22:35Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "Justin Walley",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Walley (hip) is no longer questionable to suit up Sunday versus Tennessee.",
+   "date": "2026-12-19T22:26Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Micheal Clemons",
    "pos": "DE",
    "status": "Active",
@@ -2617,14 +2641,6 @@
    "status": "Active",
    "detail": "The Colts signed Shrader to a contract extension Saturday, JJ Stankevitz of the team's official site reports.",
    "date": "2026-12-19T17:05Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Justin Walley",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Walley (hip) is listed as questionable for Sunday's game against Tennessee.",
-   "date": "2026-12-19T00:48Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -2649,14 +2665,6 @@
    "status": "Out",
    "detail": "Ogletree (knee) has been ruled out for Sunday's game against the Titans.",
    "date": "2026-12-18T22:28Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Will Mallory",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "detail": "Mallory (hamstring) has been ruled out for Sunday's game against the Titans.",
-   "date": "2026-12-18T22:23Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -2793,14 +2801,6 @@
    "status": "Active",
    "detail": "Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.",
    "date": "2026-12-13T17:43Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Jalen Travis",
-   "pos": "OT",
-   "status": "Active",
-   "detail": "Travis (knee) was a full participant in Wednesday's practice.",
-   "date": "2026-12-10T02:04Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -3004,6 +3004,22 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "L'Jarius Sneed",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "detail": "Sneed (knee, IR) is questionable to play Monday against the Patriots, Matt McMullen of the Chiefs' official site reports.",
+   "date": "2026-12-19T23:50Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
+   "player": "Jaydn Ott",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",
+   "date": "2026-12-19T23:45Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Patrick Mahomes",
    "pos": "QB",
    "status": "Active",
@@ -3025,14 +3041,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-18T23:57Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Jaydn Ott",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Ott (illness) did not participate in Friday's practice, Matt Derrick of ChiefsDigest.com reports.",
-   "date": "2026-12-18T23:08Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3177,14 +3185,6 @@
    "status": "Active",
    "detail": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the Bengals on Sunday, Matt Derrick of ChiefsDigest.com reports.",
    "date": "2026-12-13T17:22Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "L'Jarius Sneed",
-   "pos": "CB",
-   "status": "Injured Reserve",
-   "detail": "Sneed (knee) has been ruled out for Sunday's game against the Bengals.",
-   "date": "2026-12-11T22:23Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3822,9 +3822,9 @@
    "team": "Miami Dolphins",
    "player": "Malik Willis",
    "pos": "QB",
-   "status": "Active",
-   "detail": "Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-19T18:05Z"
+   "status": "Questionable",
+   "detail": "The Dolphins activated Willis (groin) from injured reserve Saturday.",
+   "date": "2026-12-19T18:20Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4204,6 +4204,70 @@
   },
   {
    "team": "New England Patriots",
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs.",
+   "date": "2026-12-19T20:29Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Darius Muasau",
+   "pos": "LB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T20:19Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Reggie Gilliam",
+   "pos": "FB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T20:19Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Matt Pryor",
+   "pos": "OT",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T20:19Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Morgan Moses",
+   "pos": "OT",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T20:19Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Will Campbell",
+   "pos": "OT",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-19T20:18Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports.",
+   "date": "2026-12-19T20:16Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Stevenson (knee) was a full participant in Saturday's practice and does not have an injury designation for Monday's game against Kansas City, Matt McMullen of the Chiefs&#39; official site reports.",
+   "date": "2026-12-19T20:06Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Tommy DeVito",
    "pos": "QB",
    "status": "Questionable",
@@ -4228,75 +4292,11 @@
   },
   {
    "team": "New England Patriots",
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Douglas (ankle) remained limited in Friday's practice.",
-   "date": "2026-12-18T21:41Z"
-  },
-  {
-   "team": "New England Patriots",
    "player": "Cory Durden",
    "pos": "DT",
    "status": "Active",
    "detail": null,
    "date": "2026-12-18T21:41Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site.",
-   "date": "2026-12-18T21:33Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "TreVeyon Henderson",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Henderson (illness) was listed as a limited participant on Friday's injury report.",
-   "date": "2026-12-18T21:32Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Matt Pryor",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:40Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Darius Muasau",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:40Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Morgan Moses",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:39Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Reggie Gilliam",
-   "pos": "FB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:39Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Will Campbell",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:38Z"
   },
   {
    "team": "New England Patriots",
@@ -4406,9 +4406,17 @@
    "team": "New Orleans Saints",
    "player": "Jalen Moreno-Cropper",
    "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-19T19:12Z"
+   "status": "Active",
+   "detail": "Cropper (concussion) was elevated from New Orleans' practice squad to the active roster Saturday.",
+   "date": "2026-12-19T23:09Z"
+  },
+  {
+   "team": "New Orleans Saints",
+   "player": "Zamir White",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "The Saints elevated White from their practice squad to their active roster Saturday.",
+   "date": "2026-12-19T23:03Z"
   },
   {
    "team": "New Orleans Saints",
@@ -4595,12 +4603,12 @@
    "date": "2026-12-13T17:36Z"
   },
   {
-   "team": "New Orleans Saints",
-   "player": "Cedric Tillman",
-   "pos": "WR",
+   "team": "New York Giants",
+   "player": "Ben Sauls",
+   "pos": "PK",
    "status": "Active",
-   "detail": "The Saints signed Tillman off the practice squad to the active roster Friday.",
-   "date": "2026-12-11T23:43Z"
+   "detail": "The Giants elevated Sauls from the practice squad to the active roster Saturday ahead of Sunday's game versus the Browns, Dan Salomone of the team's official site reports.",
+   "date": "2026-12-19T21:51Z"
   },
   {
    "team": "New York Giants",
@@ -4795,12 +4803,12 @@
    "date": "2026-12-10T02:40Z"
   },
   {
-   "team": "New York Giants",
-   "player": "Arvell Reese",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.",
-   "date": "2026-12-10T02:32Z"
+   "team": "New York Jets",
+   "player": "Max Mitchell",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-19T19:49Z"
   },
   {
    "team": "New York Jets",
@@ -4825,14 +4833,6 @@
    "status": "Active",
    "detail": "Mitchell (hip) was a full participant in Thursday's practice.",
    "date": "2026-12-17T22:33Z"
-  },
-  {
-   "team": "New York Jets",
-   "player": "Max Mitchell",
-   "pos": "OT",
-   "status": "Injured Reserve",
-   "detail": "The Jets designated Mitchell (concussion) to return from injured reserve Wednesday.",
-   "date": "2026-12-17T01:39Z"
   },
   {
    "team": "New York Jets",
@@ -5004,6 +5004,94 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Saquon Barkley",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.",
+   "date": "2026-12-19T23:35Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Nolan Smith Jr.",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Smith (elbow) is questionable to return to Saturday's matchup against Seattle.",
+   "date": "2026-12-19T22:47Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Drew Kendall",
+   "pos": "C",
+   "status": "Active",
+   "detail": "Kendall (knee/heel) is active for Saturday's game against the Seahawks.",
+   "date": "2026-12-19T20:43Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Jonathan Jones",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Jones (ankle) is active for Saturday's game against Seattle.",
+   "date": "2026-12-19T20:39Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Mac McWilliams",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "McWilliams (ankle) is active for Saturday's game against the Seahawks.",
+   "date": "2026-12-19T20:37Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Cole Payton",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.",
+   "date": "2026-12-19T20:35Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Riq Woolen",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:32Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Kelee Ringo",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:32Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:32Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Darius Cooper",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:32Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Ajani Cornelius",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:32Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Erik Ezukanma",
    "pos": "WR",
    "status": "Active",
@@ -5017,22 +5105,6 @@
    "status": "Active",
    "detail": "Ertz should continue to see more involvement in the Eagles offense Sunday against the Seahawks due to the absence of Dallas Goedert (shoulder), Christiaan Defranco of The Morning Call reports.",
    "date": "2026-12-18T23:43Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Kelee Ringo",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Ringo (hamstring) is officially listed as out for Saturday's game versus Seattle.",
-   "date": "2026-12-18T01:30Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Woolen (quadriceps) has been ruled out for Saturday's game against the Seahawks.",
-   "date": "2026-12-17T21:34Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5057,30 +5129,6 @@
    "status": "Active",
    "detail": "Trotter (concussion) doesn't have an injury designation for Saturday's game against the Seahawks.",
    "date": "2026-12-17T21:26Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Darius Cooper",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "Cooper (knee) has been ruled out for Saturday's game against the Seahawks.",
-   "date": "2026-12-17T21:12Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Mac McWilliams",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-17T21:07Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Dallas Goedert",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "Goedert (shoulder) has been ruled out for Saturday's game against the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports.",
-   "date": "2026-12-17T20:58Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5113,22 +5161,6 @@
    "status": "Active",
    "detail": "Epenesa was re-signed by the Eagles on Tuesday.",
    "date": "2026-12-16T01:45Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Jonathan Jones",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Jones (ankle) was estimated as a limited practice participant on Tuesday's injury report.",
-   "date": "2026-12-16T00:56Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Drew Kendall",
-   "pos": "C",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-16T00:24Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5171,36 +5203,12 @@
    "date": "2026-12-15T03:30Z"
   },
   {
-   "team": "Philadelphia Eagles",
-   "player": "Jake Elliott",
+   "team": "Pittsburgh Steelers",
+   "player": "Michael Badgley",
    "pos": "PK",
    "status": "Active",
-   "detail": "Elliott did not attempt a kick during Sunday's 27-0 loss to the Colts.",
-   "date": "2026-12-15T02:21Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Ajani Cornelius",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:46Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Tank Bigsby",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Bigsby rushed twice for five yards during Sunday's 27-0 loss to the Colts.",
-   "date": "2026-12-14T04:08Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Makai Lemon",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.",
-   "date": "2026-12-13T22:07Z"
+   "detail": "The Steelers elevated Badgley from the practice squad to the active roster Saturday, Teresa Varley of the team's official site reports.",
+   "date": "2026-12-19T20:51Z"
   },
   {
    "team": "Pittsburgh Steelers",
@@ -5393,14 +5401,6 @@
    "status": "Active",
    "detail": "Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Jaguars on Monday.",
    "date": "2026-12-15T00:04Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
-   "player": "Robert Tonyan",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Tonyan (illness) doesn't have a designation for Monday's contest in Jacksonville, Mike DeFabo of The Athletic reports.",
-   "date": "2026-12-12T20:30Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5604,6 +5604,86 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Josh Jobe",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Jobe (knee) has been ruled out for Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports.",
+   "date": "2026-12-19T23:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Jarran Reed",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Reed (toe) is active for Saturday's game against Philadelphia.",
+   "date": "2026-12-19T20:47Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Nick Mullens",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday.",
+   "date": "2026-12-19T20:45Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Nehemiah Pritchett",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "DeMarcus Lawrence",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Chase Lundt",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Ty Okada",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Bobby Hart",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Deven Eastern",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-19T20:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Charbonnet (knee) is listed as active Saturday at Philadelphia.",
+   "date": "2026-12-19T20:35Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Quenton Nelson",
    "pos": "G",
    "status": "Active",
@@ -5612,51 +5692,11 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Nehemiah Pritchett",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Pritchett (hamstring) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-18T02:04Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Jarran Reed",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "Reed (toe) is officially listed as questionable for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-18T01:15Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "DeMarcus Lawrence",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "Lawrence (shoulder) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-18T01:11Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Ty Okada",
-   "pos": "S",
-   "status": "Out",
-   "detail": "Okada (knee) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-18T01:04Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Irv Charles",
    "pos": "WR",
    "status": "Active",
    "detail": "Charles (concussion/knee) does not carry an official injury designation ahead of Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports.",
    "date": "2026-12-18T00:58Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Zach Charbonnet",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a \"not-major\" knee injury, but he's expected to play, Gregg Bell of The Tacoma News Tribune reports.",
-   "date": "2026-12-17T21:42Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5708,22 +5748,6 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Chase Lundt",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:47Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Deven Eastern",
-   "pos": "DT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:47Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "AJ Barner",
    "pos": "TE",
    "status": "Active",
@@ -5756,14 +5780,6 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Nick Mullens",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Mullens (coach's decision) is inactive for Sunday's game against the Giants but will serve as the emergency quarterback.",
-   "date": "2026-12-13T20:20Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Michael Dickson",
    "pos": "P",
    "status": "Active",
@@ -5787,20 +5803,12 @@
    "date": "2026-12-10T23:53Z"
   },
   {
-   "team": "Seattle Seahawks",
-   "player": "Anthony Bradford",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "detail": "The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",
-   "date": "2026-12-10T01:48Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Jadarian Price",
+   "team": "Tampa Bay Buccaneers",
+   "player": "Bucky Irving",
    "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",
-   "date": "2026-12-09T18:22Z"
+   "status": "Out",
+   "detail": "Mike Garafolo of NFL Network reported Saturday that there has been \"positive communication\" between Irving (ankle/personal) and the Buccaneers \"over the last day or so.\"",
+   "date": "2026-12-19T23:14Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -5849,14 +5857,6 @@
    "status": "Active",
    "detail": "Tucker is slated to start Sunday's game against the Saints after Bucky Irving (ankle/personal) was ruled out for the Week 15 contest, Gabriel Kahaian of the Bucs' official site reports.",
    "date": "2026-12-18T18:22Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Irving (ankle/personal) has been ruled out for Sunday's game against the Saints.",
-   "date": "2026-12-18T16:36Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -6004,6 +6004,14 @@
   },
   {
    "team": "Tennessee Titans",
+   "player": "Peter Skoronski",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-19T21:03Z"
+  },
+  {
+   "team": "Tennessee Titans",
    "player": "Dan Moore Jr.",
    "pos": "OT",
    "status": "Active",
@@ -6084,14 +6092,6 @@
   },
   {
    "team": "Tennessee Titans",
-   "player": "Peter Skoronski",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "detail": "Skoronski (hamstring) was designated to return from injured reserve Wednesday, Jim Wyatt of the Titans' official site reports.",
-   "date": "2026-12-17T01:37Z"
-  },
-  {
-   "team": "Tennessee Titans",
    "player": "Tony Adams",
    "pos": "S",
    "status": "Active",
@@ -6137,14 +6137,6 @@
    "status": "Active",
    "detail": "Slye made his lone field-goal attempt and connected on all three of his point-after tries during the Titans' 31-24 loss to the Lions on Sunday.",
    "date": "2026-12-15T02:05Z"
-  },
-  {
-   "team": "Tennessee Titans",
-   "player": "Garrett Dellinger",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:48Z"
   },
   {
    "team": "Tennessee Titans",
@@ -6201,6 +6193,22 @@
    "status": "Active",
    "detail": "Tate brought in six of 11 targets for 112 yards and a touchdown in the Titans' 31-24 loss to the Lions on Sunday.",
    "date": "2026-12-13T22:05Z"
+  },
+  {
+   "team": "Tennessee Titans",
+   "player": "Chandler Zavala",
+   "pos": "G",
+   "status": "Active",
+   "detail": "Zavala (hamstring) is active  for Sunday's game against the Lions.",
+   "date": "2026-12-13T17:50Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Dyami Brown",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "The Commanders placed Brown (knee) on injured reserve Saturday.",
+   "date": "2026-12-19T21:58Z"
   },
   {
    "team": "Washington Commanders",
@@ -6305,14 +6313,6 @@
    "status": "Active",
    "detail": "Burks failed to catch his only target during Sunday's 22-19 overtime win against Houston.",
    "date": "2026-12-15T03:39Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Dyami Brown",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "Head coach Dan Quinn said that Brown (knee) has been ruled out for Sunday's game against the Falcons, but the Commanders haven't yet decided if he'll require a stint on injured reserve, Zach Selby of the team's official site reports.",
-   "date": "2026-12-14T20:09Z"
   },
   {
    "team": "Washington Commanders",
