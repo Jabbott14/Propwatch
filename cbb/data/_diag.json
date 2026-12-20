@@ -1,36 +1,36 @@
 {
- "an_rows": 1740,
- "cycle": 3,
- "cycle_sec": 14.9,
+ "an_rows": 1892,
+ "cycle": 6,
+ "cycle_sec": 11.0,
  "deferred_events": 0,
- "elapsed_min": 20.2,
+ "elapsed_min": 50.2,
  "errors": [],
- "event_rows": 462,
+ "event_rows": 396,
  "events_with_props": 120,
  "gz": {
-  "pin": 717,
-  "props": 2198,
-  "splits": 5320
+  "pin": 622,
+  "props": 1154,
+  "splits": 6397
  },
  "gz_kb_total": 8.0,
  "keyframe": false,
- "lobby_events": 52,
- "lobby_rows": 312,
- "new_openers_caught": 10,
- "pin_rows": 258,
+ "lobby_events": 51,
+ "lobby_rows": 306,
+ "new_openers_caught": 0,
+ "pin_rows": 222,
  "pulls_fail": 0,
- "pulls_ok": 70,
+ "pulls_ok": 51,
  "raw": false,
  "rows_written": {
-  "pin": 46,
-  "props": 141,
-  "splits": 395
+  "pin": 35,
+  "props": 62,
+  "splits": 566
  },
- "run_utc": "2026-12-20T20:46:59Z",
+ "run_utc": "2026-12-20T21:16:59Z",
  "tiers": {
-  "A": 21,
+  "A": 18,
   "B": 0,
   "C": 0,
-  "U": 10
+  "U": 0
  }
 }
