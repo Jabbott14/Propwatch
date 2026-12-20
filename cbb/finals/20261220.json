@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401906858": {
+  "as": 33,
+  "away": "Marist Red Foxes",
+  "away_abbr": "MRST",
+  "date": "2026-12-20T21:00Z",
+  "h1a": 18,
+  "h1h": 25,
+  "home": "Tennessee Volunteers",
+  "home_abbr": "TENN",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
  "401909560": {
   "as": 46,
   "away": "New Haven Chargers",
@@ -116,6 +129,19 @@
   "neutral": true,
   "ot": false
  },
+ "401919766": {
+  "as": 57,
+  "away": "Fairleigh Dickinson Knights",
+  "away_abbr": "FDU",
+  "date": "2026-12-20T21:00Z",
+  "h1a": 31,
+  "h1h": 50,
+  "home": "Nebraska Cornhuskers",
+  "home_abbr": "NEB",
+  "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
  "401920243": {
   "as": 63,
   "away": "Sacred Heart Pioneers",
@@ -126,6 +152,19 @@
   "home": "Dartmouth Big Green",
   "home_abbr": "DART",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401920360": {
+  "as": 66,
+  "away": "Northern Kentucky Norse",
+  "away_abbr": "NKU",
+  "date": "2026-12-20T21:00Z",
+  "h1a": 38,
+  "h1h": 28,
+  "home": "Harvard Crimson",
+  "home_abbr": "HARV",
+  "hs": 58,
   "neutral": false,
   "ot": false
  },
@@ -256,6 +295,32 @@
   "home": "Duquesne Dukes",
   "home_abbr": "DUQ",
   "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401925835": {
+  "as": 66,
+  "away": "Bethune-Cookman Wildcats",
+  "away_abbr": "BCU",
+  "date": "2026-12-20T21:00Z",
+  "h1a": 34,
+  "h1h": 29,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401925891": {
+  "as": 44,
+  "away": "Regis University Rangers",
+  "away_abbr": "REGU",
+  "date": "2026-12-20T21:00Z",
+  "h1a": 21,
+  "h1h": 47,
+  "home": "Northern Colorado Bears",
+  "home_abbr": "UNCO",
+  "hs": 92,
   "neutral": false,
   "ot": false
  },
