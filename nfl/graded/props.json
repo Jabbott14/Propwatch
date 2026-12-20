@@ -138704,11 +138704,179 @@
  },
  {
   "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "sam darnold",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 221.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 212.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 224.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 215.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4913,
+    "pin_gap": -3.0,
+    "move_pts": -12.0
+   },
+   "early": {
+    "t": "2026-12-14T2203Z",
+    "line": 224.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 224.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 212.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 212.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "sam darnold",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 1.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4773,
+    "edge_pct": 0.66,
+    "juice_c": [
+     -230,
+     38
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2203Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "joe milton iii",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 235.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 163.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 175.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 166.5,
+    "pin_lim": 3000,
+    "fair_over": 0.487,
+    "pin_gap": -3.0,
+    "move_pts": -12.0
+   },
+   "early": {
+    "t": "2026-12-14T2203Z",
+    "line": 175.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 175.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 163.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 163.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
   "player": "jaxon smithnjigba",
   "stat": "anytime_td",
   "kickoff": "2026-12-19T22:00:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-19T2159Z",
@@ -138746,8 +138914,8 @@
     "side": "over",
     "line": 0.5,
     "odds": -150,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 0.667
    }
   }
  },
@@ -138806,7 +138974,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-19T22:00:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-19T2159Z",
@@ -138845,6 +139013,1436 @@
     "side": "over",
     "line": 0.5,
     "odds": 450,
+    "res": "W",
+    "units": 4.5
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "cooper kupp",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5452,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 2.5,
+    "odds": {
+     "over": 164,
+     "under": -225
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 104,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "aj barner",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 21.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4903,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 21.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 21.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "cooper kupp",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 46.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "devonta smith",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 99.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 59.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 57.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 59.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5087,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 57.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 57.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 59.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "zach charbonnet",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 1.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3645,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -188,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 140,
+    "res": "W",
+    "units": 1.4
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "devonta smith",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 5.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 3000,
+    "fair_over": 0.406,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 4.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 5.5,
+    "odds": 124,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "rashid shaheed",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5321,
+    "edge_pct": 0.3
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "zach charbonnet",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "jaxon smithnjigba",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 65.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 102.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 102.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 103.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 102.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 102.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 102.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 102.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "aj barner",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 2.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4548,
+    "juice_c": [
+     230,
+     -36
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 2.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "saquon barkley",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 37.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 44.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 47.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 44.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4957,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 47.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 47.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 44.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "zach charbonnet",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 60.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 70.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 73.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 70.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5174,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 73.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 73.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 70.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "joe milton iii",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5205,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "sam darnold",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": -1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 4.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 6.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 5.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 5.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": 1.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "emanuel wilson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 49.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 35.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 30.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 37.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "pin_gap": -2.0,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-14T2249Z",
+    "line": 30.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 30.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 35.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 35.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "saquon barkley",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 4.5,
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5392,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-16T1839Z",
+    "line": 3.5,
+    "odds": {
+     "over": -122,
+     "under": -106
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "makai lemon",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 3.5,
+    "odds": {
+     "over": 114,
+     "under": -148
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4548,
+    "juice_c": [
+     -16,
+     26
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1839Z",
+    "line": 3.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "makai lemon",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 64.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 26.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5108,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-16T1839Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "tank bigsby",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 8.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 10.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 500,
+    "fair_over": 0.4817,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-16T1839Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "elijah moore",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 12.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4978,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-17T2225Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "clv": -3.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "zach ertz",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 8.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_juice": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4978,
+    "pin_gap": -1.0,
+    "juice_c": [
+     12,
+     -11
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T2225Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": -1.0,
+    "clv_pct": -2.8
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "elijah moore",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4185,
+    "juice_c": [
+     -28,
+     40
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T2225Z",
+    "line": 1.5,
+    "odds": {
+     "over": 148,
+     "under": -200
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "eli stowers",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 1.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     32,
+     -224
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T2225Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     16,
+     -212
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0,
+    "clv": -0.0,
+    "clv_pct": 2.8
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Seattle Seahawks @ Philadelphia Eagles",
+  "player": "emanuel wilson",
+  "stat": "receptions",
+  "kickoff": "2026-12-19T22:00:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-19T2159Z",
+    "line": 0.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5681,
+    "juice_c": [
+     33,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T2317Z",
+    "line": 0.5,
+    "odds": {
+     "over": -205,
+     "under": 152
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 128,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "caleb williams",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -140,
+     "under": 108
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5734,
+    "juice_c": [
+     18,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1758Z",
+    "line": 1.5,
+    "odds": {
+     "over": -152,
+     "under": 114
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 108,
+    "res": "W",
+    "units": 1.08
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "josh allen",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 296.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 252.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 252.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 250.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5392,
+    "pin_gap": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T1758Z",
+    "line": 252.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 252.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 252.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 252.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "caleb williams",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 391.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 250.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 251.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 249.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5472,
+    "pin_gap": 1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T1758Z",
+    "line": 251.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 251.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 250.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 250.5,
+    "odds": -113,
     "res": "L",
     "units": -1.0
    }
@@ -138906,7 +140504,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-20T01:20:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-20T0119Z",
@@ -138945,8 +140543,8 @@
     "side": "over",
     "line": 0.5,
     "odds": 280,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 2.8
    }
   }
  },
@@ -139006,7 +140604,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-20T01:20:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-20T0119Z",
@@ -139045,8 +140643,8 @@
     "side": "over",
     "line": 0.5,
     "odds": 500,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 5.0
    }
   }
  },
@@ -139106,7 +140704,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-20T01:20:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-20T0119Z",
@@ -139145,6 +140743,1446 @@
     "side": "over",
     "line": 0.5,
     "odds": 500,
+    "res": "W",
+    "units": 5.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "josh allen",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 47.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 39.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 38.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5043,
+    "pin_gap": 1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-14T1829Z",
+    "line": 42.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 39.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 39.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "caleb williams",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 17.5,
+    "calls": {
+     "pin_lead": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5
+   },
+   "early": {
+    "t": "2026-12-14T1829Z",
+    "line": 17.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 17.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "james cook",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 115.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 90.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 90.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 88.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5087,
+    "pin_gap": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T1829Z",
+    "line": 90.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 90.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 90.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 90.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dandre swift",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 46.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 47.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 44.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5183,
+    "pin_gap": 2.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T1829Z",
+    "line": 47.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 47.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 46.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 46.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kyle monangai",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 42.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 38.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 40.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 37.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5022,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T1829Z",
+    "line": 40.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 40.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 38.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 38.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "ty johnson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 24.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 14.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dawson knox",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 11.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_move": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4679,
+    "edge_pct": 0.3,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 11.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 11.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "luther burden iii",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": -132,
+     "under": 100
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -14,
+     212
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 4.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -132,
+    "res": "W",
+    "units": 0.758
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "luther burden iii",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 92.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 58.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 52.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 52.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 52.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 58.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dalton kincaid",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 3000,
+    "fair_over": 0.473,
+    "juice_c": [
+     12,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 3.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "rome odunze",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4528,
+    "juice_c": [
+     20,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 4.5,
+    "odds": {
+     "over": -122,
+     "under": -106
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "james cook",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4742,
+    "juice_c": [
+     204,
+     -6
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -136,
+    "res": "W",
+    "units": 0.735
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dawson knox",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4208,
+    "juice_c": [
+     18,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 1.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dalton kincaid",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 39.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 44.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 38.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5022,
+    "pin_gap": 1.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 44.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 44.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 39.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 39.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kyle monangai",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3714,
+    "juice_c": [
+     30,
+     -42
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 1.5,
+    "odds": {
+     "over": 104,
+     "under": -138
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dj moore",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 113.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 60.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 61.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 58.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5205,
+    "pin_gap": 2.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 61.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 61.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 60.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 60.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kyle monangai",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 17.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 7.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4679,
+    "juice_c": [
+     12,
+     -11
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "dandre swift",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 40.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": -1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "rome odunze",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 102.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 62.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 66.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 61.5,
+    "pin_lim": 3000,
+    "fair_over": 0.513,
+    "pin_gap": 1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 66.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 66.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 62.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 62.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "ty johnson",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5792,
+    "juice_c": [
+     40,
+     -28
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 1.5,
+    "odds": {
+     "over": -198,
+     "under": 146
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "khalil shakir",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4795,
+    "juice_c": [
+     -226,
+     36
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 4.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "khalil shakir",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 130.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 55.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 54.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 54.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5205,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 54.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 54.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 55.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 55.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "james cook",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.514,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T1839Z",
+    "line": 8.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "sam roush",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5152,
+    "pin_gap": 2.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T2136Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "sam roush",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4425,
+    "juice_c": [
+     208,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2136Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kalif raymond",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.3977,
+    "juice_c": [
+     292,
+     -298
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2136Z",
+    "line": 3.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "kalif raymond",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 46.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 27.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 28.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4913,
+    "pin_gap": -1.0,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-12-15T2136Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 27.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Chicago Bears @ Buffalo Bills",
+  "player": "ty johnson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4568,
+    "juice_c": [
+     -8,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T2349Z",
+    "line": 1.5,
+    "odds": {
+     "over": 108,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -8,
+     12
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 108,
     "res": "L",
     "units": -1.0
    }
