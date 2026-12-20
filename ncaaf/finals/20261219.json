@@ -58,5 +58,39 @@
    10,
    10
   ]
+ },
+ "401874298": {
+  "as": 33,
+  "away": "Texas Tech Red Raiders",
+  "away_abbr": "TTU",
+  "away_grp": null,
+  "date": "2026-12-20T00:30Z",
+  "h1a": 3,
+  "h1h": 14,
+  "h2a": 17,
+  "h2h": 6,
+  "home": "Miami Hurricanes",
+  "home_abbr": "MIA",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": false,
+  "ot": true,
+  "phase": "bowl",
+  "qa": [
+   0,
+   3,
+   14,
+   3,
+   7,
+   6
+  ],
+  "qh": [
+   0,
+   14,
+   0,
+   6,
+   7,
+   8
+  ]
  }
 }
