@@ -28,5 +28,35 @@
    10,
    7
   ]
+ },
+ "401874297": {
+  "as": 18,
+  "away": "Boise State Broncos",
+  "away_abbr": "BOIS",
+  "away_grp": null,
+  "date": "2026-12-19T20:30Z",
+  "h1a": 0,
+  "h1h": 24,
+  "h2a": 18,
+  "h2h": 20,
+  "home": "Texas Longhorns",
+  "home_abbr": "TEX",
+  "home_grp": null,
+  "hs": 44,
+  "neutral": false,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   0,
+   12,
+   6
+  ],
+  "qh": [
+   7,
+   17,
+   10,
+   10
+  ]
  }
 }
