@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-20 19:34 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-20 19:38 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -62,7 +62,7 @@ Fetched 2026-12-20 19:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cleveland Browns | Quinshon Judkins | RB | Out | inactive |
 | Cleveland Browns | Isaiah Bond | WR | Out | Bond (coach's decision) is inactive for Sunday's game against the Giants. |
 | Cleveland Browns | Parker Brailsford | C | Out | inactive |
-| Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
+| Cleveland Browns | Tytus Howard | OT | Questionable | Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants. |
 | Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
 | Dallas Cowboys | KaVontae Turpin | WR | Questionable | Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Jake Ferguson | TE | Questionable | Ferguson (knee/ankle) "is not a slam dunk" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com. |

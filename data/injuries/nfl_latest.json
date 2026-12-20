@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T19:34:15.327369+00:00",
+ "fetched": "2026-12-20T19:38:45.645869+00:00",
  "n": 800,
  "rows": [
   {
@@ -1407,8 +1407,16 @@
    "player": "Tytus Howard",
    "pos": "OT",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-20T19:06Z"
+   "detail": "Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants.",
+   "date": "2026-12-20T19:25Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "KC Concepcion",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Concepcion (knee) returned to Sunday's game against the Giants following a trip to the medical tent, Zac Jackson of The Athletic reports.",
+   "date": "2026-12-20T19:24Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1585,14 +1593,6 @@
    "status": "Active",
    "detail": "Sanders completed 30 of 33 passes for 235 yards and a touchdown in Sunday's 27-13 win over the Falcons. He also rushed four times for 23 yards.",
    "date": "2026-12-13T23:34Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "KC Concepcion",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Concepcion caught nine of 10 targets for 79 yards in Sunday's 27-13 win over the Falcons. He also had two punt returns for nine yards.",
-   "date": "2026-12-13T23:33Z"
   },
   {
    "team": "Cleveland Browns",
@@ -4604,19 +4604,19 @@
   },
   {
    "team": "New York Giants",
+   "player": "Deonte Banks",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Banks (concussion) has been ruled out for the remainder of Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",
+   "date": "2026-12-20T19:17Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Jevon Holland",
    "pos": "S",
    "status": "Questionable",
    "detail": "Holland (shoulder) is questionable to return to Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",
    "date": "2026-12-20T19:01Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Deonte Banks",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports.",
-   "date": "2026-12-20T18:50Z"
   },
   {
    "team": "New York Giants",

@@ -5,27 +5,27 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-20T19:34Z
+Generated 2026-12-20T19:39Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            122-101  +8.64u  ROI +3.9%  hit 54.7%  n=223  (break-even ~52.4%)
-  spread                           33-38  -8.61u  ROI -12.1%  hit 46.5%  n=71  (break-even ~52.4%)
+  total                            123-101  +9.55u  ROI +4.3%  hit 54.9%  n=224  (break-even ~52.4%)
+  spread                           34-38  -7.78u  ROI -10.8%  hit 47.2%  n=72  (break-even ~52.4%)
   moneyline                        31-32  +5.39u  ROI +8.6%  hit 49.2%  n=63  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             183-167  +6.69u  ROI +1.9%  hit 52.3%  n=350
+  LEAN                             185-167  +8.43u  ROI +2.4%  hit 52.6%  n=352
 -- CBB — distinct plays (first entry per game/market/side; 7 re-quotes folded) --
-  total                            118-98  +8.13u  ROI +3.8%  hit 54.6%  n=216
-  spread                           33-38  -8.61u  ROI -12.1%  hit 46.5%  n=71
+  total                            119-98  +9.04u  ROI +4.2%  hit 54.8%  n=217
+  spread                           34-38  -7.78u  ROI -10.8%  hit 47.2%  n=72
   moneyline                        31-32  +5.39u  ROI +8.6%  hit 49.2%  n=63
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             179-164  +6.17u  ROI +1.8%  hit 52.2%  n=343
+  LEAN                             181-164  +7.91u  ROI +2.3%  hit 52.5%  n=345
 
 == NFL — by market (never pooled) ==
   total                            18-11  +4.95u  ROI +17.1%  hit 62.1%  n=29  (break-even ~52.4%)
@@ -52,9 +52,7 @@ Generated 2026-12-20T19:34Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 113
-  2026-12-20T17:00  LEAN       2026-12-20-cbb-ARMY@RUTG-total-under           Under 149.5 (-110)
-  2026-12-20T17:00  LEAN       2026-12-20-cbb-SIE@COLG-spread-home            COLG +4.5 (-120)
+open: 120
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-CLE@NYG-spread-home             New York Giants -2.5 (-120)
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-moneyline-away          Indianapolis Colts ML +100
   2026-12-20T18:00  PIN-GAP    2026-12-15-nfl-IND@TEN-spread-away             Indianapolis Colts +1.5 (-115)
@@ -120,7 +118,11 @@ open: 113
   2026-12-20T20:00  LEAN       2026-12-20-cbb-SOU@CAL-total-over              Over 155.5 (-110)
   2026-12-20T20:00  LEAN       2026-12-20-cbb-UVA@CONN-spread-home            CONN -2.5 (-120)
   2026-12-20T20:00  LEAN       2026-12-20-cbb-UVA@CONN-total-under            Under 143.5 (-110)
+  2026-12-20T21:00  LEAN       2026-12-20-cbb-COOK@UNT-moneyline-away         COOK ML +385
+  2026-12-20T21:00  LEAN       2026-12-20-cbb-COOK@UNT-total-under            Under 143.5 (-110)
+  2026-12-20T21:00  LEAN       2026-12-20-cbb-FDU@NEB-total-over              Over 148.5 (-110)
   2026-12-20T21:00  LEAN       2026-12-20-cbb-MRST@TENN-total-over            Over 130.5 (-110)
+  2026-12-20T21:00  LEAN       2026-12-20-cbb-NKU@HARV-moneyline-home         HARV ML -295
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-moneyline-away          New York Jets ML -205
   2026-12-20T21:05  PIN-GAP    2026-12-16-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-105)
   2026-12-20T21:05  PIN-GAP    2026-12-17-nfl-NYJ@ARI-spread-away             New York Jets -4.5 (-115)
@@ -146,10 +148,13 @@ open: 113
   2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-total-over             Over 155.5 (-110)
   2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-moneyline-home          CSF ML -450
   2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-spread-home             CSF -8.5 (-120)
+  2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-total-over              Over 168.5 (-110)
   2026-12-20T23:00  LEAN       2026-12-20-cbb-FAU@CSU-total-under             Under 157.5 (-110)
   2026-12-20T23:00  LEAN       2026-12-20-cbb-UND@MTST-moneyline-away         UND ML +480
   2026-12-20T23:00  LEAN       2026-12-20-cbb-UND@MTST-total-over             Over 150.5 (-110)
+  2026-12-21T00:00  LEAN       2026-12-20-cbb-KENT@NEOM-total-under           Under 144.5 (-105)
   2026-12-21T00:00  LEAN       2026-12-20-cbb-USD@ASU-total-over              Over 140.5 (-110)
+  2026-12-21T00:30  LEAN       2026-12-20-cbb-ILL@MIZZ-total-over             Over 170.5 (-110)
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -196
   2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
   2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -220
@@ -162,6 +167,8 @@ open: 113
   2026-12-21T01:20  PIN-GAP    2026-12-20-nfl-DET@MIN-total-over              Over 45.5 (-112)
   2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
   2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-spread-home            L-IL +8.5 (-120)
+  2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-total-under            Under 141.5 (-105)
+  2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-moneyline-away         HOW ML +225
   2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-total-under            Under 141.5 (-110)
   2026-12-21T03:00  LEAN       2026-12-20-cbb-UCI@HAW-total-over              Over 141.5 (-106)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
