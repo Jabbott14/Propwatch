@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-20T05:44Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
 
-8131 FanDuel prop/period markets tracked this week; 1430 joined to a Pinnacle number.
+8133 FanDuel prop/period markets tracked this week; 1430 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,115 +20,73 @@ Generated 2026-12-20T05:44Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (44)
-   Chicago Bears @ Buffalo Bills      2nd Half CHI Bears Total Point Over                   13.5 (-115) -> 6.5 (-194)  pin O/U None/None  lim None  26 chg
-   Chicago Bears @ Buffalo Bills      2nd Half CHI Bears Total Point Under                  13.5 (-111) -> 6.5 (144)  pin O/U None/None  lim None  26 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Total              Over                   14.5 (-116) -> 13.5 (-122)  pin O/U None/None  lim None  25 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Total              Under                  14.5 (-106) -> 13.5 (-110)  pin O/U None/None  lim None  23 chg
-   Chicago Bears @ Buffalo Bills      Total Points                   Over                   51.5 (-110) -> 44.5 (-132)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      Total Points                   Under                  51.5 (-110) -> 44.5 (100)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Spread                Buffalo Bills          -1.5 (125) -> -8.5 (106)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Spread                Chicago Bears          1.5 (-145) -> 8.5 (-142)  pin O/U None/None  lim None  17 chg
-   New York Jets @ Arizona Cardinals  2nd Half NY Jets Total Points  Over                   11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  16 chg
-   New York Jets @ Arizona Cardinals  2nd Half NY Jets Total Points  Under                  11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  16 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Total                 Over                   26.5 (-115) -> 21.5 (-126)  pin O/U None/None  lim None  15 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Total                 Under                  26.5 (-105) -> 21.5 (-106)  pin O/U None/None  lim None  15 chg
-   Indianapolis Colts @ Tennessee Tit 4th Quarter Spread             Indianapolis Colts     1.5 (-164) -> -1.5 (138)  pin O/U None/None  lim None  12 chg
-   Indianapolis Colts @ Tennessee Tit 4th Quarter Spread             Tennessee Titans       -1.5 (134) -> 1.5 (-170)  pin O/U None/None  lim None  12 chg
-   New Orleans Saints @ Tampa Bay Buc Josh Williams - Rushing + Rece Josh Williams Over     39.5 (-114) -> 40.5 (-113)  pin O/U None/None  lim None  12 chg
-   Miami Dolphins @ Green Bay Packers 1st Half GB Packers Total Poin Over                   14.5 (108) -> 15.5 (-113)  pin O/U None/None  lim None  11 chg
-   Miami Dolphins @ Green Bay Packers 1st Half GB Packers Total Poin Under                  14.5 (-138) -> 15.5 (-113)  pin O/U None/None  lim None  11 chg
-   New Orleans Saints @ Tampa Bay Buc Josh Williams - Rushing + Rece Josh Williams Under    39.5 (-114) -> 40.5 (-113)  pin O/U None/None  lim None  11 chg
-   Chicago Bears @ Buffalo Bills      Spread                         Chicago Bears          2.5 (-110) -> 3.5 (-152)  pin O/U None/None  lim None  10 chg
-   Chicago Bears @ Buffalo Bills      Spread                         Buffalo Bills          -2.5 (-110) -> -3.5 (114)  pin O/U None/None  lim None  10 chg
-   Chicago Bears @ Buffalo Bills      Dalton Kincaid - Receiving Yds Dalton Kincaid Over    44.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  9 chg
-   Chicago Bears @ Buffalo Bills      Dalton Kincaid - Receiving Yds Dalton Kincaid Under   44.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  9 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Receiving Yds     James Cook Over        8.5 (-114) -> 0.5 (118)  pin O/U None/None  lim None  9 chg
-   Chicago Bears @ Buffalo Bills      James Cook - Receiving Yds     James Cook Under       8.5 (-114) -> 0.5 (-158)  pin O/U None/None  lim None  9 chg
-   Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Over                   11.5 (-111) -> 11.5 (-115)  pin O/U None/None  lim None  9 chg
-   Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Under                  11.5 (-115) -> 11.5 (-111)  pin O/U None/None  lim None  9 chg
-   Chicago Bears @ Buffalo Bills      D'Andre Swift - Rushing Yds    D'Andre Swift Over     47.5 (-114) -> 28.5 (-122)  pin O/U None/None  lim None  8 chg
-   Chicago Bears @ Buffalo Bills      D'Andre Swift - Rushing Yds    D'Andre Swift Under    47.5 (-114) -> 28.5 (-108)  pin O/U None/None  lim None  8 chg
-   Chicago Bears @ Buffalo Bills      Dawson Knox - Receiving Yds    Dawson Knox Over       11.5 (-114) -> 0.5 (148)  pin O/U None/None  lim None  8 chg
-   Chicago Bears @ Buffalo Bills      Dawson Knox - Receiving Yds    Dawson Knox Under      11.5 (-114) -> 0.5 (-200)  pin O/U None/None  lim None  8 chg
-   Chicago Bears @ Buffalo Bills      Luther Burden III - Total Rece Luther Burden III Over 4.5 (-118) -> 4.5 (138)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Luther Burden III - Total Rece Luther Burden III Unde 4.5 (-112) -> 4.5 (-186)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Dalton Kincaid - Total Recepti Dalton Kincaid Over    3.5 (-114) -> 1.5 (-194)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Dalton Kincaid - Total Recepti Dalton Kincaid Under   3.5 (-114) -> 1.5 (144)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Rome Odunze - Total Receptions Rome Odunze Over       4.5 (-122) -> 5.5 (144)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Rome Odunze - Total Receptions Rome Odunze Under      4.5 (-106) -> 5.5 (-194)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Sam Roush - Receiving Yds      Sam Roush Over         24.5 (-114) -> 10.5 (114)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Sam Roush - Receiving Yds      Sam Roush Under        24.5 (-114) -> 10.5 (-152)  pin O/U None/None  lim None  7 chg
-   Chicago Bears @ Buffalo Bills      Keon Coleman - Total Reception Keon Coleman Over      1.5 (-110) -> 2.5 (168)  pin O/U None/None  lim None  5 chg
-   Chicago Bears @ Buffalo Bills      Keon Coleman - Total Reception Keon Coleman Under     1.5 (-120) -> 2.5 (-230)  pin O/U None/None  lim None  5 chg
-   New Orleans Saints @ Tampa Bay Buc Josh Williams - Receiving Yds  Josh Williams Over     10.5 (-114) -> 12.5 (-113)  pin O/U None/None  lim None  5 chg
-   New Orleans Saints @ Tampa Bay Buc Josh Williams - Receiving Yds  Josh Williams Under    10.5 (-114) -> 12.5 (-113)  pin O/U None/None  lim None  5 chg
-   Baltimore Ravens @ Pittsburgh Stee Germie Bernard - Receiving Yds Germie Bernard Over    21.5 (-114) -> 18.5 (-113)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Pittsburgh Stee Germie Bernard - Receiving Yds Germie Bernard Under   21.5 (-114) -> 18.5 (-113)  pin O/U None/None  lim None  4 chg
+## MOVING (42)
+   Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Over                   10.5 (-104) -> 11.5 (-113)  pin O/U None/None  lim None  15 chg
+   Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Under                  10.5 (-122) -> 11.5 (-113)  pin O/U None/None  lim None  15 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns      Over                   1.5 (-196) -> 1.5 (-190)  pin O/U None/None  lim None  14 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Under                  0.5 (210) -> 0.5 (205)  pin O/U None/None  lim None  14 chg
+   Atlanta Falcons @ Washington Comma 4th Quarter Total              Under                  10.5 (-128) -> 11.5 (-110)  pin O/U None/None  lim None  14 chg
+   Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Under  0.5 (194) -> 0.5 (205)  pin O/U None/None  lim None  14 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns      Under                  1.5 (150) -> 1.5 (148)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Over                   12.5 (-120) -> 10.5 (-108)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Under                  12.5 (-106) -> 10.5 (-118)  pin O/U None/None  lim None  13 chg
+   Atlanta Falcons @ Washington Comma 4th Quarter Total              Over                   10.5 (104) -> 11.5 (-110)  pin O/U None/None  lim None  13 chg
+   Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Over   0.5 (-270) -> 0.5 (-280)  pin O/U None/None  lim None  13 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Over                   10.5 (124) -> 9.5 (-154)  pin O/U None/None  lim None  12 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Under                  10.5 (-160) -> 9.5 (120)  pin O/U None/None  lim None  12 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Over                   0.5 (-280) -> 0.5 (-280)  pin O/U None/None  lim None  12 chg
+   Indianapolis Colts @ Tennessee Tit Total Points                   Over                   46.5 (-104) -> 46.5 (-115)  pin O/U None/None  lim None  11 chg
+   Indianapolis Colts @ Tennessee Tit Total Points                   Under                  46.5 (-116) -> 46.5 (-105)  pin O/U None/None  lim None  11 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Over                   11.5 (-111) -> 10.5 (-111)  pin O/U None/None  lim None  11 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Under                  11.5 (-115) -> 10.5 (-115)  pin O/U None/None  lim None  11 chg
+   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Over     77.5 (-114) -> 71.5 (-115)  pin O/U None/None  lim None  11 chg
+   Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Under    77.5 (-114) -> 71.5 (-111)  pin O/U None/None  lim None  11 chg
+   Cleveland Browns @ New York Giants Cam Skattebo - Rushing + Recei Cam Skattebo Over      62.5 (-114) -> 63.5 (-111)  pin O/U None/None  lim None  7 chg
+   Cleveland Browns @ New York Giants Cam Skattebo - Rushing + Recei Cam Skattebo Under     62.5 (-114) -> 63.5 (-115)  pin O/U None/None  lim None  7 chg
+   Atlanta Falcons @ Washington Comma Andy Dalton - Passing TDs      Andy Dalton Over       0.5 (-275) -> 1.5 (195)  pin O/U None/None  lim None  7 chg
+   Atlanta Falcons @ Washington Comma Total Points                   Over                   40.5 (-105) -> 42.5 (-115)  pin O/U None/None  lim None  6 chg
+   Atlanta Falcons @ Washington Comma Total Points                   Under                  40.5 (-115) -> 42.5 (-105)  pin O/U None/None  lim None  6 chg
+   Atlanta Falcons @ Washington Comma Andy Dalton - Passing TDs      Andy Dalton Under      0.5 (198) -> 1.5 (-265)  pin O/U None/None  lim None  6 chg
+   New Orleans Saints @ Tampa Bay Buc Cade Otton - Receiving Yds     Cade Otton Over        31.5 (-114) -> 30.5 (-113)  pin O/U None/None  lim None  5 chg
+   New Orleans Saints @ Tampa Bay Buc Cade Otton - Receiving Yds     Cade Otton Under       31.5 (-114) -> 30.5 (-113)  pin O/U None/None  lim None  5 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half Total                 Over                   23.5 (-110) -> 22.5 (-120)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half Total                 Under                  23.5 (-110) -> 22.5 (100)  pin O/U None/None  lim None  3 chg
+   Atlanta Falcons @ Washington Comma 1st Half Total                 Over                   20.5 (105) -> 21.5 (-110)  pin O/U None/None  lim None  3 chg
+   Atlanta Falcons @ Washington Comma 1st Half Total                 Under                  20.5 (-125) -> 21.5 (-110)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Over                   48.5 (-115) -> 49.5 (-115)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Under                  48.5 (-105) -> 49.5 (-105)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      5.5 (-120) -> 4.5 (-110)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -5.5 (100) -> -4.5 (-110)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Total Points                   Over                   47.5 (-105) -> 48.5 (-110)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Total Points                   Under                  47.5 (-115) -> 48.5 (-110)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Over      49.5 (-115) -> 50.5 (-113)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Under     49.5 (-111) -> 50.5 (-113)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Receiving Yds   Jordan Mason Over      1.5 (-113) -> 2.5 (-113)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Receiving Yds   Jordan Mason Under     1.5 (-113) -> 2.5 (-113)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (106)
-   Chicago Bears @ Buffalo Bills      To Score 3+ Touchdowns         D.J. Moore             0 (8000) -> 0 (600)  pin O/U None/None  lim None  33 chg
-   Chicago Bears @ Buffalo Bills      Moneyline                      Chicago Bears          0 (118) -> 0 (240)  pin O/U None/None  lim None  29 chg
-   Chicago Bears @ Buffalo Bills      Moneyline                      Buffalo Bills          0 (-138) -> 0 (-330)  pin O/U None/None  lim None  29 chg
-   Chicago Bears @ Buffalo Bills      Caleb Williams - Passing TDs   Caleb Williams Over    1.5 (-158) -> 0.5 (134)  pin O/U None/None  lim None  28 chg
-   Chicago Bears @ Buffalo Bills      Caleb Williams - Passing TDs   Caleb Williams Under   1.5 (118) -> 0.5 (-180)  pin O/U None/None  lim None  27 chg
-   Chicago Bears @ Buffalo Bills      3rd CHI Bears TD Scorer        Rome Odunze            0 (470) -> 0 (650)  pin O/U 0.5/0.5  lim 1000  26 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Winner             Buffalo Bills          0 (-120) -> 0 (-132)  pin O/U None/None  lim None  25 chg
-   Chicago Bears @ Buffalo Bills      To Score 2+ Touchdowns         Caleb Williams         0 (5000) -> 0 (1500)  pin O/U 0.5/0.5  lim 1000  25 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Winner             Chicago Bears          0 (-102) -> 0 (100)  pin O/U None/None  lim None  24 chg
-   Chicago Bears @ Buffalo Bills      Josh Allen - Passing TDs       Josh Allen Under       1.5 (-108) -> 2.5 (-240)  pin O/U None/None  lim None  24 chg
-   Chicago Bears @ Buffalo Bills      To Score 3+ Touchdowns         James Cook             0 (1600) -> 0 (8000)  pin O/U 0.5/0.5  lim 2000  24 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Sam Roush              0 (320) -> 0 (1300)  pin O/U 0.5/0.5  lim 1000  24 chg
-   Chicago Bears @ Buffalo Bills      Most Receiving Yards           D.J. Moore             0 (280) -> 0 (-900)  pin O/U None/None  lim None  24 chg
-   Chicago Bears @ Buffalo Bills      Josh Allen - Passing TDs       Josh Allen Over        1.5 (-122) -> 2.5 (174)  pin O/U None/None  lim None  23 chg
-   Chicago Bears @ Buffalo Bills      Most Rushing Yards             D'Andre Swift          0 (480) -> 0 (3000)  pin O/U None/None  lim None  23 chg
-   Chicago Bears @ Buffalo Bills      Most Rushing Yards             Kyle Monangai          0 (700) -> 0 (1100)  pin O/U None/None  lim None  23 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D'Andre Swift, James C 0 (340) -> 0 (3300)  pin O/U None/None  lim None  23 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      James Cook             0 (-190) -> 0 (250)  pin O/U 0.5/0.5  lim 2000  22 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Keon Coleman           0 (500) -> 0 (2000)  pin O/U 0.5/0.5  lim 1000  22 chg
-   Chicago Bears @ Buffalo Bills      Most Passing Yards             Josh Allen             0 (-118) -> 0 (1400)  pin O/U None/None  lim None  22 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Spread             Chicago Bears          1.5 (-156) -> 1.5 (-166)  pin O/U None/None  lim None  21 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Spread             Buffalo Bills          -1.5 (128) -> -1.5 (122)  pin O/U None/None  lim None  21 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      D'Andre Swift          0 (-115) -> 0 (430)  pin O/U 0.5/0.5  lim 1000  21 chg
-   Chicago Bears @ Buffalo Bills      Most Receiving Yards           Rome Odunze            0 (210) -> 0 (550)  pin O/U None/None  lim None  21 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Winner                Chicago Bears          0 (-108) -> 0 (900)  pin O/U None/None  lim None  20 chg
-   Chicago Bears @ Buffalo Bills      2nd Half Winner                Buffalo Bills          0 (-108) -> 0 (-3500)  pin O/U None/None  lim None  20 chg
-   Chicago Bears @ Buffalo Bills      To Score 2+ Touchdowns         James Cook             0 (310) -> 0 (3000)  pin O/U 0.5/0.5  lim 2000  20 chg
-   Chicago Bears @ Buffalo Bills      To Score 3+ Touchdowns         Kyle Monangai          0 (4000) -> 0 (10000)  pin O/U 0.5/0.5  lim 1000  20 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Ty Johnson             0 (750) -> 0 (2700)  pin O/U 0.5/0.5  lim 1000  20 chg
-   Chicago Bears @ Buffalo Bills      Most Passing Yards             Caleb Williams         0 (-111) -> 0 (-6000)  pin O/U None/None  lim None  20 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Rushing        D'Andre Swift and Jame 0 (410) -> 0 (4500)  pin O/U None/None  lim None  20 chg
-   Chicago Bears @ Buffalo Bills      4th Quarter Winner (3-Way)     Buffalo Bills          0 (-105) -> 0 (110)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      To Score 2+ Touchdowns         Josh Allen             0 (360) -> 0 (4000)  pin O/U 0.5/0.5  lim 2000  19 chg
-   Chicago Bears @ Buffalo Bills      To Score 2+ Touchdowns         D'Andre Swift          0 (550) -> 0 (5500)  pin O/U 0.5/0.5  lim 1000  19 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Receiving      Luther Burden III and  0 (1600) -> 0 (3500)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D.J. Moore, D'Andre Sw 0 (390) -> 0 (550)  pin O/U None/None  lim None  19 chg
-   Chicago Bears @ Buffalo Bills      3rd CHI Bears TD Scorer        Kyle Monangai          0 (380) -> 0 (650)  pin O/U 0.5/0.5  lim 1000  18 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Zavion Thomas          0 (650) -> 0 (3300)  pin O/U None/None  lim None  18 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Receiving      D.J. Moore to record 1 0 (300) -> 0 (-350)  pin O/U None/None  lim None  18 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Rushing        D'Andre Swift and Kyle 0 (1700) -> 0 (12500)  pin O/U None/None  lim None  18 chg
-   Chicago Bears @ Buffalo Bills      To Score 2+ Touchdowns         Rome Odunze            0 (850) -> 0 (10000)  pin O/U 0.5/0.5  lim 1000  17 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Josh Allen             0 (-165) -> 0 (330)  pin O/U 0.5/0.5  lim 2000  17 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Luther Burden III      0 (155) -> 0 (650)  pin O/U None/None  lim None  17 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Kalif Raymond          0 (270) -> 0 (1600)  pin O/U 0.5/0.5  lim 1000  17 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Receiving      Luther Burden III and  0 (450) -> 0 (400)  pin O/U None/None  lim None  17 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Receiving      D.J. Moore and Khalil  0 (2700) -> 0 (1400)  pin O/U None/None  lim None  17 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D'Andre Swift, James C 0 (400) -> 0 (20000)  pin O/U None/None  lim None  17 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D.J. Moore, D'Andre Sw 0 (1000) -> 0 (1100)  pin O/U None/None  lim None  17 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Rome Odunze            0 (115) -> 0 (500)  pin O/U 0.5/0.5  lim 1000  16 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Dalton Kincaid         0 (250) -> 0 (1200)  pin O/U 0.5/0.5  lim 1000  16 chg
-   Chicago Bears @ Buffalo Bills      3rd BUF Bills TD Scorer        James Cook             0 (240) -> 0 (320)  pin O/U 1.5/1.5  lim 1000  16 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Rushing        D'Andre Swift and Jame 0 (1800) -> 0 (20000)  pin O/U None/None  lim None  16 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D'Andre Swift, James C 0 (360) -> 0 (15000)  pin O/U None/None  lim None  16 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D.J. Moore, Khalil Sha 0 (1400) -> 0 (1300)  pin O/U None/None  lim None  16 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Touchdowns     D.J. Moore, James Cook 0 (3000) -> 0 (12500)  pin O/U None/None  lim None  16 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Khalil Shakir          0 (280) -> 0 (1400)  pin O/U 0.5/0.5  lim 1000  15 chg
-   Chicago Bears @ Buffalo Bills      Any Time Touchdown Scorer      Dawson Knox            0 (500) -> 0 (2700)  pin O/U 0.5/0.5  lim 1000  15 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Receiving      D.J. Moore to record 2 0 (180) -> 0 (110)  pin O/U None/None  lim None  15 chg
-   Chicago Bears @ Buffalo Bills      Game Specials - Rushing        James Cook to record 1 0 (160) -> 0 (-270)  pin O/U None/None  lim None  15 chg
-   Chicago Bears @ Buffalo Bills      3rd CHI Bears TD Scorer        Kalif Raymond          0 (1000) -> 0 (1900)  pin O/U 0.5/0.5  lim 1000  14 chg
+## HELD, JUICE DRIFTING (20)
+   Atlanta Falcons @ Washington Comma 1st Half ATL Falcons Total Poi Over                   7.5 (-111) -> 9.5 (-118)  pin O/U None/None  lim None  15 chg
+   Atlanta Falcons @ Washington Comma 1st Half ATL Falcons Total Poi Under                  7.5 (-115) -> 9.5 (-108)  pin O/U None/None  lim None  15 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half Total Touchdowns      Under                  2.5 (112) -> 2.5 (-110)  pin O/U None/None  lim None  14 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total                 Over                   19.5 (-125) -> 19.5 (-115)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Pittsburgh Stee 1st Half Total                 Under                  19.5 (105) -> 19.5 (-105)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Tennessee Tit Game Specials - Touchdowns     1+ TDs to be Scored in 0 (125) -> 0 (145)  pin O/U None/None  lim None  4 chg
+   Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Green Bay Packers by 1 0 (230) -> 0 (230)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Green Bay Packers 14+  0 (1200) -> 0 (1300)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Chicago Bears by 1-13  0 (105) -> 0 (105)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Chicago Bears 14+      0 (280) -> 0 (270)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Moneyline                      Green Bay Packers      0 (194) -> 0 (200)  pin O/U None/None  lim None  3 chg
+   Green Bay Packers @ Chicago Bears  Moneyline                      Chicago Bears          0 (-235) -> 0 (-245)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Spread                         Buffalo Bills          -2.5 (-120) -> -2.5 (-120)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Spread                         Denver Broncos         2.5 (100) -> 2.5 (100)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Winning Margin (4-Way)         Buffalo Bills by 1-13  0 (120) -> 0 (120)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Winning Margin (4-Way)         Buffalo Bills 14+      0 (420) -> 0 (440)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Winning Margin (4-Way)         Denver Broncos by 1-13 0 (170) -> 0 (170)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Winning Margin (4-Way)         Denver Broncos 14+     0 (750) -> 0 (750)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Moneyline                      Buffalo Bills          0 (-152) -> 0 (-148)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Moneyline                      Denver Broncos         0 (128) -> 0 (126)  pin O/U None/None  lim None  3 chg
 
-## RETRACED (212)
+## RETRACED (214)
    Seattle Seahawks @ Philadelphia Ea 4th Quarter Total              Under                  9.5 (110) -> 10.5 (-112)  pin O/U None/None  lim None  43 chg
    Seattle Seahawks @ Philadelphia Ea 2nd Half PHI Eagles Total Poin Under                  6.5 (102) -> 10.5 (-125)  pin O/U None/None  lim None  42 chg
    Seattle Seahawks @ Philadelphia Ea 2nd Half PHI Eagles Total Poin Over                   6.5 (-130) -> 10.5 (-106)  pin O/U None/None  lim None  41 chg
@@ -185,9 +143,9 @@ Generated 2026-12-20T05:44Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Carolina Pant Jonathon Brooks - Rushing + Re Jonathon Brooks Under  24.5 (-113) -> 22.5 (-108)  pin O/U None/None  lim None  14 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing + Rec Saquon Barkley Over    54.5 (-114) -> 53.5 (-113)  pin O/U None/None  lim None  14 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing + Rec Saquon Barkley Under   54.5 (-114) -> 53.5 (-115)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Over                   12.5 (-118) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Under                  12.5 (-108) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing Yds   Saquon Barkley Over    47.5 (-114) -> 48.5 (None)  pin O/U None/None  lim None  13 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing Yds   Saquon Barkley Under   47.5 (-114) -> 48.5 (None)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Carolina Pant Jonathon Brooks - Rushing + Re Jonathon Brooks Over   24.5 (-115) -> 22.5 (-118)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Carolina Pant Chase Brown - Rushing + Receiv Chase Brown Over       76.5 (-115) -> 88.5 (-115)  pin O/U None/None  lim None  13 chg
 
 ```
