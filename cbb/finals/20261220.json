@@ -1,0 +1,54 @@
+{
+ "401909560": {
+  "as": 46,
+  "away": "New Haven Chargers",
+  "away_abbr": "NHVN",
+  "date": "2026-12-20T17:00Z",
+  "h1a": 24,
+  "h1h": 42,
+  "home": "Boston College Eagles",
+  "home_abbr": "BC",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401912237": {
+  "as": 54,
+  "away": "Army Black Knights",
+  "away_abbr": "ARMY",
+  "date": "2026-12-20T17:00Z",
+  "h1a": 21,
+  "h1h": 37,
+  "home": "Rutgers Scarlet Knights",
+  "home_abbr": "RUTG",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401920779": {
+  "as": 82,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-12-20T17:00Z",
+  "h1a": 41,
+  "h1h": 54,
+  "home": "Colgate Raiders",
+  "home_abbr": "COLG",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401920928": {
+  "as": 37,
+  "away": "Central Penn Knights",
+  "away_abbr": "CPC",
+  "date": "2026-12-20T17:00Z",
+  "h1a": 18,
+  "h1h": 61,
+  "home": "Mount St. Mary's Mountaineers",
+  "home_abbr": "MSM",
+  "hs": 122,
+  "neutral": false,
+  "ot": false
+ }
+}
