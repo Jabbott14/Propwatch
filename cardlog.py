@@ -760,7 +760,14 @@ def add(ledger, plays, given=None):
                f"{ABBR.get(away, away[:3])}@{ABBR.get(home, home[:3])}-"
                f"{p['market'].replace('|', '_')}-{p['side']}" + (f"-{tag}" if tag else ""))
         if pid in have:
-            continue
+            # A re-quote (new number, or another group) is a different bet and is measured
+            # separately -- it must never be dropped silently (defect found 2026-12-17:
+            # 4 of 5 hand plays vanished with only "added 1"). Suffix group and number.
+            num = p.get("price") if p.get("line") is None else f"{p.get('line')}_{p.get('price')}"
+            pid = f"{pid}-{p.get('group', 'LEAN').lower()}-{num}"
+            if pid in have:
+                print(f"  = skipped (identical play already logged): {pid}", file=sys.stderr)
+                continue
         e = {"id": pid, "given": p.get("given") or given, "sport": p.get("sport", "nfl"),
              "game": p["game"], "kickoff": p["kickoff"], "market": p["market"],
              "side": p["side"], "team": p.get("team"), "player": p.get("player"),
