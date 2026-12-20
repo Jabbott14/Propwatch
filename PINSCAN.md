@@ -1,19 +1,20 @@
 # Pinnacle scan
 
-Generated 2026-12-20 01:05 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-20 01:15 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
 | FANDUEL BEHIND FRESH | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Under 55.5 (-112) | 56.5 -> 55 | $50,000 | +0.5 | 0.2h ago |
-| FANDUEL BEHIND | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets -4.5 (-115) | -5 -> -5.5 | $30,000 | +1 | 5.7h ago |
-| GAP ONLY (old move) | 12-20T21:05 | New York Jets @ Arizona Cardinals | Over 42.5 (-115) | 43.5 (no move in window) | $5,000 | +1 | 60.4h ago |
-| GAP ONLY (old move) | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Over 44.5 (-116) | 45.5 (no move in window) | $5,000 | +1 | 54.5h ago |
-| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Under 40.5 (-115) | 43 -> 40 | $5,000 | +0.5 | 4.5h ago |
-| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans -3.5 (-115) | -3 -> -4 | $30,000 | +0.5 | 5.7h ago |
-| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans ML -200 | -152 -> -201 | $20,000 | +0.1pp | 4.5h ago |
-| FD caught up FRESH | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Buffalo Bills -3.5 (+100) | -2.5 -> -3.5 | $100,000 | +0 | 0.5h ago |
-| FD caught up | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings -4.5 (+100) | -4 -> -4.5 | $30,000 | +0 | 5.7h ago |
-| FD caught up | 12-20T18:00 | Atlanta Falcons @ Washington Commanders | Atlanta Falcons +5.5 (-110) | +6 -> +5.5 | $30,000 | +0 | 4.8h ago |
-| FD caught up | 12-20T18:00 | Baltimore Ravens @ Pittsburgh Steelers | Over 40.5 (-105) | 39 -> 40 | $5,000 | -0.5 | 3.5h ago |
-| SPENT (retraced) | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Buffalo Bills ML -174 | -152 -> -183 | $100,000 | +1.2pp | 0.5h ago |
+| FANDUEL BEHIND | 12-20T21:05 | New York Jets @ Arizona Cardinals | New York Jets -4.5 (-115) | -5 -> -5.5 | $30,000 | +1 | 5.8h ago |
+| GAP ONLY (old move) | 12-20T21:05 | New York Jets @ Arizona Cardinals | Over 42.5 (-115) | 43.5 (no move in window) | $5,000 | +1 | 60.6h ago |
+| GAP ONLY (old move) | 12-20T18:00 | Miami Dolphins @ Green Bay Packers | Under 43.5 (-115) | 42.5 (no move in window) | $5,000 | +1 | 0.2h ago |
+| GAP ONLY (old move) | 12-20T21:25 | Denver Broncos @ Las Vegas Raiders | Over 44.5 (-116) | 45.5 (no move in window) | $5,000 | +1 | 54.7h ago |
+| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Under 40.5 (-115) | 43 -> 40 | $5,000 | +0.5 | 4.7h ago |
+| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans -3.5 (-115) | -3 -> -4 | $30,000 | +0.5 | 5.8h ago |
+| FANDUEL BEHIND | 12-20T18:00 | Jacksonville Jaguars @ Houston Texans | Houston Texans ML -200 | -152 -> -201 | $20,000 | +0.1pp | 4.7h ago |
+| FD caught up FRESH | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Buffalo Bills -3.5 (+100) | -2.5 -> -3.5 | $100,000 | +0 | 0.2h ago |
+| FD caught up | 12-21T01:20 | Detroit Lions @ Minnesota Vikings | Minnesota Vikings -4.5 (+100) | -4 -> -4.5 | $30,000 | +0 | 5.8h ago |
+| FD caught up | 12-20T18:00 | Atlanta Falcons @ Washington Commanders | Atlanta Falcons +5.5 (-110) | +6 -> +5.5 | $30,000 | +0 | 4.9h ago |
+| FD caught up | 12-20T18:00 | Baltimore Ravens @ Pittsburgh Steelers | Over 40.5 (-105) | 39 -> 40 | $5,000 | -0.5 | 3.7h ago |
+| SPENT (retraced) | 12-20T01:20 | Chicago Bears @ Buffalo Bills | Buffalo Bills ML -174 | -152 -> -181 | $100,000 | +0.9pp | 0.2h ago |
