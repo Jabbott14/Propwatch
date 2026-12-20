@@ -232455,5 +232455,489 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Baylor @ Washington",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "home": 210,
+     "away": -265
+    },
+    "odds": {
+     "home": 210,
+     "away": -265
+    },
+    "open": 194,
+    "calls": {
+     "follow_move": "away",
+     "pin_price": "home"
+    },
+    "move": null,
+    "pin": 192,
+    "pin_lim": 1000,
+    "edge_pct": 1.44
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "home": 194,
+     "away": -245
+    },
+    "odds": {
+     "home": 194,
+     "away": -245
+    },
+    "open": 194,
+    "calls": {},
+    "pin": 199,
+    "pin_lim": 1000
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -265,
+    "odds": -265,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 210,
+    "odds": 210,
+    "res": "W",
+    "units": 2.1,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Baylor @ Washington",
+  "market": "2h|tt_home",
+  "period": "2h",
+  "kind": "tt_home",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "over": 38.5,
+     "under": 38.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 37.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "over": 37.5,
+     "under": 37.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 37.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 38.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Baylor @ Washington",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "over": 41.5,
+     "under": 41.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 41.5,
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "over": 41.5,
+     "under": 41.5
+    },
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 41.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 41.5,
+    "odds": -128,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Baylor @ Washington",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "over": 69.5,
+     "under": 69.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 69.5,
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 70.0,
+    "pin_lim": 750,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "over": 69.5,
+     "under": 69.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 69.5,
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 70.0,
+    "pin_lim": 750,
+    "pin_gap": -0.5
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 69.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 69.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Baylor @ Washington",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -106,
+     "away": -118
+    },
+    "open": 3.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -118,
+     "away": -106
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "BYU @ San Diego State",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "home": 156,
+     "away": -194
+    },
+    "odds": {
+     "home": 156,
+     "away": -194
+    },
+    "open": 158,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": null
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "home": 158,
+     "away": -196
+    },
+    "odds": {
+     "home": 158,
+     "away": -196
+    },
+    "open": 158,
+    "calls": {},
+    "pin": 160,
+    "pin_lim": 1000
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 156,
+    "odds": 156,
+    "res": "W",
+    "units": 1.56,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "BYU @ San Diego State",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "over": 74.5,
+     "under": 74.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 73.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0,
+    "pin": 74.5,
+    "pin_lim": 750
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "over": 73.5,
+     "under": 73.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 73.5,
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 74.5,
+    "pin_lim": 750,
+    "pin_gap": -1.0
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 73.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 74.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "BYU @ San Diego State",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2026-12-20T03:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T0259Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -102,
+     "away": -122
+    },
+    "open": 3.5,
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": 3.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-19T2223Z",
+    "line": {
+     "home": 3.5,
+     "away": -3.5
+    },
+    "odds": {
+     "home": -122,
+     "away": -102
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 3.0,
+    "pin_lim": 1000,
+    "pin_gap": 0.5
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 3.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
  }
 ]
