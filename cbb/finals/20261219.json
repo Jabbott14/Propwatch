@@ -376,6 +376,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917581": {
+  "as": 73,
+  "away": "Cal State Bakersfield Roadrunners",
+  "away_abbr": "CSUB",
+  "date": "2026-12-20T02:00Z",
+  "h1a": 41,
+  "h1h": 27,
+  "home": "Loyola Marymount Lions",
+  "home_abbr": "LMU",
+  "hs": 59,
+  "neutral": false,
+  "ot": false
+ },
  "401917909": {
   "as": 66,
   "away": "West Florida Argonauts",
@@ -386,6 +399,19 @@
   "home": "West Georgia Wolves",
   "home_abbr": "WGA",
   "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401917945": {
+  "as": 96,
+  "away": "Central Arkansas Bears",
+  "away_abbr": "CARK",
+  "date": "2026-12-20T01:00Z",
+  "h1a": 41,
+  "h1h": 54,
+  "home": "Oral Roberts Golden Eagles",
+  "home_abbr": "ORU",
+  "hs": 93,
   "neutral": false,
   "ot": false
  },
@@ -414,6 +440,19 @@
   "hs": 87,
   "neutral": false,
   "ot": true
+ },
+ "401918081": {
+  "as": 50,
+  "away": "Clemson Tigers",
+  "away_abbr": "CLEM",
+  "date": "2026-12-20T02:00Z",
+  "h1a": 31,
+  "h1h": 31,
+  "home": "Cincinnati Bearcats",
+  "home_abbr": "CIN",
+  "hs": 63,
+  "neutral": true,
+  "ot": false
  },
  "401918954": {
   "as": 55,
@@ -571,6 +610,19 @@
   "neutral": true,
   "ot": false
  },
+ "401920466": {
+  "as": 61,
+  "away": "DePaul Blue Demons",
+  "away_abbr": "DEP",
+  "date": "2026-12-20T01:30Z",
+  "h1a": 35,
+  "h1h": 34,
+  "home": "St. John's Red Storm",
+  "home_abbr": "SJU",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401920571": {
   "as": 69,
   "away": "Seton Hall Pirates",
@@ -581,6 +633,19 @@
   "home": "Georgetown Hoyas",
   "home_abbr": "GTWN",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401920572": {
+  "as": 77,
+  "away": "Villanova Wildcats",
+  "away_abbr": "VILL",
+  "date": "2026-12-20T01:00Z",
+  "h1a": 37,
+  "h1h": 46,
+  "home": "Creighton Bluejays",
+  "home_abbr": "CREI",
+  "hs": 86,
   "neutral": false,
   "ot": false
  },
