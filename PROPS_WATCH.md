@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-20T23:10Z by `props.py` in GitHub Actions. No Claude session.
 
-10631 FanDuel prop/period markets tracked this week; 2404 joined to a Pinnacle number.
+10838 FanDuel prop/period markets tracked this week; 2494 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -17,10 +17,10 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` is the only bucket backed by a positive forward cell. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (1)
-   Atlanta Falcons @ Washington Comma Most Rushing Yards             Andy Dalton            0 (25000) -> 0 (25000)  pin O/U 1.5/1.5  lim 500  1 chg
+## PIN LEADING (0)
+   none
 
-## MOVING (460)
+## MOVING (376)
    Baltimore Ravens @ Pittsburgh Stee Total Points                   Over                   38.5 (-115) -> 26.5 (360)  pin O/U None/None  lim None  66 chg
    Baltimore Ravens @ Pittsburgh Stee Total Points                   Under                  38.5 (-105) -> 26.5 (-600)  pin O/U None/None  lim None  65 chg
    Jacksonville Jaguars @ Houston Tex 2nd Half JAX Jaguars Total Poi Over                   12.5 (-111) -> 5.5 (-136)  pin O/U None/None  lim None  61 chg
@@ -29,8 +29,8 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    Indianapolis Colts @ Tennessee Tit Spread                         Indianapolis Colts     1.5 (-115) -> 1.5 (100)  pin O/U None/None  lim None  59 chg
    Indianapolis Colts @ Tennessee Tit Spread                         Tennessee Titans       -1.5 (-105) -> -1.5 (-132)  pin O/U None/None  lim None  59 chg
    Cincinnati Bengals @ Carolina Pant 4th Quarter Total              Over                   15.5 (-110) -> 14.5 (None)  pin O/U None/None  lim None  58 chg
-   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-225) -> 0.5 (None)  pin O/U None/None  lim None  58 chg
-   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (164) -> 0.5 (None)  pin O/U None/None  lim None  57 chg
+   Jacksonville Jaguars @ Houston Tex C.J. Stroud - Passing TDs      C.J. Stroud Over       1.5 (-120) -> 1.5 (174)  pin O/U None/None  lim None  58 chg
+   Jacksonville Jaguars @ Houston Tex C.J. Stroud - Passing TDs      C.J. Stroud Under      1.5 (-110) -> 1.5 (-240)  pin O/U None/None  lim None  58 chg
    Jacksonville Jaguars @ Houston Tex 2nd Half HOU Texans Total Poin Under                  10.5 (-128) -> 13.5 (120)  pin O/U None/None  lim None  56 chg
    Indianapolis Colts @ Tennessee Tit 4th Quarter Total              Under                  13.5 (-110) -> 5.5 (-112)  pin O/U None/None  lim None  56 chg
    Jacksonville Jaguars @ Houston Tex Total Points                   Over                   47.5 (100) -> 26.5 (265)  pin O/U None/None  lim None  55 chg
@@ -51,8 +51,6 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    New Orleans Saints @ Tampa Bay Buc 2nd Half TB Buccaneers Total P Over                   12.5 (-136) -> 16.5 (-104)  pin O/U None/None  lim None  50 chg
    Cleveland Browns @ New York Giants 4th Quarter Spread             Cleveland Browns       1.5 (-148) -> 13.5 (108)  pin O/U None/None  lim None  50 chg
    Cleveland Browns @ New York Giants 4th Quarter Spread             New York Giants        -1.5 (122) -> -13.5 (-144)  pin O/U None/None  lim None  50 chg
-   Cincinnati Bengals @ Carolina Pant 2nd Half CAR Panthers Total Po Over                   13.5 (-115) -> 14.5 (154)  pin O/U None/None  lim None  49 chg
-   Cincinnati Bengals @ Carolina Pant 2nd Half CAR Panthers Total Po Under                  13.5 (-111) -> 14.5 (-210)  pin O/U None/None  lim None  49 chg
    New Orleans Saints @ Tampa Bay Buc 4th Quarter Total              Under                  12.5 (100) -> 5.5 (-112)  pin O/U None/None  lim None  49 chg
    New Orleans Saints @ Tampa Bay Buc 2nd Half TB Buccaneers Total P Under                  12.5 (106) -> 16.5 (-128)  pin O/U None/None  lim None  49 chg
    Miami Dolphins @ Green Bay Packers 4th Quarter Spread             Green Bay Packers      -2.5 (-132) -> -14.5 (108)  pin O/U None/None  lim None  49 chg
@@ -63,8 +61,6 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    New Orleans Saints @ Tampa Bay Buc Emeka Egbuka - Receiving Yds   Emeka Egbuka Over      51.5 (-114) -> 2.5 (None)  pin O/U None/None  lim None  48 chg
    New Orleans Saints @ Tampa Bay Buc Emeka Egbuka - Receiving Yds   Emeka Egbuka Under     51.5 (-114) -> 2.5 (None)  pin O/U None/None  lim None  48 chg
    New Orleans Saints @ Tampa Bay Buc 2nd Half Total                 Under                  21.5 (-110) -> 42.5 (-112)  pin O/U None/None  lim None  47 chg
-   Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Over                   10.5 (-104) -> 14.5 (128)  pin O/U None/None  lim None  47 chg
-   Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Under                  10.5 (-122) -> 14.5 (-172)  pin O/U None/None  lim None  47 chg
    Miami Dolphins @ Green Bay Packers 4th Quarter Spread             Miami Dolphins         2.5 (108) -> 14.5 (-144)  pin O/U None/None  lim None  47 chg
    Atlanta Falcons @ Washington Comma 4th Quarter Spread             Atlanta Falcons        1.5 (-120) -> 6.5 (240)  pin O/U None/None  lim None  46 chg
    Miami Dolphins @ Green Bay Packers 2nd Half MIA Dolphins Total Po Under                  6.5 (128) -> 0.5 (-192)  pin O/U None/None  lim None  46 chg
@@ -72,20 +68,23 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    New Orleans Saints @ Tampa Bay Buc 2nd Half Total                 Over                   21.5 (-110) -> 42.5 (-118)  pin O/U None/None  lim None  45 chg
    Atlanta Falcons @ Washington Comma 4th Quarter Spread             Washington Commanders  -1.5 (-102) -> -6.5 (-350)  pin O/U None/None  lim None  45 chg
    Miami Dolphins @ Green Bay Packers 2nd Half MIA Dolphins Total Po Over                   6.5 (-164) -> 0.5 (142)  pin O/U None/None  lim None  45 chg
-   New Orleans Saints @ Tampa Bay Buc Jalen McMillan - Total Recepti Jalen McMillan Over    1.5 (-158) -> 2.5 (None)  pin O/U None/None  lim None  45 chg
-   New Orleans Saints @ Tampa Bay Buc Jalen McMillan - Total Recepti Jalen McMillan Under   1.5 (118) -> 2.5 (None)  pin O/U None/None  lim None  45 chg
-   New Orleans Saints @ Tampa Bay Buc Ted Hurst III - Total Receptio Ted Hurst III Over     3.5 (134) -> 2.5 (178)  pin O/U None/None  lim None  45 chg
-   New Orleans Saints @ Tampa Bay Buc Ted Hurst III - Total Receptio Ted Hurst III Under    3.5 (-180) -> 2.5 (-245)  pin O/U None/None  lim None  45 chg
    New Orleans Saints @ Tampa Bay Buc Sean Tucker - Rushing Yds      Sean Tucker Under      55.5 (-114) -> 101.5 (-114)  pin O/U None/None  lim None  45 chg
    New Orleans Saints @ Tampa Bay Buc 2nd Half Spread                Tampa Bay Buccaneers   -3.5 (105) -> 11.5 (184)  pin O/U None/None  lim None  44 chg
    Baltimore Ravens @ Pittsburgh Stee Jaylen Warren - Rushing Yds    Jaylen Warren Over     73.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  44 chg
    Baltimore Ravens @ Pittsburgh Stee 2nd Half PIT Steelers Total Po Over                   9.5 (-142) -> 3.5 (116)  pin O/U None/None  lim None  43 chg
    Baltimore Ravens @ Pittsburgh Stee 2nd Half PIT Steelers Total Po Under                  9.5 (112) -> 3.5 (-154)  pin O/U None/None  lim None  43 chg
+   Miami Dolphins @ Green Bay Packers 2nd Half GB Packers Total Poin Over                   13.5 (-113) -> 13.5 (-112)  pin O/U None/None  lim None  43 chg
+   Miami Dolphins @ Green Bay Packers 2nd Half GB Packers Total Poin Under                  13.5 (-113) -> 13.5 (-118)  pin O/U None/None  lim None  43 chg
+   Miami Dolphins @ Green Bay Packers 2nd Half Spread                Miami Dolphins         6.5 (-115) -> 14.5 (-132)  pin O/U None/None  lim None  43 chg
+   Miami Dolphins @ Green Bay Packers 2nd Half Spread                Green Bay Packers      -6.5 (-105) -> -14.5 (100)  pin O/U None/None  lim None  43 chg
+   Cleveland Browns @ New York Giants 2nd Half Spread                Cleveland Browns       1.5 (-125) -> 16.5 (-110)  pin O/U None/None  lim None  43 chg
+   Cleveland Browns @ New York Giants 2nd Half Spread                New York Giants        -1.5 (105) -> -16.5 (-122)  pin O/U None/None  lim None  43 chg
+   Jacksonville Jaguars @ Houston Tex Tank Dell - Total Receptions   Tank Dell Under        2.5 (104) -> 4.5 (-140)  pin O/U None/None  lim None  43 chg
+   Jacksonville Jaguars @ Houston Tex Woody Marks - Rushing Yds      Woody Marks Over       45.5 (-114) -> 1.5 (182)  pin O/U None/None  lim None  43 chg
 
-## HELD, JUICE DRIFTING (1222)
+## HELD, JUICE DRIFTING (988)
    Jacksonville Jaguars @ Houston Tex Moneyline                      Jacksonville Jaguars   0 (-134) -> 0 (-50000)  pin O/U None/None  lim None  72 chg
    Jacksonville Jaguars @ Houston Tex Moneyline                      Houston Texans         0 (114) -> 0 (3500)  pin O/U None/None  lim None  72 chg
-   Cleveland Browns @ New York Giants 3rd CLE Browns TD Scorer       KC Concepcion          0 (600) -> 0 (10000)  pin O/U None/None  lim None  71 chg
    Jacksonville Jaguars @ Houston Tex 2nd Half Winner                Jacksonville Jaguars   0 (-130) -> 0 (None)  pin O/U None/None  lim None  68 chg
    Baltimore Ravens @ Pittsburgh Stee Moneyline                      Baltimore Ravens       0 (138) -> 0 (900)  pin O/U None/None  lim None  67 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Winner             Jacksonville Jaguars   0 (-128) -> 0 (310)  pin O/U None/None  lim None  67 chg
@@ -97,19 +96,21 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Carolina Pant Moneyline                      Cincinnati Bengals     0 (-188) -> 0 (3500)  pin O/U None/None  lim None  60 chg
    Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Nico Collins           0 (150) -> 0 (None)  pin O/U 0.5/0.5  lim 500  60 chg
    Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Xavier Hutchinson      0 (330) -> 0 (2700)  pin O/U None/None  lim None  59 chg
-   Cincinnati Bengals @ Carolina Pant Moneyline                      Carolina Panthers      0 (158) -> 0 (-50000)  pin O/U None/None  lim None  58 chg
+   Jacksonville Jaguars @ Houston Tex 3rd Touchdown Scorer           Dalton Schultz         0 (1700) -> 0 (10000)  pin O/U None/None  lim None  59 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Winner (3-Way)     Houston Texans         0 (125) -> 0 (130)  pin O/U None/None  lim None  58 chg
    Atlanta Falcons @ Washington Comma 2nd Half Winner                Washington Commanders  0 (-190) -> 0 (None)  pin O/U None/None  lim None  58 chg
+   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-225) -> 0.5 (None)  pin O/U None/None  lim None  58 chg
    Indianapolis Colts @ Tennessee Tit 2nd Half Winner                Tennessee Titans       0 (-116) -> 0 (None)  pin O/U None/None  lim None  57 chg
    Atlanta Falcons @ Washington Comma 2nd Half Winner                Atlanta Falcons        0 (162) -> 0 (None)  pin O/U None/None  lim None  57 chg
    Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      J.K. Dobbins           0 (390) -> 0 (5500)  pin O/U None/None  lim None  57 chg
+   Jacksonville Jaguars @ Houston Tex 3rd Touchdown Scorer           Foster Moreau          0 (4000) -> 0 (10000)  pin O/U None/None  lim None  57 chg
+   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (164) -> 0.5 (None)  pin O/U None/None  lim None  57 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Winner (3-Way)     Jacksonville Jaguars   0 (-105) -> 0 (700)  pin O/U None/None  lim None  56 chg
    Indianapolis Colts @ Tennessee Tit 4th Quarter Winner             Indianapolis Colts     0 (-106) -> 0 (-260)  pin O/U None/None  lim None  56 chg
    Indianapolis Colts @ Tennessee Tit 4th Quarter Winner             Tennessee Titans       0 (-114) -> 0 (184)  pin O/U None/None  lim None  56 chg
    Baltimore Ravens @ Pittsburgh Stee 2nd PIT Steelers TD Scorer     Jaylen Warren          0 (260) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  56 chg
    Cleveland Browns @ New York Giants Moneyline                      Cleveland Browns       0 (114) -> 0 (3000)  pin O/U None/None  lim None  55 chg
    Cincinnati Bengals @ Carolina Pant 2nd Half Winner                Cincinnati Bengals     0 (-124) -> 0 (22000)  pin O/U None/None  lim None  55 chg
-   Indianapolis Colts @ Tennessee Tit 3rd TEN Titans TD Scorer       David Martin-Robinson  0 (8000) -> 0 (10000)  pin O/U None/None  lim None  55 chg
    Indianapolis Colts @ Tennessee Tit Any Time Touchdown Scorer      Tony Pollard           0 (-190) -> 0 (None)  pin O/U 0.5/0.5  lim 500  55 chg
    Indianapolis Colts @ Tennessee Tit 5th Touchdown Scorer           Tony Pollard           0 (390) -> 0 (None)  pin O/U 0.5/0.5  lim 500  55 chg
    Cleveland Browns @ New York Giants Moneyline                      New York Giants        0 (-134) -> 0 (-50000)  pin O/U None/None  lim None  54 chg
@@ -122,9 +123,9 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    New Orleans Saints @ Tampa Bay Buc Moneyline                      Tampa Bay Buccaneers   0 (-290) -> 0 (900)  pin O/U None/None  lim None  53 chg
    Atlanta Falcons @ Washington Comma Moneyline                      Atlanta Falcons        0 (210) -> 0 (-400)  pin O/U None/None  lim None  53 chg
    Atlanta Falcons @ Washington Comma Moneyline                      Washington Commanders  0 (-255) -> 0 (285)  pin O/U None/None  lim None  53 chg
+   Baltimore Ravens @ Pittsburgh Stee 4th Quarter Winner             Baltimore Ravens       0 (110) -> 0 (-118)  pin O/U None/None  lim None  53 chg
    Cincinnati Bengals @ Carolina Pant 2nd Half Winner                Carolina Panthers      0 (106) -> 0 (-6000)  pin O/U None/None  lim None  53 chg
    Indianapolis Colts @ Tennessee Tit 3rd TEN Titans TD Scorer       Gunnar Helm            0 (750) -> 0 (10000)  pin O/U None/None  lim None  53 chg
-   Indianapolis Colts @ Tennessee Tit Any Time Touchdown Scorer      Nicholas Singleton     0 (1200) -> 0 (7500)  pin O/U None/None  lim None  53 chg
    Indianapolis Colts @ Tennessee Tit 5th Touchdown Scorer           Cam Ward               0 (1600) -> 0 (10000)  pin O/U 1.5/1.5  lim 500  53 chg
    Miami Dolphins @ Green Bay Packers 2nd MIA Dolphins TD Scorer     Jaylen Wright          0 (4000) -> 0 (2700)  pin O/U 1.5/1.5  lim 500  53 chg
    Baltimore Ravens @ Pittsburgh Stee 4th Quarter Total              Over                   10.5 (102) -> 10.5 (118)  pin O/U None/None  lim None  52 chg
@@ -141,10 +142,9 @@ Generated 2026-12-20T22:09Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Carolina Pant 3rd CIN Bengals TD Scorer      Tee Higgins            0 (450) -> 0 (3500)  pin O/U 0.5/0.5  lim 500  51 chg
    Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Dalton Schultz         0 (360) -> 0 (3500)  pin O/U None/None  lim None  51 chg
    Baltimore Ravens @ Pittsburgh Stee 3rd Touchdown Scorer           Pat Freiermuth         0 (1400) -> 0 (8000)  pin O/U 0.5/0.5  lim 1000  51 chg
-   Indianapolis Colts @ Tennessee Tit Any Time Touchdown Scorer      David Martin-Robinson  0 (3000) -> 0 (7500)  pin O/U None/None  lim None  51 chg
    Atlanta Falcons @ Washington Comma 6th Touchdown Scorer           Jayden Daniels         0 (1300) -> 0 (10000)  pin O/U 1.5/1.5  lim 1000  51 chg
 
-## RETRACED (574)
+## RETRACED (588)
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   46.5 (-104) -> 40.5 (-178)  pin O/U None/None  lim None  68 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  46.5 (-116) -> 40.5 (132)  pin O/U None/None  lim None  68 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Houston Texans         1.5 (-148) -> -1.5 (138)  pin O/U None/None  lim None  68 chg
