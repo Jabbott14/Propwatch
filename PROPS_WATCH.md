@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-20T10:02Z by `props.py` in GitHub Actions. No Claude session.
 
 8133 FanDuel prop/period markets tracked this week; 1430 joined to a Pinnacle number.
 
@@ -20,29 +20,31 @@ Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (42)
+## MOVING (40)
    Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Over                   10.5 (-104) -> 11.5 (-113)  pin O/U None/None  lim None  15 chg
    Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Under                  10.5 (-122) -> 11.5 (-113)  pin O/U None/None  lim None  15 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns      Over                   1.5 (-196) -> 1.5 (-190)  pin O/U None/None  lim None  14 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Under                  0.5 (210) -> 0.5 (205)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Over                   12.5 (-120) -> 10.5 (-104)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Under                  12.5 (-106) -> 10.5 (-122)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Over                   12.5 (-118) -> 10.5 (-115)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Under                  12.5 (-108) -> 10.5 (-111)  pin O/U None/None  lim None  14 chg
    Atlanta Falcons @ Washington Comma 4th Quarter Total              Under                  10.5 (-128) -> 11.5 (-110)  pin O/U None/None  lim None  14 chg
    Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Under  0.5 (194) -> 0.5 (205)  pin O/U None/None  lim None  14 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns      Under                  1.5 (150) -> 1.5 (148)  pin O/U None/None  lim None  13 chg
-   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Over                   12.5 (-120) -> 10.5 (-108)  pin O/U None/None  lim None  13 chg
-   Indianapolis Colts @ Tennessee Tit 1st Half TEN Titans Total Poin Under                  12.5 (-106) -> 10.5 (-118)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half IND Colts Total Point Over                   12.5 (-125) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half IND Colts Total Point Under                  12.5 (-102) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
    Atlanta Falcons @ Washington Comma 4th Quarter Total              Over                   10.5 (104) -> 11.5 (-110)  pin O/U None/None  lim None  13 chg
    Baltimore Ravens @ Pittsburgh Stee Jacoby Brissett - Passing TDs  Jacoby Brissett Over   0.5 (-270) -> 0.5 (-280)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit Total Points                   Over                   46.5 (-104) -> 46.5 (-110)  pin O/U None/None  lim None  12 chg
+   Indianapolis Colts @ Tennessee Tit Total Points                   Under                  46.5 (-116) -> 46.5 (-110)  pin O/U None/None  lim None  12 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Over                   10.5 (124) -> 9.5 (-154)  pin O/U None/None  lim None  12 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half PIT Steelers Total Po Under                  10.5 (-160) -> 9.5 (120)  pin O/U None/None  lim None  12 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total Touchdowns - PI Over                   0.5 (-280) -> 0.5 (-280)  pin O/U None/None  lim None  12 chg
-   Indianapolis Colts @ Tennessee Tit Total Points                   Over                   46.5 (-104) -> 46.5 (-115)  pin O/U None/None  lim None  11 chg
-   Indianapolis Colts @ Tennessee Tit Total Points                   Under                  46.5 (-116) -> 46.5 (-105)  pin O/U None/None  lim None  11 chg
    Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Over                   11.5 (-111) -> 10.5 (-111)  pin O/U None/None  lim None  11 chg
    Indianapolis Colts @ Tennessee Tit 2nd Half IND Colts Total Point Under                  11.5 (-115) -> 10.5 (-115)  pin O/U None/None  lim None  11 chg
    Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Over     77.5 (-114) -> 71.5 (-115)  pin O/U None/None  lim None  11 chg
    Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Under    77.5 (-114) -> 71.5 (-111)  pin O/U None/None  lim None  11 chg
-   Cleveland Browns @ New York Giants Cam Skattebo - Rushing + Recei Cam Skattebo Over      62.5 (-114) -> 63.5 (-111)  pin O/U None/None  lim None  7 chg
-   Cleveland Browns @ New York Giants Cam Skattebo - Rushing + Recei Cam Skattebo Under     62.5 (-114) -> 63.5 (-115)  pin O/U None/None  lim None  7 chg
    Atlanta Falcons @ Washington Comma Andy Dalton - Passing TDs      Andy Dalton Over       0.5 (-275) -> 1.5 (195)  pin O/U None/None  lim None  7 chg
    Atlanta Falcons @ Washington Comma Total Points                   Over                   40.5 (-105) -> 42.5 (-115)  pin O/U None/None  lim None  6 chg
    Atlanta Falcons @ Washington Comma Total Points                   Under                  40.5 (-115) -> 42.5 (-105)  pin O/U None/None  lim None  6 chg
@@ -59,18 +61,19 @@ Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -5.5 (100) -> -4.5 (-110)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Denver Broncos     Total Points                   Over                   47.5 (-105) -> 48.5 (-110)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Denver Broncos     Total Points                   Under                  47.5 (-115) -> 48.5 (-110)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Over      49.5 (-115) -> 50.5 (-113)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Under     49.5 (-111) -> 50.5 (-113)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Minnesota Vikings  Jordan Mason - Receiving Yds   Jordan Mason Over      1.5 (-113) -> 2.5 (-113)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Minnesota Vikings  Jordan Mason - Receiving Yds   Jordan Mason Under     1.5 (-113) -> 2.5 (-113)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (20)
+## HELD, JUICE DRIFTING (25)
+   Indianapolis Colts @ Tennessee Tit 1st Half Total Touchdowns      Under                  2.5 (112) -> 2.5 (-116)  pin O/U None/None  lim None  15 chg
    Atlanta Falcons @ Washington Comma 1st Half ATL Falcons Total Poi Over                   7.5 (-111) -> 9.5 (-118)  pin O/U None/None  lim None  15 chg
    Atlanta Falcons @ Washington Comma 1st Half ATL Falcons Total Poi Under                  7.5 (-115) -> 9.5 (-108)  pin O/U None/None  lim None  15 chg
-   Indianapolis Colts @ Tennessee Tit 1st Half Total Touchdowns      Under                  2.5 (112) -> 2.5 (-110)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half Total Touchdowns      Over                   2.5 (-142) -> 2.5 (-110)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-225) -> 1.5 (-225)  pin O/U None/None  lim None  14 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half Total                 Under                  24.5 (-120) -> 23.5 (-115)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (164) -> 1.5 (168)  pin O/U None/None  lim None  13 chg
+   Indianapolis Colts @ Tennessee Tit 1st Half Total                 Over                   24.5 (100) -> 23.5 (-105)  pin O/U None/None  lim None  11 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total                 Over                   19.5 (-125) -> 19.5 (-115)  pin O/U None/None  lim None  7 chg
    Baltimore Ravens @ Pittsburgh Stee 1st Half Total                 Under                  19.5 (105) -> 19.5 (-105)  pin O/U None/None  lim None  7 chg
-   Indianapolis Colts @ Tennessee Tit Game Specials - Touchdowns     1+ TDs to be Scored in 0 (125) -> 0 (145)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Tennessee Tit Game Specials - Touchdowns     1+ TDs to be Scored in 0 (125) -> 0 (150)  pin O/U None/None  lim None  5 chg
    Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Green Bay Packers by 1 0 (230) -> 0 (230)  pin O/U None/None  lim None  3 chg
    Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Green Bay Packers 14+  0 (1200) -> 0 (1300)  pin O/U None/None  lim None  3 chg
    Green Bay Packers @ Chicago Bears  Winning Margin (4-Way)         Chicago Bears by 1-13  0 (105) -> 0 (105)  pin O/U None/None  lim None  3 chg
@@ -86,7 +89,7 @@ Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
    Buffalo Bills @ Denver Broncos     Moneyline                      Buffalo Bills          0 (-152) -> 0 (-148)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Denver Broncos     Moneyline                      Denver Broncos         0 (128) -> 0 (126)  pin O/U None/None  lim None  3 chg
 
-## RETRACED (214)
+## RETRACED (212)
    Seattle Seahawks @ Philadelphia Ea 4th Quarter Total              Under                  9.5 (110) -> 10.5 (-112)  pin O/U None/None  lim None  43 chg
    Seattle Seahawks @ Philadelphia Ea 2nd Half PHI Eagles Total Poin Under                  6.5 (102) -> 10.5 (-125)  pin O/U None/None  lim None  42 chg
    Seattle Seahawks @ Philadelphia Ea 2nd Half PHI Eagles Total Poin Over                   6.5 (-130) -> 10.5 (-106)  pin O/U None/None  lim None  41 chg
@@ -143,9 +146,9 @@ Generated 2026-12-20T09:01Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Carolina Pant Jonathon Brooks - Rushing + Re Jonathon Brooks Under  24.5 (-113) -> 22.5 (-108)  pin O/U None/None  lim None  14 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing + Rec Saquon Barkley Over    54.5 (-114) -> 53.5 (-113)  pin O/U None/None  lim None  14 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing + Rec Saquon Barkley Under   54.5 (-114) -> 53.5 (-115)  pin O/U None/None  lim None  14 chg
-   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Over                   12.5 (-118) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
-   Indianapolis Colts @ Tennessee Tit 2nd Half TEN Titans Total Poin Under                  12.5 (-108) -> 11.5 (-113)  pin O/U None/None  lim None  13 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing Yds   Saquon Barkley Over    47.5 (-114) -> 48.5 (None)  pin O/U None/None  lim None  13 chg
    Seattle Seahawks @ Philadelphia Ea Saquon Barkley - Rushing Yds   Saquon Barkley Under   47.5 (-114) -> 48.5 (None)  pin O/U None/None  lim None  13 chg
+   Cincinnati Bengals @ Carolina Pant Jonathon Brooks - Rushing + Re Jonathon Brooks Over   24.5 (-115) -> 22.5 (-118)  pin O/U None/None  lim None  13 chg
+   Cincinnati Bengals @ Carolina Pant Chase Brown - Rushing + Receiv Chase Brown Over       76.5 (-115) -> 88.5 (-115)  pin O/U None/None  lim None  13 chg
 
 ```
