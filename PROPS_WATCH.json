@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T11:02Z",
+ "generated": "2026-12-20T11:14Z",
  "markets_tracked": 8133,
  "pinnacle_joined": 1430,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 34,
+  "MOVING": 32,
   "HELD, JUICE DRIFTING": 9,
   "RETRACED": 212
  },
@@ -427,36 +427,6 @@
     "changes": 6,
     "first": "2026-12-16T1438Z",
     "last": "2026-12-20T0835Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-    "market": "Cade Otton - Receiving Yds",
-    "runner": "Cade Otton Over",
-    "open": 31.5,
-    "open_odds": -114,
-    "now": 30.5,
-    "now_odds": -113,
-    "changes": 5,
-    "first": "2026-12-17T1241Z",
-    "last": "2026-12-20T0814Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-    "market": "Cade Otton - Receiving Yds",
-    "runner": "Cade Otton Under",
-    "open": 31.5,
-    "open_odds": -114,
-    "now": 30.5,
-    "now_odds": -113,
-    "changes": 5,
-    "first": "2026-12-17T1241Z",
-    "last": "2026-12-20T0814Z",
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null

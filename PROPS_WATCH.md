@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-20T11:02Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-20T11:14Z by `props.py` in GitHub Actions. No Claude session.
 
 8133 FanDuel prop/period markets tracked this week; 1430 joined to a Pinnacle number.
 
@@ -20,7 +20,7 @@ Generated 2026-12-20T11:02Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (34)
+## MOVING (32)
    Atlanta Falcons @ Washington Comma Bijan Robinson - Rushing + Rec Bijan Robinson Under   117.5 (-114) -> 104.5 (-113)  pin O/U None/None  lim None  17 chg
    Atlanta Falcons @ Washington Comma Bijan Robinson - Rushing + Rec Bijan Robinson Over    117.5 (-114) -> 104.5 (-113)  pin O/U None/None  lim None  16 chg
    Atlanta Falcons @ Washington Comma 2nd Half WAS Commanders Total  Over                   10.5 (-104) -> 11.5 (-113)  pin O/U None/None  lim None  15 chg
@@ -49,8 +49,6 @@ Generated 2026-12-20T11:02Z by `props.py` in GitHub Actions. No Claude session.
    Baltimore Ravens @ Pittsburgh Stee Derrick Henry - Rushing + Rece Derrick Henry Under    77.5 (-114) -> 71.5 (-111)  pin O/U None/None  lim None  11 chg
    Atlanta Falcons @ Washington Comma Andy Dalton - Passing TDs      Andy Dalton Over       0.5 (-275) -> 1.5 (195)  pin O/U None/None  lim None  7 chg
    Atlanta Falcons @ Washington Comma Andy Dalton - Passing TDs      Andy Dalton Under      0.5 (198) -> 1.5 (-265)  pin O/U None/None  lim None  6 chg
-   New Orleans Saints @ Tampa Bay Buc Cade Otton - Receiving Yds     Cade Otton Over        31.5 (-114) -> 30.5 (-113)  pin O/U None/None  lim None  5 chg
-   New Orleans Saints @ Tampa Bay Buc Cade Otton - Receiving Yds     Cade Otton Under       31.5 (-114) -> 30.5 (-113)  pin O/U None/None  lim None  5 chg
    Indianapolis Colts @ Tennessee Tit 2nd Half Total                 Over                   23.5 (-110) -> 22.5 (-120)  pin O/U None/None  lim None  3 chg
    Indianapolis Colts @ Tennessee Tit 2nd Half Total                 Under                  23.5 (-110) -> 22.5 (100)  pin O/U None/None  lim None  3 chg
    Atlanta Falcons @ Washington Comma 1st Half Total                 Over                   20.5 (105) -> 21.5 (-110)  pin O/U None/None  lim None  3 chg
