@@ -61,7 +61,7 @@
   "home": "Washington Huskies",
   "home_abbr": "WASH",
   "hs": 70,
-  "neutral": false,
+  "neutral": true,
   "ot": false
  },
  "401909768": {
