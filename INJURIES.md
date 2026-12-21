@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-21 16:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -20,7 +20,7 @@ Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Minnesota Vikings: **Max Brosmer** -- Out (Brosmer (coach's decision) is inactive but serving as Minnesota's emergency No. 3 quarterback for Sunday night's matchup with the Lions.)
 - Minnesota Vikings: **Carson Wentz** -- Out (Wentz (back) has been ruled out ahead of Sunday night's game against the Lions.)
 - New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.)
-- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports.)
+- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (inactive)
 - Philadelphia Eagles: **Cole Payton** -- Out (Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.)
 - Philadelphia Eagles: **Joe Milton III** -- Doubtful (Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports.)
@@ -94,7 +94,7 @@ Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Devin Cochran | OT | Out | inactive |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) is officially listed as out for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
-| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. |
+| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Lions head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) doesn't appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. |
 | Green Bay Packers | MarShawn Lloyd | RB | Out | Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports. |
 | Green Bay Packers | Tanner Arkin | TE | Out | Arkin (coach's decision) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports. |
 | Green Bay Packers | Jager Burton | C | Out | inactive |
@@ -145,9 +145,9 @@ Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
-| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs. |
+| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been downgraded to out for Monday's game against the Chiefs. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
-| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports. |
+| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports. |
 | New England Patriots | DeMario Douglas | WR | Questionable | Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs. |
 | New Orleans Saints | Tyler Shough | QB | Out | inactive |
 | New Orleans Saints | Bryce Lance | WR | Out | Lance (coach's decision) is inactive for Sunday's game against the Buccaneers. |
@@ -191,7 +191,7 @@ Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kameron Johnson | WR | Questionable | Johnson (ankle) left the field on a cart during Sunday's loss to New Orleans, Greg Auman of Fox Sports reports. |
 | Tennessee Titans | Chandler Zavala | G | Out | Zavala (coach's decision) is a healthy inactive for Sunday's game against the Colts. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Tate was diagnosed Monday with a low-grade ankle sprain and is expected to be viewed as week-to-week, Adam Schefter of ESPN reports. |
 | Washington Commanders | Athan Kaliakmanis | QB | Out | Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday. |
 | Washington Commanders | Robert Henry Jr. | RB | Out | inactive |
 | Washington Commanders | Esa Pole | OT | Out | inactive |
