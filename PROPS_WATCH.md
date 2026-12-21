@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T00:33Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T03:24Z by `props.py` in GitHub Actions. No Claude session.
 
-10506 FanDuel prop/period markets tracked this week; 2293 joined to a Pinnacle number.
+11239 FanDuel prop/period markets tracked this week; 2477 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,131 +20,131 @@ Generated 2026-12-21T00:33Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (158)
-   Baltimore Ravens @ Pittsburgh Stee Total Points                   Over                   39.5 (-110) -> 26.5 (360)  pin O/U None/None  lim None  64 chg
-   Baltimore Ravens @ Pittsburgh Stee Total Points                   Under                  39.5 (-110) -> 26.5 (-600)  pin O/U None/None  lim None  63 chg
-   New York Jets @ Arizona Cardinals  2nd Half ARI Cardinals Total P Over                   9.5 (-140) -> 13.5 (-198)  pin O/U None/None  lim None  43 chg
-   New York Jets @ Arizona Cardinals  2nd Half ARI Cardinals Total P Under                  9.5 (110) -> 13.5 (146)  pin O/U None/None  lim None  42 chg
-   New York Jets @ Arizona Cardinals  2nd Half Total                 Over                   21.5 (-110) -> 32.5 (-110)  pin O/U None/None  lim None  34 chg
-   New York Jets @ Arizona Cardinals  2nd Half Total                 Under                  21.5 (-110) -> 32.5 (-120)  pin O/U None/None  lim None  34 chg
-   Denver Broncos @ Las Vegas Raiders Bo Nix - Passing TDs           Bo Nix Under           1.5 (102) -> 2.5 (-114)  pin O/U None/None  lim None  33 chg
-   Denver Broncos @ Las Vegas Raiders Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (-174) -> 2.5 (-320)  pin O/U None/None  lim None  33 chg
-   Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Passing TDs     Dak Prescott Over      1.5 (-140) -> 0.5 (168)  pin O/U None/None  lim None  32 chg
-   Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Passing TDs     Dak Prescott Under     1.5 (106) -> 0.5 (-230)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders Bo Nix - Passing TDs           Bo Nix Over            1.5 (-136) -> 2.5 (-114)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders Fernando Mendoza - Passing TDs Fernando Mendoza Over  1.5 (128) -> 2.5 (225)  pin O/U None/None  lim None  32 chg
-   New York Jets @ Arizona Cardinals  Trey McBride - Receiving Yds   Trey McBride Under     64.5 (-114) -> 64.5 (-114)  pin O/U None/None  lim None  32 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half LA Rams Total Points  Over                   13.5 (-128) -> 22.5 (-160)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half LA Rams Total Points  Under                  13.5 (100) -> 22.5 (120)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  Geno Smith - Passing TDs       Geno Smith Over        1.5 (-128) -> 2.5 (260)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  Trey McBride - Receiving Yds   Trey McBride Over      64.5 (-114) -> 64.5 (-114)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  4th Quarter Total              Over                   14.5 (106) -> 20.5 (-132)  pin O/U None/None  lim None  30 chg
-   Dallas Cowboys @ Los Angeles Rams  Blake Corum - Rushing Yds      Blake Corum Over       97.5 (-114) -> 135.5 (-114)  pin O/U None/None  lim None  30 chg
-   Dallas Cowboys @ Los Angeles Rams  Blake Corum - Rushing Yds      Blake Corum Under      97.5 (-114) -> 135.5 (-114)  pin O/U None/None  lim None  30 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Total              Under                  12.5 (100) -> 11.5 (-120)  pin O/U None/None  lim None  29 chg
-   Denver Broncos @ Las Vegas Raiders 2nd Half Spread                Denver Broncos         -2.5 (-120) -> -1.5 (164)  pin O/U None/None  lim None  29 chg
-   Denver Broncos @ Las Vegas Raiders 2nd Half Spread                Las Vegas Raiders      2.5 (100) -> 1.5 (-225)  pin O/U None/None  lim None  29 chg
-   Dallas Cowboys @ Los Angeles Rams  Total Points                   Under                  51.5 (-115) -> 56.5 (102)  pin O/U None/None  lim None  29 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half DAL Cowboys Total Poi Over                   10.5 (-115) -> 13.5 (-106)  pin O/U None/None  lim None  29 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half DAL Cowboys Total Poi Under                  10.5 (-111) -> 13.5 (-125)  pin O/U None/None  lim None  29 chg
-   New York Jets @ Arizona Cardinals  Geno Smith - Passing TDs       Geno Smith Under       1.5 (-104) -> 2.5 (-380)  pin O/U None/None  lim None  29 chg
-   New York Jets @ Arizona Cardinals  Harrison Wallace III - Total R Harrison Wallace III O 4.5 (134) -> 5.5 (-112)  pin O/U None/None  lim None  29 chg
-   New York Jets @ Arizona Cardinals  Harrison Wallace III - Total R Harrison Wallace III U 4.5 (-180) -> 5.5 (-118)  pin O/U None/None  lim None  29 chg
-   New York Jets @ Arizona Cardinals  Kedon Slovis - Passing TDs     Kedon Slovis Under     1.5 (-225) -> 0.5 (None)  pin O/U None/None  lim None  29 chg
-   Dallas Cowboys @ Los Angeles Rams  4th Quarter Total              Under                  14.5 (-128) -> 20.5 (-102)  pin O/U None/None  lim None  28 chg
-   Dallas Cowboys @ Los Angeles Rams  Total Points                   Over                   51.5 (-105) -> 56.5 (-136)  pin O/U None/None  lim None  28 chg
-   Dallas Cowboys @ Los Angeles Rams  Tyler Higbee - Total Reception Tyler Higbee Over      3.5 (-154) -> 1.5 (102)  pin O/U None/None  lim None  28 chg
-   Dallas Cowboys @ Los Angeles Rams  Tyler Higbee - Total Reception Tyler Higbee Under     3.5 (116) -> 1.5 (-136)  pin O/U None/None  lim None  28 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Receiving Yds    Simi Fehoko Over       20.5 (-114) -> 6.5 (162)  pin O/U None/None  lim None  28 chg
-   New York Jets @ Arizona Cardinals  Simi Fehoko - Receiving Yds    Simi Fehoko Under      20.5 (-114) -> 6.5 (-220)  pin O/U None/None  lim None  28 chg
-   Dallas Cowboys @ Los Angeles Rams  Matthew Stafford - Passing Yds Matthew Stafford Over  231.5 (-114) -> 175.5 (116)  pin O/U None/None  lim None  27 chg
-   Dallas Cowboys @ Los Angeles Rams  Matthew Stafford - Passing Yds Matthew Stafford Under 231.5 (-114) -> 175.5 (-154)  pin O/U None/None  lim None  27 chg
-   Dallas Cowboys @ Los Angeles Rams  CeeDee Lamb - Receiving Yds    CeeDee Lamb Over       90.5 (-114) -> 28.5 (-110)  pin O/U None/None  lim None  27 chg
-   Dallas Cowboys @ Los Angeles Rams  CeeDee Lamb - Receiving Yds    CeeDee Lamb Under      90.5 (-114) -> 28.5 (-120)  pin O/U None/None  lim None  27 chg
-   Dallas Cowboys @ Los Angeles Rams  Konata Mumpfield - Receiving Y Konata Mumpfield Over  50.5 (-114) -> 42.5 (188)  pin O/U None/None  lim None  27 chg
-   Dallas Cowboys @ Los Angeles Rams  Konata Mumpfield - Receiving Y Konata Mumpfield Under 50.5 (-114) -> 42.5 (-260)  pin O/U None/None  lim None  27 chg
-   New York Jets @ Arizona Cardinals  Kedon Slovis - Passing TDs     Kedon Slovis Over      1.5 (164) -> 0.5 (None)  pin O/U None/None  lim None  27 chg
-   New York Jets @ Arizona Cardinals  1st Half ARI Cardinals Total P Under                  9.5 (116) -> 3.5 (-122)  pin O/U None/None  lim None  26 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half Total                 Over                   24.5 (-110) -> 33.5 (104)  pin O/U None/None  lim None  26 chg
-   Dallas Cowboys @ Los Angeles Rams  CeeDee Lamb - Total Receptions CeeDee Lamb Over       7.5 (-110) -> 2.5 (100)  pin O/U None/None  lim None  26 chg
-   Dallas Cowboys @ Los Angeles Rams  CeeDee Lamb - Total Receptions CeeDee Lamb Under      7.5 (-120) -> 2.5 (-132)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Pat Bryant - Total Receptions  Pat Bryant Over        3.5 (-108) -> 8.5 (122)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Pat Bryant - Total Receptions  Pat Bryant Under       3.5 (-122) -> 8.5 (-162)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Total Receptio Jaylen Waddle Over     3.5 (-130) -> 4.5 (168)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Total Receptio Jaylen Waddle Under    3.5 (-102) -> 4.5 (-230)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Brock Bowers - Total Reception Brock Bowers Over      5.5 (106) -> 7.5 (104)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Brock Bowers - Total Reception Brock Bowers Under     5.5 (-140) -> 7.5 (-144)  pin O/U None/None  lim None  26 chg
-   Denver Broncos @ Las Vegas Raiders Adam Trautman - Total Receptio Adam Trautman Over     1.5 (116) -> 3.5 (140)  pin O/U None/None  lim None  26 chg
-   New York Jets @ Arizona Cardinals  1st Half ARI Cardinals Total P Over                   9.5 (-148) -> 3.5 (-108)  pin O/U None/None  lim None  25 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Total              Over                   12.5 (-122) -> 11.5 (-110)  pin O/U None/None  lim None  25 chg
-   Dallas Cowboys @ Los Angeles Rams  Colby Parkinson - Total Recept Colby Parkinson Over   3.5 (-102) -> 7.5 (194)  pin O/U None/None  lim None  25 chg
-   Dallas Cowboys @ Los Angeles Rams  Colby Parkinson - Total Recept Colby Parkinson Under  3.5 (-130) -> 7.5 (-270)  pin O/U None/None  lim None  25 chg
-   Dallas Cowboys @ Los Angeles Rams  Tyler Higbee - Receiving Yds   Tyler Higbee Under     38.5 (-114) -> 4.5 (-136)  pin O/U None/None  lim None  25 chg
-   Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Rushing Yds     Dak Prescott Over      10.5 (-114) -> 20.5 (178)  pin O/U None/None  lim None  25 chg
+## MOVING (86)
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Passing TDs       Jared Goff Under       1.5 (-168) -> 0.5 (-320)  pin O/U None/None  lim None  26 chg
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Passing TDs       Jared Goff Over        1.5 (126) -> 0.5 (225)  pin O/U None/None  lim None  25 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half MIN Vikings Total Poi Over                   12.5 (-113) -> 10.5 (114)  pin O/U None/None  lim None  23 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half MIN Vikings Total Poi Under                  12.5 (-113) -> 10.5 (-152)  pin O/U None/None  lim None  23 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Spread                Minnesota Vikings      -1.5 (-110) -> 3.5 (-128)  pin O/U None/None  lim None  20 chg
+   Detroit Lions @ Minnesota Vikings  4th Quarter Spread             Detroit Lions          1.5 (-144) -> 3.5 (-126)  pin O/U None/None  lim None  19 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Spread                Detroit Lions          1.5 (-110) -> -3.5 (-104)  pin O/U None/None  lim None  19 chg
+   Detroit Lions @ Minnesota Vikings  4th Quarter Spread             Minnesota Vikings      -1.5 (118) -> -3.5 (-108)  pin O/U None/None  lim None  17 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half DET Lions Total Point Over                   9.5 (-142) -> 13.5 (-125)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half DET Lions Total Point Under                  9.5 (112) -> 13.5 (-106)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Over      49.5 (-115) -> 48.5 (None)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  Cody White - Receiving Yds     Cody White Under       7.5 (-114) -> 16.5 (-235)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  Cody White - Receiving Yds     Cody White Over        7.5 (-114) -> 16.5 (172)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Spread                Detroit Lions          1.5 (-110) -> -3.5 (106)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  Total Points                   Over                   45.5 (-105) -> 43.5 (-108)  pin O/U None/None  lim None  13 chg
+   Detroit Lions @ Minnesota Vikings  Total Points                   Under                  45.5 (-115) -> 43.5 (-122)  pin O/U None/None  lim None  13 chg
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Passing Yds       Jared Goff Over        241.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  12 chg
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Passing Yds       Jared Goff Under       241.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  12 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Spread                Minnesota Vikings      -1.5 (-110) -> 3.5 (-142)  pin O/U None/None  lim None  12 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing + Recei Jordan Mason Under     49.5 (-111) -> 48.5 (None)  pin O/U None/None  lim None  12 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      88.5 (-114) -> 155.5 (-118)  pin O/U None/None  lim None  10 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     88.5 (-114) -> 155.5 (-112)  pin O/U None/None  lim None  10 chg
+   New England Patriots @ Kansas City 2nd Half Total                 Over                   17.5 (-105) -> 17.5 (100)  pin O/U None/None  lim None  9 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Total                 Over                   22.5 (-110) -> 23.5 (-110)  pin O/U None/None  lim None  8 chg
+   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Total Recepti T.J. Hockenson Over    4.5 (116) -> 3.5 (-205)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Total Recepti T.J. Hockenson Under   4.5 (-154) -> 3.5 (152)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Over      15.5 (-114) -> 8.5 (134)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Under     15.5 (-114) -> 8.5 (-180)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Receiving Yds T.J. Hockenson Over    42.5 (-114) -> 30.5 (-118)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   42.5 (-114) -> 30.5 (-112)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Sam LaPorta - Total Receptions Sam LaPorta Over       3.5 (-144) -> 4.5 (-240)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Sam LaPorta - Total Receptions Sam LaPorta Under      3.5 (108) -> 4.5 (174)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Sam LaPorta - Receiving Yds    Sam LaPorta Over       41.5 (-114) -> 20.5 (-118)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Sam LaPorta - Receiving Yds    Sam LaPorta Under      41.5 (-114) -> 20.5 (-112)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Total                 Under                  22.5 (-110) -> 23.5 (-120)  pin O/U None/None  lim None  7 chg
+   New England Patriots @ Kansas City 2nd Half Total                 Under                  17.5 (-115) -> 17.5 (-120)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Receiving Yds    Aaron Jones Over       12.5 (-114) -> 5.5 (-122)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Receiving Yds    Aaron Jones Under      12.5 (-114) -> 5.5 (-108)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Total Reception Jahmyr Gibbs Over      3.5 (102) -> 2.5 (-250)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Total Reception Jahmyr Gibbs Under     3.5 (-136) -> 2.5 (182)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Ben Yurosek - Receiving Yds    Ben Yurosek Over       5.5 (-114) -> 0.5 (162)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Ben Yurosek - Receiving Yds    Ben Yurosek Under      5.5 (-114) -> 0.5 (-220)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (100) -> 5.5 (-114)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (-132) -> 5.5 (-114)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Over      23.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Under     23.5 (-114) -> 19.5 (-118)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing Yds     Jordan Mason Over      44.5 (-114) -> 18.5 (-122)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jordan Mason - Rushing Yds     Jordan Mason Under     44.5 (-114) -> 18.5 (-108)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Rushing Yds      Aaron Jones Over       32.5 (-114) -> 38.5 (-112)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Rushing Yds      Aaron Jones Under      32.5 (-114) -> 38.5 (-118)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Minnesota Vikings  Jameson Williams - Total Recep Jameson Williams Over  3.5 (-144) -> 6.5 (158)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Minnesota Vikings  Jameson Williams - Total Recep Jameson Williams Under 3.5 (108) -> 6.5 (-215)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Rushing Yds       Jared Goff Over        2.5 (-114) -> 0.5 (116)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Minnesota Vikings  Jared Goff - Rushing Yds       Jared Goff Under       2.5 (-114) -> 0.5 (-154)  pin O/U None/None  lim None  5 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Over                   48.5 (-115) -> 48.5 (-110)  pin O/U None/None  lim None  5 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Under                  48.5 (-105) -> 48.5 (-110)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Minnesota Vikings  Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 72.5 (-114) -> 83.5 (-112)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Minnesota Vikings  Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 72.5 (-114) -> 83.5 (-118)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Total Receptions Aaron Jones Over       2.5 (152) -> 1.5 (172)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Minnesota Vikings  Aaron Jones - Total Receptions Aaron Jones Under      2.5 (-205) -> 1.5 (-235)  pin O/U None/None  lim None  4 chg
 
-## HELD, JUICE DRIFTING (433)
-   Baltimore Ravens @ Pittsburgh Stee Moneyline                      Baltimore Ravens       0 (120) -> 0 (900)  pin O/U None/None  lim None  65 chg
-   Baltimore Ravens @ Pittsburgh Stee Moneyline                      Pittsburgh Steelers    0 (-142) -> 0 (-2500)  pin O/U None/None  lim None  64 chg
-   New York Jets @ Arizona Cardinals  3rd ARI Cardinals TD Scorer    Trey McBride           0 (310) -> 0 (1600)  pin O/U 0.5/0.5  lim 500  51 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Spread             Arizona Cardinals      1.5 (-148) -> 1.5 (-1000)  pin O/U None/None  lim None  49 chg
-   New York Jets @ Arizona Cardinals  2nd Half Winner                New York Jets          0 (-144) -> 0 (-600)  pin O/U None/None  lim None  49 chg
-   New York Jets @ Arizona Cardinals  2nd Half Winner                Arizona Cardinals      0 (122) -> 0 (370)  pin O/U None/None  lim None  47 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Winner             New York Jets          0 (-132) -> 0 (-550)  pin O/U None/None  lim None  46 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Spread             New York Jets          -1.5 (122) -> -1.5 (520)  pin O/U None/None  lim None  45 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Winner             Arizona Cardinals      0 (108) -> 0 (340)  pin O/U None/None  lim None  44 chg
-   New York Jets @ Arizona Cardinals  Moneyline                      Arizona Cardinals      0 (150) -> 0 (10000)  pin O/U None/None  lim None  42 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Winner (3-Way)     New York Jets          0 (-105) -> 0 (-500)  pin O/U None/None  lim None  40 chg
-   New York Jets @ Arizona Cardinals  4th NY Jets TD Scorer          Breece Hall            0 (350) -> 0 (700)  pin O/U 0.5/0.5  lim 500  39 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Tyler Allgeier         0 (105) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  38 chg
-   New York Jets @ Arizona Cardinals  Moneyline                      New York Jets          0 (-178) -> 0 (-50000)  pin O/U None/None  lim None  37 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Harrison Wallace III   0 (310) -> 0 (260)  pin O/U None/None  lim None  37 chg
-   New York Jets @ Arizona Cardinals  4th Quarter Winner (3-Way)     Arizona Cardinals      0 (130) -> 0 (340)  pin O/U None/None  lim None  36 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           CeeDee Lamb            0 (-130) -> 0 (3000)  pin O/U None/None  lim None  36 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Denver Broncos         -1.5 (102) -> -1.5 (156)  pin O/U None/None  lim None  35 chg
-   New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Braelon Allen          0 (470) -> 0 (650)  pin O/U 0.5/0.5  lim 500  35 chg
-   New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Isaiah Davis           0 (8000) -> 0 (2000)  pin O/U None/None  lim None  35 chg
-   Denver Broncos @ Las Vegas Raiders 2nd Half Winner                Las Vegas Raiders      0 (156) -> 0 (-110)  pin O/U None/None  lim None  34 chg
-   Dallas Cowboys @ Los Angeles Rams  Matthew Stafford - Passing TDs Matthew Stafford Over  1.5 (-148) -> 1.5 (182)  pin O/U None/None  lim None  34 chg
-   Dallas Cowboys @ Los Angeles Rams  5th LA Rams TD Scorer          Blake Corum            0 (160) -> 0 (950)  pin O/U 0.5/0.5  lim 500  34 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Simi Fehoko            0 (410) -> 0 (3000)  pin O/U None/None  lim None  34 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Isaiah Williams        0 (1200) -> 0 (5000)  pin O/U None/None  lim None  34 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Winner             Denver Broncos         0 (-164) -> 0 (-126)  pin O/U None/None  lim None  33 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Winner             Las Vegas Raiders      0 (134) -> 0 (-106)  pin O/U None/None  lim None  33 chg
-   Dallas Cowboys @ Los Angeles Rams  2nd Half Winner                Dallas Cowboys         0 (142) -> 0 (11000)  pin O/U None/None  lim None  33 chg
-   Dallas Cowboys @ Los Angeles Rams  Matthew Stafford - Passing TDs Matthew Stafford Under 1.5 (112) -> 1.5 (-250)  pin O/U None/None  lim None  33 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Rushing Yards             Blake Corum            0 (-260) -> 0 (-10000)  pin O/U None/None  lim None  33 chg
-   Denver Broncos @ Las Vegas Raiders To Score 2+ Touchdowns         Jonah Coleman          0 (430) -> 0 (600)  pin O/U 0.5/0.5  lim 500  33 chg
-   Denver Broncos @ Las Vegas Raiders Most Receiving Yards           Pat Bryant             0 (410) -> 0 (120)  pin O/U None/None  lim None  33 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Jeremy Ruckert         0 (1600) -> 0 (4500)  pin O/U None/None  lim None  33 chg
-   New York Jets @ Arizona Cardinals  3rd ARI Cardinals TD Scorer    Tyler Allgeier         0 (260) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  33 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Las Vegas Raiders      1.5 (-124) -> 1.5 (-215)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Winner (3-Way)     Las Vegas Raiders      0 (160) -> 0 (100)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders Moneyline                      Denver Broncos         0 (-295) -> 0 (172)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders Moneyline                      Las Vegas Raiders      0 (240) -> 0 (-225)  pin O/U None/None  lim None  32 chg
-   Dallas Cowboys @ Los Angeles Rams  Moneyline                      Los Angeles Rams       0 (-215) -> 0 (-3500)  pin O/U None/None  lim None  32 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Passing Yards             Matthew Stafford       0 (144) -> 0 (350)  pin O/U None/None  lim None  32 chg
-   Dallas Cowboys @ Los Angeles Rams  Any Time Touchdown Scorer      Ryan Flournoy          0 (350) -> 0 (1700)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders Any Time Touchdown Scorer      Bo Nix                 0 (400) -> 0 (1700)  pin O/U 1.5/1.5  lim 500  32 chg
-   Denver Broncos @ Las Vegas Raiders Most Passing Yards             Bo Nix                 0 (-295) -> 0 (-7000)  pin O/U None/None  lim None  32 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Evan Hull              0 (700) -> 0 (5500)  pin O/U None/None  lim None  32 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Elijah Higgins         0 (850) -> 0 (4500)  pin O/U None/None  lim None  32 chg
-   Denver Broncos @ Las Vegas Raiders 2nd Half Winner                Denver Broncos         0 (-184) -> 0 (-120)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  Moneyline                      Dallas Cowboys         0 (180) -> 0 (1060)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  4th Quarter Winner             Dallas Cowboys         0 (116) -> 0 (-650)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  4th Quarter Winner             Los Angeles Rams       0 (-142) -> 0 (400)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Passing Yards             Dak Prescott           0 (-188) -> 0 (-530)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           George Pickens         0 (270) -> 0 (-1000)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Rushing Yards             Javonte Williams       0 (220) -> 0 (2200)  pin O/U None/None  lim None  31 chg
-   Dallas Cowboys @ Los Angeles Rams  8th Touchdown Scorer           Colby Parkinson        0 (1800) -> 0 (10000)  pin O/U None/None  lim None  31 chg
-   Denver Broncos @ Las Vegas Raiders Any Time Touchdown Scorer      Evan Engram            0 (340) -> 0 (1200)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  To Score 2+ Touchdowns         Garrett Wilson         0 (1200) -> 0 (10000)  pin O/U 0.5/0.5  lim 500  31 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Omar Cooper Jr.        0 (280) -> 0 (4500)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Garrett Wilson         0 (460) -> 0 (3000)  pin O/U 0.5/0.5  lim 500  31 chg
-   New York Jets @ Arizona Cardinals  7th Touchdown Scorer           Mason Taylor           0 (1800) -> 0 (6000)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  1st Half Total Touchdowns      Under                  2.5 (-134) -> 1.5 (198)  pin O/U None/None  lim None  30 chg
-   Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           Colby Parkinson        0 (4500) -> 0 (1100)  pin O/U None/None  lim None  30 chg
+## HELD, JUICE DRIFTING (117)
+   Detroit Lions @ Minnesota Vikings  Kirk Cousins - Passing TDs     Kirk Cousins Under     1.5 (120) -> 1.5 (168)  pin O/U None/None  lim None  30 chg
+   Detroit Lions @ Minnesota Vikings  Kirk Cousins - Passing TDs     Kirk Cousins Over      1.5 (-160) -> 1.5 (-230)  pin O/U None/None  lim None  29 chg
+   Detroit Lions @ Minnesota Vikings  4th Touchdown Scorer           Jahmyr Gibbs           0 (390) -> 0 (600)  pin O/U 0.5/0.5  lim 3000  28 chg
+   Detroit Lions @ Minnesota Vikings  Moneyline                      Detroit Lions          0 (152) -> 0 (-220)  pin O/U None/None  lim None  27 chg
+   Detroit Lions @ Minnesota Vikings  Moneyline                      Minnesota Vikings      0 (-180) -> 0 (168)  pin O/U None/None  lim None  27 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         Justin Jefferson       0 (480) -> 0 (2000)  pin O/U 0.5/0.5  lim 2000  27 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         Jahmyr Gibbs           0 (340) -> 0 (-110)  pin O/U 0.5/0.5  lim 3000  26 chg
+   Detroit Lions @ Minnesota Vikings  Most Rushing Yards             Jordan Mason           0 (390) -> 0 (1000)  pin O/U None/None  lim None  25 chg
+   Detroit Lions @ Minnesota Vikings  Most Passing Yards             Jared Goff             0 (-120) -> 0 (480)  pin O/U None/None  lim None  23 chg
+   Detroit Lions @ Minnesota Vikings  To Score 3+ Touchdowns         Jahmyr Gibbs           0 (1800) -> 0 (230)  pin O/U 0.5/0.5  lim 3000  23 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Winner                Minnesota Vikings      0 (-152) -> 0 (330)  pin O/U None/None  lim None  22 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Rushing        Aaron Jones to record  0 (480) -> 0 (-140)  pin O/U None/None  lim None  22 chg
+   Detroit Lions @ Minnesota Vikings  Most Passing Yards             Kirk Cousins           0 (-108) -> 0 (-850)  pin O/U None/None  lim None  21 chg
+   Detroit Lions @ Minnesota Vikings  3rd DET Lions TD Scorer        Jahmyr Gibbs           0 (145) -> 0 (270)  pin O/U 0.5/0.5  lim 3000  21 chg
+   Detroit Lions @ Minnesota Vikings  2nd MIN Vikings TD Scorer      Aaron Jones            0 (500) -> 0 (650)  pin O/U 0.5/0.5  lim 1000  21 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      T.J. Hockenson         0 (180) -> 0 (410)  pin O/U 0.5/0.5  lim 1000  21 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Winner                Detroit Lions          0 (126) -> 0 (-550)  pin O/U None/None  lim None  21 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Winner                Detroit Lions          0 (128) -> 0 (-230)  pin O/U None/None  lim None  21 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Touchdowns     Aaron Jones, Jahmyr Gi 0 (440) -> 0 (300)  pin O/U None/None  lim None  21 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Aaron Jones            0 (160) -> 0 (420)  pin O/U 0.5/0.5  lim 1000  20 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Jordan Mason           0 (190) -> 0 (430)  pin O/U 0.5/0.5  lim 1000  20 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Brock Wright           0 (1600) -> 0 (3000)  pin O/U None/None  lim None  20 chg
+   Detroit Lions @ Minnesota Vikings  2nd Half Winner                Minnesota Vikings      0 (-150) -> 0 (172)  pin O/U None/None  lim None  20 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Rushing        Jahmyr Gibbs to record 0 (150) -> 0 (-120)  pin O/U None/None  lim None  20 chg
+   Detroit Lions @ Minnesota Vikings  4th Quarter Winner             Minnesota Vikings      0 (-138) -> 0 (-290)  pin O/U None/None  lim None  19 chg
+   Detroit Lions @ Minnesota Vikings  Most Receiving Yards           Justin Jefferson       0 (140) -> 0 (270)  pin O/U None/None  lim None  18 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Jared Goff             0 (1400) -> 0 (4500)  pin O/U 1.5/1.5  lim 5000  18 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         Jordan Mason           0 (1600) -> 0 (4000)  pin O/U 0.5/0.5  lim 1000  18 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Receiving      Amon-Ra St. Brown to r 0 (410) -> 0 (125)  pin O/U None/None  lim None  18 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Rushing        Jahmyr Gibbs to record 0 (-195) -> 0 (-300)  pin O/U None/None  lim None  18 chg
+   Detroit Lions @ Minnesota Vikings  4th Quarter Winner (3-Way)     Detroit Lions          0 (130) -> 0 (260)  pin O/U None/None  lim None  17 chg
+   Detroit Lions @ Minnesota Vikings  Most Receiving Yards           T.J. Hockenson         0 (1100) -> 0 (2700)  pin O/U None/None  lim None  17 chg
+   Detroit Lions @ Minnesota Vikings  3rd DET Lions TD Scorer        Amon-Ra St. Brown      0 (360) -> 0 (750)  pin O/U 0.5/0.5  lim 2000  17 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Justin Jefferson       0 (-135) -> 0 (195)  pin O/U 0.5/0.5  lim 2000  17 chg
+   Detroit Lions @ Minnesota Vikings  Most Rushing Yards             Jahmyr Gibbs           0 (-380) -> 0 (-900)  pin O/U None/None  lim None  17 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Receiving      Jameson Williams to re 0 (800) -> 0 (600)  pin O/U None/None  lim None  17 chg
+   Detroit Lions @ Minnesota Vikings  Most Receiving Yards           Jordan Addison         0 (1000) -> 0 (360)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Sam LaPorta            0 (310) -> 0 (1200)  pin O/U 0.5/0.5  lim 2000  16 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Tai Felton             0 (1000) -> 0 (6000)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Kirk Cousins           0 (1400) -> 0 (3000)  pin O/U 1.5/1.5  lim 5000  16 chg
+   Detroit Lions @ Minnesota Vikings  To Score 3+ Touchdowns         Justin Jefferson       0 (2700) -> 0 (17500)  pin O/U 0.5/0.5  lim 2000  16 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         Jordan Addison         0 (2200) -> 0 (550)  pin O/U 0.5/0.5  lim 500  16 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Receiving      Justin Jefferson to re 0 (380) -> 0 (1400)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Touchdowns     Jahmyr Gibbs, Jameson  0 (550) -> 0 (360)  pin O/U None/None  lim None  16 chg
+   Detroit Lions @ Minnesota Vikings  4th Quarter Winner             Detroit Lions          0 (112) -> 0 (205)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (135) -> 0 (210)  pin O/U 0.5/0.5  lim 2000  15 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         T.J. Hockenson         0 (1500) -> 0 (6000)  pin O/U 0.5/0.5  lim 1000  15 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Winner (3-Way)        Minnesota Vikings      0 (-125) -> 0 (400)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Total                 Over                   22.5 (-120) -> 23.5 (-138)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Total                 Under                  22.5 (100) -> 23.5 (108)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Rushing        Aaron Jones and Jahmyr 0 (3500) -> 0 (900)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Touchdowns     Amon-Ra St. Brown, Jam 0 (900) -> 0 (5500)  pin O/U None/None  lim None  15 chg
+   Detroit Lions @ Minnesota Vikings  Most Receiving Yards           Amon-Ra St. Brown      0 (230) -> 0 (150)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  3rd DET Lions TD Scorer        Sam LaPorta            0 (750) -> 0 (1300)  pin O/U 0.5/0.5  lim 2000  14 chg
+   Detroit Lions @ Minnesota Vikings  To Score 2+ Touchdowns         Amon-Ra St. Brown      0 (1000) -> 0 (2000)  pin O/U 0.5/0.5  lim 2000  14 chg
+   Detroit Lions @ Minnesota Vikings  1st Half Winner (3-Way)        Detroit Lions          0 (145) -> 0 (-280)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Receiving      Jameson Williams and J 0 (300) -> 0 (900)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  Game Specials - Receiving      Jordan Addison to reco 0 (1300) -> 0 (260)  pin O/U None/None  lim None  14 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Detroit Defense        0 (750) -> 0 (1700)  pin O/U None/None  lim None  13 chg
+   Detroit Lions @ Minnesota Vikings  Any Time Touchdown Scorer      Myles Price            0 (1000) -> 0 (3300)  pin O/U None/None  lim None  13 chg
 
-## RETRACED (598)
+## RETRACED (608)
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Houston Texans         1.5 (-156) -> -1.5 (138)  pin O/U None/None  lim None  67 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Jacksonville Jaguars   -1.5 (128) -> 1.5 (-186)  pin O/U None/None  lim None  65 chg
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  63 chg
