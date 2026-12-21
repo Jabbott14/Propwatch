@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T23:01Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T23:17Z by `props.py` in GitHub Actions. No Claude session.
 
 12545 FanDuel prop/period markets tracked this week; 2700 joined to a Pinnacle number.
 
@@ -20,29 +20,23 @@ Generated 2026-12-21T23:01Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (36)
-   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 77.5 (-115)  pin O/U None/None  lim None  28 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 74.5 (-113) -> 77.5 (-113)  pin O/U None/None  lim None  27 chg
+## MOVING (30)
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Over    31.5 (-115) -> 37.5 (-113)  pin O/U None/None  lim None  24 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Under   31.5 (-113) -> 37.5 (-113)  pin O/U None/None  lim None  22 chg
+   New England Patriots @ Kansas City Kenneth Walker III - Rushing + Kenneth Walker III Ove 109.5 (-114) -> 107.5 (-113)  pin O/U None/None  lim None  16 chg
+   New England Patriots @ Kansas City Kenneth Walker III - Rushing + Kenneth Walker III Und 109.5 (-114) -> 107.5 (-113)  pin O/U None/None  lim None  15 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing Yds   Emmett Johnson Over    14.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  6 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing Yds   Emmett Johnson Under   14.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Over       29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
    New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Under      29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Ov 18.5 (-114) -> 20.5 (-113)  pin O/U None/None  lim None  5 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Un 18.5 (-114) -> 20.5 (-113)  pin O/U None/None  lim None  5 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -7 (-115)  pin O/U None/None  lim None  4 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 7 (-105)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -1.5 (-105) -> -3 (-110)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste Spread                         Pittsburgh Steelers    1.5 (-115) -> 3 (-110)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Over                   11.5 (-110) -> 11.5 (-110)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Under                  11.5 (-110) -> 11.5 (-110)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half PIT Steelers Total Po Over                   10.5 (120) -> 9.5 (-148)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half PIT Steelers Total Po Under                  10.5 (-154) -> 9.5 (116)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Total Touchdowns - PI Over                   1.5 (194) -> 0.5 (-280)  pin O/U None/None  lim None  4 chg
-   Cincinnati Bengals @ Indianapolis  Total Points                   Over                   51.5 (-115) -> 53.5 (-110)  pin O/U None/None  lim None  3 chg
-   Cincinnati Bengals @ Indianapolis  Total Points                   Under                  51.5 (-105) -> 53.5 (-110)  pin O/U None/None  lim None  3 chg
-   Carolina Panthers @ Pittsburgh Ste Total Points                   Over                   43.5 (-105) -> 42.5 (-115)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste Total Points                   Under                  43.5 (-115) -> 42.5 (-105)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Total                 Over                   22.5 (-110) -> 21.5 (-110)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Total                 Under                  22.5 (-110) -> 21.5 (-110)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Total Touchdowns - PI Under                  1.5 (-260) -> 0.5 (205)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je Spread                         New England Patriots   3 (-105) -> 3.5 (-115)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je Spread                         New York Jets          -3 (-115) -> -3.5 (-105)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je 1st Half NE Patriots Total Poi Over                   9.5 (-108) -> 8.5 (-122)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je 1st Half NE Patriots Total Poi Under                  9.5 (-118) -> 8.5 (-104)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je 1st Half Spread                New England Patriots   1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  2 chg
+   New England Patriots @ New York Je 1st Half Spread                New York Jets          -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  2 chg
    Tennessee Titans @ Las Vegas Raide 1st Half Total                 Over                   26.5 (-110) -> 25.5 (-120)  pin O/U None/None  lim None  2 chg
    Tennessee Titans @ Las Vegas Raide 1st Half Total                 Under                  26.5 (-110) -> 25.5 (100)  pin O/U None/None  lim None  2 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 24.5 (-115)  pin O/U None/None  lim None  2 chg
@@ -58,23 +52,9 @@ Generated 2026-12-21T23:01Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City Corey Kiner - Rushing Yds      Corey Kiner Over       18.5 (-113) -> 17.5 (-113)  pin O/U None/None  lim None  2 chg
    New England Patriots @ Kansas City Corey Kiner - Rushing Yds      Corey Kiner Under      18.5 (-113) -> 17.5 (-113)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (18)
-   Carolina Panthers @ Pittsburgh Ste Moneyline                      Carolina Panthers      0 (-118) -> 0 (-158)  pin O/U None/None  lim None  6 chg
-   Carolina Panthers @ Pittsburgh Ste Moneyline                      Pittsburgh Steelers    0 (100) -> 0 (134)  pin O/U None/None  lim None  6 chg
+## HELD, JUICE DRIFTING (4)
    New England Patriots @ Kansas City Romeo Doubs - Total Receptions Romeo Doubs Under      2.5 (100) -> 2.5 (-130)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Winner                Carolina Panthers      0 (-124) -> 0 (-142)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Winner                Pittsburgh Steelers    0 (102) -> 0 (118)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Over                   9.5 (-138) -> 9.5 (-122)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Under                  9.5 (108) -> 9.5 (-104)  pin O/U None/None  lim None  4 chg
-   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      Jaylen Warren          0 (110) -> 0 (130)  pin O/U 0.5/0.5  lim 500  4 chg
-   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      Rico Dowdle            0 (210) -> 0 (250)  pin O/U 0.5/0.5  lim 1000  3 chg
    Los Angeles Rams @ Seattle Seahawk Kyren Williams - Total Recepti Kyren Williams Over    2.5 (-130) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Winner (3-Way)        Carolina Panthers      0 (-105) -> 0 (-120)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Spread                Carolina Panthers      -1.5 (115) -> -1.5 (-105)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 1st Half Spread                Pittsburgh Steelers    1.5 (-135) -> 1.5 (-115)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Carolina Panthers      -1.5 (115) -> -1.5 (100)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Winner                Carolina Panthers      0 (-120) -> 0 (-138)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Winner                Pittsburgh Steelers    0 (102) -> 0 (118)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (-146) -> 3.5 (-178)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (110) -> 3.5 (132)  pin O/U None/None  lim None  2 chg
 
