@@ -1,16 +1,16 @@
 # Propwatch watch
 
-Generated 2026-12-21T21:59Z by `watch.py`.
+Generated 2026-12-21T23:01Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-21T21:59Z
+PROPWATCH WATCH   2026-12-21T23:01Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (1)
    the setup. Only visible because the prior state was recorded.
 
-   NE@KC      total   over   public  81%/ 65% (entry 84%/79%)  37.5 (-105) -> 36.5 (-110) [held 20/421s, line 181/421s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37 $20,000  books 36.5/37  72,782 bets  2026-12-22 01:15Z
+   NE@KC      total   over   public  81%/ 67% (entry 84%/79%)  37.5 (-105) -> 36.5 (-110) [held 26/427s, line 187/427s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37 $20,000  books 36.5/37  84,959 bets  2026-12-22 01:15Z
 
 ## LOADED — one-way money, number still on its opener  (0)
    nothing has happened yet. Where to look, not what to bet.
