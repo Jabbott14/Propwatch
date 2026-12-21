@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-21 00:34 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-21 00:41 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -73,7 +73,7 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | moneyline | away **SPLIT** | +1.8 | 5-2 | 168 (+168) | 164 | 0.5 | 176 ($100,000) **retraced +2.5** |  |  | 37% / 85% | 91477 | money_delta->away (4-5 fit · 6-13 fwd); follow_move->home (17-18 fit · 34-33-1 fwd*); money_level->away (35-7 fit · 47-23-1 fwd*); sharp_gap->away (21-19 fit · 23-42-1 fwd*); money_moving->away (14-19 fit · 29-36-1 fwd*); consensus_gap->away (13-30 fit · 24-46-1 fwd*); pin_move->home (15-11 fit · 25-31 fwd*) |
+| Sun 20:20 | Detroit Lions @ Minnesota Vikings | moneyline | away **SPLIT** | +1.8 | 5-2 | 176 (+176) | 164 | 1.5 | 176 ($100,000) **retraced +2.5** |  |  | 37% / 85% | 91477 | money_delta->away (4-5 fit · 6-13 fwd); follow_move->home (17-18 fit · 34-33-1 fwd*); money_level->away (35-7 fit · 47-23-1 fwd*); sharp_gap->away (21-19 fit · 23-42-1 fwd*); money_moving->away (14-19 fit · 29-36-1 fwd*); consensus_gap->away (13-30 fit · 24-46-1 fwd*); pin_move->home (15-11 fit · 25-31 fwd*) |
 | Sun 20:20 | Detroit Lions @ Minnesota Vikings | tt_away | over | +1.1 | 1-0 | 21.5 (-104) | 20.5 | 1 | 21.5 ($3,000) |  |  | 0% / 0% | 91477 | follow_move->over (9-7 fit · 22-19 fwd*) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_away | under | +1.1 | 1-1 | 12.5 (-104) | 13.5 | 1 | 13.5 ($2,000) | +1 |  | 0% / 0% | 21598 | follow_move->under (9-7 fit · 22-19 fwd*); pin_value->over (14-12 fit · 24-24 fwd*) |
 
@@ -83,6 +83,6 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Sun 20:20 | Detroit Lions @ Minnesota Vikings | spread | home **SPLIT** | +0 | 5-2 | -3.5 (-115) | -2.5 | 1 | -4 ($100,000) | +0.5 | away 77% | 23% / 23% | 91477 | follow_move->home (16-21 fit · 26-32-1 fwd*); rlm->home (1-11 fit · 10-16-1 fwd); rlm_quiet->home (1-9 fit · 10-16-1 fwd); money_level->away (25-17 fit · 30-39-1 fwd*); money_moving->away (10-21 fit · 26-39-1 fwd*); pin_value->home (16-3 fit · 14-17 fwd*); pin_move->home (8-10 fit · 22-34 fwd*) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | moneyline | away **SPLIT** | +0 | 3-2 | 460 (+460) | 440 | 0.6 | 470 ($20,000) |  |  | 5% / 11% | 21598 | follow_move->home (17-18 fit · 34-33-1 fwd*); money_level->home (35-7 fit · 47-23-1 fwd*); sharp_gap->away (21-19 fit · 23-42-1 fwd*); money_moving->away (14-19 fit · 29-36-1 fwd*); consensus_gap->away (13-30 fit · 24-46-1 fwd*) |
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | tt_home | over | +0 | 1-1 | 25.5 (-118) | 24.5 | 1 | 24.5 ($3,000) | +1 |  | 0% / 0% | 91477 | follow_move->over (9-10 fit · 21-25 fwd*); pin_value->under (17-12 fit · 26-23 fwd*) |
+| Sun 20:20 | Detroit Lions @ Minnesota Vikings | tt_home | over | +0 | 1-1 | 25.5 (-115) | 24.5 | 1 | 24.5 ($3,000) | +1 |  | 0% / 0% | 91477 | follow_move->over (9-10 fit · 21-25 fwd*); pin_value->under (17-12 fit · 26-23 fwd*) |
 | Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_home | under | +0 | 1-1 | 23.5 (-106) | 24.5 | 1 | 24.5 ($2,000) | +1 |  | 0% / 0% | 21598 | follow_move->under (9-10 fit · 21-25 fwd*); pin_value->over (17-12 fit · 26-23 fwd*) |
 
