@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-21 00:41 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-21 05:35 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -32,9 +32,9 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PINNACLE moved vs public | New England Patriots @ Kansas City Chiefs | total | under | Pinnacle | 39 -> 37.5 | — | 36.5 | 19% | 2.11 | 5-10 fit · 14-23 fwd |
-| FanDuel moved vs public | New England Patriots @ Kansas City Chiefs | total | under | FanDuel | 38.5 -> 36.5 | — | 36.5 | 19% | 2.11 | 6-14 fit · 13-21 fwd |
-| line moved off the public (no ratio test) | Detroit Lions @ Minnesota Vikings | spread | home | FanDuel | -2.5 -> -3.5 | **+0.5** | -3.5 | 23% | 1.0 | 9-32 fit · 37-46-1 fwd |
+| PINNACLE moved vs public | New England Patriots @ Kansas City Chiefs | total | under | Pinnacle | 39 -> 37 | — | 36.5 | 19% | 2.32 | 5-10 fit · 14-24 fwd |
+| PINNACLE moved vs public | New England Patriots @ Kansas City Chiefs | moneyline | away | Pinnacle | 462 -> 472 | — | 480 | 6% | 2.0 | 5-10 fit · 14-24 fwd |
+| FanDuel moved vs public | New England Patriots @ Kansas City Chiefs | total | under | FanDuel | 38.5 -> 36.5 | — | 36.5 | 19% | 2.32 | 6-14 fit · 13-22 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -60,29 +60,24 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | total | under **SPLIT** | +23.4 | 9-2 | 36.5 (-105) | 38.5 | 2 | 37.5 ($10,000) | +1 | over 81% | 19% / 40% | 21598 | money_delta->under (4-7 fit · 11-15 fwd); follow_move->under (10-9 fit · 35-16 fwd*); rlm->under (4-5 fit · 17-10 fwd); rlm_ratio->under (3-1 fit · 6-3 fwd); rlm_quiet->under (3-4 fit · 15-9 fwd); money_level->over (23-19 fit · 41-30 fwd*); sharp_gap->under (21-22 fit · 40-26 fwd*); money_moving->under (15-18 fit · 36-32 fwd*); pin_value->over (12-11 fit · 14-14 fwd); pin_move->under (14-13 fit · 42-17 fwd*); pin_rlm->under (3-1 fit · 6-2 fwd) |
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | total | over | +65.9 | 6-0 | 46.5 (-112) | 45.5 | 1 | 47 ($30,000) | -0.5 |  | 71% / 72% | 91477 | follow_move->over (10-9 fit · 35-16 fwd*); money_level->over (23-19 fit · 41-30 fwd*); sharp_gap->over (21-22 fit · 40-26 fwd*); money_moving->over (15-18 fit · 36-32 fwd*); pin_value->over (12-11 fit · 14-14 fwd); pin_move->over (14-13 fit · 42-17 fwd*) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | total | under **SPLIT** | +23.2 | 9-2 | 36.5 (-105) | 38.5 | 2 | 37 ($10,000) | +0.5 | over 81% | 19% / 44% | 25713 | money_delta->under (4-7 fit · 11-15 fwd); follow_move->under (10-9 fit · 36-16 fwd*); rlm->under (4-5 fit · 17-10 fwd); rlm_ratio->under (3-1 fit · 6-3 fwd); rlm_quiet->under (3-4 fit · 15-9 fwd); money_level->over (23-19 fit · 42-30 fwd*); sharp_gap->under (21-22 fit · 40-27 fwd*); money_moving->under (15-18 fit · 37-32 fwd*); pin_value->over (12-11 fit · 15-14 fwd); pin_move->under (14-13 fit · 43-17 fwd*); pin_rlm->under (3-1 fit · 6-2 fwd) |
 
 ## B  weighted ROI +10% to +20%
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | spread | home | +14.5 | 4-0 | -10.5 (-110) | -10.5 |  | -10.5 ($50,000) |  |  | 53% / 60% | 21598 | money_level->home (25-17 fit · 30-39-1 fwd*); sharp_gap->home (17-25 fit · 33-28-1 fwd*); money_moving->home (10-21 fit · 26-39-1 fwd*); book_lag->home (4-0 fit · 0-1 fwd) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | spread | home | +13.3 | 4-0 | -10.5 (-110) | -10.5 |  | -10.5 ($50,000) |  |  | 54% / 63% | 25713 | money_level->home (25-17 fit · 31-39-1 fwd*); sharp_gap->home (17-25 fit · 33-29-1 fwd*); money_moving->home (10-21 fit · 26-40-1 fwd*); book_lag->home (4-0 fit · 0-1 fwd) |
 
 ## C  weighted ROI 0 to +10%
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | moneyline | away **SPLIT** | +1.8 | 5-2 | 176 (+176) | 164 | 1.5 | 176 ($100,000) **retraced +2.5** |  |  | 37% / 85% | 91477 | money_delta->away (4-5 fit · 6-13 fwd); follow_move->home (17-18 fit · 34-33-1 fwd*); money_level->away (35-7 fit · 47-23-1 fwd*); sharp_gap->away (21-19 fit · 23-42-1 fwd*); money_moving->away (14-19 fit · 29-36-1 fwd*); consensus_gap->away (13-30 fit · 24-46-1 fwd*); pin_move->home (15-11 fit · 25-31 fwd*) |
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | tt_away | over | +1.1 | 1-0 | 21.5 (-104) | 20.5 | 1 | 21.5 ($3,000) |  |  | 0% / 0% | 91477 | follow_move->over (9-7 fit · 22-19 fwd*) |
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_away | under | +1.1 | 1-1 | 12.5 (-104) | 13.5 | 1 | 13.5 ($2,000) | +1 |  | 0% / 0% | 21598 | follow_move->under (9-7 fit · 22-19 fwd*); pin_value->over (14-12 fit · 24-24 fwd*) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | moneyline | away **SPLIT** | +0.5 | 4-2 | 480 (+480) | 440 | 1.2 | 472 ($20,000) |  |  | 6% / 12% | 25713 | follow_move->home (17-18 fit · 34-34-1 fwd*); money_level->home (35-7 fit · 48-23-1 fwd*); sharp_gap->away (21-19 fit · 24-42-1 fwd*); money_moving->away (14-19 fit · 30-36-1 fwd*); consensus_gap->away (13-30 fit · 25-46-1 fwd*); pin_rlm->away (2-7 fit · 4-15 fwd) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_away | under | +2.5 | 1-1 | 12.5 (-102) | 13.5 | 1 | 13.5 ($2,000) | +1 |  | 0% / 0% | 25713 | follow_move->under (9-7 fit · 23-19 fwd*); pin_value->over (14-12 fit · 24-24 fwd*) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | spread | home **SPLIT** | +0 | 5-2 | -3.5 (-115) | -2.5 | 1 | -4 ($100,000) | +0.5 | away 77% | 23% / 23% | 91477 | follow_move->home (16-21 fit · 26-32-1 fwd*); rlm->home (1-11 fit · 10-16-1 fwd); rlm_quiet->home (1-9 fit · 10-16-1 fwd); money_level->away (25-17 fit · 30-39-1 fwd*); money_moving->away (10-21 fit · 26-39-1 fwd*); pin_value->home (16-3 fit · 14-17 fwd*); pin_move->home (8-10 fit · 22-34 fwd*) |
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | moneyline | away **SPLIT** | +0 | 3-2 | 460 (+460) | 440 | 0.6 | 470 ($20,000) |  |  | 5% / 11% | 21598 | follow_move->home (17-18 fit · 34-33-1 fwd*); money_level->home (35-7 fit · 47-23-1 fwd*); sharp_gap->away (21-19 fit · 23-42-1 fwd*); money_moving->away (14-19 fit · 29-36-1 fwd*); consensus_gap->away (13-30 fit · 24-46-1 fwd*) |
-| Sun 20:20 | Detroit Lions @ Minnesota Vikings | tt_home | over | +0 | 1-1 | 25.5 (-115) | 24.5 | 1 | 24.5 ($3,000) | +1 |  | 0% / 0% | 91477 | follow_move->over (9-10 fit · 21-25 fwd*); pin_value->under (17-12 fit · 26-23 fwd*) |
-| Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_home | under | +0 | 1-1 | 23.5 (-106) | 24.5 | 1 | 24.5 ($2,000) | +1 |  | 0% / 0% | 21598 | follow_move->under (9-10 fit · 21-25 fwd*); pin_value->over (17-12 fit · 26-23 fwd*) |
+| Mon 20:15 | New England Patriots @ Kansas City Chiefs | tt_home | under | +0 | 1-1 | 23.5 (-102) | 24.5 | 1 | 24.5 ($2,000) | +1 |  | 0% / 0% | 25713 | follow_move->under (9-10 fit · 21-26 fwd*); pin_value->over (17-12 fit · 27-23 fwd*) |
 
