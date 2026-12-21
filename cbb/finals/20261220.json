@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911236": {
+  "as": 89,
+  "away": "Nevada Wolf Pack",
+  "away_abbr": "NEV",
+  "date": "2026-12-21T01:30Z",
+  "h1a": 47,
+  "h1h": 32,
+  "home": "Loyola Chicago Ramblers",
+  "home_abbr": "LUC",
+  "hs": 86,
+  "neutral": true,
+  "ot": true
+ },
  "401911259": {
   "as": 63,
   "away": "Jackson State Tigers",
