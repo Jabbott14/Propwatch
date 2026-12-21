@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 23:55 UTC",
+ "generated": "2026-12-21 00:05 UTC",
  "hits": [
   {
    "game": "Detroit Lions @ Minnesota Vikings",
@@ -9,9 +9,9 @@
    "pin_path": "44.5 -> 47",
    "pin_now": 47.0,
    "pin_limit": 30000,
-   "pin_changes": 13,
-   "last_change": "2026-12-20T2344Z",
-   "hours_since": 0.2,
+   "pin_changes": 14,
+   "last_change": "2026-12-21T0000Z",
+   "hours_since": 0.1,
    "move": 2.5,
    "live": true,
    "fresh": true,
@@ -29,9 +29,9 @@
    "pin_path": "37.5 (no move in window)",
    "pin_now": 37.5,
    "pin_limit": 10000,
-   "pin_changes": 6,
+   "pin_changes": 4,
    "last_change": "2026-12-20T1843Z",
-   "hours_since": 5.2,
+   "hours_since": 5.4,
    "move": 0.0,
    "live": true,
    "fresh": false,
@@ -40,6 +40,46 @@
    "fd_val": 36.5,
    "fd_odds": -115,
    "gap_only": true
+  },
+  {
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "market": "spread",
+   "side": "Detroit Lions",
+   "kickoff": "2026-12-21T01:20:00.000Z",
+   "pin_path": "+4.5 -> +4",
+   "pin_now": 4.0,
+   "pin_limit": 100000,
+   "pin_changes": 19,
+   "last_change": "2026-12-21T0000Z",
+   "hours_since": 0.1,
+   "move": 0.5,
+   "live": true,
+   "fresh": true,
+   "gap": -0.5,
+   "fd_now": "+3.5 (-105)",
+   "fd_val": 3.5,
+   "fd_odds": -105,
+   "fd_src": "lobby"
+  },
+  {
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "market": "moneyline",
+   "side": "Detroit Lions",
+   "kickoff": "2026-12-21T01:20:00.000Z",
+   "pin_path": "+191 -> +173",
+   "pin_now": 173,
+   "pin_limit": 100000,
+   "pin_changes": 19,
+   "last_change": "2026-12-21T0000Z",
+   "hours_since": 0.1,
+   "move": 0.023,
+   "live": false,
+   "fresh": true,
+   "gap": -0.007,
+   "fd_now": "+168",
+   "fd_val": null,
+   "fd_odds": 168,
+   "fd_src": "lobby"
   }
  ]
 }
