@@ -90,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913533": {
+  "as": 103,
+  "away": "Illinois Fighting Illini",
+  "away_abbr": "ILL",
+  "date": "2026-12-21T00:30Z",
+  "h1a": 55,
+  "h1h": 45,
+  "home": "Missouri Tigers",
+  "home_abbr": "MIZ",
+  "hs": 91,
+  "neutral": true,
+  "ot": false
+ },
  "401916311": {
   "as": 59,
   "away": "Alcorn State Braves",
