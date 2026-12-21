@@ -272,6 +272,19 @@
   "neutral": false,
   "ot": false
  },
+ "401923266": {
+  "as": 74,
+  "away": "Florida Atlantic Owls",
+  "away_abbr": "FAU",
+  "date": "2026-12-20T23:00Z",
+  "h1a": 25,
+  "h1h": 43,
+  "home": "Colorado State Rams",
+  "home_abbr": "CSU",
+  "hs": 96,
+  "neutral": true,
+  "ot": false
+ },
  "401923313": {
   "as": 64,
   "away": "Manhattan Jaspers",
@@ -321,6 +334,19 @@
   "home": "North Texas Mean Green",
   "home_abbr": "UNT",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401925884": {
+  "as": 55,
+  "away": "North Dakota Fighting Hawks",
+  "away_abbr": "UND",
+  "date": "2026-12-20T23:00Z",
+  "h1a": 17,
+  "h1h": 52,
+  "home": "Montana State Bobcats",
+  "home_abbr": "MTST",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
