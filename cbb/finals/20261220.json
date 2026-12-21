@@ -103,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917582": {
+  "as": 59,
+  "away": "San Diego Toreros",
+  "away_abbr": "USD",
+  "date": "2026-12-21T00:00Z",
+  "h1a": 31,
+  "h1h": 38,
+  "home": "Arizona State Sun Devils",
+  "home_abbr": "ASU",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401918062": {
   "as": 57,
   "away": "Southern Jaguars",
@@ -400,6 +413,19 @@
   "home_abbr": "FIU",
   "hs": 93,
   "neutral": false,
+  "ot": false
+ },
+ "401929397": {
+  "as": 63,
+  "away": "Kent State Golden Flashes",
+  "away_abbr": "KENT",
+  "date": "2026-12-21T00:00Z",
+  "h1a": 29,
+  "h1h": 22,
+  "home": "Omaha Mavericks",
+  "home_abbr": "OMA",
+  "hs": 56,
+  "neutral": true,
   "ot": false
  }
 }
