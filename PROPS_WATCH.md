@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T06:30Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T07:34Z by `props.py` in GitHub Actions. No Claude session.
 
-11402 FanDuel prop/period markets tracked this week; 2479 joined to a Pinnacle number.
+11436 FanDuel prop/period markets tracked this week; 2479 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,7 +20,7 @@ Generated 2026-12-21T06:30Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (22)
+## MOVING (30)
    Houston Texans @ Philadelphia Eagl Spread                         Houston Texans         -6.5 (-105) -> -6.5 (-115)  pin O/U None/None  lim None  8 chg
    Houston Texans @ Philadelphia Eagl Spread                         Philadelphia Eagles    6.5 (-115) -> 6.5 (-105)  pin O/U None/None  lim None  8 chg
    Buffalo Bills @ Denver Broncos     Total Points                   Over                   47.5 (-105) -> 50.5 (-108)  pin O/U None/None  lim None  6 chg
@@ -29,28 +29,39 @@ Generated 2026-12-21T06:30Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -5.5 (100) -> -3.5 (-114)  pin O/U None/None  lim None  5 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -7.5 (-106)  pin O/U None/None  lim None  3 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 7.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl 1st Half PHI Eagles Total Poin Over                   6.5 (-130) -> 7.5 (118)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl 1st Half PHI Eagles Total Poin Under                  6.5 (102) -> 7.5 (-150)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Total Points                   Over                   43.5 (-110) -> 42.5 (-105)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Total Points                   Under                  43.5 (-110) -> 42.5 (-115)  pin O/U None/None  lim None  3 chg
+   Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      3.5 (-104) -> 5.5 (-105)  pin O/U None/None  lim None  3 chg
+   Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -3.5 (-116) -> -5.5 (-115)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Denver Broncos     1st Half Total                 Over                   25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Denver Broncos     1st Half Total                 Under                  25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  3 chg
-   Buffalo Bills @ Denver Broncos     2nd Half DEN Broncos Total Poi Over                   10.5 (-113) -> 12.5 (-111)  pin O/U None/None  lim None  3 chg
-   Buffalo Bills @ Denver Broncos     2nd Half DEN Broncos Total Poi Under                  10.5 (-113) -> 12.5 (-115)  pin O/U None/None  lim None  3 chg
-   Washington Commanders @ Minnesota  Total Points                   Over                   43.5 (-110) -> 42.5 (-110)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Total Points                   Under                  43.5 (-110) -> 42.5 (-110)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Half Total Touchdowns      Over                   2.5 (164) -> 1.5 (-200)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Half LA Rams Total Points  Over                   8.5 (-118) -> 7.5 (-113)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Half LA Rams Total Points  Under                  8.5 (-108) -> 7.5 (-113)  pin O/U None/None  lim None  3 chg
+   Los Angeles Chargers @ Miami Dolph Spread                         Los Angeles Chargers   -3.5 (-115) -> -4.5 (-105)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Spread                         Miami Dolphins         3.5 (-105) -> 4.5 (-115)  pin O/U None/None  lim None  2 chg
+   Green Bay Packers @ Chicago Bears  2nd Half CHI Bears Total Point Over                   13.5 (106) -> 12.5 (-130)  pin O/U None/None  lim None  2 chg
+   Green Bay Packers @ Chicago Bears  2nd Half CHI Bears Total Point Under                  13.5 (-136) -> 12.5 (102)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 228.5 (-114)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Under           223.5 (-114) -> 228.5 (-114)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     2nd Half Total                 Over                   23.5 (-120) -> 24.5 (100)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     2nd Half Total                 Under                  23.5 (100) -> 24.5 (-120)  pin O/U None/None  lim None  2 chg
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Over  211.5 (-114) -> 209.5 (-114)  pin O/U None/None  lim None  2 chg
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Under 211.5 (-114) -> 209.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Half Total Touchdowns      Under                  2.5 (-215) -> 1.5 (156)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Over       50.5 (-115) -> 51.5 (-113)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Under      50.5 (-113) -> 51.5 (-115)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (4)
-   Houston Texans @ Philadelphia Eagl Moneyline                      Philadelphia Eagles    0 (230) -> 0 (240)  pin O/U None/None  lim None  10 chg
-   Houston Texans @ Philadelphia Eagl Moneyline                      Houston Texans         0 (-280) -> 0 (-295)  pin O/U None/None  lim None  9 chg
-   Houston Texans @ Philadelphia Eagl 2nd Half Spread                Houston Texans         -3.5 (-120) -> -3.5 (-105)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Philadelphia Eagl 2nd Half Spread                Philadelphia Eagles    3.5 (100) -> 3.5 (-115)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (7)
+   Houston Texans @ Philadelphia Eagl Moneyline                      Philadelphia Eagles    0 (230) -> 0 (245)  pin O/U None/None  lim None  11 chg
+   Houston Texans @ Philadelphia Eagl 2nd Half Winner                Houston Texans         0 (-260) -> 0 (-215)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Minnesota  Moneyline                      Washington Commanders  0 (260) -> 0 (220)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Moneyline                      Minnesota Vikings      0 (-320) -> 0 (-270)  pin O/U None/None  lim None  3 chg
+   Houston Texans @ Philadelphia Eagl 2nd Half Spread                Houston Texans         -3.5 (-120) -> -3.5 (100)  pin O/U None/None  lim None  3 chg
+   Houston Texans @ Philadelphia Eagl 2nd Half Spread                Philadelphia Eagles    3.5 (100) -> 3.5 (-120)  pin O/U None/None  lim None  3 chg
+   Houston Texans @ Philadelphia Eagl 2nd Half Winner                Philadelphia Eagles    0 (210) -> 0 (180)  pin O/U None/None  lim None  3 chg
 
-## RETRACED (608)
+## RETRACED (612)
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Houston Texans         1.5 (-156) -> -1.5 (138)  pin O/U None/None  lim None  67 chg
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Jacksonville Jaguars   -1.5 (128) -> 1.5 (-186)  pin O/U None/None  lim None  65 chg
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  63 chg
