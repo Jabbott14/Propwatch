@@ -10982,9 +10982,11 @@
   "driver": "period lean, follow_move; claude/propwatch-card-2026-12-20-nfl-sunday.md",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 22-14",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-20-nfl-CIN@CAR-moneyline-home",
@@ -11024,9 +11026,11 @@
   "driver": "period lean, follow_move; claude/propwatch-card-2026-12-20-nfl-sunday.md",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 3-21",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-20-nfl-IND@TEN-total-under",
@@ -11170,9 +11174,11 @@
   "driver": "period lean, follow_move; claude/propwatch-card-2026-12-20-nfl-sunday.md",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 29-10",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-20-nfl-NO@TB-spread-home-pin-gap--6.5_-110",
@@ -11637,9 +11643,11 @@
   "driver": "period lean, follow_move; claude/propwatch-card-2026-12-20-nfl-sunday.md",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 18-14",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-20-nfl-NYJ@ARI-total-under",
@@ -12889,5 +12897,47 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "69-70 (139)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-21-nfl-DET@MIN-spread-home",
+  "given": "2026-12-21T00:30Z",
+  "sport": "nfl",
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "kickoff": "2026-12-21T01:20:00Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Minnesota Vikings",
+  "player": null,
+  "pick": "Minnesota Vikings -3.5 (-115)",
+  "line": -3.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -4; pre-SNF re-quote",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "rule 3 retrace 0.5 (via pin_series); market gate: spread has no forward record"
+ },
+ {
+  "id": "2026-12-21-nfl-DET@MIN-total-over",
+  "given": "2026-12-21T00:30Z",
+  "sport": "nfl",
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "player": null,
+  "pick": "Over 46.5 (-112)",
+  "line": 46.5,
+  "price": -112,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 44.5 -> 47 (limit $30,000, 15 changes, last 0.2h ago); FanDuel 46.5 (-112), gap +0.5; pre-SNF re-quote",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
  }
 ]
