@@ -1,9 +1,39 @@
 {
- "generated": "2026-12-21T17:59Z",
+ "generated": "2026-12-21T19:00Z",
  "counts": {
-  "broken": 0,
-  "loaded": 1,
+  "broken": 1,
+  "loaded": 0,
   "followed": 0
  },
- "broken": []
+ "broken": [
+  {
+   "g": "NE@KC",
+   "a": "NE",
+   "h": "KC",
+   "mk": "total",
+   "side": "over",
+   "open": 37.5,
+   "now": 36.5,
+   "mv": -1.0,
+   "pp": -1.59,
+   "lpp": -2.75,
+   "ppp": 1.16,
+   "o_odds": -105,
+   "odds": -110,
+   "tix": 81,
+   "mny": 65,
+   "e_ts": "2026-12-19T0011Z",
+   "e_tix": 84,
+   "e_mny": 79,
+   "nb": 52809,
+   "st": "2026-12-22T01:15:00.000Z",
+   "snaps": 403,
+   "held": 2,
+   "lheld": 163,
+   "pin": 37.0,
+   "lim": 20000,
+   "bet_side": "under",
+   "pin_verdict": "13 changes over 2026-12-18T0000Z -> 2026-12-21T1605Z; path ... 37.5 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37; extreme 37; now 37; limit $20,000; still at its extreme, held 7 change(s)"
+  }
+ ]
 }
