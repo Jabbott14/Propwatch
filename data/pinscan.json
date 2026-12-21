@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 15:31 UTC",
+ "generated": "2026-12-21 15:42 UTC",
  "hits": [
   {
    "game": "New England Patriots @ Kansas City Chiefs",
@@ -9,9 +9,9 @@
    "pin_path": "37.5 -> 37",
    "pin_now": 37.0,
    "pin_limit": 10000,
-   "pin_changes": 8,
-   "last_change": "2026-12-21T1316Z",
-   "hours_since": 2.3,
+   "pin_changes": 9,
+   "last_change": "2026-12-21T1519Z",
+   "hours_since": 0.4,
    "move": 0.5,
    "live": true,
    "fresh": true,
