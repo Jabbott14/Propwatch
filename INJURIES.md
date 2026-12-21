@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-21 06:28 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-21 14:59 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -20,7 +20,7 @@ Fetched 2026-12-21 06:28 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Minnesota Vikings: **Max Brosmer** -- Out (Brosmer (coach's decision) is inactive but serving as Minnesota's emergency No. 3 quarterback for Sunday night's matchup with the Lions.)
 - Minnesota Vikings: **Carson Wentz** -- Out (Wentz (back) has been ruled out ahead of Sunday night's game against the Lions.)
 - New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.)
-- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.)
+- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (inactive)
 - Philadelphia Eagles: **Cole Payton** -- Out (Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.)
 - Philadelphia Eagles: **Joe Milton III** -- Doubtful (Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports.)
@@ -147,7 +147,7 @@ Fetched 2026-12-21 06:28 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
-| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. |
+| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports. |
 | New England Patriots | DeMario Douglas | WR | Questionable | Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs. |
 | New Orleans Saints | Tyler Shough | QB | Out | inactive |
 | New Orleans Saints | Bryce Lance | WR | Out | Lance (coach's decision) is inactive for Sunday's game against the Buccaneers. |
@@ -157,6 +157,7 @@ Fetched 2026-12-21 06:28 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Francis Mauigoa | OT | Out | inactive |
 | New York Giants | J.C. Davis | OT | Out | inactive |
 | New York Giants | Bryan Hudson | C | Injured Reserve | The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports. |
+| New York Giants | Jon Runyan | G | Questionable | questionable |
 | New York Jets | Tim Patrick | WR | Out | Patrick (coach's decision) is inactive for Sunday's game against the Cardinals. |
 | New York Jets | Jelani Woods | TE | Out | inactive |
 | New York Jets | Blake Freeland | OT | Injured Reserve | The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports. |

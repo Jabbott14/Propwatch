@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T06:28:15.582572+00:00",
+ "fetched": "2026-12-21T14:59:00.405076+00:00",
  "n": 800,
  "rows": [
   {
@@ -1607,7 +1607,7 @@
    "player": "Dak Prescott",
    "pos": "QB",
    "status": "Active",
-   "detail": "Prescott completed 15 of 25 passes for 181 yards with zero touchdowns of interceptions in Sunday's 30-23 loss to the Rams. He added 48 rushing yards and three touchdowns on seven carries, and lost one of two fumbles.",
+   "detail": "Prescott completed 15 of 25 passes for 181 yards with zero touchdowns or interceptions in Sunday's 30-23 loss to the Rams. He added 48 rushing yards and three touchdowns on seven carries and lost one of two fumbles.",
    "date": "2026-12-21T03:36Z"
   },
   {
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Tommy DeVito",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-21T14:02Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Rhamondre Stevenson",
    "pos": "RB",
    "status": "Active",
@@ -4273,14 +4281,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-19T20:18Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Tommy DeVito",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports.",
-   "date": "2026-12-19T18:15Z"
   },
   {
    "team": "New England Patriots",
@@ -4604,6 +4604,14 @@
   },
   {
    "team": "New York Giants",
+   "player": "Jon Runyan",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-21T14:39Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Isaiah Likely",
    "pos": "TE",
    "status": "Active",
@@ -4793,14 +4801,6 @@
    "status": "Injured Reserve",
    "detail": "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",
    "date": "2026-12-13T20:00Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Colton Hood",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",
-   "date": "2026-12-12T04:35Z"
   },
   {
    "team": "New York Jets",
