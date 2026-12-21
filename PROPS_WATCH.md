@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T12:35Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T13:37Z by `props.py` in GitHub Actions. No Claude session.
 
-11522 FanDuel prop/period markets tracked this week; 2504 joined to a Pinnacle number.
+11570 FanDuel prop/period markets tracked this week; 2504 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,17 +20,9 @@ Generated 2026-12-21T12:35Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (62)
-   Buffalo Bills @ Denver Broncos     Total Points                   Over                   47.5 (-105) -> 51.5 (-105)  pin O/U None/None  lim None  8 chg
-   Buffalo Bills @ Denver Broncos     Total Points                   Under                  47.5 (-115) -> 51.5 (-115)  pin O/U None/None  lim None  8 chg
-   Buffalo Bills @ Denver Broncos     4th Quarter Total              Over                   13.5 (-118) -> 14.5 (100)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     4th Quarter Total              Under                  13.5 (-104) -> 14.5 (-122)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     1st Half Spread                Buffalo Bills          -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     1st Half Spread                Denver Broncos         2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     2nd Half DEN Broncos Total Poi Over                   10.5 (-113) -> 12.5 (-130)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     2nd Half DEN Broncos Total Poi Under                  10.5 (-113) -> 12.5 (102)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     1st Half Total                 Over                   25.5 (-110) -> 26.5 (100)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     1st Half Total                 Under                  25.5 (-110) -> 26.5 (-120)  pin O/U None/None  lim None  4 chg
+## MOVING (74)
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 74.5 (-113) -> 74.5 (-115)  pin O/U None/None  lim None  21 chg
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 74.5 (-111)  pin O/U None/None  lim None  21 chg
    Los Angeles Rams @ Seattle Seahawk 1st Half Total Touchdowns      Over                   2.5 (164) -> 2.5 (160)  pin O/U None/None  lim None  4 chg
    Los Angeles Rams @ Seattle Seahawk 2nd Half LA Rams Total Points  Over                   8.5 (-122) -> 9.5 (-104)  pin O/U None/None  lim None  4 chg
    Los Angeles Rams @ Seattle Seahawk 2nd Half LA Rams Total Points  Under                  8.5 (-104) -> 9.5 (-122)  pin O/U None/None  lim None  4 chg
@@ -39,8 +31,14 @@ Generated 2026-12-21T12:35Z by `props.py` in GitHub Actions. No Claude session.
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Over  211.5 (-114) -> 207.5 (-114)  pin O/U None/None  lim None  3 chg
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Under 211.5 (-114) -> 207.5 (-114)  pin O/U None/None  lim None  3 chg
    Los Angeles Rams @ Seattle Seahawk 1st Half Total Touchdowns      Under                  2.5 (-215) -> 2.5 (-210)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing + Rece Jonah Coleman Over     74.5 (-115) -> 73.5 (-114)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing + Rece Jonah Coleman Under    74.5 (-113) -> 73.5 (-114)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Receiving Yds     James Cook Over        9.5 (-114) -> 8.5 (-102)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Receiving Yds     James Cook Under       9.5 (-114) -> 8.5 (-128)  pin O/U None/None  lim None  3 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Over       248.5 (-114) -> 254.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Under      248.5 (-114) -> 254.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Over        223.5 (-114) -> 235.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Under       223.5 (-114) -> 235.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Over     63.5 (-114) -> 66.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Under    63.5 (-114) -> 66.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Over   21.5 (-114) -> 24.5 (-114)  pin O/U None/None  lim None  2 chg
@@ -67,24 +65,30 @@ Generated 2026-12-21T12:35Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Under      52.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Over     44.5 (-114) -> 46.5 (-114)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Under    44.5 (-114) -> 46.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Over        97.5 (-114) -> 96.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Under       97.5 (-114) -> 96.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Denver Broncos     RJ Harvey - Rushing + Receivin RJ Harvey Over         46.5 (-113) -> 45.5 (-115)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Denver Broncos     RJ Harvey - Rushing + Receivin RJ Harvey Under        46.5 (-115) -> 45.5 (-113)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Cooper Kupp - Receiving Yds    Cooper Kupp Over       22.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Cooper Kupp - Receiving Yds    Cooper Kupp Under      22.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Rashid Shaheed - Receiving Yds Rashid Shaheed Over    19.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Rashid Shaheed - Receiving Yds Rashid Shaheed Under   19.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Jaxon Smith-Njigba - Receiving Jaxon Smith-Njigba Ove 99.5 (-114) -> 96.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Jaxon Smith-Njigba - Receiving Jaxon Smith-Njigba Und 99.5 (-114) -> 96.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk AJ Barner - Receiving Yds      AJ Barner Over         22.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk AJ Barner - Receiving Yds      AJ Barner Under        22.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Green Bay Packers @ Chicago Bears  Caleb Williams - Rushing Yds   Caleb Williams Over    20.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  2 chg
-   Green Bay Packers @ Chicago Bears  Caleb Williams - Rushing Yds   Caleb Williams Under   20.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Rushing Yds       Josh Allen Over        37.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Rushing Yds       Josh Allen Under       37.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing Yds    Jonah Coleman Over     59.5 (-114) -> 58.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing Yds    Jonah Coleman Under    59.5 (-114) -> 58.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Over        83.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Under       83.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Over     42.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Under    42.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Total Receptio Khalil Shakir Over     3.5 (-148) -> 4.5 (124)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Total Receptio Khalil Shakir Under    3.5 (112) -> 4.5 (-166)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Dalton Kincaid - Receiving Yds Dalton Kincaid Over    35.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Dalton Kincaid - Receiving Yds Dalton Kincaid Under   35.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Keon Coleman - Receiving Yds   Keon Coleman Over      19.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Keon Coleman - Receiving Yds   Keon Coleman Under     19.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Dalton Kincaid - Total Recepti Dalton Kincaid Over    2.5 (-172) -> 3.5 (130)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Dalton Kincaid - Total Recepti Dalton Kincaid Under   2.5 (128) -> 3.5 (-174)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (17)
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing TDs           Bo Nix Under           1.5 (-136) -> 1.5 (-114)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     2nd Half Spread                Buffalo Bills          -1.5 (100) -> -1.5 (120)  pin O/U None/None  lim None  3 chg
+## HELD, JUICE DRIFTING (23)
+   Buffalo Bills @ Denver Broncos     Most Passing Yards             Josh Allen             0 (-115) -> 0 (-136)  pin O/U None/None  lim None  7 chg
+   Buffalo Bills @ Denver Broncos     Most Passing Yards             Bo Nix                 0 (-113) -> 0 (104)  pin O/U None/None  lim None  7 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Passing TDs       Josh Allen Over        1.5 (-114) -> 1.5 (-114)  pin O/U None/None  lim None  5 chg
+   Buffalo Bills @ Denver Broncos     Most Receiving Yards           Khalil Shakir          0 (500) -> 0 (390)  pin O/U None/None  lim None  4 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Total Receptions  James Cook Over        1.5 (-108) -> 1.5 (114)  pin O/U None/None  lim None  3 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Total Receptions  James Cook Under       1.5 (-122) -> 1.5 (-152)  pin O/U None/None  lim None  3 chg
    Green Bay Packers @ Chicago Bears  Savion Williams - Total Recept Savion Williams Over   2.5 (-114) -> 2.5 (-130)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  Christian Watson - Total Recep Christian Watson Over  4.5 (-154) -> 4.5 (-122)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  Christian Watson - Total Recep Christian Watson Under 4.5 (116) -> 4.5 (-108)  pin O/U None/None  lim None  2 chg
@@ -92,6 +96,8 @@ Generated 2026-12-21T12:35Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Jonnu Smith - Total Receptions Jonnu Smith Under      2.5 (-194) -> 2.5 (-235)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Total Receptio D'Andre Swift Over     2.5 (116) -> 2.5 (-102)  pin O/U None/None  lim None  2 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Total Receptio D'Andre Swift Under    2.5 (-154) -> 2.5 (-130)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Keon Coleman - Total Reception Keon Coleman Over      1.5 (-148) -> 1.5 (-118)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Keon Coleman - Total Reception Keon Coleman Under     1.5 (112) -> 1.5 (-112)  pin O/U None/None  lim None  2 chg
    Los Angeles Rams @ Seattle Seahawk AJ Barner - Total Receptions   AJ Barner Over         2.5 (-138) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
    Los Angeles Rams @ Seattle Seahawk AJ Barner - Total Receptions   AJ Barner Under        2.5 (104) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
    Los Angeles Rams @ Seattle Seahawk Cooper Kupp - Total Receptions Cooper Kupp Over       2.5 (-102) -> 2.5 (-122)  pin O/U None/None  lim None  2 chg
