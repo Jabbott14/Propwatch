@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T00:33Z by `props.py` in GitHub Actions. No Claude session.
 
 10506 FanDuel prop/period markets tracked this week; 2293 joined to a Pinnacle number.
 
@@ -20,17 +20,15 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (166)
+## MOVING (158)
    Baltimore Ravens @ Pittsburgh Stee Total Points                   Over                   39.5 (-110) -> 26.5 (360)  pin O/U None/None  lim None  64 chg
    Baltimore Ravens @ Pittsburgh Stee Total Points                   Under                  39.5 (-110) -> 26.5 (-600)  pin O/U None/None  lim None  63 chg
    New York Jets @ Arizona Cardinals  2nd Half ARI Cardinals Total P Over                   9.5 (-140) -> 13.5 (-198)  pin O/U None/None  lim None  43 chg
    New York Jets @ Arizona Cardinals  2nd Half ARI Cardinals Total P Under                  9.5 (110) -> 13.5 (146)  pin O/U None/None  lim None  42 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Denver Broncos         -1.5 (102) -> -1.5 (156)  pin O/U None/None  lim None  35 chg
    New York Jets @ Arizona Cardinals  2nd Half Total                 Over                   21.5 (-110) -> 32.5 (-110)  pin O/U None/None  lim None  34 chg
    New York Jets @ Arizona Cardinals  2nd Half Total                 Under                  21.5 (-110) -> 32.5 (-120)  pin O/U None/None  lim None  34 chg
    Denver Broncos @ Las Vegas Raiders Bo Nix - Passing TDs           Bo Nix Under           1.5 (102) -> 2.5 (-114)  pin O/U None/None  lim None  33 chg
    Denver Broncos @ Las Vegas Raiders Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (-174) -> 2.5 (-320)  pin O/U None/None  lim None  33 chg
-   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Las Vegas Raiders      1.5 (-124) -> 1.5 (-215)  pin O/U None/None  lim None  32 chg
    Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Passing TDs     Dak Prescott Over      1.5 (-140) -> 0.5 (168)  pin O/U None/None  lim None  32 chg
    Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Passing TDs     Dak Prescott Under     1.5 (106) -> 0.5 (-230)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders Bo Nix - Passing TDs           Bo Nix Over            1.5 (-136) -> 2.5 (-114)  pin O/U None/None  lim None  32 chg
@@ -40,7 +38,6 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Dallas Cowboys @ Los Angeles Rams  2nd Half LA Rams Total Points  Under                  13.5 (100) -> 22.5 (120)  pin O/U None/None  lim None  31 chg
    New York Jets @ Arizona Cardinals  Geno Smith - Passing TDs       Geno Smith Over        1.5 (-128) -> 2.5 (260)  pin O/U None/None  lim None  31 chg
    New York Jets @ Arizona Cardinals  Trey McBride - Receiving Yds   Trey McBride Over      64.5 (-114) -> 64.5 (-114)  pin O/U None/None  lim None  31 chg
-   New York Jets @ Arizona Cardinals  1st Half Total Touchdowns      Under                  2.5 (-134) -> 1.5 (198)  pin O/U None/None  lim None  30 chg
    Dallas Cowboys @ Los Angeles Rams  4th Quarter Total              Over                   14.5 (106) -> 20.5 (-132)  pin O/U None/None  lim None  30 chg
    Dallas Cowboys @ Los Angeles Rams  Blake Corum - Rushing Yds      Blake Corum Over       97.5 (-114) -> 135.5 (-114)  pin O/U None/None  lim None  30 chg
    Dallas Cowboys @ Los Angeles Rams  Blake Corum - Rushing Yds      Blake Corum Under      97.5 (-114) -> 135.5 (-114)  pin O/U None/None  lim None  30 chg
@@ -50,13 +47,10 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Dallas Cowboys @ Los Angeles Rams  Total Points                   Under                  51.5 (-115) -> 56.5 (102)  pin O/U None/None  lim None  29 chg
    Dallas Cowboys @ Los Angeles Rams  2nd Half DAL Cowboys Total Poi Over                   10.5 (-115) -> 13.5 (-106)  pin O/U None/None  lim None  29 chg
    Dallas Cowboys @ Los Angeles Rams  2nd Half DAL Cowboys Total Poi Under                  10.5 (-111) -> 13.5 (-125)  pin O/U None/None  lim None  29 chg
-   Jacksonville Jaguars @ Houston Tex Quinn Ewers - Rushing Yds      Quinn Ewers Over       5.5 (-114) -> 5.5 (-172)  pin O/U None/None  lim None  29 chg
-   Jacksonville Jaguars @ Houston Tex Quinn Ewers - Rushing Yds      Quinn Ewers Under      5.5 (-114) -> 5.5 (128)  pin O/U None/None  lim None  29 chg
    New York Jets @ Arizona Cardinals  Geno Smith - Passing TDs       Geno Smith Under       1.5 (-104) -> 2.5 (-380)  pin O/U None/None  lim None  29 chg
    New York Jets @ Arizona Cardinals  Harrison Wallace III - Total R Harrison Wallace III O 4.5 (134) -> 5.5 (-112)  pin O/U None/None  lim None  29 chg
    New York Jets @ Arizona Cardinals  Harrison Wallace III - Total R Harrison Wallace III U 4.5 (-180) -> 5.5 (-118)  pin O/U None/None  lim None  29 chg
    New York Jets @ Arizona Cardinals  Kedon Slovis - Passing TDs     Kedon Slovis Under     1.5 (-225) -> 0.5 (None)  pin O/U None/None  lim None  29 chg
-   New York Jets @ Arizona Cardinals  1st Half Total Touchdowns      Over                   2.5 (106) -> 1.5 (-280)  pin O/U None/None  lim None  28 chg
    Dallas Cowboys @ Los Angeles Rams  4th Quarter Total              Under                  14.5 (-128) -> 20.5 (-102)  pin O/U None/None  lim None  28 chg
    Dallas Cowboys @ Los Angeles Rams  Total Points                   Over                   51.5 (-105) -> 56.5 (-136)  pin O/U None/None  lim None  28 chg
    Dallas Cowboys @ Los Angeles Rams  Tyler Higbee - Total Reception Tyler Higbee Over      3.5 (-154) -> 1.5 (102)  pin O/U None/None  lim None  28 chg
@@ -69,8 +63,6 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Dallas Cowboys @ Los Angeles Rams  CeeDee Lamb - Receiving Yds    CeeDee Lamb Under      90.5 (-114) -> 28.5 (-120)  pin O/U None/None  lim None  27 chg
    Dallas Cowboys @ Los Angeles Rams  Konata Mumpfield - Receiving Y Konata Mumpfield Over  50.5 (-114) -> 42.5 (188)  pin O/U None/None  lim None  27 chg
    Dallas Cowboys @ Los Angeles Rams  Konata Mumpfield - Receiving Y Konata Mumpfield Under 50.5 (-114) -> 42.5 (-260)  pin O/U None/None  lim None  27 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Total Receptio Jonah Coleman Over     1.5 (152) -> 2.5 (154)  pin O/U None/None  lim None  27 chg
-   Denver Broncos @ Las Vegas Raiders Jonah Coleman - Total Receptio Jonah Coleman Under    1.5 (-205) -> 2.5 (-210)  pin O/U None/None  lim None  27 chg
    New York Jets @ Arizona Cardinals  Kedon Slovis - Passing TDs     Kedon Slovis Over      1.5 (164) -> 0.5 (None)  pin O/U None/None  lim None  27 chg
    New York Jets @ Arizona Cardinals  1st Half ARI Cardinals Total P Under                  9.5 (116) -> 3.5 (-122)  pin O/U None/None  lim None  26 chg
    Dallas Cowboys @ Los Angeles Rams  2nd Half Total                 Over                   24.5 (-110) -> 33.5 (104)  pin O/U None/None  lim None  26 chg
@@ -81,50 +73,41 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Total Receptio Jaylen Waddle Over     3.5 (-130) -> 4.5 (168)  pin O/U None/None  lim None  26 chg
    Denver Broncos @ Las Vegas Raiders Jaylen Waddle - Total Receptio Jaylen Waddle Under    3.5 (-102) -> 4.5 (-230)  pin O/U None/None  lim None  26 chg
    Denver Broncos @ Las Vegas Raiders Brock Bowers - Total Reception Brock Bowers Over      5.5 (106) -> 7.5 (104)  pin O/U None/None  lim None  26 chg
+   Denver Broncos @ Las Vegas Raiders Brock Bowers - Total Reception Brock Bowers Under     5.5 (-140) -> 7.5 (-144)  pin O/U None/None  lim None  26 chg
+   Denver Broncos @ Las Vegas Raiders Adam Trautman - Total Receptio Adam Trautman Over     1.5 (116) -> 3.5 (140)  pin O/U None/None  lim None  26 chg
+   New York Jets @ Arizona Cardinals  1st Half ARI Cardinals Total P Over                   9.5 (-148) -> 3.5 (-108)  pin O/U None/None  lim None  25 chg
+   Denver Broncos @ Las Vegas Raiders 4th Quarter Total              Over                   12.5 (-122) -> 11.5 (-110)  pin O/U None/None  lim None  25 chg
+   Dallas Cowboys @ Los Angeles Rams  Colby Parkinson - Total Recept Colby Parkinson Over   3.5 (-102) -> 7.5 (194)  pin O/U None/None  lim None  25 chg
+   Dallas Cowboys @ Los Angeles Rams  Colby Parkinson - Total Recept Colby Parkinson Under  3.5 (-130) -> 7.5 (-270)  pin O/U None/None  lim None  25 chg
+   Dallas Cowboys @ Los Angeles Rams  Tyler Higbee - Receiving Yds   Tyler Higbee Under     38.5 (-114) -> 4.5 (-136)  pin O/U None/None  lim None  25 chg
+   Dallas Cowboys @ Los Angeles Rams  Dak Prescott - Rushing Yds     Dak Prescott Over      10.5 (-114) -> 20.5 (178)  pin O/U None/None  lim None  25 chg
 
-## HELD, JUICE DRIFTING (483)
-   Jacksonville Jaguars @ Houston Tex Moneyline                      Jacksonville Jaguars   0 (-138) -> 0 (-50000)  pin O/U None/None  lim None  66 chg
-   Jacksonville Jaguars @ Houston Tex Moneyline                      Houston Texans         0 (118) -> 0 (3500)  pin O/U None/None  lim None  66 chg
-   Jacksonville Jaguars @ Houston Tex 2nd Half Winner                Jacksonville Jaguars   0 (-122) -> 0 (None)  pin O/U None/None  lim None  66 chg
+## HELD, JUICE DRIFTING (433)
    Baltimore Ravens @ Pittsburgh Stee Moneyline                      Baltimore Ravens       0 (120) -> 0 (900)  pin O/U None/None  lim None  65 chg
-   Jacksonville Jaguars @ Houston Tex 2nd Half Winner                Houston Texans         0 (104) -> 0 (None)  pin O/U None/None  lim None  65 chg
    Baltimore Ravens @ Pittsburgh Stee Moneyline                      Pittsburgh Steelers    0 (-142) -> 0 (-2500)  pin O/U None/None  lim None  64 chg
-   Jacksonville Jaguars @ Houston Tex Any Time Touchdown Scorer      Nico Collins           0 (150) -> 0 (None)  pin O/U 0.5/0.5  lim 500  60 chg
-   Baltimore Ravens @ Pittsburgh Stee 2nd BAL Ravens TD Scorer       Derrick Henry          0 (175) -> 0 (7000)  pin O/U 0.5/0.5  lim 500  54 chg
-   Jacksonville Jaguars @ Houston Tex To Score 2+ Touchdowns         Marvin Harrison Jr.    0 (3300) -> 0 (None)  pin O/U None/None  lim None  52 chg
-   Baltimore Ravens @ Pittsburgh Stee 3rd Touchdown Scorer           Derrick Henry          0 (390) -> 0 (7000)  pin O/U 0.5/0.5  lim 500  52 chg
    New York Jets @ Arizona Cardinals  3rd ARI Cardinals TD Scorer    Trey McBride           0 (310) -> 0 (1600)  pin O/U 0.5/0.5  lim 500  51 chg
-   Jacksonville Jaguars @ Houston Tex 2nd HOU Texans TD Scorer       Nico Collins           0 (410) -> 0 (10000)  pin O/U 0.5/0.5  lim 500  50 chg
    New York Jets @ Arizona Cardinals  4th Quarter Spread             Arizona Cardinals      1.5 (-148) -> 1.5 (-1000)  pin O/U None/None  lim None  49 chg
    New York Jets @ Arizona Cardinals  2nd Half Winner                New York Jets          0 (-144) -> 0 (-600)  pin O/U None/None  lim None  49 chg
    New York Jets @ Arizona Cardinals  2nd Half Winner                Arizona Cardinals      0 (122) -> 0 (370)  pin O/U None/None  lim None  47 chg
    New York Jets @ Arizona Cardinals  4th Quarter Winner             New York Jets          0 (-132) -> 0 (-550)  pin O/U None/None  lim None  46 chg
-   Baltimore Ravens @ Pittsburgh Stee 3rd Touchdown Scorer           Zay Flowers            0 (1000) -> 0 (8000)  pin O/U 0.5/0.5  lim 500  46 chg
-   Baltimore Ravens @ Pittsburgh Stee 2nd BAL Ravens TD Scorer       Zay Flowers            0 (480) -> 0 (8000)  pin O/U 0.5/0.5  lim 500  46 chg
    New York Jets @ Arizona Cardinals  4th Quarter Spread             New York Jets          -1.5 (122) -> -1.5 (520)  pin O/U None/None  lim None  45 chg
    New York Jets @ Arizona Cardinals  4th Quarter Winner             Arizona Cardinals      0 (108) -> 0 (340)  pin O/U None/None  lim None  44 chg
-   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Hunter Long            0 (1300) -> 0 (5000)  pin O/U None/None  lim None  43 chg
    New York Jets @ Arizona Cardinals  Moneyline                      Arizona Cardinals      0 (150) -> 0 (10000)  pin O/U None/None  lim None  42 chg
-   Jacksonville Jaguars @ Houston Tex 3rd Touchdown Scorer           Nico Collins           0 (700) -> 0 (10000)  pin O/U 0.5/0.5  lim 500  42 chg
    New York Jets @ Arizona Cardinals  4th Quarter Winner (3-Way)     New York Jets          0 (-105) -> 0 (-500)  pin O/U None/None  lim None  40 chg
    New York Jets @ Arizona Cardinals  4th NY Jets TD Scorer          Breece Hall            0 (350) -> 0 (700)  pin O/U 0.5/0.5  lim 500  39 chg
    New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Tyler Allgeier         0 (105) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  38 chg
-   New Orleans Saints @ Tampa Bay Buc 6th Touchdown Scorer           Cade Otton             0 (1300) -> 0 (None)  pin O/U None/None  lim None  38 chg
    New York Jets @ Arizona Cardinals  Moneyline                      New York Jets          0 (-178) -> 0 (-50000)  pin O/U None/None  lim None  37 chg
    New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Harrison Wallace III   0 (310) -> 0 (260)  pin O/U None/None  lim None  37 chg
    New York Jets @ Arizona Cardinals  4th Quarter Winner (3-Way)     Arizona Cardinals      0 (130) -> 0 (340)  pin O/U None/None  lim None  36 chg
    Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           CeeDee Lamb            0 (-130) -> 0 (3000)  pin O/U None/None  lim None  36 chg
+   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Denver Broncos         -1.5 (102) -> -1.5 (156)  pin O/U None/None  lim None  35 chg
    New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Braelon Allen          0 (470) -> 0 (650)  pin O/U 0.5/0.5  lim 500  35 chg
    New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Isaiah Davis           0 (8000) -> 0 (2000)  pin O/U None/None  lim None  35 chg
-   New Orleans Saints @ Tampa Bay Buc 6th Touchdown Scorer           Emeka Egbuka           0 (750) -> 0 (None)  pin O/U 0.5/0.5  lim 500  35 chg
    Denver Broncos @ Las Vegas Raiders 2nd Half Winner                Las Vegas Raiders      0 (156) -> 0 (-110)  pin O/U None/None  lim None  34 chg
    Dallas Cowboys @ Los Angeles Rams  Matthew Stafford - Passing TDs Matthew Stafford Over  1.5 (-148) -> 1.5 (182)  pin O/U None/None  lim None  34 chg
    Dallas Cowboys @ Los Angeles Rams  5th LA Rams TD Scorer          Blake Corum            0 (160) -> 0 (950)  pin O/U 0.5/0.5  lim 500  34 chg
    New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Simi Fehoko            0 (410) -> 0 (3000)  pin O/U None/None  lim None  34 chg
    New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Isaiah Williams        0 (1200) -> 0 (5000)  pin O/U None/None  lim None  34 chg
-   New York Jets @ Arizona Cardinals  7th Touchdown Scorer           Trey McBride           0 (800) -> 0 (1700)  pin O/U 0.5/0.5  lim 500  34 chg
-   New Orleans Saints @ Tampa Bay Buc 6th Touchdown Scorer           Ted Hurst III          0 (1200) -> 0 (None)  pin O/U None/None  lim None  34 chg
-   New York Jets @ Arizona Cardinals  7th Touchdown Scorer           Bam Knight             0 (1800) -> 0 (5000)  pin O/U None/None  lim None  34 chg
    Denver Broncos @ Las Vegas Raiders 4th Quarter Winner             Denver Broncos         0 (-164) -> 0 (-126)  pin O/U None/None  lim None  33 chg
    Denver Broncos @ Las Vegas Raiders 4th Quarter Winner             Las Vegas Raiders      0 (134) -> 0 (-106)  pin O/U None/None  lim None  33 chg
    Dallas Cowboys @ Los Angeles Rams  2nd Half Winner                Dallas Cowboys         0 (142) -> 0 (11000)  pin O/U None/None  lim None  33 chg
@@ -132,7 +115,9 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Dallas Cowboys @ Los Angeles Rams  Most Rushing Yards             Blake Corum            0 (-260) -> 0 (-10000)  pin O/U None/None  lim None  33 chg
    Denver Broncos @ Las Vegas Raiders To Score 2+ Touchdowns         Jonah Coleman          0 (430) -> 0 (600)  pin O/U 0.5/0.5  lim 500  33 chg
    Denver Broncos @ Las Vegas Raiders Most Receiving Yards           Pat Bryant             0 (410) -> 0 (120)  pin O/U None/None  lim None  33 chg
+   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Jeremy Ruckert         0 (1600) -> 0 (4500)  pin O/U None/None  lim None  33 chg
    New York Jets @ Arizona Cardinals  3rd ARI Cardinals TD Scorer    Tyler Allgeier         0 (260) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  33 chg
+   Denver Broncos @ Las Vegas Raiders 4th Quarter Spread             Las Vegas Raiders      1.5 (-124) -> 1.5 (-215)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders 4th Quarter Winner (3-Way)     Las Vegas Raiders      0 (160) -> 0 (100)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders Moneyline                      Denver Broncos         0 (-295) -> 0 (172)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders Moneyline                      Las Vegas Raiders      0 (240) -> 0 (-225)  pin O/U None/None  lim None  32 chg
@@ -141,8 +126,23 @@ Generated 2026-12-21T00:05Z by `props.py` in GitHub Actions. No Claude session.
    Dallas Cowboys @ Los Angeles Rams  Any Time Touchdown Scorer      Ryan Flournoy          0 (350) -> 0 (1700)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders Any Time Touchdown Scorer      Bo Nix                 0 (400) -> 0 (1700)  pin O/U 1.5/1.5  lim 500  32 chg
    Denver Broncos @ Las Vegas Raiders Most Passing Yards             Bo Nix                 0 (-295) -> 0 (-7000)  pin O/U None/None  lim None  32 chg
+   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Evan Hull              0 (700) -> 0 (5500)  pin O/U None/None  lim None  32 chg
    New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Elijah Higgins         0 (850) -> 0 (4500)  pin O/U None/None  lim None  32 chg
    Denver Broncos @ Las Vegas Raiders 2nd Half Winner                Denver Broncos         0 (-184) -> 0 (-120)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  Moneyline                      Dallas Cowboys         0 (180) -> 0 (1060)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  4th Quarter Winner             Dallas Cowboys         0 (116) -> 0 (-650)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  4th Quarter Winner             Los Angeles Rams       0 (-142) -> 0 (400)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  Most Passing Yards             Dak Prescott           0 (-188) -> 0 (-530)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           George Pickens         0 (270) -> 0 (-1000)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  Most Rushing Yards             Javonte Williams       0 (220) -> 0 (2200)  pin O/U None/None  lim None  31 chg
+   Dallas Cowboys @ Los Angeles Rams  8th Touchdown Scorer           Colby Parkinson        0 (1800) -> 0 (10000)  pin O/U None/None  lim None  31 chg
+   Denver Broncos @ Las Vegas Raiders Any Time Touchdown Scorer      Evan Engram            0 (340) -> 0 (1200)  pin O/U None/None  lim None  31 chg
+   New York Jets @ Arizona Cardinals  To Score 2+ Touchdowns         Garrett Wilson         0 (1200) -> 0 (10000)  pin O/U 0.5/0.5  lim 500  31 chg
+   New York Jets @ Arizona Cardinals  Any Time Touchdown Scorer      Omar Cooper Jr.        0 (280) -> 0 (4500)  pin O/U None/None  lim None  31 chg
+   New York Jets @ Arizona Cardinals  5th NY Jets TD Scorer          Garrett Wilson         0 (460) -> 0 (3000)  pin O/U 0.5/0.5  lim 500  31 chg
+   New York Jets @ Arizona Cardinals  7th Touchdown Scorer           Mason Taylor           0 (1800) -> 0 (6000)  pin O/U None/None  lim None  31 chg
+   New York Jets @ Arizona Cardinals  1st Half Total Touchdowns      Under                  2.5 (-134) -> 1.5 (198)  pin O/U None/None  lim None  30 chg
+   Dallas Cowboys @ Los Angeles Rams  Most Receiving Yards           Colby Parkinson        0 (4500) -> 0 (1100)  pin O/U None/None  lim None  30 chg
 
 ## RETRACED (598)
    Jacksonville Jaguars @ Houston Tex 4th Quarter Spread             Houston Texans         1.5 (-156) -> -1.5 (138)  pin O/U None/None  lim None  67 chg
