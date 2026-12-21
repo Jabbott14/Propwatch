@@ -441,6 +441,19 @@
   "neutral": false,
   "ot": false
  },
+ "401929008": {
+  "as": 72,
+  "away": "UC Irvine Anteaters",
+  "away_abbr": "UCI",
+  "date": "2026-12-21T03:00Z",
+  "h1a": 27,
+  "h1h": 33,
+  "home": "Hawai'i Rainbow Warriors",
+  "home_abbr": "HAW",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
  "401929397": {
   "as": 63,
   "away": "Kent State Golden Flashes",
@@ -452,6 +465,19 @@
   "home_abbr": "OMA",
   "hs": 56,
   "neutral": true,
+  "ot": false
+ },
+ "401930158": {
+  "as": 67,
+  "away": "Howard Bison",
+  "away_abbr": "HOW",
+  "date": "2026-12-21T02:30Z",
+  "h1a": 31,
+  "h1h": 32,
+  "home": "UTEP Miners",
+  "home_abbr": "UTEP",
+  "hs": 80,
+  "neutral": false,
   "ot": false
  }
 }
