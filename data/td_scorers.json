@@ -9,6 +9,26 @@
    "Raheim Sanders": 2
   }
  },
+ "Atlanta Falcons @ Washington Commanders": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Antonio Williams": 1,
+   "Jahan Dotson": 1,
+   "Kyle Pitts Sr.": 1,
+   "Sonny Styles": 1,
+   "Treylon Burks": 1,
+   "Zachariah Branch": 1
+  }
+ },
+ "Baltimore Ravens @ Pittsburgh Steelers": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Derrick Henry": 1,
+   "Mason Rudolph": 1
+  }
+ },
  "Buffalo Bills @ Green Bay Packers": {
   "final": true,
   "kickoff": "2026-12-14T01:20Z",
@@ -70,6 +90,18 @@
    "Luther Burden III": 1
   }
  },
+ "Cincinnati Bengals @ Carolina Panthers": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Chuba Hubbard": 2,
+   "Ja'Marr Chase": 1,
+   "John Metchie III": 1,
+   "Tee Higgins": 1,
+   "Tetairoa McMillan": 2,
+   "Tommy Tremble": 1
+  }
+ },
  "Cincinnati Bengals @ Cleveland Browns": {
   "final": true,
   "kickoff": "2026-12-06T18:00Z",
@@ -80,6 +112,27 @@
    "Samaje Perine": 1
   }
  },
+ "Cleveland Browns @ New York Giants": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Cam Skattebo": 1,
+   "Malik Nabers": 1,
+   "Raheim Sanders": 1,
+   "Tyrone Tracy Jr.": 1
+  }
+ },
+ "Dallas Cowboys @ Los Angeles Rams": {
+  "final": true,
+  "kickoff": "2026-12-20T21:25Z",
+  "scorers": {
+   "Blake Corum": 1,
+   "Dak Prescott": 3,
+   "Konata Mumpfield": 1,
+   "Kyren Williams": 1,
+   "Xavier Smith": 1
+  }
+ },
  "Dallas Cowboys @ Seattle Seahawks": {
   "final": true,
   "kickoff": "2026-12-08T01:15Z",
@@ -87,6 +140,19 @@
    "AJ Barner": 2,
    "CeeDee Lamb": 1,
    "Zach Charbonnet": 2
+  }
+ },
+ "Denver Broncos @ Las Vegas Raiders": {
+  "final": true,
+  "kickoff": "2026-12-20T21:25Z",
+  "scorers": {
+   "Ashton Jeanty": 1,
+   "Fernando Mendoza": 1,
+   "Jaylen Waddle": 1,
+   "Jonah Coleman": 1,
+   "Pat Bryant": 1,
+   "Tre Tucker": 1,
+   "Troy Franklin": 1
   }
  },
  "Denver Broncos @ New York Jets": {
@@ -144,6 +210,16 @@
    "Quez Watkins": 1
   }
  },
+ "Indianapolis Colts @ Tennessee Titans": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Anthony Richardson Sr.": 1,
+   "Elic Ayomanor": 1,
+   "Gunnar Helm": 1,
+   "Seth McGowan": 1
+  }
+ },
  "Jacksonville Jaguars @ Chicago Bears": {
   "final": true,
   "kickoff": "2026-12-06T18:00Z",
@@ -151,6 +227,14 @@
    "Rome Odunze": 2,
    "Trevor Lawrence": 1,
    "Zavion Thomas": 1
+  }
+ },
+ "Jacksonville Jaguars @ Houston Texans": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Bhayshul Tuten": 1,
+   "Marvin Harrison Jr.": 1
   }
  },
  "Kansas City Chiefs @ Cincinnati Bengals": {
@@ -204,6 +288,17 @@
    "RJ Harvey": 1
   }
  },
+ "Miami Dolphins @ Green Bay Packers": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Chris Brooks": 1,
+   "Christian Watson": 1,
+   "Jordan Love": 1,
+   "Josh Jacobs": 1,
+   "Kevin Coleman Jr.": 1
+  }
+ },
  "Minnesota Vikings @ New England Patriots": {
   "final": true,
   "kickoff": "2026-12-11T01:15Z",
@@ -225,6 +320,16 @@
    "Travis Etienne Jr.": 1
   }
  },
+ "New Orleans Saints @ Tampa Bay Buccaneers": {
+  "final": true,
+  "kickoff": "2026-12-20T18:00Z",
+  "scorers": {
+   "Audric Estime": 2,
+   "Chris Olave": 1,
+   "Sean Tucker": 2,
+   "Travis Etienne Jr.": 1
+  }
+ },
  "New York Giants @ Seattle Seahawks": {
   "final": true,
   "kickoff": "2026-12-13T21:25Z",
@@ -233,6 +338,18 @@
    "Isaiah Likely": 1,
    "Jaxon Smith-Njigba": 3,
    "Zach Charbonnet": 1
+  }
+ },
+ "New York Jets @ Arizona Cardinals": {
+  "final": true,
+  "kickoff": "2026-12-20T21:05Z",
+  "scorers": {
+   "Braelon Allen": 1,
+   "Garrett Wilson": 1,
+   "Harrison Wallace III": 1,
+   "Kenyon Sadiq": 1,
+   "Mason Taylor": 1,
+   "Reggie Virgil": 1
   }
  },
  "Philadelphia Eagles @ Arizona Cardinals": {
