@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T23:17Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T23:56Z by `props.py` in GitHub Actions. No Claude session.
 
-12545 FanDuel prop/period markets tracked this week; 2700 joined to a Pinnacle number.
+12559 FanDuel prop/period markets tracked this week; 2700 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,41 +20,33 @@ Generated 2026-12-21T23:17Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (30)
-   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Over    31.5 (-115) -> 37.5 (-113)  pin O/U None/None  lim None  24 chg
-   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Under   31.5 (-113) -> 37.5 (-113)  pin O/U None/None  lim None  22 chg
-   New England Patriots @ Kansas City Kenneth Walker III - Rushing + Kenneth Walker III Ove 109.5 (-114) -> 107.5 (-113)  pin O/U None/None  lim None  16 chg
+## MOVING (24)
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Over    31.5 (-115) -> 37.5 (-111)  pin O/U None/None  lim None  25 chg
+   New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Under   31.5 (-113) -> 37.5 (-115)  pin O/U None/None  lim None  23 chg
+   New England Patriots @ Kansas City Kenneth Walker III - Rushing + Kenneth Walker III Ove 109.5 (-114) -> 107.5 (-115)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City Kenneth Walker III - Rushing + Kenneth Walker III Und 109.5 (-114) -> 107.5 (-113)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Emmett Johnson - Rushing Yds   Emmett Johnson Over    14.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Emmett Johnson - Rushing Yds   Emmett Johnson Under   14.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  6 chg
-   New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Over       29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
-   New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Under      29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Ov 18.5 (-114) -> 20.5 (-113)  pin O/U None/None  lim None  5 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Un 18.5 (-114) -> 20.5 (-113)  pin O/U None/None  lim None  5 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Over       50.5 (-115) -> 50.5 (-115)  pin O/U None/None  lim None  5 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Under      50.5 (-113) -> 50.5 (-113)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Travis Kelce - Receiving Yds   Travis Kelce Over      42.5 (-114) -> 42.5 (-113)  pin O/U None/None  lim None  4 chg
+   New England Patriots @ Kansas City Travis Kelce - Receiving Yds   Travis Kelce Under     42.5 (-114) -> 42.5 (-113)  pin O/U None/None  lim None  4 chg
    New England Patriots @ New York Je Spread                         New England Patriots   3 (-105) -> 3.5 (-115)  pin O/U None/None  lim None  2 chg
    New England Patriots @ New York Je Spread                         New York Jets          -3 (-115) -> -3.5 (-105)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 189.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 189.5 (-114)  pin O/U None/None  lim None  2 chg
    New England Patriots @ New York Je 1st Half NE Patriots Total Poi Over                   9.5 (-108) -> 8.5 (-122)  pin O/U None/None  lim None  2 chg
    New England Patriots @ New York Je 1st Half NE Patriots Total Poi Under                  9.5 (-118) -> 8.5 (-104)  pin O/U None/None  lim None  2 chg
    New England Patriots @ New York Je 1st Half Spread                New England Patriots   1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  2 chg
    New England Patriots @ New York Je 1st Half Spread                New York Jets          -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 1st Half Total                 Over                   26.5 (-110) -> 25.5 (-120)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 1st Half Total                 Under                  26.5 (-110) -> 25.5 (100)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 24.5 (-115)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 24.5 (-105)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half TEN Titans Total Poin Over                   13.5 (102) -> 12.5 (-128)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half TEN Titans Total Poin Under                  13.5 (-130) -> 12.5 (100)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Jordan Addison - Receiving Yds Jordan Addison Over    42.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Jordan Addison - Receiving Yds Jordan Addison Under   42.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Ove 37.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Und 37.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -5.5 (-110)  pin O/U None/None  lim None  2 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 5.5 (-110)  pin O/U None/None  lim None  2 chg
    New England Patriots @ Kansas City Corey Kiner - Rushing Yds      Corey Kiner Over       18.5 (-113) -> 17.5 (-113)  pin O/U None/None  lim None  2 chg
    New England Patriots @ Kansas City Corey Kiner - Rushing Yds      Corey Kiner Under      18.5 (-113) -> 17.5 (-113)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (4)
-   New England Patriots @ Kansas City Romeo Doubs - Total Receptions Romeo Doubs Under      2.5 (100) -> 2.5 (-130)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Seattle Seahawk Kyren Williams - Total Recepti Kyren Williams Over    2.5 (-130) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (2)
    Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (-146) -> 3.5 (-178)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (110) -> 3.5 (132)  pin O/U None/None  lim None  2 chg
 
