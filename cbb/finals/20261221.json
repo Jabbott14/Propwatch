@@ -25,6 +25,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921112": {
+  "as": 49,
+  "away": "IU Columbus Crimson Pride",
+  "away_abbr": "IUC",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 24,
+  "h1h": 52,
+  "home": "Bellarmine Knights",
+  "home_abbr": "BELL",
+  "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
+ "401921726": {
+  "as": 69,
+  "away": "South Carolina Upstate Spartans",
+  "away_abbr": "UPST",
+  "date": "2026-12-21T18:00Z",
+  "h1a": 34,
+  "h1h": 54,
+  "home": "Miami Hurricanes",
+  "home_abbr": "MIA",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
  "401924996": {
   "as": 62,
   "away": "LSU New Orleans Privateers",
@@ -61,6 +87,45 @@
   "home": "UNC Greensboro Spartans",
   "home_abbr": "UNCG",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401928392": {
+  "as": 62,
+  "away": "App State Mountaineers",
+  "away_abbr": "APP",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 31,
+  "h1h": 29,
+  "home": "Grambling Tigers",
+  "home_abbr": "GRAM",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401929363": {
+  "as": 63,
+  "away": "Arlington Baptist Patriots",
+  "away_abbr": "ABU",
+  "date": "2026-12-21T18:00Z",
+  "h1a": 26,
+  "h1h": 33,
+  "home": "UT Arlington Mavericks",
+  "home_abbr": "UTA",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401929439": {
+  "as": 67,
+  "away": "William Carey Crusaders",
+  "away_abbr": "WILC",
+  "date": "2026-12-21T18:00Z",
+  "h1a": 26,
+  "h1h": 41,
+  "home": "Troy Trojans",
+  "home_abbr": "TROY",
+  "hs": 81,
   "neutral": false,
   "ot": false
  }
