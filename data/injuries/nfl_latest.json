@@ -1,7 +1,23 @@
 {
- "fetched": "2026-12-21T21:19:12.372368+00:00",
+ "fetched": "2026-12-21T22:04:10.477159+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports.",
+   "date": "2026-12-21T21:49Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Hjalte Froholdt",
+   "pos": "C",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-21T21:44Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Kedon Slovis",
@@ -102,7 +118,7 @@
    "team": "Arizona Cardinals",
    "player": "L.J. Collier",
    "pos": "DE",
-   "status": "Questionable",
+   "status": "Out",
    "detail": "Collier (knee) has been ruled out for the remainder of Sunday's contest against the Jets, Darren Urban of the Cardinals' official site reports.",
    "date": "2026-12-20T23:44Z"
   },
@@ -110,17 +126,9 @@
    "team": "Arizona Cardinals",
    "player": "Jayden Williams",
    "pos": "OT",
-   "status": "Questionable",
+   "status": "Out",
    "detail": "Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets.",
    "date": "2026-12-20T22:56Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Hjalte Froholdt",
-   "pos": "C",
-   "status": "Questionable",
-   "detail": "Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets.",
-   "date": "2026-12-20T21:55Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -169,14 +177,6 @@
    "status": "Active",
    "detail": "The Cardinals elevated Bowman from the practice squad to the active roster Saturday.",
    "date": "2026-12-20T01:08Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Jeremiyah Love",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
-   "date": "2026-12-19T21:06Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -1604,6 +1604,14 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Shavon Revel Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-21T21:37Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Camden Brown",
    "pos": "WR",
    "status": "Active",
@@ -1793,14 +1801,6 @@
    "status": "Injured Reserve",
    "detail": "The Cowboys placed Bass (knee) on injured reserve Monday.",
    "date": "2026-12-08T01:09Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "LT Overton",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
-   "date": "2026-12-08T01:06Z"
   },
   {
    "team": "Denver Broncos",
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports.",
+   "date": "2026-12-21T21:12Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Sione Vaki",
    "pos": "RB",
    "status": "Out",
@@ -2049,14 +2057,6 @@
    "status": "Out",
    "detail": "out",
    "date": "2026-12-21T17:15Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Lions head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) doesn't appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports.",
-   "date": "2026-12-21T05:03Z"
   },
   {
    "team": "Detroit Lions",

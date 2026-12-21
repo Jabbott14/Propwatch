@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-21 21:19 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-21 22:04 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -16,10 +16,10 @@ Fetched 2026-12-21 21:19 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | team | player | pos | status | detail |
 |---|---|---|---|---|
 | Arizona Cardinals | Teagan Quitoriano | TE | Out | Quitoriano (hamstring) is inactive for Sunday's Week 15 battle against the Jets, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Jeremiyah Love | RB | Injured Reserve | The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports. |
+| Arizona Cardinals | Jayden Williams | OT | Out | Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets. |
+| Arizona Cardinals | Hjalte Froholdt | C | Out | out |
+| Arizona Cardinals | Jeremiyah Love | RB | Injured Reserve | Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports. |
 | Arizona Cardinals | Kedon Slovis | QB | Questionable | Slovis isn't expected to be available to start Week 16 versus the Saints while he works back from the abdominal injury that knocked him out of Sunday's 35-14 loss to the Jets, Ian Rapoport of NFL Network reports. |
-| Arizona Cardinals | Jayden Williams | OT | Questionable | Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets. |
-| Arizona Cardinals | Hjalte Froholdt | C | Questionable | Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets. |
 | Arizona Cardinals | Isaac Seumalo | G | Questionable | Seumalo suffered a shoulder injury during Sunday's 35-14 loss to the Jets, Tyler Drake of ArizonaSports.com reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Questionable | Head coach Kevin Stefanski said Monday that "there is nothing structurally wrong, nothing torn" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered "day-to-day," Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. |
@@ -49,7 +49,7 @@ Fetched 2026-12-21 21:19 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Devin Cochran | OT | Out | out |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) is officially listed as out for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
-| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Lions head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) doesn't appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. |
+| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports. |
 | Green Bay Packers | Aaron Banks | G | Out | Banks (elbow/shoulder) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports. |
 | Green Bay Packers | Tucker Kraft | TE | Injured Reserve | Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Josh Whyle | TE | Injured Reserve | Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports. |
