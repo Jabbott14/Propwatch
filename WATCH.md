@@ -1,16 +1,16 @@
 # Propwatch watch
 
-Generated 2026-12-21T23:01Z by `watch.py`.
+Generated 2026-12-21T23:56Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-21T23:01Z
+PROPWATCH WATCH   2026-12-21T23:56Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (1)
    the setup. Only visible because the prior state was recorded.
 
-   NE@KC      total   over   public  81%/ 67% (entry 84%/79%)  37.5 (-105) -> 36.5 (-110) [held 26/427s, line 187/427s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37 $20,000  books 36.5/37  84,959 bets  2026-12-22 01:15Z
+   NE@KC      total   over   public  81%/ 68% (entry 84%/79%)  37.5 (-105) -> 36.5 (-110) [held 40/441s, line 201/441s]  =  -1.6pp (line -2.8 price +1.2)  Pin 37 $20,000  books 36.5/37  103,574 bets  2026-12-22 01:15Z
 
 ## LOADED — one-way money, number still on its opener  (0)
    nothing has happened yet. Where to look, not what to bet.
@@ -52,7 +52,7 @@ that opened before our first snapshot shows less movement than it really had.
    back, and the limit. A retrace means the move is spent and you would be
    buying the wrong end of it. No rows matched is evidence about the JOIN first.
 
-   NE@KC      total   bet under (public on over)  15 changes over 2026-12-18T0000Z -> 2026-12-21T2127Z; path ... 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37; extreme 37; now 37; limit $20,000; still at its extreme, held 9 change(s)
+   NE@KC      total   bet under (public on over)  16 changes over 2026-12-18T0000Z -> 2026-12-21T2322Z; path ... 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37; extreme 37; now 37; limit $20,000; still at its extreme, held 10 change(s)
 
 ------------------------------------------------------------------------------------
 ```

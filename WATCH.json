@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:01Z",
+ "generated": "2026-12-21T23:56Z",
  "counts": {
   "broken": 1,
   "loaded": 0,
@@ -21,19 +21,19 @@
    "o_odds": -105,
    "odds": -110,
    "tix": 81,
-   "mny": 67,
+   "mny": 68,
    "e_ts": "2026-12-19T0011Z",
    "e_tix": 84,
    "e_mny": 79,
-   "nb": 84959,
+   "nb": 103574,
    "st": "2026-12-22T01:15:00.000Z",
-   "snaps": 427,
-   "held": 26,
-   "lheld": 187,
+   "snaps": 441,
+   "held": 40,
+   "lheld": 201,
    "pin": 37.0,
    "lim": 20000,
    "bet_side": "under",
-   "pin_verdict": "15 changes over 2026-12-18T0000Z -> 2026-12-21T2127Z; path ... 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37; extreme 37; now 37; limit $20,000; still at its extreme, held 9 change(s)"
+   "pin_verdict": "16 changes over 2026-12-18T0000Z -> 2026-12-21T2322Z; path ... 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37 -> 37; extreme 37; now 37; limit $20,000; still at its extreme, held 10 change(s)"
   }
  ]
 }
