@@ -1,4 +1,17 @@
 {
+ "401909757": {
+  "as": 49,
+  "away": "Ozarks (MO) Bobcats",
+  "away_abbr": "COFO",
+  "date": "2026-12-21T20:00Z",
+  "h1a": 22,
+  "h1h": 43,
+  "home": "Baylor Bears",
+  "home_abbr": "BAY",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401911060": {
   "as": 51,
   "away": "UMass Boston Beacons",
@@ -9,6 +22,32 @@
   "home": "Massachusetts Minutemen",
   "home_abbr": "MASS",
   "hs": 105,
+  "neutral": false,
+  "ot": false
+ },
+ "401911343": {
+  "as": 95,
+  "away": "Eastern Kentucky Colonels",
+  "away_abbr": "EKU",
+  "date": "2026-12-21T20:00Z",
+  "h1a": 46,
+  "h1h": 63,
+  "home": "Air Force Falcons",
+  "home_abbr": "AF",
+  "hs": 111,
+  "neutral": false,
+  "ot": false
+ },
+ "401919027": {
+  "as": 55,
+  "away": "UNC Asheville Bulldogs",
+  "away_abbr": "UNCA",
+  "date": "2026-12-21T20:00Z",
+  "h1a": 32,
+  "h1h": 37,
+  "home": "UAB Blazers",
+  "home_abbr": "UAB",
+  "hs": 65,
   "neutral": false,
   "ot": false
  },
@@ -48,6 +87,19 @@
   "home": "Morehead State Eagles",
   "home_abbr": "MORE",
   "hs": 119,
+  "neutral": false,
+  "ot": false
+ },
+ "401921016": {
+  "as": 60,
+  "away": "SIU Edwardsville Cougars",
+  "away_abbr": "SIUE",
+  "date": "2026-12-21T20:00Z",
+  "h1a": 34,
+  "h1h": 24,
+  "home": "Kansas City Roos",
+  "home_abbr": "KC",
+  "hs": 64,
   "neutral": false,
   "ot": false
  },
@@ -139,6 +191,19 @@
   "home": "Grambling Tigers",
   "home_abbr": "GRAM",
   "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401928628": {
+  "as": 71,
+  "away": "UIC Flames",
+  "away_abbr": "UIC",
+  "date": "2026-12-21T20:00Z",
+  "h1a": 34,
+  "h1h": 16,
+  "home": "Missouri State Bears",
+  "home_abbr": "MOST",
+  "hs": 49,
   "neutral": false,
   "ot": false
  },
