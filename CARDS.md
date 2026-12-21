@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-21T20:36Z
+Generated 2026-12-21T21:19Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-21T20:36Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 72
+open: 73
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-1h_total-over           DET@MIN 1H Over 23.5 (+100)
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins Kirk Cousins Over 252.5 Passing Yds (-113)
   2026-12-21T17:00  LEAN       2026-12-21-cbb-LSUNO@IW-total-under            Under 144.5 (-114)
@@ -120,6 +120,7 @@ open: 72
   2026-12-22T01:00  LEAN       2026-12-21-cbb-UNM@ORST-total-under            Under 167.5 (-110)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
   2026-12-22T01:15  CONVICTION 2026-12-20-nfl-NE@KC-total-under               Under 36.5 (-105)
+  2026-12-22T01:15  CONVICTION 2026-12-21-nfl-NE@KC-total-under               Under 36.5 (-110)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-BEL@ILST-spread-home            ILST -7.5 (-120)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-KENT@UTEP-moneyline-away        KENT ML +142
   2026-12-22T02:00  LEAN       2026-12-21-cbb-KENT@UTEP-total-under           Under 141.5 (-110)

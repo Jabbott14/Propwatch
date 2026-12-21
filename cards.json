@@ -14011,6 +14011,26 @@
   "why_lean": null
  },
  {
+  "id": "2026-12-21-nfl-NE@KC-total-under",
+  "given": "2026-12-21T21:18Z",
+  "sport": "nfl",
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 36.5 (-110)",
+  "line": 36.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 37",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-21-cbb-BEL@ILST-spread-home",
   "given": "2026-12-21T06:28Z",
   "sport": "cbb",
