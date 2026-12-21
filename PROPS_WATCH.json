@@ -1,46 +1,16 @@
 {
- "generated": "2026-12-21T15:56Z",
+ "generated": "2026-12-21T16:20Z",
  "markets_tracked": 11582,
  "pinnacle_joined": 2506,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 90,
+  "MOVING": 88,
   "HELD, JUICE DRIFTING": 19,
   "RETRACED": 612
  },
  "buckets": {
   "PIN LEADING": [],
   "MOVING": [
-   {
-    "game": "New England Patriots @ Kansas City Chiefs",
-    "market": "Rhamondre Stevenson - Rushing + Receiving Yds",
-    "runner": "Rhamondre Stevenson Under",
-    "open": 74.5,
-    "open_odds": -115,
-    "now": 74.5,
-    "now_odds": -113,
-    "changes": 22,
-    "first": "2026-12-15T0434Z",
-    "last": "2026-12-21T1519Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New England Patriots @ Kansas City Chiefs",
-    "market": "Rhamondre Stevenson - Rushing + Receiving Yds",
-    "runner": "Rhamondre Stevenson Over",
-    "open": 74.5,
-    "open_odds": -113,
-    "now": 74.5,
-    "now_odds": -115,
-    "changes": 21,
-    "first": "2026-12-15T0434Z",
-    "last": "2026-12-21T1316Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
    {
     "game": "New England Patriots @ Kansas City Chiefs",
     "market": "Emmett Johnson - Rushing + Receiving Yds",
@@ -907,6 +877,36 @@
     "changes": 2,
     "first": "2026-12-21T0423Z",
     "last": "2026-12-21T1326Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Buffalo Bills @ Denver Broncos",
+    "market": "Khalil Shakir - Receiving Yds",
+    "runner": "Khalil Shakir Over",
+    "open": 42.5,
+    "open_odds": -114,
+    "now": 48.5,
+    "now_odds": -114,
+    "changes": 2,
+    "first": "2026-12-21T0523Z",
+    "last": "2026-12-21T1336Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Buffalo Bills @ Denver Broncos",
+    "market": "Khalil Shakir - Receiving Yds",
+    "runner": "Khalil Shakir Under",
+    "open": 42.5,
+    "open_odds": -114,
+    "now": 48.5,
+    "now_odds": -114,
+    "changes": 2,
+    "first": "2026-12-21T0523Z",
+    "last": "2026-12-21T1336Z",
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null

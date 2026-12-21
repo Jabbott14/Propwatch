@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T15:56Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T16:20Z by `props.py` in GitHub Actions. No Claude session.
 
 11582 FanDuel prop/period markets tracked this week; 2506 joined to a Pinnacle number.
 
@@ -20,9 +20,7 @@ Generated 2026-12-21T15:56Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (90)
-   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 74.5 (-113)  pin O/U None/None  lim None  22 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 74.5 (-113) -> 74.5 (-115)  pin O/U None/None  lim None  21 chg
+## MOVING (88)
    New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Over    31.5 (-115) -> 33.5 (-111)  pin O/U None/None  lim None  19 chg
    New England Patriots @ Kansas City Emmett Johnson - Rushing + Rec Emmett Johnson Under   31.5 (-113) -> 33.5 (-115)  pin O/U None/None  lim None  19 chg
    Buffalo Bills @ Denver Broncos     1st Half DEN Broncos Total Poi Over                   10.5 (-106) -> 11.5 (-113)  pin O/U None/None  lim None  9 chg
@@ -81,6 +79,8 @@ Generated 2026-12-21T15:56Z by `props.py` in GitHub Actions. No Claude session.
    Buffalo Bills @ Denver Broncos     Josh Allen - Rushing Yds       Josh Allen Under       37.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Over        83.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Under       83.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Over     42.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Under    42.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (19)
    Buffalo Bills @ Denver Broncos     Bo Nix - Passing TDs           Bo Nix Under           1.5 (-136) -> 1.5 (100)  pin O/U None/None  lim None  10 chg
