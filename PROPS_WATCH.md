@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-21T22:00Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-21T23:01Z by `props.py` in GitHub Actions. No Claude session.
 
 12545 FanDuel prop/period markets tracked this week; 2700 joined to a Pinnacle number.
 
@@ -20,11 +20,9 @@ Generated 2026-12-21T22:00Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (38)
+## MOVING (36)
+   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 77.5 (-115)  pin O/U None/None  lim None  28 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 74.5 (-113) -> 77.5 (-113)  pin O/U None/None  lim None  27 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 74.5 (-115) -> 77.5 (-113)  pin O/U None/None  lim None  27 chg
-   New England Patriots @ Kansas City Demario Douglas - Receiving Yd Demario Douglas Over   22.5 (-114) -> 22.5 (-113)  pin O/U None/None  lim None  6 chg
-   New England Patriots @ Kansas City Demario Douglas - Receiving Yd Demario Douglas Under  22.5 (-114) -> 22.5 (-113)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Over       29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
    New England Patriots @ Kansas City Romeo Doubs - Receiving Yds    Romeo Doubs Under      29.5 (-114) -> 26.5 (-113)  pin O/U None/None  lim None  5 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Ov 18.5 (-114) -> 20.5 (-113)  pin O/U None/None  lim None  5 chg
@@ -64,12 +62,12 @@ Generated 2026-12-21T22:00Z by `props.py` in GitHub Actions. No Claude session.
    Carolina Panthers @ Pittsburgh Ste Moneyline                      Carolina Panthers      0 (-118) -> 0 (-158)  pin O/U None/None  lim None  6 chg
    Carolina Panthers @ Pittsburgh Ste Moneyline                      Pittsburgh Steelers    0 (100) -> 0 (134)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Romeo Doubs - Total Receptions Romeo Doubs Under      2.5 (100) -> 2.5 (-130)  pin O/U None/None  lim None  4 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Total Re Rhamondre Stevenson Ov 3.5 (130) -> 3.5 (-108)  pin O/U None/None  lim None  4 chg
-   New England Patriots @ Kansas City Rhamondre Stevenson - Total Re Rhamondre Stevenson Un 3.5 (-174) -> 3.5 (-122)  pin O/U None/None  lim None  4 chg
    Carolina Panthers @ Pittsburgh Ste 1st Half Winner                Carolina Panthers      0 (-124) -> 0 (-142)  pin O/U None/None  lim None  4 chg
    Carolina Panthers @ Pittsburgh Ste 1st Half Winner                Pittsburgh Steelers    0 (102) -> 0 (118)  pin O/U None/None  lim None  4 chg
    Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Over                   9.5 (-138) -> 9.5 (-122)  pin O/U None/None  lim None  4 chg
    Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Under                  9.5 (108) -> 9.5 (-104)  pin O/U None/None  lim None  4 chg
+   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      Jaylen Warren          0 (110) -> 0 (130)  pin O/U 0.5/0.5  lim 500  4 chg
+   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      Rico Dowdle            0 (210) -> 0 (250)  pin O/U 0.5/0.5  lim 1000  3 chg
    Los Angeles Rams @ Seattle Seahawk Kyren Williams - Total Recepti Kyren Williams Over    2.5 (-130) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
    Carolina Panthers @ Pittsburgh Ste 1st Half Winner (3-Way)        Carolina Panthers      0 (-105) -> 0 (-120)  pin O/U None/None  lim None  2 chg
    Carolina Panthers @ Pittsburgh Ste 1st Half Spread                Carolina Panthers      -1.5 (115) -> -1.5 (-105)  pin O/U None/None  lim None  2 chg
