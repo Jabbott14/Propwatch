@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-21 06:28 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-21 10:36 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -13,6 +13,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Mon 20:15 | Eli Raridon | recv_yds | under | 19.5 | 20.5 | 18.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 273-292 fwd); fd_move->under (240-231 fit · 642-610 fwd) |
 | Mon 20:15 | Patrick Mahomes | pass_yds | under | 228.5 | 234.5 | 225.5 | 3.0 | $500 | -113 | pin_value->under (141-127 fit · 273-292 fwd); fd_move->under (240-231 fit · 642-610 fwd) |
 
 ## 2 signals agree, 1 against
@@ -26,7 +27,8 @@ This is analysis, not picks.
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mon 20:15 | Cyrus Allen | receptions | over | 1.5 | 1.5 | 1.5 |  | $500 | -102 | fd_juice->over (128-102 fit · 356-276 fwd) |
-| Mon 20:15 | Eli Raridon | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | -180 | fd_juice->under (128-102 fit · 356-276 fwd) |
+| Mon 20:15 | Demario Douglas | recv_yds | over | 23.5 | 22.5 | 23.5 |  | $500 | -113 | fd_move->over (240-231 fit · 642-610 fwd) |
+| Mon 20:15 | Eli Raridon | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | -172 | fd_juice->under (128-102 fit · 356-276 fwd) |
 | Mon 20:15 | Emmett Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +106 | fd_juice->under (128-102 fit · 356-276 fwd) |
 | Mon 20:15 | Emmett Johnson | rush_yds | under | 11.5 | 14.5 | 11.5 |  | $500 | -113 | fd_move->under (240-231 fit · 642-610 fwd) |
 | Mon 20:15 | Hunter Henry | receptions | under | 2.5 | 3.5 | 2.5 |  | $500 | +100 | fd_move->under (240-231 fit · 642-610 fwd) |
@@ -47,8 +49,6 @@ This is analysis, not picks.
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mon 20:15 | Cyrus Allen | recv_yds | under | 19.5 | 16.5 | 19.5 |  | $500 | -113 | pin_lead->under (22-22 fit · 73-70 fwd); fd_move->over (240-231 fit · 642-610 fwd) |
-| Mon 20:15 | Demario Douglas | recv_yds | under | 23.5 | 22.5 | 23.5 |  | $500 | -113 | pin_price->under (51-57 fit · 74-186 fwd); fd_move->over (240-231 fit · 642-610 fwd) |
-| Mon 20:15 | Eli Raridon | recv_yds | over | 17.5 | 20.5 | 18.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 273-292 fwd); fd_move->under (240-231 fit · 642-610 fwd) |
 | Mon 20:15 | Mack Hollins | recv_yds | over | 27.5 | 31.5 | 28.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 273-292 fwd); fd_move->under (240-231 fit · 642-610 fwd) |
 | Mon 20:15 | Rhamondre Stevenson | receptions | under | 3.5 | 3.5 | 3.5 |  | $500 | -148 | pin_price->under (51-57 fit · 74-186 fwd); fd_juice->over (128-102 fit · 356-276 fwd) |
 | Mon 20:15 | Romeo Doubs | recv_yds | over | 27.5 | 29.5 | 28.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 273-292 fwd); fd_move->under (240-231 fit · 642-610 fwd) |
