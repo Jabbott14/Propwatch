@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917677": {
+  "as": 48,
+  "away": "San Francisco Dons",
+  "away_abbr": "SF",
+  "date": "2026-12-21T21:00Z",
+  "h1a": 30,
+  "h1h": 27,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 77,
+  "neutral": true,
+  "ot": false
+ },
  "401919027": {
   "as": 55,
   "away": "UNC Asheville Bulldogs",
@@ -165,6 +178,19 @@
   "home": "Winthrop Eagles",
   "home_abbr": "WIN",
   "hs": 105,
+  "neutral": false,
+  "ot": false
+ },
+ "401925735": {
+  "as": 74,
+  "away": "Detroit Mercy Titans",
+  "away_abbr": "DETM",
+  "date": "2026-12-21T21:00Z",
+  "h1a": 32,
+  "h1h": 51,
+  "home": "Michigan Wolverines",
+  "home_abbr": "MICH",
+  "hs": 106,
   "neutral": false,
   "ot": false
  },
