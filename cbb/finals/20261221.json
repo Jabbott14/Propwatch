@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401919791": {
+  "as": 66,
+  "away": "Le Moyne Dolphins",
+  "away_abbr": "LEM",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 29,
+  "h1h": 37,
+  "home": "Notre Dame Fighting Irish",
+  "home_abbr": "ND",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401920814": {
+  "as": 73,
+  "away": "North Florida Ospreys",
+  "away_abbr": "UNF",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 33,
+  "h1h": 33,
+  "home": "Texas A&M Aggies",
+  "home_abbr": "TA&M",
+  "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
  "401920970": {
   "as": 56,
   "away": "Kentucky Christian Knights",
@@ -48,6 +74,19 @@
   "home": "Miami Hurricanes",
   "home_abbr": "MIA",
   "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
+ "401923310": {
+  "as": 72,
+  "away": "Merrimack Warriors",
+  "away_abbr": "MRMK",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 31,
+  "h1h": 34,
+  "home": "Maine Black Bears",
+  "home_abbr": "ME",
+  "hs": 56,
   "neutral": false,
   "ot": false
  },
@@ -126,6 +165,19 @@
   "home": "Troy Trojans",
   "home_abbr": "TROY",
   "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401932195": {
+  "as": 48,
+  "away": "Trinity College of Jacksonville Eagles",
+  "away_abbr": "TCJ",
+  "date": "2026-12-21T19:00Z",
+  "h1a": 26,
+  "h1h": 54,
+  "home": "Florida International Panthers",
+  "home_abbr": "FIU",
+  "hs": 123,
   "neutral": false,
   "ot": false
  }
