@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-21T00:05Z by `watch.py`.
+Generated 2026-12-21T00:33Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-21T00:05Z
+PROPWATCH WATCH   2026-12-21T00:33Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -15,13 +15,13 @@ PROPWATCH WATCH   2026-12-21T00:05Z
 ## LOADED — one-way money, number still on its opener  (2)
    nothing has happened yet. Where to look, not what to bet.
 
-   NE@KC      total   over   public  80%/ 57% (entry 84%/79%)  37.5 (-105) -> 36.5 (-115) [held 92/332s, line 92/332s]  =  -0.5pp (line -2.8 price +2.3)  Pin 37.5 $10,000  books 37/37.5  21,487 bets  2026-12-22 01:15Z
-   DET@MIN    spread  DET    public  77%/ 79% (entry 79%/76%)  4.5 (-120) -> 3.5 (-105) [held 117/332s, line 117/332s]  =  -0.6pp (line +2.8 price -3.3)  Pin 4 $100,000  books 3.5/4  87,504 bets  2026-12-21 01:20Z
+   NE@KC      total   over   public  81%/ 60% (entry 84%/79%)  37.5 (-105) -> 36.5 (-115) [held 101/341s, line 101/341s]  =  -0.5pp (line -2.8 price +2.3)  Pin 37.5 $10,000  books 37/37.5  21,598 bets  2026-12-22 01:15Z
+   DET@MIN    spread  DET    public  77%/ 77% (entry 79%/76%)  4.5 (-120) -> 3.5 (-105) [held 126/341s, line 126/341s]  =  -0.6pp (line +2.8 price -3.3)  Pin 4 $100,000  books 3.5/4/4.5  91,477 bets  2026-12-21 01:20Z
 
 ## FOLLOWED — the number moved WITH the public  (1)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   DET@MIN    total   over   public  72%/ 74% (entry 74%/73%)  45.5 (-105) -> 46.5 (-112) [held 17/332s, line 17/332s]  =  +4.4pp (line +2.8 price +1.6)  Pin 47 $30,000  books 46/46.5  87,504 bets  2026-12-21 01:20Z
+   DET@MIN    total   over   public  71%/ 72% (entry 74%/73%)  45.5 (-105) -> 46.5 (-112) [held 26/341s, line 26/341s]  =  +4.4pp (line +2.8 price +1.6)  Pin 47 $30,000  books 46/46.5  91,477 bets  2026-12-21 01:20Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
