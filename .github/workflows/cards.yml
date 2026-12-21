@@ -45,14 +45,8 @@ jobs:
         # surfacing. A failure here should be visible in the Actions tab.
         run: python3 cardlog.py maintain
       - name: commit
+        # ci_push.sh rebuilds the ledger on main if the rebase conflicts (see its header).
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add cards.json CARDS.md
-          git diff --staged --quiet && exit 0
-          git commit -q -m "cards $(date -u +%FT%TZ)"
-          for i in 1 2 3 4; do
-            git pull -q --rebase --autostash && git push -q && exit 0
-            sleep 9
-          done
-          exit 1
+          bash ci_push.sh "cards $(date -u +%FT%TZ)" "python3 cardlog.py maintain" "cards.json CARDS.md" cards.json CARDS.md

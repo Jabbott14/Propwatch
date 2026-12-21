@@ -1070,6 +1070,11 @@ jobs:
               return "W" if x > 0 else ("L" if x < 0 else "P")
 
 
+          def implied(odds):
+              if odds is None: return BREAKEVEN
+              return -odds / (-odds + 100.0) if odds < 0 else 100.0 / (odds + 100.0)
+
+
           def profit(odds, res):
               if res == "P" or odds is None: return 0.0
               if res == "L": return -1.0
@@ -1210,7 +1215,7 @@ jobs:
           def summarize(graded, brs):
               """brs maps period -> base rates, for "all", "fit" and "fwd"."""
               def blank(): return {"n": 0, "W": 0, "L": 0, "P": 0, "units": 0.0, "clv": [],
-                                   "fav": 0, "dec": 0, "exp": 0.0}
+                                   "fav": 0, "dec": 0, "exp": 0.0, "be": 0.0, "bev": 0.0}
               S = collections.defaultdict(blank)
               for g in graded:
                   per = period_of(g)
@@ -1219,6 +1224,15 @@ jobs:
                           gr = m.get(cp + "_graded") or {}
                           r = m.get(cp) or {}
                           tags = ["all", bucket(r.get("nb"), NB_BUCKETS), bucket(r.get("pin_lim"), LIM_BUCKETS)]
+                          # An EARLY read is only early if the collector saw the line open
+                          # (caught=True). caught=False (first seen hours after opening) and
+                          # caught=None (fdref games, whose series starts when book-15 splits were
+                          # first kept -- e.g. UCLA@WASH 12-13, "EARLY" with the spread already
+                          # 7.5 -> 9.5) go to their own slice and out of "all" and the depth
+                          # slices. Measured 11-16, 11-30, 12-07: the fit-window EARLY money
+                          # strength was these late games. CLOSE is unaffected.
+                          if cp == "early" and g.get("caught") is not True:
+                              tags = ["first seen late"]
                           def rate_for(p_):
                               br = brs[p_]
                               return (br["spread_fav_rate"] if mkt == "spread" else
@@ -1248,6 +1262,11 @@ jobs:
                                           s.setdefault("mkts", {})
                                           s["mkts"][mkt] = s["mkts"].get(mkt, 0) + 1
                                           if "clv" in x: s["clv"].append(x["clv"])
+                                          if x["res"] in ("W", "L"):
+                                              # break-even of the price actually taken, so a -880
+                                              # favourite is not judged against 52.4%
+                                              pi = implied(x.get("odds"))
+                                              s["be"] += pi; s["bev"] += pi * (1 - pi)
                                           if x["res"] != "P" and x.get("took_fav") is not None:
                                               s["dec"] += 1
                                               s["fav"] += bool(x["took_fav"])
@@ -1272,7 +1291,11 @@ jobs:
                   else:
                       row_mix = None
                   hit = s["W"] / dec if dec else None
-                  z = (s["W"] - dec * BREAKEVEN) / math.sqrt(dec * 0.25) if dec else None
+                  # price-aware: z of wins against the summed implied probability of the prices
+                  # taken. On a -110 market this is the old test; on moneylines it stops calling
+                  # -880 chalk "beats break-even" (money_level ML was z +11.17 at ROI -5.6%) and
+                  # +200 dogs that profit "DROP".
+                  z = (s["W"] - s["be"]) / math.sqrt(s["bev"]) if dec and s["bev"] > 0 else None
                   z50 = (s["W"] - dec * 0.5) / math.sqrt(dec * 0.25) if dec else None
                   row = {"signal": sig, "checkpoint": cp, "market": mk, "slice": tag,
                          "market_mix": row_mix,
@@ -1280,7 +1303,8 @@ jobs:
                          "W": s["W"], "L": s["L"], "P": s["P"],
                          "hit_pct": round(100 * hit, 1) if hit is not None else None,
                          "units": round(s["units"], 2), "roi_pct": round(100 * s["units"] / s["n"], 1) if s["n"] else None,
-                         "z_vs_breakeven": round(z, 2) if z is not None else None}
+                         "z_vs_breakeven": round(z, 2) if z is not None else None,
+                         "breakeven_pct": round(100 * s["be"] / dec, 1) if dec else None}
                   if s["dec"]:
                       exp = 100 * s["exp"] / s["dec"]
                       row["picked_default_pct"] = round(100 * s["fav"] / s["dec"], 1)
@@ -1366,7 +1390,11 @@ jobs:
                    "threshold moves the holdout date and restarts the forward test.", "",
                    "Each signal is graded on **every** game it had an opinion on, at the FanDuel price",
                    "available at that moment. EARLY = one hour after the line was first seen. CLOSE =",
-                   "last number before tip. Break-even at -110 is 52.4%. CLV = points of closing-line",
+                   "last number before tip. Break-even at -110 is 52.4%; PROMOTE/DROP z is against the",
+                   "break-even of the prices actually taken (`breakeven_pct` in summary.json), so",
+                   "moneyline favourites and dogs are not judged as if they were -110. EARLY rows",
+                   "count only games whose opening line the collector saw (`caught`); the rest are",
+                   "the `first seen late` slice. CLV = points of closing-line",
                    "value; positive means the number you would have taken beat the close.", "",
                    "`expected %` is the base rate of the sides that signal actually picked, measured",
                    "on this sample. `edge` is hit% minus that. A signal that is structurally long",

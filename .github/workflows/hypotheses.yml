@@ -38,15 +38,12 @@ jobs:
           python3 -m pip install -q numpy
           python3 ml.py
       - name: commit
+        # ci_push.sh: on a rebase conflict (cards.json / CARDS.md are also written by
+        # cards.yml and by hand-logging sessions) it keeps this run's outputs, takes main's
+        # ledger and re-runs `cardlog.py maintain` on top, instead of discarding the run.
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add cards.json CARDS.md data/td_scorers.json data/weather/nfl.json data/injuries raw/espn_injuries INJURIES.md nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
-                  cbb/HYPOTHESES.md cbb/graded/hypotheses.json ML.md data/ml.json
-          git diff --staged --quiet && exit 0
-          git commit -q -m "hypotheses $(date -u +%FT%TZ)"
-          for i in 1 2 3 4; do
-            git pull -q --rebase --autostash && git push -q && exit 0
-            sleep 9
-          done
-          exit 1
+          bash ci_push.sh "hypotheses $(date -u +%FT%TZ)" "python3 cardlog.py maintain" "cards.json CARDS.md" \
+            cards.json CARDS.md data/td_scorers.json data/weather/nfl.json data/injuries raw/espn_injuries INJURIES.md nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
+            cbb/HYPOTHESES.md cbb/graded/hypotheses.json ML.md data/ml.json
