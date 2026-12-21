@@ -153313,12 +153313,3153 @@
   }
  },
  {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "geno smith",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -113,
+     "under": -115
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "juice_c": [
+     15,
+     -11
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 1.5,
+    "odds": {
+     "over": -128,
+     "under": -104
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "geno smith",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 261.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 229.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 229.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "over"
+    },
+    "pin": 225.5,
+    "pin_lim": 1000,
+    "fair_over": 0.514,
+    "pin_gap": 4.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 229.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 229.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 229.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 229.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "breece hall",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 20.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "breece hall",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": -128,
+     "under": -104
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.5043,
+    "juice_c": [
+     54,
+     -240
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 2.5,
+    "odds": {
+     "over": -182,
+     "under": 136
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "trey mcbride",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 6.5,
+    "odds": {
+     "over": -106,
+     "under": -125
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4608,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 7.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "trey mcbride",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 71.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 60.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 64.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 60.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 64.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 64.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 60.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "garrett wilson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 77.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 57.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 58.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 58.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4658,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 58.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 58.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 57.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 57.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "kenyon sadiq",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.527,
+    "juice_c": [
+     18,
+     -214
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 1.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "braelon allen",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4399,
+    "juice_c": [
+     212,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 1.5,
+    "odds": {
+     "over": -110,
+     "under": -120
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -136,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "reggie virgil",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 79.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 21.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 500,
+    "fair_over": 0.5321,
+    "pin_gap": 1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "simi fehoko",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 20.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 19.5,
+    "pin_lim": 500,
+    "fair_over": 0.4913,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 20.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 20.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "simi fehoko",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": 140,
+     "under": -188
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.3727,
+    "juice_c": [
+     34,
+     -48
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 2.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -188,
+    "res": "W",
+    "units": 0.532
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "reggie virgil",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5183,
+    "juice_c": [
+     -12,
+     13
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 1.5,
+    "odds": {
+     "over": -106,
+     "under": -125
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -118,
+    "res": "W",
+    "units": 0.847
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "braelon allen",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 86.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 56.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 59.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 56.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 59.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 59.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 56.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "breece hall",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 40.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 48.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 44.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 48.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-12-16T1739Z",
+    "line": 44.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 44.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 48.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "kedon slovis",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": 158,
+     "under": -210
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.3535,
+    "juice_c": [
+     -6,
+     15
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T2138Z",
+    "line": 1.5,
+    "odds": {
+     "over": 162,
+     "under": -220
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 158,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "kedon slovis",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 117.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 199.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 199.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 196.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "pin_gap": 3.0
+   },
+   "early": {
+    "t": "2026-12-16T2138Z",
+    "line": 199.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 199.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 199.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "kedon slovis",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 8.5,
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 500,
+    "fair_over": 0.4521,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-16T2138Z",
+    "line": 7.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "clv": -1.0,
+    "clv_pct": 2.6
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "tyler allgeier",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 54.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 53.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-19T2210Z",
+    "line": 54.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 54.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Jets @ Arizona Cardinals",
+  "player": "bam knight",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:05:00.000Z",
+  "week": 15,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2104Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 25.5,
+    "pin_lim": 500,
+    "fair_over": 0.5162,
+    "pin_gap": 3.0
+   },
+   "early": {
+    "t": "2026-12-19T2210Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "matthew stafford",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -160,
+     "under": 122
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5564,
+    "juice_c": [
+     -12,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1535Z",
+    "line": 1.5,
+    "odds": {
+     "over": -152,
+     "under": 114
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "matthew stafford",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 180.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 228.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 231.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 233.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4436,
+    "pin_gap": -5.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-15T1535Z",
+    "line": 231.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 231.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 228.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 228.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "dak prescott",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 181.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 259.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 260.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 256.5,
+    "pin_lim": 500,
+    "fair_over": 0.4978,
+    "pin_gap": 3.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T1535Z",
+    "line": 260.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 260.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 259.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 259.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "ceedee lamb",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 21.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 91.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 90.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 91.5,
+    "pin_lim": 1000,
+    "fair_over": 0.487,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 90.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 90.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 91.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "tyler higbee",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": -106,
+     "under": -125
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.4568,
+    "juice_c": [
+     48,
+     -241
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 3.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "colby parkinson",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": 100,
+     "under": -132
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.4501,
+    "juice_c": [
+     202,
+     -2
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 3.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -132,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "george pickens",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 5.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 5.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3912,
+    "juice_c": [
+     236,
+     -49
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 5.5,
+    "odds": {
+     "over": -106,
+     "under": -125
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 5.5,
+    "odds": -174,
+    "res": "W",
+    "units": 0.575
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "tyler higbee",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 38.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 37.5,
+    "pin_lim": 500,
+    "fair_over": 0.47,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 38.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 38.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 36.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "george pickens",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 90.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 60.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 64.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 60.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 64.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 64.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 60.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "blake corum",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "ryan flournoy",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 30.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 30.5,
+    "pin_lim": 500,
+    "fair_over": 0.5108,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "colby parkinson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 71.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 25.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 500,
+    "fair_over": 0.4978,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 25.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 25.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "blake corum",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -136,
+     "under": 102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5583,
+    "juice_c": [
+     12,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 1.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "tutu atwell",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 104,
+     "under": -138
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4362,
+    "juice_c": [
+     234,
+     -36
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "tutu atwell",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.5412,
+    "pin_gap": 1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "konata mumpfield",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 45.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 51.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 50.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 51.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 50.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 50.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 51.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "ceedee lamb",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 7.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4355,
+    "juice_c": [
+     216,
+     -20
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 7.5,
+    "odds": {
+     "over": -110,
+     "under": -120
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "ryan flournoy",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": -166,
+     "under": 124
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.5758,
+    "juice_c": [
+     22,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 2.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 124,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "kyren williams",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 37.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 36.5,
+    "pin_lim": 500,
+    "fair_over": 0.5043,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 37.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 37.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 36.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "javonte williams",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 65.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 55.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 63.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 61.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4463,
+    "pin_gap": -6.0,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 63.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 63.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 55.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 55.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "blake corum",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 149.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 98.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 97.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under",
+     "fd_move": "over"
+    },
+    "pin": 94.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": 4.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T1635Z",
+    "line": 97.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 97.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 98.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 98.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 98.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "bo nix",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 326.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 233.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 227.5,
+    "calls": {
+     "pin_lead": "under",
+     "fd_move": "over"
+    },
+    "pin": 233.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-15T1935Z",
+    "line": 227.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 227.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 233.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 233.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "fernando mendoza",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 146,
+     "under": -192
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.3727,
+    "juice_c": [
+     18,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T1935Z",
+    "line": 1.5,
+    "odds": {
+     "over": 128,
+     "under": -172
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -192,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "fernando mendoza",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 224.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 194.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 182.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 194.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5087,
+    "move_pts": 12.0
+   },
+   "early": {
+    "t": "2026-12-15T1935Z",
+    "line": 182.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 182.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 194.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "fernando mendoza",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 70.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T1935Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "jaylen waddle",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 45.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 44.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 45.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 44.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 44.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 45.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "rj harvey",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 39.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 26.5,
+    "pin_lim": 500,
+    "fair_over": 0.5248,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "jonah coleman",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 8.5,
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 8.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "evan engram",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 30.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 19.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 19.5,
+    "pin_lim": 500,
+    "fair_over": 0.4773,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 19.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 19.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "evan engram",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": 144,
+     "under": -194
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.3803,
+    "juice_c": [
+     28,
+     -40
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -194,
+    "res": "W",
+    "units": 0.515
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "pat bryant",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 84.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 43.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 40.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 46.5,
+    "pin_lim": 500,
+    "fair_over": 0.5152,
+    "pin_gap": -3.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 40.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 40.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 43.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 43.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "courtland sutton",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 26.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 21.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 21.5,
+    "pin_lim": 500,
+    "fair_over": 0.5392,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 21.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 21.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 22.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "jonah coleman",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4301,
+    "juice_c": [
+     -36,
+     51
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 1.5,
+    "odds": {
+     "over": 152,
+     "under": -205
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "michael mayer",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": -128,
+     "under": -104
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.5108,
+    "juice_c": [
+     34,
+     -226
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 2.5,
+    "odds": {
+     "over": -162,
+     "under": 122
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "brock bowers",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 110.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 63.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 61.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 62.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 61.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 61.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 63.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 63.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "ashton jeanty",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 86.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 27.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 28.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 27.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 27.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 28.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "michael mayer",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 25.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 22.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 25.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 25.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "rj harvey",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.5392,
+    "juice_c": [
+     -12,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 3.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "jaylen waddle",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 3.5,
+    "odds": {
+     "over": -136,
+     "under": 102
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5321,
+    "juice_c": [
+     -6,
+     204
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 3.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -136,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "brock bowers",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 5.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 5.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4417,
+    "juice_c": [
+     -208,
+     10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 5.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 5.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "mike washington jr",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 64.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "jonah coleman",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 48.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 71.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 70.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 71.5,
+    "pin_lim": 500,
+    "fair_over": 0.4957,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 70.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 70.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 71.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "rj harvey",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 18.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 15.5,
+    "pin_lim": 500,
+    "fair_over": 0.5537,
+    "pin_gap": 3.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T2035Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
   "game": "Denver Broncos @ Las Vegas Raiders",
   "player": "jaylen waddle",
   "stat": "anytime_td",
   "kickoff": "2026-12-20T21:25:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-20T2124Z",
@@ -153357,8 +156498,8 @@
     "side": "over",
     "line": 0.5,
     "odds": 230,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 2.3
    }
   }
  },
@@ -153368,7 +156509,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-20T21:25:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-20T2124Z",
@@ -153407,6 +156548,2077 @@
     "side": "over",
     "line": 0.5,
     "odds": 230,
+    "res": "W",
+    "units": 2.3
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "kyren williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 16.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-16T1938Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "kyren williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.4817,
+    "juice_c": [
+     -234,
+     42
+    ]
+   },
+   "early": {
+    "t": "2026-12-16T1938Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -118,
+    "res": "W",
+    "units": 0.847
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "adam trautman",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 53.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 500,
+    "fair_over": 0.4773,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-17T1446Z",
+    "line": 8.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Denver Broncos @ Las Vegas Raiders",
+  "player": "adam trautman",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 148,
+     "under": -200
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.3519,
+    "juice_c": [
+     32,
+     -46
+    ]
+   },
+   "early": {
+    "t": "2026-12-17T1446Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -200,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "max klare",
+  "stat": "receptions",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 0.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     37,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-18T1809Z",
+    "line": 0.5,
+    "odds": {
+     "over": -225,
+     "under": 164
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Dallas Cowboys @ Los Angeles Rams",
+  "player": "cj daniels",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-20T21:25:00.000Z",
+  "week": 15,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-20T2124Z",
+    "line": 12.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_price": "under"
+    },
+    "pin": 12.5,
+    "pin_lim": 500,
+    "fair_over": 0.4588,
+    "edge_pct": 2.01
+   },
+   "early": {
+    "t": "2026-12-18T1809Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jared goff",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 167.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 243.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 242.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 245.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": -2.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 241.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 242.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 241.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": -2.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 243.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 243.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "kirk cousins",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 262.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 252.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 237.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 252.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5087,
+    "move_pts": 15.0
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 239.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 237.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 239.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": 13.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 252.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jared goff",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -152
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4548,
+    "juice_c": [
+     -14,
+     22
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 1.5,
+    "odds": {
+     "over": 126,
+     "under": -168
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "kirk cousins",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -184,
+     "under": 140
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5792,
+    "edge_pct": 1.0,
+    "juice_c": [
+     -38,
+     30
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 1.5,
+    "odds": {
+     "over": -160,
+     "under": 120
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -14,
+     10
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625,
+    "clv": 0.0,
+    "clv_pct": 3.3
+   }
+  },
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 140,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -184,
+    "res": "W",
+    "units": 0.543
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "kirk cousins",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4978,
+    "edge_pct": 0.43,
+    "juice_c": [
+     -8,
+     208
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 0.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan mason",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 160,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3575,
+    "td_open_odds": 195,
+    "td_move_pp": 4.6
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 0.5,
+    "odds": {
+     "over": 190,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 195,
+    "td_move_pp": 0.6
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 160,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "sam laporta",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 320,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 2000,
+    "fair_over": 0.2512,
+    "edge_pct": 5.5,
+    "td_open_odds": 300,
+    "td_move_pp": -1.2
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 0.5,
+    "odds": {
+     "over": 310,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 300,
+    "td_move_pp": -0.6
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 320,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "isaac teslaa",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1196,
+    "edge_pct": 1.68,
+    "td_open_odds": 650,
+    "td_move_pp": -1.6
+   },
+   "early": {
+    "t": "2026-12-14T2310Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 1.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan addison",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 91.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 44.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 40.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 44.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5022,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 40.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 40.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 44.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "justin jefferson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 54.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 88.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 82.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 90.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5022,
+    "pin_gap": -2.0,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 82.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 82.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 88.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 88.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "tj hockenson",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 4.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4773,
+    "juice_c": [
+     -230,
+     40
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 4.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "amonra st brown",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 75.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 72.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 75.5,
+    "pin_lim": 5000,
+    "fair_over": 0.4913,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 72.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 72.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 75.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "aaron jones",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 21.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5043,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "cody white",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -112,
+     "under": -118
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     118,
+     -286
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 0.5,
+    "odds": {
+     "over": -230,
+     "under": 168
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jameson williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.473,
+    "juice_c": [
+     26,
+     -220
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 3.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -112,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jameson williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 78.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 48.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 50.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 48.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 50.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 50.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 48.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "isaac teslaa",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4957,
+    "pin_gap": 1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "cody white",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": 126,
+     "under": -162
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -162,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "tj hockenson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 43.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 43.5,
+    "pin_lim": 5000,
+    "fair_over": 0.487,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 42.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 43.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "isaac teslaa",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 154,
+     "under": -210
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 2000,
+    "fair_over": 0.3523,
+    "juice_c": [
+     34,
+     -50
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 1.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -210,
+    "res": "W",
+    "units": 0.476
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jahmyr gibbs",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -120,
+     "under": -110
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5432,
+    "juice_c": [
+     -222,
+     26
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 3.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "ben yurosek",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 20.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 5.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4946,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 5.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "sam laporta",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.487,
+    "juice_c": [
+     22,
+     -216
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 3.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "aaron jones",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4097,
+    "juice_c": [
+     -36,
+     51
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 2.5,
+    "odds": {
+     "over": 152,
+     "under": -205
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "justin jefferson",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5043,
+    "juice_c": [
+     -226,
+     34
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 7.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan addison",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -110,
+     "under": -120
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 5000,
+    "fair_over": 0.486,
+    "juice_c": [
+     -210,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 3.5,
+    "odds": {
+     "over": 100,
+     "under": -132
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jahmyr gibbs",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 26.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5022,
+    "pin_gap": -1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "sam laporta",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 41.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 36.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 41.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 41.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 36.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "amonra st brown",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 6.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5792,
+    "juice_c": [
+     -34,
+     24
+    ]
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 6.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -172,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan mason",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 26.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 42.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 44.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 41.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5152,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 44.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 44.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 42.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 42.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "aaron jones",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 32.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 34.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 32.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 32.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5162,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 32.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 32.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 34.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 34.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jahmyr gibbs",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 133.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 83.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 88.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 85.5,
+    "pin_lim": 5000,
+    "fair_over": 0.5,
+    "pin_gap": -2.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-14T2351Z",
+    "line": 88.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 88.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 83.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 83.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan mason",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4721,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-20T0321Z",
+    "line": 1.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jordan mason",
+  "stat": "receptions",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.562,
+    "juice_c": [
+     24,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-20T0321Z",
+    "line": 0.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Detroit Lions @ Minnesota Vikings",
+  "player": "jacob saylors",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-21T01:20:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-21T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.5412,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-20T0422Z",
+    "line": 2.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -120,
     "res": "L",
     "units": -1.0
    }
