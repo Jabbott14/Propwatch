@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-21T00:47Z
+Generated 2026-12-21T02:40Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-21T00:47Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 37
+open: 39
   2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-spread-home            ORE -13.5 (-120)
   2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-total-over             Over 155.5 (-110)
   2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-moneyline-home          CSF ML -450
@@ -76,6 +76,8 @@ open: 37
   2026-12-21T01:20  LEAN       2026-12-20-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-115)
   2026-12-21T01:20  PIN-GAP    2026-12-20-nfl-DET@MIN-total-over              Over 45.5 (-112)
   2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
+  2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-1h_total-over           DET@MIN 1H Over 23.5 (+100)
+  2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins Kirk Cousins Over 252.5 Passing Yds (-113)
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-115)
   2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-spread-home            L-IL +8.5 (-120)
   2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-total-under            Under 141.5 (-105)
