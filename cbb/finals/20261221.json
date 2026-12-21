@@ -11,5 +11,57 @@
   "hs": 105,
   "neutral": false,
   "ot": false
+ },
+ "401920970": {
+  "as": 56,
+  "away": "Kentucky Christian Knights",
+  "away_abbr": "KCU",
+  "date": "2026-12-21T18:00Z",
+  "h1a": 25,
+  "h1h": 53,
+  "home": "Morehead State Eagles",
+  "home_abbr": "MORE",
+  "hs": 119,
+  "neutral": false,
+  "ot": false
+ },
+ "401924996": {
+  "as": 62,
+  "away": "LSU New Orleans Privateers",
+  "away_abbr": "NOLA",
+  "date": "2026-12-21T17:00Z",
+  "h1a": 35,
+  "h1h": 32,
+  "home": "Incarnate Word Cardinals",
+  "home_abbr": "UIW",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401925715": {
+  "as": 58,
+  "away": "Toccoa Falls Eagles",
+  "away_abbr": "TOCC",
+  "date": "2026-12-21T17:00Z",
+  "h1a": 33,
+  "h1h": 44,
+  "home": "Winthrop Eagles",
+  "home_abbr": "WIN",
+  "hs": 105,
+  "neutral": false,
+  "ot": false
+ },
+ "401926185": {
+  "as": 61,
+  "away": "Carolina University Bruins",
+  "away_abbr": "CU",
+  "date": "2026-12-21T17:00Z",
+  "h1a": 31,
+  "h1h": 36,
+  "home": "UNC Greensboro Spartans",
+  "home_abbr": "UNCG",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
  }
 }
