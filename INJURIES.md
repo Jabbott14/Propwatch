@@ -1,14 +1,13 @@
 # NFL injuries
 
-Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-21 06:28 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Josh Johnson** -- Out (Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site reports.)
 - Arizona Cardinals: **Joey Aguilar** -- Out (inactive)
-- Arizona Cardinals: **Kedon Slovis** -- Questionable (Slovis (abdomen) has been ruled out for the rest of Sunday's game versus the Jets, Josh Weinfuss of ESPN.com reports.)
+- Arizona Cardinals: **Kedon Slovis** -- Questionable (Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports.)
 - Atlanta Falcons: **Jack Strand** -- Out (inactive)
-- Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.)
 - Carolina Panthers: **Haynes King** -- Out (King (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals, Darin Gantt of the Panthers' official site  reports.)
 - Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo.)
 - Cleveland Browns: **Taylen Green** -- Out (Green (coach's decision) is inactive but will operate as the Browns' emergency third quarterback against the Giants on Sunday.)
@@ -26,6 +25,7 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Philadelphia Eagles: **Cole Payton** -- Out (Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday.)
 - Philadelphia Eagles: **Joe Milton III** -- Doubtful (Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports.)
 - Pittsburgh Steelers: **Drew Allar** -- Out (Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Ravens on Sunday.)
+- Pittsburgh Steelers: **Mason Rudolph** -- Questionable (Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens.)
 - San Francisco 49ers: **Kurtis Rourke** -- Out (inactive)
 - Seattle Seahawks: **Nick Mullens** -- Out (Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday.)
 - Tampa Bay Buccaneers: **Easton Stick** -- Out (Stick (coach's decision) is inactive for Sunday's game against the Saints but is available as the emergency third quarterback, Scott Smith of the Buccaneers' official site reports.)
@@ -38,7 +38,7 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Teagan Quitoriano | TE | Out | Quitoriano (hamstring) is inactive for Sunday's Week 15 battle against the Jets, Darren Urban of the Cardinals' official site reports. |
 | Arizona Cardinals | Hayden Conner | G | Out | inactive |
 | Arizona Cardinals | Jeremiyah Love | RB | Injured Reserve | The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Kedon Slovis | QB | Questionable | Slovis (abdomen) has been ruled out for the rest of Sunday's game versus the Jets, Josh Weinfuss of ESPN.com reports. |
+| Arizona Cardinals | Kedon Slovis | QB | Questionable | Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports. |
 | Arizona Cardinals | Jayden Williams | OT | Questionable | Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets. |
 | Arizona Cardinals | Hjalte Froholdt | C | Questionable | Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets. |
 | Arizona Cardinals | Isaac Seumalo | G | Questionable | Seumalo suffered a shoulder injury during Sunday's 35-14 loss to the Jets, Tyler Drake of ArizonaSports.com reports. |
@@ -50,7 +50,6 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Drake London | WR | Questionable | London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports. |
 | Baltimore Ravens | Adam Randall | RB | Out | Randall (coach's decision) is inactive for Sunday's game against the Steelers. |
 | Baltimore Ravens | Emery Jones Jr. | OT | Out | inactive |
-| Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. |
 | Baltimore Ravens | Devontez Walker | WR | Injured Reserve | The Ravens placed Walker (knee) on injured reserve Saturday, Ryan Mink of the team's official site reports. |
 | Buffalo Bills | Skyler Bell | WR | Out | inactive |
 | Buffalo Bills | Keleki Latu | TE | Out | inactive |
@@ -95,6 +94,7 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Devin Cochran | OT | Out | inactive |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) is officially listed as out for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
+| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. |
 | Green Bay Packers | MarShawn Lloyd | RB | Out | Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports. |
 | Green Bay Packers | Tanner Arkin | TE | Out | Arkin (coach's decision) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports. |
 | Green Bay Packers | Jager Burton | C | Out | inactive |
@@ -143,7 +143,6 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Carson Wentz | QB | Out | Wentz (back) has been ruled out ahead of Sunday night's game against the Lions. |
 | Minnesota Vikings | Jeshaun Jones | WR | Out | inactive |
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
-| Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports. |
 | New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Caleb Lomu | OT | Out | Lomu (knee) has been ruled out for Monday's game against the Chiefs, Evan Lazar of the Patriots' official site reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs. |
@@ -174,6 +173,7 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Pittsburgh Steelers | Kaden Wetjen | WR | Out | Wetjen (coach's decision) is inactive for Sunday's game against the Ravens. |
 | Pittsburgh Steelers | Travis Homer | RB | Injured Reserve | Homer (ankle) was placed on injured reserve Wednesday. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's game against the Ravens, Ray Fittipaldo of the Pittsburgh Post-Gazette reports. |
+| Pittsburgh Steelers | Mason Rudolph | QB | Questionable | Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens. |
 | San Francisco 49ers | Kurtis Rourke | QB | Out | inactive |
 | San Francisco 49ers | Jacob Cowing | WR | Out | Cowing (coach's decision) is inactive for Thursday's game against the Chargers, Brooke Evans of the 49ers' official site reports. |
 | San Francisco 49ers | Brandin Cooks | WR | Out | Cooks (coach's decision) is listed as inactive Thursday at the Chargers, Brooke Evans of the 49ers' official site reports. |
@@ -190,7 +190,7 @@ Fetched 2026-12-21 00:46 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kameron Johnson | WR | Questionable | Johnson (ankle) left the field on a cart during Sunday's loss to New Orleans, Greg Auman of Fox Sports reports. |
 | Tennessee Titans | Chandler Zavala | G | Out | Zavala (coach's decision) is a healthy inactive for Sunday's game against the Colts. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports. |
 | Washington Commanders | Athan Kaliakmanis | QB | Out | Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday. |
 | Washington Commanders | Robert Henry Jr. | RB | Out | inactive |
 | Washington Commanders | Esa Pole | OT | Out | inactive |

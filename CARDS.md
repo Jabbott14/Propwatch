@@ -5,93 +5,91 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-21T05:34Z
+Generated 2026-12-21T06:28Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            132-104  +14.70u  ROI +6.2%  hit 55.9%  n=236  (break-even ~52.4%)
-  spread                           35-40  -8.93u  ROI -11.9%  hit 46.7%  n=75  (break-even ~52.4%)
-  moneyline                        33-34  +7.53u  ROI +11.2%  hit 49.3%  n=67  (break-even ~varies by price)
+  total                            137-110  +13.32u  ROI +5.4%  hit 55.5%  n=247  (break-even ~52.4%)
+  spread                           37-42  -9.27u  ROI -11.7%  hit 46.8%  n=79  (break-even ~52.4%)
+  moneyline                        34-36  +5.75u  ROI +8.2%  hit 48.6%  n=70  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             197-174  +14.56u  ROI +3.9%  hit 53.1%  n=371
--- CBB — distinct plays (first entry per game/market/side; 7 re-quotes folded) --
-  total                            128-101  +14.18u  ROI +6.2%  hit 55.9%  n=229
-  spread                           35-40  -8.93u  ROI -11.9%  hit 46.7%  n=75
-  moneyline                        33-34  +7.53u  ROI +11.2%  hit 49.3%  n=67
+  LEAN                             205-184  +11.07u  ROI +2.8%  hit 52.7%  n=389
+-- CBB — distinct plays (first entry per game/market/side; 8 re-quotes folded) --
+  total                            133-106  +13.80u  ROI +5.8%  hit 55.6%  n=239
+  spread                           37-42  -9.27u  ROI -11.7%  hit 46.8%  n=79
+  moneyline                        34-36  +5.75u  ROI +8.2%  hit 48.6%  n=70
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             193-171  +14.04u  ROI +3.9%  hit 53.0%  n=364
+  LEAN                             201-180  +11.55u  ROI +3.0%  hit 52.8%  n=381
 
 == NFL — by market (never pooled) ==
-  total                            28-22  +2.93u  ROI +5.9%  hit 56.0%  n=50  (break-even ~52.4%)
-  spread                           27-23  +1.75u  ROI +3.5%  hit 54.0%  n=50  (break-even ~52.4%)
-  moneyline                        25-36  +1.43u  ROI +2.3%  hit 41.0%  n=61  (break-even ~varies by price)
+  total                            30-25  +1.72u  ROI +3.1%  hit 54.5%  n=55  (break-even ~52.4%)
+  spread                           27-29  -4.25u  ROI -7.6%  hit 48.2%  n=56  (break-even ~52.4%)
+  moneyline                        25-38  -0.57u  ROI -0.9%  hit 39.7%  n=63  (break-even ~varies by price)
   half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22  (break-even ~52.4%)
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
-  CONVICTION                       15-13  +0.35u  ROI +1.3%  hit 53.6%  n=28
-  LEAN                             66-74  +4.85u  ROI +3.5%  hit 47.1%  n=140
-  PIN-GAP                          21-16  +0.87u  ROI +2.4%  hit 56.8%  n=37
--- NFL — distinct plays (first entry per game/market/side; 73 re-quotes folded) --
-  total                            15-15  -1.56u  ROI -5.2%  hit 50.0%  n=30
-  spread                           15-14  -0.42u  ROI -1.5%  hit 51.7%  n=29
-  moneyline                        12-17  -0.54u  ROI -1.9%  hit 41.4%  n=29
+  CONVICTION                       15-15  -1.65u  ROI -5.5%  hit 50.0%  n=30
+  LEAN                             66-79  -0.15u  ROI -0.1%  hit 45.5%  n=145
+  PIN-GAP                          23-20  -1.34u  ROI -3.1%  hit 53.5%  n=43
+-- NFL — distinct plays (first entry per game/market/side; 82 re-quotes folded) --
+  total                            16-16  -1.67u  ROI -5.2%  hit 50.0%  n=32
+  spread                           15-15  -1.42u  ROI -4.7%  hit 50.0%  n=30
+  moneyline                        12-18  -1.54u  ROI -5.1%  hit 40.0%  n=30
   half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11
-  CONVICTION                       6-7  -1.62u  ROI -12.5%  hit 46.2%  n=13
-  LEAN                             45-51  -0.95u  ROI -1.0%  hit 46.9%  n=96
-  PIN-GAP                          15-13  -1.09u  ROI -3.9%  hit 53.6%  n=28
+  CONVICTION                       6-8  -2.62u  ROI -18.7%  hit 42.9%  n=14
+  LEAN                             45-52  -1.95u  ROI -2.0%  hit 46.4%  n=97
+  PIN-GAP                          16-16  -3.20u  ROI -10.0%  hit 50.0%  n=32
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 39
-  2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-spread-home            ORE -13.5 (-120)
-  2026-12-20T21:30  LEAN       2026-12-20-cbb-PRST@ORE-total-over             Over 155.5 (-110)
-  2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-moneyline-home          CSF ML -450
-  2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-spread-home             CSF -8.5 (-120)
-  2026-12-20T22:00  LEAN       2026-12-20-cbb-UTU@CSF-total-over              Over 168.5 (-110)
-  2026-12-20T23:00  LEAN       2026-12-20-cbb-FAU@CSU-total-under             Under 157.5 (-110)
-  2026-12-20T23:00  LEAN       2026-12-20-cbb-UND@MTST-moneyline-away         UND ML +480
-  2026-12-20T23:00  LEAN       2026-12-20-cbb-UND@MTST-total-over             Over 150.5 (-110)
-  2026-12-21T00:00  LEAN       2026-12-20-cbb-KENT@NEOM-total-under           Under 144.5 (-105)
-  2026-12-21T00:00  LEAN       2026-12-20-cbb-USD@ASU-total-over              Over 140.5 (-110)
-  2026-12-21T00:30  LEAN       2026-12-20-cbb-ILL@MIZZ-total-over             Over 170.5 (-110)
-  2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -196
-  2026-12-21T01:20  PIN-GAP    2026-12-15-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-105)
-  2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-moneyline-home          Minnesota Vikings ML -220
-  2026-12-21T01:20  PIN-GAP    2026-12-16-nfl-DET@MIN-total-under             Under 45.5 (-115)
-  2026-12-21T01:20  PIN-GAP    2026-12-21-nfl-DET@MIN-total-over              Over 46.5 (-112)
-  2026-12-21T01:20  LEAN       2026-12-16-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-110)
-  2026-12-21T01:20  LEAN       2026-12-17-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (-104)
-  2026-12-21T01:20  LEAN       2026-12-18-nfl-DET@MIN-spread-home             Minnesota Vikings -4.5 (+100)
-  2026-12-21T01:20  CONVICTION 2026-12-19-nfl-DET@MIN-total-under             Under 44.5 (-104)
-  2026-12-21T01:20  LEAN       2026-12-20-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-115)
-  2026-12-21T01:20  PIN-GAP    2026-12-20-nfl-DET@MIN-total-over              Over 45.5 (-112)
-  2026-12-21T01:20  CONVICTION 2026-12-20-nfl-DET@MIN-total-under             Under 44.5 (-105)
+open: 37
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-1h_total-over           DET@MIN 1H Over 23.5 (+100)
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins Kirk Cousins Over 252.5 Passing Yds (-113)
-  2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-spread-home             Minnesota Vikings -3.5 (-115)
-  2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-spread-home            L-IL +8.5 (-120)
-  2026-12-21T01:30  LEAN       2026-12-20-cbb-NEV@L-IL-total-under            Under 141.5 (-105)
-  2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-moneyline-away         HOW ML +225
-  2026-12-21T02:00  LEAN       2026-12-20-cbb-HOW@UTEP-total-under            Under 141.5 (-110)
-  2026-12-21T02:00  LEAN       2026-12-21-cbb-HOW@UTEP-total-under            Under 140.5 (-105)
-  2026-12-21T03:00  LEAN       2026-12-20-cbb-UCI@HAW-total-over              Over 141.5 (-106)
+  2026-12-21T17:00  LEAN       2026-12-21-cbb-LSUNO@IW-total-under            Under 144.5 (-114)
+  2026-12-21T19:00  LEAN       2026-12-21-cbb-APP@GRAM-total-over             Over 137.5 (-112)
+  2026-12-21T19:00  LEAN       2026-12-21-cbb-LMC@ND-total-over               Over 146.5 (-106)
+  2026-12-21T19:00  LEAN       2026-12-21-cbb-MRMK@ME-total-under             Under 127.5 (-110)
+  2026-12-21T20:00  LEAN       2026-12-21-cbb-EKY@AFA-moneyline-away          EKY ML +225
+  2026-12-21T20:00  LEAN       2026-12-21-cbb-SIUE@UMKC-spread-home           UMKC -2.5 (-120)
+  2026-12-21T21:00  LEAN       2026-12-21-cbb-DET@MICH-total-over             Over 162.5 (-115)
+  2026-12-21T21:00  LEAN       2026-12-21-cbb-TLSA@SF-moneyline-home          SF ML +134
   2026-12-21T22:30  LEAN       2026-12-21-cbb-SCU@BSU-spread-away             SCU +4.5 (-110)
+  2026-12-21T23:00  LEAN       2026-12-21-cbb-NAU@ISU-total-over              Over 137.5 (-110)
+  2026-12-21T23:00  LEAN       2026-12-21-cbb-VMI@VT-spread-home              VT -25.5 (-118)
+  2026-12-21T23:00  LEAN       2026-12-21-cbb-VMI@VT-total-over               Over 146.5 (-115)
+  2026-12-21T23:30  LEAN       2026-12-21-cbb-GW@USU-spread-home              USU -8.5 (-120)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-AC@FGCU-spread-away             AC +5.5 (-112)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-ALA@IOWA-spread-home            IOWA +2.5 (-120)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-ALA@IOWA-total-over             Over 154.5 (-110)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-BRAD@UNI-total-over             Over 136.5 (-110)
   2026-12-22T00:00  LEAN       2026-12-21-cbb-COR@MONM-spread-home            MONM +1.5 (-118)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-COR@MONM-total-over             Over 155.5 (-110)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-JVST@WICH-spread-home           WICH -15.5 (-120)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-L-MD@HP-total-over              Over 148.5 (-106)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-QUIN@PEPP-spread-home           PEPP -14.5 (-110)
   2026-12-22T00:00  LEAN       2026-12-21-cbb-QUIN@PEPP-total-over            Over 144.5 (-115)
   2026-12-22T00:00  LEAN       2026-12-21-cbb-TTU@DUKE-total-under            Under 141.5 (-110)
+  2026-12-22T00:00  LEAN       2026-12-21-cbb-UWF@UNA-total-under             Under 146.5 (-110)
+  2026-12-22T00:30  LEAN       2026-12-21-cbb-LAM@UTRGV-total-under           Under 155.5 (-114)
+  2026-12-22T00:30  LEAN       2026-12-21-cbb-SELA@NWST-total-under           Under 134.5 (-110)
+  2026-12-22T01:00  LEAN       2026-12-21-cbb-CIT@UNC-total-under             Under 151.5 (-110)
+  2026-12-22T01:00  LEAN       2026-12-21-cbb-SFA@AMCC-spread-home            AMCC +1.5 (-118)
+  2026-12-22T01:00  LEAN       2026-12-21-cbb-SFA@AMCC-total-under            Under 144.5 (-114)
+  2026-12-22T01:00  LEAN       2026-12-21-cbb-UNM@ORST-total-under            Under 167.5 (-110)
   2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
   2026-12-22T01:15  CONVICTION 2026-12-20-nfl-NE@KC-total-under               Under 36.5 (-105)
-  2026-12-28T02:00  LEAN       2026-12-21-cbb-HOW@UTEP-spread-away            HOW +6.5 (-106)
+  2026-12-22T02:00  LEAN       2026-12-21-cbb-BEL@ILST-spread-home            ILST -7.5 (-120)
+  2026-12-22T02:00  LEAN       2026-12-21-cbb-NIU@ARIZ-total-over             Over 150.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
