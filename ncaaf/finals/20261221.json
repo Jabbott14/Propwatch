@@ -1,0 +1,32 @@
+{
+ "401874407": {
+  "as": 45,
+  "away": "App State Mountaineers",
+  "away_abbr": "APP",
+  "away_grp": null,
+  "date": "2026-12-21T16:00Z",
+  "h1a": 31,
+  "h1h": 7,
+  "h2a": 14,
+  "h2h": 3,
+  "home": "Middle Tennessee Blue Raiders",
+  "home_abbr": "MTSU",
+  "home_grp": null,
+  "hs": 10,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   10,
+   21,
+   7,
+   7
+  ],
+  "qh": [
+   0,
+   7,
+   0,
+   3
+  ]
+ }
+}
