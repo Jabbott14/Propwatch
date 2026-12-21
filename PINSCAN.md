@@ -1,8 +1,8 @@
 # Pinnacle scan
 
-Generated 2026-12-21 02:19 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-21 02:29 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| GAP ONLY (old move) | 12-22T01:15 | New England Patriots @ Kansas City Chiefs | Over 36.5 (-115) | 37.5 (no move in window) | $10,000 | +1 | 7.6h ago |
+| GAP ONLY (old move) | 12-22T01:15 | New England Patriots @ Kansas City Chiefs | Over 36.5 (-115) | 37.5 (no move in window) | $10,000 | +1 | 7.8h ago |
