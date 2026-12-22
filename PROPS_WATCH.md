@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-22T09:05Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-22T12:12Z by `props.py` in GitHub Actions. No Claude session.
 
 12400 FanDuel prop/period markets tracked this week; 2537 joined to a Pinnacle number.
 
@@ -20,28 +20,43 @@ Generated 2026-12-22T09:05Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (16)
-   Houston Texans @ Philadelphia Eagl 4th Quarter Spread             Houston Texans         -2.5 (-122) -> -1.5 (-112)  pin O/U None/None  lim None  8 chg
-   Houston Texans @ Philadelphia Eagl 4th Quarter Spread             Philadelphia Eagles    2.5 (100) -> 1.5 (-108)  pin O/U None/None  lim None  8 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Houston Texans         -4.5 (100) -> -4.5 (105)  pin O/U None/None  lim None  7 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Philadelphia Eagles    4.5 (-120) -> 4.5 (-125)  pin O/U None/None  lim None  7 chg
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Over       233.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Under      233.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 182.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 182.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Nico Collins - Receiving Yds   Nico Collins Over      58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Nico Collins - Receiving Yds   Nico Collins Under     58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  3 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Total                 Over                   21.5 (-115) -> 22.5 (-110)  pin O/U None/None  lim None  2 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Total                 Under                  21.5 (-105) -> 22.5 (-110)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Over    198.5 (-114) -> 193.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Under   198.5 (-114) -> 193.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Over      43.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Under     43.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (30)
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Over       50.5 (-115) -> 55.5 (-113)  pin O/U None/None  lim None  8 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Under      50.5 (-113) -> 55.5 (-115)  pin O/U None/None  lim None  8 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -7.5 (100)  pin O/U None/None  lim None  5 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 7.5 (-120)  pin O/U None/None  lim None  5 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-115) -> 10.5 (-113)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-111) -> 10.5 (-113)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Spread                Cincinnati Bengals     -2.5 (-120) -> -3.5 (100)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Spread                Indianapolis Colts     2.5 (100) -> 3.5 (-120)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Under                  26.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  4 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 74.5 (-115)  pin O/U None/None  lim None  4 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 74.5 (-113)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing Yds      Woody Marks Over       31.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  3 chg
+   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing Yds      Woody Marks Under      31.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Seattle Seahawk AJ Barner - Receiving Yds      AJ Barner Over         22.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Seattle Seahawk AJ Barner - Receiving Yds      AJ Barner Under        22.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 53.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Minnesota  Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 53.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  2 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    Spread                         New York Giants        6.5 (-115) -> 5.5 (-105)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    Spread                         Detroit Lions          -6.5 (-105) -> -5.5 (-115)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    1st Half DET Lions Total Point Over                   14.5 (108) -> 13.5 (-146)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    1st Half DET Lions Total Point Under                  14.5 (-138) -> 13.5 (114)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    1st Half Total                 Over                   24.5 (105) -> 23.5 (-125)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    1st Half Total                 Under                  24.5 (-125) -> 23.5 (105)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    2nd Half Total                 Over                   23.5 (-120) -> 24.5 (100)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    2nd Half Total                 Under                  23.5 (100) -> 24.5 (-120)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Receiving  Harold Fannin Jr. Over 45.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Receiving  Harold Fannin Jr. Unde 45.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (1)
-   Washington Commanders @ Minnesota  Most Rushing Yards             Jordan Mason           0 (210) -> 0 (250)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (2)
+   Los Angeles Rams @ Seattle Seahawk AJ Barner - Total Receptions   AJ Barner Under        2.5 (104) -> 2.5 (-130)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Jacory Croskey-Merritt 0 (100) -> 0 (110)  pin O/U None/None  lim None  3 chg
 
-## RETRACED (590)
+## RETRACED (592)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
