@@ -630,6 +630,21 @@ def grade_one(entry, game):
 #   "prop|<pass_yds|recv_yds|rush_yds|receptions|pass_tds>"  side over/under, `player`
 #   "prop|anytime_td"  side "yes", `player`
 PERIOD_Q = {"1h": (0, 2), "2h": (2, 4), "q4": (3, 4)}
+PROP_STATS = ("pass_yds", "recv_yds", "rush_yds", "receptions", "pass_tds", "anytime_td")
+
+
+def valid_market(m):
+    """True if grade() knows how to settle market string `m`.
+
+    Added 2026-12-22: the 12-20 SNF card was logged as "1h_total" and "player_prop",
+    which no settler recognises, so both sat open after the game with no warning."""
+    if m in ("spread", "total", "moneyline"):
+        return True
+    p = (m or "").split("|")
+    if p[0] in PERIOD_Q:
+        return ((len(p) == 2 and p[1] in ("total", "spread", "ml")) or
+                (len(p) == 3 and p[1] == "tt" and p[2] in ("home", "away")))
+    return len(p) == 2 and p[0] == "prop" and p[1] in PROP_STATS
 _QCACHE = {}
 
 
@@ -754,6 +769,10 @@ def add(ledger, plays, given=None):
         for k in ("game", "kickoff", "market", "side", "pick"):
             if not p.get(k):
                 raise ValueError(f"play missing {k}: {p}")
+        if not valid_market(p["market"]):
+            raise ValueError(f"unknown market {p['market']!r} -- grade() could never settle it; "
+                             "use spread|total|moneyline, <1h|2h|q4>|<total|spread|ml>, "
+                             "<1h|2h|q4>|tt|<home|away>, or prop|<" + "|".join(PROP_STATS) + ">")
         away, _, home = p["game"].partition(" @ ")
         tag = (p.get("player") or "").lower().replace(" ", "-")
         pid = (f"{(p.get('given') or given)[:10]}-{p.get('sport', 'nfl')}-"
@@ -888,6 +907,16 @@ def summary(ledger):
 
     openn = [e for e in ledger if e.get("result") is None]
     lines.append(f"\nopen: {len(openn)}")
+    # an open entry 12h+ past kickoff is a grading failure, not a pending bet
+    _now = dt.datetime.now(dt.timezone.utc)
+    for e in openn:
+        try:
+            ko = dt.datetime.fromisoformat((e.get("kickoff") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if (_now - ko).total_seconds() > 12 * 3600:
+            why = "" if valid_market(e.get("market")) else f" (unknown market {e.get('market')!r})"
+            lines.append(f"  !! STUCK: {e['id']} kicked off {e['kickoff'][:16]} and is still open{why}")
     for e in sorted(openn, key=lambda x: x.get("kickoff") or ""):
         ln = e.get("line")
         shown = f"{ln}" if ln is not None else f"{e.get('price'):+d}"
