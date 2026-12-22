@@ -1,4 +1,30 @@
 {
+ "401909724": {
+  "as": 44,
+  "away": "Binghamton Bearcats",
+  "away_abbr": "BING",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 23,
+  "h1h": 38,
+  "home": "Syracuse Orange",
+  "home_abbr": "SYR",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401909736": {
+  "as": 76,
+  "away": "Presbyterian Blue Hose",
+  "away_abbr": "PRES",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 40,
+  "h1h": 51,
+  "home": "Wake Forest Demon Deacons",
+  "home_abbr": "WAKE",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401909769": {
   "as": 58,
   "away": "North Dakota Fighting Hawks",
@@ -25,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911317": {
+  "as": 71,
+  "away": "Stony Brook Seawolves",
+  "away_abbr": "STBK",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 11,
+  "h1h": 29,
+  "home": "Brown Bears",
+  "home_abbr": "BRWN",
+  "hs": 78,
+  "neutral": false,
+  "ot": true
+ },
  "401911387": {
   "as": 78,
   "away": "Charleston Southern Buccaneers",
@@ -35,6 +74,32 @@
   "home": "IU Indianapolis Jaguars",
   "home_abbr": "IUIN",
   "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401916323": {
+  "as": 55,
+  "away": "Mississippi Valley State Delta Devils",
+  "away_abbr": "MVSU",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 22,
+  "h1h": 38,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401917584": {
+  "as": 72,
+  "away": "Cal State Bakersfield Roadrunners",
+  "away_abbr": "CSUB",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 32,
+  "h1h": 42,
+  "home": "San Diego Toreros",
+  "home_abbr": "USD",
+  "hs": 76,
   "neutral": false,
   "ot": false
  },
@@ -155,6 +220,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921823": {
+  "as": 62,
+  "away": "North Carolina Central Eagles",
+  "away_abbr": "NCCU",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 25,
+  "h1h": 58,
+  "home": "South Carolina Gamecocks",
+  "home_abbr": "SC",
+  "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
  "401923314": {
   "as": 70,
   "away": "Fairfield Stags",
@@ -207,6 +285,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925844": {
+  "as": 50,
+  "away": "Maryland Eastern Shore Hawks",
+  "away_abbr": "UMES",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 18,
+  "h1h": 43,
+  "home": "Liberty Flames",
+  "home_abbr": "LIB",
+  "hs": 97,
+  "neutral": false,
+  "ot": false
+ },
  "401925885": {
   "as": 50,
   "away": "Northwest University Eagles",
@@ -233,6 +324,19 @@
   "neutral": false,
   "ot": false
  },
+ "401926139": {
+  "as": 50,
+  "away": "UC Riverside Highlanders",
+  "away_abbr": "UCR",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 15,
+  "h1h": 37,
+  "home": "UCLA Bruins",
+  "home_abbr": "UCLA",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401926156": {
   "as": 65,
   "away": "Saint Mary of the Woods Pomeroys",
@@ -244,6 +348,19 @@
   "home_abbr": "SEMO",
   "hs": 87,
   "neutral": false,
+  "ot": false
+ },
+ "401929376": {
+  "as": 56,
+  "away": "Southern Miss Golden Eagles",
+  "away_abbr": "USM",
+  "date": "2026-12-22T21:00Z",
+  "h1a": 25,
+  "h1h": 45,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "hs": 85,
+  "neutral": true,
   "ot": false
  },
  "401929451": {
