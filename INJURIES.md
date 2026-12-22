@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-22 02:53 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-22 10:45 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -23,7 +23,7 @@ Fetched 2026-12-22 02:53 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Isaac Seumalo | G | Questionable | Seumalo suffered a shoulder injury during Sunday's 35-14 loss to the Jets, Tyler Drake of ArizonaSports.com reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Questionable | Head coach Kevin Stefanski said Monday that "there is nothing structurally wrong, nothing torn" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered "day-to-day," Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. |
-| Baltimore Ravens | Devontez Walker | WR | Injured Reserve | Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but is hopeful he won't need surgery, Jeff Zrebiec of The Athletic reports. |
+| Baltimore Ravens | Devontez Walker | WR | Injured Reserve | Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports. |
 | Baltimore Ravens | Roger Rosengarten | OT | Questionable | Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports. |
 | Buffalo Bills | Keleki Latu | TE | Out | out |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
