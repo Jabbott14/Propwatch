@@ -1,0 +1,41 @@
+{
+ "401911387": {
+  "as": 78,
+  "away": "Charleston Southern Buccaneers",
+  "away_abbr": "CHSO",
+  "date": "2026-12-22T17:00Z",
+  "h1a": 36,
+  "h1h": 52,
+  "home": "IU Indianapolis Jaguars",
+  "home_abbr": "IUIN",
+  "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401919013": {
+  "as": 93,
+  "away": "Western Kentucky Hilltoppers",
+  "away_abbr": "WKU",
+  "date": "2026-12-22T17:00Z",
+  "h1a": 46,
+  "h1h": 49,
+  "home": "Tulane Green Wave",
+  "home_abbr": "TULN",
+  "hs": 88,
+  "neutral": true,
+  "ot": false
+ },
+ "401926156": {
+  "as": 65,
+  "away": "Saint Mary of the Woods Pomeroys",
+  "away_abbr": "SMWC",
+  "date": "2026-12-22T17:00Z",
+  "h1a": 23,
+  "h1h": 32,
+  "home": "Southeast Missouri State Redhawks",
+  "home_abbr": "SEMO",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ }
+}
