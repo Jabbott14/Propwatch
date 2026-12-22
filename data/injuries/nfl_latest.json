@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T14:55:06.629602+00:00",
+ "fetched": "2026-12-22T19:37:45.947903+00:00",
  "n": 800,
  "rows": [
   {
@@ -204,6 +204,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Andy Dalton",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports.",
+   "date": "2026-12-22T16:43Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Billy Bowman Jr.",
    "pos": "CB",
    "status": "Questionable",
@@ -305,14 +313,6 @@
    "status": "Active",
    "detail": "Robinson carried the ball 11 times for 36 yards and caught two of three targets for 12 yards in Sunday's 22-21 win over the Commanders.",
    "date": "2026-12-20T23:00Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Andy Dalton",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point conversion.",
-   "date": "2026-12-20T22:56Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -446,7 +446,7 @@
    "team": "Baltimore Ravens",
    "player": "Rashod Bateman",
    "pos": "WR",
-   "status": "Active",
+   "status": "Out",
    "detail": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports.",
    "date": "2026-12-21T23:18Z"
   },
@@ -847,7 +847,7 @@
    "player": "Ikem Ekwonu",
    "pos": "OT",
    "status": "Out",
-   "detail": "Ekwonu (knee) looks like he's ready to re-integrate with the Panthers' roster ahead of Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",
+   "detail": "Ekwonu (knee) could be activated from the reserve/PUP list for Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",
    "date": "2026-12-22T01:42Z"
   },
   {
@@ -855,7 +855,7 @@
    "player": "Jaycee Horn",
    "pos": "CB",
    "status": "Injured Reserve",
-   "detail": "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return, Mike Kaye of ESPN.com reports.",
+   "detail": "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports.",
    "date": "2026-12-21T20:48Z"
   },
   {
@@ -1004,6 +1004,14 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Colston Loveland",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Loveland (knee) is getting closer to a return and has a chance to play Friday against the Packers, Cameron Wolfe of NFL Network reports.",
+   "date": "2026-12-22T15:23Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Clark Phillips III",
    "pos": "CB",
    "status": "Questionable",
@@ -1014,14 +1022,6 @@
    "team": "Chicago Bears",
    "player": "Cam Lewis",
    "pos": "CB",
-   "status": "Doubtful",
-   "detail": "doubtful",
-   "date": "2026-12-22T12:23Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Colston Loveland",
-   "pos": "TE",
    "status": "Doubtful",
    "detail": "doubtful",
    "date": "2026-12-22T12:23Z"
@@ -1204,6 +1204,38 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Cedric Johnson",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-22T19:18Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports.",
+   "date": "2026-12-22T19:06Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Swayze Bozeman",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-22T18:57Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Chase Brown",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports.",
+   "date": "2026-12-22T18:04Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Evan McPherson",
    "pos": "PK",
    "status": "Active",
@@ -1223,7 +1255,7 @@
    "player": "Dohnte Meyers",
    "pos": "WR",
    "status": "Active",
-   "detail": "Meyers caught one of two passes for 11 yards, returned one kickoff for 12 yards and turned one punt return for 10 yards during Cincinnati's 45-20 loss to Carolina on Sunday.",
+   "detail": "Meyers caught one of two passes for 11 yards, returned one kickoff for 12 yards and had one punt return for 10 yards during Cincinnati's 45-20 loss to Carolina on Sunday.",
    "date": "2026-12-22T02:33Z"
   },
   {
@@ -1231,7 +1263,7 @@
    "player": "Colbie Young",
    "pos": "WR",
    "status": "Active",
-   "detail": "Young brought in his lone target for 11 yards and added an 11-card carry during the Bengals' 45-20 loss to the Panthers on Sunday.",
+   "detail": "Young brought in his lone target for 11 yards and added an 11-yard carry during the Bengals' 45-20 loss to the Panthers on Sunday.",
    "date": "2026-12-22T02:28Z"
   },
   {
@@ -1300,14 +1332,6 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Burrow completed 22 of 37 passes for 257 yards with two touchdowns and one interception and rushed once for minus-1 yard in the Bengals' 45-20 loss to the Panthers on Sunday.",
-   "date": "2026-12-21T01:42Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "Tee Higgins",
    "pos": "WR",
    "status": "Active",
@@ -1324,27 +1348,11 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Chase Brown",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury.",
-   "date": "2026-12-20T21:05Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "Jordan Battle",
    "pos": "S",
    "status": "Questionable",
    "detail": "Battle (neck) is questionable to return to Sunday's game against the Panthers.",
    "date": "2026-12-20T21:03Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Swayze Bozeman",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Bozeman (neck) has been ruled out for the remainder of Sunday's game against the Panthers.",
-   "date": "2026-12-20T20:43Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1393,14 +1401,6 @@
    "status": "Active",
    "detail": "Knight (knee) was a full participant at the Bengals' practice Thursday.",
    "date": "2026-12-11T01:12Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Barrett Carter",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Carter logged seven tackles (two solo), including a tackle for loss, in the Bengals' 27-10 loss to the Browns on Sunday.",
-   "date": "2026-12-10T02:43Z"
   },
   {
    "team": "Cleveland Browns",
@@ -2004,11 +2004,27 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Sione Vaki",
+   "player": "Isiah Pacheco",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T12:23Z"
+   "detail": "Head coach Dan Campbell said Tuesday that Pacheco (ankle) is uncertain to be available for the Lions' Week 16 game versus the Giants, Dave Birkett of the Detroit Free Press reports. \"He was a little bit better [Monday],\" Campbell said of Pacheco. \"I don't know if he's going to make it in time.\"",
+   "date": "2026-12-22T15:59Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports.",
+   "date": "2026-12-22T15:50Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Head coach Dan Campbell said Tuesday that the Lions received \"good news just on the scan overall\" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. \"If he can play, he's going to play, but I would say this: We got to see where he's at, too,\" Campbell said. \"I mean, this is one of those injuries that's not going to feel good. It can affect you, so we'll see.\"",
+   "date": "2026-12-22T15:17Z"
   },
   {
    "team": "Detroit Lions",
@@ -2022,14 +2038,6 @@
    "team": "Detroit Lions",
    "player": "Tyler Lacy",
    "pos": "DT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T12:23Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Isiah Pacheco",
-   "pos": "RB",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-22T12:23Z"
@@ -2079,16 +2087,8 @@
    "player": "Blake Miller",
    "pos": "OT",
    "status": "Out",
-   "detail": "Coach Dan Campbell said Monday that the Lions are giving themselves a chance to see if Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports.",
+   "detail": "Coach Dan Campbell said Monday that the Lions are evaluating whether Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports.",
    "date": "2026-12-22T01:03Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "St. Brown received good news regarding tests on his injured  ribs, according to Ian Rapoport of NFL Network, who indicates \"there's even a chance\" that the star wideout is able to play next Monday against the Giants.",
-   "date": "2026-12-21T23:12Z"
   },
   {
    "team": "Detroit Lions",
@@ -2455,7 +2455,7 @@
    "player": "Tank Dell",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Dell (abdomen) was estimated as a limited practice participant on Monday's report.",
+   "detail": "Dell (abdomen) was estimated as a limited practice participant on Monday's injury report.",
    "date": "2026-12-22T01:05Z"
   },
   {
@@ -2604,6 +2604,22 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Grover Stewart",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "detail": "The Colts placed Stewart (calf) on injured reserve Tuesday.",
+   "date": "2026-12-22T19:24Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "Alec Pierce",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",
+   "date": "2026-12-22T16:45Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Drew Ogletree",
    "pos": "TE",
    "status": "Questionable",
@@ -2636,18 +2652,10 @@
   },
   {
    "team": "Indianapolis Colts",
-   "player": "Grover Stewart",
-   "pos": "DT",
-   "status": "Doubtful",
-   "detail": "Stewart (calf) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",
-   "date": "2026-12-22T00:39Z"
-  },
-  {
-   "team": "Indianapolis Colts",
    "player": "CJ Allen",
    "pos": "LB",
-   "status": "Doubtful",
-   "detail": "Allen (hamstring) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",
+   "status": "Injured Reserve",
+   "detail": "Allen will miss some time after sustaining a hamstring injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",
    "date": "2026-12-22T00:31Z"
   },
   {
@@ -2795,14 +2803,6 @@
    "date": "2026-12-17T00:15Z"
   },
   {
-   "team": "Indianapolis Colts",
-   "player": "Alec Pierce",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports.",
-   "date": "2026-12-16T17:00Z"
-  },
-  {
    "team": "Jacksonville Jaguars",
    "player": "Trevor Lawrence",
    "pos": "QB",
@@ -2863,7 +2863,7 @@
    "player": "Josh Cameron",
    "pos": "WR",
    "status": "Active",
-   "detail": "Cameron brought in both of his targets for 25 yards during the Jaguars' 16-10 win over the Jaguars on Sunday.",
+   "detail": "Cameron brought in both of his targets for 25 yards during the Jaguars' 16-10 win over the Texans on Sunday.",
    "date": "2026-12-22T01:03Z"
   },
   {
@@ -3012,14 +3012,6 @@
   },
   {
    "team": "Kansas City Chiefs",
-   "player": "Omarr Norman-Lott",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T12:23Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
    "player": "Bryson Eason",
    "pos": "DT",
    "status": "Questionable",
@@ -3038,14 +3030,6 @@
    "team": "Kansas City Chiefs",
    "player": "Harrison Butker",
    "pos": "PK",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-22T12:23Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Garrett Nussmeier",
-   "pos": "QB",
    "status": "Active",
    "detail": null,
    "date": "2026-12-22T12:23Z"
@@ -3100,11 +3084,27 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Omarr Norman-Lott",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "Norman-Lott (knee) is inactive for Monday night's game against the Patriots.",
+   "date": "2026-12-22T00:22Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Jeffrey Bassa",
    "pos": "LB",
    "status": "Active",
    "detail": "Bassa (ankle) is active for Monday's game against the Patriots on Monday.",
    "date": "2026-12-22T00:19Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
+   "player": "Garrett Nussmeier",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots.",
+   "date": "2026-12-22T00:12Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -4204,11 +4204,27 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Reggie Gilliam",
+   "pos": "FB",
+   "status": "Questionable",
+   "detail": "Gilliam will undergo further tests for a wrist injury sustained in Monday night's win over the Chiefs, Andrew Callahan of the Boston Herald reports.",
+   "date": "2026-12-22T19:13Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. \"As optimistic as I am about anybody else's chances at this point in time in the season,\" Vrabel said Tuesday, when asked if Henderson will play Week 16.",
+   "date": "2026-12-22T17:43Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Drake Maye",
    "pos": "QB",
    "status": "Out",
-   "detail": "out",
-   "date": "2026-12-22T12:22Z"
+   "detail": "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports.",
+   "date": "2026-12-22T16:53Z"
   },
   {
    "team": "New England Patriots",
@@ -4276,14 +4292,6 @@
   },
   {
    "team": "New England Patriots",
-   "player": "Reggie Gilliam",
-   "pos": "FB",
-   "status": "Questionable",
-   "detail": "Gilliam (wrist) is questionable to return to Monday night's contest against the Chiefs, Mark Daniels of MassLive.com reports.",
-   "date": "2026-12-22T03:45Z"
-  },
-  {
-   "team": "New England Patriots",
    "player": "Behren Morton",
    "pos": "QB",
    "status": "Active",
@@ -4313,14 +4321,6 @@
    "status": "Active",
    "detail": "Douglas (ankle/hip) is listed as active for Monday night 's game against the Chiefs.",
    "date": "2026-12-21T23:53Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "TreVeyon Henderson",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Henderson (illness) has been downgraded to out for Monday's game against the Chiefs.",
-   "date": "2026-12-20T18:50Z"
   },
   {
    "team": "New England Patriots",
@@ -4604,6 +4604,14 @@
   },
   {
    "team": "New York Giants",
+   "player": "Paulson Adebo",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-22T17:01Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Francis Mauigoa",
    "pos": "OT",
    "status": "Questionable",
@@ -4793,14 +4801,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-14T16:44Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Chauncey Golston",
-   "pos": "DE",
-   "status": "Injured Reserve",
-   "detail": "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",
-   "date": "2026-12-13T20:00Z"
   },
   {
    "team": "New York Jets",
@@ -5039,8 +5039,8 @@
    "player": "Darius Cooper",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T12:23Z"
+   "detail": "Cooper (knee) was estimated as DNP on Monday's practice report.",
+   "date": "2026-12-22T01:00Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5863,7 +5863,7 @@
    "player": "Tristan Wirfs",
    "pos": "OT",
    "status": "Questionable",
-   "detail": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports.",
+   "detail": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated further during the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports.",
    "date": "2026-12-21T20:33Z"
   },
   {
