@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-22 19:41 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-22 22:07 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -14,6 +14,7 @@ This is analysis, not picks.
 | kickoff (ET) | player | stat | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Thu 20:15 | Cj Stroud | pass_yds | under | 218.5 | 233.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Thu 20:15 | Cj Stroud | rush_yds | under | 12.5 | 13.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Dalton Schultz | recv_yds | under | 21.5 | 24.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Devonta Smith | recv_yds | under | 57.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Devonta Smith | receptions | under | 4.5 | 5.5 |  |  |  | +118 | fd_move->under (240-231 fit · 646-622 fwd) |
@@ -37,6 +38,7 @@ This is analysis, not picks.
 | Fri 13:00 | Jonnu Smith | recv_yds | under | 14.5 | 18.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Jordan Love | pass_yds | over | 264.5 | 248.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Jordan Love | rush_yds | over | 4.5 | 3.5 |  |  |  | -102 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Fri 13:00 | Josh Jacobs | anytime_td | over | 0.5 | 0.5 |  |  |  | -150 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Fri 13:00 | Josh Jacobs | recv_yds | over | 18.5 | 17.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Josh Jacobs | rush_yds | over | 55.5 | 52.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Kalif Raymond | receptions | over | 3.5 | 3.5 |  |  |  | +120 | fd_juice->over (128-102 fit · 361-280 fwd) |
@@ -118,8 +120,10 @@ This is analysis, not picks.
 | Sat 20:00 | Jordan Addison | recv_yds | over | 45.5 | 42.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Jordan Mason | rush_yds | under | 39.5 | 43.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Kirk Cousins | pass_tds | over | 1.5 | 1.5 |  |  |  | -158 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Sat 20:00 | Van Jefferson | anytime_td | over | 0.5 | 0.5 |  |  |  | +700 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Sun 13:00 | Bryce Young | pass_tds | over | 1.5 | 1.5 |  |  |  | -112 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Sun 13:00 | Harold Fannin Jr | recv_yds | over | 48.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sun 13:00 | Jalen Coker | recv_yds | under | 46.5 | 48.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Jaylen Warren | rush_yds | over | 63.5 | 61.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Rico Dowdle | rush_yds | over | 35.5 | 31.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Will Howard | pass_yds | under | 179.5 | 181.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
