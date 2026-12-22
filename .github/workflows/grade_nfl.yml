@@ -1038,6 +1038,11 @@ jobs:
               return "W" if x > 0 else ("L" if x < 0 else "P")
 
 
+          def implied(odds):
+              if odds is None: return BREAKEVEN
+              return -odds / (-odds + 100.0) if odds < 0 else 100.0 / (odds + 100.0)
+
+
           def profit(odds, res):
               if res == "P" or odds is None: return 0.0
               if res == "L": return -1.0
@@ -1186,7 +1191,7 @@ jobs:
           def summarize(graded, brs):
               """brs maps period -> base rates, for "all", "fit" and "fwd"."""
               def blank(): return {"n": 0, "W": 0, "L": 0, "P": 0, "units": 0.0, "clv": [],
-                                   "fav": 0, "dec": 0, "exp": 0.0}
+                                   "fav": 0, "dec": 0, "exp": 0.0, "be": 0.0, "bev": 0.0}
               S = collections.defaultdict(blank)
               for g in graded:
                   per = period_of(g)
@@ -1229,6 +1234,11 @@ jobs:
                                           s.setdefault("mkts", {})
                                           s["mkts"][mkt] = s["mkts"].get(mkt, 0) + 1
                                           if "clv" in x: s["clv"].append(x["clv"])
+                                          if x["res"] in ("W", "L"):
+                                              # break-even of the price actually taken, so a -880
+                                              # favourite or a +250 dog is not judged against 52.4%
+                                              pi = implied(x.get("odds"))
+                                              s["be"] += pi; s["bev"] += pi * (1 - pi)
                                           if x["res"] != "P" and x.get("took_fav") is not None:
                                               s["dec"] += 1
                                               s["fav"] += bool(x["took_fav"])
@@ -1253,7 +1263,11 @@ jobs:
                   else:
                       row_mix = None
                   hit = s["W"] / dec if dec else None
-                  z = (s["W"] - dec * BREAKEVEN) / math.sqrt(dec * 0.25) if dec else None
+                  # price-aware (ported from grade_cbb 2026-12-21): z of wins against the summed
+                  # implied probability of the prices taken. On a -110 market this is the old test;
+                  # on moneylines it stops reading +EV dogs as "DROP" (consensus_gap ML fwd was
+                  # 26-46, ROI +8.4%, z -2.76) and -EV chalk as "beats break-even".
+                  z = (s["W"] - s["be"]) / math.sqrt(s["bev"]) if dec and s["bev"] > 0 else None
                   row = {"signal": sig, "checkpoint": cp, "market": mk, "slice": tag,
                          "market_mix": row_mix,
                          "period": pr, "n": s["n"],
@@ -1261,7 +1275,8 @@ jobs:
                          "hit_pct": round(100 * hit, 1) if hit is not None else None,
                          "units": round(s["units"], 2),
                          "roi_pct": round(100 * s["units"] / s["n"], 1) if s["n"] else None,
-                         "z_vs_breakeven": round(z, 2) if z is not None else None}
+                         "z_vs_breakeven": round(z, 2) if z is not None else None,
+                         "breakeven_pct": round(100 * s["be"] / dec, 1) if dec else None}
                   if s["dec"]:
                       exp = 100 * s["exp"] / s["dec"]
                       row["picked_default_pct"] = round(100 * s["fav"] / s["dec"], 1)
@@ -1359,7 +1374,9 @@ jobs:
                    "and it is deliberately expensive.", "",
                    "Each signal is graded on **every** game it had an opinion on, at the FanDuel price",
                    "available at that moment. EARLY = one hour after the line was first seen. CLOSE =",
-                   "last number before kickoff. Break-even at -110 is 52.4%. CLV = points of",
+                   "last number before kickoff. Break-even at -110 is 52.4%; PROMOTE/DROP z is against",
+                   "the break-even of the prices actually taken (`breakeven_pct` in summary.json), so",
+                   "moneyline favourites and dogs are not judged as if they were -110. CLV = points of",
                    "closing-line value; positive means the number you would have taken beat the close.",
                    "",
                    "`expected %` is the base rate of the sides that signal actually picked, measured on",
