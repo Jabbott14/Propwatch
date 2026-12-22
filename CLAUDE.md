@@ -422,8 +422,10 @@ that shows up in the data is a finding.
 - **The books are NAMED, and one of them was never a book** (2026-12-11, re-verified
   2026-12-18). Four independent outside catalogues reading the same AN feed give
   **15 = Action Network's CONSENSUS row, 30 = the opener, 68 = DraftKings,
-  69 = FanDuel, 71 = BetRivers, 75 = BetMGM**. **49 is named by none of the four** and
-  is still unnamed, but it is a real traded book (below). Ids are **state-specific** —
+  69 = FanDuel, 71 = BetRivers, 75 = BetMGM**. **49 = Caesars NV** — named 2026-12-22 by
+  Action Network's OWN directory (`/web/v1/books`, archived daily in `data/_an_books.json`
+  since 12-20), which also confirms every id above and 123 = Caesars NJ, 79 = bet365 NJ.
+  49 is a real traded book (below) and a NEVADA instance. Ids are **state-specific** —
   these are the New Jersey instances, so no price here is necessarily available in
   Florida (Hard Rock FL is id 2725 and we do not collect it).
 - **`bookaudit.py` is the test that tells a book from a derived row**, and it must be

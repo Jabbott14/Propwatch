@@ -38,7 +38,8 @@ research, re-verified and partly CORRECTED 2026-12-18). Four independent sources
 read this same feed agree on the ids: 15 = Action Network's CONSENSUS row, 30 = the
 opener, 68 = DraftKings NJ, 69 = FanDuel NJ, 71 = BetRivers NJ, 75 = BetMGM NJ. The
 same catalogues also carry 79 = bet365 NJ, 123 = Caesars NJ, 2725 = Hard Rock FL,
-4727 = Kalshi and 4795 = Polymarket, which we do not collect. **49 is named by none of
+4727 = Kalshi and 4795 = Polymarket, which we do not collect. [2026-12-22: Action Network's
+own /web/v1/books directory, data/_an_books.json, names 49 = Caesars NV.] **49 is named by none of
 the four** and is still unnamed -- but it is a TRADED book, settled from behaviour
 (see bookaudit.py). The ids are STATE-SPECIFIC; ours are the New Jersey instances, so
 no price here is necessarily available to Justin in Florida.
