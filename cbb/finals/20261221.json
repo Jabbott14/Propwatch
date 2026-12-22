@@ -792,6 +792,19 @@
   "neutral": true,
   "ot": false
  },
+ "401932059": {
+  "as": 65,
+  "away": "Kent State Golden Flashes",
+  "away_abbr": "KENT",
+  "date": "2026-12-22T02:30Z",
+  "h1a": 23,
+  "h1h": 32,
+  "home": "UTEP Miners",
+  "home_abbr": "UTEP",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
  "401932195": {
   "as": 48,
   "away": "Trinity College of Jacksonville Eagles",
