@@ -10,16 +10,16 @@
  "pin_leagues": [
   {
    "id": 493,
-   "n": 75,
+   "n": 64,
    "name": "NCAA"
   }
  ],
- "run_utc": "2026-12-22T15:14:26Z",
+ "run_utc": "2026-12-22T20:35:14Z",
  "tried": [
   {
-   "bytes": 702281,
+   "bytes": 663108,
    "kind": "fd_lobby",
-   "score": 82,
+   "score": 73,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>"
   },
   {
@@ -41,13 +41,13 @@
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaa-basketball-men&_ak=<ak>"
   },
   {
-   "bytes": 2198795,
+   "bytes": 2390934,
    "kind": "actionnet",
    "score": 75,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261222"
   },
   {
-   "bytes": 2198795,
+   "bytes": 2390934,
    "kind": "actionnet",
    "score": 75,
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261222"
