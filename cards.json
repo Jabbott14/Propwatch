@@ -12789,8 +12789,10 @@
   "driver": "cbb band C, weighted ROI +3.4, raw 3-2; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "62-68 (130)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-21-cbb-APP@GRAM-total-over",
@@ -12808,8 +12810,10 @@
   "driver": "cbb band C, weighted ROI +6.6, raw 3-2; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "62-68 (130)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-LMC@ND-total-over",
@@ -12827,8 +12831,10 @@
   "driver": "cbb band C, weighted ROI +6.6, raw 4-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "66-81 (147)",
+  "units_pl": 0.943
  },
  {
   "id": "2026-12-21-cbb-MRMK@ME-total-under",
@@ -12846,8 +12852,10 @@
   "driver": "cbb band C, weighted ROI +2.7, raw 4-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "72-56 (128)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-UNF@TXAM-spread-away",
@@ -12865,8 +12873,10 @@
   "driver": "cbb band C, weighted ROI +0.5, raw 5-1; Pin 32.5 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "73-95 (away -22)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-21-cbb-EKY@AFA-moneyline-away",
@@ -12884,8 +12894,10 @@
   "driver": "cbb band C, weighted ROI +3.8, raw 8-1; Pin 211 ($1,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "95-111",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-EKY@AFA-spread-home",
@@ -12903,8 +12915,10 @@
   "driver": "cbb band C, weighted ROI +0.5, raw 5-1; Pin -6.5 ($1,500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "95-111 (home +16)",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-21-cbb-SIUE@UMKC-spread-home",
@@ -12922,8 +12936,10 @@
   "driver": "cbb band C, weighted ROI +0.5, raw 1-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "60-64 (home +4)",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-21-cbb-SIUE@UMKC-total-over",
@@ -12941,8 +12957,10 @@
   "driver": "cbb band C, weighted ROI +6.6, raw 4-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "60-64 (124)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-DET@MICH-total-over",
@@ -12960,8 +12978,10 @@
   "driver": "cbb band B, weighted ROI +10.1, raw 5-0; Pin 163 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band B: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band B: weighted ROI below +20%",
+  "final": "74-106 (180)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-21-cbb-TLSA@SF-moneyline-home",
@@ -12979,8 +12999,10 @@
   "driver": "cbb band C, weighted ROI +3.8, raw 8-1; Pin 134 ($1,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "77-48",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-MILW@VAN-total-under",
@@ -12998,8 +13020,10 @@
   "driver": "cbb band C, weighted ROI +2.7, raw 5-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "62-93 (155)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-SCU@BSU-spread-away",
@@ -14031,6 +14055,48 @@
   "why_lean": null
  },
  {
+  "id": "2026-12-22-nfl-NE@KC-moneyline-away",
+  "given": "2026-12-22T00:58Z",
+  "sport": "nfl",
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "New England Patriots",
+  "player": null,
+  "pick": "New England Patriots ML +540",
+  "line": null,
+  "price": 540,
+  "group": "LEAN",
+  "driver": "hand: FD +540 vs Pinnacle +445 ($50,000) -- price gap only, signals SPLIT and mostly toward KC; price gating is closed as a filter, logged to measure",
+  "condition": null,
+  "units": 0.25,
+  "result": null,
+  "retrace": null,
+  "why_lean": "price-only read; moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-22-nfl-NE@KC-total-under",
+  "given": "2026-12-22T00:58Z",
+  "sport": "nfl",
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "player": null,
+  "pick": "Under 36.5 (-110)",
+  "line": 36.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 5 core dual tier; Pin 39->37 $20,000; 81% tickets over / 35% money; pre-MNF re-quote (FD 0.5 past Pin)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-21-cbb-BEL@ILST-spread-home",
   "given": "2026-12-21T06:28Z",
   "sport": "cbb",
@@ -14145,6 +14211,44 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "80-92 (172)",
   "units_pl": 0.87
+ },
+ {
+  "id": "2026-12-22-cbb-UCSD@SJSU-total-under",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "UCSD@SJSU",
+  "kickoff": "2026-12-23T00:30:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 151.5 (-110)",
+  "line": 151.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +6, raw 1-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
+  "id": "2026-12-22-cbb-CAN@DEP-total-over",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "CAN@DEP",
+  "kickoff": "2026-12-23T01:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 138.5 (-115)",
+  "line": 138.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +6, raw 2-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-17-cbb-LIU@LOU-total-under",
@@ -14569,45 +14673,79 @@
   "units_pl": -1.0
  },
  {
-  "id": "2026-12-22-nfl-NE@KC-total-under",
-  "given": "2026-12-22T00:58Z",
-  "sport": "nfl",
-  "game": "New England Patriots @ Kansas City Chiefs",
-  "kickoff": "2026-12-22T01:15:00Z",
-  "market": "total",
-  "side": "under",
-  "team": null,
-  "player": null,
-  "pick": "Under 36.5 (-110)",
-  "line": 36.5,
-  "price": -110,
-  "group": "CONVICTION",
-  "driver": "\u00a78 5 core dual tier; Pin 39->37 $20,000; 81% tickets over / 35% money; pre-MNF re-quote (FD 0.5 past Pin)",
+  "id": "2026-12-22-cbb-BEL@ILST-moneyline-away",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "BEL@ILST",
+  "kickoff": "2026-12-29T02:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "BEL",
+  "pick": "BEL ML +265",
+  "line": null,
+  "price": 265,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +3.4, raw 4-2; Pin 278 ($3,000)",
   "condition": null,
   "units": 1.0,
   "result": null,
-  "retrace": null,
-  "why_lean": null
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
  },
  {
-  "id": "2026-12-22-nfl-NE@KC-moneyline-away",
-  "given": "2026-12-22T00:58Z",
-  "sport": "nfl",
-  "game": "New England Patriots @ Kansas City Chiefs",
-  "kickoff": "2026-12-22T01:15:00Z",
+  "id": "2026-12-22-cbb-BEL@ILST-total-under",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "BEL@ILST",
+  "kickoff": "2026-12-29T02:00:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 140.5 (-115)",
+  "line": 140.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +7, raw 4-2; Pin 139.5 ($1,500)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+ },
+ {
+  "id": "2026-12-22-cbb-KENT@UTEP-moneyline-away",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "KENT@UTEP",
+  "kickoff": "2026-12-29T02:00:00Z",
   "market": "moneyline",
   "side": "away",
-  "team": "New England Patriots",
-  "player": null,
-  "pick": "New England Patriots ML +540",
+  "team": "KENT",
+  "pick": "KENT ML +136",
   "line": null,
-  "price": 540,
+  "price": 136,
   "group": "LEAN",
-  "driver": "hand: FD +540 vs Pinnacle +445 ($50,000) -- price gap only, signals SPLIT and mostly toward KC; price gating is closed as a filter, logged to measure",
+  "driver": "cbb band C, weighted ROI +3.4, raw 7-1; Pin 138 ($3,000)",
   "condition": null,
-  "units": 0.25,
+  "units": 1.0,
   "result": null,
-  "retrace": null,
-  "why_lean": "price-only read; moneyline has no forward record"
+  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce)"
+ },
+ {
+  "id": "2026-12-22-cbb-KENT@UTEP-spread-away",
+  "given": "2026-12-22T01:04Z",
+  "sport": "cbb",
+  "game": "KENT@UTEP",
+  "kickoff": "2026-12-29T02:00:00Z",
+  "market": "spread",
+  "side": "away",
+  "team": "KENT",
+  "pick": "KENT +3.5 (-108)",
+  "line": 3.5,
+  "price": -108,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +0.2, raw 5-0; Pin 3 ($3,000)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  }
 ]
