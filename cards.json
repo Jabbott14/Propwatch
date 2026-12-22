@@ -14228,8 +14228,10 @@
   "driver": "cbb band C, weighted ROI +6, raw 1-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "79-88 (167)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-cbb-CAN@DEP-total-over",
