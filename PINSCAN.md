@@ -1,24 +1,24 @@
 # Pinnacle scan
 
-Generated 2026-12-22 18:18 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-22 18:28 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| GAP ONLY (old move) | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | Arizona Cardinals +6.5 (-115) | 4.5 (no move in window) | $5,000 | +2 | 11.3h ago |
-| GAP ONLY (old move) | 12-26T01:15 | Los Angeles Rams @ Seattle Seahawks | Seattle Seahawks -3.5 (-110) | -5 (no move in window) | $20,000 | +1.5 | 26.7h ago |
-| GAP ONLY (old move) | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Under 41.5 (-115) | 40.5 (no move in window) | $3,000 | +1 | 38.9h ago |
-| GAP ONLY (old move) | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Under 42.5 (-105) | 41.5 (no move in window) | $3,000 | +1 | 3.2h ago |
-| GAP ONLY (old move) | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-115) | -6.5 (no move in window) | $5,000 | +1 | 18.9h ago |
-| FANDUEL BEHIND | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Over 49.5 (-114) | 48.5 -> 50 | $3,000 | +0.5 | 12.3h ago |
-| FD caught up FRESH | 12-25T01:15 | Houston Texans @ Philadelphia Eagles | Under 36.5 (-110) | 37 -> 36.5 | $5,000 | +0 | 2.2h ago |
-| FD caught up | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Green Bay Packers +3.5 (-108) | +4.5 -> +3.5 | $20,000 | +0 | 12.3h ago |
-| FD caught up | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Denver Broncos +3 (-105) | +3.5 -> +3 | $20,000 | +0 | 11.3h ago |
-| FD caught up | 12-27T18:00 | Carolina Panthers @ Pittsburgh Steelers | Carolina Panthers ML -162 | -124 -> -159 | $3,000 | -0.4pp | 3.2h ago |
-| FD caught up | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Green Bay Packers ML +168 | +190 -> +171 | $10,000 | -0.4pp | 21.8h ago |
-| FD caught up | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | New Orleans Saints ML -295 | -231 -> -267 | $3,000 | -1.9pp | 11.3h ago |
-| FD caught up | 12-27T18:00 | Carolina Panthers @ Pittsburgh Steelers | Carolina Panthers -3 (-110) | -1 -> -2.5 | $5,000 | -0.5 | 14.3h ago |
-| FD caught up | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Over 52.5 (-110) | 49 -> 51.5 | $3,000 | -1 | 3.2h ago |
-| SPENT (retraced) | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Tampa Bay Buccaneers ML -168 | -133 -> -152 | $3,000 | -2.4pp | 2.2h ago |
-| SPENT (retraced) | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Denver Broncos ML +146 | +164 -> +149 | $10,000 | -0.5pp | 11.3h ago |
-| SPENT (retraced) | 12-26T01:15 | Los Angeles Rams @ Seattle Seahawks | Los Angeles Rams ML +160 | +207 -> +177 | $10,000 | -2.4pp | 3.2h ago |
+| GAP ONLY (old move) | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | Arizona Cardinals +6.5 (-115) | 4.5 (no move in window) | $5,000 | +2 | 11.4h ago |
+| GAP ONLY (old move) | 12-26T01:15 | Los Angeles Rams @ Seattle Seahawks | Seattle Seahawks -3.5 (-110) | -5 (no move in window) | $20,000 | +1.5 | 26.9h ago |
+| GAP ONLY (old move) | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Under 41.5 (-115) | 40.5 (no move in window) | $3,000 | +1 | 39.1h ago |
+| GAP ONLY (old move) | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Under 42.5 (-105) | 41.5 (no move in window) | $3,000 | +1 | 3.4h ago |
+| GAP ONLY (old move) | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-115) | -6.5 (no move in window) | $5,000 | +1 | 19.1h ago |
+| FANDUEL BEHIND | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Over 49.5 (-114) | 48.5 -> 50 | $3,000 | +0.5 | 12.4h ago |
+| FD caught up FRESH | 12-25T01:15 | Houston Texans @ Philadelphia Eagles | Under 36.5 (-110) | 37 -> 36.5 | $5,000 | +0 | 2.4h ago |
+| FD caught up | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Green Bay Packers +3.5 (-108) | +4.5 -> +3.5 | $20,000 | +0 | 12.4h ago |
+| FD caught up | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Denver Broncos +3 (-105) | +3.5 -> +3 | $20,000 | +0 | 11.4h ago |
+| FD caught up | 12-27T18:00 | Carolina Panthers @ Pittsburgh Steelers | Carolina Panthers ML -162 | -124 -> -159 | $3,000 | -0.4pp | 3.4h ago |
+| FD caught up | 12-25T18:00 | Green Bay Packers @ Chicago Bears | Green Bay Packers ML +168 | +190 -> +171 | $10,000 | -0.4pp | 22.0h ago |
+| FD caught up | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | New Orleans Saints ML -295 | -231 -> -267 | $3,000 | -1.9pp | 11.4h ago |
+| FD caught up | 12-27T18:00 | Carolina Panthers @ Pittsburgh Steelers | Carolina Panthers -3 (-110) | -1 -> -2.5 | $5,000 | -0.5 | 14.4h ago |
+| FD caught up | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Over 52.5 (-110) | 49 -> 51.5 | $3,000 | -1 | 3.4h ago |
+| SPENT (retraced) | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Tampa Bay Buccaneers ML -168 | -133 -> -152 | $3,000 | -2.4pp | 2.4h ago |
+| SPENT (retraced) | 12-25T21:30 | Buffalo Bills @ Denver Broncos | Denver Broncos ML +146 | +164 -> +149 | $10,000 | -0.5pp | 11.4h ago |
+| SPENT (retraced) | 12-26T01:15 | Los Angeles Rams @ Seattle Seahawks | Los Angeles Rams ML +160 | +207 -> +177 | $10,000 | -2.4pp | 3.4h ago |
