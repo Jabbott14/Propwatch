@@ -1,6 +1,6 @@
 # NFL period scorecard — halves, quarters, team totals
 
-Generated 2026-12-22 12:06 UTC. 1103 graded period markets.
+Generated 2026-12-22 14:56 UTC. 1103 graded period markets.
 
 ## Read this first: fit vs forward
 
@@ -45,7 +45,7 @@ Proposals appear at 40 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 74-90 | 45.1 | 49.5 | -4.3 | -25.92 | -15.8 |  | DROP: below break-even |
-| pin_price | 18-29 | 38.3 | 44.1 | -5.8 | -5.53 | -11.8 |  | DROP: below break-even |
+| pin_price | 18-29 | 38.3 | 44.1 | -5.8 | -5.53 | -11.8 |  | no edge shown yet |
 | pin_lead | 7-6 | 53.8 | 50.0 | 3.9 | +0.56 | 4.3 |  | keep collecting (13/40) |
 | follow_move | 291-240-15 | 54.8 | 50.3 | 4.5 | +25.55 | 4.7 |  | no edge shown yet |
 | fd_juice | 94-92 | 50.5 | 49.7 | 0.9 | -13.16 | -7.1 |  | no edge shown yet |
@@ -92,7 +92,7 @@ Proposals appear at 40 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 74-77 | 49.0 | 49.7 | -0.7 | -14.26 | -9.4 | 0.11 | no edge shown yet |
-| pin_price | 18-29 | 38.3 | 44.9 | -6.6 | -4.53 | -9.6 | 0.03 | DROP: below break-even |
+| pin_price | 18-29 | 38.3 | 44.9 | -6.6 | -4.53 | -9.6 | 0.03 | no edge shown yet |
 | pin_lead | 0-1 | 0.0 | 53.2 | -53.2 | -1.0 | -100.0 | 2.0 | keep collecting (1/40) |
 | follow_move | 44-33-5 | 57.1 | 50.1 | 7.0 | +5.53 | 6.7 | -0.54 | no edge shown yet |
 | fd_juice | 17-15 | 53.1 | 50.4 | 2.7 | -0.22 | -0.7 | 0.5 | keep collecting (32/40) |
@@ -106,8 +106,8 @@ Proposals appear at 40 decided markets. Nothing changes automatically.
 
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
-| pin_value | 127-137 | 48.1 | 49.9 | -1.8 | -28.38 | -10.8 |  | no edge shown yet |
-| pin_price | 23-41 | 35.9 | 43.9 | -8.0 | -12.4 | -19.4 |  | DROP: below break-even |
+| pin_value | 127-137 | 48.1 | 49.9 | -1.8 | -28.38 | -10.8 |  | DROP: below break-even |
+| pin_price | 23-41 | 35.9 | 43.9 | -8.0 | -12.4 | -19.4 |  | no edge shown yet |
 | pin_lead | 8-6 | 57.1 | 50.0 | 7.1 | +1.36 | 9.7 |  | keep collecting (14/40) |
 | follow_move | 382-327-25 | 53.9 | 50.2 | 3.7 | +19.58 | 2.7 |  | no edge shown yet |
 | fd_juice | 131-132 | 49.8 | 49.8 | 0.0 | -21.77 | -8.3 |  | no edge shown yet |
