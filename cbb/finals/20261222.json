@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401918460": {
+  "as": 80,
+  "away": "Coastal Carolina Chanticleers",
+  "away_abbr": "CCU",
+  "date": "2026-12-22T17:00Z",
+  "h1a": 40,
+  "h1h": 33,
+  "home": "William & Mary Tribe",
+  "home_abbr": "W&M",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401918965": {
+  "as": 42,
+  "away": "Alabama A&M Bulldogs",
+  "away_abbr": "AAMU",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 17,
+  "h1h": 37,
+  "home": "NC State Wolfpack",
+  "home_abbr": "NCSU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401919013": {
   "as": 93,
   "away": "Western Kentucky Hilltoppers",
@@ -25,6 +51,45 @@
   "neutral": true,
   "ot": false
  },
+ "401921759": {
+  "as": 48,
+  "away": "Towson Tigers",
+  "away_abbr": "TOW",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "UCF Knights",
+  "home_abbr": "UCF",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
+ "401921807": {
+  "as": 66,
+  "away": "Sacred Heart Pioneers",
+  "away_abbr": "SHU",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 42,
+  "h1h": 34,
+  "home": "Kentucky Wildcats",
+  "home_abbr": "UK",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401923314": {
+  "as": 70,
+  "away": "Fairfield Stags",
+  "away_abbr": "FAIR",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 38,
+  "h1h": 32,
+  "home": "New Hampshire Wildcats",
+  "home_abbr": "UNH",
+  "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
  "401926156": {
   "as": 65,
   "away": "Saint Mary of the Woods Pomeroys",
@@ -35,6 +100,58 @@
   "home": "Southeast Missouri State Redhawks",
   "home_abbr": "SEMO",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401929451": {
+  "as": 62,
+  "away": "Coastal Georgia Mariner",
+  "away_abbr": "COGA",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 27,
+  "h1h": 39,
+  "home": "Georgia State Panthers",
+  "home_abbr": "GAST",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401929453": {
+  "as": 66,
+  "away": "Apprentice School Builders",
+  "away_abbr": "APPR",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 26,
+  "h1h": 33,
+  "home": "Old Dominion Monarchs",
+  "home_abbr": "ODU",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401929619": {
+  "as": 59,
+  "away": "Kean Cougars",
+  "away_abbr": "KEAN",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 25,
+  "h1h": 42,
+  "home": "Saint Peter's Peacocks",
+  "home_abbr": "SPU",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401929623": {
+  "as": 62,
+  "away": "Huston Tillotson Rams",
+  "away_abbr": "HTU",
+  "date": "2026-12-22T18:00Z",
+  "h1a": 32,
+  "h1h": 44,
+  "home": "UTSA Roadrunners",
+  "home_abbr": "UTSA",
+  "hs": 107,
   "neutral": false,
   "ot": false
  }
