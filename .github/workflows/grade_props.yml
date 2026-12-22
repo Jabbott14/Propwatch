@@ -339,6 +339,11 @@ jobs:
               return "W" if x > 0 else ("L" if x < 0 else "P")
 
 
+          def implied(odds):
+              if odds is None: return BREAKEVEN
+              return -odds / (-odds + 100.0) if odds < 0 else 100.0 / (odds + 100.0)
+
+
           def profit(odds, res):
               if res == "P" or odds is None: return 0.0
               return -1.0 if res == "L" else (100.0 / -odds if odds < 0 else odds / 100.0)
@@ -459,7 +464,7 @@ jobs:
           def summarize(graded, orates):
               """orates maps period -> (over rate, n), for "all", "fit" and "fwd"."""
               def blank(): return {"n": 0, "W": 0, "L": 0, "P": 0, "units": 0.0, "clv": [],
-                                   "clvp": [], "ov": 0, "dec": 0, "exp": 0.0}
+                                   "clvp": [], "ov": 0, "dec": 0, "exp": 0.0, "be": 0.0, "bev": 0.0}
               S = collections.defaultdict(blank)
               for g in graded:
                   per = period_of(g)
@@ -483,6 +488,8 @@ jobs:
                                   # this stat's own over rate, not the pooled one
                                   orate = orates[pr][2].get(g["stat"], (orates[pr][0],))[0]
                                   s["n"] += 1; s[x["res"]] += 1; s["units"] += x["units"]
+                                  if x["res"] in ("W", "L"):   # break-even of the price actually taken
+                                      pi = implied(x.get("odds")); s["be"] += pi; s["bev"] += pi * (1 - pi)
                                   if "clv" in x: s["clv"].append(x["clv"])
                                   if "clv_pct" in x: s["clvp"].append(x["clv_pct"])
                                   if x["res"] != "P":
@@ -493,14 +500,15 @@ jobs:
               for (sig, cp, tag, pr), s in S.items():
                   dec_ = s["W"] + s["L"]
                   hit = s["W"] / dec_ if dec_ else None
-                  z = (s["W"] - dec_ * BREAKEVEN) / math.sqrt(dec_ * 0.25) if dec_ else None
+                  z = (s["W"] - s["be"]) / math.sqrt(s["bev"]) if dec_ and s["bev"] > 0 else None   # price-aware, 2026-12-22
                   row = {"signal": sig, "checkpoint": cp, "slice": tag, "period": pr,
                          "n": s["n"], "W": s["W"],
                          "L": s["L"], "P": s["P"],
                          "hit_pct": round(100 * hit, 1) if hit is not None else None,
                          "units": round(s["units"], 2),
                          "roi_pct": round(100 * s["units"] / s["n"], 1) if s["n"] else None,
-                         "z_vs_breakeven": round(z, 2) if z is not None else None}
+                         "z_vs_breakeven": round(z, 2) if z is not None else None,
+                         "breakeven_pct": round(100 * s["be"] / dec_, 1) if dec_ else None}
                   if s["dec"]:
                       exp = 100 * s["exp"] / s["dec"]
                       row["picked_over_pct"] = round(100 * s["ov"] / s["dec"], 1)
