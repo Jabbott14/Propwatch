@@ -15350,6 +15350,26 @@
   "units_pl": 0.909
  },
  {
+  "id": "2026-12-22-nfl-WAS@MIN-moneyline-away",
+  "given": "2026-12-22T18:17Z",
+  "sport": "nfl",
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "kickoff": "2026-12-27T01:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Washington Commanders",
+  "pick": "Washington Commanders ML +275",
+  "line": null,
+  "price": 275,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 273",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+0.7",
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-20-cbb-USU@TLSA-moneyline-home",
   "given": "2026-12-20T00:06Z",
   "sport": "cbb",
@@ -15390,6 +15410,26 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "69-70 (139)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-22-nfl-SF@KC-total-under",
+  "given": "2026-12-22T18:17Z",
+  "sport": "nfl",
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "kickoff": "2026-12-27T21:25:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 47.5 (-115)",
+  "line": 47.5,
+  "price": -115,
+  "group": "CONVICTION",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin ",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  },
  {
   "id": "2026-12-21-cbb-HOW@UTEP-spread-away",
