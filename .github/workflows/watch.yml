@@ -32,6 +32,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # a run queued behind another in this concurrency group would otherwise check out
+          # the SHA from when it was QUEUED, recompute the same files from a stale archive,
+          # and conflict with the run ahead of it on push.
+          ref: main
       - name: watch
         # continue-on-error is deliberately NOT set here. collect.yml sets it on its
         # steps, which is why the NFL collector could die silently for 9.7 hours and
@@ -41,11 +46,7 @@ jobs:
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
-          git add WATCH.md WATCH.json
-          git diff --staged --quiet && exit 0
-          git commit -q -m "watch $(date -u +%FT%TZ)"
-          for i in 1 2 3 4; do
-            git pull -q --rebase --autostash && git push -q && exit 0
-            sleep 9
-          done
-          exit 1
+          # ci_push.sh (2026-12-22): a rebase CONFLICT used to wedge this loop mid-rebase and every
+          # retry then failed on "unmerged files", discarding the run (grade-nfl 12-15, grade-periods
+          # 12-20). It aborts, keeps this run's outputs on top of main, and retries.
+          bash ci_push.sh "watch $(date -u +%FT%TZ)" "" "" WATCH.md WATCH.json
