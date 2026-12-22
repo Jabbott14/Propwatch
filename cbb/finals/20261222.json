@@ -1,4 +1,17 @@
 {
+ "401911061": {
+  "as": 54,
+  "away": "Cornerstone CORNERSTNE",
+  "away_abbr": "CRST",
+  "date": "2026-12-22T19:00Z",
+  "h1a": 27,
+  "h1h": 46,
+  "home": "Bowling Green Falcons",
+  "home_abbr": "BGSU",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
  "401911387": {
   "as": 78,
   "away": "Charleston Southern Buccaneers",
@@ -9,6 +22,19 @@
   "home": "IU Indianapolis Jaguars",
   "home_abbr": "IUIN",
   "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401918082": {
+  "as": 61,
+  "away": "Colgate Raiders",
+  "away_abbr": "COLG",
+  "date": "2026-12-22T19:00Z",
+  "h1a": 31,
+  "h1h": 31,
+  "home": "Clemson Tigers",
+  "home_abbr": "CLEM",
+  "hs": 72,
   "neutral": false,
   "ot": false
  },
@@ -87,6 +113,32 @@
   "home": "New Hampshire Wildcats",
   "home_abbr": "UNH",
   "hs": 66,
+  "neutral": false,
+  "ot": false
+ },
+ "401925778": {
+  "as": 79,
+  "away": "UT Martin Skyhawks",
+  "away_abbr": "UTM",
+  "date": "2026-12-22T19:00Z",
+  "h1a": 47,
+  "h1h": 43,
+  "home": "Davidson Wildcats",
+  "home_abbr": "DAV",
+  "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401925836": {
+  "as": 54,
+  "away": "Southwest Mustangs",
+  "away_abbr": "USW",
+  "date": "2026-12-22T19:00Z",
+  "h1a": 27,
+  "h1h": 51,
+  "home": "North Texas Mean Green",
+  "home_abbr": "UNT",
+  "hs": 116,
   "neutral": false,
   "ot": false
  },
