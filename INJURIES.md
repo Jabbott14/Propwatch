@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-22 19:41 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-22 20:25 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -8,9 +8,9 @@ Fetched 2026-12-22 19:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Cincinnati Bengals: **Joe Burrow** -- Questionable (Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports.)
 - Jacksonville Jaguars: **Trevor Lawrence** -- Questionable (questionable)
 - Minnesota Vikings: **Carson Wentz** -- Questionable (questionable)
-- New England Patriots: **Drake Maye** -- Out (Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports.)
+- New England Patriots: **Drake Maye** -- Out (Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports.)
-- Philadelphia Eagles: **Joe Milton III** -- Doubtful (Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports.)
+- Philadelphia Eagles: **Joe Milton III** -- Doubtful (Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports.)
 
 | team | player | pos | status | detail |
@@ -55,10 +55,10 @@ Fetched 2026-12-22 19:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Green Bay Packers | Josh Whyle | TE | Injured Reserve | Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports. |
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (illness) rushed 22 times for 82 yards and a touchdown while catching one of two targets for 23 yards in Sunday's 28-7 win over the Dolphins. |
 | Green Bay Packers | Aaron Banks | G | Questionable | questionable |
+| Houston Texans | Ed Ingram | G | Doubtful | doubtful |
 | Houston Texans | Xavier Hutchinson | WR | Questionable | Hutchinson (hip) was listed as a limited participant on Monday's estimated practice report. |
 | Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) was estimated as a limited practice participant on Monday's injury report. |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
-| Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
 | Indianapolis Colts | Will Mallory | TE | Injured Reserve | Mallory (hamstring) was placed on IR on Saturday. |
 | Indianapolis Colts | Drew Ogletree | TE | Questionable | questionable |
@@ -81,7 +81,7 @@ Fetched 2026-12-22 19:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Miami Dolphins | Jonah Savaiinaea | G | Questionable | Savaiinaea (ankle) is set to undergo an MRI on Monday, David Furones of the South Florida Sun Sentinel reports. |
 | Minnesota Vikings | Gavin Bartholomew | TE | Injured Reserve | The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports. |
 | Minnesota Vikings | Carson Wentz | QB | Questionable | questionable |
-| New England Patriots | Drake Maye | QB | Out | Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. |
+| New England Patriots | Drake Maye | QB | Out | Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. "As optimistic as I am about anybody else's chances at this point in time in the season," Vrabel said Tuesday, when asked if Henderson will play Week 16. |
 | New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
 | New England Patriots | Caleb Lomu | OT | Injured Reserve | The Patriots placed Lomu (knee) on injured reserve Monday. |
@@ -93,7 +93,7 @@ Fetched 2026-12-22 19:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Jon Runyan | G | Questionable | Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports. |
 | New York Jets | Blake Freeland | OT | Injured Reserve | The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports. |
 | New York Jets | Dylan Parham | G | Questionable | Parham (knee) is questionable to return to Sunday's game against the Cardinals. |
-| Philadelphia Eagles | Joe Milton III | QB | Doubtful | Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports. |
+| Philadelphia Eagles | Joe Milton III | QB | Doubtful | Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports. |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (oblique) was estimated as DNP on Monday's practice report. |
 | Philadelphia Eagles | Saquon Barkley | RB | Questionable | Barkley (neck) was listed as a non-participant for Monday's walkthrough. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) was estimated as DNP on Monday's practice report. |

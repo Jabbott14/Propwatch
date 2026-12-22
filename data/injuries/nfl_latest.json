@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T19:41:29.162786+00:00",
+ "fetched": "2026-12-22T20:25:53.828868+00:00",
  "n": 800,
  "rows": [
   {
@@ -2404,16 +2404,16 @@
   },
   {
    "team": "Houston Texans",
-   "player": "Logan Hall",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T12:23Z"
+   "player": "Ed Ingram",
+   "pos": "G",
+   "status": "Doubtful",
+   "detail": "doubtful",
+   "date": "2026-12-22T20:05Z"
   },
   {
    "team": "Houston Texans",
-   "player": "Ed Ingram",
-   "pos": "G",
+   "player": "Logan Hall",
+   "pos": "DE",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-22T12:23Z"
@@ -2447,7 +2447,7 @@
    "player": "Jake Hansen",
    "pos": "LB",
    "status": "Active",
-   "detail": "Hansen (back) was listed as a full participant at the Texans' walkthrough practice Monday.",
+   "detail": "Hansen (back) was listed as a full participant in the Texans' walkthrough practice Monday.",
    "date": "2026-12-22T01:08Z"
   },
   {
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "CJ Allen",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "detail": "The Colts placed Allen (hamstring) on injured reserve Tuesday.",
+   "date": "2026-12-22T19:32Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Grover Stewart",
    "pos": "DT",
    "status": "Injured Reserve",
@@ -2649,14 +2657,6 @@
    "status": "Active",
    "detail": "Gould caught two of six targets for 26 yards and recorded a four-yard carry during the Colts' 20-14 loss to the Titans on Sunday. He also returned two punts for eight yards and two kickoffs for 45 yards.",
    "date": "2026-12-22T03:00Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "CJ Allen",
-   "pos": "LB",
-   "status": "Injured Reserve",
-   "detail": "Allen will miss some time after sustaining a hamstring injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday.",
-   "date": "2026-12-22T00:31Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Emmett Johnson",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Johnson carried four times for 19 yards and failed to haul in his lone target in Monday's 23-20 loss to the Patriots. He also returned three kickoffs for 93 yards.",
+   "date": "2026-12-22T20:00Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Jaylon Moore",
    "pos": "OT",
    "status": "Questionable",
@@ -3022,14 +3030,6 @@
    "team": "Kansas City Chiefs",
    "player": "Diego Pounds",
    "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-22T12:23Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Harrison Butker",
-   "pos": "PK",
    "status": "Active",
    "detail": null,
    "date": "2026-12-22T12:23Z"
@@ -3108,6 +3108,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Harrison Butker",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Butker (coach's decision) is inactive for Monday night's contest against the Patriots.",
+   "date": "2026-12-22T00:11Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "L'Jarius Sneed",
    "pos": "CB",
    "status": "Active",
@@ -3161,14 +3169,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-14T16:37Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Emmett Johnson",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Johnson turned his lone carry into four yards and returned seven kickoffs for 188 yards during the Chiefs' 30-20 loss to the Bengals on Sunday.",
-   "date": "2026-12-14T03:54Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3831,7 +3831,7 @@
    "player": "Greg Dulcich",
    "pos": "TE",
    "status": "Active",
-   "detail": "Dulcich caught all three of his targets for 22 during Sunday's 28-7 loss to the Packers.",
+   "detail": "Dulcich caught all three of his targets for 22 yards during Sunday's 28-7 loss to the Packers.",
    "date": "2026-12-22T02:11Z"
   },
   {
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Drake Maye",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-22T19:42Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Reggie Gilliam",
    "pos": "FB",
    "status": "Questionable",
@@ -4217,14 +4225,6 @@
    "status": "Injured Reserve",
    "detail": "Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. \"As optimistic as I am about anybody else's chances at this point in time in the season,\" Vrabel said Tuesday, when asked if Henderson will play Week 16.",
    "date": "2026-12-22T17:43Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Drake Maye",
-   "pos": "QB",
-   "status": "Out",
-   "detail": "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports.",
-   "date": "2026-12-22T16:53Z"
   },
   {
    "team": "New England Patriots",
@@ -4439,7 +4439,7 @@
    "player": "Noah Fant",
    "pos": "TE",
    "status": "Active",
-   "detail": "Fant caught both of two targets for seven yards during Sunday's 32-20 win at Tampa Bay.",
+   "detail": "Fant caught both of his two targets for seven yards during Sunday's 32-20 win at Tampa Bay.",
    "date": "2026-12-22T02:14Z"
   },
   {
@@ -4607,8 +4607,8 @@
    "player": "Paulson Adebo",
    "pos": "CB",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T17:01Z"
+   "detail": "Dan Duggan of The AthleticAdebo sustained a shoulder injury in Sunday's win over the Browns, making his status for Week 16 uncertain, Dan Duggan reports.",
+   "date": "2026-12-22T19:57Z"
   },
   {
    "team": "New York Giants",
@@ -5007,7 +5007,7 @@
    "player": "Tanner McKee",
    "pos": "QB",
    "status": "Active",
-   "detail": "McKee will start Thursday's game against the Texans, head coach Nick Sirianni said Tuesday on SportsRadio 94WIP.",
+   "detail": "Eagles head coach Nick Sirianni said Tuesday in his appearance on SportsRadio 94WIP that McKee will start at quarterback in Thursday's game versus the Texans,",
    "date": "2026-12-22T14:19Z"
   },
   {
@@ -5135,7 +5135,7 @@
    "player": "Joe Milton III",
    "pos": "QB",
    "status": "Doubtful",
-   "detail": "Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports.",
+   "detail": "Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports.",
    "date": "2026-12-21T23:39Z"
   },
   {
