@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-22T04:25Z by `props.py` in GitHub Actions. No Claude session.
 
 12350 FanDuel prop/period markets tracked this week; 2530 joined to a Pinnacle number.
 
@@ -20,7 +20,7 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (90)
+## MOVING (86)
    New England Patriots @ Kansas City Patrick Mahomes - Passing TDs  Patrick Mahomes Under  1.5 (-114) -> 0.5 (106)  pin O/U None/None  lim None  25 chg
    New England Patriots @ Kansas City 1st Half Total Touchdowns      Over                   1.5 (-190) -> 3.5 (192)  pin O/U None/None  lim None  25 chg
    New England Patriots @ Kansas City Patrick Mahomes - Passing TDs  Patrick Mahomes Over   1.5 (-114) -> 0.5 (-140)  pin O/U None/None  lim None  24 chg
@@ -35,12 +35,10 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City 1st Half KC Chiefs Total Point Under                  13.5 (-138) -> 15.5 (-114)  pin O/U None/None  lim None  19 chg
    New England Patriots @ Kansas City 2nd Half NE Patriots Total Poi Over                   6.5 (-115) -> 5.5 (-130)  pin O/U None/None  lim None  18 chg
    New England Patriots @ Kansas City 2nd Half NE Patriots Total Poi Under                  6.5 (-111) -> 5.5 (-102)  pin O/U None/None  lim None  18 chg
-   New England Patriots @ Kansas City 2nd Half Total                 Over                   17.5 (-110) -> 16.5 (-126)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 48.5 (-114) -> 77.5 (-114)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 48.5 (-114) -> 77.5 (-114)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City 1st Half Total                 Over                   19.5 (-120) -> 27.5 (118)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City 1st Half Total                 Under                  19.5 (100) -> 27.5 (-150)  pin O/U None/None  lim None  16 chg
-   New England Patriots @ Kansas City 2nd Half Total                 Under                  17.5 (-110) -> 16.5 (-108)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City 1st Half Spread                New England Patriots   6.5 (-110) -> 3.5 (-106)  pin O/U None/None  lim None  12 chg
    New England Patriots @ Kansas City 1st Half Spread                Kansas City Chiefs     -6.5 (-110) -> -3.5 (-126)  pin O/U None/None  lim None  12 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Receivin Rhamondre Stevenson Ov 18.5 (-114) -> 32.5 (-110)  pin O/U None/None  lim None  10 chg
@@ -71,8 +69,6 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City Hunter Henry - Total Reception Hunter Henry Under     3.5 (-174) -> 3.5 (-210)  pin O/U None/None  lim None  7 chg
    New England Patriots @ Kansas City Demario Douglas - Total Recept Demario Douglas Over   2.5 (106) -> 0.5 (-194)  pin O/U None/None  lim None  7 chg
    New England Patriots @ Kansas City Demario Douglas - Total Recept Demario Douglas Under  2.5 (-140) -> 0.5 (144)  pin O/U None/None  lim None  7 chg
-   New England Patriots @ Kansas City Eli Raridon - Total Receptions Eli Raridon Over       2.5 (124) -> 2.5 (-225)  pin O/U None/None  lim None  7 chg
-   New England Patriots @ Kansas City Eli Raridon - Total Receptions Eli Raridon Under      2.5 (-166) -> 2.5 (164)  pin O/U None/None  lim None  7 chg
    New England Patriots @ Kansas City Xavier Worthy - Total Receptio Xavier Worthy Over     1.5 (148) -> 0.5 (154)  pin O/U None/None  lim None  7 chg
    New England Patriots @ Kansas City Xavier Worthy - Total Receptio Xavier Worthy Under    1.5 (-200) -> 0.5 (-210)  pin O/U None/None  lim None  7 chg
    New England Patriots @ Kansas City Rhamondre Stevenson - Total Re Rhamondre Stevenson Ov 3.5 (134) -> 4.5 (-128)  pin O/U None/None  lim None  7 chg
@@ -81,8 +77,12 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City Emmett Johnson - Receiving Yds Emmett Johnson Under   13.5 (-114) -> 0.5 (-130)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Rashee Rice - Receiving Yds    Rashee Rice Over       35.5 (-114) -> 13.5 (-112)  pin O/U None/None  lim None  6 chg
    New England Patriots @ Kansas City Rashee Rice - Receiving Yds    Rashee Rice Under      35.5 (-114) -> 13.5 (-118)  pin O/U None/None  lim None  6 chg
+   New England Patriots @ Kansas City Kenneth Walker III - Total Rec Kenneth Walker III Ove 2.5 (-132) -> 0.5 (-186)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Kenneth Walker III - Total Rec Kenneth Walker III Und 2.5 (100) -> 0.5 (138)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Josh Downs - Total Receptions  Josh Downs Over        4.5 (130) -> 2.5 (130)  pin O/U None/None  lim None  5 chg
+   New England Patriots @ Kansas City Josh Downs - Total Receptions  Josh Downs Under       4.5 (-174) -> 2.5 (-174)  pin O/U None/None  lim None  5 chg
 
-## HELD, JUICE DRIFTING (110)
+## HELD, JUICE DRIFTING (102)
    New England Patriots @ Kansas City Most Receiving Yards           Josh Downs             0 (390) -> 0 (3300)  pin O/U None/None  lim None  35 chg
    New England Patriots @ Kansas City Most Receiving Yards           Romeo Doubs            0 (750) -> 0 (2500)  pin O/U None/None  lim None  33 chg
    New England Patriots @ Kansas City Game Specials - Rushing        Rhamondre Stevenson to 0 (3300) -> 0 (350)  pin O/U None/None  lim None  27 chg
@@ -106,36 +106,32 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City 1st Half Winner                New England Patriots   0 (300) -> 0 (290)  pin O/U None/None  lim None  22 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Kenneth Walker III, Rh 0 (900) -> 0 (240)  pin O/U None/None  lim None  22 chg
    New England Patriots @ Kansas City Any Time Touchdown Scorer      Travis Kelce           0 (220) -> 0 (500)  pin O/U 0.5/0.5  lim 500  21 chg
-   New England Patriots @ Kansas City 1st Half Total Touchdowns - KC Over                   1.5 (124) -> 1.5 (102)  pin O/U None/None  lim None  21 chg
-   New England Patriots @ Kansas City 4th Quarter Total              Over                   9.5 (-122) -> 9.5 (-132)  pin O/U None/None  lim None  20 chg
    New England Patriots @ Kansas City To Score 3+ Touchdowns         Kenneth Walker III     0 (1700) -> 0 (None)  pin O/U 0.5/0.5  lim 1000  20 chg
-   New England Patriots @ Kansas City 1st Half Total Touchdowns - KC Under                  1.5 (-156) -> 1.5 (-130)  pin O/U None/None  lim None  20 chg
+   New England Patriots @ Kansas City 2nd Half Winner                New England Patriots   0 (260) -> 0 (290)  pin O/U None/None  lim None  20 chg
    New England Patriots @ Kansas City Game Specials - Rushing        Emmett Johnson and Ken 0 (2000) -> 0 (430)  pin O/U None/None  lim None  20 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Kenneth Walker III, Ra 0 (1300) -> 0 (300)  pin O/U None/None  lim None  20 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Josh Downs, Kenneth Wa 0 (3000) -> 0 (1200)  pin O/U None/None  lim None  20 chg
    New England Patriots @ Kansas City Any Time Touchdown Scorer      Rashee Rice            0 (250) -> 0 (650)  pin O/U 0.5/0.5  lim 500  19 chg
+   New England Patriots @ Kansas City 1st Half Winner (3-Way)        New England Patriots   0 (330) -> 0 (370)  pin O/U None/None  lim None  19 chg
    New England Patriots @ Kansas City 2nd Half Winner                Kansas City Chiefs     0 (-330) -> 0 (-450)  pin O/U None/None  lim None  19 chg
-   New England Patriots @ Kansas City 4th Quarter Winner             Kansas City Chiefs     0 (-250) -> 0 (-300)  pin O/U None/None  lim None  18 chg
    New England Patriots @ Kansas City Most Passing Yards             Tommy DeVito           0 (235) -> 0 (-1600)  pin O/U None/None  lim None  18 chg
    New England Patriots @ Kansas City Most Receiving Yards           Xavier Worthy          0 (1700) -> 0 (10000)  pin O/U None/None  lim None  18 chg
    New England Patriots @ Kansas City To Score 2+ Touchdowns         Kenneth Walker III     0 (340) -> 0 (-175)  pin O/U 0.5/0.5  lim 1000  18 chg
+   New England Patriots @ Kansas City Game Specials - Receiving      Hunter Henry to record 0 (1100) -> 0 (1500)  pin O/U None/None  lim None  18 chg
    New England Patriots @ Kansas City Most Receiving Yards           Eli Raridon            0 (2500) -> 0 (-240)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City 4th Touchdown Scorer           Kenneth Walker III     0 (300) -> 0 (200)  pin O/U 0.5/0.5  lim 1000  17 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Romeo Doubs to record  0 (1000) -> 0 (650)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Travis Kelce to record 0 (1400) -> 0 (650)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Josh Downs, Kenneth Wa 0 (1400) -> 0 (320)  pin O/U None/None  lim None  17 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Kenneth Walker III, Ra 0 (3000) -> 0 (1100)  pin O/U None/None  lim None  17 chg
-   New England Patriots @ Kansas City 4th Quarter Winner             New England Patriots   0 (198) -> 0 (210)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City 4th Touchdown Scorer           Rhamondre Stevenson    0 (700) -> 0 (4000)  pin O/U 0.5/0.5  lim 500  16 chg
    New England Patriots @ Kansas City Any Time Touchdown Scorer      Mack Hollins           0 (650) -> 0 (1200)  pin O/U 0.5/0.5  lim 250  16 chg
    New England Patriots @ Kansas City 1st Half Winner (3-Way)        Kansas City Chiefs     0 (-290) -> 0 (-220)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Eli Raridon to record  0 (2500) -> 0 (370)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Travis Kelce to record 0 (4500) -> 0 (950)  pin O/U None/None  lim None  16 chg
    New England Patriots @ Kansas City Game Specials - Touchdowns     Josh Downs, Kenneth Wa 0 (900) -> 0 (260)  pin O/U None/None  lim None  16 chg
-   New England Patriots @ Kansas City Any Time Touchdown Scorer      Corey Kiner            0 (1600) -> 0 (2500)  pin O/U None/None  lim None  16 chg
-   New England Patriots @ Kansas City 4th Quarter Winner (3-Way)     New England Patriots   0 (230) -> 0 (260)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Most Receiving Yards           Cyrus Allen            0 (1400) -> 0 (4500)  pin O/U None/None  lim None  15 chg
-   New England Patriots @ Kansas City Game Specials - Passing        Patrick Mahomes to rec 0 (160) -> 0 (200)  pin O/U None/None  lim None  15 chg
+   New England Patriots @ Kansas City 1st Half Winner                Kansas City Chiefs     0 (-410) -> 0 (-430)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Mack Hollins to record 0 (900) -> 0 (3000)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Game Specials - Receiving      Josh Downs to record 4 0 (1400) -> 0 (5500)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Game Specials - Rushing        Kenneth Walker III to  0 (360) -> 0 (130)  pin O/U None/None  lim None  15 chg
@@ -143,6 +139,10 @@ Generated 2026-12-22T04:03Z by `props.py` in GitHub Actions. No Claude session.
    New England Patriots @ Kansas City Game Specials - Touchdowns     Kenneth Walker III, Ra 0 (900) -> 0 (260)  pin O/U None/None  lim None  15 chg
    New England Patriots @ Kansas City Any Time Touchdown Scorer      Josh Downs             0 (230) -> 0 (650)  pin O/U 0.5/0.5  lim 500  14 chg
    New England Patriots @ Kansas City 1st Half Winner (3-Way)        Tie                    0 (1000) -> 0 (500)  pin O/U None/None  lim None  14 chg
+   New England Patriots @ Kansas City Game Specials - Receiving      Cyrus Allen to record  0 (1300) -> 0 (3000)  pin O/U None/None  lim None  14 chg
+   New England Patriots @ Kansas City Game Specials - Touchdowns     Josh Downs, Kenneth Wa 0 (1400) -> 0 (300)  pin O/U None/None  lim None  14 chg
+   New England Patriots @ Kansas City Total Points                   Over                   38.5 (-105) -> 36.5 (270)  pin O/U None/None  lim None  13 chg
+   New England Patriots @ Kansas City Total Points                   Under                  38.5 (-115) -> 36.5 (-400)  pin O/U None/None  lim None  13 chg
 
 ## RETRACED (590)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
