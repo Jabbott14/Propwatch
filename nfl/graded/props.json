@@ -158626,6 +158626,1380 @@
  },
  {
   "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "patrick mahomes",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 109.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 228.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 234.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 227.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5152,
+    "pin_gap": 1.0,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 234.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 234.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 228.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 228.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "tommy devito",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 255.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 157.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 177.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 158.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4805,
+    "pin_gap": -1.0,
+    "move_pts": -20.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 177.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 177.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 157.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 157.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "travis kelce",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5392,
+    "juice_c": [
+     18,
+     -214
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 3.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "kenneth walker iii",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5342,
+    "juice_c": [
+     10,
+     -208
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 2.5,
+    "odds": {
+     "over": -132,
+     "under": 100
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "cyrus allen",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.426,
+    "juice_c": [
+     -28,
+     40
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 1.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 106,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "romeo doubs",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 27.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 25.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4957,
+    "pin_gap": 1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "hunter henry",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5627,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 3.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "demario douglas",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 21.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "romeo doubs",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4436,
+    "juice_c": [
+     30,
+     -230
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 2.5,
+    "odds": {
+     "over": -132,
+     "under": 100
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "demario douglas",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4337,
+    "juice_c": [
+     10,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 2.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "hunter henry",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 40.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 27.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 26.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5227,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "cyrus allen",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "pin_lead": "under",
+     "fd_move": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4848,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 19.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "eli raridon",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6008,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 2.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "eli raridon",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 75.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 20.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 20.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 20.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 18.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "emmett johnson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 14.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5043,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 13.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 13.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "travis kelce",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 62.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 42.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 41.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5162,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 42.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 42.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 42.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rhamondre stevenson",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4752,
+    "juice_c": [
+     -28,
+     38
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 3.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 102,
+    "res": "W",
+    "units": 1.02
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rashee rice",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 34.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 34.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5227,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 34.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rhamondre stevenson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 43.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 20.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4783,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 18.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 18.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "emmett johnson",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5432,
+    "juice_c": [
+     14,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 1.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 106,
+    "res": "W",
+    "units": 1.06
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "mack hollins",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5545,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 3.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 2.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "xavier worthy",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 140,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3817,
+    "juice_c": [
+     -8,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 1.5,
+    "odds": {
+     "over": 148,
+     "under": -200
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "mack hollins",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 33.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 27.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 31.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 27.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5022,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 31.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 31.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rashee rice",
+  "stat": "receptions",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4444,
+    "juice_c": [
+     18,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 3.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "emmett johnson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 19.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5065,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rhamondre stevenson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 81.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 52.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 50.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 51.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 50.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 50.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 52.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 52.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "patrick mahomes",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 21.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 5.5,
+    "pin_lim": 500,
+    "fair_over": 0.5518,
+    "pin_gap": 2.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 10.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
   "player": "josh downs",
   "stat": "anytime_td",
   "kickoff": "2026-12-22T01:15:00.000Z",
@@ -158930,7 +160304,7 @@
   "stat": "anytime_td",
   "kickoff": "2026-12-22T01:15:00.000Z",
   "week": 15,
-  "actual": 0.0,
+  "actual": 1.0,
   "markets": {
    "close": {
     "t": "2026-12-22T0114Z",
@@ -158969,8 +160343,8 @@
     "side": "over",
     "line": 0.5,
     "odds": 750,
-    "res": "L",
-    "units": -1.0
+    "res": "W",
+    "units": 7.5
    }
   }
  },
@@ -159069,6 +160443,88 @@
     "side": "over",
     "line": 0.5,
     "odds": 1300,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "corey kiner",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.4419,
+    "edge_pct": 5.2,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2217Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 18.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.4419,
+    "edge_pct": 5.2,
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "clv": -0.0,
+    "clv_pct": 0.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "clv": -0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
     "res": "L",
     "units": -1.0
    }
