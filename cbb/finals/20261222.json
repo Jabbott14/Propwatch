@@ -1,4 +1,17 @@
 {
+ "401909769": {
+  "as": 58,
+  "away": "North Dakota Fighting Hawks",
+  "away_abbr": "UND",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 25,
+  "h1h": 52,
+  "home": "Colorado Buffaloes",
+  "home_abbr": "COLO",
+  "hs": 106,
+  "neutral": false,
+  "ot": false
+ },
  "401911061": {
   "as": 54,
   "away": "Cornerstone CORNERSTNE",
@@ -77,6 +90,45 @@
   "neutral": true,
   "ot": false
  },
+ "401920295": {
+  "as": 44,
+  "away": "Grace (CA) Talons",
+  "away_abbr": "GRCU",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 16,
+  "h1h": 55,
+  "home": "Cal State Fullerton Titans",
+  "home_abbr": "CSUF",
+  "hs": 108,
+  "neutral": false,
+  "ot": false
+ },
+ "401921040": {
+  "as": 52,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 19,
+  "h1h": 27,
+  "home": "Louisiana Tech Bulldogs",
+  "home_abbr": "LT",
+  "hs": 65,
+  "neutral": false,
+  "ot": false
+ },
+ "401921103": {
+  "as": 83,
+  "away": "Texas Southern Tigers",
+  "away_abbr": "TXSO",
+  "date": "2026-12-22T19:00Z",
+  "h1a": 35,
+  "h1h": 36,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "hs": 79,
+  "neutral": false,
+  "ot": true
+ },
  "401921759": {
   "as": 48,
   "away": "Towson Tigers",
@@ -116,6 +168,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925635": {
+  "as": 57,
+  "away": "Coppin State Eagles",
+  "away_abbr": "COPP",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 28,
+  "h1h": 44,
+  "home": "James Madison Dukes",
+  "home_abbr": "JMU",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
  "401925778": {
   "as": 79,
   "away": "UT Martin Skyhawks",
@@ -139,6 +204,32 @@
   "home": "North Texas Mean Green",
   "home_abbr": "UNT",
   "hs": 116,
+  "neutral": false,
+  "ot": false
+ },
+ "401925885": {
+  "as": 50,
+  "away": "Northwest University Eagles",
+  "away_abbr": "NWWA",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 24,
+  "h1h": 59,
+  "home": "Montana State Bobcats",
+  "home_abbr": "MTST",
+  "hs": 115,
+  "neutral": false,
+  "ot": false
+ },
+ "401926072": {
+  "as": 42,
+  "away": "East West Phantoms",
+  "away_abbr": "EAWE",
+  "date": "2026-12-22T20:00Z",
+  "h1a": 21,
+  "h1h": 58,
+  "home": "Eastern Illinois Panthers",
+  "home_abbr": "EIU",
+  "hs": 112,
   "neutral": false,
   "ot": false
  },
