@@ -12599,9 +12599,11 @@
   "driver": "hand: FD 1H total 22.5->23.5 over all week, same direction as Pin full-game 44.5->47; not independent of the full-game over",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "periods not gated; correlated with full-game over"
+  "why_lean": "periods not gated; correlated with full-game over",
+  "final": "1h 10-10",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins",
@@ -12620,9 +12622,11 @@
   "driver": "hand: FD 237.5->252.5 this week, largest prop move in game; fd_move at CLOSE is DROP (-6.4% fwd) so this is chasing; no Pinnacle prop join for SNF",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "fd_move at close is a losing signal"
+  "why_lean": "fd_move at close is a losing signal",
+  "final": "Kirk Cousins pass_yds 262",
+  "units_pl": 0.885
  },
  {
   "id": "2026-12-21-nfl-DET@MIN-spread-home",
@@ -15035,6 +15039,26 @@
   "units_pl": -1.0
  },
  {
+  "id": "2026-12-22-nfl-HOU@PHI-moneyline-home",
+  "given": "2026-12-22T14:55Z",
+  "sport": "nfl",
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "kickoff": "2026-12-25T01:15:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Philadelphia Eagles",
+  "pick": "Philadelphia Eagles ML +290",
+  "line": null,
+  "price": 290,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 291",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+1.9",
+  "why_lean": "rule 3 retrace +1.9 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-22-nfl-GB@CHI-total-over",
   "given": "2026-12-22T10:44Z",
   "sport": "nfl",
@@ -15095,6 +15119,26 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "74-113 (away -39)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-22-nfl-LAR@SEA-moneyline-away",
+  "given": "2026-12-22T14:55Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "kickoff": "2026-12-26T01:15:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Los Angeles Rams",
+  "pick": "Los Angeles Rams ML +166",
+  "line": null,
+  "price": 166,
+  "group": "LEAN",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 176",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
  },
  {
   "id": "2026-12-19-cbb-ALST@AFA-moneyline-home",
@@ -15244,6 +15288,26 @@
   "units_pl": -1.0
  },
  {
+  "id": "2026-12-22-nfl-CIN@IND-moneyline-home",
+  "given": "2026-12-22T14:55Z",
+  "sport": "nfl",
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "kickoff": "2026-12-26T21:30:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Indianapolis Colts",
+  "pick": "Indianapolis Colts ML +265",
+  "line": null,
+  "price": 265,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 269",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+0.6",
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-20-cbb-CARK@ORU-moneyline-away",
   "given": "2026-12-20T00:06Z",
   "sport": "cbb",
@@ -15347,6 +15411,26 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "67-80 (away -13)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-22-nfl-NYG@DET-moneyline-away",
+  "given": "2026-12-22T14:55Z",
+  "sport": "nfl",
+  "game": "New York Giants @ Detroit Lions",
+  "kickoff": "2026-12-29T01:15:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "New York Giants",
+  "pick": "New York Giants ML +230",
+  "line": null,
+  "price": 230,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 221",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
  },
  {
   "id": "2026-12-22-cbb-BEL@ILST-moneyline-away",

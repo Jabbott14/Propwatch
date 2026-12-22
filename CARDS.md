@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-22T12:04Z
+Generated 2026-12-22T14:55Z
 
 ```
 
@@ -31,30 +31,28 @@ Generated 2026-12-22T12:04Z
   total                            30-29  -2.28u  ROI -3.9%  hit 50.8%  n=59  (break-even ~52.4%)
   spread                           27-29  -4.25u  ROI -7.6%  hit 48.2%  n=56  (break-even ~52.4%)
   moneyline                        26-38  +4.83u  ROI +7.6%  hit 40.6%  n=64  (break-even ~varies by price)
-  half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22  (break-even ~52.4%)
-  player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
+  half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23  (break-even ~52.4%)
+  player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       15-19  -5.65u  ROI -16.6%  hit 44.1%  n=34
-  LEAN                             67-79  +5.25u  ROI +3.6%  hit 45.9%  n=146
+  LEAN                             68-80  +5.13u  ROI +3.5%  hit 45.9%  n=148
   PIN-GAP                          23-20  -1.34u  ROI -3.1%  hit 53.5%  n=43
 -- NFL — distinct plays (first entry per game/market/side; 85 re-quotes folded) --
   total                            16-17  -2.67u  ROI -8.1%  hit 48.5%  n=33
   spread                           15-15  -1.42u  ROI -4.7%  hit 50.0%  n=30
   moneyline                        13-18  +3.86u  ROI +12.4%  hit 41.9%  n=31
-  half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22
-  player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11
+  half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23
+  player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11
   CONVICTION                       6-9  -3.62u  ROI -24.2%  hit 40.0%  n=15
-  LEAN                             46-52  +3.45u  ROI +3.5%  hit 46.9%  n=98
+  LEAN                             47-53  +3.33u  ROI +3.3%  hit 47.0%  n=100
   PIN-GAP                          16-16  -3.20u  ROI -10.0%  hit 50.0%  n=32
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 32
-  2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-1h_total-over           DET@MIN 1H Over 23.5 (+100)
-  2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins Kirk Cousins Over 252.5 Passing Yds (-113)
+open: 34
   2026-12-22T17:00  LEAN       2026-12-22-cbb-CCAR@WM-total-under             Under 158.5 (-110)
   2026-12-22T18:00  LEAN       2026-12-22-cbb-AAMU@NCST-total-under           Under 146.5 (-110)
   2026-12-22T18:00  LEAN       2026-12-22-cbb-TOWS@UCF-total-under            Under 143.5 (-110)
@@ -84,7 +82,11 @@ open: 32
   2026-12-23T03:00  LEAN       2026-12-22-cbb-NDSU@CSN-total-over             Over 165.5 (-110)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-PAC@SAC-total-over              Over 144.5 (-110)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-UCD@SEA-total-under             Under 142.5 (-105)
+  2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
+  2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
+  2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
+  2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
