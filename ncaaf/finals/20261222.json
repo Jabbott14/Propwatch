@@ -1,0 +1,32 @@
+{
+ "401874409": {
+  "as": 9,
+  "away": "Delaware Blue Hens",
+  "away_abbr": "DEL",
+  "away_grp": null,
+  "date": "2026-12-22T18:30Z",
+  "h1a": 3,
+  "h1h": 7,
+  "h2a": 6,
+  "h2h": 21,
+  "home": "Miami (OH) RedHawks",
+  "home_abbr": "M-OH",
+  "home_grp": null,
+  "hs": 28,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   3,
+   0,
+   6
+  ],
+  "qh": [
+   0,
+   7,
+   7,
+   14
+  ]
+ }
+}
