@@ -1,6 +1,6 @@
 # CBB period scorecard — halves and half team totals
 
-Generated 2026-12-22 10:36 UTC. 4347 graded period markets (398 had no unique final matched and are not graded).
+Generated 2026-12-22 19:31 UTC. 4347 graded period markets (452 had no unique final matched and are not graded).
 
 ## Read this first: fit vs forward
 
@@ -37,7 +37,7 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 126-120 | 51.2 | 49.6 | 1.6 | -10.86 | -4.4 | 0.26 | no edge shown yet |
-| pin_price | 15-50-3 | 23.1 | 32.4 | -9.3 | -28.45 | -41.8 | 0.54 | DROP: below break-even |
+| pin_price | 15-50-3 | 23.1 | 32.4 | -9.3 | -28.45 | -41.8 | 0.54 | no edge shown yet |
 | follow_move | 213-197-7 | 52.0 | 49.5 | 2.5 | +8.1 | 1.9 | -0.06 | no edge shown yet |
 | fd_juice | 40-46 | 46.5 | 50.2 | -3.7 | -12.29 | -14.3 | 0.31 | no edge shown yet |
 | follow_move+pin_value | 0-4 | 0.0 | 49.0 | -49.0 | -4.0 | -100.0 | 1.25 | keep collecting (4/50) |
@@ -49,7 +49,7 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 348-309 | 53.0 | 49.7 | 3.3 | -8.7 | -1.3 |  | no edge shown yet |
-| pin_price | 38-112-6 | 25.3 | 31.6 | -6.2 | -14.56 | -9.3 |  | DROP: below break-even |
+| pin_price | 38-112-6 | 25.3 | 31.6 | -6.2 | -14.56 | -9.3 |  | no edge shown yet |
 | follow_move | 1190-1247-22 | 48.8 | 49.8 | -1.0 | -139.15 | -5.7 |  | DROP: below break-even |
 | fd_juice | 195-183 | 51.6 | 50.2 | 1.4 | -20.54 | -5.4 |  | no edge shown yet |
 | fd_juice+pin_value | 5-3 | 62.5 | 49.5 | 13.0 | +1.15 | 14.4 |  | keep collecting (8/50) |
@@ -74,7 +74,7 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 143-109 | 56.7 | 49.9 | 6.9 | +15.18 | 6.0 |  | HYPOTHESIS (in-sample) -- no edge shown yet |
-| pin_price | 13-46-1 | 22.0 | 29.0 | -6.9 | +12.84 | 21.4 |  | HYPOTHESIS (in-sample) -- DROP: below break-even |
+| pin_price | 13-46-1 | 22.0 | 29.0 | -6.9 | +12.84 | 21.4 |  | HYPOTHESIS (in-sample) -- no edge shown yet |
 | follow_move | 381-434-6 | 46.7 | 49.3 | -2.5 | -48.02 | -5.8 |  | HYPOTHESIS (in-sample) -- DROP: below break-even |
 | fd_juice | 59-75 | 44.0 | 49.8 | -5.8 | -26.14 | -19.5 |  | HYPOTHESIS (in-sample) -- DROP: below break-even |
 | follow_move+pin_price | 6-11-1 | 35.3 | 28.3 | 7.0 | +22.8 | 126.7 |  | keep collecting (17/50) |
@@ -87,7 +87,7 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 195-181 | 51.9 | 49.7 | 2.2 | -12.0 | -3.2 | 0.24 | no edge shown yet |
-| pin_price | 24-77-3 | 23.8 | 31.3 | -7.5 | -17.59 | -16.9 | 0.53 | DROP: below break-even |
+| pin_price | 24-77-3 | 23.8 | 31.3 | -7.5 | -17.59 | -16.9 | 0.53 | no edge shown yet |
 | follow_move | 348-313-10 | 52.6 | 50.2 | 2.5 | +6.04 | 0.9 | -0.05 | no edge shown yet |
 | fd_juice | 57-75 | 43.2 | 49.9 | -6.7 | -27.36 | -20.7 | 0.26 | DROP: below break-even |
 | follow_move+pin_value | 3-7 | 30.0 | 50.1 | -20.1 | -4.29 | -42.9 | 0.6 | keep collecting (10/50) |
@@ -99,10 +99,10 @@ Proposals appear at 50 decided markets. Nothing changes automatically.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV avg | status |
 |---|---|---|---|---|---|---|---|---|
 | pin_value | 491-418 | 54.0 | 49.7 | 4.3 | +6.48 | 0.7 |  | no edge shown yet |
-| pin_price | 51-158-7 | 24.4 | 30.9 | -6.5 | -1.72 | -0.8 |  | DROP: below break-even |
+| pin_price | 51-158-7 | 24.4 | 30.9 | -6.5 | -1.72 | -0.8 |  | no edge shown yet |
 | follow_move | 1571-1681-28 | 48.3 | 49.6 | -1.3 | -187.17 | -5.7 |  | DROP: below break-even |
-| fd_juice | 254-258 | 49.6 | 50.1 | -0.5 | -46.68 | -9.1 |  | no edge shown yet |
-| follow_move+pin_price | 18-45-3 | 28.6 | 30.6 | -2.0 | +37.35 | 56.6 |  | DROP: below break-even |
+| fd_juice | 254-258 | 49.6 | 50.1 | -0.5 | -46.68 | -9.1 |  | DROP: below break-even |
+| follow_move+pin_price | 18-45-3 | 28.6 | 30.6 | -2.0 | +37.35 | 56.6 |  | beats break-even but not its base rate -- directional bias, not signal |
 | follow_move+pin_value | 48-44 | 52.2 | 50.1 | 2.1 | -1.84 | -2.0 |  | no edge shown yet |
 | fd_juice+pin_value | 5-3 | 62.5 | 49.5 | 13.0 | +1.15 | 14.4 |  | keep collecting (8/50) |
 
