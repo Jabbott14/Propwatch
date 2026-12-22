@@ -158623,5 +158623,455 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "josh downs",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 270,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2833,
+    "edge_pct": 4.84,
+    "td_open_odds": 230,
+    "td_move_pp": -3.3
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 230,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 230,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 270,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "rashee rice",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2689,
+    "edge_pct": 2.2,
+    "td_open_odds": 260,
+    "td_move_pp": -1.5
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 260,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 280,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "xavier worthy",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.144,
+    "edge_pct": 8.03,
+    "td_open_odds": 600,
+    "td_move_pp": -1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 600,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 650,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "romeo doubs",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.1385,
+    "edge_pct": 17.71,
+    "td_open_odds": 600,
+    "td_move_pp": -2.5
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 600,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "patrick mahomes",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.1324,
+    "edge_pct": 5.92,
+    "td_open_odds": 650,
+    "td_move_pp": -0.8
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 700,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "mack hollins",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.1503,
+    "edge_pct": 5.21,
+    "td_open_odds": 650,
+    "td_move_pp": 1.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 600,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "eli raridon",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.1371,
+    "edge_pct": 16.5,
+    "td_open_odds": 650,
+    "td_move_pp": -1.6
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 650,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "demario douglas",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.1047,
+    "edge_pct": 15.14,
+    "td_open_odds": 800,
+    "td_move_pp": -2.0
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 800,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 800,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1000,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ Kansas City Chiefs",
+  "player": "tommy devito",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-22T01:15:00.000Z",
+  "week": 15,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-22T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1300,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.0926,
+    "edge_pct": 29.58,
+    "td_open_odds": 1100,
+    "td_move_pp": -1.2
+   },
+   "early": {
+    "t": "2026-12-15T0534Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1100,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1100,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 1300,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
