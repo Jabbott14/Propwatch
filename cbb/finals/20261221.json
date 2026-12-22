@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909781": {
+  "as": 52,
+  "away": "Northern Arizona Lumberjacks",
+  "away_abbr": "NAU",
+  "date": "2026-12-21T23:00Z",
+  "h1a": 18,
+  "h1h": 39,
+  "home": "Iowa State Cyclones",
+  "home_abbr": "ISU",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401911060": {
   "as": 51,
   "away": "UMass Boston Beacons",
@@ -36,6 +49,19 @@
   "home_abbr": "AF",
   "hs": 111,
   "neutral": false,
+  "ot": false
+ },
+ "401917583": {
+  "as": 75,
+  "away": "Boise State Broncos",
+  "away_abbr": "BOIS",
+  "date": "2026-12-21T22:30Z",
+  "h1a": 38,
+  "h1h": 35,
+  "home": "Santa Clara Broncos",
+  "home_abbr": "SCU",
+  "hs": 83,
+  "neutral": true,
   "ot": false
  },
  "401917677": {
@@ -74,6 +100,32 @@
   "home": "Notre Dame Fighting Irish",
   "home_abbr": "ND",
   "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
+ "401920347": {
+  "as": 70,
+  "away": "California Baptist Lancers",
+  "away_abbr": "CBU",
+  "date": "2026-12-21T23:00Z",
+  "h1a": 27,
+  "h1h": 47,
+  "home": "Purdue Boilermakers",
+  "home_abbr": "PUR",
+  "hs": 108,
+  "neutral": false,
+  "ot": false
+ },
+ "401920408": {
+  "as": 54,
+  "away": "VMI Keydets",
+  "away_abbr": "VMI",
+  "date": "2026-12-21T23:00Z",
+  "h1a": 28,
+  "h1h": 40,
+  "home": "Virginia Tech Hokies",
+  "home_abbr": "VT",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
