@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401906874": {
+  "as": 55,
+  "away": "Prairie View A&M Panthers",
+  "away_abbr": "PV",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 33,
+  "h1h": 61,
+  "home": "Texas Longhorns",
+  "home_abbr": "TEX",
+  "hs": 117,
+  "neutral": false,
+  "ot": false
+ },
  "401909692": {
   "as": 68,
   "away": "Duke Blue Devils",
@@ -77,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909805": {
+  "as": 62,
+  "away": "Lindenwood Lions",
+  "away_abbr": "LIN",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 35,
+  "h1h": 45,
+  "home": "Kansas State Wildcats",
+  "home_abbr": "KSU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401911060": {
   "as": 51,
   "away": "UMass Boston Beacons",
@@ -126,6 +152,19 @@
   "home": "Air Force Falcons",
   "home_abbr": "AF",
   "hs": 111,
+  "neutral": false,
+  "ot": false
+ },
+ "401913103": {
+  "as": 54,
+  "away": "The Citadel Bulldogs",
+  "away_abbr": "CIT",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 22,
+  "h1h": 45,
+  "home": "North Carolina Tar Heels",
+  "home_abbr": "UNC",
+  "hs": 85,
   "neutral": false,
   "ot": false
  },
@@ -194,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919038": {
+  "as": 80,
+  "away": "Jacksonville State Gamecocks",
+  "away_abbr": "JXST",
+  "date": "2026-12-22T00:00Z",
+  "h1a": 34,
+  "h1h": 30,
+  "home": "Wichita State Shockers",
+  "home_abbr": "WICH",
+  "hs": 79,
+  "neutral": false,
+  "ot": false
+ },
  "401919791": {
   "as": 66,
   "away": "Le Moyne Dolphins",
@@ -246,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920438": {
+  "as": 52,
+  "away": "Justice Lions",
+  "away_abbr": "JUS",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 33,
+  "h1h": 50,
+  "home": "Utah Valley Wolverines",
+  "home_abbr": "UVU",
+  "hs": 101,
+  "neutral": false,
+  "ot": false
+ },
  "401920814": {
   "as": 73,
   "away": "North Florida Ospreys",
@@ -256,6 +321,19 @@
   "home": "Texas A&M Aggies",
   "home_abbr": "TA&M",
   "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401920823": {
+  "as": 55,
+  "away": "SE Louisiana Lions",
+  "away_abbr": "SELA",
+  "date": "2026-12-22T00:30Z",
+  "h1a": 19,
+  "h1h": 47,
+  "home": "Northwestern State Demons",
+  "home_abbr": "NWST",
+  "hs": 81,
   "neutral": false,
   "ot": false
  },
@@ -282,6 +360,19 @@
   "home": "Morehead State Eagles",
   "home_abbr": "MORE",
   "hs": 119,
+  "neutral": false,
+  "ot": false
+ },
+ "401920987": {
+  "as": 78,
+  "away": "McNeese Cowboys",
+  "away_abbr": "MCN",
+  "date": "2026-12-22T00:30Z",
+  "h1a": 38,
+  "h1h": 35,
+  "home": "East Texas A&M Lions",
+  "home_abbr": "ETAM",
+  "hs": 69,
   "neutral": false,
   "ot": false
  },
@@ -324,6 +415,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921771": {
+  "as": 64,
+  "away": "South Carolina State Bulldogs",
+  "away_abbr": "SCST",
+  "date": "2026-12-22T00:00Z",
+  "h1a": 34,
+  "h1h": 41,
+  "home": "West Virginia Mountaineers",
+  "home_abbr": "WVU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401921829": {
   "as": 62,
   "away": "Milwaukee Panthers",
@@ -347,6 +451,19 @@
   "home": "Stetson Hatters",
   "home_abbr": "STET",
   "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401922257": {
+  "as": 77,
+  "away": "West Florida Argonauts",
+  "away_abbr": "UWF",
+  "date": "2026-12-22T00:00Z",
+  "h1a": 32,
+  "h1h": 28,
+  "home": "North Alabama Lions",
+  "home_abbr": "UNA",
+  "hs": 87,
   "neutral": false,
   "ot": false
  },
@@ -425,6 +542,19 @@
   "home": "Incarnate Word Cardinals",
   "home_abbr": "UIW",
   "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401925018": {
+  "as": 72,
+  "away": "Lamar Cardinals",
+  "away_abbr": "LAM",
+  "date": "2026-12-22T00:30Z",
+  "h1a": 30,
+  "h1h": 31,
+  "home": "UT Rio Grande Valley Vaqueros",
+  "home_abbr": "RGV",
+  "hs": 70,
   "neutral": false,
   "ot": false
  },
@@ -516,6 +646,32 @@
   "home": "Western Illinois Leathernecks",
   "home_abbr": "WIU",
   "hs": 112,
+  "neutral": false,
+  "ot": false
+ },
+ "401929194": {
+  "as": 83,
+  "away": "New Mexico Lobos",
+  "away_abbr": "UNM",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 44,
+  "h1h": 36,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 79,
+  "neutral": true,
+  "ot": false
+ },
+ "401929291": {
+  "as": 62,
+  "away": "Wright State-Lake Lakers",
+  "away_abbr": "WSUL",
+  "date": "2026-12-22T01:00Z",
+  "h1a": 34,
+  "h1h": 54,
+  "home": "Southern Indiana Screaming Eagles",
+  "home_abbr": "USI",
+  "hs": 107,
   "neutral": false,
   "ot": false
  },
