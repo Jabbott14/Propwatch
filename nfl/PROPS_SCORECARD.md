@@ -1,6 +1,6 @@
 # NFL prop scorecard
 
-Generated 2026-12-22 12:06 UTC. 3174 graded props (331 had no nflverse result and are not graded).
+Generated 2026-12-22 14:55 UTC. 3174 graded props (331 had no nflverse result and are not graded).
 
 ## Read this first: fit vs forward
 
@@ -67,9 +67,9 @@ Props for games kicking off on or after 2026-11-17. n=2284, over rate 48.6% of 2
 | pin_value | 277-300 | 48.0 | 50.1 | -2.1 | -60.98 | -10.6 |  |  |  | DROP: below break-even |
 | pin_price | 75-195 | 27.8 | 32.9 | -5.2 | -52.1 | -19.3 |  |  |  | DROP: below break-even |
 | fd_move | 646-622 | 50.9 | 49.8 | 1.2 | -37.18 | -2.9 |  |  |  | no edge shown yet |
-| fd_juice | 361-280 | 56.3 | 50.0 | 6.3 | +2.01 | 0.3 |  |  |  | PROMOTE: beats break-even and its own base rate |
+| fd_juice | 361-280 | 56.3 | 50.0 | 6.3 | +2.01 | 0.3 |  |  |  | no edge shown yet |
 | pin_lead | 75-71 | 51.4 | 50.3 | 1.1 | -5.38 | -3.7 |  |  |  | no edge shown yet |
-| td_steam | 26-66 | 28.3 | 21.3 | 6.9 | -2.57 | -2.8 |  |  |  | DROP: below break-even |
+| td_steam | 26-66 | 28.3 | 21.3 | 6.9 | -2.57 | -2.8 |  |  |  | no edge shown yet |
 | fd_move+pin_value | 77-81 | 48.7 | 49.8 | -1.1 | -12.86 | -8.1 |  |  |  | no edge shown yet |
 | pin_lead+pin_value | 40-47 | 46.0 | 50.1 | -4.2 | -13.32 | -15.3 |  |  |  | no edge shown yet |
 | fd_juice+pin_price | 4-8 | 33.3 | 49.1 | -15.8 | -4.49 | -37.4 |  |  |  | keep collecting (12/50) |
@@ -122,7 +122,7 @@ chosen on with the props testing them.
 | pin_value | 20-13 | 60.6 | 50.4 | 10.2 | +4.45 | 13.5 | -0.42 | -0.03 | 0.0 | keep collecting (33/50) |
 | pin_price | 7-6 | 53.8 | 40.0 | 13.8 | +4.07 | 31.3 | 0.0 | 1.17 | 46.2 | keep collecting (13/50) |
 | fd_move | 83-49 | 62.9 | 50.3 | 12.6 | +26.15 | 19.8 | 1.49 | 0.12 | 5.3 | PROMOTE: beats break-even and its own base rate |
-| fd_juice | 46-29 | 61.3 | 49.8 | 11.5 | +10.56 | 14.1 | 0.04 | 0.88 | 48.0 | PROMOTE: beats break-even and its own base rate |
+| fd_juice | 46-29 | 61.3 | 49.8 | 11.5 | +10.56 | 14.1 | 0.04 | 0.88 | 48.0 | no edge shown yet |
 | td_steam | 0-2 | 0.0 | 23.4 | -23.4 | -2.0 | -100.0 | 0.0 | 4.15 | 50.0 | keep collecting (2/50) |
 | fd_move+pin_price | 0-1 | 0.0 | 50.8 | -50.8 | -1.0 | -100.0 | 0.0 | 0.0 | 0.0 | keep collecting (1/50) |
 
@@ -131,11 +131,11 @@ chosen on with the props testing them.
 | signal | record | hit % | expected % | edge | units | ROI % | CLV pts | CLV price | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pin_value | 418-427 | 49.5 | 50.1 | -0.7 | -65.43 | -7.7 |  |  |  | DROP: below break-even |
-| pin_price | 126-252 | 33.3 | 36.3 | -3.0 | -44.06 | -11.7 |  |  |  | DROP: below break-even |
+| pin_price | 126-252 | 33.3 | 36.3 | -3.0 | -44.06 | -11.7 |  |  |  | no edge shown yet |
 | fd_move | 886-853 | 50.9 | 49.9 | 1.1 | -51.16 | -2.9 |  |  |  | no edge shown yet |
-| fd_juice | 489-382 | 56.1 | 50.5 | 5.7 | +7.09 | 0.8 |  |  |  | PROMOTE: beats break-even and its own base rate |
+| fd_juice | 489-382 | 56.1 | 50.5 | 5.7 | +7.09 | 0.8 |  |  |  | no edge shown yet |
 | pin_lead | 97-93 | 51.1 | 50.1 | 1.0 | -8.34 | -4.4 |  |  |  | no edge shown yet |
-| td_steam | 35-90 | 28.0 | 23.4 | 4.6 | -2.76 | -2.2 |  |  |  | DROP: below break-even |
+| td_steam | 35-90 | 28.0 | 23.4 | 4.6 | -2.76 | -2.2 |  |  |  | no edge shown yet |
 | pin_lead+pin_value | 58-63 | 47.9 | 50.1 | -2.1 | -13.82 | -11.4 |  |  |  | no edge shown yet |
 | fd_juice+pin_price | 9-10 | 47.4 | 50.0 | -2.6 | -2.54 | -13.4 |  |  |  | keep collecting (19/50) |
 | fd_move+pin_value | 101-98 | 50.8 | 50.1 | 0.7 | -8.62 | -4.3 |  |  |  | no edge shown yet |
