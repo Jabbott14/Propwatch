@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-22 10:53 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-22 12:06 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -20,6 +20,7 @@ This is analysis, not picks.
 | Thu 20:15 | Nico Collins | recv_yds | under | 54.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Tanner Mckee | pass_tds | over | 0.5 | 0.5 |  |  |  | -194 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Thu 20:15 | Tanner Mckee | pass_yds | under | 182.5 | 192.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Thu 20:15 | Woody Marks | rush_yds | over | 35.5 | 31.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Caleb Williams | rush_yds | under | 18.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Christian Watson | receptions | under | 4.5 | 4.5 |  |  |  | -108 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 13:00 | Christian Watson | recv_yds | under | 73.5 | 74.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
@@ -71,8 +72,8 @@ This is analysis, not picks.
 | Fri 16:30 | Khalil Shakir | receptions | over | 4.5 | 3.5 |  |  |  | +124 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 16:30 | Rj Harvey | receptions | over | 3.5 | 3.5 |  |  |  | -125 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Fri 16:30 | Rj Harvey | recv_yds | over | 29.5 | 27.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
-| Fri 20:15 | Aj Barner | receptions | under | 2.5 | 2.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 361-280 fwd) |
-| Fri 20:15 | Aj Barner | recv_yds | under | 20.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Fri 20:15 | Aj Barner | receptions | under | 2.5 | 2.5 |  |  |  | -130 | fd_juice->under (128-102 fit · 361-280 fwd) |
+| Fri 20:15 | Aj Barner | recv_yds | under | 19.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Blake Corum | rush_yds | over | 76.5 | 73.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Cooper Kupp | recv_yds | over | 23.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Cooper Kupp | receptions | over | 2.5 | 2.5 |  |  |  | -122 | fd_juice->over (128-102 fit · 361-280 fwd) |
@@ -84,9 +85,15 @@ This is analysis, not picks.
 | Fri 20:15 | Rashid Shaheed | recv_yds | under | 15.5 | 19.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Rashid Shaheed | receptions | under | 1.5 | 1.5 |  |  |  | +104 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 20:15 | Sam Darnold | pass_yds | over | 223.5 | 220.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sat 16:30 | Andrei Iosivas | receptions | over | 1.5 | 1.5 |  |  |  | +158 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Sat 16:30 | Anthony Richardson | pass_tds | under | 1.5 | 1.5 |  |  |  | -225 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Sat 16:30 | Anthony Richardson | rush_yds | over | 39.5 | 37.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sat 16:30 | Joe Burrow | pass_tds | under | 2.5 | 2.5 |  |  |  | +104 | fd_juice->under (128-102 fit · 361-280 fwd) |
+| Sat 20:00 | Jacory Croskeymerritt | rush_yds | under | 49.5 | 53.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Jayden Daniels | pass_yds | under | 193.5 | 198.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Jordan Addison | receptions | over | 3.5 | 3.5 |  |  |  | -178 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Sat 20:00 | Jordan Addison | recv_yds | over | 45.5 | 42.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Jordan Mason | rush_yds | under | 39.5 | 43.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Sun 13:00 | Harold Fannin Jr | recv_yds | over | 48.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sun 20:20 | Brenton Strange | recv_yds | over | 25.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 
