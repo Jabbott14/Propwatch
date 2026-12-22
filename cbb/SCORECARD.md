@@ -1,10 +1,10 @@
 # CBB scorecard
 
-Generated 2026-12-21 16:19 UTC. 1882 graded games (4 finished games had no final score matched and are not graded).
+Generated 2026-12-22 01:03 UTC. 1895 graded games (36 finished games had no final score matched and are not graded).
 
 ## Read this first: fit vs forward
 
-**699 games before 2026-11-21 (fit) · 1183 on or after it (forward).**
+**699 games before 2026-11-21 (fit) · 1196 on or after it (forward).**
 
 Every signal, threshold and PROMOTE/DROP label here was chosen while looking at
 the games before 2026-11-21. `pin_value` went 108-68 in first halves --
@@ -33,7 +33,7 @@ value; positive means the number you would have taken beat the close.
 `expected %` is the base rate of the sides that signal actually picked, measured
 on this sample. `edge` is hit% minus that. A signal that is structurally long
 favourites or overs beats 50% whenever those run, which is not an edge -- this
-sample ran **48.0% favourites** (n=1879) and **50.2% overs** (n=1882) and **72.1% moneyline favourites** (n=1682).
+sample ran **48.0% favourites** (n=1892) and **50.1% overs** (n=1895) and **72.2% moneyline favourites** (n=1691).
 
 Moneyline has no handicap: `follow_move` reads price, CLV is percentage points
 of implied probability, and `pin_value` is a pure price comparison.
@@ -43,7 +43,7 @@ automatically.
 
 # FORWARD (out-of-sample — this is the evidence)
 
-Games tipping on or after 2026-11-21. Nothing in the engine was chosen using these. n=1183 games.
+Games tipping on or after 2026-11-21. Nothing in the engine was chosen using these. n=1196 games.
 
 ## EARLY  (fwd)
 
@@ -51,145 +51,145 @@ Games tipping on or after 2026-11-21. Nothing in the engine was chosen using the
 |---|---|---|---|---|---|---|---|---|---|---|
 | rlm_quiet | both | 50-69 | 42.0 | 37.6 | 4.4 | +15.96 | 13.4 | 0.32 | 38.7 | no edge shown yet |
 | pin_move | both | 22-37 | 37.3 | 51.7 | -14.4 | -16.83 | -28.5 | 0.31 | 44.1 | DROP: below break-even |
-| money_delta | both | 6-7 | 46.2 | 38.7 | 7.5 | +1.34 | 10.3 | 2.18 | 76.9 | keep collecting (13/30) |
+| money_delta | both | 6-7 | 46.2 | 38.6 | 7.5 | +1.34 | 10.3 | 2.18 | 76.9 | keep collecting (13/30) |
 | pin_rlm | both | 0-7 | 0.0 | 40.8 | -40.8 | -7.0 | -100.0 | 0.49 | 57.1 | keep collecting (7/30) |
-| follow_move | both | 971-891 | 52.1 | 49.7 | 2.5 | -21.99 | -1.2 | 0.04 | 38.0 | no edge shown yet |
-| rlm_ratio | both | 27-29 | 48.2 | 37.7 | 10.5 | +31.26 | 55.8 | 0.22 | 46.4 | PROMOTE: beats break-even and its own base rate |
-| money_level | both | 178-114 | 61.0 | 58.2 | 2.8 | -6.18 | -2.1 | -0.1 | 38.0 | no edge shown yet |
+| follow_move | both | 980-903 | 52.0 | 49.7 | 2.3 | -27.7 | -1.5 | 0.04 | 38.0 | no edge shown yet |
+| rlm_ratio | both | 27-29 | 48.2 | 37.6 | 10.6 | +31.26 | 55.8 | 0.22 | 46.4 | PROMOTE: beats break-even and its own base rate |
+| money_level | both | 179-114 | 61.1 | 58.2 | 2.9 | -5.88 | -2.0 | -0.12 | 37.9 | no edge shown yet |
 | sharp_gap | both | 142-123 | 53.6 | 49.7 | 3.9 | +18.44 | 7.0 | 0.06 | 39.6 | no edge shown yet |
 | money_moving | both | 103-84 | 55.1 | 49.2 | 5.9 | +31.0 | 16.6 | 0.4 | 46.0 | no edge shown yet |
 | pin_value | both | 39-47 | 45.3 | 50.1 | -4.8 | -12.33 | -14.3 | 0.14 | 38.4 | no edge shown yet |
-| book_lag | both | 0-1 | 0.0 | 49.5 | -49.5 | -1.0 | -100.0 | -3.0 | 0.0 | keep collecting (1/30) |
-| consensus_gap | both | 484-445 | 52.1 | 52.8 | -0.7 | -55.7 | -6.0 | 0.48 | 47.0 | no edge shown yet |
-| follow_move+money_level | both | 80-31 | 72.1 | 58.2 | 13.9 | +17.05 | 15.4 | 0.18 | 41.4 | PROMOTE: beats break-even and its own base rate |
+| book_lag | both | 0-1 | 0.0 | 49.6 | -49.6 | -1.0 | -100.0 | -3.0 | 0.0 | keep collecting (1/30) |
+| consensus_gap | both | 489-450 | 52.1 | 52.8 | -0.7 | -57.11 | -6.1 | 0.49 | 47.4 | no edge shown yet |
+| follow_move+money_level | both | 81-31 | 72.3 | 58.3 | 14.0 | +17.35 | 15.5 | 0.14 | 41.1 | PROMOTE: beats break-even and its own base rate |
 | follow_move+sharp_gap | both | 71-50 | 58.7 | 48.2 | 10.5 | +33.82 | 28.0 | 0.24 | 41.3 | PROMOTE: beats break-even and its own base rate |
 | money_level+sharp_gap | both | 102-64 | 61.4 | 56.0 | 5.5 | +0.86 | 0.5 | -0.05 | 37.3 | no edge shown yet |
-| follow_move+money_moving | both | 50-36 | 58.1 | 47.6 | 10.6 | +33.91 | 39.4 | 0.56 | 45.3 | PROMOTE: beats break-even and its own base rate |
+| follow_move+money_moving | both | 50-36 | 58.1 | 47.5 | 10.6 | +33.91 | 39.4 | 0.56 | 45.3 | PROMOTE: beats break-even and its own base rate |
 | money_level+money_moving | both | 60-35 | 63.2 | 54.9 | 8.3 | +9.46 | 10.0 | 0.37 | 46.3 | no edge shown yet |
-| consensus_gap+money_level | both | 53-33 | 61.6 | 63.5 | -1.8 | -9.27 | -10.8 | -0.08 | 37.2 | no edge shown yet |
+| consensus_gap+money_level | both | 53-33 | 61.6 | 63.5 | -1.9 | -9.27 | -10.8 | -0.08 | 37.2 | no edge shown yet |
 | follow_move+rlm_quiet | both | 50-69 | 42.0 | 37.6 | 4.4 | +15.96 | 13.4 | 0.32 | 38.7 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| follow_move+rlm_ratio | both | 27-29 | 48.2 | 37.7 | 10.5 | +31.26 | 55.8 | 0.22 | 46.4 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| follow_move+rlm_ratio | both | 27-29 | 48.2 | 37.6 | 10.6 | +31.26 | 55.8 | 0.22 | 46.4 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | rlm_quiet+rlm_ratio | both | 19-20 | 48.7 | 36.1 | 12.6 | +27.87 | 71.5 | -0.04 | 41.0 | PROMOTE: beats break-even and its own base rate |
-| rlm_quiet+sharp_gap | both | 22-26 | 45.8 | 37.4 | 8.5 | +24.78 | 51.6 | 0.14 | 39.6 | no edge shown yet |
-| rlm_ratio+sharp_gap | both | 27-29 | 48.2 | 37.7 | 10.5 | +31.26 | 55.8 | 0.22 | 46.4 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| consensus_gap+follow_move | both | 75-44 | 63.0 | 56.1 | 6.9 | +17.07 | 14.3 | 0.95 | 53.8 | no edge shown yet |
-| money_moving+rlm_quiet | both | 18-21 | 46.2 | 39.5 | 6.6 | +22.53 | 57.8 | 0.61 | 43.6 | no edge shown yet |
-| money_moving+rlm_ratio | both | 16-12 | 57.1 | 35.5 | 21.7 | +33.53 | 119.7 | 1.21 | 60.7 | keep collecting (28/30) |
+| rlm_quiet+sharp_gap | both | 22-26 | 45.8 | 37.3 | 8.5 | +24.78 | 51.6 | 0.14 | 39.6 | no edge shown yet |
+| rlm_ratio+sharp_gap | both | 27-29 | 48.2 | 37.6 | 10.6 | +31.26 | 55.8 | 0.22 | 46.4 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+follow_move | both | 76-46 | 62.3 | 56.2 | 6.1 | +15.17 | 12.4 | 0.92 | 54.1 | no edge shown yet |
+| money_moving+rlm_quiet | both | 18-21 | 46.2 | 39.5 | 6.7 | +22.53 | 57.8 | 0.61 | 43.6 | no edge shown yet |
+| money_moving+rlm_ratio | both | 16-12 | 57.1 | 35.4 | 21.8 | +33.53 | 119.7 | 1.21 | 60.7 | keep collecting (28/30) |
 | money_moving+sharp_gap | both | 63-50 | 55.8 | 47.0 | 8.8 | +36.3 | 32.1 | 0.47 | 48.7 | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+money_moving | both | 22-14 | 61.1 | 54.1 | 7.0 | +7.99 | 22.2 | 1.09 | 58.3 | no edge shown yet |
-| consensus_gap+sharp_gap | both | 33-27 | 55.0 | 56.7 | -1.7 | -2.33 | -3.9 | -0.04 | 38.3 | no edge shown yet |
+| consensus_gap+money_moving | both | 22-14 | 61.1 | 54.2 | 6.9 | +7.99 | 22.2 | 1.09 | 58.3 | no edge shown yet |
+| consensus_gap+sharp_gap | both | 33-27 | 55.0 | 56.8 | -1.8 | -2.33 | -3.9 | -0.04 | 38.3 | no edge shown yet |
 | money_level+rlm_ratio | both | 7-9 | 43.8 | 40.7 | 3.0 | +2.43 | 15.2 | 0.95 | 62.5 | keep collecting (16/30) |
 | follow_move+pin_move | both | 11-17 | 39.3 | 49.9 | -10.7 | -6.02 | -21.5 | 0.16 | 39.3 | keep collecting (28/30) |
 | follow_move+money_delta | both | 5-4 | 55.6 | 40.8 | 14.8 | +3.43 | 38.1 | 1.64 | 66.7 | keep collecting (9/30) |
 | money_delta+money_level | both | 1-3 | 25.0 | 39.0 | -14.0 | -2.09 | -52.3 | 1.68 | 100.0 | keep collecting (4/30) |
-| money_delta+money_moving | both | 6-7 | 46.2 | 38.7 | 7.5 | +1.34 | 10.3 | 2.18 | 76.9 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_delta+money_moving | both | 6-7 | 46.2 | 38.6 | 7.5 | +1.34 | 10.3 | 2.18 | 76.9 | redundant -- identical record to money_delta alone, not independent confirmation |
 | money_delta+rlm_ratio | both | 3-4 | 42.9 | 37.5 | 5.3 | +1.56 | 22.3 | 2.11 | 85.7 | keep collecting (7/30) |
 | money_delta+sharp_gap | both | 4-7 | 36.4 | 36.2 | 0.2 | -0.53 | -4.8 | 2.57 | 90.9 | keep collecting (11/30) |
 | follow_move+pin_value | both | 11-8 | 57.9 | 50.2 | 7.7 | +2.01 | 10.6 | -0.47 | 21.1 | keep collecting (19/30) |
 | consensus_gap+pin_move | both | 6-4 | 60.0 | 56.3 | 3.7 | +1.02 | 10.2 | 0.4 | 40.0 | keep collecting (10/30) |
-| consensus_gap+pin_value | both | 17-14 | 54.8 | 48.9 | 5.9 | +0.92 | 3.0 | 0.21 | 32.3 | no edge shown yet |
-| money_level+pin_move | both | 4-7 | 36.4 | 52.2 | -15.9 | -4.02 | -36.6 | -0.32 | 36.4 | keep collecting (11/30) |
-| money_level+pin_value | both | 8-7 | 53.3 | 51.7 | 1.6 | +0.2 | 1.3 | 0.45 | 40.0 | keep collecting (15/30) |
+| consensus_gap+pin_value | both | 17-14 | 54.8 | 48.9 | 6.0 | +0.92 | 3.0 | 0.21 | 32.3 | no edge shown yet |
+| money_level+pin_move | both | 4-7 | 36.4 | 52.2 | -15.8 | -4.02 | -36.6 | -0.32 | 36.4 | keep collecting (11/30) |
+| money_level+pin_value | both | 8-7 | 53.3 | 51.7 | 1.7 | +0.2 | 1.3 | 0.45 | 40.0 | keep collecting (15/30) |
 | pin_move+pin_value | both | 8-16 | 33.3 | 50.6 | -17.3 | -8.76 | -36.5 | 0.47 | 45.8 | keep collecting (24/30) |
-| money_moving+pin_value | both | 6-4 | 60.0 | 52.4 | 7.6 | +1.46 | 14.6 | 0.87 | 70.0 | keep collecting (10/30) |
+| money_moving+pin_value | both | 6-4 | 60.0 | 52.5 | 7.5 | +1.46 | 14.6 | 0.87 | 70.0 | keep collecting (10/30) |
 | pin_value+sharp_gap | both | 2-7 | 22.2 | 52.5 | -30.3 | -5.22 | -58.0 | 0.74 | 55.6 | keep collecting (9/30) |
-| consensus_gap+money_delta | both | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
-| consensus_gap+rlm_ratio | both | 3-0 | 100.0 | 35.6 | 64.4 | +11.17 | 372.3 | 0.2 | 66.7 | keep collecting (3/30) |
-| money_delta+pin_value | both | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
-| pin_value+rlm_ratio | both | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
-| follow_move+pin_rlm | both | 0-4 | 0.0 | 39.3 | -39.3 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
-| money_level+pin_rlm | both | 0-3 | 0.0 | 57.1 | -57.1 | -3.0 | -100.0 | 1.07 | 66.7 | keep collecting (3/30) |
-| pin_rlm+rlm_ratio | both | 0-4 | 0.0 | 39.3 | -39.3 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
+| consensus_gap+money_delta | both | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| consensus_gap+rlm_ratio | both | 3-0 | 100.0 | 35.5 | 64.5 | +11.17 | 372.3 | 0.2 | 66.7 | keep collecting (3/30) |
+| money_delta+pin_value | both | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| pin_value+rlm_ratio | both | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| follow_move+pin_rlm | both | 0-4 | 0.0 | 39.2 | -39.2 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
+| money_level+pin_rlm | both | 0-3 | 0.0 | 57.2 | -57.2 | -3.0 | -100.0 | 1.07 | 66.7 | keep collecting (3/30) |
+| pin_rlm+rlm_ratio | both | 0-4 | 0.0 | 39.2 | -39.2 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
 | pin_rlm+sharp_gap | both | 0-7 | 0.0 | 40.8 | -40.8 | -7.0 | -100.0 | 0.49 | 57.1 | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_move+sharp_gap | both | 1-9 | 10.0 | 46.1 | -36.1 | -8.83 | -88.3 | 0.16 | 50.0 | keep collecting (10/30) |
-| money_delta+rlm_quiet | both | 3-3 | 50.0 | 36.0 | 14.0 | +2.56 | 42.6 | 1.97 | 66.7 | keep collecting (6/30) |
-| consensus_gap+rlm_quiet | both | 3-1 | 75.0 | 39.3 | 35.7 | +10.68 | 267.1 | 1.0 | 75.0 | keep collecting (4/30) |
+| pin_move+sharp_gap | both | 1-9 | 10.0 | 46.0 | -36.0 | -8.83 | -88.3 | 0.16 | 50.0 | keep collecting (10/30) |
+| money_delta+rlm_quiet | both | 3-3 | 50.0 | 35.9 | 14.1 | +2.56 | 42.6 | 1.97 | 66.7 | keep collecting (6/30) |
+| consensus_gap+rlm_quiet | both | 3-1 | 75.0 | 39.2 | 35.8 | +10.68 | 267.1 | 1.0 | 75.0 | keep collecting (4/30) |
 | money_moving+pin_move | both | 4-5 | 44.4 | 52.9 | -8.4 | -1.31 | -14.6 | 0.19 | 55.6 | keep collecting (9/30) |
-| pin_move+pin_rlm | both | 0-5 | 0.0 | 37.2 | -37.2 | -5.0 | -100.0 | 0.16 | 40.0 | keep collecting (5/30) |
-| pin_move+rlm_ratio | both | 0-2 | 0.0 | 28.6 | -28.6 | -2.0 | -100.0 | -2.15 | 0.0 | keep collecting (2/30) |
+| pin_move+pin_rlm | both | 0-5 | 0.0 | 37.1 | -37.1 | -5.0 | -100.0 | 0.16 | 40.0 | keep collecting (5/30) |
+| pin_move+rlm_ratio | both | 0-2 | 0.0 | 28.5 | -28.5 | -2.0 | -100.0 | -2.15 | 0.0 | keep collecting (2/30) |
 | pin_move+rlm_quiet | both | 1-3 | 25.0 | 45.2 | -20.2 | -2.09 | -52.3 | -1.32 | 25.0 | keep collecting (4/30) |
 | pin_value+rlm_quiet | both | 1-1 | 50.0 | 50.0 | 0.0 | -0.09 | -4.5 | -1.0 | 0.0 | keep collecting (2/30) |
-| pin_rlm+rlm_quiet | both | 0-2 | 0.0 | 28.6 | -28.6 | -2.0 | -100.0 | -1.6 | 50.0 | keep collecting (2/30) |
-| book_lag+consensus_gap | both | 0-1 | 0.0 | 49.5 | -49.5 | -1.0 | -100.0 | -3.0 | 0.0 | redundant -- identical record to book_lag alone, not independent confirmation |
-| money_moving+pin_rlm | both | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| pin_rlm+rlm_quiet | both | 0-2 | 0.0 | 28.5 | -28.5 | -2.0 | -100.0 | -1.6 | 50.0 | keep collecting (2/30) |
+| book_lag+consensus_gap | both | 0-1 | 0.0 | 49.6 | -49.6 | -1.0 | -100.0 | -3.0 | 0.0 | redundant -- identical record to book_lag alone, not independent confirmation |
+| money_moving+pin_rlm | both | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
 | money_delta+pin_move | both | 1-0 | 100.0 | 52.2 | 47.8 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
-| rlm_quiet | moneyline | 26-52 | 33.3 | 31.4 | 2.0 | +10.79 | 13.8 | 0.32 | 35.9 | no edge shown yet |
+| rlm_quiet | moneyline | 26-52 | 33.3 | 31.2 | 2.1 | +10.79 | 13.8 | 0.32 | 35.9 | no edge shown yet |
 | rlm_quiet | spread | 2-1 | 66.7 | 50.7 | 15.9 | +0.91 | 30.3 | 0.33 | 33.3 | keep collecting (3/30) |
-| rlm_quiet | total | 22-16 | 57.9 | 49.5 | 8.4 | +4.26 | 11.2 | 0.32 | 44.7 | no edge shown yet |
-| pin_move | moneyline | 5-10 | 33.3 | 57.1 | -23.8 | -5.3 | -35.3 | 0.54 | 53.3 | keep collecting (15/30) |
+| rlm_quiet | total | 22-16 | 57.9 | 49.6 | 8.3 | +4.26 | 11.2 | 0.32 | 44.7 | no edge shown yet |
+| pin_move | moneyline | 5-10 | 33.3 | 57.2 | -23.8 | -5.3 | -35.3 | 0.54 | 53.3 | keep collecting (15/30) |
 | pin_move | spread | 5-13 | 27.8 | 49.5 | -21.7 | -8.53 | -47.4 | 0.17 | 27.8 | keep collecting (18/30) |
 | pin_move | total | 12-14 | 46.2 | 50.1 | -3.9 | -3.0 | -11.5 | 0.27 | 50.0 | keep collecting (26/30) |
-| money_delta | moneyline | 2-5 | 28.6 | 28.6 | -0.1 | -0.35 | -5.0 | 2.47 | 100.0 | keep collecting (7/30) |
+| money_delta | moneyline | 2-5 | 28.6 | 28.5 | 0.1 | -0.35 | -5.0 | 2.47 | 100.0 | keep collecting (7/30) |
 | money_delta | spread | 2-0 | 100.0 | 52.2 | 47.8 | +1.87 | 93.5 | 0.0 | 0.0 | keep collecting (2/30) |
-| money_delta | total | 2-2 | 50.0 | 49.5 | 0.5 | -0.18 | -4.5 | 2.75 | 75.0 | keep collecting (4/30) |
+| money_delta | total | 2-2 | 50.0 | 49.6 | 0.4 | -0.18 | -4.5 | 2.75 | 75.0 | keep collecting (4/30) |
 | pin_rlm | moneyline | 0-7 | 0.0 | 40.8 | -40.8 | -7.0 | -100.0 | 0.49 | 57.1 | keep collecting (7/30) |
-| follow_move | moneyline | 356-312 | 53.3 | 48.8 | 4.5 | -11.06 | -1.7 | -0.06 | 39.8 | no edge shown yet |
-| follow_move | spread | 269-255 | 51.3 | 50.4 | 0.9 | -3.24 | -0.6 | -0.02 | 30.2 | no edge shown yet |
-| follow_move | total | 346-324 | 51.6 | 50.0 | 1.7 | -7.69 | -1.1 | 0.2 | 42.2 | no edge shown yet |
-| rlm_ratio | moneyline | 15-21 | 41.7 | 31.0 | 10.7 | +28.22 | 78.4 | -0.1 | 38.9 | PROMOTE: beats break-even and its own base rate |
+| follow_move | moneyline | 359-314 | 53.3 | 48.9 | 4.5 | -12.32 | -1.8 | -0.07 | 39.7 | no edge shown yet |
+| follow_move | spread | 274-259 | 51.4 | 50.4 | 1.0 | -2.6 | -0.5 | -0.03 | 30.0 | no edge shown yet |
+| follow_move | total | 347-330 | 51.3 | 50.0 | 1.3 | -12.78 | -1.9 | 0.2 | 42.5 | no edge shown yet |
+| rlm_ratio | moneyline | 15-21 | 41.7 | 30.9 | 10.8 | +28.22 | 78.4 | -0.1 | 38.9 | PROMOTE: beats break-even and its own base rate |
 | rlm_ratio | spread | 0-2 | 0.0 | 52.2 | -52.2 | -2.0 | -100.0 | 2.5 | 50.0 | keep collecting (2/30) |
-| rlm_ratio | total | 12-6 | 66.7 | 49.5 | 17.2 | +5.04 | 28.0 | 0.61 | 61.1 | keep collecting (18/30) |
-| money_level | moneyline | 106-50 | 67.9 | 65.1 | 2.9 | -7.54 | -4.8 | -0.15 | 39.1 | no edge shown yet |
+| rlm_ratio | total | 12-6 | 66.7 | 49.6 | 17.1 | +5.04 | 28.0 | 0.61 | 61.1 | keep collecting (18/30) |
+| money_level | moneyline | 107-50 | 68.2 | 65.2 | 2.9 | -7.24 | -4.6 | -0.18 | 38.9 | no edge shown yet |
 | money_level | spread | 6-9 | 40.0 | 49.0 | -9.0 | -3.48 | -23.2 | 0.27 | 26.7 | keep collecting (15/30) |
-| money_level | total | 66-55 | 54.5 | 50.4 | 4.1 | +4.84 | 4.0 | -0.08 | 38.0 | no edge shown yet |
+| money_level | total | 66-55 | 54.5 | 50.3 | 4.2 | +4.84 | 4.0 | -0.08 | 38.0 | no edge shown yet |
 | sharp_gap | moneyline | 80-61 | 56.7 | 49.5 | 7.2 | +23.88 | 16.9 | -0.19 | 39.0 | no edge shown yet |
 | sharp_gap | spread | 3-12 | 20.0 | 49.3 | -29.3 | -9.31 | -62.1 | 0.8 | 46.7 | keep collecting (15/30) |
 | sharp_gap | total | 59-50 | 54.1 | 50.0 | 4.1 | +3.88 | 3.6 | 0.29 | 39.4 | no edge shown yet |
 | money_moving | moneyline | 53-40 | 57.0 | 48.4 | 8.6 | +29.32 | 31.5 | 0.42 | 49.5 | PROMOTE: beats break-even and its own base rate |
 | money_moving | spread | 4-8 | 33.3 | 50.4 | -17.0 | -4.34 | -36.2 | 0.83 | 41.7 | keep collecting (12/30) |
 | money_moving | total | 46-36 | 56.1 | 50.0 | 6.1 | +6.03 | 7.4 | 0.32 | 42.7 | no edge shown yet |
-| pin_value | moneyline | 0-3 | 0.0 | 57.1 | -57.1 | -3.0 | -100.0 | 2.8 | 100.0 | keep collecting (3/30) |
+| pin_value | moneyline | 0-3 | 0.0 | 57.2 | -57.2 | -3.0 | -100.0 | 2.8 | 100.0 | keep collecting (3/30) |
 | pin_value | spread | 16-25 | 39.0 | 49.5 | -10.5 | -11.06 | -27.0 | 0.22 | 34.1 | DROP: below break-even |
 | pin_value | total | 23-19 | 54.8 | 50.2 | 4.6 | +1.73 | 4.1 | -0.12 | 38.1 | no edge shown yet |
-| book_lag | total | 0-1 | 0.0 | 49.5 | -49.5 | -1.0 | -100.0 | -3.0 | 0.0 | keep collecting (1/30) |
-| consensus_gap | moneyline | 230-216 | 51.6 | 56.1 | -4.6 | -51.3 | -11.5 | 0.53 | 49.3 | DROP: below break-even |
-| consensus_gap | spread | 109-90 | 54.8 | 49.3 | 5.5 | +3.92 | 2.0 | 0.29 | 40.2 | no edge shown yet |
-| consensus_gap | total | 145-139 | 51.1 | 50.1 | 1.0 | -8.33 | -2.9 | 0.55 | 48.2 | no edge shown yet |
-| consensus_gap+money_level | moneyline | 46-20 | 69.7 | 67.5 | 2.2 | -2.51 | -3.8 | -0.1 | 42.4 | no edge shown yet |
-| follow_move+rlm_quiet | moneyline | 26-52 | 33.3 | 31.4 | 2.0 | +10.79 | 13.8 | 0.32 | 35.9 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| follow_move+rlm_ratio | moneyline | 15-21 | 41.7 | 31.0 | 10.7 | +28.22 | 78.4 | -0.1 | 38.9 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+sharp_gap | moneyline | 39-25 | 60.9 | 46.7 | 14.3 | +29.5 | 46.1 | -0.08 | 34.4 | PROMOTE: beats break-even and its own base rate |
-| rlm_quiet+rlm_ratio | moneyline | 11-16 | 40.7 | 30.2 | 10.5 | +24.56 | 91.0 | -0.17 | 37.0 | keep collecting (27/30) |
-| rlm_quiet+sharp_gap | moneyline | 12-18 | 40.0 | 30.0 | 10.0 | +23.6 | 78.7 | -0.08 | 36.7 | no edge shown yet |
-| rlm_ratio+sharp_gap | moneyline | 15-21 | 41.7 | 31.0 | 10.7 | +28.22 | 78.4 | -0.1 | 38.9 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| consensus_gap+follow_move | moneyline | 47-23 | 67.1 | 60.4 | 6.8 | +12.89 | 18.4 | 0.86 | 50.0 | no edge shown yet |
-| consensus_gap+money_moving | moneyline | 16-7 | 69.6 | 56.5 | 13.1 | +9.53 | 41.5 | 1.13 | 56.5 | keep collecting (23/30) |
-| consensus_gap+sharp_gap | moneyline | 27-14 | 65.9 | 59.9 | 5.9 | +5.29 | 12.9 | -0.1 | 41.5 | no edge shown yet |
-| money_level+money_moving | moneyline | 33-14 | 70.2 | 59.6 | 10.7 | +5.92 | 12.6 | 0.49 | 46.8 | no edge shown yet |
-| money_level+sharp_gap | moneyline | 62-28 | 68.9 | 60.9 | 8.0 | +0.56 | 0.6 | -0.27 | 35.6 | no edge shown yet |
+| book_lag | total | 0-1 | 0.0 | 49.6 | -49.6 | -1.0 | -100.0 | -3.0 | 0.0 | keep collecting (1/30) |
+| consensus_gap | moneyline | 232-218 | 51.6 | 56.1 | -4.6 | -52.45 | -11.7 | 0.52 | 49.6 | DROP: below break-even |
+| consensus_gap | spread | 111-91 | 55.0 | 49.3 | 5.6 | +4.72 | 2.3 | 0.29 | 40.6 | no edge shown yet |
+| consensus_gap | total | 146-141 | 50.9 | 50.1 | 0.8 | -9.38 | -3.3 | 0.56 | 48.8 | no edge shown yet |
+| consensus_gap+money_level | moneyline | 46-20 | 69.7 | 67.6 | 2.1 | -2.51 | -3.8 | -0.1 | 42.4 | no edge shown yet |
+| follow_move+rlm_quiet | moneyline | 26-52 | 33.3 | 31.2 | 2.1 | +10.79 | 13.8 | 0.32 | 35.9 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| follow_move+rlm_ratio | moneyline | 15-21 | 41.7 | 30.9 | 10.8 | +28.22 | 78.4 | -0.1 | 38.9 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| follow_move+sharp_gap | moneyline | 39-25 | 60.9 | 46.6 | 14.3 | +29.5 | 46.1 | -0.08 | 34.4 | PROMOTE: beats break-even and its own base rate |
+| rlm_quiet+rlm_ratio | moneyline | 11-16 | 40.7 | 30.1 | 10.7 | +24.56 | 91.0 | -0.17 | 37.0 | keep collecting (27/30) |
+| rlm_quiet+sharp_gap | moneyline | 12-18 | 40.0 | 29.9 | 10.1 | +23.6 | 78.7 | -0.08 | 36.7 | no edge shown yet |
+| rlm_ratio+sharp_gap | moneyline | 15-21 | 41.7 | 30.9 | 10.8 | +28.22 | 78.4 | -0.1 | 38.9 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+follow_move | moneyline | 48-23 | 67.6 | 60.6 | 7.0 | +12.99 | 18.3 | 0.77 | 49.3 | no edge shown yet |
+| consensus_gap+money_moving | moneyline | 16-7 | 69.6 | 56.5 | 13.0 | +9.53 | 41.5 | 1.13 | 56.5 | keep collecting (23/30) |
+| consensus_gap+sharp_gap | moneyline | 27-14 | 65.9 | 60.0 | 5.9 | +5.29 | 12.9 | -0.1 | 41.5 | no edge shown yet |
+| money_level+money_moving | moneyline | 33-14 | 70.2 | 59.6 | 10.6 | +5.92 | 12.6 | 0.49 | 46.8 | no edge shown yet |
+| money_level+sharp_gap | moneyline | 62-28 | 68.9 | 61.0 | 7.9 | +0.56 | 0.6 | -0.27 | 35.6 | no edge shown yet |
 | money_moving+sharp_gap | moneyline | 34-26 | 56.7 | 44.3 | 12.4 | +33.89 | 56.5 | 0.47 | 51.7 | PROMOTE: beats break-even and its own base rate |
-| follow_move+money_level | moneyline | 46-12 | 79.3 | 65.5 | 13.8 | +5.08 | 8.8 | 0.03 | 36.2 | no edge shown yet |
-| follow_move+money_moving | moneyline | 27-19 | 58.7 | 45.4 | 13.3 | +29.82 | 64.8 | 0.44 | 41.3 | PROMOTE: beats break-even and its own base rate |
-| money_moving+rlm_quiet | moneyline | 10-15 | 40.0 | 33.8 | 6.2 | +21.17 | 84.7 | 0.74 | 48.0 | keep collecting (25/30) |
-| money_moving+rlm_ratio | moneyline | 12-9 | 57.1 | 30.7 | 26.5 | +32.89 | 156.6 | 1.09 | 57.1 | keep collecting (21/30) |
-| money_level+pin_value | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| money_moving+pin_value | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| pin_value+sharp_gap | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| follow_move+pin_rlm | moneyline | 0-4 | 0.0 | 39.3 | -39.3 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
-| money_level+pin_rlm | moneyline | 0-3 | 0.0 | 57.1 | -57.1 | -3.0 | -100.0 | 1.07 | 66.7 | keep collecting (3/30) |
-| money_level+rlm_ratio | moneyline | 4-5 | 44.4 | 33.4 | 11.1 | +3.66 | 40.7 | 0.13 | 44.4 | keep collecting (9/30) |
-| pin_rlm+rlm_ratio | moneyline | 0-4 | 0.0 | 39.3 | -39.3 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
+| follow_move+money_level | moneyline | 47-12 | 79.7 | 65.7 | 14.0 | +5.38 | 9.1 | -0.04 | 35.6 | no edge shown yet |
+| follow_move+money_moving | moneyline | 27-19 | 58.7 | 45.3 | 13.4 | +29.82 | 64.8 | 0.44 | 41.3 | PROMOTE: beats break-even and its own base rate |
+| money_moving+rlm_quiet | moneyline | 10-15 | 40.0 | 33.6 | 6.4 | +21.17 | 84.7 | 0.74 | 48.0 | keep collecting (25/30) |
+| money_moving+rlm_ratio | moneyline | 12-9 | 57.1 | 30.5 | 26.6 | +32.89 | 156.6 | 1.09 | 57.1 | keep collecting (21/30) |
+| money_level+pin_value | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| money_moving+pin_value | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| pin_value+sharp_gap | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| follow_move+pin_rlm | moneyline | 0-4 | 0.0 | 39.2 | -39.2 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
+| money_level+pin_rlm | moneyline | 0-3 | 0.0 | 57.2 | -57.2 | -3.0 | -100.0 | 1.07 | 66.7 | keep collecting (3/30) |
+| money_level+rlm_ratio | moneyline | 4-5 | 44.4 | 33.3 | 11.2 | +3.66 | 40.7 | 0.13 | 44.4 | keep collecting (9/30) |
+| pin_rlm+rlm_ratio | moneyline | 0-4 | 0.0 | 39.2 | -39.2 | -4.0 | -100.0 | -0.42 | 50.0 | keep collecting (4/30) |
 | pin_rlm+sharp_gap | moneyline | 0-7 | 0.0 | 40.8 | -40.8 | -7.0 | -100.0 | 0.49 | 57.1 | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| money_delta+money_moving | moneyline | 2-5 | 28.6 | 28.6 | -0.1 | -0.35 | -5.0 | 2.47 | 100.0 | redundant -- identical record to money_delta alone, not independent confirmation |
-| money_delta+sharp_gap | moneyline | 2-5 | 28.6 | 28.6 | -0.1 | -0.35 | -5.0 | 2.47 | 100.0 | redundant -- identical record to money_delta alone, not independent confirmation |
-| money_delta+money_level | moneyline | 0-2 | 0.0 | 28.6 | -28.6 | -2.0 | -100.0 | 1.85 | 100.0 | keep collecting (2/30) |
-| follow_move+money_delta | moneyline | 2-2 | 50.0 | 28.6 | 21.4 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
-| money_delta+rlm_quiet | moneyline | 2-2 | 50.0 | 28.6 | 21.4 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
-| money_delta+rlm_ratio | moneyline | 2-2 | 50.0 | 28.6 | 21.4 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
-| consensus_gap+rlm_quiet | moneyline | 3-1 | 75.0 | 39.3 | 35.7 | +10.68 | 267.1 | 1.0 | 75.0 | keep collecting (4/30) |
+| money_delta+money_moving | moneyline | 2-5 | 28.6 | 28.5 | 0.1 | -0.35 | -5.0 | 2.47 | 100.0 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_delta+sharp_gap | moneyline | 2-5 | 28.6 | 28.5 | 0.1 | -0.35 | -5.0 | 2.47 | 100.0 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_delta+money_level | moneyline | 0-2 | 0.0 | 28.5 | -28.5 | -2.0 | -100.0 | 1.85 | 100.0 | keep collecting (2/30) |
+| follow_move+money_delta | moneyline | 2-2 | 50.0 | 28.5 | 21.5 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
+| money_delta+rlm_quiet | moneyline | 2-2 | 50.0 | 28.5 | 21.5 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
+| money_delta+rlm_ratio | moneyline | 2-2 | 50.0 | 28.5 | 21.5 | +2.65 | 66.3 | 2.95 | 100.0 | keep collecting (4/30) |
+| consensus_gap+rlm_quiet | moneyline | 3-1 | 75.0 | 39.2 | 35.8 | +10.68 | 267.1 | 1.0 | 75.0 | keep collecting (4/30) |
 | follow_move+pin_move | moneyline | 2-4 | 33.3 | 50.0 | -16.7 | -1.28 | -21.3 | -0.58 | 33.3 | keep collecting (6/30) |
-| money_level+pin_move | moneyline | 1-2 | 33.3 | 57.1 | -23.8 | -1.83 | -60.9 | -0.83 | 33.3 | keep collecting (3/30) |
-| pin_move+pin_rlm | moneyline | 0-5 | 0.0 | 37.2 | -37.2 | -5.0 | -100.0 | 0.16 | 40.0 | keep collecting (5/30) |
-| pin_move+rlm_ratio | moneyline | 0-2 | 0.0 | 28.6 | -28.6 | -2.0 | -100.0 | -2.15 | 0.0 | keep collecting (2/30) |
-| pin_move+sharp_gap | moneyline | 1-5 | 16.7 | 42.9 | -26.2 | -4.83 | -80.5 | -0.57 | 33.3 | keep collecting (6/30) |
-| pin_move+pin_value | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 2.2 | 100.0 | keep collecting (1/30) |
-| consensus_gap+pin_move | moneyline | 2-1 | 66.7 | 71.4 | -4.7 | +0.46 | 15.4 | 0.67 | 66.7 | keep collecting (3/30) |
-| consensus_gap+rlm_ratio | moneyline | 2-0 | 100.0 | 28.6 | 71.4 | +10.26 | 513.0 | -0.2 | 50.0 | keep collecting (2/30) |
-| pin_move+rlm_quiet | moneyline | 0-1 | 0.0 | 28.6 | -28.6 | -1.0 | -100.0 | -4.3 | 0.0 | keep collecting (1/30) |
-| pin_rlm+rlm_quiet | moneyline | 0-2 | 0.0 | 28.6 | -28.6 | -2.0 | -100.0 | -1.6 | 50.0 | keep collecting (2/30) |
-| consensus_gap+pin_value | moneyline | 0-1 | 0.0 | 28.6 | -28.6 | -1.0 | -100.0 | 4.5 | 100.0 | keep collecting (1/30) |
-| money_moving+pin_move | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| money_moving+pin_rlm | moneyline | 0-1 | 0.0 | 71.4 | -71.4 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| money_level+pin_move | moneyline | 1-2 | 33.3 | 57.2 | -23.8 | -1.83 | -60.9 | -0.83 | 33.3 | keep collecting (3/30) |
+| pin_move+pin_rlm | moneyline | 0-5 | 0.0 | 37.1 | -37.1 | -5.0 | -100.0 | 0.16 | 40.0 | keep collecting (5/30) |
+| pin_move+rlm_ratio | moneyline | 0-2 | 0.0 | 28.5 | -28.5 | -2.0 | -100.0 | -2.15 | 0.0 | keep collecting (2/30) |
+| pin_move+sharp_gap | moneyline | 1-5 | 16.7 | 42.8 | -26.2 | -4.83 | -80.5 | -0.57 | 33.3 | keep collecting (6/30) |
+| pin_move+pin_value | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 2.2 | 100.0 | keep collecting (1/30) |
+| consensus_gap+pin_move | moneyline | 2-1 | 66.7 | 71.5 | -4.9 | +0.46 | 15.4 | 0.67 | 66.7 | keep collecting (3/30) |
+| consensus_gap+rlm_ratio | moneyline | 2-0 | 100.0 | 28.5 | 71.5 | +10.26 | 513.0 | -0.2 | 50.0 | keep collecting (2/30) |
+| pin_move+rlm_quiet | moneyline | 0-1 | 0.0 | 28.5 | -28.5 | -1.0 | -100.0 | -4.3 | 0.0 | keep collecting (1/30) |
+| pin_rlm+rlm_quiet | moneyline | 0-2 | 0.0 | 28.5 | -28.5 | -2.0 | -100.0 | -1.6 | 50.0 | keep collecting (2/30) |
+| consensus_gap+pin_value | moneyline | 0-1 | 0.0 | 28.5 | -28.5 | -1.0 | -100.0 | 4.5 | 100.0 | keep collecting (1/30) |
+| money_moving+pin_move | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| money_moving+pin_rlm | moneyline | 0-1 | 0.0 | 71.5 | -71.5 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
 | follow_move+money_level | spread | 4-4 | 50.0 | 49.5 | 0.5 | -0.33 | -4.1 | 0.5 | 25.0 | keep collecting (8/30) |
 | follow_move+money_moving | spread | 2-3 | 40.0 | 51.3 | -11.3 | -1.13 | -22.6 | 1.4 | 40.0 | keep collecting (5/30) |
 | follow_move+rlm_ratio | spread | 0-2 | 0.0 | 52.2 | -52.2 | -2.0 | -100.0 | 2.5 | 50.0 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
@@ -222,245 +222,245 @@ Games tipping on or after 2026-11-21. Nothing in the engine was chosen using the
 | money_moving+rlm_quiet | spread | 1-1 | 50.0 | 52.2 | -2.2 | -0.09 | -4.5 | 1.0 | 50.0 | keep collecting (2/30) |
 | pin_move+rlm_quiet | spread | 1-0 | 100.0 | 52.2 | 47.8 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
 | rlm_quiet+sharp_gap | spread | 0-1 | 0.0 | 52.2 | -52.2 | -1.0 | -100.0 | 2.0 | 100.0 | keep collecting (1/30) |
-| follow_move+money_level | total | 30-15 | 66.7 | 50.3 | 16.3 | +12.3 | 27.3 | 0.31 | 51.1 | PROMOTE: beats break-even and its own base rate |
+| follow_move+money_level | total | 30-15 | 66.7 | 50.3 | 16.4 | +12.3 | 27.3 | 0.31 | 51.1 | PROMOTE: beats break-even and its own base rate |
 | follow_move+sharp_gap | total | 30-20 | 60.0 | 49.9 | 10.1 | +7.55 | 15.1 | 0.52 | 50.0 | no edge shown yet |
-| money_level+sharp_gap | total | 37-27 | 57.8 | 50.4 | 7.5 | +6.62 | 10.3 | 0.12 | 40.6 | no edge shown yet |
+| money_level+sharp_gap | total | 37-27 | 57.8 | 50.3 | 7.5 | +6.62 | 10.3 | 0.12 | 40.6 | no edge shown yet |
 | follow_move+money_moving | total | 21-14 | 60.0 | 49.9 | 10.1 | +5.22 | 14.9 | 0.6 | 51.4 | no edge shown yet |
-| money_level+money_moving | total | 26-16 | 61.9 | 50.4 | 11.5 | +7.63 | 18.2 | 0.12 | 45.2 | no edge shown yet |
-| follow_move+rlm_quiet | total | 22-16 | 57.9 | 49.5 | 8.4 | +4.26 | 11.2 | 0.32 | 44.7 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| follow_move+rlm_ratio | total | 12-6 | 66.7 | 49.5 | 17.2 | +5.04 | 28.0 | 0.61 | 61.1 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| rlm_quiet+rlm_ratio | total | 8-4 | 66.7 | 49.5 | 17.2 | +3.32 | 27.6 | 0.25 | 50.0 | keep collecting (12/30) |
-| rlm_quiet+sharp_gap | total | 10-7 | 58.8 | 49.5 | 9.4 | +2.18 | 12.8 | 0.41 | 41.2 | keep collecting (17/30) |
-| rlm_ratio+sharp_gap | total | 12-6 | 66.7 | 49.5 | 17.2 | +5.04 | 28.0 | 0.61 | 61.1 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_moving+rlm_quiet | total | 7-5 | 58.3 | 49.5 | 8.9 | +1.45 | 12.1 | 0.25 | 33.3 | keep collecting (12/30) |
-| money_moving+rlm_ratio | total | 4-2 | 66.7 | 49.5 | 17.2 | +1.64 | 27.3 | 1.0 | 66.7 | keep collecting (6/30) |
+| money_level+money_moving | total | 26-16 | 61.9 | 50.3 | 11.6 | +7.63 | 18.2 | 0.12 | 45.2 | no edge shown yet |
+| follow_move+rlm_quiet | total | 22-16 | 57.9 | 49.6 | 8.3 | +4.26 | 11.2 | 0.32 | 44.7 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| follow_move+rlm_ratio | total | 12-6 | 66.7 | 49.6 | 17.1 | +5.04 | 28.0 | 0.61 | 61.1 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| rlm_quiet+rlm_ratio | total | 8-4 | 66.7 | 49.6 | 17.1 | +3.32 | 27.6 | 0.25 | 50.0 | keep collecting (12/30) |
+| rlm_quiet+sharp_gap | total | 10-7 | 58.8 | 49.6 | 9.2 | +2.18 | 12.8 | 0.41 | 41.2 | keep collecting (17/30) |
+| rlm_ratio+sharp_gap | total | 12-6 | 66.7 | 49.6 | 17.1 | +5.04 | 28.0 | 0.61 | 61.1 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_quiet | total | 7-5 | 58.3 | 49.6 | 8.8 | +1.45 | 12.1 | 0.25 | 33.3 | keep collecting (12/30) |
+| money_moving+rlm_ratio | total | 4-2 | 66.7 | 49.6 | 17.1 | +1.64 | 27.3 | 1.0 | 66.7 | keep collecting (6/30) |
 | money_moving+sharp_gap | total | 28-17 | 62.2 | 50.0 | 12.2 | +8.5 | 18.9 | 0.33 | 42.2 | no edge shown yet |
 | follow_move+pin_move | total | 7-8 | 46.7 | 50.0 | -3.4 | -1.59 | -10.6 | 0.6 | 53.3 | keep collecting (15/30) |
-| consensus_gap+follow_move | total | 25-17 | 59.5 | 49.9 | 9.6 | +5.61 | 13.3 | 1.12 | 61.9 | no edge shown yet |
-| consensus_gap+money_level | total | 7-11 | 38.9 | 50.5 | -11.6 | -4.75 | -26.4 | 0.0 | 22.2 | keep collecting (18/30) |
-| consensus_gap+sharp_gap | total | 6-11 | 35.3 | 50.2 | -14.9 | -5.62 | -33.1 | 0.12 | 35.3 | keep collecting (17/30) |
-| follow_move+money_delta | total | 1-2 | 33.3 | 49.5 | -16.1 | -1.09 | -36.4 | 1.0 | 66.7 | keep collecting (3/30) |
-| money_delta+money_level | total | 1-1 | 50.0 | 49.5 | 0.5 | -0.09 | -4.5 | 1.5 | 100.0 | keep collecting (2/30) |
-| money_delta+money_moving | total | 2-2 | 50.0 | 49.5 | 0.5 | -0.18 | -4.5 | 2.75 | 75.0 | redundant -- identical record to money_delta alone, not independent confirmation |
-| money_delta+rlm_ratio | total | 1-2 | 33.3 | 49.5 | -16.1 | -1.09 | -36.4 | 1.0 | 66.7 | keep collecting (3/30) |
-| money_delta+sharp_gap | total | 2-2 | 50.0 | 49.5 | 0.5 | -0.18 | -4.5 | 2.75 | 75.0 | redundant -- identical record to money_delta alone, not independent confirmation |
-| money_level+rlm_ratio | total | 3-2 | 60.0 | 49.5 | 10.5 | +0.77 | 15.4 | 1.8 | 100.0 | keep collecting (5/30) |
-| follow_move+pin_value | total | 9-5 | 64.3 | 50.2 | 14.1 | +3.15 | 22.5 | -0.43 | 28.6 | keep collecting (14/30) |
-| consensus_gap+pin_move | total | 3-1 | 75.0 | 50.3 | 24.7 | +1.73 | 43.3 | 0.5 | 50.0 | keep collecting (4/30) |
-| consensus_gap+pin_value | total | 10-6 | 62.5 | 50.3 | 12.2 | +3.02 | 18.9 | 0.06 | 37.5 | keep collecting (16/30) |
-| money_level+pin_move | total | 2-4 | 33.3 | 50.5 | -17.2 | -2.14 | -35.7 | -0.17 | 33.3 | keep collecting (6/30) |
-| money_level+pin_value | total | 7-3 | 70.0 | 50.4 | 19.6 | +3.25 | 32.5 | 0.5 | 40.0 | keep collecting (10/30) |
-| pin_move+pin_value | total | 7-8 | 46.7 | 50.2 | -3.5 | -1.59 | -10.6 | 0.33 | 46.7 | keep collecting (15/30) |
-| consensus_gap+money_delta | total | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| consensus_gap+follow_move | total | 25-19 | 56.8 | 49.9 | 6.9 | +3.61 | 8.2 | 1.16 | 63.6 | no edge shown yet |
+| consensus_gap+money_level | total | 7-11 | 38.9 | 50.4 | -11.5 | -4.75 | -26.4 | 0.0 | 22.2 | keep collecting (18/30) |
+| consensus_gap+sharp_gap | total | 6-11 | 35.3 | 50.1 | -14.8 | -5.62 | -33.1 | 0.12 | 35.3 | keep collecting (17/30) |
+| follow_move+money_delta | total | 1-2 | 33.3 | 49.6 | -16.2 | -1.09 | -36.4 | 1.0 | 66.7 | keep collecting (3/30) |
+| money_delta+money_level | total | 1-1 | 50.0 | 49.6 | 0.4 | -0.09 | -4.5 | 1.5 | 100.0 | keep collecting (2/30) |
+| money_delta+money_moving | total | 2-2 | 50.0 | 49.6 | 0.4 | -0.18 | -4.5 | 2.75 | 75.0 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_delta+rlm_ratio | total | 1-2 | 33.3 | 49.6 | -16.2 | -1.09 | -36.4 | 1.0 | 66.7 | keep collecting (3/30) |
+| money_delta+sharp_gap | total | 2-2 | 50.0 | 49.6 | 0.4 | -0.18 | -4.5 | 2.75 | 75.0 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_level+rlm_ratio | total | 3-2 | 60.0 | 49.6 | 10.4 | +0.77 | 15.4 | 1.8 | 100.0 | keep collecting (5/30) |
+| follow_move+pin_value | total | 9-5 | 64.3 | 50.1 | 14.2 | +3.15 | 22.5 | -0.43 | 28.6 | keep collecting (14/30) |
+| consensus_gap+pin_move | total | 3-1 | 75.0 | 50.2 | 24.8 | +1.73 | 43.3 | 0.5 | 50.0 | keep collecting (4/30) |
+| consensus_gap+pin_value | total | 10-6 | 62.5 | 50.2 | 12.3 | +3.02 | 18.9 | 0.06 | 37.5 | keep collecting (16/30) |
+| money_level+pin_move | total | 2-4 | 33.3 | 50.4 | -17.1 | -2.14 | -35.7 | -0.17 | 33.3 | keep collecting (6/30) |
+| money_level+pin_value | total | 7-3 | 70.0 | 50.3 | 19.7 | +3.25 | 32.5 | 0.5 | 40.0 | keep collecting (10/30) |
+| pin_move+pin_value | total | 7-8 | 46.7 | 50.1 | -3.5 | -1.59 | -10.6 | 0.33 | 46.7 | keep collecting (15/30) |
+| consensus_gap+money_delta | total | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
 | consensus_gap+money_moving | total | 6-7 | 46.2 | 50.0 | -3.8 | -1.54 | -11.9 | 1.0 | 61.5 | keep collecting (13/30) |
-| consensus_gap+rlm_ratio | total | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
-| money_delta+pin_value | total | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| consensus_gap+rlm_ratio | total | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| money_delta+pin_value | total | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
 | money_moving+pin_value | total | 6-1 | 85.7 | 49.8 | 35.9 | +4.46 | 63.7 | 0.71 | 57.1 | keep collecting (7/30) |
-| pin_value+rlm_ratio | total | 1-0 | 100.0 | 49.5 | 50.5 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
-| pin_value+sharp_gap | total | 2-2 | 50.0 | 50.3 | -0.3 | -0.22 | -5.5 | 0.75 | 50.0 | keep collecting (4/30) |
-| pin_move+sharp_gap | total | 0-3 | 0.0 | 50.5 | -50.5 | -3.0 | -100.0 | 1.33 | 66.7 | keep collecting (3/30) |
+| pin_value+rlm_ratio | total | 1-0 | 100.0 | 49.6 | 50.4 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| pin_value+sharp_gap | total | 2-2 | 50.0 | 50.2 | -0.2 | -0.22 | -5.5 | 0.75 | 50.0 | keep collecting (4/30) |
+| pin_move+sharp_gap | total | 0-3 | 0.0 | 50.4 | -50.4 | -3.0 | -100.0 | 1.33 | 66.7 | keep collecting (3/30) |
 | money_moving+pin_move | total | 2-2 | 50.0 | 50.0 | 0.0 | -0.1 | -2.4 | -0.25 | 75.0 | keep collecting (4/30) |
 | pin_move+rlm_quiet | total | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | -0.5 | 50.0 | keep collecting (2/30) |
 | pin_value+rlm_quiet | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.09 | -4.5 | -1.0 | 0.0 | keep collecting (2/30) |
-| book_lag+consensus_gap | total | 0-1 | 0.0 | 49.5 | -49.5 | -1.0 | -100.0 | -3.0 | 0.0 | redundant -- identical record to book_lag alone, not independent confirmation |
-| money_delta+rlm_quiet | total | 0-1 | 0.0 | 49.5 | -49.5 | -1.0 | -100.0 | 0.0 | 0.0 | keep collecting (1/30) |
+| book_lag+consensus_gap | total | 0-1 | 0.0 | 49.6 | -49.6 | -1.0 | -100.0 | -3.0 | 0.0 | redundant -- identical record to book_lag alone, not independent confirmation |
+| money_delta+rlm_quiet | total | 0-1 | 0.0 | 49.6 | -49.6 | -1.0 | -100.0 | 0.0 | 0.0 | keep collecting (1/30) |
 
 ## CLOSE  (fwd)
 
 | signal | market | record | hit % | expected % | edge | units | ROI % | CLV avg | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| rlm_quiet | both | 462-670 | 40.8 | 41.2 | -0.4 | -77.35 | -6.8 |  |  | no edge shown yet |
-| pin_move | both | 912-896 | 50.4 | 49.3 | 1.1 | -9.76 | -0.5 |  |  | no edge shown yet |
-| money_delta | both | 505-617 | 45.0 | 43.5 | 1.5 | -30.76 | -2.7 |  |  | no edge shown yet |
-| pin_rlm | both | 230-308 | 42.8 | 40.6 | 2.2 | -10.83 | -2.0 |  |  | no edge shown yet |
-| follow_move | both | 1415-1411 | 50.1 | 49.6 | 0.5 | -131.23 | -4.6 |  |  | DROP: below break-even |
-| rlm_ratio | both | 328-441 | 42.7 | 41.5 | 1.1 | -34.06 | -4.4 |  |  | no edge shown yet |
-| money_level | both | 1874-1419 | 56.9 | 55.8 | 1.2 | -137.1 | -4.2 |  |  | DROP: below break-even |
-| sharp_gap | both | 1501-1636 | 47.8 | 48.1 | -0.2 | -209.91 | -6.7 |  |  | DROP: below break-even |
-| money_moving | both | 1507-1632 | 48.0 | 48.3 | -0.3 | -210.08 | -6.7 |  |  | DROP: below break-even |
-| pin_value | both | 640-601 | 51.6 | 49.3 | 2.3 | +6.26 | 0.5 |  |  | no edge shown yet |
-| consensus_gap | both | 538-434 | 55.3 | 54.2 | 1.2 | -37.78 | -3.9 |  |  | no edge shown yet |
-| follow_move+pin_move | both | 674-656 | 50.7 | 49.3 | 1.4 | +7.21 | 0.5 |  |  | no edge shown yet |
-| money_delta+money_moving | both | 379-504 | 42.9 | 42.3 | 0.6 | -36.04 | -4.1 |  |  | no edge shown yet |
-| money_delta+sharp_gap | both | 377-498 | 43.1 | 42.2 | 0.8 | -31.69 | -3.6 |  |  | no edge shown yet |
-| money_moving+sharp_gap | both | 1458-1592 | 47.8 | 48.1 | -0.3 | -199.19 | -6.5 |  |  | DROP: below break-even |
-| consensus_gap+money_level | both | 377-213 | 63.9 | 61.4 | 2.5 | -6.08 | -1.0 |  |  | no edge shown yet |
-| follow_move+rlm_quiet | both | 462-670 | 40.8 | 41.2 | -0.4 | -77.35 | -6.8 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| pin_move+rlm_quiet | both | 241-278 | 46.4 | 42.5 | 3.9 | +31.56 | 6.1 |  |  | no edge shown yet |
-| consensus_gap+follow_move | both | 178-126 | 58.6 | 55.3 | 3.2 | -3.11 | -1.0 |  |  | no edge shown yet |
-| follow_move+money_level | both | 752-559 | 57.4 | 56.2 | 1.1 | -49.63 | -3.8 |  |  | DROP: below break-even |
-| money_level+money_moving | both | 954-822 | 53.7 | 53.3 | 0.4 | -94.07 | -5.3 |  |  | DROP: below break-even |
-| money_level+sharp_gap | both | 948-821 | 53.6 | 53.1 | 0.5 | -95.07 | -5.4 |  |  | DROP: below break-even |
-| consensus_gap+money_moving | both | 225-210 | 51.7 | 52.0 | -0.3 | -19.6 | -4.5 |  |  | no edge shown yet |
-| consensus_gap+pin_move | both | 134-102 | 56.8 | 53.3 | 3.4 | +12.9 | 5.5 |  |  | no edge shown yet |
-| consensus_gap+pin_value | both | 164-152 | 51.9 | 48.6 | 3.3 | +12.67 | 4.0 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | both | 225-212 | 51.5 | 51.5 | 0.0 | -18.94 | -4.3 |  |  | no edge shown yet |
-| follow_move+money_moving | both | 720-785 | 47.8 | 47.9 | -0.0 | -81.09 | -5.4 |  |  | DROP: below break-even |
-| follow_move+pin_value | both | 233-183 | 56.0 | 49.9 | 6.1 | +35.29 | 8.5 |  |  | PROMOTE: beats break-even and its own base rate |
-| follow_move+sharp_gap | both | 717-793 | 47.5 | 47.7 | -0.2 | -86.77 | -5.7 |  |  | DROP: below break-even |
-| money_level+pin_move | both | 456-399 | 53.3 | 53.5 | -0.2 | -32.66 | -3.8 |  |  | no edge shown yet |
-| money_level+pin_value | both | 324-298 | 52.1 | 50.5 | 1.6 | -15.48 | -2.5 |  |  | no edge shown yet |
-| money_moving+pin_move | both | 484-506 | 48.9 | 47.6 | 1.3 | -1.62 | -0.2 |  |  | no edge shown yet |
-| money_moving+pin_value | both | 293-285 | 50.7 | 48.7 | 2.0 | +1.18 | 0.2 |  |  | no edge shown yet |
-| pin_move+pin_value | both | 297-270 | 52.4 | 49.9 | 2.4 | -4.51 | -0.8 |  |  | no edge shown yet |
-| pin_move+sharp_gap | both | 477-515 | 48.1 | 47.5 | 0.6 | -13.78 | -1.4 |  |  | no edge shown yet |
-| pin_value+sharp_gap | both | 297-293 | 50.3 | 48.7 | 1.6 | -3.38 | -0.6 |  |  | no edge shown yet |
-| follow_move+money_delta | both | 249-329 | 43.1 | 43.3 | -0.2 | -49.6 | -8.6 |  |  | no edge shown yet |
-| money_delta+pin_move | both | 173-193 | 47.3 | 44.5 | 2.8 | +0.83 | 0.2 |  |  | no edge shown yet |
-| money_delta+rlm_quiet | both | 148-221 | 40.1 | 40.3 | -0.2 | -35.41 | -9.6 |  |  | no edge shown yet |
-| follow_move+rlm_ratio | both | 328-441 | 42.7 | 41.5 | 1.1 | -34.06 | -4.4 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_moving+rlm_quiet | both | 256-366 | 41.2 | 40.6 | 0.6 | -27.66 | -4.4 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | both | 322-429 | 42.9 | 41.6 | 1.3 | -28.72 | -3.8 |  |  | no edge shown yet |
-| rlm_quiet+rlm_ratio | both | 212-319 | 39.9 | 39.4 | 0.5 | -21.53 | -4.1 |  |  | no edge shown yet |
-| rlm_quiet+sharp_gap | both | 256-372 | 40.8 | 40.5 | 0.2 | -33.04 | -5.3 |  |  | no edge shown yet |
-| rlm_ratio+sharp_gap | both | 328-441 | 42.7 | 41.5 | 1.1 | -34.06 | -4.4 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_delta+money_level | both | 115-130 | 46.9 | 47.0 | -0.0 | -19.12 | -7.8 |  |  | no edge shown yet |
-| consensus_gap+rlm_quiet | both | 30-52 | 36.6 | 39.4 | -2.8 | -22.41 | -27.3 |  |  | no edge shown yet |
-| consensus_gap+rlm_ratio | both | 30-29 | 50.8 | 39.5 | 11.4 | +0.94 | 1.6 |  |  | PROMOTE: beats break-even and its own base rate |
-| money_delta+rlm_ratio | both | 162-238 | 40.5 | 41.2 | -0.7 | -39.59 | -9.9 |  |  | no edge shown yet |
+| rlm_quiet | both | 463-676 | 40.6 | 41.1 | -0.5 | -82.4 | -7.2 |  |  | no edge shown yet |
+| pin_move | both | 919-905 | 50.4 | 49.4 | 1.0 | -12.75 | -0.7 |  |  | no edge shown yet |
+| money_delta | both | 513-622 | 45.2 | 43.5 | 1.7 | -27.81 | -2.4 |  |  | no edge shown yet |
+| pin_rlm | both | 231-309 | 42.8 | 40.6 | 2.2 | -10.92 | -2.0 |  |  | no edge shown yet |
+| follow_move | both | 1428-1428 | 50.0 | 49.6 | 0.4 | -137.51 | -4.8 |  |  | DROP: below break-even |
+| rlm_ratio | both | 329-447 | 42.4 | 41.5 | 0.9 | -39.15 | -5.0 |  |  | no edge shown yet |
+| money_level | both | 1895-1432 | 57.0 | 55.7 | 1.2 | -135.02 | -4.1 |  |  | DROP: below break-even |
+| sharp_gap | both | 1519-1652 | 47.9 | 48.1 | -0.2 | -210.68 | -6.6 |  |  | DROP: below break-even |
+| money_moving | both | 1525-1648 | 48.1 | 48.3 | -0.2 | -210.85 | -6.6 |  |  | DROP: below break-even |
+| pin_value | both | 645-607 | 51.5 | 49.3 | 2.3 | +4.74 | 0.4 |  |  | no edge shown yet |
+| consensus_gap | both | 546-443 | 55.2 | 54.2 | 1.0 | -42.67 | -4.3 |  |  | no edge shown yet |
+| follow_move+pin_move | both | 678-663 | 50.6 | 49.3 | 1.3 | +3.81 | 0.3 |  |  | no edge shown yet |
+| money_delta+money_moving | both | 386-507 | 43.2 | 42.4 | 0.9 | -32.04 | -3.6 |  |  | no edge shown yet |
+| money_delta+sharp_gap | both | 384-501 | 43.4 | 42.3 | 1.1 | -27.69 | -3.1 |  |  | no edge shown yet |
+| money_moving+sharp_gap | both | 1476-1608 | 47.9 | 48.1 | -0.2 | -199.96 | -6.5 |  |  | DROP: below break-even |
+| consensus_gap+money_level | both | 384-219 | 63.7 | 61.4 | 2.2 | -8.83 | -1.5 |  |  | no edge shown yet |
+| follow_move+rlm_quiet | both | 463-676 | 40.6 | 41.1 | -0.5 | -82.4 | -7.2 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| pin_move+rlm_quiet | both | 241-279 | 46.3 | 42.5 | 3.8 | +30.56 | 5.9 |  |  | no edge shown yet |
+| consensus_gap+follow_move | both | 179-129 | 58.1 | 55.4 | 2.7 | -5.5 | -1.8 |  |  | no edge shown yet |
+| follow_move+money_level | both | 760-567 | 57.3 | 56.2 | 1.1 | -51.57 | -3.9 |  |  | DROP: below break-even |
+| money_level+money_moving | both | 967-831 | 53.8 | 53.3 | 0.5 | -93.09 | -5.2 |  |  | DROP: below break-even |
+| money_level+sharp_gap | both | 961-830 | 53.7 | 53.1 | 0.6 | -94.1 | -5.3 |  |  | DROP: below break-even |
+| consensus_gap+money_moving | both | 228-215 | 51.5 | 52.1 | -0.6 | -22.89 | -5.2 |  |  | no edge shown yet |
+| consensus_gap+pin_move | both | 135-105 | 56.2 | 53.4 | 2.8 | +10.77 | 4.5 |  |  | no edge shown yet |
+| consensus_gap+pin_value | both | 165-154 | 51.7 | 48.6 | 3.2 | +11.54 | 3.6 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | both | 228-217 | 51.2 | 51.5 | -0.3 | -22.24 | -5.0 |  |  | no edge shown yet |
+| follow_move+money_moving | both | 727-794 | 47.8 | 47.9 | -0.1 | -84.9 | -5.6 |  |  | DROP: below break-even |
+| follow_move+pin_value | both | 234-187 | 55.6 | 49.9 | 5.7 | +32.17 | 7.6 |  |  | no edge shown yet |
+| follow_move+sharp_gap | both | 724-802 | 47.4 | 47.7 | -0.2 | -90.58 | -5.9 |  |  | DROP: below break-even |
+| money_level+pin_move | both | 460-404 | 53.2 | 53.5 | -0.3 | -34.1 | -3.9 |  |  | no edge shown yet |
+| money_level+pin_value | both | 327-303 | 51.9 | 50.4 | 1.5 | -17.84 | -2.8 |  |  | no edge shown yet |
+| money_moving+pin_move | both | 487-508 | 48.9 | 47.6 | 1.3 | -0.94 | -0.1 |  |  | no edge shown yet |
+| money_moving+pin_value | both | 295-288 | 50.6 | 48.6 | 2.0 | -0.0 | -0.0 |  |  | no edge shown yet |
+| pin_move+pin_value | both | 300-274 | 52.3 | 49.9 | 2.3 | -5.89 | -1.0 |  |  | no edge shown yet |
+| pin_move+sharp_gap | both | 480-517 | 48.1 | 47.5 | 0.7 | -13.09 | -1.3 |  |  | no edge shown yet |
+| pin_value+sharp_gap | both | 299-296 | 50.3 | 48.7 | 1.5 | -4.56 | -0.8 |  |  | no edge shown yet |
+| follow_move+money_delta | both | 251-331 | 43.1 | 43.3 | -0.2 | -49.73 | -8.5 |  |  | no edge shown yet |
+| money_delta+pin_move | both | 175-195 | 47.3 | 44.5 | 2.8 | +0.61 | 0.2 |  |  | no edge shown yet |
+| money_delta+rlm_quiet | both | 148-222 | 40.0 | 40.3 | -0.3 | -36.41 | -9.8 |  |  | no edge shown yet |
+| follow_move+rlm_ratio | both | 329-447 | 42.4 | 41.5 | 0.9 | -39.15 | -5.0 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_quiet | both | 256-371 | 40.8 | 40.6 | 0.3 | -32.66 | -5.2 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | both | 323-435 | 42.6 | 41.6 | 1.0 | -33.81 | -4.5 |  |  | no edge shown yet |
+| rlm_quiet+rlm_ratio | both | 212-323 | 39.6 | 39.4 | 0.2 | -25.53 | -4.8 |  |  | no edge shown yet |
+| rlm_quiet+sharp_gap | both | 256-377 | 40.4 | 40.5 | -0.1 | -38.04 | -6.0 |  |  | no edge shown yet |
+| rlm_ratio+sharp_gap | both | 329-447 | 42.4 | 41.5 | 0.9 | -39.15 | -5.0 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_delta+money_level | both | 119-131 | 47.6 | 47.0 | 0.6 | -16.54 | -6.6 |  |  | no edge shown yet |
+| consensus_gap+rlm_quiet | both | 30-52 | 36.6 | 39.3 | -2.7 | -22.41 | -27.3 |  |  | no edge shown yet |
+| consensus_gap+rlm_ratio | both | 30-30 | 50.0 | 39.6 | 10.4 | -0.06 | -0.1 |  |  | PROMOTE: beats break-even and its own base rate |
+| money_delta+rlm_ratio | both | 163-240 | 40.4 | 41.2 | -0.7 | -40.68 | -10.1 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | both | 24-31 | 43.6 | 40.2 | 3.4 | -6.15 | -11.2 |  |  | no edge shown yet |
-| money_level+pin_rlm | both | 54-51 | 51.4 | 46.0 | 5.4 | -0.45 | -0.4 |  |  | no edge shown yet |
-| money_moving+pin_rlm | both | 227-297 | 43.3 | 40.6 | 2.7 | -2.99 | -0.6 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | both | 230-308 | 42.8 | 40.6 | 2.2 | -10.83 | -2.0 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| money_level+rlm_ratio | both | 89-95 | 48.4 | 46.5 | 1.9 | -11.63 | -6.3 |  |  | no edge shown yet |
-| consensus_gap+money_delta | both | 56-49 | 53.3 | 40.5 | 12.9 | +28.57 | 27.2 |  |  | PROMOTE: beats break-even and its own base rate |
-| follow_move+pin_rlm | both | 193-226 | 46.1 | 41.2 | 4.8 | +29.99 | 7.2 |  |  | no edge shown yet |
-| money_delta+pin_rlm | both | 115-168 | 40.6 | 40.2 | 0.4 | -24.22 | -8.6 |  |  | no edge shown yet |
-| pin_move+pin_rlm | both | 221-244 | 47.5 | 42.4 | 5.1 | +36.19 | 7.8 |  |  | no edge shown yet |
-| pin_move+rlm_ratio | both | 197-209 | 48.5 | 42.9 | 5.7 | +41.85 | 10.3 |  |  | no edge shown yet |
-| pin_rlm+rlm_quiet | both | 129-168 | 43.4 | 39.2 | 4.3 | +27.55 | 9.3 |  |  | no edge shown yet |
-| pin_rlm+rlm_ratio | both | 193-226 | 46.1 | 41.2 | 4.8 | +29.99 | 7.2 |  |  | no edge shown yet |
-| money_delta+pin_value | both | 110-87 | 55.8 | 47.0 | 8.8 | +33.64 | 17.1 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_value+rlm_quiet | both | 68-66 | 50.7 | 48.3 | 2.5 | +6.41 | 4.8 |  |  | no edge shown yet |
-| pin_value+rlm_ratio | both | 58-42 | 58.0 | 48.0 | 10.0 | +11.37 | 11.4 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_rlm+pin_value | both | 62-55 | 53.0 | 46.2 | 6.8 | +2.77 | 2.4 |  |  | no edge shown yet |
-| rlm_quiet | moneyline | 138-344 | 28.6 | 29.2 | -0.6 | -51.25 | -10.6 |  |  | no edge shown yet |
+| money_level+pin_rlm | both | 55-51 | 51.9 | 46.1 | 5.8 | +0.46 | 0.4 |  |  | no edge shown yet |
+| money_moving+pin_rlm | both | 228-298 | 43.3 | 40.6 | 2.7 | -3.08 | -0.6 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | both | 231-309 | 42.8 | 40.6 | 2.2 | -10.92 | -2.0 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| money_level+rlm_ratio | both | 90-97 | 48.1 | 46.5 | 1.7 | -12.72 | -6.8 |  |  | no edge shown yet |
+| consensus_gap+money_delta | both | 57-50 | 53.3 | 40.6 | 12.7 | +28.44 | 26.6 |  |  | PROMOTE: beats break-even and its own base rate |
+| follow_move+pin_rlm | both | 194-227 | 46.1 | 41.2 | 4.9 | +29.9 | 7.1 |  |  | no edge shown yet |
+| money_delta+pin_rlm | both | 116-168 | 40.8 | 40.2 | 0.6 | -23.31 | -8.2 |  |  | no edge shown yet |
+| pin_move+pin_rlm | both | 222-244 | 47.6 | 42.4 | 5.2 | +37.1 | 8.0 |  |  | no edge shown yet |
+| pin_move+rlm_ratio | both | 198-210 | 48.5 | 42.9 | 5.6 | +41.76 | 10.2 |  |  | no edge shown yet |
+| pin_rlm+rlm_quiet | both | 129-169 | 43.3 | 39.1 | 4.2 | +26.55 | 8.9 |  |  | no edge shown yet |
+| pin_rlm+rlm_ratio | both | 194-227 | 46.1 | 41.2 | 4.9 | +29.9 | 7.1 |  |  | no edge shown yet |
+| money_delta+pin_value | both | 112-88 | 56.0 | 47.1 | 8.9 | +34.47 | 17.2 |  |  | PROMOTE: beats break-even and its own base rate |
+| pin_value+rlm_quiet | both | 68-66 | 50.7 | 48.4 | 2.4 | +6.41 | 4.8 |  |  | no edge shown yet |
+| pin_value+rlm_ratio | both | 58-43 | 57.4 | 48.1 | 9.4 | +10.37 | 10.3 |  |  | PROMOTE: beats break-even and its own base rate |
+| pin_rlm+pin_value | both | 62-55 | 53.0 | 46.3 | 6.7 | +2.77 | 2.4 |  |  | no edge shown yet |
+| rlm_quiet | moneyline | 138-348 | 28.4 | 29.1 | -0.7 | -55.25 | -11.4 |  |  | no edge shown yet |
 | rlm_quiet | spread | 105-110 | 48.8 | 51.1 | -2.3 | -12.38 | -5.8 |  |  | no edge shown yet |
-| rlm_quiet | total | 219-216 | 50.3 | 49.5 | 0.9 | -13.72 | -3.2 |  |  | no edge shown yet |
-| pin_move | moneyline | 219-237 | 48.0 | 47.0 | 1.0 | +18.02 | 4.0 |  |  | no edge shown yet |
-| pin_move | spread | 336-325 | 50.8 | 50.3 | 0.5 | -18.5 | -2.8 |  |  | no edge shown yet |
-| pin_move | total | 357-334 | 51.7 | 50.0 | 1.7 | -9.28 | -1.3 |  |  | no edge shown yet |
-| money_delta | moneyline | 118-256 | 31.6 | 30.3 | 1.2 | -23.28 | -6.2 |  |  | no edge shown yet |
-| money_delta | spread | 159-167 | 48.8 | 50.7 | -1.9 | -22.61 | -6.9 |  |  | no edge shown yet |
-| money_delta | total | 228-194 | 54.0 | 49.6 | 4.5 | +15.13 | 3.6 |  |  | no edge shown yet |
-| pin_rlm | moneyline | 67-181 | 27.0 | 29.8 | -2.8 | -33.3 | -13.4 |  |  | DROP: below break-even |
+| rlm_quiet | total | 220-218 | 50.2 | 49.6 | 0.6 | -14.77 | -3.4 |  |  | no edge shown yet |
+| pin_move | moneyline | 220-239 | 47.9 | 47.0 | 0.9 | +16.69 | 3.6 |  |  | no edge shown yet |
+| pin_move | spread | 340-328 | 50.9 | 50.3 | 0.6 | -17.94 | -2.7 |  |  | no edge shown yet |
+| pin_move | total | 359-338 | 51.5 | 50.0 | 1.5 | -11.5 | -1.6 |  |  | no edge shown yet |
+| money_delta | moneyline | 119-257 | 31.6 | 30.2 | 1.5 | -22.68 | -6.0 |  |  | no edge shown yet |
+| money_delta | spread | 163-170 | 48.9 | 50.7 | -1.7 | -21.98 | -6.6 |  |  | no edge shown yet |
+| money_delta | total | 231-195 | 54.2 | 49.7 | 4.5 | +16.86 | 4.0 |  |  | no edge shown yet |
+| pin_rlm | moneyline | 67-182 | 26.9 | 29.7 | -2.8 | -34.3 | -13.8 |  |  | DROP: below break-even |
 | pin_rlm | spread | 43-34 | 55.8 | 50.6 | 5.2 | +5.0 | 6.5 |  |  | no edge shown yet |
-| pin_rlm | total | 120-93 | 56.3 | 49.5 | 6.8 | +17.48 | 8.2 |  |  | no edge shown yet |
-| follow_move | moneyline | 486-517 | 48.5 | 48.7 | -0.2 | -87.49 | -8.7 |  |  | DROP: below break-even |
-| follow_move | spread | 413-405 | 50.5 | 50.3 | 0.2 | -25.1 | -3.1 |  |  | no edge shown yet |
-| follow_move | total | 516-489 | 51.3 | 49.9 | 1.4 | -18.64 | -1.9 |  |  | no edge shown yet |
-| rlm_ratio | moneyline | 88-227 | 27.9 | 29.6 | -1.6 | -40.21 | -12.8 |  |  | DROP: below break-even |
+| pin_rlm | total | 121-93 | 56.5 | 49.6 | 6.9 | +18.38 | 8.6 |  |  | no edge shown yet |
+| follow_move | moneyline | 488-523 | 48.3 | 48.6 | -0.3 | -92.88 | -9.2 |  |  | DROP: below break-even |
+| follow_move | spread | 421-407 | 50.8 | 50.3 | 0.5 | -19.8 | -2.4 |  |  | no edge shown yet |
+| follow_move | total | 519-498 | 51.0 | 50.0 | 1.1 | -24.83 | -2.4 |  |  | no edge shown yet |
+| rlm_ratio | moneyline | 88-230 | 27.7 | 29.4 | -1.8 | -43.21 | -13.6 |  |  | DROP: below break-even |
 | rlm_ratio | spread | 56-55 | 50.5 | 50.7 | -0.3 | -3.92 | -3.5 |  |  | no edge shown yet |
-| rlm_ratio | total | 184-159 | 53.6 | 49.5 | 4.1 | +10.07 | 2.9 |  |  | no edge shown yet |
-| money_level | moneyline | 750-331 | 69.4 | 67.5 | 1.8 | -60.06 | -5.6 |  |  | DROP: below break-even |
-| money_level | spread | 546-494 | 52.5 | 49.5 | 3.0 | -1.93 | -0.2 |  |  | no edge shown yet |
-| money_level | total | 578-594 | 49.3 | 50.4 | -1.1 | -75.11 | -6.4 |  |  | DROP: below break-even |
-| sharp_gap | moneyline | 425-572 | 42.6 | 44.2 | -1.6 | -122.53 | -12.3 |  |  | DROP: below break-even |
-| sharp_gap | spread | 510-512 | 49.9 | 49.9 | 0.0 | -51.17 | -5.0 |  |  | DROP: below break-even |
-| sharp_gap | total | 566-552 | 50.6 | 49.9 | 0.7 | -36.2 | -3.2 |  |  | no edge shown yet |
-| money_moving | moneyline | 430-563 | 43.3 | 44.8 | -1.5 | -118.74 | -12.0 |  |  | DROP: below break-even |
-| money_moving | spread | 514-508 | 50.3 | 49.9 | 0.4 | -43.5 | -4.3 |  |  | no edge shown yet |
-| money_moving | total | 563-561 | 50.1 | 49.9 | 0.2 | -47.84 | -4.3 |  |  | no edge shown yet |
-| pin_value | moneyline | 26-62 | 29.5 | 38.8 | -9.3 | +2.43 | 2.8 |  |  | no edge shown yet |
-| pin_value | spread | 281-262 | 51.7 | 50.0 | 1.8 | -17.88 | -3.3 |  |  | no edge shown yet |
-| pin_value | total | 333-277 | 54.6 | 50.1 | 4.5 | +21.71 | 3.6 |  |  | no edge shown yet |
-| consensus_gap | moneyline | 292-237 | 55.2 | 57.6 | -2.4 | -57.41 | -10.9 |  |  | no edge shown yet |
-| consensus_gap | spread | 101-86 | 54.0 | 49.7 | 4.3 | +1.16 | 0.6 |  |  | no edge shown yet |
-| consensus_gap | total | 145-111 | 56.6 | 50.2 | 6.5 | +18.47 | 7.2 |  |  | no edge shown yet |
-| consensus_gap+money_level | moneyline | 244-102 | 70.5 | 69.4 | 1.1 | -11.35 | -3.3 |  |  | no edge shown yet |
-| follow_move+pin_move | moneyline | 178-190 | 48.4 | 46.9 | 1.5 | +19.77 | 5.4 |  |  | no edge shown yet |
-| follow_move+rlm_quiet | moneyline | 138-344 | 28.6 | 29.2 | -0.6 | -51.25 | -10.6 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| pin_move+rlm_quiet | moneyline | 73-116 | 38.6 | 29.3 | 9.3 | +38.15 | 20.2 |  |  | no edge shown yet |
-| consensus_gap+follow_move | moneyline | 94-75 | 55.6 | 59.5 | -3.9 | -26.32 | -15.6 |  |  | no edge shown yet |
-| follow_move+money_level | moneyline | 310-146 | 68.0 | 67.6 | 0.4 | -37.32 | -8.2 |  |  | DROP: below break-even |
-| money_moving+sharp_gap | moneyline | 402-546 | 42.4 | 44.1 | -1.7 | -111.75 | -11.8 |  |  | DROP: below break-even |
-| follow_move+money_moving | moneyline | 206-295 | 41.1 | 43.6 | -2.4 | -60.28 | -12.0 |  |  | DROP: below break-even |
-| follow_move+sharp_gap | moneyline | 200-295 | 40.4 | 42.9 | -2.5 | -60.73 | -12.3 |  |  | DROP: below break-even |
-| money_level+money_moving | moneyline | 287-173 | 62.4 | 63.0 | -0.6 | -46.37 | -10.1 |  |  | DROP: below break-even |
-| money_level+sharp_gap | moneyline | 280-172 | 61.9 | 62.6 | -0.6 | -48.28 | -10.7 |  |  | DROP: below break-even |
-| follow_move+rlm_ratio | moneyline | 88-227 | 27.9 | 29.6 | -1.6 | -40.21 | -12.8 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_moving+rlm_quiet | moneyline | 75-200 | 27.3 | 28.9 | -1.7 | -28.43 | -10.3 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | moneyline | 86-219 | 28.2 | 29.6 | -1.4 | -35.23 | -11.6 |  |  | DROP: below break-even |
-| rlm_quiet+rlm_ratio | moneyline | 70-189 | 27.0 | 28.6 | -1.6 | -22.51 | -8.7 |  |  | no edge shown yet |
-| rlm_quiet+sharp_gap | moneyline | 77-200 | 27.8 | 28.8 | -1.0 | -25.95 | -9.4 |  |  | no edge shown yet |
-| rlm_ratio+sharp_gap | moneyline | 88-227 | 27.9 | 29.6 | -1.6 | -40.21 | -12.8 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| consensus_gap+money_moving | moneyline | 107-119 | 47.3 | 54.0 | -6.6 | -33.03 | -14.6 |  |  | DROP: below break-even |
-| consensus_gap+rlm_quiet | moneyline | 6-37 | 14.0 | 29.6 | -15.7 | -28.97 | -67.4 |  |  | INVERT candidate: wrong well beyond its base rate |
-| consensus_gap+rlm_ratio | moneyline | 6-23 | 20.7 | 28.6 | -7.9 | -14.49 | -50.0 |  |  | keep collecting (29/30) |
-| consensus_gap+sharp_gap | moneyline | 104-119 | 46.6 | 53.0 | -6.3 | -32.98 | -14.8 |  |  | DROP: below break-even |
-| consensus_gap+pin_rlm | moneyline | 7-20 | 25.9 | 30.2 | -4.3 | -10.3 | -38.1 |  |  | keep collecting (27/30) |
-| money_level+pin_rlm | moneyline | 10-19 | 34.5 | 36.0 | -1.5 | -8.58 | -29.6 |  |  | keep collecting (29/30) |
-| money_moving+pin_rlm | moneyline | 66-173 | 27.6 | 29.7 | -2.1 | -26.6 | -11.1 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | moneyline | 67-181 | 27.0 | 29.8 | -2.8 | -33.3 | -13.4 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| consensus_gap+pin_value | moneyline | 14-27 | 34.1 | 39.1 | -4.9 | +5.94 | 14.5 |  |  | no edge shown yet |
-| money_level+rlm_ratio | moneyline | 13-29 | 31.0 | 34.7 | -3.8 | -14.69 | -35.0 |  |  | DROP: below break-even |
-| consensus_gap+pin_move | moneyline | 56-34 | 62.2 | 58.6 | 3.7 | +12.12 | 13.5 |  |  | no edge shown yet |
-| money_level+pin_move | moneyline | 112-73 | 60.5 | 65.8 | -5.3 | -16.54 | -8.9 |  |  | DROP: below break-even |
-| consensus_gap+money_delta | moneyline | 17-34 | 33.3 | 30.3 | 3.0 | +8.66 | 17.0 |  |  | no edge shown yet |
-| follow_move+money_delta | moneyline | 60-151 | 28.4 | 31.5 | -3.0 | -44.94 | -21.3 |  |  | DROP: below break-even |
-| follow_move+pin_rlm | moneyline | 59-121 | 32.8 | 29.8 | 3.0 | +11.88 | 6.6 |  |  | no edge shown yet |
-| money_delta+money_moving | moneyline | 102-236 | 30.2 | 30.0 | 0.2 | -20.72 | -6.1 |  |  | no edge shown yet |
-| money_delta+pin_move | moneyline | 35-73 | 32.4 | 31.0 | 1.4 | -4.98 | -4.6 |  |  | no edge shown yet |
-| money_delta+pin_rlm | moneyline | 34-105 | 24.5 | 30.2 | -5.7 | -35.48 | -25.5 |  |  | DROP: below break-even |
-| money_delta+rlm_quiet | moneyline | 48-125 | 27.7 | 29.4 | -1.6 | -31.64 | -18.3 |  |  | DROP: below break-even |
-| money_delta+rlm_ratio | moneyline | 46-132 | 25.8 | 30.3 | -4.5 | -39.99 | -22.5 |  |  | DROP: below break-even |
-| money_delta+sharp_gap | moneyline | 103-233 | 30.7 | 29.9 | 0.8 | -16.68 | -5.0 |  |  | no edge shown yet |
-| money_moving+pin_move | moneyline | 95-146 | 39.4 | 40.2 | -0.7 | +5.11 | 2.1 |  |  | no edge shown yet |
-| pin_move+pin_rlm | moneyline | 58-117 | 33.1 | 30.1 | 3.1 | +13.72 | 7.8 |  |  | no edge shown yet |
-| pin_move+rlm_ratio | moneyline | 51-93 | 35.4 | 30.1 | 5.3 | +23.96 | 16.6 |  |  | no edge shown yet |
-| pin_move+sharp_gap | moneyline | 92-151 | 37.9 | 39.5 | -1.7 | +0.55 | 0.2 |  |  | no edge shown yet |
-| pin_rlm+rlm_quiet | moneyline | 48-101 | 32.2 | 28.6 | 3.6 | +19.91 | 13.4 |  |  | no edge shown yet |
-| pin_rlm+rlm_ratio | moneyline | 59-121 | 32.8 | 29.8 | 3.0 | +11.88 | 6.6 |  |  | no edge shown yet |
-| follow_move+pin_value | moneyline | 5-14 | 26.3 | 44.4 | -18.1 | +0.94 | 4.9 |  |  | keep collecting (19/30) |
-| pin_value+rlm_quiet | moneyline | 3-8 | 27.3 | 28.6 | -1.4 | +5.6 | 50.9 |  |  | keep collecting (11/30) |
-| money_delta+money_level | moneyline | 21-30 | 41.2 | 35.3 | 5.8 | -4.21 | -8.3 |  |  | no edge shown yet |
-| money_level+pin_value | moneyline | 8-14 | 36.4 | 61.7 | -25.3 | -9.06 | -41.2 |  |  | keep collecting (22/30) |
-| pin_move+pin_value | moneyline | 8-18 | 30.8 | 45.1 | -14.3 | -9.13 | -35.1 |  |  | keep collecting (26/30) |
-| money_delta+pin_value | moneyline | 7-21 | 25.0 | 28.6 | -3.6 | +7.38 | 26.4 |  |  | keep collecting (28/30) |
-| money_moving+pin_value | moneyline | 13-36 | 26.5 | 34.7 | -8.2 | +2.14 | 4.4 |  |  | no edge shown yet |
-| pin_value+sharp_gap | moneyline | 13-38 | 25.5 | 36.2 | -10.7 | +0.14 | 0.3 |  |  | no edge shown yet |
-| pin_rlm+pin_value | moneyline | 3-17 | 15.0 | 28.6 | -13.6 | -12.36 | -61.8 |  |  | keep collecting (20/30) |
-| pin_value+rlm_ratio | moneyline | 2-7 | 22.2 | 28.6 | -6.4 | -4.0 | -44.4 |  |  | keep collecting (9/30) |
-| follow_move+pin_move | spread | 226-211 | 51.7 | 50.4 | 1.3 | -3.6 | -0.8 |  |  | no edge shown yet |
-| money_moving+sharp_gap | spread | 508-506 | 50.1 | 49.9 | 0.2 | -46.92 | -4.6 |  |  | DROP: below break-even |
+| rlm_ratio | total | 185-162 | 53.3 | 49.7 | 3.7 | +7.98 | 2.3 |  |  | no edge shown yet |
+| money_level | moneyline | 757-333 | 69.4 | 67.6 | 1.8 | -59.68 | -5.5 |  |  | DROP: below break-even |
+| money_level | spread | 555-498 | 52.7 | 49.5 | 3.2 | +2.23 | 0.2 |  |  | no edge shown yet |
+| money_level | total | 583-601 | 49.2 | 50.3 | -1.1 | -77.57 | -6.6 |  |  | DROP: below break-even |
+| sharp_gap | moneyline | 429-576 | 42.7 | 44.2 | -1.5 | -124.09 | -12.3 |  |  | DROP: below break-even |
+| sharp_gap | spread | 518-517 | 50.0 | 49.8 | 0.2 | -48.89 | -4.7 |  |  | DROP: below break-even |
+| sharp_gap | total | 572-559 | 50.6 | 49.9 | 0.6 | -37.69 | -3.3 |  |  | no edge shown yet |
+| money_moving | moneyline | 434-567 | 43.4 | 44.8 | -1.4 | -120.3 | -12.0 |  |  | DROP: below break-even |
+| money_moving | spread | 522-513 | 50.4 | 49.9 | 0.6 | -41.22 | -4.0 |  |  | no edge shown yet |
+| money_moving | total | 569-568 | 50.0 | 49.9 | 0.1 | -49.33 | -4.3 |  |  | DROP: below break-even |
+| pin_value | moneyline | 26-62 | 29.5 | 38.8 | -9.2 | +2.43 | 2.8 |  |  | no edge shown yet |
+| pin_value | spread | 283-264 | 51.7 | 50.0 | 1.8 | -18.13 | -3.3 |  |  | no edge shown yet |
+| pin_value | total | 336-281 | 54.5 | 50.1 | 4.4 | +20.44 | 3.3 |  |  | no edge shown yet |
+| consensus_gap | moneyline | 298-239 | 55.5 | 57.8 | -2.3 | -57.04 | -10.6 |  |  | no edge shown yet |
+| consensus_gap | spread | 101-90 | 52.9 | 49.7 | 3.2 | -2.84 | -1.5 |  |  | no edge shown yet |
+| consensus_gap | total | 147-114 | 56.3 | 50.1 | 6.2 | +17.21 | 6.6 |  |  | no edge shown yet |
+| consensus_gap+money_level | moneyline | 250-103 | 70.8 | 69.6 | 1.3 | -9.98 | -2.8 |  |  | no edge shown yet |
+| follow_move+pin_move | moneyline | 178-192 | 48.1 | 46.9 | 1.2 | +17.77 | 4.8 |  |  | no edge shown yet |
+| follow_move+rlm_quiet | moneyline | 138-348 | 28.4 | 29.1 | -0.7 | -55.25 | -11.4 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| pin_move+rlm_quiet | moneyline | 73-117 | 38.4 | 29.2 | 9.3 | +37.15 | 19.6 |  |  | no edge shown yet |
+| consensus_gap+follow_move | moneyline | 95-76 | 55.6 | 59.7 | -4.1 | -26.72 | -15.6 |  |  | no edge shown yet |
+| follow_move+money_level | moneyline | 312-148 | 67.8 | 67.7 | 0.1 | -38.72 | -8.4 |  |  | DROP: below break-even |
+| money_moving+sharp_gap | moneyline | 406-550 | 42.5 | 44.1 | -1.6 | -113.31 | -11.9 |  |  | DROP: below break-even |
+| follow_move+money_moving | moneyline | 208-299 | 41.0 | 43.5 | -2.5 | -63.67 | -12.6 |  |  | DROP: below break-even |
+| follow_move+sharp_gap | moneyline | 202-299 | 40.3 | 42.8 | -2.5 | -64.12 | -12.8 |  |  | DROP: below break-even |
+| money_level+money_moving | moneyline | 290-174 | 62.5 | 63.1 | -0.6 | -46.53 | -10.0 |  |  | DROP: below break-even |
+| money_level+sharp_gap | moneyline | 283-173 | 62.1 | 62.6 | -0.6 | -48.44 | -10.6 |  |  | DROP: below break-even |
+| follow_move+rlm_ratio | moneyline | 88-230 | 27.7 | 29.4 | -1.8 | -43.21 | -13.6 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_quiet | moneyline | 75-203 | 27.0 | 28.8 | -1.8 | -31.43 | -11.3 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | moneyline | 86-222 | 27.9 | 29.5 | -1.5 | -38.23 | -12.4 |  |  | DROP: below break-even |
+| rlm_quiet+rlm_ratio | moneyline | 70-191 | 26.8 | 28.5 | -1.7 | -24.51 | -9.4 |  |  | no edge shown yet |
+| rlm_quiet+sharp_gap | moneyline | 77-203 | 27.5 | 28.6 | -1.1 | -28.95 | -10.3 |  |  | no edge shown yet |
+| rlm_ratio+sharp_gap | moneyline | 88-230 | 27.7 | 29.4 | -1.8 | -43.21 | -13.6 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+money_moving | moneyline | 109-119 | 47.8 | 54.2 | -6.3 | -32.19 | -14.1 |  |  | DROP: below break-even |
+| consensus_gap+rlm_quiet | moneyline | 6-37 | 14.0 | 29.5 | -15.5 | -28.97 | -67.4 |  |  | INVERT candidate: wrong well beyond its base rate |
+| consensus_gap+rlm_ratio | moneyline | 6-23 | 20.7 | 28.5 | -7.8 | -14.49 | -50.0 |  |  | keep collecting (29/30) |
+| consensus_gap+sharp_gap | moneyline | 106-119 | 47.1 | 53.2 | -6.0 | -32.15 | -14.3 |  |  | DROP: below break-even |
+| consensus_gap+pin_rlm | moneyline | 7-20 | 25.9 | 30.1 | -4.1 | -10.3 | -38.1 |  |  | keep collecting (27/30) |
+| money_level+pin_rlm | moneyline | 10-19 | 34.5 | 35.9 | -1.4 | -8.58 | -29.6 |  |  | keep collecting (29/30) |
+| money_moving+pin_rlm | moneyline | 66-174 | 27.5 | 29.6 | -2.1 | -27.6 | -11.5 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | moneyline | 67-182 | 26.9 | 29.7 | -2.8 | -34.3 | -13.8 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| consensus_gap+pin_value | moneyline | 14-27 | 34.1 | 39.0 | -4.8 | +5.94 | 14.5 |  |  | no edge shown yet |
+| money_level+rlm_ratio | moneyline | 13-30 | 30.2 | 34.5 | -4.3 | -15.69 | -36.5 |  |  | DROP: below break-even |
+| consensus_gap+pin_move | moneyline | 56-35 | 61.5 | 58.7 | 2.8 | +11.12 | 12.2 |  |  | no edge shown yet |
+| money_level+pin_move | moneyline | 112-74 | 60.2 | 66.0 | -5.8 | -17.54 | -9.4 |  |  | DROP: below break-even |
+| consensus_gap+money_delta | moneyline | 17-34 | 33.3 | 30.2 | 3.2 | +8.66 | 17.0 |  |  | no edge shown yet |
+| follow_move+money_delta | moneyline | 60-152 | 28.3 | 31.3 | -3.0 | -45.94 | -21.7 |  |  | DROP: below break-even |
+| follow_move+pin_rlm | moneyline | 59-122 | 32.6 | 29.7 | 2.9 | +10.88 | 6.0 |  |  | no edge shown yet |
+| money_delta+money_moving | moneyline | 103-237 | 30.3 | 29.9 | 0.4 | -20.12 | -5.9 |  |  | no edge shown yet |
+| money_delta+pin_move | moneyline | 35-73 | 32.4 | 30.9 | 1.5 | -4.98 | -4.6 |  |  | no edge shown yet |
+| money_delta+pin_rlm | moneyline | 34-105 | 24.5 | 30.0 | -5.6 | -35.48 | -25.5 |  |  | DROP: below break-even |
+| money_delta+rlm_quiet | moneyline | 48-126 | 27.6 | 29.2 | -1.6 | -32.64 | -18.8 |  |  | DROP: below break-even |
+| money_delta+rlm_ratio | moneyline | 46-133 | 25.7 | 30.2 | -4.5 | -40.99 | -22.9 |  |  | DROP: below break-even |
+| money_delta+sharp_gap | moneyline | 104-234 | 30.8 | 29.8 | 1.0 | -16.08 | -4.8 |  |  | no edge shown yet |
+| money_moving+pin_move | moneyline | 95-146 | 39.4 | 40.1 | -0.7 | +5.11 | 2.1 |  |  | no edge shown yet |
+| pin_move+pin_rlm | moneyline | 58-117 | 33.1 | 30.0 | 3.2 | +13.72 | 7.8 |  |  | no edge shown yet |
+| pin_move+rlm_ratio | moneyline | 51-93 | 35.4 | 30.0 | 5.4 | +23.96 | 16.6 |  |  | no edge shown yet |
+| pin_move+sharp_gap | moneyline | 92-151 | 37.9 | 39.5 | -1.6 | +0.55 | 0.2 |  |  | no edge shown yet |
+| pin_rlm+rlm_quiet | moneyline | 48-102 | 32.0 | 28.5 | 3.5 | +18.91 | 12.6 |  |  | no edge shown yet |
+| pin_rlm+rlm_ratio | moneyline | 59-122 | 32.6 | 29.7 | 2.9 | +10.88 | 6.0 |  |  | no edge shown yet |
+| follow_move+pin_value | moneyline | 5-14 | 26.3 | 44.3 | -18.0 | +0.94 | 4.9 |  |  | keep collecting (19/30) |
+| pin_value+rlm_quiet | moneyline | 3-8 | 27.3 | 28.5 | -1.2 | +5.6 | 50.9 |  |  | keep collecting (11/30) |
+| money_delta+money_level | moneyline | 21-30 | 41.2 | 35.2 | 5.9 | -4.21 | -8.3 |  |  | no edge shown yet |
+| money_level+pin_value | moneyline | 8-14 | 36.4 | 61.7 | -25.4 | -9.06 | -41.2 |  |  | keep collecting (22/30) |
+| pin_move+pin_value | moneyline | 8-18 | 30.8 | 45.0 | -14.3 | -9.13 | -35.1 |  |  | keep collecting (26/30) |
+| money_delta+pin_value | moneyline | 7-21 | 25.0 | 28.5 | -3.5 | +7.38 | 26.4 |  |  | keep collecting (28/30) |
+| money_moving+pin_value | moneyline | 13-36 | 26.5 | 34.6 | -8.1 | +2.14 | 4.4 |  |  | no edge shown yet |
+| pin_value+sharp_gap | moneyline | 13-38 | 25.5 | 36.1 | -10.6 | +0.14 | 0.3 |  |  | no edge shown yet |
+| pin_rlm+pin_value | moneyline | 3-17 | 15.0 | 28.5 | -13.5 | -12.36 | -61.8 |  |  | keep collecting (20/30) |
+| pin_value+rlm_ratio | moneyline | 2-7 | 22.2 | 28.5 | -6.3 | -4.0 | -44.4 |  |  | keep collecting (9/30) |
+| follow_move+pin_move | spread | 229-212 | 51.9 | 50.4 | 1.5 | -1.91 | -0.4 |  |  | no edge shown yet |
+| money_moving+sharp_gap | spread | 516-511 | 50.2 | 49.9 | 0.4 | -44.63 | -4.3 |  |  | no edge shown yet |
 | follow_move+rlm_quiet | spread | 105-110 | 48.8 | 51.1 | -2.3 | -12.38 | -5.8 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| money_level+money_moving | spread | 396-370 | 51.7 | 49.6 | 2.1 | -12.65 | -1.7 |  |  | no edge shown yet |
-| money_level+sharp_gap | spread | 397-375 | 51.4 | 49.6 | 1.8 | -16.82 | -2.2 |  |  | no edge shown yet |
+| money_level+money_moving | spread | 404-374 | 51.9 | 49.6 | 2.3 | -9.37 | -1.2 |  |  | no edge shown yet |
+| money_level+sharp_gap | spread | 405-379 | 51.7 | 49.6 | 2.1 | -13.54 | -1.7 |  |  | no edge shown yet |
 | pin_move+rlm_quiet | spread | 59-64 | 48.0 | 51.2 | -3.2 | -9.23 | -7.5 |  |  | no edge shown yet |
-| consensus_gap+pin_value | spread | 72-62 | 53.7 | 49.8 | 3.9 | +0.19 | 0.1 |  |  | no edge shown yet |
-| follow_move+money_level | spread | 185-163 | 53.2 | 49.9 | 3.2 | +6.11 | 1.8 |  |  | no edge shown yet |
-| follow_move+money_moving | spread | 200-185 | 51.9 | 50.3 | 1.7 | -2.35 | -0.6 |  |  | no edge shown yet |
-| follow_move+sharp_gap | spread | 198-189 | 51.2 | 50.3 | 0.9 | -8.17 | -2.1 |  |  | no edge shown yet |
-| money_level+pin_move | spread | 164-145 | 53.1 | 49.9 | 3.2 | +3.19 | 1.0 |  |  | no edge shown yet |
-| money_moving+pin_move | spread | 176-160 | 52.4 | 50.2 | 2.2 | -0.89 | -0.3 |  |  | no edge shown yet |
-| pin_move+sharp_gap | spread | 174-161 | 51.9 | 50.2 | 1.8 | -3.71 | -1.1 |  |  | no edge shown yet |
-| money_delta+money_level | spread | 49-52 | 48.5 | 50.2 | -1.7 | -7.88 | -7.8 |  |  | no edge shown yet |
-| money_delta+money_moving | spread | 101-112 | 47.4 | 50.6 | -3.1 | -20.84 | -9.8 |  |  | no edge shown yet |
-| money_delta+sharp_gap | spread | 98-110 | 47.1 | 50.5 | -3.4 | -21.53 | -10.4 |  |  | DROP: below break-even |
-| consensus_gap+money_level | spread | 47-39 | 54.7 | 49.2 | 5.4 | +1.49 | 1.7 |  |  | no edge shown yet |
-| consensus_gap+money_moving | spread | 46-43 | 51.7 | 49.7 | 2.0 | -3.2 | -3.6 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | spread | 47-43 | 52.2 | 49.7 | 2.6 | -2.37 | -2.6 |  |  | no edge shown yet |
-| money_level+pin_value | spread | 133-120 | 52.6 | 49.5 | 3.1 | -5.12 | -2.0 |  |  | no edge shown yet |
-| money_moving+pin_value | spread | 129-127 | 50.4 | 49.8 | 0.5 | -15.02 | -5.9 |  |  | no edge shown yet |
-| pin_value+sharp_gap | spread | 130-128 | 50.4 | 49.8 | 0.6 | -15.18 | -5.9 |  |  | no edge shown yet |
-| follow_move+money_delta | spread | 68-69 | 49.6 | 50.9 | -1.3 | -6.61 | -4.8 |  |  | no edge shown yet |
+| consensus_gap+pin_value | spread | 72-63 | 53.3 | 49.8 | 3.5 | -0.81 | -0.6 |  |  | no edge shown yet |
+| follow_move+money_level | spread | 189-163 | 53.7 | 49.9 | 3.8 | +9.71 | 2.8 |  |  | no edge shown yet |
+| follow_move+money_moving | spread | 203-185 | 52.3 | 50.3 | 2.0 | +0.38 | 0.1 |  |  | no edge shown yet |
+| follow_move+sharp_gap | spread | 201-189 | 51.5 | 50.3 | 1.3 | -5.44 | -1.4 |  |  | no edge shown yet |
+| money_level+pin_move | spread | 166-145 | 53.4 | 49.9 | 3.5 | +4.97 | 1.6 |  |  | no edge shown yet |
+| money_moving+pin_move | spread | 178-160 | 52.7 | 50.2 | 2.5 | +0.89 | 0.3 |  |  | no edge shown yet |
+| pin_move+sharp_gap | spread | 176-161 | 52.2 | 50.2 | 2.0 | -1.93 | -0.6 |  |  | no edge shown yet |
+| money_delta+money_level | spread | 52-52 | 50.0 | 50.2 | -0.2 | -5.22 | -5.0 |  |  | no edge shown yet |
+| money_delta+money_moving | spread | 104-113 | 47.9 | 50.6 | -2.6 | -19.18 | -8.8 |  |  | no edge shown yet |
+| money_delta+sharp_gap | spread | 101-111 | 47.6 | 50.5 | -2.9 | -19.86 | -9.4 |  |  | no edge shown yet |
+| consensus_gap+money_level | spread | 47-42 | 52.8 | 49.2 | 3.6 | -1.51 | -1.7 |  |  | no edge shown yet |
+| consensus_gap+money_moving | spread | 46-46 | 50.0 | 49.6 | 0.4 | -6.2 | -6.7 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | spread | 47-46 | 50.5 | 49.6 | 0.9 | -5.37 | -5.8 |  |  | no edge shown yet |
+| money_level+pin_value | spread | 134-121 | 52.5 | 49.5 | 3.1 | -5.25 | -2.1 |  |  | no edge shown yet |
+| money_moving+pin_value | spread | 130-128 | 50.4 | 49.8 | 0.6 | -15.15 | -5.9 |  |  | no edge shown yet |
+| pin_value+sharp_gap | spread | 131-129 | 50.4 | 49.8 | 0.6 | -15.31 | -5.9 |  |  | no edge shown yet |
+| follow_move+money_delta | spread | 69-69 | 50.0 | 50.9 | -0.9 | -5.64 | -4.1 |  |  | no edge shown yet |
 | follow_move+rlm_ratio | spread | 56-55 | 50.5 | 50.7 | -0.3 | -3.92 | -3.5 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_delta+rlm_ratio | spread | 22-28 | 44.0 | 50.9 | -6.9 | -8.03 | -16.1 |  |  | no edge shown yet |
+| money_delta+rlm_ratio | spread | 22-28 | 44.0 | 51.0 | -7.0 | -8.03 | -16.1 |  |  | no edge shown yet |
 | money_moving+rlm_ratio | spread | 56-55 | 50.5 | 50.7 | -0.3 | -3.92 | -3.5 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | rlm_ratio+sharp_gap | spread | 56-55 | 50.5 | 50.7 | -0.3 | -3.92 | -3.5 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+pin_value | spread | 85-61 | 58.2 | 50.3 | 7.9 | +13.72 | 9.4 |  |  | no edge shown yet |
-| pin_move+pin_value | spread | 125-115 | 52.1 | 50.3 | 1.8 | -5.7 | -2.4 |  |  | no edge shown yet |
-| consensus_gap+pin_move | spread | 34-31 | 52.3 | 50.1 | 2.2 | -1.42 | -2.2 |  |  | no edge shown yet |
+| follow_move+pin_value | spread | 86-61 | 58.5 | 50.3 | 8.2 | +14.6 | 9.9 |  |  | no edge shown yet |
+| pin_move+pin_value | spread | 127-115 | 52.5 | 50.3 | 2.2 | -3.95 | -1.6 |  |  | no edge shown yet |
+| consensus_gap+pin_move | spread | 34-32 | 51.5 | 50.1 | 1.4 | -2.42 | -3.7 |  |  | no edge shown yet |
 | consensus_gap+follow_move | spread | 28-15 | 65.1 | 49.9 | 15.2 | +9.29 | 21.6 |  |  | PROMOTE: beats break-even and its own base rate |
 | consensus_gap+rlm_quiet | spread | 7-5 | 58.3 | 51.4 | 6.9 | +1.09 | 9.1 |  |  | keep collecting (12/30) |
-| pin_value+rlm_quiet | spread | 16-21 | 43.2 | 51.3 | -8.1 | -6.89 | -18.6 |  |  | no edge shown yet |
+| pin_value+rlm_quiet | spread | 16-21 | 43.2 | 51.4 | -8.1 | -6.89 | -18.6 |  |  | no edge shown yet |
 | money_delta+rlm_quiet | spread | 29-32 | 47.5 | 51.2 | -3.6 | -5.22 | -8.6 |  |  | no edge shown yet |
 | money_moving+rlm_quiet | spread | 33-36 | 47.8 | 51.2 | -3.4 | -5.8 | -8.4 |  |  | no edge shown yet |
 | rlm_quiet+rlm_ratio | spread | 16-16 | 50.0 | 51.5 | -1.5 | -1.33 | -4.1 |  |  | no edge shown yet |
 | rlm_quiet+sharp_gap | spread | 31-37 | 45.6 | 51.2 | -5.6 | -8.62 | -12.7 |  |  | no edge shown yet |
-| consensus_gap+money_delta | spread | 12-8 | 60.0 | 50.6 | 9.4 | +2.47 | 12.3 |  |  | keep collecting (20/30) |
-| money_delta+pin_move | spread | 53-51 | 51.0 | 50.9 | 0.1 | -3.04 | -2.9 |  |  | no edge shown yet |
-| money_delta+pin_value | spread | 44-32 | 57.9 | 50.6 | 7.3 | +6.78 | 8.9 |  |  | no edge shown yet |
+| consensus_gap+money_delta | spread | 12-8 | 60.0 | 50.7 | 9.3 | +2.47 | 12.3 |  |  | keep collecting (20/30) |
+| money_delta+pin_move | spread | 54-52 | 50.9 | 50.9 | 0.1 | -3.17 | -3.0 |  |  | no edge shown yet |
+| money_delta+pin_value | spread | 45-32 | 58.4 | 50.6 | 7.8 | +7.65 | 9.9 |  |  | no edge shown yet |
 | money_moving+pin_rlm | spread | 43-34 | 55.8 | 50.6 | 5.2 | +5.0 | 6.5 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
 | pin_move+pin_rlm | spread | 43-34 | 55.8 | 50.6 | 5.2 | +5.0 | 6.5 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
 | pin_rlm+pin_value | spread | 16-12 | 57.1 | 50.6 | 6.5 | +2.11 | 7.5 |  |  | keep collecting (28/30) |
@@ -475,60 +475,60 @@ Games tipping on or after 2026-11-21. Nothing in the engine was chosen using the
 | pin_rlm+rlm_ratio | spread | 33-26 | 55.9 | 50.7 | 5.2 | +4.1 | 6.9 |  |  | no edge shown yet |
 | money_level+pin_rlm | spread | 22-14 | 61.1 | 50.1 | 11.0 | +5.95 | 16.5 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | spread | 6-6 | 50.0 | 50.4 | -0.4 | -0.79 | -6.6 |  |  | keep collecting (12/30) |
-| money_delta+money_moving | total | 176-156 | 53.0 | 49.6 | 3.4 | +5.52 | 1.7 |  |  | no edge shown yet |
-| money_delta+sharp_gap | total | 176-155 | 53.2 | 49.6 | 3.6 | +6.52 | 2.0 |  |  | no edge shown yet |
-| money_moving+sharp_gap | total | 548-540 | 50.4 | 49.9 | 0.5 | -40.53 | -3.7 |  |  | no edge shown yet |
-| follow_move+rlm_quiet | total | 219-216 | 50.3 | 49.5 | 0.9 | -13.72 | -3.2 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| consensus_gap+follow_move | total | 56-36 | 60.9 | 50.2 | 10.7 | +13.92 | 15.1 |  |  | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+money_level | total | 86-72 | 54.4 | 50.5 | 3.9 | +3.78 | 2.4 |  |  | no edge shown yet |
-| consensus_gap+money_moving | total | 72-48 | 60.0 | 50.1 | 9.9 | +16.64 | 13.9 |  |  | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+pin_move | total | 44-37 | 54.3 | 50.2 | 4.2 | +2.2 | 2.7 |  |  | no edge shown yet |
-| consensus_gap+pin_value | total | 78-63 | 55.3 | 50.2 | 5.2 | +6.54 | 4.6 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | total | 74-50 | 59.7 | 50.1 | 9.6 | +16.41 | 13.2 |  |  | PROMOTE: beats break-even and its own base rate |
-| follow_move+money_level | total | 257-250 | 50.7 | 50.3 | 0.3 | -18.41 | -3.6 |  |  | no edge shown yet |
-| follow_move+money_moving | total | 314-305 | 50.7 | 49.9 | 0.8 | -18.46 | -3.0 |  |  | no edge shown yet |
-| follow_move+pin_move | total | 270-255 | 51.4 | 50.0 | 1.5 | -8.96 | -1.7 |  |  | no edge shown yet |
-| follow_move+pin_value | total | 143-108 | 57.0 | 50.1 | 6.9 | +20.63 | 8.2 |  |  | no edge shown yet |
-| follow_move+sharp_gap | total | 319-309 | 50.8 | 49.9 | 0.9 | -17.88 | -2.8 |  |  | no edge shown yet |
-| money_level+money_moving | total | 271-279 | 49.3 | 50.3 | -1.0 | -35.05 | -6.4 |  |  | DROP: below break-even |
-| money_level+pin_move | total | 180-181 | 49.9 | 50.3 | -0.5 | -19.31 | -5.3 |  |  | no edge shown yet |
-| money_level+pin_value | total | 183-164 | 52.7 | 50.4 | 2.3 | -1.3 | -0.4 |  |  | no edge shown yet |
-| money_level+sharp_gap | total | 271-274 | 49.7 | 50.3 | -0.6 | -29.97 | -5.5 |  |  | no edge shown yet |
-| money_moving+pin_move | total | 213-200 | 51.6 | 49.9 | 1.7 | -5.85 | -1.4 |  |  | no edge shown yet |
-| money_moving+pin_value | total | 151-122 | 55.3 | 50.0 | 5.3 | +14.05 | 5.1 |  |  | no edge shown yet |
-| pin_move+pin_value | total | 164-137 | 54.5 | 50.1 | 4.4 | +10.32 | 3.4 |  |  | no edge shown yet |
-| pin_move+sharp_gap | total | 211-203 | 51.0 | 49.9 | 1.1 | -10.62 | -2.6 |  |  | no edge shown yet |
-| pin_value+sharp_gap | total | 154-127 | 54.8 | 50.0 | 4.8 | +11.66 | 4.2 |  |  | no edge shown yet |
-| follow_move+money_delta | total | 121-109 | 52.6 | 49.6 | 3.0 | +1.95 | 0.8 |  |  | no edge shown yet |
-| money_delta+pin_move | total | 85-69 | 55.2 | 49.6 | 5.6 | +8.86 | 5.8 |  |  | no edge shown yet |
-| money_delta+rlm_quiet | total | 71-64 | 52.6 | 49.5 | 3.1 | +1.45 | 1.1 |  |  | no edge shown yet |
-| pin_move+rlm_quiet | total | 109-98 | 52.7 | 49.5 | 3.1 | +2.64 | 1.3 |  |  | no edge shown yet |
-| follow_move+rlm_ratio | total | 184-159 | 53.6 | 49.5 | 4.1 | +10.07 | 2.9 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_delta+rlm_ratio | total | 94-78 | 54.7 | 49.5 | 5.1 | +8.44 | 4.9 |  |  | no edge shown yet |
-| money_moving+rlm_quiet | total | 148-130 | 53.2 | 49.5 | 3.8 | +6.57 | 2.4 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | total | 180-155 | 53.7 | 49.5 | 4.2 | +10.43 | 3.1 |  |  | no edge shown yet |
-| rlm_quiet+rlm_ratio | total | 126-114 | 52.5 | 49.5 | 3.0 | +2.31 | 1.0 |  |  | no edge shown yet |
-| rlm_quiet+sharp_gap | total | 148-135 | 52.3 | 49.5 | 2.8 | +1.53 | 0.5 |  |  | no edge shown yet |
-| rlm_ratio+sharp_gap | total | 184-159 | 53.6 | 49.5 | 4.1 | +10.07 | 2.9 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| consensus_gap+money_delta | total | 27-7 | 79.4 | 49.7 | 29.7 | +17.44 | 51.3 |  |  | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+rlm_quiet | total | 17-10 | 63.0 | 49.5 | 13.4 | +5.47 | 20.3 |  |  | keep collecting (27/30) |
-| consensus_gap+rlm_ratio | total | 19-5 | 79.2 | 49.6 | 29.5 | +12.12 | 50.5 |  |  | keep collecting (24/30) |
-| money_delta+pin_value | total | 59-34 | 63.4 | 49.7 | 13.8 | +19.48 | 20.9 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_value+rlm_quiet | total | 49-37 | 57.0 | 49.5 | 7.5 | +7.7 | 9.0 |  |  | no edge shown yet |
-| pin_value+rlm_ratio | total | 43-26 | 62.3 | 49.6 | 12.7 | +12.9 | 18.7 |  |  | PROMOTE: beats break-even and its own base rate |
-| follow_move+pin_rlm | total | 101-79 | 56.1 | 49.5 | 6.6 | +14.02 | 7.8 |  |  | no edge shown yet |
-| money_delta+money_level | total | 45-48 | 48.4 | 49.8 | -1.4 | -7.02 | -7.5 |  |  | no edge shown yet |
-| money_delta+pin_rlm | total | 61-46 | 57.0 | 49.5 | 7.5 | +10.1 | 9.4 |  |  | no edge shown yet |
-| money_level+pin_rlm | total | 22-18 | 55.0 | 49.6 | 5.4 | +2.19 | 5.5 |  |  | no edge shown yet |
-| money_level+rlm_ratio | total | 43-37 | 53.8 | 49.8 | 4.0 | +2.0 | 2.5 |  |  | no edge shown yet |
-| money_moving+pin_rlm | total | 118-90 | 56.7 | 49.5 | 7.2 | +18.61 | 8.9 |  |  | no edge shown yet |
-| pin_move+pin_rlm | total | 120-93 | 56.3 | 49.5 | 6.8 | +17.48 | 8.2 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_move+rlm_ratio | total | 105-84 | 55.6 | 49.5 | 6.0 | +12.62 | 6.7 |  |  | no edge shown yet |
-| pin_rlm+rlm_ratio | total | 101-79 | 56.1 | 49.5 | 6.6 | +14.02 | 7.8 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | total | 120-93 | 56.3 | 49.5 | 6.8 | +17.48 | 8.2 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_rlm+rlm_quiet | total | 68-57 | 54.4 | 49.5 | 4.9 | +5.72 | 4.6 |  |  | no edge shown yet |
-| consensus_gap+pin_rlm | total | 11-5 | 68.8 | 49.6 | 19.2 | +4.94 | 30.9 |  |  | keep collecting (16/30) |
-| pin_rlm+pin_value | total | 43-26 | 62.3 | 49.5 | 12.8 | +13.02 | 18.9 |  |  | PROMOTE: beats break-even and its own base rate |
+| money_delta+money_moving | total | 179-157 | 53.3 | 49.7 | 3.6 | +7.25 | 2.2 |  |  | no edge shown yet |
+| money_delta+sharp_gap | total | 179-156 | 53.4 | 49.7 | 3.7 | +8.25 | 2.5 |  |  | no edge shown yet |
+| money_moving+sharp_gap | total | 554-547 | 50.3 | 49.9 | 0.4 | -42.02 | -3.8 |  |  | no edge shown yet |
+| follow_move+rlm_quiet | total | 220-218 | 50.2 | 49.6 | 0.6 | -14.77 | -3.4 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| consensus_gap+follow_move | total | 56-38 | 59.6 | 50.1 | 9.4 | +11.92 | 12.7 |  |  | no edge shown yet |
+| consensus_gap+money_level | total | 87-74 | 54.0 | 50.4 | 3.7 | +2.65 | 1.6 |  |  | no edge shown yet |
+| consensus_gap+money_moving | total | 73-50 | 59.3 | 50.1 | 9.3 | +15.51 | 12.6 |  |  | no edge shown yet |
+| consensus_gap+pin_move | total | 45-38 | 54.2 | 50.1 | 4.1 | +2.07 | 2.5 |  |  | no edge shown yet |
+| consensus_gap+pin_value | total | 79-64 | 55.2 | 50.1 | 5.1 | +6.41 | 4.5 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | total | 75-52 | 59.1 | 50.1 | 9.0 | +15.28 | 12.0 |  |  | no edge shown yet |
+| follow_move+money_level | total | 259-256 | 50.3 | 50.3 | 0.0 | -22.56 | -4.4 |  |  | no edge shown yet |
+| follow_move+money_moving | total | 316-310 | 50.5 | 49.9 | 0.6 | -21.61 | -3.5 |  |  | no edge shown yet |
+| follow_move+pin_move | total | 271-259 | 51.1 | 50.0 | 1.2 | -12.05 | -2.3 |  |  | no edge shown yet |
+| follow_move+pin_value | total | 143-112 | 56.1 | 50.1 | 6.0 | +16.63 | 6.5 |  |  | no edge shown yet |
+| follow_move+sharp_gap | total | 321-314 | 50.6 | 49.9 | 0.6 | -21.02 | -3.3 |  |  | no edge shown yet |
+| money_level+money_moving | total | 273-283 | 49.1 | 50.2 | -1.1 | -37.2 | -6.7 |  |  | DROP: below break-even |
+| money_level+pin_move | total | 182-185 | 49.6 | 50.3 | -0.7 | -21.53 | -5.9 |  |  | no edge shown yet |
+| money_level+pin_value | total | 185-168 | 52.4 | 50.3 | 2.1 | -3.52 | -1.0 |  |  | no edge shown yet |
+| money_level+sharp_gap | total | 273-278 | 49.5 | 50.2 | -0.7 | -32.12 | -5.8 |  |  | no edge shown yet |
+| money_moving+pin_move | total | 214-202 | 51.4 | 49.9 | 1.5 | -6.94 | -1.7 |  |  | no edge shown yet |
+| money_moving+pin_value | total | 152-124 | 55.1 | 50.0 | 5.0 | +13.01 | 4.7 |  |  | no edge shown yet |
+| pin_move+pin_value | total | 165-141 | 53.9 | 50.1 | 3.9 | +7.19 | 2.4 |  |  | no edge shown yet |
+| pin_move+sharp_gap | total | 212-205 | 50.8 | 49.9 | 0.9 | -11.72 | -2.8 |  |  | no edge shown yet |
+| pin_value+sharp_gap | total | 155-129 | 54.6 | 50.0 | 4.5 | +10.62 | 3.7 |  |  | no edge shown yet |
+| follow_move+money_delta | total | 122-110 | 52.6 | 49.7 | 2.9 | +1.86 | 0.8 |  |  | no edge shown yet |
+| money_delta+pin_move | total | 86-70 | 55.1 | 49.7 | 5.4 | +8.77 | 5.6 |  |  | no edge shown yet |
+| money_delta+rlm_quiet | total | 71-64 | 52.6 | 49.6 | 3.0 | +1.45 | 1.1 |  |  | no edge shown yet |
+| pin_move+rlm_quiet | total | 109-98 | 52.7 | 49.6 | 3.0 | +2.64 | 1.3 |  |  | no edge shown yet |
+| follow_move+rlm_ratio | total | 185-162 | 53.3 | 49.7 | 3.7 | +7.98 | 2.3 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_delta+rlm_ratio | total | 95-79 | 54.6 | 49.7 | 4.9 | +8.35 | 4.8 |  |  | no edge shown yet |
+| money_moving+rlm_quiet | total | 148-132 | 52.9 | 49.6 | 3.3 | +4.57 | 1.6 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | total | 181-158 | 53.4 | 49.7 | 3.7 | +8.34 | 2.5 |  |  | no edge shown yet |
+| rlm_quiet+rlm_ratio | total | 126-116 | 52.1 | 49.6 | 2.5 | +0.31 | 0.1 |  |  | no edge shown yet |
+| rlm_quiet+sharp_gap | total | 148-137 | 51.9 | 49.6 | 2.3 | -0.47 | -0.2 |  |  | no edge shown yet |
+| rlm_ratio+sharp_gap | total | 185-162 | 53.3 | 49.7 | 3.7 | +7.98 | 2.3 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+money_delta | total | 28-8 | 77.8 | 49.8 | 28.0 | +17.31 | 48.1 |  |  | PROMOTE: beats break-even and its own base rate |
+| consensus_gap+rlm_quiet | total | 17-10 | 63.0 | 49.6 | 13.3 | +5.47 | 20.3 |  |  | keep collecting (27/30) |
+| consensus_gap+rlm_ratio | total | 19-6 | 76.0 | 49.7 | 26.3 | +11.12 | 44.5 |  |  | keep collecting (25/30) |
+| money_delta+pin_value | total | 60-35 | 63.2 | 49.7 | 13.4 | +19.43 | 20.5 |  |  | PROMOTE: beats break-even and its own base rate |
+| pin_value+rlm_quiet | total | 49-37 | 57.0 | 49.6 | 7.4 | +7.7 | 9.0 |  |  | no edge shown yet |
+| pin_value+rlm_ratio | total | 43-27 | 61.4 | 49.7 | 11.7 | +11.9 | 17.0 |  |  | PROMOTE: beats break-even and its own base rate |
+| follow_move+pin_rlm | total | 102-79 | 56.4 | 49.6 | 6.7 | +14.93 | 8.2 |  |  | no edge shown yet |
+| money_delta+money_level | total | 46-49 | 48.4 | 49.9 | -1.4 | -7.11 | -7.5 |  |  | no edge shown yet |
+| money_delta+pin_rlm | total | 62-46 | 57.4 | 49.6 | 7.8 | +11.01 | 10.2 |  |  | no edge shown yet |
+| money_level+pin_rlm | total | 23-18 | 56.1 | 49.7 | 6.4 | +3.1 | 7.6 |  |  | no edge shown yet |
+| money_level+rlm_ratio | total | 44-38 | 53.7 | 49.8 | 3.8 | +1.91 | 2.3 |  |  | no edge shown yet |
+| money_moving+pin_rlm | total | 119-90 | 56.9 | 49.6 | 7.3 | +19.52 | 9.3 |  |  | no edge shown yet |
+| pin_move+pin_rlm | total | 121-93 | 56.5 | 49.6 | 6.9 | +18.38 | 8.6 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| pin_move+rlm_ratio | total | 106-85 | 55.5 | 49.7 | 5.8 | +12.53 | 6.6 |  |  | no edge shown yet |
+| pin_rlm+rlm_ratio | total | 102-79 | 56.4 | 49.6 | 6.7 | +14.93 | 8.2 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | total | 121-93 | 56.5 | 49.6 | 6.9 | +18.38 | 8.6 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| pin_rlm+rlm_quiet | total | 68-57 | 54.4 | 49.6 | 4.8 | +5.72 | 4.6 |  |  | no edge shown yet |
+| consensus_gap+pin_rlm | total | 11-5 | 68.8 | 49.7 | 19.1 | +4.94 | 30.9 |  |  | keep collecting (16/30) |
+| pin_rlm+pin_value | total | 43-26 | 62.3 | 49.6 | 12.7 | +13.02 | 18.9 |  |  | PROMOTE: beats break-even and its own base rate |
 
 # FIT (in-sample — this is the hypothesis)
 
@@ -1035,86 +1035,86 @@ on with the games testing it. Use the forward table for any decision.
 | pin_move | both | 25-42 | 37.3 | 50.6 | -13.3 | -19.05 | -28.4 | 0.32 | 46.3 | DROP: below break-even |
 | money_delta | both | 13-13 | 50.0 | 39.9 | 10.1 | +4.16 | 16.0 | 0.83 | 53.8 | keep collecting (26/30) |
 | pin_rlm | both | 1-9 | 10.0 | 36.7 | -26.7 | -8.07 | -80.7 | 0.04 | 60.0 | keep collecting (10/30) |
-| follow_move | both | 1331-1204 | 52.5 | 50.3 | 2.2 | -59.91 | -2.4 | 0.09 | 39.2 | no edge shown yet |
-| rlm_ratio | both | 50-39 | 56.2 | 37.5 | 18.6 | +48.1 | 54.0 | 0.4 | 51.7 | PROMOTE: beats break-even and its own base rate |
-| money_level | both | 276-184 | 60.0 | 58.6 | 1.4 | -22.36 | -4.9 | -0.22 | 37.8 | no edge shown yet |
+| follow_move | both | 1340-1216 | 52.4 | 50.3 | 2.1 | -65.62 | -2.6 | 0.08 | 39.2 | no edge shown yet |
+| rlm_ratio | both | 50-39 | 56.2 | 37.5 | 18.7 | +48.1 | 54.0 | 0.4 | 51.7 | PROMOTE: beats break-even and its own base rate |
+| money_level | both | 277-184 | 60.1 | 58.7 | 1.4 | -22.06 | -4.8 | -0.23 | 37.7 | no edge shown yet |
 | sharp_gap | both | 229-198 | 53.6 | 49.1 | 4.6 | +17.69 | 4.1 | 0.11 | 41.7 | no edge shown yet |
 | money_moving | both | 161-141 | 53.3 | 50.1 | 3.3 | +18.41 | 6.1 | 0.34 | 45.7 | no edge shown yet |
 | pin_value | both | 60-65 | 48.0 | 49.8 | -1.8 | -11.63 | -9.3 | 0.08 | 37.6 | no edge shown yet |
-| book_lag | both | 1-4 | 20.0 | 51.1 | -31.1 | -3.09 | -61.8 | -1.4 | 20.0 | keep collecting (5/30) |
-| consensus_gap | both | 658-666 | 49.7 | 51.3 | -1.6 | -103.5 | -7.8 | 0.45 | 46.5 | DROP: below break-even |
-| consensus_gap+follow_move | both | 94-71 | 57.0 | 54.6 | 2.3 | +6.83 | 4.1 | 0.89 | 54.5 | no edge shown yet |
+| book_lag | both | 1-4 | 20.0 | 51.2 | -31.2 | -3.09 | -61.8 | -1.4 | 20.0 | keep collecting (5/30) |
+| consensus_gap | both | 663-671 | 49.7 | 51.3 | -1.6 | -104.91 | -7.9 | 0.46 | 46.8 | DROP: below break-even |
+| consensus_gap+follow_move | both | 95-73 | 56.5 | 54.7 | 1.8 | +4.93 | 2.9 | 0.87 | 54.8 | no edge shown yet |
 | consensus_gap+money_level | both | 71-48 | 59.7 | 64.5 | -4.8 | -13.59 | -11.4 | -0.12 | 38.7 | DROP: below break-even |
 | consensus_gap+money_moving | both | 28-28 | 50.0 | 53.5 | -3.5 | -2.48 | -4.4 | 0.83 | 53.6 | no edge shown yet |
 | consensus_gap+sharp_gap | both | 47-54 | 46.5 | 53.0 | -6.5 | -19.59 | -19.4 | 0.26 | 41.6 | DROP: below break-even |
 | money_level+money_moving | both | 92-62 | 59.7 | 56.4 | 3.3 | +1.14 | 0.7 | 0.2 | 48.7 | no edge shown yet |
 | money_level+sharp_gap | both | 156-100 | 60.9 | 56.1 | 4.8 | -2.1 | -0.8 | -0.1 | 39.5 | no edge shown yet |
 | money_moving+sharp_gap | both | 96-83 | 53.6 | 47.6 | 6.0 | +30.77 | 17.2 | 0.41 | 48.6 | no edge shown yet |
-| follow_move+money_level | both | 135-56 | 70.7 | 59.1 | 11.6 | +18.75 | 9.8 | 0.07 | 42.9 | no edge shown yet |
+| follow_move+money_level | both | 136-56 | 70.8 | 59.2 | 11.6 | +19.06 | 9.9 | 0.04 | 42.7 | no edge shown yet |
 | follow_move+money_delta | both | 8-8 | 50.0 | 40.5 | 9.5 | +4.68 | 29.2 | 1.07 | 62.5 | keep collecting (16/30) |
 | follow_move+money_moving | both | 84-58 | 59.2 | 49.4 | 9.8 | +39.0 | 27.5 | 0.63 | 50.7 | PROMOTE: beats break-even and its own base rate |
 | follow_move+sharp_gap | both | 120-72 | 62.5 | 48.4 | 14.1 | +51.97 | 27.1 | 0.33 | 45.3 | !! CHECK: follow_move+sharp_gap early both all sits +14.1 pts from its base (48.4%). Verify the base is the right comparison and the sample is not a composition artifact.  ||  PROMOTE: beats break-even and its own base rate |
 | money_delta+money_level | both | 3-5 | 37.5 | 41.6 | -4.1 | -1.54 | -19.3 | 1.69 | 87.5 | keep collecting (8/30) |
 | money_delta+money_moving | both | 12-13 | 48.0 | 39.5 | 8.5 | +3.25 | 13.0 | 0.86 | 56.0 | keep collecting (25/30) |
 | money_delta+sharp_gap | both | 9-11 | 45.0 | 37.8 | 7.2 | +2.47 | 12.4 | 1.08 | 70.0 | keep collecting (20/30) |
-| follow_move+pin_value | both | 18-11 | 62.1 | 50.0 | 12.1 | +5.08 | 17.5 | -0.42 | 27.6 | keep collecting (29/30) |
+| follow_move+pin_value | both | 18-11 | 62.1 | 49.9 | 12.1 | +5.08 | 17.5 | -0.42 | 27.6 | keep collecting (29/30) |
 | follow_move+rlm_quiet | both | 73-89 | 45.1 | 36.7 | 8.4 | +30.4 | 18.8 | 0.35 | 41.4 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| money_moving+rlm_quiet | both | 28-30 | 48.3 | 38.2 | 10.1 | +27.56 | 47.5 | 0.53 | 43.1 | no edge shown yet |
-| rlm_quiet+sharp_gap | both | 38-34 | 52.8 | 36.7 | 16.0 | +35.94 | 49.9 | 0.09 | 41.7 | PROMOTE: beats break-even and its own base rate |
-| follow_move+rlm_ratio | both | 50-39 | 56.2 | 37.5 | 18.6 | +48.1 | 54.0 | 0.4 | 51.7 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_quiet | both | 28-30 | 48.3 | 38.1 | 10.1 | +27.56 | 47.5 | 0.53 | 43.1 | no edge shown yet |
+| rlm_quiet+sharp_gap | both | 38-34 | 52.8 | 36.7 | 16.1 | +35.94 | 49.9 | 0.09 | 41.7 | PROMOTE: beats break-even and its own base rate |
+| follow_move+rlm_ratio | both | 50-39 | 56.2 | 37.5 | 18.7 | +48.1 | 54.0 | 0.4 | 51.7 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | rlm_quiet+rlm_ratio | both | 34-25 | 57.6 | 36.0 | 21.6 | +41.13 | 69.7 | 0.03 | 44.1 | PROMOTE: beats break-even and its own base rate |
-| rlm_ratio+sharp_gap | both | 50-39 | 56.2 | 37.5 | 18.6 | +48.1 | 54.0 | 0.4 | 51.7 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_moving+rlm_ratio | both | 25-17 | 59.5 | 36.8 | 22.7 | +40.38 | 96.1 | 0.88 | 57.1 | PROMOTE: beats break-even and its own base rate |
-| pin_move+pin_value | both | 8-18 | 30.8 | 50.7 | -19.9 | -10.76 | -41.4 | 0.43 | 42.3 | keep collecting (26/30) |
+| rlm_ratio+sharp_gap | both | 50-39 | 56.2 | 37.5 | 18.7 | +48.1 | 54.0 | 0.4 | 51.7 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_ratio | both | 25-17 | 59.5 | 36.8 | 22.8 | +40.38 | 96.1 | 0.88 | 57.1 | PROMOTE: beats break-even and its own base rate |
+| pin_move+pin_value | both | 8-18 | 30.8 | 50.6 | -19.9 | -10.76 | -41.4 | 0.43 | 42.3 | keep collecting (26/30) |
 | follow_move+pin_move | both | 14-17 | 45.2 | 49.2 | -4.1 | -3.23 | -10.4 | 0.23 | 45.2 | no edge shown yet |
-| consensus_gap+pin_value | both | 23-24 | 48.9 | 48.7 | 0.3 | -3.94 | -8.4 | 0.24 | 38.3 | no edge shown yet |
-| consensus_gap+pin_rlm | both | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| consensus_gap+pin_value | both | 23-24 | 48.9 | 48.6 | 0.3 | -3.94 | -8.4 | 0.24 | 38.3 | no edge shown yet |
+| consensus_gap+pin_rlm | both | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
 | consensus_gap+rlm_quiet | both | 6-4 | 60.0 | 36.7 | 23.3 | +10.87 | 108.7 | 0.81 | 70.0 | keep collecting (10/30) |
 | consensus_gap+rlm_ratio | both | 7-2 | 77.8 | 37.6 | 40.1 | +13.26 | 147.3 | 0.42 | 55.6 | keep collecting (9/30) |
-| follow_move+pin_rlm | both | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
-| pin_rlm+pin_value | both | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
-| pin_rlm+rlm_quiet | both | 0-3 | 0.0 | 27.9 | -27.9 | -3.0 | -100.0 | -2.67 | 33.3 | keep collecting (3/30) |
-| pin_rlm+rlm_ratio | both | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
+| follow_move+pin_rlm | both | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
+| pin_rlm+pin_value | both | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| pin_rlm+rlm_quiet | both | 0-3 | 0.0 | 27.8 | -27.8 | -3.0 | -100.0 | -2.67 | 33.3 | keep collecting (3/30) |
+| pin_rlm+rlm_ratio | both | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
 | pin_rlm+sharp_gap | both | 1-9 | 10.0 | 36.7 | -26.7 | -8.07 | -80.7 | 0.04 | 60.0 | redundant -- identical record to pin_rlm alone, not independent confirmation |
 | pin_value+rlm_quiet | both | 1-2 | 33.3 | 42.6 | -9.3 | -1.09 | -36.4 | -2.27 | 0.0 | keep collecting (3/30) |
 | pin_value+rlm_ratio | both | 2-1 | 66.7 | 42.5 | 24.1 | +0.82 | 27.3 | -0.93 | 66.7 | keep collecting (3/30) |
-| pin_value+sharp_gap | both | 5-9 | 35.7 | 49.9 | -14.2 | -4.49 | -32.1 | 0.14 | 42.9 | keep collecting (14/30) |
+| pin_value+sharp_gap | both | 5-9 | 35.7 | 49.9 | -14.1 | -4.49 | -32.1 | 0.14 | 42.9 | keep collecting (14/30) |
 | consensus_gap+pin_move | both | 6-6 | 50.0 | 51.7 | -1.7 | -0.97 | -8.1 | 0.31 | 41.7 | keep collecting (12/30) |
 | money_level+pin_value | both | 11-8 | 57.9 | 51.1 | 6.8 | +1.92 | 10.1 | 0.35 | 36.8 | keep collecting (19/30) |
 | book_lag+consensus_gap | both | 0-3 | 0.0 | 50.6 | -50.6 | -3.0 | -100.0 | -1.33 | 33.3 | keep collecting (3/30) |
-| book_lag+pin_value | both | 0-1 | 0.0 | 49.8 | -49.8 | -1.0 | -100.0 | 1.0 | 100.0 | keep collecting (1/30) |
-| money_level+rlm_ratio | both | 13-14 | 48.1 | 39.5 | 8.7 | +4.16 | 15.4 | 1.31 | 74.1 | keep collecting (27/30) |
-| money_level+pin_move | both | 5-8 | 38.5 | 50.1 | -11.6 | -4.1 | -31.5 | -0.23 | 38.5 | keep collecting (13/30) |
+| book_lag+pin_value | both | 0-1 | 0.0 | 49.9 | -49.9 | -1.0 | -100.0 | 1.0 | 100.0 | keep collecting (1/30) |
+| money_level+rlm_ratio | both | 13-14 | 48.1 | 39.4 | 8.7 | +4.16 | 15.4 | 1.31 | 74.1 | keep collecting (27/30) |
+| money_level+pin_move | both | 5-8 | 38.5 | 50.0 | -11.6 | -4.1 | -31.5 | -0.23 | 38.5 | keep collecting (13/30) |
 | money_level+pin_rlm | both | 1-3 | 25.0 | 50.0 | -25.0 | -2.07 | -51.8 | 0.93 | 75.0 | keep collecting (4/30) |
-| pin_move+pin_rlm | both | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | 0.22 | 50.0 | keep collecting (6/30) |
-| pin_move+rlm_ratio | both | 1-2 | 33.3 | 27.9 | 5.4 | -1.07 | -35.8 | -1.27 | 33.3 | keep collecting (3/30) |
-| pin_move+sharp_gap | both | 2-10 | 16.7 | 44.7 | -28.0 | -8.9 | -74.2 | 0.17 | 50.0 | keep collecting (12/30) |
+| pin_move+pin_rlm | both | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | 0.22 | 50.0 | keep collecting (6/30) |
+| pin_move+rlm_ratio | both | 1-2 | 33.3 | 27.8 | 5.5 | -1.07 | -35.8 | -1.27 | 33.3 | keep collecting (3/30) |
+| pin_move+sharp_gap | both | 2-10 | 16.7 | 44.6 | -28.0 | -8.9 | -74.2 | 0.17 | 50.0 | keep collecting (12/30) |
 | money_delta+rlm_quiet | both | 4-5 | 44.4 | 35.4 | 9.0 | +3.26 | 36.2 | 0.38 | 44.4 | keep collecting (9/30) |
-| money_delta+rlm_ratio | both | 5-5 | 50.0 | 36.7 | 13.3 | +4.9 | 49.0 | 1.74 | 80.0 | keep collecting (10/30) |
-| money_delta+pin_value | both | 2-0 | 100.0 | 49.8 | 50.2 | +1.82 | 90.9 | 0.0 | 50.0 | keep collecting (2/30) |
-| money_moving+pin_value | both | 7-4 | 63.6 | 52.3 | 11.3 | +2.37 | 21.5 | 0.7 | 63.6 | keep collecting (11/30) |
+| money_delta+rlm_ratio | both | 5-5 | 50.0 | 36.6 | 13.4 | +4.9 | 49.0 | 1.74 | 80.0 | keep collecting (10/30) |
+| money_delta+pin_value | both | 2-0 | 100.0 | 49.9 | 50.1 | +1.82 | 90.9 | 0.0 | 50.0 | keep collecting (2/30) |
+| money_moving+pin_value | both | 7-4 | 63.6 | 52.4 | 11.3 | +2.37 | 21.5 | 0.7 | 63.6 | keep collecting (11/30) |
 | money_moving+pin_rlm | both | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | 1.5 | 100.0 | keep collecting (2/30) |
-| consensus_gap+money_delta | both | 1-0 | 100.0 | 49.8 | 50.2 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| consensus_gap+money_delta | both | 1-0 | 100.0 | 49.9 | 50.1 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
 | money_moving+pin_move | both | 4-5 | 44.4 | 52.9 | -8.5 | -1.31 | -14.6 | 0.19 | 55.6 | keep collecting (9/30) |
 | pin_move+rlm_quiet | both | 1-3 | 25.0 | 45.0 | -20.0 | -2.09 | -52.3 | -1.32 | 25.0 | keep collecting (4/30) |
 | money_delta+pin_move | both | 1-0 | 100.0 | 52.0 | 48.0 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
-| rlm_quiet | moneyline | 38-69 | 35.5 | 30.0 | 5.6 | +18.19 | 17.0 | 0.3 | 39.3 | no edge shown yet |
+| rlm_quiet | moneyline | 38-69 | 35.5 | 29.9 | 5.6 | +18.19 | 17.0 | 0.3 | 39.3 | no edge shown yet |
 | rlm_quiet | spread | 3-1 | 75.0 | 50.0 | 25.0 | +1.82 | 45.5 | -0.25 | 25.0 | keep collecting (4/30) |
-| rlm_quiet | total | 32-19 | 62.7 | 49.8 | 12.9 | +10.39 | 20.4 | 0.49 | 47.1 | PROMOTE: beats break-even and its own base rate |
+| rlm_quiet | total | 32-19 | 62.7 | 49.9 | 12.8 | +10.39 | 20.4 | 0.49 | 47.1 | PROMOTE: beats break-even and its own base rate |
 | pin_move | moneyline | 6-12 | 33.3 | 52.5 | -19.1 | -6.38 | -35.4 | 0.46 | 55.6 | keep collecting (18/30) |
 | pin_move | spread | 5-15 | 25.0 | 49.8 | -24.8 | -10.53 | -52.6 | 0.2 | 30.0 | keep collecting (20/30) |
 | pin_move | total | 14-15 | 48.3 | 50.0 | -1.7 | -2.14 | -7.4 | 0.31 | 51.7 | keep collecting (29/30) |
-| money_delta | moneyline | 4-8 | 33.3 | 27.9 | 5.4 | +0.99 | 8.2 | 0.38 | 66.7 | keep collecting (12/30) |
+| money_delta | moneyline | 4-8 | 33.3 | 27.8 | 5.5 | +0.99 | 8.2 | 0.38 | 66.7 | keep collecting (12/30) |
 | money_delta | spread | 2-0 | 100.0 | 52.0 | 48.0 | +1.87 | 93.5 | 0.0 | 0.0 | keep collecting (2/30) |
-| money_delta | total | 7-5 | 58.3 | 49.9 | 8.5 | +1.3 | 10.8 | 1.42 | 50.0 | keep collecting (12/30) |
+| money_delta | total | 7-5 | 58.3 | 49.9 | 8.4 | +1.3 | 10.8 | 1.42 | 50.0 | keep collecting (12/30) |
 | pin_rlm | moneyline | 1-9 | 10.0 | 36.7 | -26.7 | -8.07 | -80.7 | 0.04 | 60.0 | keep collecting (10/30) |
-| follow_move | moneyline | 507-416 | 54.9 | 50.6 | 4.3 | -32.18 | -3.5 | 0.03 | 41.6 | no edge shown yet |
-| follow_move | spread | 361-359 | 50.1 | 50.2 | -0.1 | -21.74 | -3.0 | -0.04 | 31.0 | no edge shown yet |
-| follow_move | total | 463-429 | 51.9 | 50.0 | 1.9 | -6.0 | -0.7 | 0.24 | 43.4 | no edge shown yet |
-| rlm_ratio | moneyline | 26-28 | 48.1 | 29.5 | 18.6 | +37.03 | 68.6 | 0.15 | 46.3 | PROMOTE: beats break-even and its own base rate |
+| follow_move | moneyline | 510-418 | 55.0 | 50.7 | 4.2 | -33.44 | -3.6 | 0.01 | 41.5 | no edge shown yet |
+| follow_move | spread | 366-363 | 50.2 | 50.2 | -0.0 | -21.09 | -2.9 | -0.05 | 30.9 | no edge shown yet |
+| follow_move | total | 464-435 | 51.6 | 50.0 | 1.6 | -11.09 | -1.2 | 0.25 | 43.6 | no edge shown yet |
+| rlm_ratio | moneyline | 26-28 | 48.1 | 29.4 | 18.7 | +37.03 | 68.6 | 0.15 | 46.3 | PROMOTE: beats break-even and its own base rate |
 | rlm_ratio | spread | 1-2 | 33.3 | 50.7 | -17.3 | -1.09 | -36.4 | 1.0 | 33.3 | keep collecting (3/30) |
-| rlm_ratio | total | 23-9 | 71.9 | 49.9 | 22.0 | +12.17 | 38.0 | 0.75 | 62.5 | PROMOTE: beats break-even and its own base rate |
-| money_level | moneyline | 170-75 | 69.4 | 66.2 | 3.2 | -9.53 | -3.9 | -0.31 | 39.6 | no edge shown yet |
+| rlm_ratio | total | 23-9 | 71.9 | 49.9 | 21.9 | +12.17 | 38.0 | 0.75 | 62.5 | PROMOTE: beats break-even and its own base rate |
+| money_level | moneyline | 171-75 | 69.5 | 66.2 | 3.3 | -9.22 | -3.7 | -0.33 | 39.4 | no edge shown yet |
 | money_level | spread | 10-13 | 43.5 | 49.2 | -5.7 | -3.81 | -16.6 | 0.52 | 43.5 | keep collecting (23/30) |
 | money_level | total | 96-96 | 50.0 | 50.1 | -0.1 | -9.03 | -4.7 | -0.19 | 34.9 | no edge shown yet |
 | sharp_gap | moneyline | 119-106 | 52.9 | 48.3 | 4.6 | +9.49 | 4.2 | -0.07 | 41.8 | no edge shown yet |
@@ -1125,62 +1125,62 @@ on with the games testing it. Use the forward table for any decision.
 | money_moving | total | 71-62 | 53.4 | 50.0 | 3.4 | +2.79 | 2.1 | 0.35 | 42.9 | no edge shown yet |
 | pin_value | moneyline | 1-5 | 16.7 | 50.0 | -33.3 | -4.29 | -71.4 | 0.52 | 50.0 | keep collecting (6/30) |
 | pin_value | spread | 25-34 | 42.4 | 49.6 | -7.3 | -11.92 | -20.2 | 0.22 | 35.6 | DROP: below break-even |
-| pin_value | total | 34-26 | 56.7 | 50.1 | 6.6 | +4.57 | 7.6 | -0.1 | 38.3 | no edge shown yet |
+| pin_value | total | 34-26 | 56.7 | 50.0 | 6.6 | +4.57 | 7.6 | -0.1 | 38.3 | no edge shown yet |
 | book_lag | spread | 1-2 | 33.3 | 52.0 | -18.7 | -1.09 | -36.4 | -1.67 | 0.0 | keep collecting (3/30) |
-| book_lag | total | 0-2 | 0.0 | 49.8 | -49.8 | -2.0 | -100.0 | -1.0 | 50.0 | keep collecting (2/30) |
-| consensus_gap | moneyline | 301-343 | 46.7 | 53.0 | -6.3 | -96.7 | -15.0 | 0.41 | 47.2 | DROP: below break-even |
-| consensus_gap | spread | 156-136 | 53.4 | 49.3 | 4.1 | -0.78 | -0.3 | 0.28 | 40.1 | no edge shown yet |
-| consensus_gap | total | 201-187 | 51.8 | 50.0 | 1.8 | -6.02 | -1.6 | 0.65 | 50.3 | no edge shown yet |
-| consensus_gap+follow_move | moneyline | 55-40 | 57.9 | 58.1 | -0.3 | +2.57 | 2.7 | 0.69 | 50.5 | no edge shown yet |
-| follow_move+money_level | moneyline | 86-21 | 80.4 | 66.3 | 14.0 | +9.21 | 8.6 | -0.18 | 39.3 | no edge shown yet |
+| book_lag | total | 0-2 | 0.0 | 49.9 | -49.9 | -2.0 | -100.0 | -1.0 | 50.0 | keep collecting (2/30) |
+| consensus_gap | moneyline | 303-345 | 46.8 | 53.0 | -6.3 | -97.86 | -15.1 | 0.41 | 47.4 | DROP: below break-even |
+| consensus_gap | spread | 158-137 | 53.6 | 49.3 | 4.2 | +0.03 | 0.0 | 0.28 | 40.3 | no edge shown yet |
+| consensus_gap | total | 202-189 | 51.7 | 50.0 | 1.7 | -7.08 | -1.8 | 0.66 | 50.6 | no edge shown yet |
+| consensus_gap+follow_move | moneyline | 56-40 | 58.3 | 58.3 | 0.0 | +2.67 | 2.8 | 0.63 | 50.0 | no edge shown yet |
+| follow_move+money_level | moneyline | 87-21 | 80.6 | 66.4 | 14.1 | +9.51 | 8.8 | -0.22 | 38.9 | no edge shown yet |
 | consensus_gap+money_level | moneyline | 61-33 | 64.9 | 68.4 | -3.5 | -7.49 | -8.0 | -0.15 | 42.6 | no edge shown yet |
 | consensus_gap+money_moving | moneyline | 20-19 | 51.3 | 55.1 | -3.8 | -0.73 | -1.9 | 0.81 | 51.3 | no edge shown yet |
-| follow_move+rlm_quiet | moneyline | 38-69 | 35.5 | 30.0 | 5.6 | +18.19 | 17.0 | 0.3 | 39.3 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| follow_move+rlm_ratio | moneyline | 26-28 | 48.1 | 29.5 | 18.6 | +37.03 | 68.6 | 0.15 | 46.3 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| follow_move+rlm_quiet | moneyline | 38-69 | 35.5 | 29.9 | 5.6 | +18.19 | 17.0 | 0.3 | 39.3 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| follow_move+rlm_ratio | moneyline | 26-28 | 48.1 | 29.4 | 18.7 | +37.03 | 68.6 | 0.15 | 46.3 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | follow_move+sharp_gap | moneyline | 64-39 | 62.1 | 47.2 | 14.9 | +33.74 | 32.8 | 0.02 | 39.8 | PROMOTE: beats break-even and its own base rate |
-| money_level+money_moving | moneyline | 51-22 | 69.9 | 63.6 | 6.2 | +3.78 | 5.2 | 0.14 | 47.9 | no edge shown yet |
-| rlm_quiet+rlm_ratio | moneyline | 18-21 | 46.2 | 29.0 | 17.1 | +30.5 | 78.2 | -0.13 | 41.0 | PROMOTE: beats break-even and its own base rate |
-| rlm_quiet+sharp_gap | moneyline | 19-26 | 42.2 | 28.9 | 13.4 | +26.54 | 59.0 | -0.15 | 40.0 | no edge shown yet |
-| rlm_ratio+sharp_gap | moneyline | 26-28 | 48.1 | 29.5 | 18.6 | +37.03 | 68.6 | 0.15 | 46.3 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_level+money_moving | moneyline | 51-22 | 69.9 | 63.7 | 6.2 | +3.78 | 5.2 | 0.14 | 47.9 | no edge shown yet |
+| rlm_quiet+rlm_ratio | moneyline | 18-21 | 46.2 | 28.9 | 17.2 | +30.5 | 78.2 | -0.13 | 41.0 | PROMOTE: beats break-even and its own base rate |
+| rlm_quiet+sharp_gap | moneyline | 19-26 | 42.2 | 28.8 | 13.4 | +26.54 | 59.0 | -0.15 | 40.0 | no edge shown yet |
+| rlm_ratio+sharp_gap | moneyline | 26-28 | 48.1 | 29.4 | 18.7 | +37.03 | 68.6 | 0.15 | 46.3 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | follow_move+money_moving | moneyline | 48-30 | 61.5 | 48.9 | 12.7 | +33.96 | 43.5 | 0.42 | 44.9 | PROMOTE: beats break-even and its own base rate |
-| money_moving+rlm_quiet | moneyline | 15-22 | 40.5 | 31.5 | 9.1 | +23.66 | 63.9 | 0.59 | 45.9 | no edge shown yet |
-| money_moving+rlm_ratio | moneyline | 16-11 | 59.3 | 29.5 | 29.7 | +38.11 | 141.1 | 0.78 | 51.9 | keep collecting (27/30) |
+| money_moving+rlm_quiet | moneyline | 15-22 | 40.5 | 31.4 | 9.1 | +23.66 | 63.9 | 0.59 | 45.9 | no edge shown yet |
+| money_moving+rlm_ratio | moneyline | 16-11 | 59.3 | 29.4 | 29.8 | +38.11 | 141.1 | 0.78 | 51.9 | keep collecting (27/30) |
 | money_moving+sharp_gap | moneyline | 46-43 | 51.7 | 45.3 | 6.4 | +25.2 | 28.3 | 0.29 | 49.4 | no edge shown yet |
 | consensus_gap+sharp_gap | moneyline | 36-40 | 47.4 | 54.1 | -6.7 | -15.48 | -20.4 | 0.26 | 43.4 | no edge shown yet |
-| money_level+sharp_gap | moneyline | 92-43 | 68.1 | 61.6 | 6.5 | -3.22 | -2.4 | -0.31 | 38.5 | no edge shown yet |
-| consensus_gap+pin_rlm | moneyline | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| money_level+sharp_gap | moneyline | 92-43 | 68.1 | 61.7 | 6.5 | -3.22 | -2.4 | -0.31 | 38.5 | no edge shown yet |
+| consensus_gap+pin_rlm | moneyline | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
 | consensus_gap+pin_value | moneyline | 1-3 | 25.0 | 38.9 | -13.9 | -2.29 | -57.1 | -0.2 | 25.0 | keep collecting (4/30) |
-| consensus_gap+rlm_quiet | moneyline | 4-4 | 50.0 | 33.4 | 16.6 | +9.0 | 112.6 | 1.01 | 75.0 | keep collecting (8/30) |
-| consensus_gap+rlm_ratio | moneyline | 3-2 | 60.0 | 27.9 | 32.1 | +9.58 | 191.6 | 0.56 | 60.0 | keep collecting (5/30) |
-| follow_move+pin_rlm | moneyline | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
+| consensus_gap+rlm_quiet | moneyline | 4-4 | 50.0 | 33.3 | 16.7 | +9.0 | 112.6 | 1.01 | 75.0 | keep collecting (8/30) |
+| consensus_gap+rlm_ratio | moneyline | 3-2 | 60.0 | 27.8 | 32.2 | +9.58 | 191.6 | 0.56 | 60.0 | keep collecting (5/30) |
+| follow_move+pin_rlm | moneyline | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
 | follow_move+pin_value | moneyline | 1-1 | 50.0 | 50.0 | 0.0 | -0.29 | -14.3 | -2.65 | 0.0 | keep collecting (2/30) |
-| pin_rlm+pin_value | moneyline | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
-| pin_rlm+rlm_quiet | moneyline | 0-3 | 0.0 | 27.9 | -27.9 | -3.0 | -100.0 | -2.67 | 33.3 | keep collecting (3/30) |
-| pin_rlm+rlm_ratio | moneyline | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
+| pin_rlm+pin_value | moneyline | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| pin_rlm+rlm_quiet | moneyline | 0-3 | 0.0 | 27.8 | -27.8 | -3.0 | -100.0 | -2.67 | 33.3 | keep collecting (3/30) |
+| pin_rlm+rlm_ratio | moneyline | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | -1.0 | 50.0 | keep collecting (6/30) |
 | pin_rlm+sharp_gap | moneyline | 1-9 | 10.0 | 36.7 | -26.7 | -8.07 | -80.7 | 0.04 | 60.0 | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_value+rlm_quiet | moneyline | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
-| pin_value+rlm_ratio | moneyline | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| pin_value+rlm_quiet | moneyline | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
+| pin_value+rlm_ratio | moneyline | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.8 | 0.0 | keep collecting (1/30) |
 | pin_value+sharp_gap | moneyline | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | -1.55 | 50.0 | keep collecting (2/30) |
 | consensus_gap+pin_move | moneyline | 2-3 | 40.0 | 54.4 | -14.4 | -1.54 | -30.8 | 0.34 | 60.0 | keep collecting (5/30) |
 | follow_move+pin_move | moneyline | 3-4 | 42.9 | 46.8 | -4.0 | -0.35 | -5.0 | -0.43 | 42.9 | keep collecting (7/30) |
 | money_level+pin_move | moneyline | 2-2 | 50.0 | 50.0 | 0.0 | -0.9 | -22.5 | -0.5 | 50.0 | keep collecting (4/30) |
 | money_level+pin_rlm | moneyline | 1-3 | 25.0 | 50.0 | -25.0 | -2.07 | -51.8 | 0.93 | 75.0 | keep collecting (4/30) |
-| money_level+rlm_ratio | moneyline | 8-7 | 53.3 | 30.8 | 22.5 | +6.53 | 43.5 | 0.89 | 60.0 | keep collecting (15/30) |
-| pin_move+pin_rlm | moneyline | 1-5 | 16.7 | 35.3 | -18.6 | -4.07 | -67.9 | 0.22 | 50.0 | keep collecting (6/30) |
-| pin_move+rlm_ratio | moneyline | 1-2 | 33.3 | 27.9 | 5.4 | -1.07 | -35.8 | -1.27 | 33.3 | keep collecting (3/30) |
-| pin_move+sharp_gap | moneyline | 2-5 | 28.6 | 40.5 | -12.0 | -3.9 | -55.7 | -0.41 | 42.9 | keep collecting (7/30) |
-| follow_move+money_delta | moneyline | 4-3 | 57.1 | 27.9 | 29.3 | +5.99 | 85.6 | 1.03 | 71.4 | keep collecting (7/30) |
-| money_delta+money_moving | moneyline | 4-8 | 33.3 | 27.9 | 5.4 | +0.99 | 8.2 | 0.38 | 66.7 | redundant -- identical record to money_delta alone, not independent confirmation |
-| money_delta+rlm_quiet | moneyline | 3-3 | 50.0 | 27.9 | 22.1 | +4.35 | 72.5 | 0.57 | 66.7 | keep collecting (6/30) |
-| money_delta+rlm_ratio | moneyline | 4-2 | 66.7 | 27.9 | 38.8 | +6.99 | 116.5 | 2.07 | 83.3 | keep collecting (6/30) |
-| money_delta+sharp_gap | moneyline | 4-7 | 36.4 | 27.9 | 8.5 | +1.99 | 18.1 | 0.42 | 72.7 | keep collecting (11/30) |
+| money_level+rlm_ratio | moneyline | 8-7 | 53.3 | 30.8 | 22.6 | +6.53 | 43.5 | 0.89 | 60.0 | keep collecting (15/30) |
+| pin_move+pin_rlm | moneyline | 1-5 | 16.7 | 35.2 | -18.5 | -4.07 | -67.9 | 0.22 | 50.0 | keep collecting (6/30) |
+| pin_move+rlm_ratio | moneyline | 1-2 | 33.3 | 27.8 | 5.5 | -1.07 | -35.8 | -1.27 | 33.3 | keep collecting (3/30) |
+| pin_move+sharp_gap | moneyline | 2-5 | 28.6 | 40.5 | -11.9 | -3.9 | -55.7 | -0.41 | 42.9 | keep collecting (7/30) |
+| follow_move+money_delta | moneyline | 4-3 | 57.1 | 27.8 | 29.3 | +5.99 | 85.6 | 1.03 | 71.4 | keep collecting (7/30) |
+| money_delta+money_moving | moneyline | 4-8 | 33.3 | 27.8 | 5.5 | +0.99 | 8.2 | 0.38 | 66.7 | redundant -- identical record to money_delta alone, not independent confirmation |
+| money_delta+rlm_quiet | moneyline | 3-3 | 50.0 | 27.8 | 22.2 | +4.35 | 72.5 | 0.57 | 66.7 | keep collecting (6/30) |
+| money_delta+rlm_ratio | moneyline | 4-2 | 66.7 | 27.8 | 38.9 | +6.99 | 116.5 | 2.07 | 83.3 | keep collecting (6/30) |
+| money_delta+sharp_gap | moneyline | 4-7 | 36.4 | 27.8 | 8.6 | +1.99 | 18.1 | 0.42 | 72.7 | keep collecting (11/30) |
 | money_moving+pin_rlm | moneyline | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | 1.5 | 100.0 | keep collecting (2/30) |
-| money_delta+money_level | moneyline | 1-2 | 33.3 | 27.9 | 5.4 | -0.36 | -12.0 | 2.5 | 100.0 | keep collecting (3/30) |
-| money_level+pin_value | moneyline | 0-1 | 0.0 | 72.1 | -72.1 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| money_moving+pin_value | moneyline | 0-1 | 0.0 | 72.1 | -72.1 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
-| pin_move+pin_value | moneyline | 0-1 | 0.0 | 72.1 | -72.1 | -1.0 | -100.0 | 2.2 | 100.0 | keep collecting (1/30) |
-| pin_move+rlm_quiet | moneyline | 0-1 | 0.0 | 27.9 | -27.9 | -1.0 | -100.0 | -4.3 | 0.0 | keep collecting (1/30) |
-| money_moving+pin_move | moneyline | 0-1 | 0.0 | 72.1 | -72.1 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| money_delta+money_level | moneyline | 1-2 | 33.3 | 27.8 | 5.5 | -0.36 | -12.0 | 2.5 | 100.0 | keep collecting (3/30) |
+| money_level+pin_value | moneyline | 0-1 | 0.0 | 72.2 | -72.2 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| money_moving+pin_value | moneyline | 0-1 | 0.0 | 72.2 | -72.2 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
+| pin_move+pin_value | moneyline | 0-1 | 0.0 | 72.2 | -72.2 | -1.0 | -100.0 | 2.2 | 100.0 | keep collecting (1/30) |
+| pin_move+rlm_quiet | moneyline | 0-1 | 0.0 | 27.8 | -27.8 | -1.0 | -100.0 | -4.3 | 0.0 | keep collecting (1/30) |
+| money_moving+pin_move | moneyline | 0-1 | 0.0 | 72.2 | -72.2 | -1.0 | -100.0 | 1.7 | 100.0 | keep collecting (1/30) |
 | follow_move+pin_value | spread | 5-4 | 55.6 | 49.8 | 5.8 | +0.57 | 6.4 | -0.22 | 22.2 | keep collecting (9/30) |
 | pin_move+pin_value | spread | 1-8 | 11.1 | 49.3 | -38.2 | -7.17 | -79.6 | 0.44 | 33.3 | keep collecting (9/30) |
 | follow_move+money_level | spread | 6-7 | 46.2 | 49.2 | -3.1 | -1.48 | -11.4 | 0.46 | 38.5 | keep collecting (13/30) |
@@ -1216,47 +1216,47 @@ on with the games testing it. Use the forward table for any decision.
 | money_delta+pin_move | spread | 1-0 | 100.0 | 52.0 | 48.0 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
 | money_delta+rlm_quiet | spread | 1-0 | 100.0 | 52.0 | 48.0 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
 | pin_move+rlm_quiet | spread | 1-0 | 100.0 | 52.0 | 48.0 | +0.91 | 90.9 | 0.0 | 0.0 | keep collecting (1/30) |
-| consensus_gap+money_level | total | 9-12 | 42.9 | 50.1 | -7.3 | -4.01 | -19.1 | -0.19 | 19.0 | keep collecting (21/30) |
+| consensus_gap+money_level | total | 9-12 | 42.9 | 50.1 | -7.2 | -4.01 | -19.1 | -0.19 | 19.0 | keep collecting (21/30) |
 | consensus_gap+money_moving | total | 7-8 | 46.7 | 50.0 | -3.3 | -1.67 | -11.1 | 0.73 | 53.3 | keep collecting (15/30) |
 | consensus_gap+sharp_gap | total | 9-12 | 42.9 | 50.0 | -7.2 | -3.85 | -18.4 | 0.1 | 33.3 | keep collecting (21/30) |
-| money_level+money_moving | total | 37-33 | 52.9 | 50.1 | 2.8 | +0.69 | 1.0 | 0.09 | 45.7 | no edge shown yet |
-| money_level+sharp_gap | total | 57-47 | 54.8 | 50.1 | 4.7 | +4.77 | 4.6 | 0.01 | 39.4 | no edge shown yet |
+| money_level+money_moving | total | 37-33 | 52.9 | 50.0 | 2.8 | +0.69 | 1.0 | 0.09 | 45.7 | no edge shown yet |
+| money_level+sharp_gap | total | 57-47 | 54.8 | 50.0 | 4.8 | +4.77 | 4.6 | 0.01 | 39.4 | no edge shown yet |
 | money_moving+sharp_gap | total | 45-32 | 58.4 | 50.0 | 8.5 | +8.99 | 11.7 | 0.43 | 44.2 | no edge shown yet |
-| follow_move+money_delta | total | 2-5 | 28.6 | 49.9 | -21.3 | -3.18 | -45.5 | 1.43 | 71.4 | keep collecting (7/30) |
-| follow_move+money_level | total | 43-28 | 60.6 | 50.1 | 10.5 | +11.02 | 15.5 | 0.37 | 49.3 | no edge shown yet |
+| follow_move+money_delta | total | 2-5 | 28.6 | 49.9 | -21.4 | -3.18 | -45.5 | 1.43 | 71.4 | keep collecting (7/30) |
+| follow_move+money_level | total | 43-28 | 60.6 | 50.0 | 10.5 | +11.02 | 15.5 | 0.37 | 49.3 | no edge shown yet |
 | follow_move+money_moving | total | 32-23 | 58.2 | 50.0 | 8.2 | +6.32 | 11.5 | 0.85 | 58.2 | no edge shown yet |
 | follow_move+sharp_gap | total | 51-27 | 65.4 | 50.0 | 15.4 | +19.69 | 25.2 | 0.68 | 52.6 | PROMOTE: beats break-even and its own base rate |
-| money_delta+money_level | total | 2-3 | 40.0 | 49.9 | -9.9 | -1.18 | -23.6 | 1.2 | 80.0 | keep collecting (5/30) |
-| money_delta+money_moving | total | 6-5 | 54.5 | 49.9 | 4.7 | +0.39 | 3.6 | 1.55 | 54.5 | keep collecting (11/30) |
-| money_delta+sharp_gap | total | 5-4 | 55.6 | 49.9 | 5.7 | +0.48 | 5.4 | 1.89 | 66.7 | keep collecting (9/30) |
-| follow_move+rlm_quiet | total | 32-19 | 62.7 | 49.8 | 12.9 | +10.39 | 20.4 | 0.49 | 47.1 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| money_moving+rlm_quiet | total | 11-7 | 61.1 | 49.8 | 11.3 | +3.08 | 17.1 | 0.5 | 38.9 | keep collecting (18/30) |
-| rlm_quiet+sharp_gap | total | 18-7 | 72.0 | 49.8 | 22.2 | +9.49 | 38.0 | 0.52 | 44.0 | keep collecting (25/30) |
-| follow_move+pin_move | total | 9-8 | 52.9 | 50.0 | 3.0 | +0.27 | 1.6 | 0.65 | 58.8 | keep collecting (17/30) |
-| consensus_gap+pin_value | total | 14-11 | 56.0 | 50.1 | 5.9 | +1.54 | 6.1 | 0.28 | 44.0 | keep collecting (25/30) |
-| consensus_gap+follow_move | total | 35-21 | 62.5 | 50.0 | 12.5 | +10.71 | 19.1 | 1.23 | 62.5 | PROMOTE: beats break-even and its own base rate |
-| follow_move+pin_value | total | 12-6 | 66.7 | 50.1 | 16.6 | +4.79 | 26.6 | -0.28 | 33.3 | keep collecting (18/30) |
-| book_lag+consensus_gap | total | 0-2 | 0.0 | 49.8 | -49.8 | -2.0 | -100.0 | -1.0 | 50.0 | redundant -- identical record to book_lag alone, not independent confirmation |
-| book_lag+pin_value | total | 0-1 | 0.0 | 49.8 | -49.8 | -1.0 | -100.0 | 1.0 | 100.0 | keep collecting (1/30) |
-| follow_move+rlm_ratio | total | 23-9 | 71.9 | 49.9 | 22.0 | +12.17 | 38.0 | 0.75 | 62.5 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_level+pin_value | total | 9-4 | 69.2 | 50.1 | 19.1 | +4.06 | 31.3 | 0.38 | 38.5 | keep collecting (13/30) |
+| money_delta+money_level | total | 2-3 | 40.0 | 50.0 | -10.0 | -1.18 | -23.6 | 1.2 | 80.0 | keep collecting (5/30) |
+| money_delta+money_moving | total | 6-5 | 54.5 | 49.9 | 4.6 | +0.39 | 3.6 | 1.55 | 54.5 | keep collecting (11/30) |
+| money_delta+sharp_gap | total | 5-4 | 55.6 | 49.9 | 5.6 | +0.48 | 5.4 | 1.89 | 66.7 | keep collecting (9/30) |
+| follow_move+rlm_quiet | total | 32-19 | 62.7 | 49.9 | 12.8 | +10.39 | 20.4 | 0.49 | 47.1 | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| money_moving+rlm_quiet | total | 11-7 | 61.1 | 49.9 | 11.2 | +3.08 | 17.1 | 0.5 | 38.9 | keep collecting (18/30) |
+| rlm_quiet+sharp_gap | total | 18-7 | 72.0 | 49.9 | 22.1 | +9.49 | 38.0 | 0.52 | 44.0 | keep collecting (25/30) |
+| follow_move+pin_move | total | 9-8 | 52.9 | 50.0 | 2.9 | +0.27 | 1.6 | 0.65 | 58.8 | keep collecting (17/30) |
+| consensus_gap+pin_value | total | 14-11 | 56.0 | 50.0 | 6.0 | +1.54 | 6.1 | 0.28 | 44.0 | keep collecting (25/30) |
+| consensus_gap+follow_move | total | 35-23 | 60.3 | 50.0 | 10.4 | +8.71 | 15.0 | 1.26 | 63.8 | no edge shown yet |
+| follow_move+pin_value | total | 12-6 | 66.7 | 50.0 | 16.6 | +4.79 | 26.6 | -0.28 | 33.3 | keep collecting (18/30) |
+| book_lag+consensus_gap | total | 0-2 | 0.0 | 49.9 | -49.9 | -2.0 | -100.0 | -1.0 | 50.0 | redundant -- identical record to book_lag alone, not independent confirmation |
+| book_lag+pin_value | total | 0-1 | 0.0 | 49.9 | -49.9 | -1.0 | -100.0 | 1.0 | 100.0 | keep collecting (1/30) |
+| follow_move+rlm_ratio | total | 23-9 | 71.9 | 49.9 | 21.9 | +12.17 | 38.0 | 0.75 | 62.5 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_level+pin_value | total | 9-4 | 69.2 | 50.0 | 19.2 | +4.06 | 31.3 | 0.38 | 38.5 | keep collecting (13/30) |
 | money_level+rlm_ratio | total | 5-5 | 50.0 | 49.9 | 0.1 | -0.37 | -3.7 | 1.7 | 100.0 | keep collecting (10/30) |
-| pin_value+rlm_ratio | total | 2-0 | 100.0 | 49.8 | 50.2 | +1.82 | 90.9 | 1.0 | 100.0 | keep collecting (2/30) |
+| pin_value+rlm_ratio | total | 2-0 | 100.0 | 49.9 | 50.1 | +1.82 | 90.9 | 1.0 | 100.0 | keep collecting (2/30) |
 | pin_value+sharp_gap | total | 4-3 | 57.1 | 50.0 | 7.1 | +0.6 | 8.5 | 0.43 | 42.9 | keep collecting (7/30) |
-| rlm_ratio+sharp_gap | total | 23-9 | 71.9 | 49.9 | 22.0 | +12.17 | 38.0 | 0.75 | 62.5 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_moving+rlm_ratio | total | 8-5 | 61.5 | 49.9 | 11.7 | +2.36 | 18.1 | 1.0 | 69.2 | keep collecting (13/30) |
-| consensus_gap+rlm_ratio | total | 4-0 | 100.0 | 49.8 | 50.2 | +3.68 | 92.0 | 0.25 | 50.0 | keep collecting (4/30) |
-| rlm_quiet+rlm_ratio | total | 15-4 | 78.9 | 49.8 | 29.1 | +9.72 | 51.2 | 0.47 | 52.6 | keep collecting (19/30) |
-| money_level+pin_move | total | 2-5 | 28.6 | 50.2 | -21.6 | -3.14 | -44.8 | -0.14 | 28.6 | keep collecting (7/30) |
-| pin_move+pin_value | total | 7-9 | 43.8 | 50.1 | -6.3 | -2.59 | -16.2 | 0.31 | 43.8 | keep collecting (16/30) |
-| pin_move+sharp_gap | total | 0-4 | 0.0 | 50.2 | -50.2 | -4.0 | -100.0 | 1.0 | 50.0 | keep collecting (4/30) |
-| money_delta+pin_value | total | 2-0 | 100.0 | 49.8 | 50.2 | +1.82 | 90.9 | 0.0 | 50.0 | keep collecting (2/30) |
-| money_moving+pin_value | total | 7-1 | 87.5 | 49.9 | 37.6 | +5.37 | 67.1 | 0.5 | 50.0 | keep collecting (8/30) |
-| money_delta+rlm_quiet | total | 0-2 | 0.0 | 49.8 | -49.8 | -2.0 | -100.0 | 0.0 | 0.0 | keep collecting (2/30) |
-| consensus_gap+rlm_quiet | total | 2-0 | 100.0 | 49.8 | 50.2 | +1.86 | 93.0 | 0.0 | 50.0 | keep collecting (2/30) |
-| money_delta+rlm_ratio | total | 1-3 | 25.0 | 49.8 | -24.8 | -2.09 | -52.3 | 1.25 | 75.0 | keep collecting (4/30) |
-| consensus_gap+pin_move | total | 3-1 | 75.0 | 50.1 | 24.9 | +1.73 | 43.3 | 0.5 | 50.0 | keep collecting (4/30) |
-| consensus_gap+money_delta | total | 1-0 | 100.0 | 49.8 | 50.2 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
+| rlm_ratio+sharp_gap | total | 23-9 | 71.9 | 49.9 | 21.9 | +12.17 | 38.0 | 0.75 | 62.5 | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_moving+rlm_ratio | total | 8-5 | 61.5 | 49.9 | 11.6 | +2.36 | 18.1 | 1.0 | 69.2 | keep collecting (13/30) |
+| consensus_gap+rlm_ratio | total | 4-0 | 100.0 | 49.9 | 50.1 | +3.68 | 92.0 | 0.25 | 50.0 | keep collecting (4/30) |
+| rlm_quiet+rlm_ratio | total | 15-4 | 78.9 | 49.9 | 29.0 | +9.72 | 51.2 | 0.47 | 52.6 | keep collecting (19/30) |
+| money_level+pin_move | total | 2-5 | 28.6 | 50.1 | -21.5 | -3.14 | -44.8 | -0.14 | 28.6 | keep collecting (7/30) |
+| pin_move+pin_value | total | 7-9 | 43.8 | 50.0 | -6.3 | -2.59 | -16.2 | 0.31 | 43.8 | keep collecting (16/30) |
+| pin_move+sharp_gap | total | 0-4 | 0.0 | 50.1 | -50.1 | -4.0 | -100.0 | 1.0 | 50.0 | keep collecting (4/30) |
+| money_delta+pin_value | total | 2-0 | 100.0 | 49.9 | 50.1 | +1.82 | 90.9 | 0.0 | 50.0 | keep collecting (2/30) |
+| money_moving+pin_value | total | 7-1 | 87.5 | 50.0 | 37.5 | +5.37 | 67.1 | 0.5 | 50.0 | keep collecting (8/30) |
+| money_delta+rlm_quiet | total | 0-2 | 0.0 | 49.9 | -49.9 | -2.0 | -100.0 | 0.0 | 0.0 | keep collecting (2/30) |
+| consensus_gap+rlm_quiet | total | 2-0 | 100.0 | 49.9 | 50.1 | +1.86 | 93.0 | 0.0 | 50.0 | keep collecting (2/30) |
+| money_delta+rlm_ratio | total | 1-3 | 25.0 | 49.9 | -24.9 | -2.09 | -52.3 | 1.25 | 75.0 | keep collecting (4/30) |
+| consensus_gap+pin_move | total | 3-1 | 75.0 | 50.0 | 25.0 | +1.73 | 43.3 | 0.5 | 50.0 | keep collecting (4/30) |
+| consensus_gap+money_delta | total | 1-0 | 100.0 | 49.9 | 50.1 | +0.91 | 90.9 | 1.0 | 100.0 | keep collecting (1/30) |
 | money_moving+pin_move | total | 2-2 | 50.0 | 50.0 | 0.0 | -0.1 | -2.4 | -0.25 | 75.0 | keep collecting (4/30) |
 | pin_move+rlm_quiet | total | 0-2 | 0.0 | 50.0 | -50.0 | -2.0 | -100.0 | -0.5 | 50.0 | keep collecting (2/30) |
 | pin_value+rlm_quiet | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.09 | -4.5 | -1.0 | 0.0 | keep collecting (2/30) |
@@ -1265,420 +1265,420 @@ on with the games testing it. Use the forward table for any decision.
 
 | signal | market | record | hit % | expected % | edge | units | ROI % | CLV avg | CLV + % | status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| rlm_quiet | both | 651-935 | 41.0 | 41.4 | -0.4 | -110.61 | -7.0 |  |  | DROP: below break-even |
-| pin_move | both | 1413-1413 | 50.0 | 49.5 | 0.5 | -54.85 | -1.9 |  |  | DROP: below break-even |
-| money_delta | both | 827-1049 | 44.1 | 43.7 | 0.4 | -90.22 | -4.8 |  |  | no edge shown yet |
-| pin_rlm | both | 371-475 | 43.9 | 41.1 | 2.7 | +12.3 | 1.5 |  |  | no edge shown yet |
-| follow_move | both | 2287-2187 | 51.1 | 50.4 | 0.7 | -220.75 | -4.9 |  |  | DROP: below break-even |
-| rlm_ratio | both | 531-669 | 44.2 | 42.6 | 1.7 | -29.96 | -2.5 |  |  | no edge shown yet |
-| money_level | both | 2975-2243 | 57.0 | 55.6 | 1.4 | -212.27 | -4.1 |  |  | DROP: below break-even |
-| sharp_gap | both | 2364-2630 | 47.3 | 47.9 | -0.5 | -330.21 | -6.6 |  |  | DROP: below break-even |
-| money_moving | both | 2370-2627 | 47.4 | 48.1 | -0.7 | -339.9 | -6.8 |  |  | DROP: below break-even |
-| pin_value | both | 1002-967 | 50.9 | 48.8 | 2.1 | +10.22 | 0.5 |  |  | no edge shown yet |
+| rlm_quiet | both | 652-941 | 40.9 | 41.4 | -0.4 | -115.65 | -7.3 |  |  | DROP: below break-even |
+| pin_move | both | 1420-1422 | 50.0 | 49.5 | 0.4 | -57.84 | -2.0 |  |  | DROP: below break-even |
+| money_delta | both | 835-1054 | 44.2 | 43.7 | 0.5 | -87.26 | -4.6 |  |  | no edge shown yet |
+| pin_rlm | both | 372-476 | 43.9 | 41.1 | 2.8 | +12.21 | 1.4 |  |  | no edge shown yet |
+| follow_move | both | 2300-2204 | 51.1 | 50.4 | 0.7 | -227.04 | -5.0 |  |  | DROP: below break-even |
+| rlm_ratio | both | 532-675 | 44.1 | 42.6 | 1.5 | -35.05 | -2.9 |  |  | no edge shown yet |
+| money_level | both | 2996-2256 | 57.0 | 55.6 | 1.4 | -210.19 | -4.0 |  |  | DROP: below break-even |
+| sharp_gap | both | 2382-2646 | 47.4 | 47.9 | -0.5 | -330.98 | -6.6 |  |  | DROP: below break-even |
+| money_moving | both | 2388-2643 | 47.5 | 48.1 | -0.6 | -340.67 | -6.8 |  |  | DROP: below break-even |
+| pin_value | both | 1007-973 | 50.9 | 48.7 | 2.1 | +8.7 | 0.4 |  |  | no edge shown yet |
 | book_lag | both | 2-1 | 66.7 | 50.7 | 16.0 | +0.75 | 25.1 |  |  | keep collecting (3/30) |
-| consensus_gap | both | 872-890 | 49.5 | 51.1 | -1.7 | -130.33 | -7.4 |  |  | no edge shown yet |
-| consensus_gap+follow_move | both | 307-253 | 54.8 | 53.5 | 1.3 | -16.55 | -3.0 |  |  | no edge shown yet |
-| consensus_gap+money_moving | both | 375-455 | 45.2 | 48.5 | -3.3 | -52.79 | -6.4 |  |  | DROP: below break-even |
-| consensus_gap+pin_move | both | 218-190 | 53.4 | 52.2 | 1.2 | +13.62 | 3.3 |  |  | no edge shown yet |
+| consensus_gap | both | 880-899 | 49.5 | 51.2 | -1.7 | -135.22 | -7.6 |  |  | no edge shown yet |
+| consensus_gap+follow_move | both | 308-256 | 54.6 | 53.6 | 1.0 | -18.95 | -3.4 |  |  | no edge shown yet |
+| consensus_gap+money_moving | both | 378-460 | 45.1 | 48.5 | -3.4 | -56.08 | -6.7 |  |  | DROP: below break-even |
+| consensus_gap+pin_move | both | 219-193 | 53.2 | 52.3 | 0.9 | +11.49 | 2.8 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | both | 47-73 | 39.2 | 38.6 | 0.6 | +0.88 | 0.7 |  |  | no edge shown yet |
-| consensus_gap+pin_value | both | 302-300 | 50.2 | 47.2 | 2.9 | +19.63 | 3.3 |  |  | no edge shown yet |
-| consensus_gap+rlm_ratio | both | 55-72 | 43.3 | 39.8 | 3.5 | -0.72 | -0.6 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | both | 374-461 | 44.8 | 47.9 | -3.1 | -53.12 | -6.4 |  |  | DROP: below break-even |
-| follow_move+money_moving | both | 1188-1279 | 48.2 | 48.5 | -0.3 | -144.41 | -5.9 |  |  | DROP: below break-even |
-| follow_move+pin_move | both | 1035-1020 | 50.4 | 49.6 | 0.8 | -28.96 | -1.4 |  |  | no edge shown yet |
-| follow_move+pin_rlm | both | 302-343 | 46.8 | 42.3 | 4.6 | +33.4 | 5.2 |  |  | no edge shown yet |
-| follow_move+pin_value | both | 360-305 | 54.1 | 49.5 | 4.6 | +26.42 | 4.0 |  |  | no edge shown yet |
-| follow_move+rlm_ratio | both | 531-669 | 44.2 | 42.6 | 1.7 | -29.96 | -2.5 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+sharp_gap | both | 1190-1284 | 48.1 | 48.3 | -0.2 | -139.98 | -5.7 |  |  | DROP: below break-even |
-| money_moving+pin_move | both | 787-848 | 48.1 | 48.0 | 0.2 | -36.15 | -2.2 |  |  | DROP: below break-even |
-| money_moving+pin_rlm | both | 362-460 | 44.0 | 41.1 | 2.9 | +18.17 | 2.2 |  |  | no edge shown yet |
-| money_moving+pin_value | both | 453-472 | 49.0 | 48.1 | 0.8 | -12.33 | -1.3 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | both | 517-650 | 44.3 | 42.6 | 1.7 | -25.53 | -2.2 |  |  | no edge shown yet |
-| money_moving+sharp_gap | both | 2285-2547 | 47.3 | 47.9 | -0.6 | -311.98 | -6.5 |  |  | DROP: below break-even |
-| pin_move+pin_rlm | both | 351-383 | 47.8 | 43.0 | 4.8 | +54.53 | 7.4 |  |  | no edge shown yet |
-| pin_move+pin_value | both | 457-431 | 51.5 | 49.6 | 1.9 | -11.9 | -1.3 |  |  | no edge shown yet |
-| pin_move+rlm_ratio | both | 314-325 | 49.1 | 43.9 | 5.3 | +52.94 | 8.3 |  |  | no edge shown yet |
-| pin_move+sharp_gap | both | 787-857 | 47.9 | 47.8 | 0.0 | -42.07 | -2.6 |  |  | DROP: below break-even |
+| consensus_gap+pin_value | both | 303-302 | 50.1 | 47.2 | 2.9 | +18.5 | 3.1 |  |  | no edge shown yet |
+| consensus_gap+rlm_ratio | both | 55-73 | 43.0 | 39.8 | 3.1 | -1.72 | -1.3 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | both | 377-466 | 44.7 | 48.0 | -3.3 | -56.42 | -6.7 |  |  | DROP: below break-even |
+| follow_move+money_moving | both | 1195-1288 | 48.1 | 48.4 | -0.3 | -148.23 | -6.0 |  |  | DROP: below break-even |
+| follow_move+pin_move | both | 1039-1027 | 50.3 | 49.6 | 0.7 | -32.36 | -1.6 |  |  | no edge shown yet |
+| follow_move+pin_rlm | both | 303-344 | 46.8 | 42.2 | 4.6 | +33.31 | 5.1 |  |  | no edge shown yet |
+| follow_move+pin_value | both | 361-309 | 53.9 | 49.5 | 4.4 | +23.3 | 3.5 |  |  | no edge shown yet |
+| follow_move+rlm_ratio | both | 532-675 | 44.1 | 42.6 | 1.5 | -35.05 | -2.9 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| follow_move+sharp_gap | both | 1197-1293 | 48.1 | 48.3 | -0.2 | -143.8 | -5.8 |  |  | DROP: below break-even |
+| money_moving+pin_move | both | 790-850 | 48.2 | 48.0 | 0.2 | -35.47 | -2.2 |  |  | DROP: below break-even |
+| money_moving+pin_rlm | both | 363-461 | 44.1 | 41.1 | 3.0 | +18.08 | 2.2 |  |  | no edge shown yet |
+| money_moving+pin_value | both | 455-475 | 48.9 | 48.1 | 0.8 | -13.51 | -1.5 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | both | 518-656 | 44.1 | 42.6 | 1.5 | -30.62 | -2.6 |  |  | no edge shown yet |
+| money_moving+sharp_gap | both | 2303-2563 | 47.3 | 47.9 | -0.6 | -312.75 | -6.4 |  |  | DROP: below break-even |
+| pin_move+pin_rlm | both | 352-383 | 47.9 | 43.0 | 4.9 | +55.44 | 7.5 |  |  | no edge shown yet |
+| pin_move+pin_value | both | 460-435 | 51.4 | 49.6 | 1.8 | -13.28 | -1.5 |  |  | no edge shown yet |
+| pin_move+rlm_ratio | both | 315-326 | 49.1 | 43.9 | 5.3 | +52.85 | 8.2 |  |  | no edge shown yet |
+| pin_move+sharp_gap | both | 790-859 | 47.9 | 47.8 | 0.1 | -41.38 | -2.5 |  |  | DROP: below break-even |
 | pin_rlm+pin_value | both | 102-97 | 51.3 | 46.1 | 5.2 | +14.35 | 7.2 |  |  | no edge shown yet |
-| pin_rlm+rlm_ratio | both | 302-343 | 46.8 | 42.3 | 4.6 | +33.4 | 5.2 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | both | 371-475 | 43.9 | 41.1 | 2.7 | +12.3 | 1.5 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_value+rlm_ratio | both | 96-75 | 56.1 | 48.3 | 7.8 | +13.1 | 7.7 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_value+sharp_gap | both | 459-481 | 48.8 | 48.2 | 0.7 | -16.09 | -1.7 |  |  | no edge shown yet |
-| rlm_ratio+sharp_gap | both | 531-669 | 44.2 | 42.6 | 1.7 | -29.96 | -2.5 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+money_delta | both | 402-510 | 44.1 | 44.2 | -0.2 | -72.95 | -8.0 |  |  | DROP: below break-even |
-| money_level+money_moving | both | 1558-1363 | 53.3 | 52.9 | 0.4 | -145.48 | -5.0 |  |  | DROP: below break-even |
-| money_level+sharp_gap | both | 1544-1353 | 53.3 | 52.7 | 0.6 | -138.12 | -4.8 |  |  | DROP: below break-even |
-| follow_move+money_level | both | 1323-964 | 57.8 | 56.3 | 1.5 | -95.86 | -4.2 |  |  | DROP: below break-even |
-| money_level+rlm_ratio | both | 184-177 | 51.0 | 47.4 | 3.5 | -1.95 | -0.5 |  |  | no edge shown yet |
-| consensus_gap+money_level | both | 583-383 | 60.4 | 60.1 | 0.3 | -31.65 | -3.3 |  |  | no edge shown yet |
-| money_level+pin_move | both | 751-676 | 52.6 | 53.3 | -0.6 | -67.71 | -4.7 |  |  | DROP: below break-even |
-| money_level+pin_value | both | 502-460 | 52.2 | 50.2 | 2.0 | -22.75 | -2.4 |  |  | no edge shown yet |
+| pin_rlm+rlm_ratio | both | 303-344 | 46.8 | 42.2 | 4.6 | +33.31 | 5.1 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | both | 372-476 | 43.9 | 41.1 | 2.8 | +12.21 | 1.4 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| pin_value+rlm_ratio | both | 96-76 | 55.8 | 48.3 | 7.5 | +12.1 | 7.0 |  |  | no edge shown yet |
+| pin_value+sharp_gap | both | 461-484 | 48.8 | 48.2 | 0.6 | -17.27 | -1.8 |  |  | no edge shown yet |
+| rlm_ratio+sharp_gap | both | 532-675 | 44.1 | 42.6 | 1.5 | -35.05 | -2.9 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| follow_move+money_delta | both | 404-512 | 44.1 | 44.2 | -0.1 | -73.08 | -8.0 |  |  | DROP: below break-even |
+| money_level+money_moving | both | 1571-1372 | 53.4 | 52.9 | 0.5 | -144.51 | -4.9 |  |  | DROP: below break-even |
+| money_level+sharp_gap | both | 1557-1362 | 53.3 | 52.7 | 0.6 | -137.14 | -4.7 |  |  | DROP: below break-even |
+| follow_move+money_level | both | 1331-972 | 57.8 | 56.3 | 1.5 | -97.8 | -4.2 |  |  | DROP: below break-even |
+| money_level+rlm_ratio | both | 185-179 | 50.8 | 47.4 | 3.4 | -3.04 | -0.8 |  |  | no edge shown yet |
+| consensus_gap+money_level | both | 590-389 | 60.3 | 60.1 | 0.2 | -34.41 | -3.5 |  |  | no edge shown yet |
+| money_level+pin_move | both | 755-681 | 52.6 | 53.3 | -0.7 | -69.16 | -4.8 |  |  | DROP: below break-even |
+| money_level+pin_value | both | 505-465 | 52.1 | 50.1 | 1.9 | -25.1 | -2.6 |  |  | no edge shown yet |
 | consensus_gap+rlm_quiet | both | 49-99 | 33.1 | 38.1 | -5.0 | -31.48 | -21.3 |  |  | no edge shown yet |
-| follow_move+rlm_quiet | both | 651-935 | 41.0 | 41.4 | -0.4 | -110.61 | -7.0 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| rlm_quiet+sharp_gap | both | 359-526 | 40.6 | 40.9 | -0.4 | -50.97 | -5.8 |  |  | no edge shown yet |
-| money_delta+money_moving | both | 610-844 | 42.0 | 42.4 | -0.4 | -87.41 | -6.0 |  |  | DROP: below break-even |
-| consensus_gap+money_delta | both | 98-161 | 37.8 | 38.5 | -0.6 | -4.2 | -1.6 |  |  | no edge shown yet |
-| money_delta+money_level | both | 233-245 | 48.7 | 46.9 | 1.8 | -10.65 | -2.2 |  |  | no edge shown yet |
-| money_delta+pin_value | both | 180-160 | 52.9 | 47.1 | 5.9 | +27.89 | 8.2 |  |  | PROMOTE: beats break-even and its own base rate |
-| money_delta+sharp_gap | both | 605-833 | 42.1 | 42.3 | -0.3 | -81.22 | -5.6 |  |  | DROP: below break-even |
-| rlm_quiet+rlm_ratio | both | 294-443 | 39.9 | 39.7 | 0.2 | -29.22 | -4.0 |  |  | no edge shown yet |
-| money_moving+rlm_quiet | both | 351-518 | 40.4 | 40.9 | -0.5 | -49.5 | -5.7 |  |  | no edge shown yet |
-| money_delta+rlm_quiet | both | 198-311 | 38.9 | 40.9 | -2.0 | -66.0 | -13.0 |  |  | DROP: below break-even |
-| pin_move+rlm_quiet | both | 331-391 | 45.8 | 43.0 | 2.9 | +23.1 | 3.2 |  |  | no edge shown yet |
-| pin_rlm+rlm_quiet | both | 172-234 | 42.4 | 39.5 | 2.8 | +16.91 | 4.2 |  |  | no edge shown yet |
+| follow_move+rlm_quiet | both | 652-941 | 40.9 | 41.4 | -0.4 | -115.65 | -7.3 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| rlm_quiet+sharp_gap | both | 359-531 | 40.3 | 40.9 | -0.6 | -55.97 | -6.3 |  |  | no edge shown yet |
+| money_delta+money_moving | both | 617-847 | 42.1 | 42.4 | -0.3 | -83.41 | -5.7 |  |  | DROP: below break-even |
+| consensus_gap+money_delta | both | 99-162 | 37.9 | 38.5 | -0.6 | -4.33 | -1.7 |  |  | no edge shown yet |
+| money_delta+money_level | both | 237-246 | 49.1 | 47.0 | 2.1 | -8.07 | -1.7 |  |  | no edge shown yet |
+| money_delta+pin_value | both | 182-161 | 53.1 | 47.1 | 6.0 | +28.71 | 8.4 |  |  | PROMOTE: beats break-even and its own base rate |
+| money_delta+sharp_gap | both | 612-836 | 42.3 | 42.4 | -0.1 | -77.23 | -5.3 |  |  | no edge shown yet |
+| rlm_quiet+rlm_ratio | both | 294-447 | 39.7 | 39.7 | 0.0 | -33.22 | -4.5 |  |  | no edge shown yet |
+| money_moving+rlm_quiet | both | 351-523 | 40.2 | 40.9 | -0.7 | -54.5 | -6.2 |  |  | no edge shown yet |
+| money_delta+rlm_quiet | both | 198-312 | 38.8 | 40.9 | -2.1 | -67.0 | -13.1 |  |  | DROP: below break-even |
+| pin_move+rlm_quiet | both | 331-392 | 45.8 | 42.9 | 2.8 | +22.1 | 3.1 |  |  | no edge shown yet |
+| pin_rlm+rlm_quiet | both | 172-235 | 42.3 | 39.5 | 2.8 | +15.91 | 3.9 |  |  | no edge shown yet |
 | book_lag+money_delta | both | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | keep collecting (2/30) |
 | book_lag+money_level | both | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | keep collecting (2/30) |
 | book_lag+money_moving | both | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | keep collecting (2/30) |
 | book_lag+pin_move | both | 2-1 | 66.7 | 50.7 | 16.0 | +0.75 | 25.1 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | book_lag+sharp_gap | both | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | keep collecting (2/30) |
-| money_delta+pin_move | both | 292-338 | 46.3 | 45.2 | 1.1 | -14.19 | -2.3 |  |  | no edge shown yet |
-| money_level+pin_rlm | both | 117-97 | 54.7 | 46.3 | 8.4 | +15.8 | 7.4 |  |  | no edge shown yet |
-| money_delta+pin_rlm | both | 197-268 | 42.4 | 40.9 | 1.4 | -17.79 | -3.8 |  |  | no edge shown yet |
-| money_delta+rlm_ratio | both | 273-357 | 43.3 | 42.5 | 0.8 | -39.48 | -6.3 |  |  | no edge shown yet |
+| money_delta+pin_move | both | 294-340 | 46.4 | 45.3 | 1.1 | -14.41 | -2.3 |  |  | no edge shown yet |
+| money_level+pin_rlm | both | 118-97 | 54.9 | 46.3 | 8.6 | +16.71 | 7.8 |  |  | no edge shown yet |
+| money_delta+pin_rlm | both | 198-268 | 42.5 | 40.9 | 1.5 | -16.88 | -3.6 |  |  | no edge shown yet |
+| money_delta+rlm_ratio | both | 274-359 | 43.3 | 42.5 | 0.8 | -40.57 | -6.4 |  |  | no edge shown yet |
 | pin_value+rlm_quiet | both | 92-103 | 47.2 | 48.1 | -0.9 | -8.17 | -4.2 |  |  | no edge shown yet |
-| book_lag+pin_rlm | both | 1-0 | 100.0 | 49.8 | 50.2 | +0.88 | 87.7 |  |  | keep collecting (1/30) |
-| rlm_quiet | moneyline | 192-454 | 29.7 | 28.6 | 1.2 | -53.67 | -8.3 |  |  | no edge shown yet |
+| book_lag+pin_rlm | both | 1-0 | 100.0 | 49.9 | 50.1 | +0.88 | 87.7 |  |  | keep collecting (1/30) |
+| rlm_quiet | moneyline | 192-458 | 29.5 | 28.5 | 1.1 | -57.67 | -8.9 |  |  | no edge shown yet |
 | rlm_quiet | spread | 152-157 | 49.2 | 50.9 | -1.7 | -15.86 | -5.1 |  |  | no edge shown yet |
-| rlm_quiet | total | 307-324 | 48.7 | 49.9 | -1.2 | -41.08 | -6.5 |  |  | DROP: below break-even |
-| pin_move | moneyline | 323-343 | 48.5 | 47.5 | 1.0 | +21.85 | 3.3 |  |  | no edge shown yet |
-| pin_move | spread | 531-541 | 49.5 | 50.2 | -0.7 | -56.82 | -5.3 |  |  | DROP: below break-even |
-| pin_move | total | 559-529 | 51.4 | 50.0 | 1.4 | -19.89 | -1.8 |  |  | no edge shown yet |
-| money_delta | moneyline | 168-425 | 28.3 | 29.5 | -1.2 | -68.01 | -11.5 |  |  | DROP: below break-even |
-| money_delta | spread | 284-295 | 49.1 | 50.7 | -1.6 | -36.82 | -6.4 |  |  | DROP: below break-even |
-| money_delta | total | 375-329 | 53.3 | 49.9 | 3.4 | +14.61 | 2.1 |  |  | no edge shown yet |
-| pin_rlm | moneyline | 106-258 | 29.1 | 29.2 | -0.1 | -13.49 | -3.7 |  |  | no edge shown yet |
+| rlm_quiet | total | 308-326 | 48.6 | 49.9 | -1.4 | -42.13 | -6.6 |  |  | DROP: below break-even |
+| pin_move | moneyline | 324-345 | 48.4 | 47.6 | 0.9 | +20.52 | 3.1 |  |  | no edge shown yet |
+| pin_move | spread | 535-544 | 49.6 | 50.2 | -0.7 | -56.25 | -5.2 |  |  | DROP: below break-even |
+| pin_move | total | 561-533 | 51.3 | 50.0 | 1.3 | -22.11 | -2.0 |  |  | no edge shown yet |
+| money_delta | moneyline | 169-426 | 28.4 | 29.4 | -1.0 | -67.41 | -11.3 |  |  | DROP: below break-even |
+| money_delta | spread | 288-298 | 49.1 | 50.7 | -1.5 | -36.19 | -6.2 |  |  | DROP: below break-even |
+| money_delta | total | 378-330 | 53.4 | 49.9 | 3.4 | +16.34 | 2.3 |  |  | no edge shown yet |
+| pin_rlm | moneyline | 106-259 | 29.0 | 29.1 | -0.1 | -14.49 | -4.0 |  |  | no edge shown yet |
 | pin_rlm | spread | 68-58 | 54.0 | 50.7 | 3.3 | +3.79 | 3.0 |  |  | no edge shown yet |
-| pin_rlm | total | 197-159 | 55.3 | 49.9 | 5.5 | +22.0 | 6.2 |  |  | no edge shown yet |
-| follow_move | moneyline | 807-722 | 52.8 | 51.2 | 1.6 | -107.62 | -7.0 |  |  | DROP: below break-even |
-| follow_move | spread | 663-671 | 49.7 | 50.0 | -0.3 | -64.05 | -4.8 |  |  | DROP: below break-even |
-| follow_move | total | 817-794 | 50.7 | 50.0 | 0.7 | -49.09 | -3.0 |  |  | no edge shown yet |
-| rlm_ratio | moneyline | 127-307 | 29.3 | 29.4 | -0.1 | -37.95 | -8.7 |  |  | no edge shown yet |
+| pin_rlm | total | 198-159 | 55.5 | 49.9 | 5.5 | +22.91 | 6.4 |  |  | no edge shown yet |
+| follow_move | moneyline | 809-728 | 52.6 | 51.2 | 1.5 | -113.01 | -7.4 |  |  | DROP: below break-even |
+| follow_move | spread | 671-673 | 49.9 | 50.0 | -0.1 | -58.75 | -4.4 |  |  | DROP: below break-even |
+| follow_move | total | 820-803 | 50.5 | 50.0 | 0.5 | -55.28 | -3.4 |  |  | no edge shown yet |
+| rlm_ratio | moneyline | 127-310 | 29.1 | 29.3 | -0.3 | -40.95 | -9.4 |  |  | no edge shown yet |
 | rlm_ratio | spread | 98-99 | 49.7 | 50.5 | -0.7 | -9.77 | -5.0 |  |  | no edge shown yet |
-| rlm_ratio | total | 306-263 | 53.8 | 49.9 | 3.9 | +17.76 | 3.1 |  |  | no edge shown yet |
-| money_level | moneyline | 1173-491 | 70.5 | 68.1 | 2.4 | -84.82 | -5.1 |  |  | DROP: below break-even |
-| money_level | spread | 866-829 | 51.1 | 49.5 | 1.6 | -48.37 | -2.9 |  |  | no edge shown yet |
-| money_level | total | 936-923 | 50.3 | 50.1 | 0.3 | -79.08 | -4.3 |  |  | DROP: below break-even |
-| sharp_gap | moneyline | 631-903 | 41.1 | 43.3 | -2.2 | -176.18 | -11.5 |  |  | DROP: below break-even |
-| sharp_gap | spread | 839-830 | 50.3 | 49.8 | 0.5 | -72.31 | -4.3 |  |  | DROP: below break-even |
-| sharp_gap | total | 894-897 | 49.9 | 50.0 | -0.1 | -81.71 | -4.6 |  |  | DROP: below break-even |
-| money_moving | moneyline | 644-884 | 42.1 | 44.1 | -1.9 | -163.35 | -10.7 |  |  | DROP: below break-even |
-| money_moving | spread | 840-829 | 50.3 | 49.8 | 0.5 | -70.51 | -4.2 |  |  | DROP: below break-even |
-| money_moving | total | 886-914 | 49.2 | 50.0 | -0.7 | -106.05 | -5.9 |  |  | DROP: below break-even |
-| pin_value | moneyline | 44-117 | 27.3 | 35.3 | -8.0 | +12.3 | 7.6 |  |  | no edge shown yet |
-| pin_value | spread | 444-412 | 51.9 | 49.9 | 2.0 | -25.61 | -3.0 |  |  | no edge shown yet |
-| pin_value | total | 514-438 | 54.0 | 50.0 | 4.0 | +23.53 | 2.5 |  |  | no edge shown yet |
+| rlm_ratio | total | 307-266 | 53.6 | 49.9 | 3.6 | +15.67 | 2.7 |  |  | no edge shown yet |
+| money_level | moneyline | 1180-493 | 70.5 | 68.2 | 2.4 | -84.45 | -5.0 |  |  | DROP: below break-even |
+| money_level | spread | 875-833 | 51.2 | 49.5 | 1.8 | -44.21 | -2.6 |  |  | no edge shown yet |
+| money_level | total | 941-930 | 50.3 | 50.0 | 0.3 | -81.54 | -4.4 |  |  | DROP: below break-even |
+| sharp_gap | moneyline | 635-907 | 41.2 | 43.3 | -2.1 | -177.74 | -11.5 |  |  | DROP: below break-even |
+| sharp_gap | spread | 847-835 | 50.4 | 49.8 | 0.6 | -70.03 | -4.2 |  |  | DROP: below break-even |
+| sharp_gap | total | 900-904 | 49.9 | 50.0 | -0.1 | -83.21 | -4.6 |  |  | DROP: below break-even |
+| money_moving | moneyline | 648-888 | 42.2 | 44.0 | -1.9 | -164.91 | -10.7 |  |  | DROP: below break-even |
+| money_moving | spread | 848-834 | 50.4 | 49.8 | 0.6 | -68.22 | -4.1 |  |  | DROP: below break-even |
+| money_moving | total | 892-921 | 49.2 | 50.0 | -0.8 | -107.54 | -5.9 |  |  | DROP: below break-even |
+| pin_value | moneyline | 44-117 | 27.3 | 35.2 | -7.9 | +12.3 | 7.6 |  |  | no edge shown yet |
+| pin_value | spread | 446-414 | 51.9 | 49.9 | 2.0 | -25.86 | -3.0 |  |  | no edge shown yet |
+| pin_value | total | 517-442 | 53.9 | 50.0 | 3.9 | +22.26 | 2.3 |  |  | no edge shown yet |
 | book_lag | spread | 1-0 | 100.0 | 52.0 | 48.0 | +0.88 | 87.7 |  |  | keep collecting (1/30) |
 | book_lag | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | keep collecting (2/30) |
-| consensus_gap | moneyline | 433-516 | 45.6 | 52.3 | -6.6 | -141.35 | -14.9 |  |  | DROP: below break-even |
-| consensus_gap | spread | 187-161 | 53.7 | 49.5 | 4.2 | -0.54 | -0.2 |  |  | no edge shown yet |
-| consensus_gap | total | 252-213 | 54.2 | 50.1 | 4.1 | +11.56 | 2.5 |  |  | no edge shown yet |
-| money_level+money_moving | moneyline | 435-257 | 62.9 | 63.1 | -0.2 | -53.61 | -7.7 |  |  | DROP: below break-even |
-| money_level+sharp_gap | moneyline | 419-254 | 62.3 | 62.7 | -0.4 | -55.14 | -8.2 |  |  | DROP: below break-even |
-| money_moving+sharp_gap | moneyline | 594-853 | 41.1 | 43.2 | -2.2 | -152.63 | -10.5 |  |  | DROP: below break-even |
-| consensus_gap+follow_move | moneyline | 146-142 | 50.7 | 57.1 | -6.4 | -46.74 | -16.2 |  |  | DROP: below break-even |
-| consensus_gap+rlm_quiet | moneyline | 13-73 | 15.1 | 29.4 | -14.3 | -37.61 | -43.7 |  |  | DROP: below break-even |
-| follow_move+rlm_quiet | moneyline | 192-454 | 29.7 | 28.6 | 1.2 | -53.67 | -8.3 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| consensus_gap+money_level | moneyline | 340-170 | 66.7 | 69.3 | -2.7 | -30.72 | -6.0 |  |  | DROP: below break-even |
-| consensus_gap+money_moving | moneyline | 162-276 | 37.0 | 47.4 | -10.4 | -60.78 | -13.9 |  |  | DROP: below break-even |
-| follow_move+money_level | moneyline | 560-225 | 71.3 | 68.7 | 2.6 | -48.53 | -6.2 |  |  | DROP: below break-even |
-| follow_move+money_moving | moneyline | 312-404 | 43.6 | 44.9 | -1.3 | -67.43 | -9.4 |  |  | DROP: below break-even |
-| money_delta+money_moving | moneyline | 149-388 | 27.7 | 29.2 | -1.5 | -51.41 | -9.6 |  |  | no edge shown yet |
-| money_delta+sharp_gap | moneyline | 148-384 | 27.8 | 29.1 | -1.3 | -48.56 | -9.1 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | moneyline | 157-281 | 35.8 | 46.3 | -10.4 | -63.61 | -14.5 |  |  | DROP: below break-even |
-| follow_move+sharp_gap | moneyline | 303-403 | 42.9 | 44.1 | -1.2 | -67.3 | -9.5 |  |  | DROP: below break-even |
-| money_moving+rlm_quiet | moneyline | 100-267 | 27.2 | 28.4 | -1.1 | -29.31 | -8.0 |  |  | no edge shown yet |
-| rlm_quiet+sharp_gap | moneyline | 103-268 | 27.8 | 28.2 | -0.5 | -28.37 | -7.6 |  |  | no edge shown yet |
-| consensus_gap+pin_move | moneyline | 84-72 | 53.8 | 56.0 | -2.1 | +14.05 | 9.0 |  |  | no edge shown yet |
+| consensus_gap | moneyline | 439-518 | 45.9 | 52.4 | -6.5 | -140.97 | -14.7 |  |  | DROP: below break-even |
+| consensus_gap | spread | 187-165 | 53.1 | 49.5 | 3.6 | -4.54 | -1.3 |  |  | no edge shown yet |
+| consensus_gap | total | 254-216 | 54.0 | 50.0 | 4.0 | +10.3 | 2.2 |  |  | no edge shown yet |
+| money_level+money_moving | moneyline | 438-258 | 62.9 | 63.1 | -0.2 | -53.77 | -7.7 |  |  | DROP: below break-even |
+| money_level+sharp_gap | moneyline | 422-255 | 62.3 | 62.7 | -0.4 | -55.3 | -8.2 |  |  | DROP: below break-even |
+| money_moving+sharp_gap | moneyline | 598-857 | 41.1 | 43.2 | -2.1 | -154.19 | -10.6 |  |  | DROP: below break-even |
+| consensus_gap+follow_move | moneyline | 147-143 | 50.7 | 57.2 | -6.5 | -47.14 | -16.3 |  |  | DROP: below break-even |
+| consensus_gap+rlm_quiet | moneyline | 13-73 | 15.1 | 29.3 | -14.2 | -37.61 | -43.7 |  |  | DROP: below break-even |
+| follow_move+rlm_quiet | moneyline | 192-458 | 29.5 | 28.5 | 1.1 | -57.67 | -8.9 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| consensus_gap+money_level | moneyline | 346-171 | 66.9 | 69.5 | -2.5 | -29.35 | -5.7 |  |  | DROP: below break-even |
+| consensus_gap+money_moving | moneyline | 164-276 | 37.3 | 47.5 | -10.2 | -59.94 | -13.6 |  |  | DROP: below break-even |
+| follow_move+money_level | moneyline | 562-227 | 71.2 | 68.8 | 2.5 | -49.92 | -6.3 |  |  | DROP: below break-even |
+| follow_move+money_moving | moneyline | 314-408 | 43.5 | 44.8 | -1.3 | -70.83 | -9.8 |  |  | DROP: below break-even |
+| money_delta+money_moving | moneyline | 150-389 | 27.8 | 29.1 | -1.3 | -50.81 | -9.4 |  |  | no edge shown yet |
+| money_delta+sharp_gap | moneyline | 149-385 | 27.9 | 29.0 | -1.1 | -47.96 | -9.0 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | moneyline | 159-281 | 36.1 | 46.4 | -10.2 | -62.78 | -14.3 |  |  | DROP: below break-even |
+| follow_move+sharp_gap | moneyline | 305-407 | 42.8 | 44.1 | -1.2 | -70.69 | -9.9 |  |  | DROP: below break-even |
+| money_moving+rlm_quiet | moneyline | 100-270 | 27.0 | 28.3 | -1.2 | -32.31 | -8.7 |  |  | no edge shown yet |
+| rlm_quiet+sharp_gap | moneyline | 103-271 | 27.5 | 28.2 | -0.6 | -31.37 | -8.4 |  |  | no edge shown yet |
+| consensus_gap+pin_move | moneyline | 84-73 | 53.5 | 56.1 | -2.6 | +13.05 | 8.3 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | moneyline | 17-51 | 25.0 | 29.8 | -4.8 | -3.65 | -5.4 |  |  | no edge shown yet |
-| consensus_gap+rlm_ratio | moneyline | 10-53 | 15.9 | 29.3 | -13.4 | -21.53 | -34.2 |  |  | DROP: below break-even |
-| follow_move+pin_move | moneyline | 262-258 | 50.4 | 48.0 | 2.3 | +26.97 | 5.2 |  |  | no edge shown yet |
-| follow_move+pin_rlm | moneyline | 84-161 | 34.3 | 29.5 | 4.8 | +15.18 | 6.2 |  |  | no edge shown yet |
-| follow_move+rlm_ratio | moneyline | 127-307 | 29.3 | 29.4 | -0.1 | -37.95 | -8.7 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+rlm_ratio | moneyline | 10-53 | 15.9 | 29.2 | -13.3 | -21.53 | -34.2 |  |  | DROP: below break-even |
+| follow_move+pin_move | moneyline | 262-260 | 50.2 | 48.0 | 2.1 | +24.97 | 4.8 |  |  | no edge shown yet |
+| follow_move+pin_rlm | moneyline | 84-162 | 34.1 | 29.4 | 4.7 | +14.18 | 5.8 |  |  | no edge shown yet |
+| follow_move+rlm_ratio | moneyline | 127-310 | 29.1 | 29.3 | -0.3 | -40.95 | -9.4 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
 | money_moving+pin_move | moneyline | 142-212 | 40.1 | 40.6 | -0.5 | +13.64 | 3.9 |  |  | no edge shown yet |
-| money_moving+pin_rlm | moneyline | 104-248 | 29.5 | 29.1 | 0.4 | -6.19 | -1.8 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | moneyline | 124-295 | 29.6 | 29.5 | 0.1 | -30.37 | -7.2 |  |  | no edge shown yet |
-| pin_move+pin_rlm | moneyline | 86-166 | 34.1 | 29.5 | 4.7 | +28.74 | 11.4 |  |  | no edge shown yet |
-| pin_move+rlm_quiet | moneyline | 97-149 | 39.4 | 28.8 | 10.6 | +48.86 | 19.9 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_move+rlm_ratio | moneyline | 73-124 | 37.1 | 29.9 | 7.2 | +33.07 | 16.8 |  |  | no edge shown yet |
+| money_moving+pin_rlm | moneyline | 104-249 | 29.5 | 29.1 | 0.4 | -7.19 | -2.0 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | moneyline | 124-298 | 29.4 | 29.4 | 0.0 | -33.37 | -7.9 |  |  | no edge shown yet |
+| pin_move+pin_rlm | moneyline | 86-166 | 34.1 | 29.4 | 4.7 | +28.74 | 11.4 |  |  | no edge shown yet |
+| pin_move+rlm_quiet | moneyline | 97-150 | 39.3 | 28.7 | 10.6 | +47.86 | 19.4 |  |  | PROMOTE: beats break-even and its own base rate |
+| pin_move+rlm_ratio | moneyline | 73-124 | 37.1 | 29.8 | 7.2 | +33.07 | 16.8 |  |  | no edge shown yet |
 | pin_move+sharp_gap | moneyline | 139-218 | 38.9 | 40.0 | -1.1 | +7.9 | 2.2 |  |  | no edge shown yet |
-| pin_rlm+rlm_quiet | moneyline | 63-134 | 32.0 | 28.3 | 3.6 | +16.56 | 8.4 |  |  | no edge shown yet |
-| pin_rlm+rlm_ratio | moneyline | 84-161 | 34.3 | 29.5 | 4.8 | +15.18 | 6.2 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | moneyline | 106-258 | 29.1 | 29.2 | -0.1 | -13.49 | -3.7 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| rlm_quiet+rlm_ratio | moneyline | 95-254 | 27.2 | 28.1 | -0.9 | -23.39 | -6.7 |  |  | no edge shown yet |
-| rlm_ratio+sharp_gap | moneyline | 127-307 | 29.3 | 29.4 | -0.1 | -37.95 | -8.7 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| consensus_gap+money_delta | moneyline | 28-118 | 19.2 | 29.4 | -10.2 | -22.95 | -15.7 |  |  | DROP: below break-even |
-| consensus_gap+pin_value | moneyline | 27-72 | 27.3 | 34.1 | -6.9 | +7.32 | 7.4 |  |  | no edge shown yet |
-| money_delta+pin_move | moneyline | 51-110 | 31.7 | 30.6 | 1.0 | -6.15 | -3.8 |  |  | no edge shown yet |
-| money_delta+pin_rlm | moneyline | 56-152 | 26.9 | 29.6 | -2.7 | -30.85 | -14.8 |  |  | DROP: below break-even |
-| money_delta+pin_value | moneyline | 9-39 | 18.8 | 27.9 | -9.1 | -3.8 | -7.9 |  |  | no edge shown yet |
-| money_moving+pin_value | moneyline | 23-69 | 25.0 | 32.7 | -7.7 | +10.58 | 11.5 |  |  | no edge shown yet |
-| pin_move+pin_value | moneyline | 14-28 | 33.3 | 40.5 | -7.2 | -2.86 | -6.8 |  |  | no edge shown yet |
-| pin_rlm+pin_value | moneyline | 8-28 | 22.2 | 27.9 | -5.7 | -1.29 | -3.6 |  |  | no edge shown yet |
-| pin_value+sharp_gap | moneyline | 23-73 | 24.0 | 33.4 | -9.5 | +6.58 | 6.9 |  |  | no edge shown yet |
-| follow_move+money_delta | moneyline | 84-198 | 29.8 | 31.0 | -1.2 | -51.83 | -18.4 |  |  | DROP: below break-even |
-| money_delta+money_level | moneyline | 35-54 | 39.3 | 33.4 | 6.0 | +0.89 | 1.0 |  |  | no edge shown yet |
-| money_delta+rlm_ratio | moneyline | 68-170 | 28.6 | 30.1 | -1.5 | -39.79 | -16.7 |  |  | DROP: below break-even |
-| money_level+pin_move | moneyline | 179-116 | 60.7 | 66.1 | -5.4 | -24.31 | -8.2 |  |  | DROP: below break-even |
-| money_level+pin_rlm | moneyline | 21-29 | 42.0 | 34.1 | 7.9 | -3.81 | -7.6 |  |  | no edge shown yet |
-| money_level+rlm_ratio | moneyline | 26-40 | 39.4 | 35.9 | 3.5 | -8.59 | -13.0 |  |  | no edge shown yet |
-| money_delta+rlm_quiet | moneyline | 64-160 | 28.6 | 29.1 | -0.5 | -38.4 | -17.1 |  |  | DROP: below break-even |
-| money_level+pin_value | moneyline | 13-16 | 44.8 | 63.0 | -18.1 | -8.38 | -28.9 |  |  | keep collecting (29/30) |
+| pin_rlm+rlm_quiet | moneyline | 63-135 | 31.8 | 28.2 | 3.6 | +15.56 | 7.9 |  |  | no edge shown yet |
+| pin_rlm+rlm_ratio | moneyline | 84-162 | 34.1 | 29.4 | 4.7 | +14.18 | 5.8 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | moneyline | 106-259 | 29.0 | 29.1 | -0.1 | -14.49 | -4.0 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| rlm_quiet+rlm_ratio | moneyline | 95-256 | 27.1 | 28.0 | -1.0 | -25.39 | -7.2 |  |  | no edge shown yet |
+| rlm_ratio+sharp_gap | moneyline | 127-310 | 29.1 | 29.3 | -0.3 | -40.95 | -9.4 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| consensus_gap+money_delta | moneyline | 28-118 | 19.2 | 29.3 | -10.1 | -22.95 | -15.7 |  |  | DROP: below break-even |
+| consensus_gap+pin_value | moneyline | 27-72 | 27.3 | 34.1 | -6.8 | +7.32 | 7.4 |  |  | no edge shown yet |
+| money_delta+pin_move | moneyline | 51-110 | 31.7 | 30.6 | 1.1 | -6.15 | -3.8 |  |  | no edge shown yet |
+| money_delta+pin_rlm | moneyline | 56-152 | 26.9 | 29.5 | -2.6 | -30.85 | -14.8 |  |  | DROP: below break-even |
+| money_delta+pin_value | moneyline | 9-39 | 18.8 | 27.8 | -9.0 | -3.8 | -7.9 |  |  | no edge shown yet |
+| money_moving+pin_value | moneyline | 23-69 | 25.0 | 32.6 | -7.6 | +10.58 | 11.5 |  |  | no edge shown yet |
+| pin_move+pin_value | moneyline | 14-28 | 33.3 | 40.5 | -7.1 | -2.86 | -6.8 |  |  | no edge shown yet |
+| pin_rlm+pin_value | moneyline | 8-28 | 22.2 | 27.8 | -5.6 | -1.29 | -3.6 |  |  | no edge shown yet |
+| pin_value+sharp_gap | moneyline | 23-73 | 24.0 | 33.3 | -9.4 | +6.58 | 6.9 |  |  | no edge shown yet |
+| follow_move+money_delta | moneyline | 84-199 | 29.7 | 30.9 | -1.3 | -52.83 | -18.7 |  |  | DROP: below break-even |
+| money_delta+money_level | moneyline | 35-54 | 39.3 | 33.3 | 6.0 | +0.89 | 1.0 |  |  | no edge shown yet |
+| money_delta+rlm_ratio | moneyline | 68-171 | 28.5 | 30.0 | -1.6 | -40.79 | -17.1 |  |  | DROP: below break-even |
+| money_level+pin_move | moneyline | 179-117 | 60.5 | 66.2 | -5.7 | -25.31 | -8.5 |  |  | DROP: below break-even |
+| money_level+pin_rlm | moneyline | 21-29 | 42.0 | 34.0 | 8.0 | -3.81 | -7.6 |  |  | no edge shown yet |
+| money_level+rlm_ratio | moneyline | 26-41 | 38.8 | 35.7 | 3.1 | -9.59 | -14.3 |  |  | no edge shown yet |
+| money_delta+rlm_quiet | moneyline | 64-161 | 28.4 | 29.0 | -0.5 | -39.4 | -17.5 |  |  | DROP: below break-even |
+| money_level+pin_value | moneyline | 13-16 | 44.8 | 63.0 | -18.2 | -8.38 | -28.9 |  |  | keep collecting (29/30) |
 | follow_move+pin_value | moneyline | 7-21 | 25.0 | 40.5 | -15.5 | -3.86 | -13.8 |  |  | keep collecting (28/30) |
-| pin_value+rlm_quiet | moneyline | 4-14 | 22.2 | 27.9 | -5.7 | +1.12 | 6.2 |  |  | keep collecting (18/30) |
-| pin_value+rlm_ratio | moneyline | 3-10 | 23.1 | 27.9 | -4.8 | -5.48 | -42.2 |  |  | keep collecting (13/30) |
+| pin_value+rlm_quiet | moneyline | 4-14 | 22.2 | 27.8 | -5.6 | +1.12 | 6.2 |  |  | keep collecting (18/30) |
+| pin_value+rlm_ratio | moneyline | 3-10 | 23.1 | 27.8 | -4.7 | -5.48 | -42.2 |  |  | keep collecting (13/30) |
 | consensus_gap+follow_move | spread | 62-42 | 59.6 | 49.2 | 10.4 | +11.2 | 10.8 |  |  | no edge shown yet |
-| consensus_gap+money_moving | spread | 94-85 | 52.5 | 49.4 | 3.1 | -4.34 | -2.4 |  |  | no edge shown yet |
-| consensus_gap+pin_move | spread | 59-59 | 50.0 | 49.7 | 0.3 | -8.14 | -6.9 |  |  | no edge shown yet |
+| consensus_gap+money_moving | spread | 94-88 | 51.6 | 49.4 | 2.3 | -7.34 | -4.0 |  |  | no edge shown yet |
+| consensus_gap+pin_move | spread | 59-60 | 49.6 | 49.7 | -0.2 | -9.14 | -7.7 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | spread | 9-9 | 50.0 | 50.2 | -0.2 | -1.27 | -7.1 |  |  | keep collecting (18/30) |
-| consensus_gap+pin_value | spread | 133-107 | 55.4 | 49.6 | 5.9 | +6.97 | 2.9 |  |  | no edge shown yet |
+| consensus_gap+pin_value | spread | 133-108 | 55.2 | 49.5 | 5.6 | +5.97 | 2.5 |  |  | no edge shown yet |
 | consensus_gap+rlm_ratio | spread | 9-5 | 64.3 | 50.6 | 13.7 | +2.65 | 18.9 |  |  | keep collecting (14/30) |
-| consensus_gap+sharp_gap | spread | 94-85 | 52.5 | 49.5 | 3.0 | -4.4 | -2.5 |  |  | no edge shown yet |
-| follow_move+money_moving | spread | 360-348 | 50.8 | 49.8 | 1.0 | -20.65 | -2.9 |  |  | no edge shown yet |
-| follow_move+pin_move | spread | 349-352 | 49.8 | 50.2 | -0.4 | -32.55 | -4.6 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | spread | 94-88 | 51.6 | 49.4 | 2.2 | -7.4 | -4.1 |  |  | no edge shown yet |
+| follow_move+money_moving | spread | 363-348 | 51.1 | 49.9 | 1.2 | -17.93 | -2.5 |  |  | no edge shown yet |
+| follow_move+pin_move | spread | 352-353 | 49.9 | 50.2 | -0.3 | -30.86 | -4.4 |  |  | no edge shown yet |
 | follow_move+pin_rlm | spread | 52-46 | 53.1 | 50.7 | 2.4 | +1.45 | 1.5 |  |  | no edge shown yet |
-| follow_move+pin_value | spread | 141-112 | 55.7 | 49.8 | 5.9 | +11.49 | 4.5 |  |  | no edge shown yet |
+| follow_move+pin_value | spread | 142-112 | 55.9 | 49.8 | 6.1 | +12.37 | 4.9 |  |  | no edge shown yet |
 | follow_move+rlm_ratio | spread | 98-99 | 49.7 | 50.5 | -0.7 | -9.77 | -5.0 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+sharp_gap | spread | 359-351 | 50.6 | 49.9 | 0.7 | -24.34 | -3.4 |  |  | no edge shown yet |
-| money_moving+pin_move | spread | 293-291 | 50.2 | 50.0 | 0.1 | -25.89 | -4.4 |  |  | no edge shown yet |
+| follow_move+sharp_gap | spread | 362-351 | 50.8 | 49.9 | 0.9 | -21.61 | -3.0 |  |  | no edge shown yet |
+| money_moving+pin_move | spread | 295-291 | 50.3 | 50.0 | 0.3 | -24.11 | -4.1 |  |  | no edge shown yet |
 | money_moving+pin_rlm | spread | 66-58 | 53.2 | 50.7 | 2.5 | +1.96 | 1.6 |  |  | no edge shown yet |
-| money_moving+pin_value | spread | 209-207 | 50.2 | 49.7 | 0.6 | -26.02 | -6.3 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | spread | 96-98 | 49.5 | 50.4 | -0.9 | -10.7 | -5.5 |  |  | no edge shown yet |
-| money_moving+sharp_gap | spread | 829-819 | 50.3 | 49.8 | 0.5 | -70.42 | -4.3 |  |  | DROP: below break-even |
+| money_moving+pin_value | spread | 210-208 | 50.2 | 49.6 | 0.6 | -26.15 | -6.3 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | spread | 96-98 | 49.5 | 50.4 | -1.0 | -10.7 | -5.5 |  |  | no edge shown yet |
+| money_moving+sharp_gap | spread | 837-824 | 50.4 | 49.8 | 0.6 | -68.14 | -4.1 |  |  | DROP: below break-even |
 | pin_move+pin_rlm | spread | 68-58 | 54.0 | 50.7 | 3.3 | +3.79 | 3.0 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_move+pin_value | spread | 198-196 | 50.3 | 50.1 | 0.2 | -22.4 | -5.7 |  |  | no edge shown yet |
-| pin_move+rlm_ratio | spread | 63-59 | 51.6 | 50.6 | 1.1 | -1.67 | -1.4 |  |  | no edge shown yet |
-| pin_move+sharp_gap | spread | 294-292 | 50.2 | 50.0 | 0.1 | -25.98 | -4.4 |  |  | no edge shown yet |
+| pin_move+pin_value | spread | 200-196 | 50.5 | 50.1 | 0.4 | -20.66 | -5.2 |  |  | no edge shown yet |
+| pin_move+rlm_ratio | spread | 63-59 | 51.6 | 50.6 | 1.0 | -1.67 | -1.4 |  |  | no edge shown yet |
+| pin_move+sharp_gap | spread | 296-292 | 50.3 | 50.0 | 0.3 | -24.2 | -4.1 |  |  | no edge shown yet |
 | pin_rlm+pin_value | spread | 23-22 | 51.1 | 50.6 | 0.5 | -1.77 | -3.9 |  |  | no edge shown yet |
 | pin_rlm+rlm_ratio | spread | 52-46 | 53.1 | 50.7 | 2.4 | +1.45 | 1.5 |  |  | no edge shown yet |
 | pin_rlm+sharp_gap | spread | 68-58 | 54.0 | 50.7 | 3.3 | +3.79 | 3.0 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
 | pin_value+rlm_ratio | spread | 20-17 | 54.1 | 50.3 | 3.8 | +0.46 | 1.2 |  |  | no edge shown yet |
-| pin_value+sharp_gap | spread | 210-208 | 50.2 | 49.7 | 0.6 | -26.25 | -6.3 |  |  | no edge shown yet |
+| pin_value+sharp_gap | spread | 211-209 | 50.2 | 49.7 | 0.6 | -26.38 | -6.3 |  |  | no edge shown yet |
 | rlm_ratio+sharp_gap | spread | 98-99 | 49.7 | 50.5 | -0.7 | -9.77 | -5.0 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| follow_move+money_level | spread | 338-329 | 50.7 | 49.6 | 1.1 | -21.63 | -3.2 |  |  | no edge shown yet |
+| follow_move+money_level | spread | 342-329 | 51.0 | 49.6 | 1.4 | -18.02 | -2.7 |  |  | no edge shown yet |
 | money_level+rlm_ratio | spread | 54-57 | 48.6 | 50.1 | -1.4 | -8.08 | -7.3 |  |  | no edge shown yet |
-| money_level+sharp_gap | spread | 648-624 | 50.9 | 49.5 | 1.4 | -39.71 | -3.1 |  |  | no edge shown yet |
-| consensus_gap+money_level | spread | 104-86 | 54.7 | 49.1 | 5.6 | +3.21 | 1.7 |  |  | no edge shown yet |
-| money_level+money_moving | spread | 646-620 | 51.0 | 49.5 | 1.5 | -37.47 | -3.0 |  |  | no edge shown yet |
-| money_level+pin_move | spread | 271-275 | 49.6 | 49.8 | -0.2 | -30.29 | -5.5 |  |  | no edge shown yet |
-| money_level+pin_value | spread | 220-208 | 51.4 | 49.4 | 2.0 | -18.04 | -4.2 |  |  | no edge shown yet |
+| money_level+sharp_gap | spread | 656-628 | 51.1 | 49.5 | 1.6 | -36.43 | -2.8 |  |  | no edge shown yet |
+| consensus_gap+money_level | spread | 104-89 | 53.9 | 49.1 | 4.8 | +0.21 | 0.1 |  |  | no edge shown yet |
+| money_level+money_moving | spread | 654-624 | 51.2 | 49.5 | 1.7 | -34.18 | -2.7 |  |  | no edge shown yet |
+| money_level+pin_move | spread | 273-275 | 49.8 | 49.8 | 0.0 | -28.52 | -5.2 |  |  | no edge shown yet |
+| money_level+pin_value | spread | 221-209 | 51.4 | 49.4 | 2.0 | -18.17 | -4.2 |  |  | no edge shown yet |
 | consensus_gap+money_delta | spread | 26-22 | 54.2 | 50.5 | 3.7 | +0.38 | 0.8 |  |  | no edge shown yet |
-| follow_move+money_delta | spread | 106-118 | 47.3 | 50.6 | -3.3 | -21.22 | -9.5 |  |  | no edge shown yet |
-| money_delta+money_level | spread | 90-93 | 49.2 | 50.1 | -1.0 | -11.96 | -6.5 |  |  | no edge shown yet |
-| money_delta+money_moving | spread | 171-189 | 47.5 | 50.5 | -3.0 | -34.7 | -9.6 |  |  | DROP: below break-even |
-| money_delta+pin_value | spread | 77-59 | 56.6 | 50.5 | 6.1 | +8.57 | 6.3 |  |  | no edge shown yet |
-| money_delta+sharp_gap | spread | 167-185 | 47.4 | 50.4 | -3.0 | -34.36 | -9.8 |  |  | DROP: below break-even |
+| follow_move+money_delta | spread | 107-118 | 47.6 | 50.6 | -3.1 | -20.26 | -9.0 |  |  | no edge shown yet |
+| money_delta+money_level | spread | 93-93 | 50.0 | 50.1 | -0.1 | -9.3 | -5.0 |  |  | no edge shown yet |
+| money_delta+money_moving | spread | 174-190 | 47.8 | 50.5 | -2.7 | -33.03 | -9.1 |  |  | DROP: below break-even |
+| money_delta+pin_value | spread | 78-59 | 56.9 | 50.5 | 6.4 | +9.44 | 6.9 |  |  | no edge shown yet |
+| money_delta+sharp_gap | spread | 170-186 | 47.8 | 50.4 | -2.7 | -32.7 | -9.2 |  |  | DROP: below break-even |
 | follow_move+rlm_quiet | spread | 152-157 | 49.2 | 50.9 | -1.7 | -15.86 | -5.1 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
 | rlm_quiet+rlm_ratio | spread | 31-21 | 59.6 | 51.2 | 8.5 | +7.36 | 14.1 |  |  | no edge shown yet |
 | rlm_quiet+sharp_gap | spread | 54-49 | 52.4 | 51.0 | 1.4 | +0.45 | 0.4 |  |  | no edge shown yet |
 | money_level+pin_rlm | spread | 36-25 | 59.0 | 50.2 | 8.8 | +7.52 | 12.3 |  |  | no edge shown yet |
-| money_delta+pin_move | spread | 89-98 | 47.6 | 50.8 | -3.2 | -17.13 | -9.2 |  |  | no edge shown yet |
+| money_delta+pin_move | spread | 90-99 | 47.6 | 50.8 | -3.2 | -17.26 | -9.1 |  |  | no edge shown yet |
 | money_delta+rlm_ratio | spread | 38-55 | 40.9 | 50.5 | -9.6 | -20.81 | -22.4 |  |  | DROP: below break-even |
 | book_lag+pin_move | spread | 1-0 | 100.0 | 52.0 | 48.0 | +0.88 | 87.7 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | money_delta+pin_rlm | spread | 33-34 | 49.3 | 50.8 | -1.6 | -4.14 | -6.2 |  |  | no edge shown yet |
 | money_delta+rlm_quiet | spread | 43-51 | 45.7 | 51.0 | -5.3 | -11.29 | -12.0 |  |  | no edge shown yet |
 | money_moving+rlm_quiet | spread | 55-48 | 53.4 | 51.0 | 2.4 | +2.32 | 2.3 |  |  | no edge shown yet |
-| pin_move+rlm_quiet | spread | 85-87 | 49.4 | 51.0 | -1.6 | -8.08 | -4.7 |  |  | no edge shown yet |
+| pin_move+rlm_quiet | spread | 85-87 | 49.4 | 51.1 | -1.6 | -8.08 | -4.7 |  |  | no edge shown yet |
 | pin_rlm+rlm_quiet | spread | 19-13 | 59.4 | 51.4 | 8.0 | +4.49 | 14.0 |  |  | no edge shown yet |
 | consensus_gap+rlm_quiet | spread | 9-8 | 52.9 | 51.1 | 1.9 | -0.24 | -1.4 |  |  | keep collecting (17/30) |
 | pin_value+rlm_quiet | spread | 20-25 | 44.4 | 50.8 | -6.4 | -7.41 | -16.5 |  |  | no edge shown yet |
-| follow_move+money_delta | total | 212-194 | 52.2 | 49.9 | 2.3 | +0.1 | 0.0 |  |  | no edge shown yet |
-| money_level+money_moving | total | 477-486 | 49.5 | 50.1 | -0.5 | -54.41 | -5.6 |  |  | DROP: below break-even |
-| money_level+sharp_gap | total | 477-475 | 50.1 | 50.1 | 0.1 | -43.27 | -4.5 |  |  | no edge shown yet |
-| money_moving+sharp_gap | total | 862-875 | 49.6 | 50.0 | -0.3 | -88.92 | -5.1 |  |  | DROP: below break-even |
-| consensus_gap+money_level | total | 139-127 | 52.3 | 50.1 | 2.1 | -4.14 | -1.6 |  |  | no edge shown yet |
-| consensus_gap+pin_move | total | 75-59 | 56.0 | 50.1 | 5.9 | +7.72 | 5.8 |  |  | no edge shown yet |
-| consensus_gap+pin_value | total | 142-121 | 54.0 | 50.1 | 3.9 | +5.34 | 2.0 |  |  | no edge shown yet |
-| follow_move+money_moving | total | 516-527 | 49.5 | 50.0 | -0.5 | -56.33 | -5.4 |  |  | DROP: below break-even |
-| follow_move+sharp_gap | total | 528-530 | 49.9 | 50.0 | -0.1 | -48.35 | -4.6 |  |  | DROP: below break-even |
-| money_level+pin_move | total | 301-285 | 51.4 | 50.1 | 1.3 | -13.12 | -2.2 |  |  | no edge shown yet |
-| money_level+pin_value | total | 269-236 | 53.3 | 50.1 | 3.2 | +3.67 | 0.7 |  |  | no edge shown yet |
-| pin_move+pin_value | total | 245-207 | 54.2 | 50.0 | 4.2 | +13.37 | 3.0 |  |  | no edge shown yet |
-| follow_move+rlm_quiet | total | 307-324 | 48.7 | 49.9 | -1.2 | -41.08 | -6.5 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
-| money_moving+pin_move | total | 352-345 | 50.5 | 50.0 | 0.5 | -23.91 | -3.4 |  |  | no edge shown yet |
-| rlm_quiet+sharp_gap | total | 202-209 | 49.1 | 49.9 | -0.7 | -23.06 | -5.6 |  |  | no edge shown yet |
-| money_delta+money_moving | total | 290-267 | 52.1 | 49.9 | 2.2 | -1.3 | -0.2 |  |  | no edge shown yet |
-| follow_move+money_level | total | 425-410 | 50.9 | 50.1 | 0.8 | -25.7 | -3.1 |  |  | no edge shown yet |
-| follow_move+pin_value | total | 212-172 | 55.2 | 50.0 | 5.2 | +18.79 | 4.9 |  |  | no edge shown yet |
-| money_moving+pin_value | total | 221-196 | 53.0 | 50.0 | 3.0 | +3.1 | 0.7 |  |  | no edge shown yet |
-| pin_value+sharp_gap | total | 226-200 | 53.1 | 50.0 | 3.0 | +3.57 | 0.8 |  |  | no edge shown yet |
-| consensus_gap+money_moving | total | 119-94 | 55.9 | 50.0 | 5.8 | +12.33 | 5.8 |  |  | no edge shown yet |
-| consensus_gap+sharp_gap | total | 123-95 | 56.4 | 50.0 | 6.4 | +14.89 | 6.8 |  |  | no edge shown yet |
-| consensus_gap+follow_move | total | 99-69 | 58.9 | 50.1 | 8.9 | +19.0 | 11.3 |  |  | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+money_delta | total | 44-21 | 67.7 | 50.0 | 17.7 | +18.37 | 28.3 |  |  | PROMOTE: beats break-even and its own base rate |
-| consensus_gap+rlm_quiet | total | 27-18 | 60.0 | 49.9 | 10.1 | +6.37 | 14.2 |  |  | no edge shown yet |
-| money_delta+rlm_quiet | total | 91-100 | 47.6 | 49.9 | -2.2 | -16.31 | -8.5 |  |  | no edge shown yet |
-| money_delta+sharp_gap | total | 290-264 | 52.3 | 49.9 | 2.5 | +1.7 | 0.3 |  |  | no edge shown yet |
-| money_moving+rlm_quiet | total | 196-203 | 49.1 | 49.9 | -0.7 | -22.51 | -5.6 |  |  | no edge shown yet |
+| follow_move+money_delta | total | 213-195 | 52.2 | 49.9 | 2.3 | +0.01 | 0.0 |  |  | no edge shown yet |
+| money_level+money_moving | total | 479-490 | 49.4 | 50.0 | -0.6 | -56.56 | -5.8 |  |  | DROP: below break-even |
+| money_level+sharp_gap | total | 479-479 | 50.0 | 50.0 | -0.0 | -45.41 | -4.7 |  |  | DROP: below break-even |
+| money_moving+sharp_gap | total | 868-882 | 49.6 | 50.0 | -0.4 | -90.42 | -5.2 |  |  | DROP: below break-even |
+| consensus_gap+money_level | total | 140-129 | 52.0 | 50.1 | 2.0 | -5.27 | -2.0 |  |  | no edge shown yet |
+| consensus_gap+pin_move | total | 76-60 | 55.9 | 50.0 | 5.9 | +7.59 | 5.6 |  |  | no edge shown yet |
+| consensus_gap+pin_value | total | 143-122 | 54.0 | 50.0 | 3.9 | +5.21 | 2.0 |  |  | no edge shown yet |
+| follow_move+money_moving | total | 518-532 | 49.3 | 50.0 | -0.7 | -59.48 | -5.7 |  |  | DROP: below break-even |
+| follow_move+sharp_gap | total | 530-535 | 49.8 | 50.0 | -0.2 | -51.49 | -4.8 |  |  | DROP: below break-even |
+| money_level+pin_move | total | 303-289 | 51.2 | 50.0 | 1.2 | -15.34 | -2.6 |  |  | no edge shown yet |
+| money_level+pin_value | total | 271-240 | 53.0 | 50.1 | 3.0 | +1.45 | 0.3 |  |  | no edge shown yet |
+| pin_move+pin_value | total | 246-211 | 53.8 | 50.0 | 3.8 | +10.24 | 2.2 |  |  | no edge shown yet |
+| follow_move+rlm_quiet | total | 308-326 | 48.6 | 49.9 | -1.4 | -42.13 | -6.6 |  |  | redundant -- identical record to rlm_quiet alone, not independent confirmation |
+| money_moving+pin_move | total | 353-347 | 50.4 | 50.0 | 0.4 | -25.0 | -3.6 |  |  | no edge shown yet |
+| rlm_quiet+sharp_gap | total | 202-211 | 48.9 | 49.9 | -1.0 | -25.06 | -6.1 |  |  | no edge shown yet |
+| money_delta+money_moving | total | 293-268 | 52.2 | 49.9 | 2.3 | +0.43 | 0.1 |  |  | no edge shown yet |
+| follow_move+money_level | total | 427-416 | 50.7 | 50.0 | 0.6 | -29.85 | -3.5 |  |  | no edge shown yet |
+| follow_move+pin_value | total | 212-176 | 54.6 | 50.0 | 4.6 | +14.79 | 3.8 |  |  | no edge shown yet |
+| money_moving+pin_value | total | 222-198 | 52.9 | 50.0 | 2.9 | +2.06 | 0.5 |  |  | no edge shown yet |
+| pin_value+sharp_gap | total | 227-202 | 52.9 | 50.0 | 2.9 | +2.53 | 0.6 |  |  | no edge shown yet |
+| consensus_gap+money_moving | total | 120-96 | 55.6 | 50.0 | 5.5 | +11.2 | 5.2 |  |  | no edge shown yet |
+| consensus_gap+sharp_gap | total | 124-97 | 56.1 | 50.0 | 6.1 | +13.76 | 6.2 |  |  | no edge shown yet |
+| consensus_gap+follow_move | total | 99-71 | 58.2 | 50.0 | 8.2 | +17.0 | 10.0 |  |  | no edge shown yet |
+| consensus_gap+money_delta | total | 45-22 | 67.2 | 50.0 | 17.2 | +18.24 | 27.2 |  |  | PROMOTE: beats break-even and its own base rate |
+| consensus_gap+rlm_quiet | total | 27-18 | 60.0 | 50.0 | 10.0 | +6.37 | 14.2 |  |  | no edge shown yet |
+| money_delta+rlm_quiet | total | 91-100 | 47.6 | 49.9 | -2.3 | -16.31 | -8.5 |  |  | no edge shown yet |
+| money_delta+sharp_gap | total | 293-265 | 52.5 | 49.9 | 2.6 | +3.43 | 0.6 |  |  | no edge shown yet |
+| money_moving+rlm_quiet | total | 196-205 | 48.9 | 49.9 | -1.1 | -24.51 | -6.1 |  |  | no edge shown yet |
 | book_lag+money_delta | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | book_lag+money_level | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | book_lag+money_moving | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | book_lag+pin_move | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
 | book_lag+sharp_gap | total | 1-1 | 50.0 | 50.0 | 0.0 | -0.12 | -6.2 |  |  | redundant -- identical record to book_lag alone, not independent confirmation |
-| money_delta+money_level | total | 108-98 | 52.4 | 49.9 | 2.5 | +0.42 | 0.2 |  |  | no edge shown yet |
-| money_delta+pin_move | total | 152-130 | 53.9 | 49.9 | 4.0 | +9.09 | 3.2 |  |  | no edge shown yet |
-| pin_move+sharp_gap | total | 354-347 | 50.5 | 50.0 | 0.5 | -24.0 | -3.4 |  |  | no edge shown yet |
-| follow_move+pin_move | total | 424-410 | 50.8 | 50.0 | 0.9 | -23.38 | -2.8 |  |  | no edge shown yet |
+| money_delta+money_level | total | 109-99 | 52.4 | 50.0 | 2.4 | +0.33 | 0.2 |  |  | no edge shown yet |
+| money_delta+pin_move | total | 153-131 | 53.9 | 49.9 | 3.9 | +9.0 | 3.2 |  |  | no edge shown yet |
+| pin_move+sharp_gap | total | 355-349 | 50.4 | 50.0 | 0.4 | -25.09 | -3.6 |  |  | no edge shown yet |
+| follow_move+pin_move | total | 425-414 | 50.7 | 50.0 | 0.7 | -26.47 | -3.2 |  |  | no edge shown yet |
 | pin_value+rlm_quiet | total | 68-64 | 51.5 | 49.9 | 1.6 | -1.88 | -1.4 |  |  | no edge shown yet |
 | consensus_gap+pin_rlm | total | 21-13 | 61.8 | 50.0 | 11.8 | +5.81 | 17.1 |  |  | no edge shown yet |
-| consensus_gap+rlm_ratio | total | 36-14 | 72.0 | 50.0 | 22.0 | +18.16 | 36.3 |  |  | PROMOTE: beats break-even and its own base rate |
-| follow_move+pin_rlm | total | 166-136 | 55.0 | 49.9 | 5.1 | +16.77 | 5.6 |  |  | no edge shown yet |
-| follow_move+rlm_ratio | total | 306-263 | 53.8 | 49.9 | 3.9 | +17.76 | 3.1 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_level+pin_rlm | total | 60-43 | 58.3 | 49.9 | 8.4 | +12.09 | 11.7 |  |  | no edge shown yet |
-| money_level+rlm_ratio | total | 104-80 | 56.5 | 49.9 | 6.6 | +14.72 | 8.0 |  |  | no edge shown yet |
-| money_moving+pin_rlm | total | 192-154 | 55.5 | 49.9 | 5.6 | +22.4 | 6.5 |  |  | no edge shown yet |
-| money_moving+rlm_ratio | total | 297-257 | 53.6 | 49.9 | 3.7 | +15.54 | 2.8 |  |  | no edge shown yet |
-| pin_move+pin_rlm | total | 197-159 | 55.3 | 49.9 | 5.5 | +22.0 | 6.2 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_move+rlm_ratio | total | 178-142 | 55.6 | 49.9 | 5.7 | +21.54 | 6.7 |  |  | no edge shown yet |
-| pin_rlm+pin_value | total | 71-47 | 60.2 | 49.9 | 10.3 | +17.42 | 14.8 |  |  | PROMOTE: beats break-even and its own base rate |
-| pin_rlm+rlm_ratio | total | 166-136 | 55.0 | 49.9 | 5.1 | +16.77 | 5.6 |  |  | no edge shown yet |
-| pin_rlm+sharp_gap | total | 197-159 | 55.3 | 49.9 | 5.5 | +22.0 | 6.2 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
-| pin_value+rlm_ratio | total | 73-48 | 60.3 | 49.9 | 10.4 | +18.12 | 15.0 |  |  | PROMOTE: beats break-even and its own base rate |
-| rlm_ratio+sharp_gap | total | 306-263 | 53.8 | 49.9 | 3.9 | +17.76 | 3.1 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
-| money_delta+pin_rlm | total | 108-82 | 56.8 | 49.9 | 7.0 | +17.21 | 9.1 |  |  | no edge shown yet |
-| money_delta+rlm_ratio | total | 167-132 | 55.9 | 49.9 | 6.0 | +21.12 | 7.1 |  |  | no edge shown yet |
-| money_delta+pin_value | total | 94-62 | 60.3 | 49.9 | 10.3 | +23.12 | 14.8 |  |  | !! IMPLAUSIBLE: money_delta+pin_value close total all 60.3% on n=156. A -110 market outside 40-60% at this sample is a measurement bug until proven otherwise. Recompute from source.  ||  PROMOTE: beats break-even and its own base rate |
+| consensus_gap+rlm_ratio | total | 36-15 | 70.6 | 50.0 | 20.6 | +17.16 | 33.7 |  |  | PROMOTE: beats break-even and its own base rate |
+| follow_move+pin_rlm | total | 167-136 | 55.1 | 49.9 | 5.2 | +17.68 | 5.8 |  |  | no edge shown yet |
+| follow_move+rlm_ratio | total | 307-266 | 53.6 | 49.9 | 3.6 | +15.67 | 2.7 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_level+pin_rlm | total | 61-43 | 58.7 | 49.9 | 8.7 | +13.0 | 12.5 |  |  | no edge shown yet |
+| money_level+rlm_ratio | total | 105-81 | 56.5 | 50.0 | 6.5 | +14.63 | 7.9 |  |  | no edge shown yet |
+| money_moving+pin_rlm | total | 193-154 | 55.6 | 49.9 | 5.7 | +23.31 | 6.7 |  |  | no edge shown yet |
+| money_moving+rlm_ratio | total | 298-260 | 53.4 | 49.9 | 3.5 | +13.44 | 2.4 |  |  | no edge shown yet |
+| pin_move+pin_rlm | total | 198-159 | 55.5 | 49.9 | 5.5 | +22.91 | 6.4 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| pin_move+rlm_ratio | total | 179-143 | 55.6 | 49.9 | 5.6 | +21.45 | 6.7 |  |  | no edge shown yet |
+| pin_rlm+pin_value | total | 71-47 | 60.2 | 49.9 | 10.2 | +17.42 | 14.8 |  |  | PROMOTE: beats break-even and its own base rate |
+| pin_rlm+rlm_ratio | total | 167-136 | 55.1 | 49.9 | 5.2 | +17.68 | 5.8 |  |  | no edge shown yet |
+| pin_rlm+sharp_gap | total | 198-159 | 55.5 | 49.9 | 5.5 | +22.91 | 6.4 |  |  | redundant -- identical record to pin_rlm alone, not independent confirmation |
+| pin_value+rlm_ratio | total | 73-49 | 59.8 | 50.0 | 9.9 | +17.12 | 14.0 |  |  | PROMOTE: beats break-even and its own base rate |
+| rlm_ratio+sharp_gap | total | 307-266 | 53.6 | 49.9 | 3.6 | +15.67 | 2.7 |  |  | redundant -- identical record to rlm_ratio alone, not independent confirmation |
+| money_delta+pin_rlm | total | 109-82 | 57.1 | 49.9 | 7.1 | +18.12 | 9.5 |  |  | no edge shown yet |
+| money_delta+rlm_ratio | total | 168-133 | 55.8 | 49.9 | 5.9 | +21.03 | 7.0 |  |  | no edge shown yet |
+| money_delta+pin_value | total | 95-63 | 60.1 | 50.0 | 10.2 | +23.07 | 14.6 |  |  | !! IMPLAUSIBLE: money_delta+pin_value close total all 60.1% on n=158. A -110 market outside 40-60% at this sample is a measurement bug until proven otherwise. Recompute from source.  ||  PROMOTE: beats break-even and its own base rate |
 | pin_move+rlm_quiet | total | 149-155 | 49.0 | 49.9 | -0.9 | -17.68 | -5.8 |  |  | no edge shown yet |
-| pin_rlm+rlm_quiet | total | 90-87 | 50.8 | 49.9 | 1.0 | -4.14 | -2.3 |  |  | no edge shown yet |
-| rlm_quiet+rlm_ratio | total | 168-168 | 50.0 | 49.9 | 0.1 | -13.19 | -3.9 |  |  | no edge shown yet |
-| book_lag+pin_rlm | total | 1-0 | 100.0 | 49.8 | 50.2 | +0.88 | 87.7 |  |  | keep collecting (1/30) |
+| pin_rlm+rlm_quiet | total | 90-87 | 50.8 | 49.9 | 0.9 | -4.14 | -2.3 |  |  | no edge shown yet |
+| rlm_quiet+rlm_ratio | total | 168-170 | 49.7 | 49.9 | -0.2 | -15.19 | -4.5 |  |  | no edge shown yet |
+| book_lag+pin_rlm | total | 1-0 | 100.0 | 49.9 | 50.1 | +0.88 | 87.7 |  |  | keep collecting (1/30) |
 
 ## By market depth (both markets, pooled)
 
 | signal | checkpoint | slice | record | hit % | edge | ROI % | CLV avg |
 |---|---|---|---|---|---|---|---|
-| rlm_quiet | close | 1-3k bets | 382-571 | 40.1 | -1.2 | -8.8 |  |
+| rlm_quiet | close | 1-3k bets | 383-577 | 39.9 | -1.3 | -9.3 |  |
 | rlm_quiet | close | 3k+ bets | 167-238 | 41.2 | -0.4 | -8.9 |  |
 | rlm_quiet | close | <1k bets | 102-126 | 44.7 | 3.1 | 4.1 |  |
-| rlm_quiet | close | pin $1-2k | 206-286 | 41.9 | -1.8 | -7.8 |  |
-| rlm_quiet | close | pin $2k+ | 182-252 | 41.9 | 4.8 | 0.1 |  |
-| rlm_quiet | close | pin limit <$1k | 112-101 | 52.6 | 3.0 | 4.4 |  |
-| pin_move | close | 1-3k bets | 874-828 | 51.4 | 2.2 | 0.5 |  |
+| rlm_quiet | close | pin $1-2k | 206-287 | 41.8 | -1.8 | -8.0 |  |
+| rlm_quiet | close | pin $2k+ | 182-254 | 41.7 | 4.7 | -0.4 |  |
+| rlm_quiet | close | pin limit <$1k | 112-102 | 52.3 | 2.7 | 3.9 |  |
+| pin_move | close | 1-3k bets | 880-836 | 51.3 | 2.1 | 0.3 |  |
 | pin_move | close | 3k+ bets | 362-411 | 46.8 | -3.1 | -8.7 |  |
-| pin_move | close | <1k bets | 177-171 | 50.9 | 0.8 | 2.2 |  |
-| pin_move | close | pin $1-2k | 660-647 | 50.5 | 0.6 | -1.0 |  |
-| pin_move | close | pin $2k+ | 523-553 | 48.6 | -0.2 | -4.6 |  |
-| pin_move | close | pin limit <$1k | 230-213 | 51.9 | 2.1 | 1.8 |  |
-| money_delta | close | 1-3k bets | 497-625 | 44.3 | 0.2 | -7.2 |  |
+| pin_move | close | <1k bets | 178-172 | 50.9 | 0.8 | 2.2 |  |
+| pin_move | close | pin $1-2k | 666-650 | 50.6 | 0.6 | -0.9 |  |
+| pin_move | close | pin $2k+ | 523-556 | 48.5 | -0.4 | -4.9 |  |
+| pin_move | close | pin limit <$1k | 231-216 | 51.7 | 1.8 | 1.3 |  |
+| money_delta | close | 1-3k bets | 505-630 | 44.5 | 0.4 | -6.9 |  |
 | money_delta | close | 3k+ bets | 227-285 | 44.3 | 1.0 | -1.9 |  |
 | money_delta | close | <1k bets | 103-139 | 42.6 | -0.2 | 0.2 |  |
-| money_delta | close | pin $1-2k | 298-322 | 48.1 | 2.6 | 1.1 |  |
-| money_delta | close | pin $2k+ | 220-313 | 41.3 | 0.9 | -7.2 |  |
-| money_delta | close | pin limit <$1k | 128-109 | 54.0 | 4.4 | 5.4 |  |
-| pin_rlm | close | 1-3k bets | 227-283 | 44.5 | 3.4 | 2.7 |  |
-| pin_rlm | close | 3k+ bets | 93-140 | 39.9 | -1.2 | -10.5 |  |
+| money_delta | close | pin $1-2k | 303-322 | 48.5 | 3.0 | 1.9 |  |
+| money_delta | close | pin $2k+ | 220-314 | 41.2 | 0.8 | -7.4 |  |
+| money_delta | close | pin limit <$1k | 129-110 | 54.0 | 4.3 | 5.3 |  |
+| pin_rlm | close | 1-3k bets | 228-284 | 44.5 | 3.4 | 2.6 |  |
+| pin_rlm | close | 3k+ bets | 93-140 | 39.9 | -1.1 | -10.5 |  |
 | pin_rlm | close | <1k bets | 51-52 | 49.5 | 8.4 | 22.6 |  |
-| pin_rlm | close | pin $1-2k | 167-198 | 45.8 | 2.3 | 3.6 |  |
-| pin_rlm | close | pin $2k+ | 114-213 | 34.9 | 0.2 | -10.9 |  |
-| pin_rlm | close | pin limit <$1k | 90-64 | 58.4 | 9.3 | 22.6 |  |
-| follow_move | close | 1-3k bets | 1398-1309 | 51.6 | 1.6 | -4.0 |  |
-| follow_move | close | 3k+ bets | 543-572 | 48.7 | -2.0 | -8.6 |  |
-| follow_move | close | <1k bets | 346-303 | 53.3 | 2.1 | -2.2 |  |
-| follow_move | close | pin $1-2k | 735-753 | 49.4 | -0.7 | -6.1 |  |
-| follow_move | close | pin $2k+ | 650-582 | 52.8 | 2.1 | -1.4 |  |
-| follow_move | close | pin limit <$1k | 280-258 | 52.0 | 2.0 | 0.5 |  |
-| rlm_ratio | close | 1-3k bets | 329-417 | 44.1 | 1.4 | -3.1 |  |
+| pin_rlm | close | pin $1-2k | 168-198 | 45.9 | 2.4 | 3.8 |  |
+| pin_rlm | close | pin $2k+ | 114-214 | 34.8 | 0.1 | -11.2 |  |
+| pin_rlm | close | pin limit <$1k | 90-64 | 58.4 | 9.2 | 22.6 |  |
+| follow_move | close | 1-3k bets | 1409-1325 | 51.5 | 1.5 | -4.2 |  |
+| follow_move | close | 3k+ bets | 543-572 | 48.7 | -2.1 | -8.6 |  |
+| follow_move | close | <1k bets | 348-304 | 53.4 | 2.1 | -2.2 |  |
+| follow_move | close | pin $1-2k | 739-759 | 49.3 | -0.8 | -6.3 |  |
+| follow_move | close | pin $2k+ | 651-584 | 52.7 | 2.1 | -1.5 |  |
+| follow_move | close | pin limit <$1k | 280-263 | 51.6 | 1.5 | -0.5 |  |
+| rlm_ratio | close | 1-3k bets | 330-423 | 43.8 | 1.2 | -3.8 |  |
 | rlm_ratio | close | 3k+ bets | 124-174 | 41.6 | -0.8 | -9.3 |  |
 | rlm_ratio | close | <1k bets | 78-78 | 50.0 | 7.5 | 13.5 |  |
-| rlm_ratio | close | pin $1-2k | 199-219 | 47.6 | 3.0 | 2.8 |  |
-| rlm_ratio | close | pin $2k+ | 113-177 | 39.0 | 2.5 | -7.1 |  |
-| rlm_ratio | close | pin limit <$1k | 109-81 | 57.4 | 7.9 | 14.2 |  |
-| money_level | close | 1-3k bets | 1838-1313 | 58.3 | 2.7 | -2.1 |  |
+| rlm_ratio | close | pin $1-2k | 200-220 | 47.6 | 3.0 | 2.8 |  |
+| rlm_ratio | close | pin $2k+ | 113-178 | 38.8 | 2.5 | -7.4 |  |
+| rlm_ratio | close | pin limit <$1k | 109-83 | 56.8 | 7.3 | 13.0 |  |
+| money_level | close | 1-3k bets | 1858-1324 | 58.4 | 2.8 | -1.9 |  |
 | money_level | close | 3k+ bets | 714-606 | 54.1 | -1.2 | -6.2 |  |
-| money_level | close | <1k bets | 423-319 | 57.0 | 0.7 | -8.0 |  |
-| money_level | close | pin $1-2k | 891-790 | 53.0 | -0.8 | -6.3 |  |
-| money_level | close | pin $2k+ | 831-631 | 56.8 | -1.0 | -5.8 |  |
-| money_level | close | pin limit <$1k | 312-312 | 50.0 | -0.3 | -5.3 |  |
-| sharp_gap | close | 1-3k bets | 1434-1575 | 47.7 | -0.2 | -6.8 |  |
+| money_level | close | <1k bets | 424-321 | 56.9 | 0.6 | -8.3 |  |
+| money_level | close | pin $1-2k | 897-795 | 53.0 | -0.8 | -6.3 |  |
+| money_level | close | pin $2k+ | 835-631 | 57.0 | -0.9 | -5.6 |  |
+| money_level | close | pin limit <$1k | 314-315 | 49.9 | -0.4 | -5.5 |  |
+| sharp_gap | close | 1-3k bets | 1450-1590 | 47.7 | -0.2 | -6.8 |  |
 | sharp_gap | close | 3k+ bets | 583-697 | 45.5 | -1.8 | -7.2 |  |
-| sharp_gap | close | <1k bets | 347-354 | 49.5 | 0.9 | -4.2 |  |
-| sharp_gap | close | pin $1-2k | 759-853 | 47.1 | -1.2 | -5.8 |  |
-| sharp_gap | close | pin $2k+ | 630-778 | 44.7 | -1.3 | -7.5 |  |
-| sharp_gap | close | pin limit <$1k | 314-284 | 52.5 | 2.7 | 3.1 |  |
-| money_moving | close | 1-3k bets | 1444-1572 | 47.9 | -0.3 | -6.8 |  |
+| sharp_gap | close | <1k bets | 349-355 | 49.6 | 1.0 | -4.2 |  |
+| sharp_gap | close | pin $1-2k | 765-858 | 47.1 | -1.1 | -5.7 |  |
+| sharp_gap | close | pin $2k+ | 632-779 | 44.8 | -1.2 | -7.4 |  |
+| sharp_gap | close | pin limit <$1k | 317-287 | 52.5 | 2.7 | 3.0 |  |
+| money_moving | close | 1-3k bets | 1460-1587 | 47.9 | -0.2 | -6.8 |  |
 | money_moving | close | 3k+ bets | 586-698 | 45.6 | -2.2 | -8.2 |  |
-| money_moving | close | <1k bets | 340-353 | 49.1 | 0.7 | -3.6 |  |
-| money_moving | close | pin $1-2k | 760-855 | 47.1 | -1.5 | -6.0 |  |
-| money_moving | close | pin $2k+ | 641-768 | 45.5 | -0.7 | -6.5 |  |
-| money_moving | close | pin limit <$1k | 306-296 | 50.8 | 1.1 | -0.0 |  |
-| pin_value | close | 1-3k bets | 631-584 | 51.9 | 3.3 | 3.0 |  |
+| money_moving | close | <1k bets | 342-354 | 49.1 | 0.7 | -3.6 |  |
+| money_moving | close | pin $1-2k | 766-860 | 47.1 | -1.4 | -5.9 |  |
+| money_moving | close | pin $2k+ | 643-769 | 45.5 | -0.6 | -6.4 |  |
+| money_moving | close | pin limit <$1k | 309-299 | 50.8 | 1.1 | -0.1 |  |
+| pin_value | close | 1-3k bets | 635-589 | 51.9 | 3.3 | 2.8 |  |
 | pin_value | close | 3k+ bets | 228-260 | 46.7 | -2.6 | -10.1 |  |
-| pin_value | close | <1k bets | 141-122 | 53.6 | 5.3 | 8.4 |  |
-| pin_value | close | pin $1-2k | 471-477 | 49.7 | 0.8 | -2.4 |  |
-| pin_value | close | pin $2k+ | 285-311 | 47.8 | 0.1 | -2.1 |  |
-| pin_value | close | pin limit <$1k | 246-179 | 57.9 | 7.9 | 10.8 |  |
+| pin_value | close | <1k bets | 142-123 | 53.6 | 5.2 | 8.3 |  |
+| pin_value | close | pin $1-2k | 473-480 | 49.6 | 0.7 | -2.6 |  |
+| pin_value | close | pin $2k+ | 285-311 | 47.8 | 0.2 | -2.1 |  |
+| pin_value | close | pin limit <$1k | 249-182 | 57.8 | 7.8 | 10.6 |  |
 | book_lag | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag | close | 3k+ bets | 1-0 | 100.0 | 48.0 | 87.7 |  |
 | book_lag | close | pin $1-2k | 1-0 | 100.0 | 48.0 | 87.7 |  |
 | book_lag | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
-| consensus_gap | close | 1-3k bets | 522-521 | 50.0 | -0.8 | -8.2 |  |
+| consensus_gap | close | 1-3k bets | 530-529 | 50.0 | -1.0 | -8.4 |  |
 | consensus_gap | close | 3k+ bets | 236-217 | 52.1 | -0.6 | 0.9 |  |
-| consensus_gap | close | <1k bets | 113-149 | 43.1 | -6.5 | -17.9 |  |
-| consensus_gap | close | pin $1-2k | 262-246 | 51.6 | 0.1 | 2.1 |  |
-| consensus_gap | close | pin $2k+ | 272-236 | 53.5 | -1.2 | -1.2 |  |
-| consensus_gap | close | pin limit <$1k | 95-79 | 54.6 | 4.6 | 5.2 |  |
-| consensus_gap+follow_move | close | 1-3k bets | 179-154 | 53.8 | 2.0 | -2.2 |  |
-| consensus_gap+money_level | close | 1-3k bets | 359-201 | 64.1 | 3.9 | 3.3 |  |
-| consensus_gap+money_moving | close | 1-3k bets | 227-265 | 46.1 | -1.9 | -7.4 |  |
-| consensus_gap+pin_move | close | 1-3k bets | 133-109 | 55.0 | 4.1 | 8.8 |  |
-| consensus_gap+pin_value | close | 1-3k bets | 190-186 | 50.5 | 3.6 | 3.1 |  |
-| consensus_gap+sharp_gap | close | 1-3k bets | 227-269 | 45.8 | -1.8 | -7.7 |  |
-| follow_move+money_level | close | 1-3k bets | 833-574 | 59.2 | 3.3 | -1.4 |  |
-| follow_move+money_moving | close | 1-3k bets | 747-777 | 49.0 | 0.7 | -4.2 |  |
-| follow_move+pin_move | close | 1-3k bets | 635-607 | 51.1 | 1.9 | -0.6 |  |
-| follow_move+pin_value | close | 1-3k bets | 230-183 | 55.7 | 6.2 | 7.7 |  |
-| follow_move+sharp_gap | close | 1-3k bets | 750-781 | 49.0 | 0.8 | -3.9 |  |
-| money_level+money_moving | close | 1-3k bets | 978-808 | 54.8 | 1.9 | -2.4 |  |
-| money_level+pin_move | close | 1-3k bets | 480-398 | 54.7 | 1.9 | -0.5 |  |
-| money_level+pin_value | close | 1-3k bets | 327-265 | 55.2 | 5.2 | 3.4 |  |
-| money_level+sharp_gap | close | 1-3k bets | 963-803 | 54.5 | 1.8 | -2.3 |  |
-| money_moving+pin_move | close | 1-3k bets | 507-503 | 50.2 | 2.4 | 1.1 |  |
-| money_moving+pin_value | close | 1-3k bets | 288-283 | 50.4 | 2.4 | 1.1 |  |
-| money_moving+sharp_gap | close | 1-3k bets | 1392-1525 | 47.7 | -0.2 | -6.5 |  |
-| pin_move+pin_value | close | 1-3k bets | 290-251 | 53.6 | 4.0 | 2.9 |  |
-| pin_move+sharp_gap | close | 1-3k bets | 510-508 | 50.1 | 2.4 | 1.1 |  |
-| pin_value+sharp_gap | close | 1-3k bets | 293-292 | 50.1 | 2.1 | 0.2 |  |
-| follow_move+rlm_quiet | close | 1-3k bets | 382-571 | 40.1 | -1.2 | -8.8 |  |
-| rlm_quiet+sharp_gap | close | 1-3k bets | 209-325 | 39.1 | -1.6 | -8.0 |  |
-| consensus_gap+money_delta | close | 1-3k bets | 53-97 | 35.3 | -3.4 | -14.9 |  |
-| follow_move+money_delta | close | 1-3k bets | 254-305 | 45.4 | 0.8 | -8.0 |  |
-| money_delta+money_level | close | 1-3k bets | 153-143 | 51.7 | 4.0 | 3.8 |  |
-| money_delta+money_moving | close | 1-3k bets | 364-506 | 41.8 | -0.8 | -9.7 |  |
-| money_delta+pin_value | close | 1-3k bets | 111-94 | 54.1 | 7.1 | 10.5 |  |
-| money_delta+sharp_gap | close | 1-3k bets | 363-502 | 42.0 | -0.7 | -9.4 |  |
+| consensus_gap | close | <1k bets | 113-150 | 43.0 | -6.6 | -18.2 |  |
+| consensus_gap | close | pin $1-2k | 263-248 | 51.5 | -0.0 | 1.7 |  |
+| consensus_gap | close | pin $2k+ | 274-237 | 53.6 | -1.2 | -1.2 |  |
+| consensus_gap | close | pin limit <$1k | 96-80 | 54.5 | 4.6 | 5.1 |  |
+| consensus_gap+follow_move | close | 1-3k bets | 180-157 | 53.4 | 1.5 | -2.9 |  |
+| consensus_gap+money_level | close | 1-3k bets | 366-207 | 63.9 | 3.6 | 2.7 |  |
+| consensus_gap+money_moving | close | 1-3k bets | 230-270 | 46.0 | -2.2 | -8.0 |  |
+| consensus_gap+pin_move | close | 1-3k bets | 134-112 | 54.5 | 3.5 | 7.8 |  |
+| consensus_gap+pin_value | close | 1-3k bets | 191-188 | 50.4 | 3.5 | 2.8 |  |
+| consensus_gap+sharp_gap | close | 1-3k bets | 230-274 | 45.6 | -2.1 | -8.3 |  |
+| follow_move+money_level | close | 1-3k bets | 840-581 | 59.1 | 3.3 | -1.5 |  |
+| follow_move+money_moving | close | 1-3k bets | 753-786 | 48.9 | 0.7 | -4.4 |  |
+| follow_move+pin_move | close | 1-3k bets | 638-613 | 51.0 | 1.8 | -0.9 |  |
+| follow_move+pin_value | close | 1-3k bets | 230-186 | 55.3 | 5.9 | 6.9 |  |
+| follow_move+sharp_gap | close | 1-3k bets | 756-790 | 48.9 | 0.8 | -4.1 |  |
+| money_level+money_moving | close | 1-3k bets | 990-816 | 54.8 | 2.0 | -2.2 |  |
+| money_level+pin_move | close | 1-3k bets | 484-402 | 54.6 | 1.8 | -0.6 |  |
+| money_level+pin_value | close | 1-3k bets | 330-269 | 55.1 | 5.1 | 3.1 |  |
+| money_level+sharp_gap | close | 1-3k bets | 975-811 | 54.6 | 1.9 | -2.2 |  |
+| money_moving+pin_move | close | 1-3k bets | 510-505 | 50.2 | 2.4 | 1.2 |  |
+| money_moving+pin_value | close | 1-3k bets | 290-286 | 50.3 | 2.3 | 0.9 |  |
+| money_moving+sharp_gap | close | 1-3k bets | 1408-1540 | 47.8 | -0.2 | -6.4 |  |
+| pin_move+pin_value | close | 1-3k bets | 292-254 | 53.5 | 3.9 | 2.6 |  |
+| pin_move+sharp_gap | close | 1-3k bets | 513-510 | 50.1 | 2.4 | 1.2 |  |
+| pin_value+sharp_gap | close | 1-3k bets | 295-295 | 50.0 | 2.0 | 0.0 |  |
+| follow_move+rlm_quiet | close | 1-3k bets | 383-577 | 39.9 | -1.3 | -9.3 |  |
+| rlm_quiet+sharp_gap | close | 1-3k bets | 209-330 | 38.8 | -1.9 | -8.9 |  |
+| consensus_gap+money_delta | close | 1-3k bets | 54-98 | 35.5 | -3.3 | -14.8 |  |
+| follow_move+money_delta | close | 1-3k bets | 256-307 | 45.5 | 0.8 | -8.0 |  |
+| money_delta+money_level | close | 1-3k bets | 157-144 | 52.2 | 4.4 | 4.6 |  |
+| money_delta+money_moving | close | 1-3k bets | 371-509 | 42.2 | -0.5 | -9.2 |  |
+| money_delta+pin_value | close | 1-3k bets | 113-95 | 54.3 | 7.3 | 10.7 |  |
+| money_delta+sharp_gap | close | 1-3k bets | 370-505 | 42.3 | -0.4 | -8.9 |  |
 | book_lag+money_delta | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+money_level | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+money_moving | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+pin_move | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+sharp_gap | close | 1-3k bets | 1-1 | 50.0 | 0.0 | -6.2 |  |
-| money_delta+pin_move | close | 1-3k bets | 187-197 | 48.7 | 3.4 | -0.5 |  |
+| money_delta+pin_move | close | 1-3k bets | 189-199 | 48.7 | 3.3 | -0.5 |  |
 | consensus_gap+pin_rlm | close | 1-3k bets | 32-49 | 39.5 | 1.3 | 2.6 |  |
-| money_level+pin_rlm | close | 1-3k bets | 78-56 | 58.2 | 11.0 | 12.6 |  |
-| pin_move+pin_rlm | close | 1-3k bets | 216-229 | 48.5 | 5.7 | 7.5 |  |
+| money_level+pin_rlm | close | 1-3k bets | 79-56 | 58.5 | 11.3 | 13.1 |  |
+| pin_move+pin_rlm | close | 1-3k bets | 217-229 | 48.7 | 5.8 | 7.7 |  |
 | pin_rlm+pin_value | close | 1-3k bets | 64-60 | 51.6 | 5.8 | 10.5 |  |
-| pin_rlm+sharp_gap | close | 1-3k bets | 227-283 | 44.5 | 3.4 | 2.7 |  |
-| money_delta+pin_rlm | close | 1-3k bets | 119-159 | 42.8 | 1.7 | -6.5 |  |
-| money_moving+pin_rlm | close | 1-3k bets | 222-275 | 44.7 | 3.5 | 3.3 |  |
-| consensus_gap+rlm_ratio | close | 1-3k bets | 37-50 | 42.5 | 2.9 | 0.6 |  |
-| follow_move+rlm_ratio | close | 1-3k bets | 329-417 | 44.1 | 1.4 | -3.1 |  |
-| money_delta+rlm_ratio | close | 1-3k bets | 167-224 | 42.7 | -0.1 | -11.2 |  |
-| money_level+rlm_ratio | close | 1-3k bets | 125-111 | 53.0 | 5.0 | 2.5 |  |
-| money_moving+rlm_ratio | close | 1-3k bets | 321-406 | 44.2 | 1.4 | -2.8 |  |
-| pin_move+rlm_ratio | close | 1-3k bets | 192-195 | 49.6 | 5.8 | 7.4 |  |
-| pin_value+rlm_ratio | close | 1-3k bets | 61-47 | 56.5 | 8.3 | 8.1 |  |
-| rlm_ratio+sharp_gap | close | 1-3k bets | 329-417 | 44.1 | 1.4 | -3.1 |  |
-| consensus_gap+rlm_quiet | close | 1-3k bets | 28-66 | 29.8 | -7.2 | -24.0 |  |
-| follow_move+pin_rlm | close | 1-3k bets | 179-208 | 46.3 | 4.0 | 2.0 |  |
-| money_moving+rlm_quiet | close | 1-3k bets | 203-321 | 38.7 | -1.9 | -8.6 |  |
-| pin_move+rlm_quiet | close | 1-3k bets | 194-238 | 44.9 | 2.0 | -0.8 |  |
-| pin_rlm+rlm_quiet | close | 1-3k bets | 97-147 | 39.8 | 0.5 | -3.3 |  |
-| pin_rlm+rlm_ratio | close | 1-3k bets | 179-208 | 46.3 | 4.0 | 2.0 |  |
-| rlm_quiet+rlm_ratio | close | 1-3k bets | 170-278 | 37.9 | -1.5 | -7.4 |  |
-| money_delta+rlm_quiet | close | 1-3k bets | 116-191 | 37.8 | -3.4 | -19.3 |  |
+| pin_rlm+sharp_gap | close | 1-3k bets | 228-284 | 44.5 | 3.4 | 2.6 |  |
+| money_delta+pin_rlm | close | 1-3k bets | 120-159 | 43.0 | 1.9 | -6.2 |  |
+| money_moving+pin_rlm | close | 1-3k bets | 223-276 | 44.7 | 3.5 | 3.3 |  |
+| consensus_gap+rlm_ratio | close | 1-3k bets | 37-51 | 42.0 | 2.3 | -0.5 |  |
+| follow_move+rlm_ratio | close | 1-3k bets | 330-423 | 43.8 | 1.2 | -3.8 |  |
+| money_delta+rlm_ratio | close | 1-3k bets | 168-226 | 42.6 | -0.2 | -11.4 |  |
+| money_level+rlm_ratio | close | 1-3k bets | 126-113 | 52.7 | 4.8 | 2.0 |  |
+| money_moving+rlm_ratio | close | 1-3k bets | 322-412 | 43.9 | 1.2 | -3.4 |  |
+| pin_move+rlm_ratio | close | 1-3k bets | 193-196 | 49.6 | 5.8 | 7.3 |  |
+| pin_value+rlm_ratio | close | 1-3k bets | 61-48 | 56.0 | 7.8 | 7.1 |  |
+| rlm_ratio+sharp_gap | close | 1-3k bets | 330-423 | 43.8 | 1.2 | -3.8 |  |
+| consensus_gap+rlm_quiet | close | 1-3k bets | 28-66 | 29.8 | -7.1 | -24.0 |  |
+| follow_move+pin_rlm | close | 1-3k bets | 180-209 | 46.3 | 4.1 | 2.0 |  |
+| money_moving+rlm_quiet | close | 1-3k bets | 203-326 | 38.4 | -2.2 | -9.4 |  |
+| pin_move+rlm_quiet | close | 1-3k bets | 194-239 | 44.8 | 1.9 | -1.0 |  |
+| pin_rlm+rlm_quiet | close | 1-3k bets | 97-148 | 39.6 | 0.4 | -3.7 |  |
+| pin_rlm+rlm_ratio | close | 1-3k bets | 180-209 | 46.3 | 4.1 | 2.0 |  |
+| rlm_quiet+rlm_ratio | close | 1-3k bets | 170-282 | 37.6 | -1.8 | -8.2 |  |
+| money_delta+rlm_quiet | close | 1-3k bets | 116-192 | 37.7 | -3.5 | -19.5 |  |
 | pin_value+rlm_quiet | close | 1-3k bets | 53-59 | 47.3 | -0.1 | -0.2 |  |
-| book_lag+pin_rlm | close | 1-3k bets | 1-0 | 100.0 | 50.2 | 87.7 |  |
+| book_lag+pin_rlm | close | 1-3k bets | 1-0 | 100.0 | 50.1 | 87.7 |  |
 | consensus_gap+follow_move | close | 3k+ bets | 94-71 | 57.0 | 1.1 | 0.2 |  |
 | consensus_gap+money_moving | close | 3k+ bets | 102-120 | 45.9 | -3.7 | 2.7 |  |
-| consensus_gap+pin_move | close | 3k+ bets | 69-59 | 53.9 | -0.4 | -0.9 |  |
+| consensus_gap+pin_move | close | 3k+ bets | 69-59 | 53.9 | -0.5 | -0.9 |  |
 | consensus_gap+pin_rlm | close | 3k+ bets | 11-17 | 39.3 | -2.3 | -11.8 |  |
 | consensus_gap+pin_value | close | 3k+ bets | 80-77 | 51.0 | 2.5 | 1.7 |  |
 | consensus_gap+rlm_ratio | close | 3k+ bets | 14-14 | 50.0 | 8.5 | 11.0 |  |
@@ -1695,12 +1695,12 @@ on with the games testing it. Use the forward table for any decision.
 | money_moving+rlm_ratio | close | 3k+ bets | 118-168 | 41.3 | -1.2 | -10.0 |  |
 | money_moving+sharp_gap | close | 3k+ bets | 562-672 | 45.5 | -2.0 | -7.6 |  |
 | pin_move+pin_rlm | close | 3k+ bets | 88-115 | 43.3 | 0.3 | -3.5 |  |
-| pin_move+pin_value | close | 3k+ bets | 104-126 | 45.2 | -4.5 | -14.7 |  |
+| pin_move+pin_value | close | 3k+ bets | 104-126 | 45.2 | -4.4 | -14.7 |  |
 | pin_move+rlm_ratio | close | 3k+ bets | 82-97 | 45.8 | 2.0 | -0.2 |  |
 | pin_move+sharp_gap | close | 3k+ bets | 186-254 | 42.3 | -5.7 | -14.3 |  |
 | pin_rlm+pin_value | close | 3k+ bets | 24-30 | 44.4 | -2.9 | -15.6 |  |
 | pin_rlm+rlm_ratio | close | 3k+ bets | 82-100 | 45.1 | 2.8 | -0.1 |  |
-| pin_rlm+sharp_gap | close | 3k+ bets | 93-140 | 39.9 | -1.2 | -10.5 |  |
+| pin_rlm+sharp_gap | close | 3k+ bets | 93-140 | 39.9 | -1.1 | -10.5 |  |
 | pin_value+rlm_ratio | close | 3k+ bets | 23-24 | 48.9 | 0.3 | -7.0 |  |
 | pin_value+sharp_gap | close | 3k+ bets | 108-141 | 43.4 | -5.3 | -14.1 |  |
 | rlm_ratio+sharp_gap | close | 3k+ bets | 124-174 | 41.6 | -0.8 | -9.3 |  |
@@ -1708,7 +1708,7 @@ on with the games testing it. Use the forward table for any decision.
 | money_level+money_moving | close | 3k+ bets | 362-366 | 49.7 | -2.9 | -9.0 |  |
 | money_level+sharp_gap | close | 3k+ bets | 353-360 | 49.5 | -2.7 | -8.4 |  |
 | follow_move+money_level | close | 3k+ bets | 300-267 | 52.9 | -3.5 | -10.5 |  |
-| money_level+rlm_ratio | close | 3k+ bets | 36-42 | 46.2 | -0.5 | -7.2 |  |
+| money_level+rlm_ratio | close | 3k+ bets | 36-42 | 46.2 | -0.4 | -7.2 |  |
 | consensus_gap+money_level | close | 3k+ bets | 150-118 | 56.0 | -3.9 | -8.1 |  |
 | money_level+pin_move | close | 3k+ bets | 180-188 | 48.9 | -5.3 | -12.3 |  |
 | money_level+pin_value | close | 3k+ bets | 114-133 | 46.2 | -4.4 | -13.9 |  |
@@ -1718,281 +1718,281 @@ on with the games testing it. Use the forward table for any decision.
 | rlm_quiet+rlm_ratio | close | 3k+ bets | 74-118 | 38.5 | -1.3 | -11.3 |  |
 | rlm_quiet+sharp_gap | close | 3k+ bets | 92-145 | 38.8 | -2.3 | -13.5 |  |
 | money_moving+rlm_quiet | close | 3k+ bets | 88-143 | 38.1 | -3.2 | -15.1 |  |
-| consensus_gap+money_delta | close | 3k+ bets | 34-37 | 47.9 | 8.5 | 30.5 |  |
+| consensus_gap+money_delta | close | 3k+ bets | 34-37 | 47.9 | 8.6 | 30.5 |  |
 | money_delta+rlm_quiet | close | 3k+ bets | 50-83 | 37.6 | -2.7 | -12.6 |  |
-| money_delta+sharp_gap | close | 3k+ bets | 167-221 | 43.0 | 0.8 | -0.8 |  |
+| money_delta+sharp_gap | close | 3k+ bets | 167-221 | 43.0 | 0.9 | -0.8 |  |
 | pin_move+rlm_quiet | close | 3k+ bets | 96-117 | 45.1 | 2.4 | 0.2 |  |
 | pin_rlm+rlm_quiet | close | 3k+ bets | 47-69 | 40.5 | 0.6 | -4.7 |  |
 | pin_value+rlm_quiet | close | 3k+ bets | 24-34 | 41.4 | -7.6 | -21.4 |  |
-| money_delta+money_level | close | 3k+ bets | 60-70 | 46.2 | 0.3 | -7.3 |  |
+| money_delta+money_level | close | 3k+ bets | 60-70 | 46.2 | 0.4 | -7.3 |  |
 | money_level+pin_rlm | close | 3k+ bets | 25-26 | 49.0 | 4.5 | 1.3 |  |
 | money_delta+pin_value | close | 3k+ bets | 48-53 | 47.5 | 0.4 | -6.5 |  |
 | money_delta+pin_move | close | 3k+ bets | 79-102 | 43.6 | -1.7 | -5.9 |  |
 | money_delta+pin_rlm | close | 3k+ bets | 55-74 | 42.6 | 1.7 | -1.4 |  |
 | money_delta+rlm_ratio | close | 3k+ bets | 66-88 | 42.9 | 1.0 | -3.3 |  |
 | book_lag+pin_move | close | 3k+ bets | 1-0 | 100.0 | 48.0 | 87.7 |  |
-| money_level+money_moving | close | <1k bets | 218-185 | 54.1 | 0.5 | -8.4 |  |
-| money_level+sharp_gap | close | <1k bets | 228-186 | 55.1 | 1.1 | -7.9 |  |
-| money_moving+sharp_gap | close | <1k bets | 331-346 | 48.9 | 0.6 | -3.8 |  |
-| consensus_gap+money_level | close | <1k bets | 74-63 | 54.0 | -6.2 | -19.9 |  |
+| money_level+money_moving | close | <1k bets | 219-186 | 54.1 | 0.4 | -8.6 |  |
+| money_level+sharp_gap | close | <1k bets | 229-187 | 55.0 | 1.1 | -8.1 |  |
+| money_moving+sharp_gap | close | <1k bets | 333-347 | 49.0 | 0.7 | -3.8 |  |
+| consensus_gap+money_level | close | <1k bets | 74-63 | 54.0 | -6.3 | -19.9 |  |
 | consensus_gap+money_moving | close | <1k bets | 46-70 | 39.7 | -8.5 | -19.2 |  |
 | consensus_gap+pin_move | close | <1k bets | 16-22 | 42.1 | -11.6 | -17.4 |  |
 | consensus_gap+pin_value | close | <1k bets | 31-37 | 45.6 | -0.6 | 6.1 |  |
 | consensus_gap+sharp_gap | close | <1k bets | 45-72 | 38.5 | -9.2 | -20.8 |  |
-| money_level+pin_move | close | <1k bets | 91-87 | 51.1 | -2.5 | -8.2 |  |
-| money_level+pin_value | close | <1k bets | 61-61 | 50.0 | -0.1 | -6.2 |  |
+| money_level+pin_move | close | <1k bets | 91-88 | 50.8 | -2.8 | -8.7 |  |
+| money_level+pin_value | close | <1k bets | 61-62 | 49.6 | -0.5 | -6.9 |  |
 | money_moving+pin_move | close | <1k bets | 91-92 | 49.7 | 1.9 | 8.7 |  |
 | money_moving+pin_value | close | <1k bets | 59-48 | 55.1 | 7.4 | 17.3 |  |
-| pin_move+pin_value | close | <1k bets | 63-53 | 54.3 | 4.9 | 6.5 |  |
-| pin_move+sharp_gap | close | <1k bets | 91-92 | 49.7 | 1.7 | 6.9 |  |
+| pin_move+pin_value | close | <1k bets | 64-54 | 54.2 | 4.8 | 6.3 |  |
+| pin_move+sharp_gap | close | <1k bets | 91-92 | 49.7 | 1.6 | 6.9 |  |
 | pin_value+sharp_gap | close | <1k bets | 58-47 | 55.2 | 7.4 | 17.7 |  |
 | follow_move+money_delta | close | <1k bets | 52-61 | 46.0 | 2.3 | 3.8 |  |
-| follow_move+money_moving | close | <1k bets | 165-149 | 52.5 | 3.5 | 2.9 |  |
-| follow_move+pin_move | close | <1k bets | 120-116 | 50.8 | 0.6 | 3.7 |  |
-| follow_move+sharp_gap | close | <1k bets | 166-150 | 52.5 | 3.2 | 1.1 |  |
-| money_delta+money_moving | close | <1k bets | 75-110 | 40.5 | -0.7 | 1.9 |  |
+| follow_move+money_moving | close | <1k bets | 166-149 | 52.7 | 3.5 | 2.9 |  |
+| follow_move+pin_move | close | <1k bets | 121-117 | 50.8 | 0.6 | 3.6 |  |
+| follow_move+sharp_gap | close | <1k bets | 167-150 | 52.7 | 3.2 | 1.1 |  |
+| money_delta+money_moving | close | <1k bets | 75-110 | 40.5 | -0.6 | 1.9 |  |
 | money_delta+pin_move | close | <1k bets | 26-39 | 40.0 | -4.5 | -2.6 |  |
-| money_delta+sharp_gap | close | <1k bets | 75-110 | 40.5 | -0.7 | 1.9 |  |
+| money_delta+sharp_gap | close | <1k bets | 75-110 | 40.5 | -0.6 | 1.9 |  |
 | follow_move+rlm_quiet | close | <1k bets | 102-126 | 44.7 | 3.1 | 4.1 |  |
 | follow_move+rlm_ratio | close | <1k bets | 78-78 | 50.0 | 7.5 | 13.5 |  |
-| money_delta+rlm_quiet | close | <1k bets | 32-37 | 46.4 | 5.6 | 14.4 |  |
+| money_delta+rlm_quiet | close | <1k bets | 32-37 | 46.4 | 5.7 | 14.4 |  |
 | money_delta+rlm_ratio | close | <1k bets | 40-45 | 47.1 | 4.8 | 11.0 |  |
 | money_moving+rlm_quiet | close | <1k bets | 60-54 | 52.6 | 11.0 | 26.5 |  |
 | money_moving+rlm_ratio | close | <1k bets | 78-76 | 50.6 | 8.0 | 15.0 |  |
 | rlm_quiet+rlm_ratio | close | <1k bets | 50-47 | 51.5 | 11.4 | 26.4 |  |
 | rlm_quiet+sharp_gap | close | <1k bets | 58-56 | 50.9 | 9.2 | 21.0 |  |
 | rlm_ratio+sharp_gap | close | <1k bets | 78-78 | 50.0 | 7.5 | 13.5 |  |
-| follow_move+money_level | close | <1k bets | 190-120 | 61.3 | 3.1 | -4.3 |  |
-| consensus_gap+money_delta | close | <1k bets | 11-27 | 28.9 | -7.0 | -9.4 |  |
-| consensus_gap+pin_rlm | close | <1k bets | 4-7 | 36.4 | 2.6 | 18.7 |  |
+| follow_move+money_level | close | <1k bets | 191-121 | 61.2 | 3.0 | -4.6 |  |
+| consensus_gap+money_delta | close | <1k bets | 11-27 | 28.9 | -6.9 | -9.4 |  |
+| consensus_gap+pin_rlm | close | <1k bets | 4-7 | 36.4 | 2.7 | 18.7 |  |
 | money_delta+pin_rlm | close | <1k bets | 23-35 | 39.7 | -0.6 | 3.7 |  |
 | money_moving+pin_rlm | close | <1k bets | 51-52 | 49.5 | 8.4 | 22.6 |  |
 | pin_rlm+sharp_gap | close | <1k bets | 51-52 | 49.5 | 8.4 | 22.6 |  |
 | money_delta+pin_value | close | <1k bets | 21-13 | 61.8 | 14.7 | 38.1 |  |
 | consensus_gap+follow_move | close | <1k bets | 34-28 | 54.8 | -1.6 | -15.1 |  |
 | follow_move+pin_rlm | close | <1k bets | 41-35 | 53.9 | 11.6 | 34.0 |  |
-| follow_move+pin_value | close | <1k bets | 47-28 | 62.7 | 13.5 | 20.1 |  |
+| follow_move+pin_value | close | <1k bets | 48-29 | 62.3 | 13.1 | 19.4 |  |
 | pin_move+pin_rlm | close | <1k bets | 47-39 | 54.7 | 11.0 | 33.0 |  |
 | pin_move+rlm_quiet | close | <1k bets | 41-36 | 53.2 | 9.2 | 33.6 |  |
 | pin_move+rlm_ratio | close | <1k bets | 40-33 | 54.8 | 10.3 | 34.0 |  |
 | pin_rlm+pin_value | close | <1k bets | 14-7 | 66.7 | 22.2 | 46.5 |  |
-| pin_rlm+rlm_quiet | close | <1k bets | 28-18 | 60.9 | 20.9 | 66.1 |  |
+| pin_rlm+rlm_quiet | close | <1k bets | 28-18 | 60.9 | 21.0 | 66.1 |  |
 | pin_rlm+rlm_ratio | close | <1k bets | 41-35 | 53.9 | 11.6 | 34.0 |  |
-| pin_value+rlm_quiet | close | <1k bets | 15-10 | 60.0 | 11.1 | 17.9 |  |
+| pin_value+rlm_quiet | close | <1k bets | 15-10 | 60.0 | 11.0 | 17.9 |  |
 | pin_value+rlm_ratio | close | <1k bets | 12-4 | 75.0 | 26.6 | 47.8 |  |
 | money_delta+money_level | close | <1k bets | 20-32 | 38.5 | -6.7 | -24.1 |  |
 | money_level+pin_rlm | close | <1k bets | 14-15 | 48.3 | 3.1 | -5.8 |  |
 | money_level+rlm_ratio | close | <1k bets | 23-24 | 48.9 | 3.0 | -4.6 |  |
-| consensus_gap+rlm_ratio | close | <1k bets | 4-8 | 33.3 | -3.6 | -36.2 |  |
+| consensus_gap+rlm_ratio | close | <1k bets | 4-8 | 33.3 | -3.5 | -36.2 |  |
 | consensus_gap+rlm_quiet | close | <1k bets | 2-8 | 20.0 | -16.5 | -62.2 |  |
-| consensus_gap+follow_move | close | pin $1-2k | 100-81 | 55.2 | 1.7 | -0.2 |  |
-| consensus_gap+money_moving | close | pin $1-2k | 115-124 | 48.1 | -1.3 | 3.2 |  |
-| consensus_gap+pin_move | close | pin $1-2k | 98-86 | 53.3 | 0.8 | 6.2 |  |
+| consensus_gap+follow_move | close | pin $1-2k | 100-82 | 54.9 | 1.3 | -0.7 |  |
+| consensus_gap+money_moving | close | pin $1-2k | 115-125 | 47.9 | -1.4 | 2.8 |  |
+| consensus_gap+pin_move | close | pin $1-2k | 98-87 | 53.0 | 0.4 | 5.6 |  |
 | consensus_gap+pin_rlm | close | pin $1-2k | 21-25 | 45.7 | 4.3 | 20.7 |  |
-| consensus_gap+pin_value | close | pin $1-2k | 138-142 | 49.3 | 1.9 | 0.1 |  |
+| consensus_gap+pin_value | close | pin $1-2k | 138-143 | 49.1 | 1.7 | -0.3 |  |
 | consensus_gap+rlm_ratio | close | pin $1-2k | 23-19 | 54.8 | 10.1 | 14.7 |  |
-| consensus_gap+sharp_gap | close | pin $1-2k | 113-121 | 48.3 | -0.2 | 4.7 |  |
-| follow_move+money_moving | close | pin $1-2k | 414-456 | 47.6 | -1.2 | -5.4 |  |
-| follow_move+pin_move | close | pin $1-2k | 475-485 | 49.5 | -0.4 | -3.1 |  |
-| follow_move+pin_rlm | close | pin $1-2k | 141-156 | 47.5 | 2.9 | 5.4 |  |
-| follow_move+pin_value | close | pin $1-2k | 172-167 | 50.7 | 1.0 | -4.1 |  |
-| follow_move+rlm_ratio | close | pin $1-2k | 199-219 | 47.6 | 3.0 | 2.8 |  |
-| follow_move+sharp_gap | close | pin $1-2k | 417-457 | 47.7 | -0.9 | -5.2 |  |
-| money_moving+pin_move | close | pin $1-2k | 367-397 | 48.0 | -0.8 | -2.3 |  |
-| money_moving+pin_rlm | close | pin $1-2k | 162-189 | 46.2 | 2.4 | 4.7 |  |
-| money_moving+pin_value | close | pin $1-2k | 201-227 | 47.0 | -1.5 | -7.2 |  |
-| money_moving+rlm_ratio | close | pin $1-2k | 195-209 | 48.3 | 3.3 | 4.2 |  |
-| money_moving+sharp_gap | close | pin $1-2k | 735-828 | 47.0 | -1.3 | -5.6 |  |
-| pin_move+pin_rlm | close | pin $1-2k | 162-171 | 48.6 | 3.7 | 8.9 |  |
-| pin_move+pin_value | close | pin $1-2k | 214-219 | 49.4 | -0.4 | -5.7 |  |
-| pin_move+rlm_ratio | close | pin $1-2k | 153-152 | 50.2 | 4.3 | 9.4 |  |
-| pin_move+sharp_gap | close | pin $1-2k | 370-402 | 47.9 | -0.6 | -2.5 |  |
+| consensus_gap+sharp_gap | close | pin $1-2k | 113-122 | 48.1 | -0.4 | 4.3 |  |
+| follow_move+money_moving | close | pin $1-2k | 416-459 | 47.5 | -1.2 | -5.5 |  |
+| follow_move+pin_move | close | pin $1-2k | 479-488 | 49.5 | -0.4 | -3.0 |  |
+| follow_move+pin_rlm | close | pin $1-2k | 142-156 | 47.7 | 3.0 | 5.7 |  |
+| follow_move+pin_value | close | pin $1-2k | 173-168 | 50.7 | 1.0 | -4.1 |  |
+| follow_move+rlm_ratio | close | pin $1-2k | 200-220 | 47.6 | 3.0 | 2.8 |  |
+| follow_move+sharp_gap | close | pin $1-2k | 419-460 | 47.7 | -0.9 | -5.3 |  |
+| money_moving+pin_move | close | pin $1-2k | 370-398 | 48.2 | -0.7 | -2.0 |  |
+| money_moving+pin_rlm | close | pin $1-2k | 163-189 | 46.3 | 2.5 | 5.0 |  |
+| money_moving+pin_value | close | pin $1-2k | 202-229 | 46.9 | -1.6 | -7.4 |  |
+| money_moving+rlm_ratio | close | pin $1-2k | 196-210 | 48.3 | 3.3 | 4.2 |  |
+| money_moving+sharp_gap | close | pin $1-2k | 741-833 | 47.1 | -1.2 | -5.5 |  |
+| pin_move+pin_rlm | close | pin $1-2k | 163-171 | 48.8 | 3.8 | 9.1 |  |
+| pin_move+pin_value | close | pin $1-2k | 216-220 | 49.5 | -0.3 | -5.5 |  |
+| pin_move+rlm_ratio | close | pin $1-2k | 154-152 | 50.3 | 4.4 | 9.6 |  |
+| pin_move+sharp_gap | close | pin $1-2k | 373-403 | 48.1 | -0.5 | -2.3 |  |
 | pin_rlm+pin_value | close | pin $1-2k | 43-50 | 46.2 | -1.4 | -7.8 |  |
-| pin_rlm+rlm_ratio | close | pin $1-2k | 141-156 | 47.5 | 2.9 | 5.4 |  |
-| pin_rlm+sharp_gap | close | pin $1-2k | 167-198 | 45.8 | 2.3 | 3.6 |  |
+| pin_rlm+rlm_ratio | close | pin $1-2k | 142-156 | 47.7 | 3.0 | 5.7 |  |
+| pin_rlm+sharp_gap | close | pin $1-2k | 168-198 | 45.9 | 2.4 | 3.8 |  |
 | pin_value+rlm_ratio | close | pin $1-2k | 43-42 | 50.6 | 1.4 | -3.8 |  |
-| pin_value+sharp_gap | close | pin $1-2k | 203-225 | 47.4 | -1.0 | -6.4 |  |
-| rlm_ratio+sharp_gap | close | pin $1-2k | 199-219 | 47.6 | 3.0 | 2.8 |  |
-| follow_move+money_level | close | pin $1-2k | 427-370 | 53.6 | -0.5 | -6.0 |  |
-| money_level+rlm_ratio | close | pin $1-2k | 74-65 | 53.2 | 5.9 | 3.4 |  |
-| money_level+sharp_gap | close | pin $1-2k | 474-482 | 49.6 | -1.9 | -8.3 |  |
+| pin_value+sharp_gap | close | pin $1-2k | 204-227 | 47.3 | -1.1 | -6.6 |  |
+| rlm_ratio+sharp_gap | close | pin $1-2k | 200-220 | 47.6 | 3.0 | 2.8 |  |
+| follow_move+money_level | close | pin $1-2k | 429-373 | 53.5 | -0.5 | -6.1 |  |
+| money_level+rlm_ratio | close | pin $1-2k | 75-66 | 53.2 | 5.9 | 3.3 |  |
+| money_level+sharp_gap | close | pin $1-2k | 479-486 | 49.6 | -1.8 | -8.2 |  |
 | consensus_gap+rlm_quiet | close | pin $1-2k | 13-23 | 36.1 | -6.0 | -19.4 |  |
-| follow_move+rlm_quiet | close | pin $1-2k | 206-286 | 41.9 | -1.8 | -7.8 |  |
-| money_level+money_moving | close | pin $1-2k | 478-486 | 49.6 | -2.1 | -8.6 |  |
-| consensus_gap+money_level | close | pin $1-2k | 165-130 | 55.9 | -1.3 | -5.0 |  |
-| money_level+pin_value | close | pin $1-2k | 239-222 | 51.8 | 1.7 | -3.0 |  |
-| money_level+pin_move | close | pin $1-2k | 355-335 | 51.4 | -1.1 | -6.0 |  |
-| money_moving+rlm_quiet | close | pin $1-2k | 123-158 | 43.8 | 0.1 | 0.8 |  |
+| follow_move+rlm_quiet | close | pin $1-2k | 206-287 | 41.8 | -1.8 | -8.0 |  |
+| money_level+money_moving | close | pin $1-2k | 483-490 | 49.6 | -2.0 | -8.4 |  |
+| consensus_gap+money_level | close | pin $1-2k | 166-132 | 55.7 | -1.6 | -5.5 |  |
+| money_level+pin_value | close | pin $1-2k | 240-224 | 51.7 | 1.7 | -3.3 |  |
+| money_level+pin_move | close | pin $1-2k | 358-337 | 51.5 | -1.0 | -5.8 |  |
+| money_moving+rlm_quiet | close | pin $1-2k | 123-159 | 43.6 | -0.0 | 0.4 |  |
 | pin_move+rlm_quiet | close | pin $1-2k | 141-171 | 45.2 | 0.1 | 1.3 |  |
-| pin_rlm+rlm_quiet | close | pin $1-2k | 77-104 | 42.5 | -0.5 | 4.0 |  |
+| pin_rlm+rlm_quiet | close | pin $1-2k | 77-104 | 42.5 | -0.6 | 4.0 |  |
 | rlm_quiet+rlm_ratio | close | pin $1-2k | 100-136 | 42.4 | -0.3 | 0.6 |  |
-| rlm_quiet+sharp_gap | close | pin $1-2k | 123-162 | 43.2 | -0.3 | -1.0 |  |
-| money_level+pin_rlm | close | pin $1-2k | 52-49 | 51.5 | 5.4 | 0.9 |  |
-| follow_move+money_delta | close | pin $1-2k | 155-174 | 47.1 | 1.7 | -3.1 |  |
-| money_delta+money_moving | close | pin $1-2k | 213-259 | 45.1 | 0.9 | -1.9 |  |
-| money_delta+pin_move | close | pin $1-2k | 144-147 | 49.5 | 2.9 | 3.3 |  |
-| money_delta+pin_rlm | close | pin $1-2k | 94-113 | 45.4 | 2.2 | 0.4 |  |
-| money_delta+rlm_ratio | close | pin $1-2k | 105-123 | 46.1 | 1.9 | -2.2 |  |
-| money_delta+sharp_gap | close | pin $1-2k | 212-255 | 45.4 | 1.2 | -1.2 |  |
+| rlm_quiet+sharp_gap | close | pin $1-2k | 123-163 | 43.0 | -0.4 | -1.3 |  |
+| money_level+pin_rlm | close | pin $1-2k | 53-49 | 52.0 | 5.8 | 1.8 |  |
+| follow_move+money_delta | close | pin $1-2k | 156-174 | 47.3 | 1.8 | -2.8 |  |
+| money_delta+money_moving | close | pin $1-2k | 218-259 | 45.7 | 1.4 | -0.8 |  |
+| money_delta+pin_move | close | pin $1-2k | 146-147 | 49.8 | 3.2 | 3.9 |  |
+| money_delta+pin_rlm | close | pin $1-2k | 95-113 | 45.7 | 2.4 | 0.8 |  |
+| money_delta+rlm_ratio | close | pin $1-2k | 106-123 | 46.3 | 2.1 | -1.8 |  |
+| money_delta+sharp_gap | close | pin $1-2k | 217-255 | 46.0 | 1.8 | -0.1 |  |
 | book_lag+pin_move | close | pin $1-2k | 1-0 | 100.0 | 48.0 | 87.7 |  |
-| money_delta+money_level | close | pin $1-2k | 88-84 | 51.2 | 3.6 | -0.5 |  |
-| consensus_gap+money_delta | close | pin $1-2k | 33-35 | 48.5 | 7.3 | 29.0 |  |
-| money_delta+pin_value | close | pin $1-2k | 89-79 | 53.0 | 4.8 | 6.0 |  |
+| money_delta+money_level | close | pin $1-2k | 92-84 | 52.3 | 4.7 | 1.5 |  |
+| consensus_gap+money_delta | close | pin $1-2k | 33-35 | 48.5 | 7.4 | 29.0 |  |
+| money_delta+pin_value | close | pin $1-2k | 90-79 | 53.3 | 5.0 | 6.5 |  |
 | money_delta+rlm_quiet | close | pin $1-2k | 68-104 | 39.5 | -3.2 | -12.6 |  |
-| pin_value+rlm_quiet | close | pin $1-2k | 36-62 | 36.7 | -12.1 | -29.4 |  |
-| consensus_gap+follow_move | close | pin $2k+ | 92-63 | 59.4 | 1.6 | -2.3 |  |
-| consensus_gap+money_delta | close | pin $2k+ | 22-49 | 31.0 | -4.6 | -29.7 |  |
-| consensus_gap+money_level | close | pin $2k+ | 185-118 | 61.1 | -3.5 | -6.5 |  |
+| pin_value+rlm_quiet | close | pin $1-2k | 36-62 | 36.7 | -12.2 | -29.4 |  |
+| consensus_gap+follow_move | close | pin $2k+ | 92-63 | 59.4 | 1.5 | -2.3 |  |
+| consensus_gap+money_delta | close | pin $2k+ | 22-49 | 31.0 | -4.5 | -29.7 |  |
+| consensus_gap+money_level | close | pin $2k+ | 187-118 | 61.3 | -3.4 | -6.1 |  |
 | consensus_gap+money_moving | close | pin $2k+ | 98-138 | 41.5 | -7.1 | -10.2 |  |
-| consensus_gap+pin_move | close | pin $2k+ | 84-77 | 52.2 | -0.9 | -4.4 |  |
+| consensus_gap+pin_move | close | pin $2k+ | 84-78 | 51.9 | -1.2 | -5.0 |  |
 | consensus_gap+pin_value | close | pin $2k+ | 93-98 | 48.7 | 3.3 | 6.3 |  |
-| consensus_gap+rlm_ratio | close | pin $2k+ | 8-20 | 28.6 | -5.9 | -37.6 |  |
+| consensus_gap+rlm_ratio | close | pin $2k+ | 8-20 | 28.6 | -5.8 | -37.6 |  |
 | consensus_gap+sharp_gap | close | pin $2k+ | 98-142 | 40.8 | -7.6 | -10.1 |  |
 | follow_move+money_delta | close | pin $2k+ | 91-133 | 40.6 | 0.3 | -9.8 |  |
-| follow_move+money_level | close | pin $2k+ | 361-239 | 60.2 | 0.5 | -3.2 |  |
-| follow_move+money_moving | close | pin $2k+ | 294-334 | 46.8 | 0.3 | -6.1 |  |
-| follow_move+pin_move | close | pin $2k+ | 402-384 | 51.1 | 2.0 | 0.1 |  |
+| follow_move+money_level | close | pin $2k+ | 362-239 | 60.2 | 0.5 | -3.0 |  |
+| follow_move+money_moving | close | pin $2k+ | 295-335 | 46.8 | 0.4 | -6.1 |  |
+| follow_move+pin_move | close | pin $2k+ | 402-385 | 51.1 | 2.0 | -0.1 |  |
 | follow_move+pin_value | close | pin $2k+ | 86-76 | 53.1 | 4.6 | 6.5 |  |
-| follow_move+rlm_ratio | close | pin $2k+ | 113-177 | 39.0 | 2.5 | -7.1 |  |
-| follow_move+sharp_gap | close | pin $2k+ | 288-336 | 46.2 | -0.1 | -6.8 |  |
+| follow_move+rlm_ratio | close | pin $2k+ | 113-178 | 38.8 | 2.5 | -7.4 |  |
+| follow_move+sharp_gap | close | pin $2k+ | 289-337 | 46.2 | -0.1 | -6.8 |  |
 | money_delta+money_level | close | pin $2k+ | 60-58 | 50.8 | 5.9 | 2.7 |  |
 | money_delta+money_moving | close | pin $2k+ | 159-250 | 38.9 | 0.7 | -8.0 |  |
-| money_delta+pin_move | close | pin $2k+ | 87-136 | 39.0 | -2.4 | -13.1 |  |
-| money_delta+pin_value | close | pin $2k+ | 48-63 | 43.2 | -0.7 | -6.7 |  |
+| money_delta+pin_move | close | pin $2k+ | 87-137 | 38.8 | -2.5 | -13.4 |  |
+| money_delta+pin_value | close | pin $2k+ | 48-63 | 43.2 | -0.6 | -6.7 |  |
 | money_delta+rlm_ratio | close | pin $2k+ | 54-93 | 36.7 | 0.2 | -11.5 |  |
 | money_delta+sharp_gap | close | pin $2k+ | 157-247 | 38.9 | 0.7 | -7.9 |  |
-| money_level+money_moving | close | pin $2k+ | 431-402 | 51.7 | -1.3 | -5.8 |  |
+| money_level+money_moving | close | pin $2k+ | 433-402 | 51.9 | -1.2 | -5.6 |  |
 | money_level+pin_move | close | pin $2k+ | 270-221 | 55.0 | -0.9 | -4.1 |  |
 | money_level+pin_value | close | pin $2k+ | 131-136 | 49.1 | -1.3 | -9.1 |  |
-| money_level+rlm_ratio | close | pin $2k+ | 38-39 | 49.4 | 4.1 | -0.8 |  |
-| money_level+sharp_gap | close | pin $2k+ | 425-407 | 51.1 | -1.8 | -6.4 |  |
+| money_level+rlm_ratio | close | pin $2k+ | 38-39 | 49.4 | 4.2 | -0.8 |  |
+| money_level+sharp_gap | close | pin $2k+ | 427-407 | 51.2 | -1.7 | -6.2 |  |
 | money_moving+pin_move | close | pin $2k+ | 269-316 | 46.0 | -0.0 | -5.7 |  |
 | money_moving+pin_value | close | pin $2k+ | 138-167 | 45.2 | -1.3 | -3.4 |  |
-| money_moving+rlm_ratio | close | pin $2k+ | 113-175 | 39.2 | 2.8 | -6.4 |  |
-| money_moving+sharp_gap | close | pin $2k+ | 622-760 | 45.0 | -1.0 | -6.9 |  |
+| money_moving+rlm_ratio | close | pin $2k+ | 113-176 | 39.1 | 2.7 | -6.7 |  |
+| money_moving+sharp_gap | close | pin $2k+ | 624-761 | 45.1 | -0.9 | -6.8 |  |
 | pin_move+pin_value | close | pin $2k+ | 127-132 | 49.0 | 0.2 | -6.2 |  |
-| pin_move+rlm_ratio | close | pin $2k+ | 90-121 | 42.7 | 4.9 | 1.8 |  |
+| pin_move+rlm_ratio | close | pin $2k+ | 90-121 | 42.7 | 5.0 | 1.8 |  |
 | pin_move+sharp_gap | close | pin $2k+ | 265-320 | 45.3 | -0.7 | -6.5 |  |
 | pin_value+rlm_ratio | close | pin $2k+ | 15-18 | 45.5 | 1.9 | -10.1 |  |
-| pin_value+sharp_gap | close | pin $2k+ | 138-171 | 44.7 | -2.0 | -4.7 |  |
-| rlm_ratio+sharp_gap | close | pin $2k+ | 113-177 | 39.0 | 2.5 | -7.1 |  |
-| consensus_gap+pin_rlm | close | pin $2k+ | 14-43 | 24.6 | -9.2 | -33.2 |  |
-| consensus_gap+rlm_quiet | close | pin $2k+ | 12-24 | 33.3 | -0.9 | -28.6 |  |
-| follow_move+pin_rlm | close | pin $2k+ | 91-137 | 39.9 | 4.4 | -1.9 |  |
-| follow_move+rlm_quiet | close | pin $2k+ | 182-252 | 41.9 | 4.8 | 0.1 |  |
-| money_moving+pin_rlm | close | pin $2k+ | 114-210 | 35.2 | 0.6 | -10.1 |  |
-| money_moving+rlm_quiet | close | pin $2k+ | 87-144 | 37.7 | 3.6 | -6.2 |  |
+| pin_value+sharp_gap | close | pin $2k+ | 138-171 | 44.7 | -1.9 | -4.7 |  |
+| rlm_ratio+sharp_gap | close | pin $2k+ | 113-178 | 38.8 | 2.5 | -7.4 |  |
+| consensus_gap+pin_rlm | close | pin $2k+ | 14-43 | 24.6 | -9.1 | -33.2 |  |
+| consensus_gap+rlm_quiet | close | pin $2k+ | 12-24 | 33.3 | -0.8 | -28.6 |  |
+| follow_move+pin_rlm | close | pin $2k+ | 91-138 | 39.7 | 4.3 | -2.3 |  |
+| follow_move+rlm_quiet | close | pin $2k+ | 182-254 | 41.7 | 4.7 | -0.4 |  |
+| money_moving+pin_rlm | close | pin $2k+ | 114-211 | 35.1 | 0.6 | -10.3 |  |
+| money_moving+rlm_quiet | close | pin $2k+ | 87-145 | 37.5 | 3.5 | -6.6 |  |
 | pin_move+pin_rlm | close | pin $2k+ | 100-148 | 40.3 | 3.8 | -1.8 |  |
-| pin_move+rlm_quiet | close | pin $2k+ | 130-167 | 43.8 | 5.5 | 3.2 |  |
-| pin_rlm+rlm_quiet | close | pin $2k+ | 57-104 | 35.4 | 3.6 | -4.0 |  |
-| pin_rlm+rlm_ratio | close | pin $2k+ | 91-137 | 39.9 | 4.4 | -1.9 |  |
-| pin_rlm+sharp_gap | close | pin $2k+ | 114-213 | 34.9 | 0.2 | -10.9 |  |
-| rlm_quiet+rlm_ratio | close | pin $2k+ | 67-123 | 35.3 | 3.4 | -6.9 |  |
-| rlm_quiet+sharp_gap | close | pin $2k+ | 86-145 | 37.2 | 2.9 | -7.3 |  |
-| money_delta+pin_rlm | close | pin $2k+ | 56-119 | 32.0 | -2.4 | -17.3 |  |
+| pin_move+rlm_quiet | close | pin $2k+ | 130-168 | 43.6 | 5.4 | 2.9 |  |
+| pin_rlm+rlm_quiet | close | pin $2k+ | 57-105 | 35.2 | 3.4 | -4.6 |  |
+| pin_rlm+rlm_ratio | close | pin $2k+ | 91-138 | 39.7 | 4.3 | -2.3 |  |
+| pin_rlm+sharp_gap | close | pin $2k+ | 114-214 | 34.8 | 0.1 | -11.2 |  |
+| rlm_quiet+rlm_ratio | close | pin $2k+ | 67-124 | 35.1 | 3.3 | -7.4 |  |
+| rlm_quiet+sharp_gap | close | pin $2k+ | 86-146 | 37.1 | 2.9 | -7.7 |  |
+| money_delta+pin_rlm | close | pin $2k+ | 56-119 | 32.0 | -2.3 | -17.3 |  |
 | money_level+pin_rlm | close | pin $2k+ | 36-27 | 57.1 | 13.4 | 14.8 |  |
 | pin_rlm+pin_value | close | pin $2k+ | 21-33 | 38.9 | -1.1 | -6.2 |  |
 | money_delta+rlm_quiet | close | pin $2k+ | 51-88 | 36.7 | 0.4 | -12.2 |  |
 | pin_value+rlm_quiet | close | pin $2k+ | 18-24 | 42.9 | -0.9 | 7.1 |  |
-| follow_move+money_delta | close | pin limit <$1k | 69-68 | 50.4 | 0.8 | -3.3 |  |
-| money_level+money_moving | close | pin limit <$1k | 159-161 | 49.7 | -0.3 | -5.2 |  |
-| money_level+sharp_gap | close | pin limit <$1k | 159-153 | 51.0 | 0.9 | -3.0 |  |
-| money_moving+sharp_gap | close | pin limit <$1k | 291-269 | 52.0 | 2.3 | 2.3 |  |
-| consensus_gap+money_level | close | pin limit <$1k | 50-48 | 51.0 | 0.6 | -5.0 |  |
-| consensus_gap+pin_move | close | pin limit <$1k | 36-27 | 57.1 | 7.9 | 14.9 |  |
-| consensus_gap+pin_value | close | pin limit <$1k | 71-60 | 54.2 | 4.6 | 5.6 |  |
-| follow_move+money_moving | close | pin limit <$1k | 174-164 | 51.5 | 1.8 | 0.8 |  |
-| follow_move+sharp_gap | close | pin limit <$1k | 183-164 | 52.7 | 2.9 | 2.9 |  |
-| money_level+pin_move | close | pin limit <$1k | 126-120 | 51.2 | 1.1 | -2.6 |  |
-| money_level+pin_value | close | pin limit <$1k | 132-102 | 56.4 | 6.3 | 6.6 |  |
-| pin_move+pin_value | close | pin limit <$1k | 116-80 | 59.2 | 9.2 | 14.6 |  |
-| consensus_gap+follow_move | close | pin limit <$1k | 39-20 | 66.1 | 16.3 | 23.5 |  |
-| consensus_gap+money_moving | close | pin limit <$1k | 46-40 | 53.5 | 4.3 | 6.6 |  |
-| consensus_gap+sharp_gap | close | pin limit <$1k | 49-43 | 53.3 | 4.0 | 5.8 |  |
-| follow_move+money_level | close | pin limit <$1k | 142-135 | 51.3 | 0.9 | -3.1 |  |
-| follow_move+pin_move | close | pin limit <$1k | 158-151 | 51.1 | 1.3 | 0.1 |  |
-| follow_move+pin_value | close | pin limit <$1k | 102-62 | 62.2 | 12.1 | 18.1 |  |
-| money_moving+pin_move | close | pin limit <$1k | 151-135 | 52.8 | 3.1 | 5.0 |  |
-| money_moving+pin_value | close | pin limit <$1k | 114-78 | 59.4 | 9.5 | 15.1 |  |
-| pin_move+sharp_gap | close | pin limit <$1k | 152-135 | 53.0 | 3.3 | 5.3 |  |
-| pin_value+sharp_gap | close | pin limit <$1k | 118-85 | 58.1 | 8.3 | 12.6 |  |
-| follow_move+rlm_quiet | close | pin limit <$1k | 112-101 | 52.6 | 3.0 | 4.4 |  |
-| rlm_quiet+sharp_gap | close | pin limit <$1k | 77-61 | 55.8 | 6.4 | 12.4 |  |
-| money_delta+money_moving | close | pin limit <$1k | 107-92 | 53.8 | 4.2 | 5.3 |  |
-| consensus_gap+money_delta | close | pin limit <$1k | 19-11 | 63.3 | 14.8 | 35.1 |  |
-| money_delta+money_level | close | pin limit <$1k | 35-35 | 50.0 | 0.1 | -4.2 |  |
-| money_delta+pin_value | close | pin limit <$1k | 43-18 | 70.5 | 20.9 | 41.4 |  |
-| money_delta+sharp_gap | close | pin limit <$1k | 105-90 | 53.8 | 4.3 | 5.5 |  |
+| follow_move+money_delta | close | pin limit <$1k | 69-69 | 50.0 | 0.3 | -4.0 |  |
+| money_level+money_moving | close | pin limit <$1k | 159-162 | 49.5 | -0.4 | -5.5 |  |
+| money_level+sharp_gap | close | pin limit <$1k | 159-154 | 50.8 | 0.8 | -3.3 |  |
+| money_moving+sharp_gap | close | pin limit <$1k | 294-272 | 51.9 | 2.2 | 2.3 |  |
+| consensus_gap+money_level | close | pin limit <$1k | 51-49 | 51.0 | 0.6 | -5.0 |  |
+| consensus_gap+pin_move | close | pin limit <$1k | 37-28 | 56.9 | 7.6 | 14.3 |  |
+| consensus_gap+pin_value | close | pin limit <$1k | 72-61 | 54.1 | 4.5 | 5.4 |  |
+| follow_move+money_moving | close | pin limit <$1k | 174-166 | 51.2 | 1.4 | 0.2 |  |
+| follow_move+sharp_gap | close | pin limit <$1k | 183-166 | 52.4 | 2.6 | 2.3 |  |
+| money_level+pin_move | close | pin limit <$1k | 127-123 | 50.8 | 0.7 | -3.4 |  |
+| money_level+pin_value | close | pin limit <$1k | 134-105 | 56.1 | 6.0 | 6.0 |  |
+| pin_move+pin_value | close | pin limit <$1k | 117-83 | 58.5 | 8.5 | 13.3 |  |
+| consensus_gap+follow_move | close | pin limit <$1k | 39-21 | 65.0 | 15.2 | 21.4 |  |
+| consensus_gap+money_moving | close | pin limit <$1k | 46-41 | 52.9 | 3.7 | 5.4 |  |
+| consensus_gap+sharp_gap | close | pin limit <$1k | 49-44 | 52.7 | 3.4 | 4.7 |  |
+| follow_move+money_level | close | pin limit <$1k | 142-138 | 50.7 | 0.4 | -4.1 |  |
+| follow_move+pin_move | close | pin limit <$1k | 158-154 | 50.6 | 0.8 | -0.9 |  |
+| follow_move+pin_value | close | pin limit <$1k | 102-65 | 61.1 | 11.0 | 15.9 |  |
+| money_moving+pin_move | close | pin limit <$1k | 151-136 | 52.6 | 2.9 | 4.7 |  |
+| money_moving+pin_value | close | pin limit <$1k | 115-79 | 59.3 | 9.4 | 14.9 |  |
+| pin_move+sharp_gap | close | pin limit <$1k | 152-136 | 52.8 | 3.1 | 5.0 |  |
+| pin_value+sharp_gap | close | pin limit <$1k | 119-86 | 58.0 | 8.2 | 12.5 |  |
+| follow_move+rlm_quiet | close | pin limit <$1k | 112-102 | 52.3 | 2.7 | 3.9 |  |
+| rlm_quiet+sharp_gap | close | pin limit <$1k | 77-62 | 55.4 | 5.9 | 11.6 |  |
+| money_delta+money_moving | close | pin limit <$1k | 108-93 | 53.7 | 4.1 | 5.3 |  |
+| consensus_gap+money_delta | close | pin limit <$1k | 19-12 | 61.3 | 12.7 | 30.8 |  |
+| money_delta+money_level | close | pin limit <$1k | 35-36 | 49.3 | -0.6 | -5.6 |  |
+| money_delta+pin_value | close | pin limit <$1k | 44-19 | 69.8 | 20.2 | 40.0 |  |
+| money_delta+sharp_gap | close | pin limit <$1k | 106-91 | 53.8 | 4.2 | 5.4 |  |
 | book_lag+money_delta | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+money_level | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+money_moving | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+pin_move | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
 | book_lag+sharp_gap | close | pin limit <$1k | 1-1 | 50.0 | 0.0 | -6.2 |  |
-| money_delta+pin_move | close | pin limit <$1k | 61-55 | 52.6 | 3.2 | 4.6 |  |
+| money_delta+pin_move | close | pin limit <$1k | 61-56 | 52.1 | 2.7 | 3.7 |  |
 | consensus_gap+pin_rlm | close | pin limit <$1k | 12-5 | 70.6 | 23.2 | 60.5 |  |
 | money_delta+pin_rlm | close | pin limit <$1k | 47-36 | 56.6 | 7.5 | 14.1 |  |
-| money_moving+pin_rlm | close | pin limit <$1k | 86-61 | 58.5 | 9.4 | 23.2 |  |
-| pin_move+pin_rlm | close | pin limit <$1k | 89-64 | 58.2 | 8.9 | 19.2 |  |
+| money_moving+pin_rlm | close | pin limit <$1k | 86-61 | 58.5 | 9.3 | 23.2 |  |
+| pin_move+pin_rlm | close | pin limit <$1k | 89-64 | 58.2 | 8.8 | 19.2 |  |
 | pin_rlm+pin_value | close | pin limit <$1k | 38-14 | 73.1 | 23.6 | 48.0 |  |
-| pin_rlm+sharp_gap | close | pin limit <$1k | 90-64 | 58.4 | 9.3 | 22.6 |  |
-| consensus_gap+rlm_quiet | close | pin limit <$1k | 12-4 | 75.0 | 26.4 | 43.3 |  |
-| pin_value+rlm_quiet | close | pin limit <$1k | 38-17 | 69.1 | 19.2 | 32.2 |  |
-| money_delta+rlm_quiet | close | pin limit <$1k | 35-31 | 53.0 | 3.8 | 2.1 |  |
+| pin_rlm+sharp_gap | close | pin limit <$1k | 90-64 | 58.4 | 9.2 | 22.6 |  |
+| consensus_gap+rlm_quiet | close | pin limit <$1k | 12-4 | 75.0 | 26.3 | 43.3 |  |
+| pin_value+rlm_quiet | close | pin limit <$1k | 38-17 | 69.1 | 19.1 | 32.2 |  |
+| money_delta+rlm_quiet | close | pin limit <$1k | 35-31 | 53.0 | 3.7 | 2.1 |  |
 | pin_move+rlm_quiet | close | pin limit <$1k | 60-53 | 53.1 | 3.7 | 8.4 |  |
-| follow_move+pin_rlm | close | pin limit <$1k | 70-50 | 58.3 | 9.0 | 18.1 |  |
-| follow_move+rlm_ratio | close | pin limit <$1k | 109-81 | 57.4 | 7.9 | 14.2 |  |
-| money_delta+rlm_ratio | close | pin limit <$1k | 57-47 | 54.8 | 5.3 | 5.5 |  |
-| money_moving+rlm_quiet | close | pin limit <$1k | 70-59 | 54.3 | 4.9 | 9.9 |  |
-| money_moving+rlm_ratio | close | pin limit <$1k | 102-77 | 57.0 | 7.6 | 13.8 |  |
-| pin_move+rlm_ratio | close | pin limit <$1k | 71-52 | 57.7 | 8.4 | 16.8 |  |
-| pin_rlm+rlm_quiet | close | pin limit <$1k | 38-26 | 59.4 | 10.5 | 25.4 |  |
-| pin_rlm+rlm_ratio | close | pin limit <$1k | 70-50 | 58.3 | 9.0 | 18.1 |  |
-| rlm_quiet+rlm_ratio | close | pin limit <$1k | 66-48 | 57.9 | 8.6 | 17.5 |  |
-| rlm_ratio+sharp_gap | close | pin limit <$1k | 109-81 | 57.4 | 7.9 | 14.2 |  |
+| follow_move+pin_rlm | close | pin limit <$1k | 70-50 | 58.3 | 8.9 | 18.1 |  |
+| follow_move+rlm_ratio | close | pin limit <$1k | 109-83 | 56.8 | 7.3 | 13.0 |  |
+| money_delta+rlm_ratio | close | pin limit <$1k | 57-48 | 54.3 | 4.8 | 4.5 |  |
+| money_moving+rlm_quiet | close | pin limit <$1k | 70-60 | 53.8 | 4.4 | 9.1 |  |
+| money_moving+rlm_ratio | close | pin limit <$1k | 102-79 | 56.4 | 6.9 | 12.5 |  |
+| pin_move+rlm_ratio | close | pin limit <$1k | 71-53 | 57.3 | 7.8 | 15.8 |  |
+| pin_rlm+rlm_quiet | close | pin limit <$1k | 38-26 | 59.4 | 10.4 | 25.4 |  |
+| pin_rlm+rlm_ratio | close | pin limit <$1k | 70-50 | 58.3 | 8.9 | 18.1 |  |
+| rlm_quiet+rlm_ratio | close | pin limit <$1k | 66-49 | 57.4 | 8.0 | 16.5 |  |
+| rlm_ratio+sharp_gap | close | pin limit <$1k | 109-83 | 56.8 | 7.3 | 13.0 |  |
 | money_level+pin_rlm | close | pin limit <$1k | 29-21 | 58.0 | 8.1 | 11.1 |  |
-| money_level+rlm_ratio | close | pin limit <$1k | 36-28 | 56.2 | 6.7 | 8.7 |  |
-| pin_value+rlm_ratio | close | pin limit <$1k | 38-15 | 71.7 | 21.8 | 37.1 |  |
-| consensus_gap+rlm_ratio | close | pin limit <$1k | 12-6 | 66.7 | 17.9 | 27.4 |  |
-| book_lag+pin_rlm | close | pin limit <$1k | 1-0 | 100.0 | 50.2 | 87.7 |  |
+| money_level+rlm_ratio | close | pin limit <$1k | 36-29 | 55.4 | 5.8 | 7.0 |  |
+| pin_value+rlm_ratio | close | pin limit <$1k | 38-16 | 70.4 | 20.4 | 34.5 |  |
+| consensus_gap+rlm_ratio | close | pin limit <$1k | 12-7 | 63.2 | 14.3 | 20.7 |  |
+| book_lag+pin_rlm | close | pin limit <$1k | 1-0 | 100.0 | 50.1 | 87.7 |  |
 | rlm_quiet | early | 1-3k bets | 3-2 | 60.0 | 19.3 | 19.8 | 0.32 |
 | rlm_quiet | early | <1k bets | 70-86 | 44.9 | 8.4 | 19.5 | 0.34 |
 | rlm_quiet | early | first seen late | 10-22 | 31.2 | -9.6 | -22.3 | -0.01 |
-| rlm_quiet | early | pin $1-2k | 4-7 | 36.4 | 2.6 | -20.0 | -0.43 |
+| rlm_quiet | early | pin $1-2k | 4-7 | 36.4 | 2.7 | -20.0 | -0.43 |
 | rlm_quiet | early | pin limit <$1k | 8-6 | 57.1 | 10.1 | 14.6 | 0.42 |
 | pin_move | early | 1-3k bets | 0-4 | 0.0 | -51.0 | -100.0 | 0.57 |
 | pin_move | early | <1k bets | 25-35 | 41.7 | -8.6 | -20.1 | 0.15 |
 | pin_move | early | first seen late | 5-6 | 45.5 | -9.7 | -19.6 | 0.16 |
 | pin_move | early | pin $1-2k | 9-20 | 31.0 | -21.7 | -40.5 | 0.31 |
 | pin_move | early | pin limit <$1k | 16-22 | 42.1 | -6.9 | -19.2 | 0.32 |
-| money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
+| money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
 | money_delta | early | <1k bets | 13-12 | 52.0 | 12.5 | 20.6 | 0.86 |
-| money_delta | early | first seen late | 5-3 | 62.5 | 21.0 | 72.7 | 0.42 |
-| money_delta | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | 1.5 |
-| money_delta | early | pin limit <$1k | 5-1 | 83.3 | 32.8 | 60.0 | 0.0 |
+| money_delta | early | first seen late | 5-3 | 62.5 | 21.1 | 72.7 | 0.42 |
+| money_delta | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | 1.5 |
+| money_delta | early | pin limit <$1k | 5-1 | 83.3 | 32.7 | 60.0 | 0.0 |
 | pin_rlm | early | 1-3k bets | 0-3 | 0.0 | -42.6 | -100.0 | 0.8 |
 | pin_rlm | early | <1k bets | 1-6 | 14.3 | -19.9 | -72.5 | -0.29 |
 | pin_rlm | early | first seen late | 1-1 | 50.0 | 12.1 | 0.0 | -1.35 |
 | pin_rlm | early | pin $1-2k | 0-6 | 0.0 | -42.6 | -100.0 | -0.13 |
-| pin_rlm | early | pin limit <$1k | 1-3 | 25.0 | -2.9 | -51.8 | 0.3 |
+| pin_rlm | early | pin limit <$1k | 1-3 | 25.0 | -2.8 | -51.8 | 0.3 |
 | follow_move | early | 1-3k bets | 15-3 | 83.3 | 36.0 | 56.5 | 0.37 |
-| follow_move | early | <1k bets | 1109-997 | 52.7 | 2.3 | -2.0 | 0.09 |
+| follow_move | early | <1k bets | 1117-1007 | 52.6 | 2.2 | -2.2 | 0.08 |
 | follow_move | early | first seen late | 159-134 | 54.3 | 2.1 | -6.8 | 0.2 |
 | follow_move | early | pin $1-2k | 42-37 | 53.2 | 4.1 | -1.4 | -0.52 |
 | follow_move | early | pin limit <$1k | 61-44 | 58.1 | 8.8 | 11.7 | -0.02 |
-| rlm_ratio | early | 1-3k bets | 3-2 | 60.0 | 23.3 | 21.0 | 0.08 |
+| rlm_ratio | early | 1-3k bets | 3-2 | 60.0 | 23.4 | 21.0 | 0.08 |
 | rlm_ratio | early | <1k bets | 47-37 | 56.0 | 18.4 | 56.0 | 0.41 |
 | rlm_ratio | early | first seen late | 9-13 | 40.9 | 0.7 | 2.1 | 0.25 |
 | rlm_ratio | early | pin $1-2k | 0-4 | 0.0 | -45.0 | -100.0 | -1.9 |
 | rlm_ratio | early | pin limit <$1k | 10-3 | 76.9 | 37.2 | 56.8 | 0.38 |
 | money_level | early | 1-3k bets | 12-5 | 70.6 | 15.5 | 25.9 | 0.46 |
-| money_level | early | <1k bets | 262-179 | 59.4 | 0.6 | -6.5 | -0.24 |
+| money_level | early | <1k bets | 263-179 | 59.5 | 0.7 | -6.4 | -0.25 |
 | money_level | early | first seen late | 90-50 | 64.3 | 7.0 | 5.9 | 0.36 |
 | money_level | early | pin $1-2k | 20-11 | 64.5 | 0.3 | -1.4 | 0.05 |
 | money_level | early | pin limit <$1k | 30-20 | 60.0 | 10.6 | 13.2 | 0.05 |
 | sharp_gap | early | 1-3k bets | 8-9 | 47.1 | 2.6 | -8.2 | 0.29 |
 | sharp_gap | early | <1k bets | 220-189 | 53.8 | 4.5 | 4.5 | 0.11 |
 | sharp_gap | early | first seen late | 70-61 | 53.4 | 6.0 | 15.1 | 0.38 |
-| sharp_gap | early | pin $1-2k | 14-16 | 46.7 | -10.0 | -30.9 | -0.21 |
+| sharp_gap | early | pin $1-2k | 14-16 | 46.7 | -10.1 | -30.9 | -0.21 |
 | sharp_gap | early | pin limit <$1k | 23-23 | 50.0 | 3.6 | -1.8 | 0.29 |
 | money_moving | early | 1-3k bets | 7-6 | 53.8 | 1.8 | -3.9 | 0.56 |
 | money_moving | early | <1k bets | 153-135 | 53.1 | 3.2 | 6.3 | 0.33 |
@@ -2003,12 +2003,12 @@ on with the games testing it. Use the forward table for any decision.
 | pin_value | early | <1k bets | 57-62 | 47.9 | -1.9 | -9.5 | 0.1 |
 | pin_value | early | first seen late | 35-39 | 47.3 | -0.9 | -10.8 | 0.17 |
 | pin_value | early | pin $1-2k | 15-28 | 34.9 | -14.6 | -34.5 | 0.1 |
-| pin_value | early | pin limit <$1k | 45-37 | 54.9 | 4.8 | 3.9 | 0.07 |
-| book_lag | early | <1k bets | 1-4 | 20.0 | -31.1 | -61.8 | -1.4 |
-| book_lag | early | first seen late | 0-1 | 0.0 | -50.2 | -100.0 | -1.0 |
-| book_lag | early | pin limit <$1k | 0-1 | 0.0 | -49.8 | -100.0 | 1.0 |
-| consensus_gap | early | 1-3k bets | 5-5 | 50.0 | -6.4 | -20.5 | 0.22 |
-| consensus_gap | early | <1k bets | 549-564 | 49.3 | -2.0 | -9.8 | 0.45 |
+| pin_value | early | pin limit <$1k | 45-37 | 54.9 | 4.9 | 3.9 | 0.07 |
+| book_lag | early | <1k bets | 1-4 | 20.0 | -31.2 | -61.8 | -1.4 |
+| book_lag | early | first seen late | 0-1 | 0.0 | -50.1 | -100.0 | -1.0 |
+| book_lag | early | pin limit <$1k | 0-1 | 0.0 | -49.9 | -100.0 | 1.0 |
+| consensus_gap | early | 1-3k bets | 5-5 | 50.0 | -6.5 | -20.5 | 0.22 |
+| consensus_gap | early | <1k bets | 554-569 | 49.3 | -2.0 | -9.8 | 0.45 |
 | consensus_gap | early | first seen late | 75-98 | 43.4 | -5.5 | -13.5 | 0.26 |
 | consensus_gap | early | pin $1-2k | 23-27 | 46.0 | -4.6 | -12.8 | 0.33 |
 | consensus_gap | early | pin limit <$1k | 22-25 | 46.8 | -4.1 | -13.8 | 0.2 |
@@ -2020,12 +2020,12 @@ on with the games testing it. Use the forward table for any decision.
 | money_moving+sharp_gap | early | 1-3k bets | 4-3 | 57.1 | 10.0 | 13.9 | 1.14 |
 | consensus_gap+money_level | early | 1-3k bets | 5-1 | 83.3 | 22.2 | 32.5 | 0.37 |
 | follow_move+rlm_quiet | early | 1-3k bets | 3-2 | 60.0 | 19.3 | 19.8 | 0.32 |
-| follow_move+rlm_ratio | early | 1-3k bets | 3-2 | 60.0 | 23.3 | 21.0 | 0.08 |
+| follow_move+rlm_ratio | early | 1-3k bets | 3-2 | 60.0 | 23.4 | 21.0 | 0.08 |
 | money_moving+rlm_quiet | early | 1-3k bets | 1-1 | 50.0 | 11.1 | 4.0 | 0.25 |
 | money_moving+rlm_ratio | early | 1-3k bets | 2-1 | 66.7 | 31.5 | 38.0 | -0.57 |
 | rlm_quiet+rlm_ratio | early | 1-3k bets | 2-2 | 50.0 | 11.1 | -0.3 | 0.65 |
 | rlm_quiet+sharp_gap | early | 1-3k bets | 2-2 | 50.0 | 11.1 | -0.3 | 0.65 |
-| rlm_ratio+sharp_gap | early | 1-3k bets | 3-2 | 60.0 | 23.3 | 21.0 | 0.08 |
+| rlm_ratio+sharp_gap | early | 1-3k bets | 3-2 | 60.0 | 23.4 | 21.0 | 0.08 |
 | consensus_gap+money_moving | early | 1-3k bets | 3-1 | 75.0 | 19.5 | 15.8 | -0.23 |
 | consensus_gap+follow_move | early | 1-3k bets | 3-0 | 100.0 | 42.6 | 61.8 | 1.33 |
 | money_level+pin_move | early | 1-3k bets | 0-2 | 0.0 | -62.1 | -100.0 | 1.35 |
@@ -2035,53 +2035,53 @@ on with the games testing it. Use the forward table for any decision.
 | pin_move+pin_value | early | 1-3k bets | 0-1 | 0.0 | -52.0 | -100.0 | 1.0 |
 | pin_move+sharp_gap | early | 1-3k bets | 0-3 | 0.0 | -50.7 | -100.0 | 0.77 |
 | pin_value+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -52.0 | -100.0 | 1.0 |
-| money_level+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -72.1 | -100.0 | 1.7 |
-| money_moving+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -72.1 | -100.0 | 1.7 |
+| money_level+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -72.2 | -100.0 | 1.7 |
+| money_moving+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -72.2 | -100.0 | 1.7 |
 | pin_move+pin_rlm | early | 1-3k bets | 0-2 | 0.0 | -50.0 | -100.0 | 0.65 |
 | pin_rlm+sharp_gap | early | 1-3k bets | 0-3 | 0.0 | -42.6 | -100.0 | 0.8 |
 | follow_move+pin_value | early | 1-3k bets | 1-0 | 100.0 | 48.0 | 95.2 | -1.0 |
-| consensus_gap+pin_value | early | 1-3k bets | 1-0 | 100.0 | 49.8 | 87.0 | 0.0 |
-| follow_move+money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
-| money_delta+money_moving | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
-| money_delta+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
-| money_delta+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
-| money_delta+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -49.8 | -100.0 | 0.0 |
-| consensus_gap+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 72.1 | 106.0 | -2.2 |
+| consensus_gap+pin_value | early | 1-3k bets | 1-0 | 100.0 | 49.9 | 87.0 | 0.0 |
+| follow_move+money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
+| money_delta+money_moving | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
+| money_delta+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
+| money_delta+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
+| money_delta+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -49.9 | -100.0 | 0.0 |
+| consensus_gap+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 72.2 | 106.0 | -2.2 |
 | consensus_gap+sharp_gap | early | 1-3k bets | 1-1 | 50.0 | 11.1 | 3.0 | -0.6 |
-| money_level+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 72.1 | 106.0 | -2.2 |
-| follow_move+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -27.9 | -100.0 | 1.1 |
-| pin_rlm+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -27.9 | -100.0 | 1.1 |
-| pin_rlm+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -27.9 | -100.0 | 1.1 |
-| consensus_gap+follow_move | early | <1k bets | 85-68 | 55.6 | 1.3 | 2.9 | 0.97 |
-| consensus_gap+money_level | early | <1k bets | 66-47 | 58.4 | -6.2 | -13.7 | -0.14 |
+| money_level+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 72.2 | 106.0 | -2.2 |
+| follow_move+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -27.8 | -100.0 | 1.1 |
+| pin_rlm+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -27.8 | -100.0 | 1.1 |
+| pin_rlm+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -27.8 | -100.0 | 1.1 |
+| consensus_gap+follow_move | early | <1k bets | 86-70 | 55.1 | 0.8 | 1.6 | 0.94 |
+| consensus_gap+money_level | early | <1k bets | 66-47 | 58.4 | -6.3 | -13.7 | -0.14 |
 | consensus_gap+money_moving | early | <1k bets | 25-27 | 48.1 | -5.3 | -6.0 | 0.92 |
 | consensus_gap+sharp_gap | early | <1k bets | 46-53 | 46.5 | -6.8 | -19.9 | 0.27 |
 | money_level+money_moving | early | <1k bets | 85-59 | 59.0 | 2.5 | -0.8 | 0.19 |
 | money_level+sharp_gap | early | <1k bets | 149-97 | 60.6 | 4.2 | -2.3 | -0.13 |
 | money_moving+sharp_gap | early | <1k bets | 91-80 | 53.2 | 5.6 | 16.9 | 0.39 |
-| follow_move+money_level | early | <1k bets | 125-55 | 69.4 | 9.9 | 6.4 | 0.03 |
+| follow_move+money_level | early | <1k bets | 126-55 | 69.6 | 9.9 | 6.5 | 0.0 |
 | follow_move+money_delta | early | <1k bets | 8-7 | 53.3 | 13.4 | 37.9 | 1.15 |
 | follow_move+money_moving | early | <1k bets | 78-57 | 57.8 | 8.3 | 25.7 | 0.62 |
 | follow_move+sharp_gap | early | <1k bets | 112-69 | 61.9 | 13.1 | 26.2 | 0.31 |
 | money_delta+money_level | early | <1k bets | 3-5 | 37.5 | -4.1 | -19.3 | 1.69 |
-| money_delta+money_moving | early | <1k bets | 12-12 | 50.0 | 10.9 | 17.7 | 0.9 |
+| money_delta+money_moving | early | <1k bets | 12-12 | 50.0 | 11.0 | 17.7 | 0.9 |
 | money_delta+sharp_gap | early | <1k bets | 9-10 | 47.4 | 10.2 | 18.3 | 1.14 |
 | follow_move+pin_value | early | <1k bets | 17-11 | 60.7 | 10.8 | 14.7 | -0.4 |
 | follow_move+rlm_quiet | early | <1k bets | 70-86 | 44.9 | 8.4 | 19.5 | 0.34 |
 | money_moving+rlm_quiet | early | <1k bets | 27-29 | 48.2 | 10.1 | 49.1 | 0.54 |
-| rlm_quiet+sharp_gap | early | <1k bets | 36-32 | 52.9 | 16.3 | 52.9 | 0.05 |
+| rlm_quiet+sharp_gap | early | <1k bets | 36-32 | 52.9 | 16.4 | 52.9 | 0.05 |
 | follow_move+rlm_ratio | early | <1k bets | 47-37 | 56.0 | 18.4 | 56.0 | 0.41 |
-| rlm_quiet+rlm_ratio | early | <1k bets | 32-23 | 58.2 | 22.3 | 74.8 | -0.01 |
+| rlm_quiet+rlm_ratio | early | <1k bets | 32-23 | 58.2 | 22.4 | 74.8 | -0.01 |
 | rlm_ratio+sharp_gap | early | <1k bets | 47-37 | 56.0 | 18.4 | 56.0 | 0.41 |
 | pin_move+pin_value | early | <1k bets | 8-16 | 33.3 | -17.4 | -36.5 | 0.34 |
 | follow_move+pin_move | early | <1k bets | 14-16 | 46.7 | -2.5 | -7.4 | 0.2 |
 | consensus_gap+pin_value | early | <1k bets | 22-24 | 47.8 | -0.8 | -10.5 | 0.24 |
-| consensus_gap+pin_rlm | early | <1k bets | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
+| consensus_gap+pin_rlm | early | <1k bets | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
 | consensus_gap+rlm_quiet | early | <1k bets | 6-4 | 60.0 | 23.3 | 108.7 | 0.81 |
 | consensus_gap+rlm_ratio | early | <1k bets | 6-2 | 75.0 | 36.1 | 152.5 | 0.75 |
 | follow_move+pin_rlm | early | <1k bets | 1-4 | 20.0 | -16.7 | -61.5 | -1.42 |
-| pin_rlm+pin_value | early | <1k bets | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
-| pin_rlm+rlm_quiet | early | <1k bets | 0-2 | 0.0 | -27.9 | -100.0 | -4.55 |
+| pin_rlm+pin_value | early | <1k bets | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
+| pin_rlm+rlm_quiet | early | <1k bets | 0-2 | 0.0 | -27.8 | -100.0 | -4.55 |
 | pin_rlm+rlm_ratio | early | <1k bets | 1-4 | 20.0 | -16.7 | -61.5 | -1.42 |
 | pin_rlm+sharp_gap | early | <1k bets | 1-6 | 14.3 | -19.9 | -72.5 | -0.29 |
 | pin_value+rlm_quiet | early | <1k bets | 1-2 | 33.3 | -9.3 | -36.4 | -2.27 |
@@ -2090,24 +2090,24 @@ on with the games testing it. Use the forward table for any decision.
 | consensus_gap+pin_move | early | <1k bets | 6-6 | 50.0 | -1.7 | -8.1 | 0.31 |
 | money_level+pin_value | early | <1k bets | 8-7 | 53.3 | 2.2 | 1.6 | 0.51 |
 | book_lag+consensus_gap | early | <1k bets | 0-3 | 0.0 | -50.6 | -100.0 | -1.33 |
-| book_lag+pin_value | early | <1k bets | 0-1 | 0.0 | -49.8 | -100.0 | 1.0 |
+| book_lag+pin_value | early | <1k bets | 0-1 | 0.0 | -49.9 | -100.0 | 1.0 |
 | money_level+rlm_ratio | early | <1k bets | 12-14 | 46.2 | 6.3 | 11.9 | 1.45 |
-| money_level+pin_move | early | <1k bets | 5-6 | 45.5 | -2.5 | -19.1 | -0.52 |
+| money_level+pin_move | early | <1k bets | 5-6 | 45.5 | -2.4 | -19.1 | -0.52 |
 | money_level+pin_rlm | early | <1k bets | 1-2 | 33.3 | -9.3 | -35.8 | 0.67 |
-| pin_move+pin_rlm | early | <1k bets | 1-3 | 25.0 | -2.9 | -51.8 | 0.0 |
-| pin_move+rlm_ratio | early | <1k bets | 1-2 | 33.3 | 5.4 | -35.8 | -1.27 |
-| pin_move+sharp_gap | early | <1k bets | 2-7 | 22.2 | -20.5 | -65.6 | -0.02 |
+| pin_move+pin_rlm | early | <1k bets | 1-3 | 25.0 | -2.8 | -51.8 | 0.0 |
+| pin_move+rlm_ratio | early | <1k bets | 1-2 | 33.3 | 5.5 | -35.8 | -1.27 |
+| pin_move+sharp_gap | early | <1k bets | 2-7 | 22.2 | -20.4 | -65.6 | -0.02 |
 | money_moving+rlm_ratio | early | <1k bets | 23-16 | 59.0 | 22.1 | 100.6 | 0.99 |
 | money_delta+rlm_quiet | early | <1k bets | 4-4 | 50.0 | 16.4 | 53.2 | 0.42 |
 | money_delta+rlm_ratio | early | <1k bets | 5-4 | 55.6 | 20.4 | 65.5 | 1.93 |
-| money_delta+pin_value | early | <1k bets | 2-0 | 100.0 | 50.2 | 90.9 | 0.0 |
-| money_moving+pin_value | early | <1k bets | 6-3 | 66.7 | 14.1 | 27.7 | 0.86 |
-| money_moving+pin_rlm | early | <1k bets | 0-1 | 0.0 | -27.9 | -100.0 | 1.3 |
-| consensus_gap+money_delta | early | <1k bets | 1-0 | 100.0 | 50.2 | 90.9 | 1.0 |
+| money_delta+pin_value | early | <1k bets | 2-0 | 100.0 | 50.1 | 90.9 | 0.0 |
+| money_moving+pin_value | early | <1k bets | 6-3 | 66.7 | 14.0 | 27.7 | 0.86 |
+| money_moving+pin_rlm | early | <1k bets | 0-1 | 0.0 | -27.8 | -100.0 | 1.3 |
+| consensus_gap+money_delta | early | <1k bets | 1-0 | 100.0 | 50.1 | 90.9 | 1.0 |
 | money_moving+pin_move | early | <1k bets | 4-2 | 66.7 | 16.7 | 28.2 | -0.17 |
 | pin_move+rlm_quiet | early | <1k bets | 1-2 | 33.3 | -10.0 | -36.4 | -2.1 |
 | money_delta+pin_move | early | <1k bets | 1-0 | 100.0 | 48.0 | 90.9 | 0.0 |
-| consensus_gap+money_level | early | first seen late | 19-14 | 57.6 | -2.5 | -12.2 | 0.83 |
+| consensus_gap+money_level | early | first seen late | 19-14 | 57.6 | -2.6 | -12.2 | 0.83 |
 | consensus_gap+money_moving | early | first seen late | 13-10 | 56.5 | 13.7 | 18.0 | 0.04 |
 | consensus_gap+pin_value | early | first seen late | 17-23 | 42.5 | -4.1 | -20.7 | 0.44 |
 | follow_move+rlm_quiet | early | first seen late | 10-22 | 31.2 | -9.6 | -22.3 | -0.01 |
@@ -2117,38 +2117,38 @@ on with the games testing it. Use the forward table for any decision.
 | money_level+pin_value | early | first seen late | 10-9 | 52.6 | 3.0 | -1.1 | 0.42 |
 | money_moving+pin_value | early | first seen late | 9-6 | 60.0 | 10.4 | 12.1 | 0.33 |
 | rlm_quiet+rlm_ratio | early | first seen late | 2-8 | 20.0 | -14.7 | -11.0 | 0.01 |
-| rlm_quiet+sharp_gap | early | first seen late | 3-9 | 25.0 | -12.3 | -9.9 | 0.26 |
+| rlm_quiet+sharp_gap | early | first seen late | 3-9 | 25.0 | -12.2 | -9.9 | 0.26 |
 | rlm_ratio+sharp_gap | early | first seen late | 9-13 | 40.9 | 0.7 | 2.1 | 0.25 |
 | money_level+sharp_gap | early | first seen late | 53-31 | 63.1 | 10.1 | 13.9 | 0.56 |
 | money_moving+sharp_gap | early | first seen late | 37-21 | 63.8 | 16.9 | 29.1 | 0.07 |
 | money_delta+money_level | early | first seen late | 3-1 | 75.0 | 30.5 | 152.7 | 0.53 |
-| money_delta+money_moving | early | first seen late | 5-3 | 62.5 | 21.0 | 72.7 | 0.42 |
+| money_delta+money_moving | early | first seen late | 5-3 | 62.5 | 21.1 | 72.7 | 0.42 |
 | money_delta+pin_value | early | first seen late | 2-1 | 66.7 | 16.6 | 23.4 | 0.33 |
 | money_delta+sharp_gap | early | first seen late | 4-3 | 57.1 | 16.6 | 71.1 | 0.49 |
 | pin_value+sharp_gap | early | first seen late | 12-8 | 60.0 | 10.1 | 13.3 | 0.05 |
-| book_lag+pin_move | early | first seen late | 0-1 | 0.0 | -50.2 | -100.0 | -1.0 |
+| book_lag+pin_move | early | first seen late | 0-1 | 0.0 | -50.1 | -100.0 | -1.0 |
 | consensus_gap+follow_move | early | first seen late | 19-20 | 48.7 | -5.3 | -18.1 | 0.85 |
 | consensus_gap+rlm_quiet | early | first seen late | 2-4 | 33.3 | -12.6 | -38.0 | 1.37 |
 | follow_move+pin_value | early | first seen late | 15-17 | 46.9 | -1.9 | -12.3 | -0.03 |
-| pin_value+rlm_quiet | early | first seen late | 1-5 | 16.7 | -29.7 | -69.5 | 0.17 |
+| pin_value+rlm_quiet | early | first seen late | 1-5 | 16.7 | -29.6 | -69.5 | 0.17 |
 | consensus_gap+sharp_gap | early | first seen late | 14-21 | 40.0 | -2.6 | 16.2 | 0.96 |
 | follow_move+money_level | early | first seen late | 47-26 | 64.4 | 5.9 | -3.4 | 0.31 |
-| money_level+rlm_ratio | early | first seen late | 7-5 | 58.3 | 13.5 | 13.1 | 0.46 |
+| money_level+rlm_ratio | early | first seen late | 7-5 | 58.3 | 13.6 | 13.1 | 0.46 |
 | pin_value+rlm_ratio | early | first seen late | 2-1 | 66.7 | 16.6 | 26.0 | -1.0 |
-| follow_move+money_moving | early | first seen late | 26-11 | 70.3 | 16.5 | 9.2 | -0.15 |
-| consensus_gap+money_delta | early | first seen late | 3-1 | 75.0 | 30.9 | 40.3 | -0.68 |
+| follow_move+money_moving | early | first seen late | 26-11 | 70.3 | 16.4 | 9.2 | -0.15 |
+| consensus_gap+money_delta | early | first seen late | 3-1 | 75.0 | 31.0 | 40.3 | -0.68 |
 | follow_move+money_delta | early | first seen late | 3-0 | 100.0 | 51.3 | 90.1 | 0.0 |
 | money_delta+rlm_quiet | early | first seen late | 1-0 | 100.0 | 52.0 | 83.3 | 0.0 |
-| money_moving+rlm_quiet | early | first seen late | 1-3 | 25.0 | -13.5 | -54.2 | 1.52 |
+| money_moving+rlm_quiet | early | first seen late | 1-3 | 25.0 | -13.4 | -54.2 | 1.52 |
 | money_moving+rlm_ratio | early | first seen late | 4-6 | 40.0 | 1.1 | -21.9 | 1.06 |
 | consensus_gap+rlm_ratio | early | first seen late | 1-2 | 33.3 | -9.3 | -37.7 | 0.77 |
-| consensus_gap+pin_move | early | first seen late | 2-3 | 40.0 | -17.6 | -25.4 | 0.7 |
+| consensus_gap+pin_move | early | first seen late | 2-3 | 40.0 | -17.7 | -25.4 | 0.7 |
 | follow_move+pin_move | early | first seen late | 5-5 | 50.0 | -5.7 | -11.6 | 0.28 |
 | pin_move+pin_value | early | first seen late | 2-4 | 33.3 | -15.4 | -37.4 | 0.17 |
 | money_level+pin_move | early | first seen late | 3-2 | 60.0 | 1.9 | 1.0 | -0.02 |
 | pin_move+sharp_gap | early | first seen late | 3-2 | 60.0 | 6.3 | 1.0 | -0.14 |
 | pin_move+rlm_quiet | early | first seen late | 1-1 | 50.0 | -11.1 | -5.8 | 0.95 |
-| consensus_gap+pin_rlm | early | first seen late | 0-1 | 0.0 | -27.9 | -100.0 | -2.7 |
+| consensus_gap+pin_rlm | early | first seen late | 0-1 | 0.0 | -27.8 | -100.0 | -2.7 |
 | money_delta+pin_rlm | early | first seen late | 1-1 | 50.0 | 12.1 | 0.0 | -1.35 |
 | money_moving+pin_rlm | early | first seen late | 1-1 | 50.0 | 12.1 | 0.0 | -1.35 |
 | pin_rlm+sharp_gap | early | first seen late | 1-1 | 50.0 | 12.1 | 0.0 | -1.35 |
@@ -2160,52 +2160,52 @@ on with the games testing it. Use the forward table for any decision.
 | pin_move+pin_rlm | early | first seen late | 1-0 | 100.0 | 52.0 | 100.0 | 0.0 |
 | pin_move+rlm_ratio | early | first seen late | 1-0 | 100.0 | 52.0 | 100.0 | 0.0 |
 | pin_rlm+rlm_ratio | early | first seen late | 1-0 | 100.0 | 52.0 | 100.0 | 0.0 |
-| follow_move+money_level | early | pin $1-2k | 10-5 | 66.7 | -0.9 | -5.4 | -0.47 |
+| follow_move+money_level | early | pin $1-2k | 10-5 | 66.7 | -1.0 | -5.4 | -0.47 |
 | follow_move+sharp_gap | early | pin $1-2k | 6-6 | 50.0 | -11.1 | -35.5 | -0.93 |
 | money_level+sharp_gap | early | pin $1-2k | 14-10 | 58.3 | -4.6 | -13.7 | -0.11 |
 | consensus_gap+follow_move | early | pin $1-2k | 4-6 | 40.0 | -12.0 | -17.4 | -0.14 |
-| consensus_gap+pin_rlm | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
-| consensus_gap+pin_value | early | pin $1-2k | 6-9 | 40.0 | -7.5 | -27.0 | -0.22 |
+| consensus_gap+pin_rlm | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
+| consensus_gap+pin_value | early | pin $1-2k | 6-9 | 40.0 | -7.4 | -27.0 | -0.22 |
 | consensus_gap+rlm_quiet | early | pin $1-2k | 2-2 | 50.0 | 11.1 | 12.1 | -0.9 |
-| consensus_gap+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
+| consensus_gap+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
 | consensus_gap+sharp_gap | early | pin $1-2k | 5-4 | 55.6 | -1.8 | -8.3 | -0.84 |
 | follow_move+pin_rlm | early | pin $1-2k | 0-3 | 0.0 | -42.6 | -100.0 | -2.53 |
 | follow_move+pin_value | early | pin $1-2k | 3-3 | 50.0 | 0.7 | -8.1 | -1.05 |
-| follow_move+rlm_quiet | early | pin $1-2k | 4-7 | 36.4 | 2.6 | -20.0 | -0.43 |
+| follow_move+rlm_quiet | early | pin $1-2k | 4-7 | 36.4 | 2.7 | -20.0 | -0.43 |
 | follow_move+rlm_ratio | early | pin $1-2k | 0-4 | 0.0 | -45.0 | -100.0 | -1.9 |
 | money_level+money_moving | early | pin $1-2k | 6-6 | 50.0 | -11.1 | -23.3 | 0.99 |
-| pin_rlm+pin_value | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
-| pin_rlm+rlm_quiet | early | pin $1-2k | 0-2 | 0.0 | -27.9 | -100.0 | -4.55 |
+| pin_rlm+pin_value | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
+| pin_rlm+rlm_quiet | early | pin $1-2k | 0-2 | 0.0 | -27.8 | -100.0 | -4.55 |
 | pin_rlm+rlm_ratio | early | pin $1-2k | 0-3 | 0.0 | -42.6 | -100.0 | -2.53 |
 | pin_rlm+sharp_gap | early | pin $1-2k | 0-6 | 0.0 | -42.6 | -100.0 | -0.13 |
-| pin_value+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
-| pin_value+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.8 |
+| pin_value+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
+| pin_value+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.8 |
 | pin_value+sharp_gap | early | pin $1-2k | 1-4 | 20.0 | -30.4 | -61.8 | -0.22 |
-| rlm_quiet+rlm_ratio | early | pin $1-2k | 0-2 | 0.0 | -27.9 | -100.0 | -4.55 |
-| rlm_quiet+sharp_gap | early | pin $1-2k | 0-2 | 0.0 | -27.9 | -100.0 | -4.55 |
+| rlm_quiet+rlm_ratio | early | pin $1-2k | 0-2 | 0.0 | -27.8 | -100.0 | -4.55 |
+| rlm_quiet+sharp_gap | early | pin $1-2k | 0-2 | 0.0 | -27.8 | -100.0 | -4.55 |
 | rlm_ratio+sharp_gap | early | pin $1-2k | 0-4 | 0.0 | -45.0 | -100.0 | -1.9 |
-| consensus_gap+money_level | early | pin $1-2k | 6-2 | 75.0 | 8.4 | 26.9 | 0.27 |
+| consensus_gap+money_level | early | pin $1-2k | 6-2 | 75.0 | 8.3 | 26.9 | 0.27 |
 | consensus_gap+money_moving | early | pin $1-2k | 2-3 | 40.0 | -14.4 | -28.1 | 1.04 |
 | follow_move+money_moving | early | pin $1-2k | 2-3 | 40.0 | -23.3 | -55.9 | 0.7 |
 | money_moving+sharp_gap | early | pin $1-2k | 4-8 | 33.3 | -22.4 | -45.1 | 0.72 |
 | consensus_gap+pin_move | early | pin $1-2k | 3-4 | 42.9 | -9.7 | -24.4 | 0.24 |
-| money_level+pin_value | early | pin $1-2k | 1-2 | 33.3 | -24.0 | -36.4 | 0.9 |
+| money_level+pin_value | early | pin $1-2k | 1-2 | 33.3 | -24.1 | -36.4 | 0.9 |
 | money_moving+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -50.0 | -100.0 | 1.5 |
 | pin_move+pin_value | early | pin $1-2k | 1-6 | 14.3 | -34.9 | -73.8 | 0.43 |
 | money_moving+pin_value | early | pin $1-2k | 0-3 | 0.0 | -58.7 | -100.0 | 1.23 |
-| money_level+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -72.1 | -100.0 | 1.6 |
+| money_level+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -72.2 | -100.0 | 1.6 |
 | money_level+rlm_ratio | early | pin $1-2k | 0-2 | 0.0 | -62.1 | -100.0 | 0.75 |
 | follow_move+pin_move | early | pin $1-2k | 3-8 | 27.3 | -24.4 | -39.4 | -0.41 |
 | money_level+pin_move | early | pin $1-2k | 2-2 | 50.0 | -11.1 | -22.1 | -0.62 |
-| money_delta+money_level | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | 1.5 |
-| money_delta+money_moving | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | 1.5 |
-| money_delta+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | 1.5 |
+| money_delta+money_level | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | 1.5 |
+| money_delta+money_moving | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | 1.5 |
+| money_delta+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | 1.5 |
 | pin_move+pin_rlm | early | pin $1-2k | 0-3 | 0.0 | -42.6 | -100.0 | 0.4 |
-| pin_move+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.3 |
-| pin_move+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | -4.3 |
+| pin_move+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.3 |
+| pin_move+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | -4.3 |
 | pin_move+sharp_gap | early | pin $1-2k | 1-4 | 20.0 | -30.4 | -76.6 | -0.4 |
-| money_moving+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.9 | -100.0 | 0.0 |
-| money_moving+pin_move | early | pin $1-2k | 1-2 | 33.3 | -24.0 | -37.4 | 0.9 |
+| money_moving+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -27.8 | -100.0 | 0.0 |
+| money_moving+pin_move | early | pin $1-2k | 1-2 | 33.3 | -24.1 | -37.4 | 0.9 |
 | consensus_gap+money_level | early | pin limit <$1k | 7-5 | 58.3 | 4.9 | 1.9 | -0.21 |
 | consensus_gap+money_moving | early | pin limit <$1k | 7-3 | 70.0 | 15.6 | 23.1 | 0.05 |
 | consensus_gap+sharp_gap | early | pin limit <$1k | 2-4 | 33.3 | -12.3 | -33.8 | -0.03 |
@@ -2217,7 +2217,7 @@ on with the games testing it. Use the forward table for any decision.
 | follow_move+rlm_quiet | early | pin limit <$1k | 8-6 | 57.1 | 10.1 | 14.6 | 0.42 |
 | follow_move+sharp_gap | early | pin limit <$1k | 16-9 | 64.0 | 19.5 | 27.4 | 0.4 |
 | money_moving+rlm_quiet | early | pin limit <$1k | 5-3 | 62.5 | 12.1 | 19.3 | 0.62 |
-| rlm_quiet+sharp_gap | early | pin limit <$1k | 4-4 | 50.0 | 5.4 | 5.1 | 0.49 |
+| rlm_quiet+sharp_gap | early | pin limit <$1k | 4-4 | 50.0 | 5.3 | 5.1 | 0.49 |
 | follow_move+rlm_ratio | early | pin limit <$1k | 10-3 | 76.9 | 37.2 | 56.8 | 0.38 |
 | rlm_quiet+rlm_ratio | early | pin limit <$1k | 3-2 | 60.0 | 18.9 | 30.0 | 0.38 |
 | rlm_ratio+sharp_gap | early | pin limit <$1k | 10-3 | 76.9 | 37.2 | 56.8 | 0.38 |
@@ -2225,37 +2225,37 @@ on with the games testing it. Use the forward table for any decision.
 | follow_move+pin_move | early | pin limit <$1k | 11-9 | 55.0 | 7.1 | 5.5 | 0.57 |
 | consensus_gap+pin_value | early | pin limit <$1k | 17-15 | 53.1 | 3.9 | 0.3 | 0.45 |
 | consensus_gap+follow_move | early | pin limit <$1k | 5-2 | 71.4 | 21.4 | 29.4 | 0.64 |
-| book_lag+consensus_gap | early | pin limit <$1k | 0-1 | 0.0 | -49.8 | -100.0 | 1.0 |
-| book_lag+pin_value | early | pin limit <$1k | 0-1 | 0.0 | -49.8 | -100.0 | 1.0 |
+| book_lag+consensus_gap | early | pin limit <$1k | 0-1 | 0.0 | -49.9 | -100.0 | 1.0 |
+| book_lag+pin_value | early | pin limit <$1k | 0-1 | 0.0 | -49.9 | -100.0 | 1.0 |
 | follow_move+money_level | early | pin limit <$1k | 18-6 | 75.0 | 27.9 | 43.4 | 0.07 |
 | money_level+pin_value | early | pin limit <$1k | 10-6 | 62.5 | 12.6 | 18.9 | 0.25 |
 | money_level+rlm_ratio | early | pin limit <$1k | 7-1 | 87.5 | 48.6 | 73.6 | 0.38 |
-| pin_value+rlm_ratio | early | pin limit <$1k | 2-0 | 100.0 | 50.2 | 90.9 | 1.0 |
+| pin_value+rlm_ratio | early | pin limit <$1k | 2-0 | 100.0 | 50.1 | 90.9 | 1.0 |
 | pin_value+sharp_gap | early | pin limit <$1k | 4-5 | 44.4 | -5.1 | -15.6 | 0.33 |
-| follow_move+pin_rlm | early | pin limit <$1k | 1-2 | 33.3 | 5.4 | -35.8 | 0.53 |
-| money_level+pin_move | early | pin limit <$1k | 3-6 | 33.3 | -11.9 | -35.7 | -0.06 |
-| money_level+pin_rlm | early | pin limit <$1k | 1-1 | 50.0 | 22.1 | -3.7 | 0.25 |
-| pin_move+pin_rlm | early | pin limit <$1k | 1-2 | 33.3 | 5.4 | -35.8 | 0.03 |
-| pin_move+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 22.1 | -3.7 | 0.25 |
-| pin_move+sharp_gap | early | pin limit <$1k | 1-6 | 14.3 | -26.3 | -72.5 | 0.59 |
-| pin_rlm+rlm_ratio | early | pin limit <$1k | 1-2 | 33.3 | 5.4 | -35.8 | 0.53 |
-| pin_rlm+sharp_gap | early | pin limit <$1k | 1-3 | 25.0 | -2.9 | -51.8 | 0.3 |
-| money_delta+money_level | early | pin limit <$1k | 2-0 | 100.0 | 50.2 | 90.9 | 0.0 |
-| money_delta+money_moving | early | pin limit <$1k | 4-1 | 80.0 | 29.3 | 53.8 | 0.0 |
-| money_delta+pin_value | early | pin limit <$1k | 2-0 | 100.0 | 50.2 | 90.9 | 0.0 |
-| money_delta+sharp_gap | early | pin limit <$1k | 2-1 | 66.7 | 16.8 | 27.3 | 0.0 |
-| money_moving+pin_value | early | pin limit <$1k | 7-1 | 87.5 | 37.6 | 67.1 | 0.5 |
+| follow_move+pin_rlm | early | pin limit <$1k | 1-2 | 33.3 | 5.5 | -35.8 | 0.53 |
+| money_level+pin_move | early | pin limit <$1k | 3-6 | 33.3 | -11.8 | -35.7 | -0.06 |
+| money_level+pin_rlm | early | pin limit <$1k | 1-1 | 50.0 | 22.2 | -3.7 | 0.25 |
+| pin_move+pin_rlm | early | pin limit <$1k | 1-2 | 33.3 | 5.5 | -35.8 | 0.03 |
+| pin_move+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 22.2 | -3.7 | 0.25 |
+| pin_move+sharp_gap | early | pin limit <$1k | 1-6 | 14.3 | -26.2 | -72.5 | 0.59 |
+| pin_rlm+rlm_ratio | early | pin limit <$1k | 1-2 | 33.3 | 5.5 | -35.8 | 0.53 |
+| pin_rlm+sharp_gap | early | pin limit <$1k | 1-3 | 25.0 | -2.8 | -51.8 | 0.3 |
+| money_delta+money_level | early | pin limit <$1k | 2-0 | 100.0 | 50.1 | 90.9 | 0.0 |
+| money_delta+money_moving | early | pin limit <$1k | 4-1 | 80.0 | 29.2 | 53.8 | 0.0 |
+| money_delta+pin_value | early | pin limit <$1k | 2-0 | 100.0 | 50.1 | 90.9 | 0.0 |
+| money_delta+sharp_gap | early | pin limit <$1k | 2-1 | 66.7 | 16.7 | 27.3 | 0.0 |
+| money_moving+pin_value | early | pin limit <$1k | 7-1 | 87.5 | 37.5 | 67.1 | 0.5 |
 | money_moving+rlm_ratio | early | pin limit <$1k | 4-1 | 80.0 | 38.9 | 62.8 | -0.5 |
-| consensus_gap+pin_move | early | pin limit <$1k | 3-2 | 60.0 | 9.5 | 14.6 | 0.4 |
-| consensus_gap+money_delta | early | pin limit <$1k | 1-0 | 100.0 | 50.2 | 90.9 | 1.0 |
+| consensus_gap+pin_move | early | pin limit <$1k | 3-2 | 60.0 | 9.6 | 14.6 | 0.4 |
+| consensus_gap+money_delta | early | pin limit <$1k | 1-0 | 100.0 | 50.1 | 90.9 | 1.0 |
 | consensus_gap+rlm_ratio | early | pin limit <$1k | 2-0 | 100.0 | 61.1 | 98.5 | -0.6 |
-| follow_move+money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.1 | 44.5 | 0.25 |
-| money_delta+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 0.2 | -4.5 | 0.5 |
+| follow_move+money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.0 | 44.5 | 0.25 |
+| money_delta+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 0.1 | -4.5 | 0.5 |
 | money_moving+pin_move | early | pin limit <$1k | 3-3 | 50.0 | -0.7 | -3.1 | -0.17 |
 | pin_move+rlm_quiet | early | pin limit <$1k | 1-2 | 33.3 | -17.3 | -36.4 | -0.33 |
 | pin_value+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | 0.0 | -4.5 | -1.0 |
-| money_delta+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | -0.9 | -4.5 | 0.0 |
-| pin_rlm+rlm_quiet | early | pin limit <$1k | 0-1 | 0.0 | -27.9 | -100.0 | 1.1 |
+| money_delta+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | -1.0 | -4.5 | 0.0 |
+| pin_rlm+rlm_quiet | early | pin limit <$1k | 0-1 | 0.0 | -27.8 | -100.0 | 1.1 |
 | money_delta+pin_move | early | pin limit <$1k | 1-0 | 100.0 | 48.0 | 90.9 | 0.0 |
 | rlm_quiet | close | 1-3k bets | 119-173 | 40.8 | -1.0 | -8.1 |  |
 | rlm_quiet | close | 3k+ bets | 46-62 | 42.6 | -0.1 | -5.9 |  |
@@ -2893,126 +2893,126 @@ on with the games testing it. Use the forward table for any decision.
 | money_delta+sharp_gap | early | pin limit <$1k | 1-0 | 100.0 | 49.5 | 90.9 | -1.0 |
 | money_moving+pin_value | early | pin limit <$1k | 1-0 | 100.0 | 49.5 | 90.9 | -1.0 |
 | money_moving+rlm_ratio | early | pin limit <$1k | 1-0 | 100.0 | 50.5 | 95.2 | 1.0 |
-| rlm_quiet | close | 1-3k bets | 263-398 | 39.8 | -1.2 | -9.1 |  |
+| rlm_quiet | close | 1-3k bets | 264-404 | 39.5 | -1.4 | -9.8 |  |
 | rlm_quiet | close | 3k+ bets | 121-176 | 40.7 | -0.6 | -10.0 |  |
 | rlm_quiet | close | <1k bets | 78-96 | 44.8 | 3.3 | 7.3 |  |
-| rlm_quiet | close | pin $1-2k | 159-201 | 44.2 | 0.4 | -3.7 |  |
-| rlm_quiet | close | pin $2k+ | 127-187 | 40.4 | 3.4 | 0.5 |  |
-| rlm_quiet | close | pin limit <$1k | 75-64 | 54.0 | 4.7 | 9.0 |  |
-| pin_move | close | 1-3k bets | 562-512 | 52.3 | 3.4 | 2.6 |  |
+| rlm_quiet | close | pin $1-2k | 159-202 | 44.0 | 0.3 | -4.0 |  |
+| rlm_quiet | close | pin $2k+ | 127-189 | 40.2 | 3.2 | -0.2 |  |
+| rlm_quiet | close | pin limit <$1k | 75-65 | 53.6 | 4.2 | 8.3 |  |
+| pin_move | close | 1-3k bets | 568-520 | 52.2 | 3.3 | 2.3 |  |
 | pin_move | close | 3k+ bets | 240-282 | 46.0 | -4.1 | -10.0 |  |
-| pin_move | close | <1k bets | 110-99 | 52.6 | 2.9 | 8.6 |  |
-| pin_move | close | pin $1-2k | 425-409 | 51.0 | 1.2 | -0.1 |  |
-| pin_move | close | pin $2k+ | 346-359 | 49.1 | 0.4 | -2.3 |  |
-| pin_move | close | pin limit <$1k | 141-128 | 52.4 | 2.5 | 2.7 |  |
-| money_delta | close | 1-3k bets | 295-365 | 44.7 | 1.1 | -7.1 |  |
-| money_delta | close | 3k+ bets | 146-175 | 45.5 | 2.0 | -2.0 |  |
+| pin_move | close | <1k bets | 111-100 | 52.6 | 2.8 | 8.5 |  |
+| pin_move | close | pin $1-2k | 431-412 | 51.1 | 1.3 | 0.1 |  |
+| pin_move | close | pin $2k+ | 346-362 | 48.9 | 0.2 | -2.7 |  |
+| pin_move | close | pin limit <$1k | 142-131 | 52.0 | 2.1 | 1.9 |  |
+| money_delta | close | 1-3k bets | 303-370 | 45.0 | 1.3 | -6.5 |  |
+| money_delta | close | 3k+ bets | 146-175 | 45.5 | 2.1 | -2.0 |  |
 | money_delta | close | <1k bets | 64-77 | 45.4 | 2.4 | 15.9 |  |
-| money_delta | close | pin $1-2k | 182-204 | 47.2 | 2.0 | -0.4 |  |
-| money_delta | close | pin $2k+ | 137-196 | 41.1 | 1.2 | -4.6 |  |
-| money_delta | close | pin limit <$1k | 78-55 | 58.6 | 9.2 | 12.5 |  |
-| pin_rlm | close | 1-3k bets | 139-186 | 42.8 | 2.2 | -4.9 |  |
+| money_delta | close | pin $1-2k | 187-204 | 47.8 | 2.6 | 0.9 |  |
+| money_delta | close | pin $2k+ | 137-197 | 41.0 | 1.1 | -4.9 |  |
+| money_delta | close | pin limit <$1k | 79-56 | 58.5 | 9.0 | 12.3 |  |
+| pin_rlm | close | 1-3k bets | 140-187 | 42.8 | 2.3 | -4.9 |  |
 | pin_rlm | close | 3k+ bets | 61-92 | 39.9 | -0.6 | -9.5 |  |
 | pin_rlm | close | <1k bets | 30-30 | 50.0 | 8.8 | 32.8 |  |
-| pin_rlm | close | pin $1-2k | 106-130 | 44.9 | 1.8 | 0.5 |  |
-| pin_rlm | close | pin $2k+ | 75-143 | 34.4 | -0.3 | -13.5 |  |
-| pin_rlm | close | pin limit <$1k | 49-35 | 58.3 | 9.3 | 20.7 |  |
-| follow_move | close | 1-3k bets | 843-824 | 50.6 | 1.4 | -3.7 |  |
-| follow_move | close | 3k+ bets | 350-392 | 47.2 | -3.0 | -10.7 |  |
-| follow_move | close | <1k bets | 222-192 | 53.6 | 3.5 | 3.0 |  |
-| follow_move | close | pin $1-2k | 473-464 | 50.5 | 1.0 | -3.0 |  |
-| follow_move | close | pin $2k+ | 426-396 | 51.8 | 1.9 | -0.3 |  |
-| follow_move | close | pin limit <$1k | 172-153 | 52.9 | 2.9 | 2.9 |  |
-| rlm_ratio | close | 1-3k bets | 201-261 | 43.5 | 2.0 | -3.2 |  |
+| pin_rlm | close | pin $1-2k | 107-130 | 45.1 | 2.0 | 0.9 |  |
+| pin_rlm | close | pin $2k+ | 75-144 | 34.2 | -0.3 | -13.9 |  |
+| pin_rlm | close | pin limit <$1k | 49-35 | 58.3 | 9.2 | 20.7 |  |
+| follow_move | close | 1-3k bets | 854-840 | 50.4 | 1.2 | -4.0 |  |
+| follow_move | close | 3k+ bets | 350-392 | 47.2 | -3.1 | -10.7 |  |
+| follow_move | close | <1k bets | 224-193 | 53.7 | 3.6 | 3.0 |  |
+| follow_move | close | pin $1-2k | 477-470 | 50.4 | 0.9 | -3.2 |  |
+| follow_move | close | pin $2k+ | 427-398 | 51.8 | 1.8 | -0.4 |  |
+| follow_move | close | pin limit <$1k | 172-158 | 52.1 | 2.1 | 1.3 |  |
+| rlm_ratio | close | 1-3k bets | 202-267 | 43.1 | 1.6 | -4.3 |  |
 | rlm_ratio | close | 3k+ bets | 75-128 | 36.9 | -4.4 | -19.6 |  |
 | rlm_ratio | close | <1k bets | 52-52 | 50.0 | 7.8 | 19.8 |  |
-| rlm_ratio | close | pin $1-2k | 129-144 | 47.3 | 3.7 | 3.7 |  |
-| rlm_ratio | close | pin $2k+ | 73-123 | 37.2 | 1.6 | -7.8 |  |
-| rlm_ratio | close | pin limit <$1k | 65-47 | 58.0 | 8.9 | 17.8 |  |
-| money_level | close | 1-3k bets | 1133-810 | 58.3 | 2.6 | -2.0 |  |
+| rlm_ratio | close | pin $1-2k | 130-145 | 47.3 | 3.7 | 3.6 |  |
+| rlm_ratio | close | pin $2k+ | 73-124 | 37.1 | 1.5 | -8.3 |  |
+| rlm_ratio | close | pin limit <$1k | 65-49 | 57.0 | 7.7 | 15.8 |  |
+| money_level | close | 1-3k bets | 1153-821 | 58.4 | 2.7 | -1.8 |  |
 | money_level | close | 3k+ bets | 467-410 | 53.2 | -2.1 | -7.8 |  |
-| money_level | close | <1k bets | 274-195 | 58.4 | 1.8 | -5.4 |  |
-| money_level | close | pin $1-2k | 566-507 | 52.7 | -1.0 | -7.1 |  |
-| money_level | close | pin $2k+ | 546-409 | 57.2 | -0.8 | -5.0 |  |
-| money_level | close | pin limit <$1k | 185-190 | 49.3 | -1.3 | -6.8 |  |
-| sharp_gap | close | 1-3k bets | 902-945 | 48.8 | 0.6 | -5.9 |  |
-| sharp_gap | close | 3k+ bets | 369-477 | 43.6 | -3.8 | -13.0 |  |
-| sharp_gap | close | <1k bets | 230-211 | 52.2 | 3.3 | 2.8 |  |
-| sharp_gap | close | pin $1-2k | 478-544 | 46.8 | -1.2 | -6.3 |  |
-| sharp_gap | close | pin $2k+ | 403-515 | 43.9 | -2.0 | -9.6 |  |
-| sharp_gap | close | pin limit <$1k | 195-162 | 54.6 | 4.8 | 6.2 |  |
-| money_moving | close | 1-3k bets | 909-943 | 49.1 | 0.8 | -5.6 |  |
+| money_level | close | <1k bets | 275-197 | 58.3 | 1.6 | -5.8 |  |
+| money_level | close | pin $1-2k | 572-512 | 52.8 | -1.0 | -7.1 |  |
+| money_level | close | pin $2k+ | 550-409 | 57.4 | -0.7 | -4.7 |  |
+| money_level | close | pin limit <$1k | 187-193 | 49.2 | -1.4 | -7.0 |  |
+| sharp_gap | close | 1-3k bets | 918-960 | 48.9 | 0.7 | -5.9 |  |
+| sharp_gap | close | 3k+ bets | 369-477 | 43.6 | -3.7 | -13.0 |  |
+| sharp_gap | close | <1k bets | 232-212 | 52.3 | 3.4 | 2.8 |  |
+| sharp_gap | close | pin $1-2k | 484-549 | 46.9 | -1.0 | -6.1 |  |
+| sharp_gap | close | pin $2k+ | 405-516 | 44.0 | -1.9 | -9.5 |  |
+| sharp_gap | close | pin limit <$1k | 198-165 | 54.5 | 4.7 | 6.1 |  |
+| money_moving | close | 1-3k bets | 925-958 | 49.1 | 0.8 | -5.5 |  |
 | money_moving | close | 3k+ bets | 373-476 | 43.9 | -4.0 | -13.8 |  |
-| money_moving | close | <1k bets | 225-210 | 51.7 | 3.0 | 3.1 |  |
-| money_moving | close | pin $1-2k | 483-541 | 47.2 | -1.1 | -5.8 |  |
-| money_moving | close | pin $2k+ | 413-507 | 44.9 | -1.2 | -8.1 |  |
-| money_moving | close | pin limit <$1k | 193-167 | 53.6 | 3.9 | 4.5 |  |
-| pin_value | close | 1-3k bets | 409-349 | 54.0 | 4.8 | 4.9 |  |
+| money_moving | close | <1k bets | 227-211 | 51.8 | 3.0 | 3.0 |  |
+| money_moving | close | pin $1-2k | 489-546 | 47.2 | -1.0 | -5.7 |  |
+| money_moving | close | pin $2k+ | 415-508 | 45.0 | -1.1 | -8.0 |  |
+| money_moving | close | pin limit <$1k | 196-170 | 53.6 | 3.8 | 4.4 |  |
+| pin_value | close | 1-3k bets | 413-354 | 53.8 | 4.7 | 4.7 |  |
 | pin_value | close | 3k+ bets | 144-174 | 45.3 | -4.4 | -13.8 |  |
-| pin_value | close | <1k bets | 85-77 | 52.5 | 3.5 | 6.8 |  |
-| pin_value | close | pin $1-2k | 304-289 | 51.3 | 1.9 | -1.0 |  |
+| pin_value | close | <1k bets | 86-78 | 52.4 | 3.5 | 6.6 |  |
+| pin_value | close | pin $1-2k | 306-292 | 51.2 | 1.9 | -1.2 |  |
 | pin_value | close | pin $2k+ | 184-197 | 48.3 | -0.3 | -2.4 |  |
-| pin_value | close | pin limit <$1k | 152-115 | 56.9 | 6.8 | 8.0 |  |
-| consensus_gap | close | 1-3k bets | 310-241 | 56.3 | 2.9 | -4.0 |  |
+| pin_value | close | pin limit <$1k | 155-118 | 56.8 | 6.7 | 7.7 |  |
+| consensus_gap | close | 1-3k bets | 318-249 | 56.1 | 2.5 | -4.6 |  |
 | consensus_gap | close | 3k+ bets | 154-120 | 56.2 | 0.4 | -1.4 |  |
-| consensus_gap | close | <1k bets | 73-71 | 50.7 | -3.6 | -7.4 |  |
-| consensus_gap | close | pin $1-2k | 151-125 | 54.7 | 1.4 | 4.5 |  |
-| consensus_gap | close | pin $2k+ | 188-127 | 59.7 | 1.7 | 3.0 |  |
-| consensus_gap | close | pin limit <$1k | 44-36 | 55.0 | 5.4 | 4.4 |  |
-| follow_move+pin_move | close | 1-3k bets | 409-381 | 51.8 | 3.0 | 1.8 |  |
-| money_delta+money_moving | close | 1-3k bets | 222-296 | 42.9 | 0.5 | -8.7 |  |
-| money_delta+sharp_gap | close | 1-3k bets | 222-294 | 43.0 | 0.7 | -8.3 |  |
-| money_moving+sharp_gap | close | 1-3k bets | 884-924 | 48.9 | 0.7 | -5.6 |  |
-| consensus_gap+money_level | close | 1-3k bets | 217-104 | 67.6 | 6.3 | 4.4 |  |
-| follow_move+rlm_quiet | close | 1-3k bets | 263-398 | 39.8 | -1.2 | -9.1 |  |
-| pin_move+rlm_quiet | close | 1-3k bets | 140-168 | 45.5 | 2.9 | 1.4 |  |
-| consensus_gap+follow_move | close | 1-3k bets | 90-74 | 54.9 | 3.1 | -3.8 |  |
-| follow_move+money_level | close | 1-3k bets | 459-320 | 58.9 | 3.2 | -0.3 |  |
-| money_level+money_moving | close | 1-3k bets | 595-471 | 55.8 | 2.6 | -1.7 |  |
-| money_level+sharp_gap | close | 1-3k bets | 590-472 | 55.6 | 2.4 | -2.0 |  |
-| consensus_gap+money_moving | close | 1-3k bets | 128-112 | 53.3 | 2.3 | -4.2 |  |
-| consensus_gap+pin_move | close | 1-3k bets | 78-53 | 59.5 | 8.6 | 15.2 |  |
-| consensus_gap+pin_value | close | 1-3k bets | 102-85 | 54.5 | 6.6 | 7.4 |  |
-| consensus_gap+sharp_gap | close | 1-3k bets | 130-113 | 53.5 | 2.6 | -3.7 |  |
-| follow_move+money_moving | close | 1-3k bets | 440-456 | 49.1 | 1.6 | -2.6 |  |
-| follow_move+pin_value | close | 1-3k bets | 155-106 | 59.4 | 9.4 | 16.0 |  |
-| follow_move+sharp_gap | close | 1-3k bets | 442-462 | 48.9 | 1.4 | -3.1 |  |
-| money_level+pin_move | close | 1-3k bets | 286-221 | 56.4 | 3.4 | 2.4 |  |
-| money_level+pin_value | close | 1-3k bets | 215-164 | 56.7 | 6.3 | 6.1 |  |
-| money_moving+pin_move | close | 1-3k bets | 312-290 | 51.8 | 4.7 | 4.3 |  |
-| money_moving+pin_value | close | 1-3k bets | 186-161 | 53.6 | 5.2 | 5.3 |  |
-| pin_move+pin_value | close | 1-3k bets | 189-150 | 55.8 | 5.8 | 5.5 |  |
-| pin_move+sharp_gap | close | 1-3k bets | 308-296 | 51.0 | 4.0 | 2.7 |  |
-| pin_value+sharp_gap | close | 1-3k bets | 189-167 | 53.1 | 4.6 | 4.2 |  |
-| follow_move+money_delta | close | 1-3k bets | 158-193 | 45.0 | 1.7 | -7.8 |  |
-| money_delta+pin_move | close | 1-3k bets | 116-113 | 50.7 | 6.6 | 0.5 |  |
-| money_delta+rlm_quiet | close | 1-3k bets | 85-136 | 38.5 | -2.0 | -17.6 |  |
-| follow_move+rlm_ratio | close | 1-3k bets | 201-261 | 43.5 | 2.0 | -3.2 |  |
-| money_moving+rlm_quiet | close | 1-3k bets | 146-215 | 40.4 | 0.3 | -5.5 |  |
-| money_moving+rlm_ratio | close | 1-3k bets | 199-255 | 43.8 | 2.3 | -2.4 |  |
-| rlm_quiet+rlm_ratio | close | 1-3k bets | 118-190 | 38.3 | -0.9 | -7.2 |  |
-| rlm_quiet+sharp_gap | close | 1-3k bets | 145-219 | 39.8 | -0.4 | -7.0 |  |
-| rlm_ratio+sharp_gap | close | 1-3k bets | 201-261 | 43.5 | 2.0 | -3.2 |  |
-| money_delta+money_level | close | 1-3k bets | 78-68 | 53.4 | 5.9 | 4.3 |  |
-| consensus_gap+rlm_quiet | close | 1-3k bets | 16-36 | 30.8 | -7.0 | -37.5 |  |
-| consensus_gap+rlm_ratio | close | 1-3k bets | 18-20 | 47.4 | 9.2 | -3.8 |  |
-| money_delta+rlm_ratio | close | 1-3k bets | 101-146 | 40.9 | -0.2 | -13.4 |  |
+| consensus_gap | close | <1k bets | 73-72 | 50.3 | -3.8 | -8.1 |  |
+| consensus_gap | close | pin $1-2k | 152-127 | 54.5 | 1.0 | 3.9 |  |
+| consensus_gap | close | pin $2k+ | 190-128 | 59.7 | 1.6 | 3.0 |  |
+| consensus_gap | close | pin limit <$1k | 45-37 | 54.9 | 5.3 | 4.2 |  |
+| follow_move+pin_move | close | 1-3k bets | 412-387 | 51.6 | 2.8 | 1.4 |  |
+| money_delta+money_moving | close | 1-3k bets | 229-299 | 43.4 | 0.9 | -7.8 |  |
+| money_delta+sharp_gap | close | 1-3k bets | 229-297 | 43.5 | 1.1 | -7.4 |  |
+| money_moving+sharp_gap | close | 1-3k bets | 900-939 | 48.9 | 0.7 | -5.6 |  |
+| consensus_gap+money_level | close | 1-3k bets | 224-110 | 67.1 | 5.7 | 3.4 |  |
+| follow_move+rlm_quiet | close | 1-3k bets | 264-404 | 39.5 | -1.4 | -9.8 |  |
+| pin_move+rlm_quiet | close | 1-3k bets | 140-169 | 45.3 | 2.8 | 1.1 |  |
+| consensus_gap+follow_move | close | 1-3k bets | 91-77 | 54.2 | 2.2 | -5.1 |  |
+| follow_move+money_level | close | 1-3k bets | 466-327 | 58.8 | 3.1 | -0.4 |  |
+| money_level+money_moving | close | 1-3k bets | 607-479 | 55.9 | 2.7 | -1.5 |  |
+| money_level+sharp_gap | close | 1-3k bets | 602-480 | 55.6 | 2.6 | -1.7 |  |
+| consensus_gap+money_moving | close | 1-3k bets | 131-117 | 52.8 | 1.6 | -5.4 |  |
+| consensus_gap+pin_move | close | 1-3k bets | 79-56 | 58.5 | 7.4 | 13.2 |  |
+| consensus_gap+pin_value | close | 1-3k bets | 103-87 | 54.2 | 6.3 | 6.7 |  |
+| consensus_gap+sharp_gap | close | 1-3k bets | 133-118 | 53.0 | 2.0 | -4.9 |  |
+| follow_move+money_moving | close | 1-3k bets | 446-465 | 49.0 | 1.4 | -3.0 |  |
+| follow_move+pin_value | close | 1-3k bets | 155-109 | 58.7 | 8.7 | 14.7 |  |
+| follow_move+sharp_gap | close | 1-3k bets | 448-471 | 48.7 | 1.3 | -3.5 |  |
+| money_level+pin_move | close | 1-3k bets | 290-225 | 56.3 | 3.3 | 2.3 |  |
+| money_level+pin_value | close | 1-3k bets | 218-168 | 56.5 | 6.2 | 5.6 |  |
+| money_moving+pin_move | close | 1-3k bets | 315-292 | 51.9 | 4.7 | 4.4 |  |
+| money_moving+pin_value | close | 1-3k bets | 188-164 | 53.4 | 5.0 | 4.9 |  |
+| pin_move+pin_value | close | 1-3k bets | 191-153 | 55.5 | 5.6 | 5.0 |  |
+| pin_move+sharp_gap | close | 1-3k bets | 311-298 | 51.1 | 4.0 | 2.8 |  |
+| pin_value+sharp_gap | close | 1-3k bets | 191-170 | 52.9 | 4.4 | 3.8 |  |
+| follow_move+money_delta | close | 1-3k bets | 160-195 | 45.1 | 1.7 | -7.8 |  |
+| money_delta+pin_move | close | 1-3k bets | 118-115 | 50.6 | 6.5 | 0.4 |  |
+| money_delta+rlm_quiet | close | 1-3k bets | 85-137 | 38.3 | -2.1 | -18.0 |  |
+| follow_move+rlm_ratio | close | 1-3k bets | 202-267 | 43.1 | 1.6 | -4.3 |  |
+| money_moving+rlm_quiet | close | 1-3k bets | 146-220 | 39.9 | -0.2 | -6.8 |  |
+| money_moving+rlm_ratio | close | 1-3k bets | 200-261 | 43.4 | 1.9 | -3.4 |  |
+| rlm_quiet+rlm_ratio | close | 1-3k bets | 118-194 | 37.8 | -1.3 | -8.4 |  |
+| rlm_quiet+sharp_gap | close | 1-3k bets | 145-224 | 39.3 | -0.9 | -8.2 |  |
+| rlm_ratio+sharp_gap | close | 1-3k bets | 202-267 | 43.1 | 1.6 | -4.3 |  |
+| money_delta+money_level | close | 1-3k bets | 82-69 | 54.3 | 6.7 | 5.8 |  |
+| consensus_gap+rlm_quiet | close | 1-3k bets | 16-36 | 30.8 | -6.9 | -37.5 |  |
+| consensus_gap+rlm_ratio | close | 1-3k bets | 18-21 | 46.2 | 7.7 | -6.3 |  |
+| money_delta+rlm_ratio | close | 1-3k bets | 102-148 | 40.8 | -0.3 | -13.7 |  |
 | consensus_gap+pin_rlm | close | 1-3k bets | 15-20 | 42.9 | 4.0 | -8.9 |  |
-| money_level+pin_rlm | close | 1-3k bets | 39-26 | 60.0 | 13.7 | 16.5 |  |
-| money_moving+pin_rlm | close | 1-3k bets | 139-181 | 43.4 | 2.8 | -3.4 |  |
-| pin_rlm+sharp_gap | close | 1-3k bets | 139-186 | 42.8 | 2.2 | -4.9 |  |
-| money_level+rlm_ratio | close | 1-3k bets | 66-54 | 55.0 | 8.4 | 6.7 |  |
-| consensus_gap+money_delta | close | 1-3k bets | 27-29 | 48.2 | 7.8 | 2.7 |  |
-| follow_move+pin_rlm | close | 1-3k bets | 116-136 | 46.0 | 4.9 | 4.4 |  |
-| money_delta+pin_rlm | close | 1-3k bets | 70-102 | 40.7 | 0.8 | -17.3 |  |
-| pin_move+pin_rlm | close | 1-3k bets | 136-149 | 47.7 | 5.7 | 5.0 |  |
-| pin_move+rlm_ratio | close | 1-3k bets | 124-127 | 49.4 | 6.7 | 9.3 |  |
-| pin_rlm+rlm_quiet | close | 1-3k bets | 72-105 | 40.7 | 1.5 | 0.4 |  |
-| pin_rlm+rlm_ratio | close | 1-3k bets | 116-136 | 46.0 | 4.9 | 4.4 |  |
-| money_delta+pin_value | close | 1-3k bets | 66-48 | 57.9 | 11.3 | 19.6 |  |
+| money_level+pin_rlm | close | 1-3k bets | 40-26 | 60.6 | 14.2 | 17.7 |  |
+| money_moving+pin_rlm | close | 1-3k bets | 140-182 | 43.5 | 2.8 | -3.4 |  |
+| pin_rlm+sharp_gap | close | 1-3k bets | 140-187 | 42.8 | 2.3 | -4.9 |  |
+| money_level+rlm_ratio | close | 1-3k bets | 67-56 | 54.5 | 8.0 | 5.6 |  |
+| consensus_gap+money_delta | close | 1-3k bets | 28-30 | 48.3 | 7.6 | 2.4 |  |
+| follow_move+pin_rlm | close | 1-3k bets | 117-137 | 46.1 | 5.0 | 4.4 |  |
+| money_delta+pin_rlm | close | 1-3k bets | 71-102 | 41.0 | 1.1 | -16.7 |  |
+| pin_move+pin_rlm | close | 1-3k bets | 137-149 | 47.9 | 5.8 | 5.3 |  |
+| pin_move+rlm_ratio | close | 1-3k bets | 125-128 | 49.4 | 6.6 | 9.2 |  |
+| pin_rlm+rlm_quiet | close | 1-3k bets | 72-106 | 40.4 | 1.4 | -0.2 |  |
+| pin_rlm+rlm_ratio | close | 1-3k bets | 117-137 | 46.1 | 5.0 | 4.4 |  |
+| money_delta+pin_value | close | 1-3k bets | 68-49 | 58.1 | 11.4 | 19.8 |  |
 | pin_value+rlm_quiet | close | 1-3k bets | 39-38 | 50.6 | 2.5 | 9.7 |  |
-| pin_value+rlm_ratio | close | 1-3k bets | 36-25 | 59.0 | 10.7 | 12.6 |  |
-| pin_rlm+pin_value | close | 1-3k bets | 35-36 | 49.3 | 3.9 | -4.6 |  |
+| pin_value+rlm_ratio | close | 1-3k bets | 36-26 | 58.1 | 9.7 | 10.7 |  |
+| pin_rlm+pin_value | close | 1-3k bets | 35-36 | 49.3 | 3.8 | -4.6 |  |
 | money_level+money_moving | close | 3k+ bets | 219-245 | 47.2 | -5.7 | -14.3 |  |
 | money_level+sharp_gap | close | 3k+ bets | 211-242 | 46.6 | -5.8 | -14.3 |  |
 | money_moving+sharp_gap | close | 3k+ bets | 356-460 | 43.6 | -3.9 | -13.5 |  |
@@ -3023,7 +3023,7 @@ on with the games testing it. Use the forward table for any decision.
 | follow_move+pin_rlm | close | 3k+ bets | 52-67 | 43.7 | 2.6 | -2.8 |  |
 | follow_move+rlm_ratio | close | 3k+ bets | 75-128 | 36.9 | -4.4 | -19.6 |  |
 | follow_move+sharp_gap | close | 3k+ bets | 168-243 | 40.9 | -6.7 | -19.3 |  |
-| money_delta+money_level | close | 3k+ bets | 29-48 | 37.7 | -8.2 | -25.0 |  |
+| money_delta+money_level | close | 3k+ bets | 29-48 | 37.7 | -8.1 | -25.0 |  |
 | money_delta+money_moving | close | 3k+ bets | 109-144 | 43.1 | 0.6 | -4.5 |  |
 | money_delta+pin_move | close | 3k+ bets | 44-59 | 42.7 | -2.6 | -4.1 |  |
 | money_delta+pin_rlm | close | 3k+ bets | 34-46 | 42.5 | 2.2 | 2.9 |  |
@@ -3033,66 +3033,66 @@ on with the games testing it. Use the forward table for any decision.
 | money_level+pin_rlm | close | 3k+ bets | 10-17 | 37.0 | -7.3 | -28.4 |  |
 | money_level+rlm_ratio | close | 3k+ bets | 13-30 | 30.2 | -16.0 | -41.8 |  |
 | money_moving+pin_move | close | 3k+ bets | 117-165 | 41.5 | -7.0 | -16.6 |  |
-| money_moving+pin_rlm | close | 3k+ bets | 58-86 | 40.3 | -0.1 | -8.1 |  |
-| money_moving+rlm_ratio | close | 3k+ bets | 71-124 | 36.4 | -5.1 | -20.9 |  |
+| money_moving+pin_rlm | close | 3k+ bets | 58-86 | 40.3 | -0.0 | -8.1 |  |
+| money_moving+rlm_ratio | close | 3k+ bets | 71-124 | 36.4 | -5.0 | -20.9 |  |
 | pin_move+pin_rlm | close | 3k+ bets | 57-73 | 43.8 | 1.3 | -1.7 |  |
 | pin_move+rlm_ratio | close | 3k+ bets | 49-63 | 43.8 | 1.1 | -4.5 |  |
 | pin_move+sharp_gap | close | 3k+ bets | 114-169 | 40.3 | -7.8 | -17.8 |  |
 | pin_rlm+rlm_ratio | close | 3k+ bets | 52-67 | 43.7 | 2.6 | -2.8 |  |
 | pin_rlm+sharp_gap | close | 3k+ bets | 61-92 | 39.9 | -0.6 | -9.5 |  |
 | rlm_ratio+sharp_gap | close | 3k+ bets | 75-128 | 36.9 | -4.4 | -19.6 |  |
-| consensus_gap+money_level | close | 3k+ bets | 105-72 | 59.3 | -2.0 | -4.9 |  |
-| consensus_gap+money_moving | close | 3k+ bets | 68-68 | 50.0 | -2.8 | -5.3 |  |
+| consensus_gap+money_level | close | 3k+ bets | 105-72 | 59.3 | -2.1 | -4.9 |  |
+| consensus_gap+money_moving | close | 3k+ bets | 68-68 | 50.0 | -2.9 | -5.3 |  |
 | consensus_gap+sharp_gap | close | 3k+ bets | 67-68 | 49.6 | -2.1 | -4.8 |  |
 | follow_move+rlm_quiet | close | 3k+ bets | 121-176 | 40.7 | -0.6 | -10.0 |  |
-| pin_move+rlm_quiet | close | 3k+ bets | 70-85 | 45.2 | 2.9 | 1.4 |  |
+| pin_move+rlm_quiet | close | 3k+ bets | 70-85 | 45.2 | 3.0 | 1.4 |  |
 | money_delta+rlm_quiet | close | 3k+ bets | 39-58 | 40.2 | 0.5 | -7.3 |  |
-| money_level+pin_value | close | 3k+ bets | 66-90 | 42.3 | -8.5 | -20.8 |  |
+| money_level+pin_value | close | 3k+ bets | 66-90 | 42.3 | -8.4 | -20.8 |  |
 | money_moving+pin_value | close | 3k+ bets | 65-91 | 41.7 | -7.5 | -19.2 |  |
 | pin_value+sharp_gap | close | 3k+ bets | 67-93 | 41.9 | -7.4 | -18.8 |  |
-| consensus_gap+follow_move | close | 3k+ bets | 63-44 | 58.9 | 0.0 | -2.3 |  |
+| consensus_gap+follow_move | close | 3k+ bets | 63-44 | 58.9 | -0.0 | -2.3 |  |
 | consensus_gap+pin_value | close | 3k+ bets | 44-44 | 50.0 | 0.2 | -2.3 |  |
 | money_moving+rlm_quiet | close | 3k+ bets | 65-110 | 37.1 | -3.9 | -18.7 |  |
 | rlm_quiet+sharp_gap | close | 3k+ bets | 67-111 | 37.6 | -3.2 | -17.3 |  |
 | pin_rlm+rlm_quiet | close | 3k+ bets | 36-50 | 41.9 | 2.7 | -1.9 |  |
-| rlm_quiet+rlm_ratio | close | 3k+ bets | 54-92 | 37.0 | -2.5 | -16.3 |  |
+| rlm_quiet+rlm_ratio | close | 3k+ bets | 54-92 | 37.0 | -2.4 | -16.3 |  |
 | pin_move+pin_value | close | 3k+ bets | 70-86 | 44.9 | -5.0 | -15.3 |  |
 | follow_move+pin_value | close | 3k+ bets | 49-60 | 45.0 | -4.9 | -15.0 |  |
-| consensus_gap+money_delta | close | 3k+ bets | 22-14 | 61.1 | 21.0 | 42.2 |  |
-| consensus_gap+pin_move | close | 3k+ bets | 46-40 | 53.5 | -2.6 | -6.3 |  |
+| consensus_gap+money_delta | close | 3k+ bets | 22-14 | 61.1 | 21.1 | 42.2 |  |
+| consensus_gap+pin_move | close | 3k+ bets | 46-40 | 53.5 | -2.7 | -6.3 |  |
 | consensus_gap+rlm_quiet | close | 3k+ bets | 12-13 | 48.0 | 4.8 | -6.8 |  |
 | money_delta+pin_value | close | 3k+ bets | 30-34 | 46.9 | -0.9 | -5.5 |  |
 | pin_value+rlm_quiet | close | 3k+ bets | 17-22 | 43.6 | -5.0 | -17.4 |  |
 | consensus_gap+pin_rlm | close | 3k+ bets | 8-11 | 42.1 | -0.2 | -20.3 |  |
 | consensus_gap+rlm_ratio | close | 3k+ bets | 10-8 | 55.6 | 13.8 | 8.9 |  |
 | pin_rlm+pin_value | close | 3k+ bets | 18-15 | 54.5 | 6.6 | 3.5 |  |
-| pin_value+rlm_ratio | close | 3k+ bets | 14-14 | 50.0 | 2.6 | -4.8 |  |
-| consensus_gap+money_level | close | <1k bets | 55-36 | 60.4 | -1.8 | -11.5 |  |
+| pin_value+rlm_ratio | close | 3k+ bets | 14-14 | 50.0 | 2.5 | -4.8 |  |
+| consensus_gap+money_level | close | <1k bets | 55-36 | 60.4 | -1.9 | -11.5 |  |
 | consensus_gap+money_moving | close | <1k bets | 29-30 | 49.2 | -4.8 | -4.0 |  |
-| consensus_gap+pin_value | close | <1k bets | 17-23 | 42.5 | -6.4 | -0.5 |  |
+| consensus_gap+pin_value | close | <1k bets | 17-23 | 42.5 | -6.3 | -0.5 |  |
 | consensus_gap+sharp_gap | close | <1k bets | 28-31 | 47.5 | -5.8 | -5.9 |  |
-| follow_move+pin_move | close | <1k bets | 78-71 | 52.3 | 2.7 | 12.0 |  |
+| follow_move+pin_move | close | <1k bets | 79-72 | 52.3 | 2.6 | 11.7 |  |
 | follow_move+rlm_quiet | close | <1k bets | 78-96 | 44.8 | 3.3 | 7.3 |  |
-| money_level+money_moving | close | <1k bets | 140-103 | 57.6 | 3.3 | -2.9 |  |
-| money_level+pin_value | close | <1k bets | 43-43 | 50.0 | -0.2 | -5.9 |  |
-| money_level+sharp_gap | close | <1k bets | 147-104 | 58.6 | 4.0 | -2.5 |  |
+| money_level+money_moving | close | <1k bets | 141-104 | 57.6 | 3.2 | -3.3 |  |
+| money_level+pin_value | close | <1k bets | 43-44 | 49.4 | -0.7 | -6.9 |  |
+| money_level+sharp_gap | close | <1k bets | 148-105 | 58.5 | 3.9 | -2.9 |  |
 | money_moving+pin_value | close | <1k bets | 42-32 | 56.8 | 8.1 | 18.4 |  |
-| money_moving+sharp_gap | close | <1k bets | 218-205 | 51.5 | 3.0 | 3.7 |  |
+| money_moving+sharp_gap | close | <1k bets | 220-206 | 51.6 | 3.1 | 3.6 |  |
 | pin_move+rlm_quiet | close | <1k bets | 31-25 | 55.4 | 11.7 | 44.6 |  |
 | pin_value+sharp_gap | close | <1k bets | 41-32 | 56.2 | 7.5 | 17.4 |  |
-| follow_move+money_moving | close | <1k bets | 108-84 | 56.2 | 7.7 | 13.7 |  |
-| follow_move+sharp_gap | close | <1k bets | 107-85 | 55.7 | 7.2 | 12.3 |  |
-| money_level+pin_move | close | <1k bets | 57-49 | 53.8 | 0.3 | -2.2 |  |
+| follow_move+money_moving | close | <1k bets | 109-84 | 56.5 | 7.8 | 13.6 |  |
+| follow_move+sharp_gap | close | <1k bets | 108-85 | 56.0 | 7.3 | 12.2 |  |
+| money_level+pin_move | close | <1k bets | 57-50 | 53.3 | -0.2 | -3.1 |  |
 | money_moving+rlm_quiet | close | <1k bets | 45-41 | 52.3 | 10.7 | 29.2 |  |
 | rlm_quiet+sharp_gap | close | <1k bets | 44-42 | 51.2 | 9.8 | 26.9 |  |
 | follow_move+money_delta | close | <1k bets | 34-40 | 45.9 | 1.8 | 8.9 |  |
 | follow_move+pin_rlm | close | <1k bets | 25-23 | 52.1 | 10.3 | 46.2 |  |
-| follow_move+pin_value | close | <1k bets | 29-16 | 64.4 | 15.0 | 24.3 |  |
+| follow_move+pin_value | close | <1k bets | 30-17 | 63.8 | 14.3 | 23.0 |  |
 | follow_move+rlm_ratio | close | <1k bets | 52-52 | 50.0 | 7.8 | 19.8 |  |
 | money_delta+money_moving | close | <1k bets | 48-64 | 42.9 | 1.2 | 18.2 |  |
 | money_delta+pin_move | close | <1k bets | 13-21 | 38.2 | -6.6 | 11.6 |  |
 | money_delta+pin_rlm | close | <1k bets | 11-20 | 35.5 | -5.9 | 10.2 |  |
-| money_delta+pin_value | close | <1k bets | 14-5 | 73.7 | 26.6 | 77.7 |  |
+| money_delta+pin_value | close | <1k bets | 14-5 | 73.7 | 26.5 | 77.7 |  |
 | money_delta+rlm_quiet | close | <1k bets | 24-27 | 47.1 | 5.9 | 21.0 |  |
 | money_delta+rlm_ratio | close | <1k bets | 24-29 | 45.3 | 2.9 | 15.8 |  |
 | money_delta+sharp_gap | close | <1k bets | 48-64 | 42.9 | 1.2 | 18.2 |  |
@@ -3100,228 +3100,228 @@ on with the games testing it. Use the forward table for any decision.
 | money_moving+pin_rlm | close | <1k bets | 30-30 | 50.0 | 8.8 | 32.8 |  |
 | money_moving+rlm_ratio | close | <1k bets | 52-50 | 51.0 | 8.5 | 22.2 |  |
 | pin_move+pin_rlm | close | <1k bets | 28-22 | 56.0 | 12.3 | 48.3 |  |
-| pin_move+pin_value | close | <1k bets | 38-33 | 53.5 | 3.5 | 2.4 |  |
+| pin_move+pin_value | close | <1k bets | 39-34 | 53.4 | 3.4 | 2.2 |  |
 | pin_move+rlm_ratio | close | <1k bets | 24-19 | 55.8 | 11.9 | 54.8 |  |
 | pin_move+sharp_gap | close | <1k bets | 55-47 | 53.9 | 6.1 | 22.7 |  |
-| pin_rlm+pin_value | close | <1k bets | 9-4 | 69.2 | 23.1 | 37.6 |  |
-| pin_rlm+rlm_quiet | close | <1k bets | 21-13 | 61.8 | 22.5 | 83.8 |  |
+| pin_rlm+pin_value | close | <1k bets | 9-4 | 69.2 | 23.0 | 37.6 |  |
+| pin_rlm+rlm_quiet | close | <1k bets | 21-13 | 61.8 | 22.6 | 83.8 |  |
 | pin_rlm+rlm_ratio | close | <1k bets | 25-23 | 52.1 | 10.3 | 46.2 |  |
 | pin_rlm+sharp_gap | close | <1k bets | 30-30 | 50.0 | 8.8 | 32.8 |  |
-| pin_value+rlm_quiet | close | <1k bets | 12-6 | 66.7 | 18.2 | 31.7 |  |
-| pin_value+rlm_ratio | close | <1k bets | 8-3 | 72.7 | 24.9 | 46.0 |  |
+| pin_value+rlm_quiet | close | <1k bets | 12-6 | 66.7 | 18.1 | 31.7 |  |
+| pin_value+rlm_ratio | close | <1k bets | 8-3 | 72.7 | 24.8 | 46.0 |  |
 | rlm_quiet+rlm_ratio | close | <1k bets | 40-37 | 51.9 | 11.6 | 31.8 |  |
 | rlm_ratio+sharp_gap | close | <1k bets | 52-52 | 50.0 | 7.8 | 19.8 |  |
-| consensus_gap+follow_move | close | <1k bets | 25-8 | 75.8 | 14.2 | 16.8 |  |
+| consensus_gap+follow_move | close | <1k bets | 25-8 | 75.8 | 14.1 | 16.8 |  |
 | consensus_gap+pin_move | close | <1k bets | 10-9 | 52.6 | -4.7 | -8.3 |  |
-| follow_move+money_level | close | <1k bets | 113-60 | 65.3 | 7.2 | 4.5 |  |
+| follow_move+money_level | close | <1k bets | 114-61 | 65.1 | 7.0 | 3.9 |  |
 | money_delta+money_level | close | <1k bets | 8-14 | 36.4 | -10.7 | -27.6 |  |
 | money_level+pin_rlm | close | <1k bets | 5-8 | 38.5 | -9.3 | -27.2 |  |
 | money_level+rlm_ratio | close | <1k bets | 10-11 | 47.6 | 1.0 | -8.0 |  |
 | consensus_gap+money_delta | close | <1k bets | 7-6 | 53.8 | 12.2 | 91.0 |  |
-| consensus_gap+rlm_ratio | close | <1k bets | 2-1 | 66.7 | 24.2 | 26.7 |  |
-| consensus_gap+rlm_quiet | close | <1k bets | 2-3 | 40.0 | 3.0 | -24.4 |  |
+| consensus_gap+rlm_ratio | close | <1k bets | 2-1 | 66.7 | 24.1 | 26.7 |  |
+| consensus_gap+rlm_quiet | close | <1k bets | 2-3 | 40.0 | 3.1 | -24.4 |  |
 | consensus_gap+pin_rlm | close | <1k bets | 1-0 | 100.0 | 52.2 | 83.3 |  |
-| money_delta+money_moving | close | pin $1-2k | 133-164 | 44.8 | 0.7 | -2.3 |  |
-| money_delta+sharp_gap | close | pin $1-2k | 132-162 | 44.9 | 0.9 | -1.9 |  |
-| money_moving+sharp_gap | close | pin $1-2k | 466-527 | 46.9 | -1.1 | -5.6 |  |
-| consensus_gap+follow_move | close | pin $1-2k | 58-35 | 62.4 | 7.7 | 7.7 |  |
-| consensus_gap+money_level | close | pin $1-2k | 100-73 | 57.8 | 0.2 | -4.6 |  |
-| consensus_gap+money_moving | close | pin $1-2k | 60-59 | 50.4 | 0.1 | 9.2 |  |
-| consensus_gap+pin_move | close | pin $1-2k | 54-42 | 56.2 | 3.7 | 6.9 |  |
-| consensus_gap+pin_value | close | pin $1-2k | 71-71 | 50.0 | 1.4 | 2.9 |  |
-| consensus_gap+sharp_gap | close | pin $1-2k | 60-58 | 50.8 | 1.1 | 11.0 |  |
-| follow_move+money_level | close | pin $1-2k | 246-199 | 55.3 | 1.4 | -2.7 |  |
-| follow_move+money_moving | close | pin $1-2k | 259-266 | 49.3 | 1.3 | -1.1 |  |
-| follow_move+pin_move | close | pin $1-2k | 309-308 | 50.1 | 0.6 | -0.9 |  |
-| follow_move+pin_value | close | pin $1-2k | 115-99 | 53.7 | 3.7 | 1.7 |  |
-| follow_move+sharp_gap | close | pin $1-2k | 259-270 | 49.0 | 1.1 | -1.6 |  |
-| money_level+money_moving | close | pin $1-2k | 279-288 | 49.2 | -2.4 | -9.6 |  |
-| money_level+pin_move | close | pin $1-2k | 212-198 | 51.7 | -0.8 | -5.4 |  |
-| money_level+pin_value | close | pin $1-2k | 163-144 | 53.1 | 2.8 | -0.7 |  |
-| money_level+sharp_gap | close | pin $1-2k | 274-288 | 48.8 | -2.6 | -10.1 |  |
-| money_moving+pin_move | close | pin $1-2k | 221-230 | 49.0 | 0.5 | -0.3 |  |
-| money_moving+pin_value | close | pin $1-2k | 134-129 | 51.0 | 2.1 | 1.1 |  |
-| pin_move+pin_value | close | pin $1-2k | 142-128 | 52.6 | 2.5 | -0.2 |  |
-| pin_move+sharp_gap | close | pin $1-2k | 221-236 | 48.4 | 0.2 | -1.3 |  |
-| pin_value+sharp_gap | close | pin $1-2k | 136-130 | 51.1 | 2.3 | 1.4 |  |
-| follow_move+money_delta | close | pin $1-2k | 100-115 | 46.5 | 1.5 | -4.4 |  |
-| follow_move+rlm_quiet | close | pin $1-2k | 159-201 | 44.2 | 0.4 | -3.7 |  |
-| money_delta+pin_move | close | pin $1-2k | 85-82 | 50.9 | 5.0 | 5.1 |  |
+| money_delta+money_moving | close | pin $1-2k | 138-164 | 45.7 | 1.6 | -0.6 |  |
+| money_delta+sharp_gap | close | pin $1-2k | 137-162 | 45.8 | 1.8 | -0.2 |  |
+| money_moving+sharp_gap | close | pin $1-2k | 472-532 | 47.0 | -1.0 | -5.4 |  |
+| consensus_gap+follow_move | close | pin $1-2k | 58-36 | 61.7 | 6.8 | 6.6 |  |
+| consensus_gap+money_level | close | pin $1-2k | 101-75 | 57.4 | -0.4 | -5.5 |  |
+| consensus_gap+money_moving | close | pin $1-2k | 60-60 | 50.0 | -0.3 | 8.3 |  |
+| consensus_gap+pin_move | close | pin $1-2k | 54-43 | 55.7 | 3.0 | 5.8 |  |
+| consensus_gap+pin_value | close | pin $1-2k | 71-72 | 49.7 | 1.1 | 2.2 |  |
+| consensus_gap+sharp_gap | close | pin $1-2k | 60-59 | 50.4 | 0.7 | 10.1 |  |
+| follow_move+money_level | close | pin $1-2k | 248-202 | 55.1 | 1.3 | -2.9 |  |
+| follow_move+money_moving | close | pin $1-2k | 261-269 | 49.2 | 1.3 | -1.3 |  |
+| follow_move+pin_move | close | pin $1-2k | 313-311 | 50.2 | 0.6 | -0.8 |  |
+| follow_move+pin_value | close | pin $1-2k | 116-100 | 53.7 | 3.7 | 1.6 |  |
+| follow_move+sharp_gap | close | pin $1-2k | 261-273 | 48.9 | 1.1 | -1.8 |  |
+| money_level+money_moving | close | pin $1-2k | 284-292 | 49.3 | -2.2 | -9.4 |  |
+| money_level+pin_move | close | pin $1-2k | 215-200 | 51.8 | -0.7 | -5.2 |  |
+| money_level+pin_value | close | pin $1-2k | 164-146 | 52.9 | 2.7 | -1.1 |  |
+| money_level+sharp_gap | close | pin $1-2k | 279-292 | 48.9 | -2.4 | -9.8 |  |
+| money_moving+pin_move | close | pin $1-2k | 224-231 | 49.2 | 0.7 | 0.1 |  |
+| money_moving+pin_value | close | pin $1-2k | 135-131 | 50.8 | 1.9 | 0.7 |  |
+| pin_move+pin_value | close | pin $1-2k | 144-129 | 52.7 | 2.6 | 0.0 |  |
+| pin_move+sharp_gap | close | pin $1-2k | 224-237 | 48.6 | 0.4 | -0.9 |  |
+| pin_value+sharp_gap | close | pin $1-2k | 137-132 | 50.9 | 2.1 | 0.9 |  |
+| follow_move+money_delta | close | pin $1-2k | 101-115 | 46.8 | 1.7 | -4.0 |  |
+| follow_move+rlm_quiet | close | pin $1-2k | 159-202 | 44.0 | 0.3 | -4.0 |  |
+| money_delta+pin_move | close | pin $1-2k | 87-82 | 51.5 | 5.5 | 6.0 |  |
 | money_delta+rlm_quiet | close | pin $1-2k | 56-78 | 41.8 | -1.0 | -10.0 |  |
 | pin_move+rlm_quiet | close | pin $1-2k | 107-122 | 46.7 | 1.8 | 4.2 |  |
-| follow_move+pin_rlm | close | pin $1-2k | 92-104 | 46.9 | 3.2 | 7.0 |  |
-| follow_move+rlm_ratio | close | pin $1-2k | 129-144 | 47.3 | 3.7 | 3.7 |  |
-| pin_move+pin_rlm | close | pin $1-2k | 104-109 | 48.8 | 4.2 | 8.8 |  |
-| pin_move+rlm_ratio | close | pin $1-2k | 96-96 | 50.0 | 4.9 | 12.2 |  |
+| follow_move+pin_rlm | close | pin $1-2k | 93-104 | 47.2 | 3.4 | 7.4 |  |
+| follow_move+rlm_ratio | close | pin $1-2k | 130-145 | 47.3 | 3.7 | 3.6 |  |
+| pin_move+pin_rlm | close | pin $1-2k | 105-109 | 49.1 | 4.4 | 9.2 |  |
+| pin_move+rlm_ratio | close | pin $1-2k | 97-96 | 50.3 | 5.1 | 12.6 |  |
 | pin_rlm+rlm_quiet | close | pin $1-2k | 62-77 | 44.6 | 1.9 | 9.0 |  |
-| pin_rlm+rlm_ratio | close | pin $1-2k | 92-104 | 46.9 | 3.2 | 7.0 |  |
-| pin_rlm+sharp_gap | close | pin $1-2k | 106-130 | 44.9 | 1.8 | 0.5 |  |
+| pin_rlm+rlm_ratio | close | pin $1-2k | 93-104 | 47.2 | 3.4 | 7.4 |  |
+| pin_rlm+sharp_gap | close | pin $1-2k | 107-130 | 45.1 | 2.0 | 0.9 |  |
 | rlm_quiet+rlm_ratio | close | pin $1-2k | 80-103 | 43.7 | 1.3 | 2.7 |  |
-| rlm_quiet+sharp_gap | close | pin $1-2k | 99-120 | 45.2 | 2.0 | 2.6 |  |
-| rlm_ratio+sharp_gap | close | pin $1-2k | 129-144 | 47.3 | 3.7 | 3.7 |  |
-| money_delta+money_level | close | pin $1-2k | 46-46 | 50.0 | 2.8 | -2.8 |  |
-| money_delta+pin_rlm | close | pin $1-2k | 57-70 | 44.9 | 2.1 | -3.9 |  |
-| money_delta+rlm_ratio | close | pin $1-2k | 63-81 | 43.8 | 0.7 | -6.6 |  |
-| money_level+pin_rlm | close | pin $1-2k | 23-25 | 47.9 | 2.5 | -6.4 |  |
-| money_level+rlm_ratio | close | pin $1-2k | 34-31 | 52.3 | 6.3 | 1.1 |  |
-| money_moving+pin_rlm | close | pin $1-2k | 104-123 | 45.8 | 2.3 | 2.6 |  |
-| money_moving+rlm_ratio | close | pin $1-2k | 127-137 | 48.1 | 4.2 | 5.6 |  |
-| money_moving+rlm_quiet | close | pin $1-2k | 100-117 | 46.1 | 2.6 | 4.2 |  |
+| rlm_quiet+sharp_gap | close | pin $1-2k | 99-121 | 45.0 | 1.8 | 2.1 |  |
+| rlm_ratio+sharp_gap | close | pin $1-2k | 130-145 | 47.3 | 3.7 | 3.6 |  |
+| money_delta+money_level | close | pin $1-2k | 50-46 | 52.1 | 4.8 | 1.0 |  |
+| money_delta+pin_rlm | close | pin $1-2k | 58-70 | 45.3 | 2.4 | -3.2 |  |
+| money_delta+rlm_ratio | close | pin $1-2k | 64-81 | 44.1 | 1.0 | -5.9 |  |
+| money_level+pin_rlm | close | pin $1-2k | 24-25 | 49.0 | 3.4 | -4.5 |  |
+| money_level+rlm_ratio | close | pin $1-2k | 35-32 | 52.2 | 6.5 | 1.0 |  |
+| money_moving+pin_rlm | close | pin $1-2k | 105-123 | 46.1 | 2.5 | 3.0 |  |
+| money_moving+rlm_ratio | close | pin $1-2k | 128-138 | 48.1 | 4.2 | 5.5 |  |
+| money_moving+rlm_quiet | close | pin $1-2k | 100-118 | 45.9 | 2.4 | 3.7 |  |
 | consensus_gap+rlm_quiet | close | pin $1-2k | 10-12 | 45.5 | 3.2 | -11.7 |  |
-| pin_value+rlm_quiet | close | pin $1-2k | 28-39 | 41.8 | -6.8 | -19.7 |  |
-| money_delta+pin_value | close | pin $1-2k | 50-36 | 58.1 | 10.3 | 21.3 |  |
+| pin_value+rlm_quiet | close | pin $1-2k | 28-39 | 41.8 | -6.9 | -19.7 |  |
+| money_delta+pin_value | close | pin $1-2k | 51-36 | 58.6 | 10.7 | 22.1 |  |
 | consensus_gap+money_delta | close | pin $1-2k | 16-9 | 64.0 | 22.9 | 92.1 |  |
 | consensus_gap+rlm_ratio | close | pin $1-2k | 9-5 | 64.3 | 21.9 | 26.3 |  |
-| pin_rlm+pin_value | close | pin $1-2k | 28-25 | 52.8 | 5.8 | 2.6 |  |
+| pin_rlm+pin_value | close | pin $1-2k | 28-25 | 52.8 | 5.7 | 2.6 |  |
 | pin_value+rlm_ratio | close | pin $1-2k | 25-21 | 54.3 | 5.7 | 4.0 |  |
 | consensus_gap+pin_rlm | close | pin $1-2k | 8-7 | 53.3 | 11.9 | 10.3 |  |
-| follow_move+pin_move | close | pin $2k+ | 268-257 | 51.0 | 2.3 | 1.5 |  |
-| consensus_gap+money_level | close | pin $2k+ | 130-70 | 65.0 | -0.4 | -1.3 |  |
-| follow_move+rlm_quiet | close | pin $2k+ | 127-187 | 40.4 | 3.4 | 0.5 |  |
-| pin_move+rlm_quiet | close | pin $2k+ | 94-124 | 43.1 | 5.2 | 4.5 |  |
-| money_level+money_moving | close | pin $2k+ | 279-265 | 51.3 | -1.8 | -6.4 |  |
-| money_level+sharp_gap | close | pin $2k+ | 273-269 | 50.4 | -2.5 | -7.4 |  |
-| money_moving+sharp_gap | close | pin $2k+ | 400-503 | 44.3 | -1.6 | -8.7 |  |
+| follow_move+pin_move | close | pin $2k+ | 268-258 | 51.0 | 2.2 | 1.3 |  |
+| consensus_gap+money_level | close | pin $2k+ | 132-70 | 65.3 | -0.3 | -0.8 |  |
+| follow_move+rlm_quiet | close | pin $2k+ | 127-189 | 40.2 | 3.2 | -0.2 |  |
+| pin_move+rlm_quiet | close | pin $2k+ | 94-125 | 42.9 | 5.1 | 4.0 |  |
+| money_level+money_moving | close | pin $2k+ | 281-265 | 51.5 | -1.6 | -6.1 |  |
+| money_level+sharp_gap | close | pin $2k+ | 275-269 | 50.6 | -2.4 | -7.0 |  |
+| money_moving+sharp_gap | close | pin $2k+ | 402-504 | 44.4 | -1.5 | -8.6 |  |
 | consensus_gap+pin_value | close | pin $2k+ | 59-52 | 53.2 | 5.3 | 6.5 |  |
-| follow_move+money_level | close | pin $2k+ | 221-150 | 59.6 | -0.2 | -3.7 |  |
-| follow_move+money_moving | close | pin $2k+ | 184-227 | 44.8 | -1.0 | -7.8 |  |
-| follow_move+sharp_gap | close | pin $2k+ | 177-228 | 43.7 | -1.8 | -9.0 |  |
+| follow_move+money_level | close | pin $2k+ | 222-150 | 59.7 | -0.2 | -3.4 |  |
+| follow_move+money_moving | close | pin $2k+ | 185-228 | 44.8 | -0.9 | -7.7 |  |
+| follow_move+sharp_gap | close | pin $2k+ | 178-229 | 43.7 | -1.7 | -9.0 |  |
 | money_level+pin_move | close | pin $2k+ | 169-129 | 56.7 | 0.2 | -2.0 |  |
-| money_moving+pin_move | close | pin $2k+ | 172-203 | 45.9 | 0.2 | -4.7 |  |
-| pin_move+sharp_gap | close | pin $2k+ | 168-206 | 44.9 | -0.7 | -6.0 |  |
+| money_moving+pin_move | close | pin $2k+ | 172-203 | 45.9 | 0.3 | -4.7 |  |
+| pin_move+sharp_gap | close | pin $2k+ | 168-206 | 44.9 | -0.6 | -6.0 |  |
 | money_delta+money_level | close | pin $2k+ | 35-36 | 49.3 | 3.7 | -0.5 |  |
-| money_delta+money_moving | close | pin $2k+ | 102-165 | 38.2 | 0.2 | -6.5 |  |
-| money_delta+sharp_gap | close | pin $2k+ | 102-163 | 38.5 | 0.5 | -5.8 |  |
+| money_delta+money_moving | close | pin $2k+ | 102-165 | 38.2 | 0.3 | -6.5 |  |
+| money_delta+sharp_gap | close | pin $2k+ | 102-163 | 38.5 | 0.6 | -5.8 |  |
 | consensus_gap+money_moving | close | pin $2k+ | 67-75 | 47.2 | -5.1 | -9.9 |  |
 | consensus_gap+sharp_gap | close | pin $2k+ | 65-76 | 46.1 | -5.7 | -10.3 |  |
 | money_level+pin_value | close | pin $2k+ | 76-85 | 47.2 | -3.4 | -12.3 |  |
-| money_moving+pin_value | close | pin $2k+ | 82-103 | 44.3 | -3.1 | -9.8 |  |
+| money_moving+pin_value | close | pin $2k+ | 82-103 | 44.3 | -3.0 | -9.8 |  |
 | pin_value+sharp_gap | close | pin $2k+ | 82-106 | 43.6 | -4.0 | -11.3 |  |
-| consensus_gap+pin_rlm | close | pin $2k+ | 10-21 | 32.3 | -5.4 | -33.0 |  |
-| money_level+pin_rlm | close | pin $2k+ | 21-17 | 55.3 | 10.3 | 6.7 |  |
-| money_moving+pin_rlm | close | pin $2k+ | 75-140 | 34.9 | 0.4 | -12.3 |  |
-| pin_rlm+sharp_gap | close | pin $2k+ | 75-143 | 34.4 | -0.3 | -13.5 |  |
-| follow_move+money_delta | close | pin $2k+ | 60-93 | 39.2 | -0.3 | -10.0 |  |
-| follow_move+rlm_ratio | close | pin $2k+ | 73-123 | 37.2 | 1.6 | -7.8 |  |
-| money_delta+rlm_ratio | close | pin $2k+ | 35-68 | 34.0 | -1.6 | -13.7 |  |
-| money_moving+rlm_ratio | close | pin $2k+ | 73-122 | 37.4 | 1.8 | -7.3 |  |
-| rlm_ratio+sharp_gap | close | pin $2k+ | 73-123 | 37.2 | 1.6 | -7.8 |  |
+| consensus_gap+pin_rlm | close | pin $2k+ | 10-21 | 32.3 | -5.3 | -33.0 |  |
+| money_level+pin_rlm | close | pin $2k+ | 21-17 | 55.3 | 10.4 | 6.7 |  |
+| money_moving+pin_rlm | close | pin $2k+ | 75-141 | 34.7 | 0.4 | -12.7 |  |
+| pin_rlm+sharp_gap | close | pin $2k+ | 75-144 | 34.2 | -0.3 | -13.9 |  |
+| follow_move+money_delta | close | pin $2k+ | 60-93 | 39.2 | -0.2 | -10.0 |  |
+| follow_move+rlm_ratio | close | pin $2k+ | 73-124 | 37.1 | 1.5 | -8.3 |  |
+| money_delta+rlm_ratio | close | pin $2k+ | 35-68 | 34.0 | -1.5 | -13.7 |  |
+| money_moving+rlm_ratio | close | pin $2k+ | 73-123 | 37.2 | 1.8 | -7.8 |  |
+| rlm_ratio+sharp_gap | close | pin $2k+ | 73-124 | 37.1 | 1.5 | -8.3 |  |
 | money_level+rlm_ratio | close | pin $2k+ | 24-26 | 48.0 | 3.4 | -6.0 |  |
-| consensus_gap+follow_move | close | pin $2k+ | 65-35 | 65.0 | 3.9 | 5.9 |  |
-| consensus_gap+pin_move | close | pin $2k+ | 60-43 | 58.3 | 2.8 | 5.1 |  |
+| consensus_gap+follow_move | close | pin $2k+ | 65-35 | 65.0 | 3.8 | 5.9 |  |
+| consensus_gap+pin_move | close | pin $2k+ | 60-44 | 57.7 | 2.2 | 4.1 |  |
 | follow_move+pin_value | close | pin $2k+ | 53-45 | 54.1 | 4.9 | 12.4 |  |
 | pin_move+pin_value | close | pin $2k+ | 81-87 | 48.2 | -1.2 | -9.1 |  |
-| follow_move+pin_rlm | close | pin $2k+ | 63-94 | 40.1 | 5.3 | 1.4 |  |
-| pin_rlm+rlm_ratio | close | pin $2k+ | 63-94 | 40.1 | 5.3 | 1.4 |  |
+| follow_move+pin_rlm | close | pin $2k+ | 63-95 | 39.9 | 5.2 | 0.8 |  |
+| pin_rlm+rlm_ratio | close | pin $2k+ | 63-95 | 39.9 | 5.2 | 0.8 |  |
 | pin_value+rlm_quiet | close | pin $2k+ | 14-17 | 45.2 | -1.0 | 19.0 |  |
-| money_moving+rlm_quiet | close | pin $2k+ | 59-106 | 35.8 | 2.1 | -7.0 |  |
-| rlm_quiet+sharp_gap | close | pin $2k+ | 58-106 | 35.4 | 1.4 | -8.0 |  |
-| money_delta+rlm_quiet | close | pin $2k+ | 35-66 | 34.7 | -0.8 | -12.1 |  |
-| rlm_quiet+rlm_ratio | close | pin $2k+ | 45-89 | 33.6 | 1.9 | -6.6 |  |
-| money_delta+pin_move | close | pin $2k+ | 56-86 | 39.4 | -1.4 | -8.5 |  |
-| money_delta+pin_rlm | close | pin $2k+ | 35-79 | 30.7 | -3.3 | -18.9 |  |
-| pin_move+pin_rlm | close | pin $2k+ | 68-100 | 40.5 | 4.3 | 0.1 |  |
-| pin_move+rlm_ratio | close | pin $2k+ | 62-83 | 42.8 | 5.8 | 3.7 |  |
-| pin_rlm+rlm_quiet | close | pin $2k+ | 43-75 | 36.4 | 4.5 | 1.4 |  |
+| money_moving+rlm_quiet | close | pin $2k+ | 59-107 | 35.5 | 2.0 | -7.5 |  |
+| rlm_quiet+sharp_gap | close | pin $2k+ | 58-107 | 35.2 | 1.3 | -8.5 |  |
+| money_delta+rlm_quiet | close | pin $2k+ | 35-66 | 34.7 | -0.7 | -12.1 |  |
+| rlm_quiet+rlm_ratio | close | pin $2k+ | 45-90 | 33.3 | 1.8 | -7.2 |  |
+| money_delta+pin_move | close | pin $2k+ | 56-87 | 39.2 | -1.7 | -9.1 |  |
+| money_delta+pin_rlm | close | pin $2k+ | 35-79 | 30.7 | -3.2 | -18.9 |  |
+| pin_move+pin_rlm | close | pin $2k+ | 68-100 | 40.5 | 4.4 | 0.1 |  |
+| pin_move+rlm_ratio | close | pin $2k+ | 62-83 | 42.8 | 5.9 | 3.7 |  |
+| pin_rlm+rlm_quiet | close | pin $2k+ | 43-76 | 36.1 | 4.4 | 0.5 |  |
 | consensus_gap+money_delta | close | pin $2k+ | 15-21 | 41.7 | 3.3 | 0.2 |  |
-| consensus_gap+rlm_quiet | close | pin $2k+ | 8-11 | 42.1 | 2.8 | -9.7 |  |
+| consensus_gap+rlm_quiet | close | pin $2k+ | 8-11 | 42.1 | 2.9 | -9.7 |  |
 | money_delta+pin_value | close | pin $2k+ | 30-41 | 42.3 | -2.3 | -2.6 |  |
-| consensus_gap+rlm_ratio | close | pin $2k+ | 8-7 | 53.3 | 15.9 | 16.5 |  |
+| consensus_gap+rlm_ratio | close | pin $2k+ | 8-7 | 53.3 | 16.0 | 16.5 |  |
 | pin_value+rlm_ratio | close | pin $2k+ | 11-11 | 50.0 | 5.7 | -2.0 |  |
 | pin_rlm+pin_value | close | pin $2k+ | 15-20 | 42.9 | 0.7 | -16.9 |  |
-| consensus_gap+follow_move | close | pin limit <$1k | 20-10 | 66.7 | 17.2 | 26.5 |  |
-| consensus_gap+money_level | close | pin limit <$1k | 21-23 | 47.7 | -2.7 | -10.2 |  |
-| consensus_gap+money_moving | close | pin limit <$1k | 23-23 | 50.0 | 0.9 | -4.6 |  |
-| consensus_gap+pin_value | close | pin limit <$1k | 34-29 | 54.0 | 4.2 | 2.2 |  |
-| follow_move+money_level | close | pin limit <$1k | 87-81 | 51.8 | 1.1 | -2.5 |  |
-| follow_move+money_moving | close | pin limit <$1k | 107-90 | 54.3 | 4.5 | 7.6 |  |
-| follow_move+pin_value | close | pin limit <$1k | 65-39 | 62.5 | 12.2 | 18.7 |  |
-| money_level+money_moving | close | pin limit <$1k | 89-84 | 51.4 | 1.1 | -2.2 |  |
-| money_level+pin_value | close | pin limit <$1k | 85-69 | 55.2 | 4.6 | 4.3 |  |
-| money_moving+pin_value | close | pin limit <$1k | 77-53 | 59.2 | 9.2 | 12.6 |  |
-| follow_move+pin_move | close | pin limit <$1k | 97-91 | 51.6 | 1.7 | 2.5 |  |
-| money_level+pin_move | close | pin limit <$1k | 75-72 | 51.0 | 0.6 | -3.2 |  |
-| money_moving+sharp_gap | close | pin limit <$1k | 185-156 | 54.3 | 4.5 | 5.8 |  |
-| pin_move+pin_value | close | pin limit <$1k | 74-55 | 57.4 | 7.1 | 8.9 |  |
-| follow_move+rlm_quiet | close | pin limit <$1k | 75-64 | 54.0 | 4.7 | 9.0 |  |
-| money_moving+pin_move | close | pin limit <$1k | 91-73 | 55.5 | 5.7 | 10.5 |  |
-| consensus_gap+money_delta | close | pin limit <$1k | 12-5 | 70.6 | 21.9 | 35.1 |  |
-| consensus_gap+pin_move | close | pin limit <$1k | 20-17 | 54.1 | 4.5 | 2.7 |  |
-| consensus_gap+pin_rlm | close | pin limit <$1k | 6-3 | 66.7 | 19.4 | 28.3 |  |
-| consensus_gap+rlm_quiet | close | pin limit <$1k | 8-3 | 72.7 | 24.9 | 39.7 |  |
-| consensus_gap+rlm_ratio | close | pin limit <$1k | 7-3 | 70.0 | 22.5 | 34.6 |  |
-| consensus_gap+sharp_gap | close | pin limit <$1k | 24-25 | 49.0 | -0.2 | -6.6 |  |
-| follow_move+money_delta | close | pin limit <$1k | 38-31 | 55.1 | 5.8 | 5.9 |  |
-| follow_move+pin_rlm | close | pin limit <$1k | 38-28 | 57.6 | 8.7 | 21.4 |  |
-| follow_move+rlm_ratio | close | pin limit <$1k | 65-47 | 58.0 | 8.9 | 17.8 |  |
-| follow_move+sharp_gap | close | pin limit <$1k | 111-91 | 55.0 | 5.1 | 8.3 |  |
-| money_delta+money_moving | close | pin limit <$1k | 64-47 | 57.7 | 8.3 | 10.7 |  |
-| money_delta+pin_move | close | pin limit <$1k | 32-25 | 56.1 | 6.9 | 7.7 |  |
-| money_delta+pin_rlm | close | pin limit <$1k | 23-19 | 54.8 | 5.8 | 5.4 |  |
-| money_delta+rlm_quiet | close | pin limit <$1k | 26-14 | 65.0 | 16.0 | 25.4 |  |
-| money_delta+rlm_ratio | close | pin limit <$1k | 32-26 | 55.2 | 6.0 | 6.3 |  |
-| money_delta+sharp_gap | close | pin limit <$1k | 63-47 | 57.3 | 7.9 | 10.0 |  |
-| money_moving+pin_rlm | close | pin limit <$1k | 48-34 | 58.5 | 9.5 | 21.3 |  |
-| money_moving+rlm_quiet | close | pin limit <$1k | 50-33 | 60.2 | 11.2 | 24.6 |  |
-| money_moving+rlm_ratio | close | pin limit <$1k | 62-45 | 57.9 | 8.8 | 18.0 |  |
-| pin_move+pin_rlm | close | pin limit <$1k | 49-35 | 58.3 | 9.3 | 20.7 |  |
-| pin_move+rlm_quiet | close | pin limit <$1k | 40-32 | 55.6 | 6.6 | 16.9 |  |
-| pin_move+rlm_ratio | close | pin limit <$1k | 39-30 | 56.5 | 7.6 | 19.0 |  |
-| pin_move+sharp_gap | close | pin limit <$1k | 88-73 | 54.7 | 4.9 | 9.0 |  |
-| pin_rlm+rlm_quiet | close | pin limit <$1k | 24-16 | 60.0 | 11.6 | 33.4 |  |
-| pin_rlm+rlm_ratio | close | pin limit <$1k | 38-28 | 57.6 | 8.7 | 21.4 |  |
-| pin_rlm+sharp_gap | close | pin limit <$1k | 49-35 | 58.3 | 9.3 | 20.7 |  |
-| rlm_quiet+rlm_ratio | close | pin limit <$1k | 45-30 | 60.0 | 11.1 | 25.0 |  |
-| rlm_quiet+sharp_gap | close | pin limit <$1k | 51-35 | 59.3 | 10.3 | 22.4 |  |
-| rlm_ratio+sharp_gap | close | pin limit <$1k | 65-47 | 58.0 | 8.9 | 17.8 |  |
-| money_delta+pin_value | close | pin limit <$1k | 30-10 | 75.0 | 25.3 | 42.9 |  |
-| pin_value+rlm_quiet | close | pin limit <$1k | 26-10 | 72.2 | 22.6 | 38.1 |  |
-| pin_value+rlm_ratio | close | pin limit <$1k | 22-10 | 68.8 | 19.2 | 31.2 |  |
-| pin_value+sharp_gap | close | pin limit <$1k | 79-57 | 58.1 | 8.1 | 10.4 |  |
-| money_level+sharp_gap | close | pin limit <$1k | 89-82 | 52.0 | 1.6 | -1.5 |  |
-| pin_rlm+pin_value | close | pin limit <$1k | 19-10 | 65.5 | 16.0 | 25.2 |  |
-| money_delta+money_level | close | pin limit <$1k | 10-16 | 38.5 | -11.2 | -26.2 |  |
-| money_level+pin_rlm | close | pin limit <$1k | 10-9 | 52.6 | 3.0 | 0.5 |  |
-| money_level+rlm_ratio | close | pin limit <$1k | 15-14 | 51.7 | 2.0 | -1.1 |  |
-| rlm_quiet | early | 1-3k bets | 2-2 | 50.0 | 6.2 | -2.3 | 0.28 |
+| consensus_gap+follow_move | close | pin limit <$1k | 20-11 | 64.5 | 15.0 | 22.4 |  |
+| consensus_gap+money_level | close | pin limit <$1k | 22-24 | 47.8 | -2.5 | -10.1 |  |
+| consensus_gap+money_moving | close | pin limit <$1k | 23-24 | 48.9 | -0.2 | -6.6 |  |
+| consensus_gap+pin_value | close | pin limit <$1k | 35-30 | 53.8 | 4.1 | 1.9 |  |
+| follow_move+money_level | close | pin limit <$1k | 87-84 | 50.9 | 0.3 | -4.2 |  |
+| follow_move+money_moving | close | pin limit <$1k | 107-92 | 53.8 | 4.0 | 6.6 |  |
+| follow_move+pin_value | close | pin limit <$1k | 65-42 | 60.7 | 10.4 | 15.4 |  |
+| money_level+money_moving | close | pin limit <$1k | 89-85 | 51.1 | 0.8 | -2.8 |  |
+| money_level+pin_value | close | pin limit <$1k | 87-72 | 54.7 | 4.3 | 3.4 |  |
+| money_moving+pin_value | close | pin limit <$1k | 78-54 | 59.1 | 9.1 | 12.4 |  |
+| follow_move+pin_move | close | pin limit <$1k | 97-94 | 50.8 | 0.9 | 0.9 |  |
+| money_level+pin_move | close | pin limit <$1k | 76-75 | 50.3 | -0.0 | -4.5 |  |
+| money_moving+sharp_gap | close | pin limit <$1k | 188-159 | 54.2 | 4.4 | 5.7 |  |
+| pin_move+pin_value | close | pin limit <$1k | 75-58 | 56.4 | 6.1 | 7.0 |  |
+| follow_move+rlm_quiet | close | pin limit <$1k | 75-65 | 53.6 | 4.2 | 8.3 |  |
+| money_moving+pin_move | close | pin limit <$1k | 91-74 | 55.2 | 5.4 | 9.8 |  |
+| consensus_gap+money_delta | close | pin limit <$1k | 12-6 | 66.7 | 17.9 | 27.6 |  |
+| consensus_gap+pin_move | close | pin limit <$1k | 21-18 | 53.8 | 4.3 | 2.2 |  |
+| consensus_gap+pin_rlm | close | pin limit <$1k | 6-3 | 66.7 | 19.3 | 28.3 |  |
+| consensus_gap+rlm_quiet | close | pin limit <$1k | 8-3 | 72.7 | 24.8 | 39.7 |  |
+| consensus_gap+rlm_ratio | close | pin limit <$1k | 7-4 | 63.6 | 15.8 | 22.3 |  |
+| consensus_gap+sharp_gap | close | pin limit <$1k | 24-26 | 48.0 | -1.2 | -8.4 |  |
+| follow_move+money_delta | close | pin limit <$1k | 38-32 | 54.3 | 4.9 | 4.4 |  |
+| follow_move+pin_rlm | close | pin limit <$1k | 38-28 | 57.6 | 8.6 | 21.4 |  |
+| follow_move+rlm_ratio | close | pin limit <$1k | 65-49 | 57.0 | 7.7 | 15.8 |  |
+| follow_move+sharp_gap | close | pin limit <$1k | 111-93 | 54.4 | 4.5 | 7.3 |  |
+| money_delta+money_moving | close | pin limit <$1k | 65-48 | 57.5 | 8.0 | 10.5 |  |
+| money_delta+pin_move | close | pin limit <$1k | 32-26 | 55.2 | 5.8 | 5.9 |  |
+| money_delta+pin_rlm | close | pin limit <$1k | 23-19 | 54.8 | 5.7 | 5.4 |  |
+| money_delta+rlm_quiet | close | pin limit <$1k | 26-14 | 65.0 | 15.9 | 25.4 |  |
+| money_delta+rlm_ratio | close | pin limit <$1k | 32-27 | 54.2 | 5.0 | 4.5 |  |
+| money_delta+sharp_gap | close | pin limit <$1k | 64-48 | 57.1 | 7.7 | 9.8 |  |
+| money_moving+pin_rlm | close | pin limit <$1k | 48-34 | 58.5 | 9.4 | 21.3 |  |
+| money_moving+rlm_quiet | close | pin limit <$1k | 50-34 | 59.5 | 10.4 | 23.1 |  |
+| money_moving+rlm_ratio | close | pin limit <$1k | 62-47 | 56.9 | 7.6 | 15.9 |  |
+| pin_move+pin_rlm | close | pin limit <$1k | 49-35 | 58.3 | 9.2 | 20.7 |  |
+| pin_move+rlm_quiet | close | pin limit <$1k | 40-32 | 55.6 | 6.5 | 16.9 |  |
+| pin_move+rlm_ratio | close | pin limit <$1k | 39-31 | 55.7 | 6.7 | 17.3 |  |
+| pin_move+sharp_gap | close | pin limit <$1k | 88-74 | 54.3 | 4.6 | 8.3 |  |
+| pin_rlm+rlm_quiet | close | pin limit <$1k | 24-16 | 60.0 | 11.5 | 33.4 |  |
+| pin_rlm+rlm_ratio | close | pin limit <$1k | 38-28 | 57.6 | 8.6 | 21.4 |  |
+| pin_rlm+sharp_gap | close | pin limit <$1k | 49-35 | 58.3 | 9.2 | 20.7 |  |
+| rlm_quiet+rlm_ratio | close | pin limit <$1k | 45-31 | 59.2 | 10.2 | 23.4 |  |
+| rlm_quiet+sharp_gap | close | pin limit <$1k | 51-36 | 58.6 | 9.5 | 21.0 |  |
+| rlm_ratio+sharp_gap | close | pin limit <$1k | 65-49 | 57.0 | 7.7 | 15.8 |  |
+| money_delta+pin_value | close | pin limit <$1k | 31-11 | 73.8 | 24.0 | 40.8 |  |
+| pin_value+rlm_quiet | close | pin limit <$1k | 26-10 | 72.2 | 22.5 | 38.1 |  |
+| pin_value+rlm_ratio | close | pin limit <$1k | 22-11 | 66.7 | 17.0 | 27.2 |  |
+| pin_value+sharp_gap | close | pin limit <$1k | 80-58 | 58.0 | 8.0 | 10.2 |  |
+| money_level+sharp_gap | close | pin limit <$1k | 89-83 | 51.7 | 1.3 | -2.1 |  |
+| pin_rlm+pin_value | close | pin limit <$1k | 19-10 | 65.5 | 15.9 | 25.2 |  |
+| money_delta+money_level | close | pin limit <$1k | 10-17 | 37.0 | -12.7 | -29.0 |  |
+| money_level+pin_rlm | close | pin limit <$1k | 10-9 | 52.6 | 2.9 | 0.5 |  |
+| money_level+rlm_ratio | close | pin limit <$1k | 15-15 | 50.0 | 0.2 | -4.4 |  |
+| rlm_quiet | early | 1-3k bets | 2-2 | 50.0 | 6.1 | -2.3 | 0.28 |
 | rlm_quiet | early | <1k bets | 48-66 | 42.1 | 4.8 | 15.0 | 0.31 |
 | rlm_quiet | early | first seen late | 2-5 | 28.6 | -17.9 | -45.8 | 1.11 |
-| rlm_quiet | early | pin $1-2k | 4-5 | 44.4 | 8.9 | -2.2 | -0.09 |
-| rlm_quiet | early | pin limit <$1k | 5-6 | 45.5 | -2.7 | -12.8 | 0.01 |
+| rlm_quiet | early | pin $1-2k | 4-5 | 44.4 | 9.0 | -2.2 | -0.09 |
+| rlm_quiet | early | pin limit <$1k | 5-6 | 45.5 | -2.8 | -12.8 | 0.01 |
 | pin_move | early | 1-3k bets | 0-4 | 0.0 | -51.1 | -100.0 | 0.57 |
 | pin_move | early | <1k bets | 22-30 | 42.3 | -9.2 | -18.9 | 0.12 |
 | pin_move | early | first seen late | 3-2 | 60.0 | 6.4 | 14.6 | 0.38 |
 | pin_move | early | pin $1-2k | 9-17 | 34.6 | -19.8 | -33.6 | 0.32 |
-| pin_move | early | pin limit <$1k | 13-20 | 39.4 | -10.2 | -24.5 | 0.3 |
-| money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
-| money_delta | early | <1k bets | 6-6 | 50.0 | 12.2 | 19.5 | 2.36 |
-| money_delta | early | first seen late | 2-1 | 66.7 | 31.6 | 173.3 | -0.53 |
-| money_delta | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | 1.5 |
-| money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.2 | 44.5 | 0.25 |
-| pin_rlm | early | 1-3k bets | 0-3 | 0.0 | -42.9 | -100.0 | 0.8 |
-| pin_rlm | early | <1k bets | 0-4 | 0.0 | -39.3 | -100.0 | 0.25 |
+| pin_move | early | pin limit <$1k | 13-20 | 39.4 | -10.1 | -24.5 | 0.3 |
+| money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
+| money_delta | early | <1k bets | 6-6 | 50.0 | 12.3 | 19.5 | 2.36 |
+| money_delta | early | first seen late | 2-1 | 66.7 | 31.7 | 173.3 | -0.53 |
+| money_delta | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | 1.5 |
+| money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.1 | 44.5 | 0.25 |
+| pin_rlm | early | 1-3k bets | 0-3 | 0.0 | -42.8 | -100.0 | 0.8 |
+| pin_rlm | early | <1k bets | 0-4 | 0.0 | -39.2 | -100.0 | 0.25 |
 | pin_rlm | early | first seen late | 1-1 | 50.0 | 11.8 | 0.0 | -1.35 |
 | pin_rlm | early | pin $1-2k | 0-4 | 0.0 | -50.0 | -100.0 | 0.68 |
-| pin_rlm | early | pin limit <$1k | 0-3 | 0.0 | -28.6 | -100.0 | 0.23 |
+| pin_rlm | early | pin limit <$1k | 0-3 | 0.0 | -28.5 | -100.0 | 0.23 |
 | follow_move | early | 1-3k bets | 12-3 | 80.0 | 31.8 | 48.0 | 0.21 |
-| follow_move | early | <1k bets | 810-741 | 52.2 | 2.4 | -0.6 | 0.05 |
+| follow_move | early | <1k bets | 818-751 | 52.1 | 2.3 | -0.9 | 0.04 |
 | follow_move | early | first seen late | 38-32 | 54.3 | 4.0 | -6.5 | 0.45 |
 | follow_move | early | pin $1-2k | 30-29 | 50.8 | 4.4 | 0.3 | -0.63 |
 | follow_move | early | pin limit <$1k | 41-34 | 54.7 | 5.3 | 5.5 | -0.12 |
 | rlm_ratio | early | 1-3k bets | 2-2 | 50.0 | 11.0 | -0.8 | -0.03 |
 | rlm_ratio | early | <1k bets | 25-27 | 48.1 | 10.5 | 60.2 | 0.24 |
-| rlm_ratio | early | first seen late | 2-5 | 28.6 | -9.1 | -44.7 | 1.51 |
+| rlm_ratio | early | first seen late | 2-5 | 28.6 | -8.9 | -44.7 | 1.51 |
 | rlm_ratio | early | pin $1-2k | 0-3 | 0.0 | -50.7 | -100.0 | -0.93 |
 | rlm_ratio | early | pin limit <$1k | 6-3 | 66.7 | 26.5 | 32.9 | -0.04 |
 | money_level | early | 1-3k bets | 11-4 | 73.3 | 19.0 | 29.9 | 0.29 |
-| money_level | early | <1k bets | 165-110 | 60.0 | 1.5 | -4.5 | -0.12 |
+| money_level | early | <1k bets | 166-110 | 60.1 | 1.6 | -4.4 | -0.13 |
 | money_level | early | first seen late | 15-8 | 65.2 | 11.5 | 21.8 | 0.17 |
-| money_level | early | pin $1-2k | 11-9 | 55.0 | -5.7 | -10.1 | -0.24 |
-| money_level | early | pin limit <$1k | 26-15 | 63.4 | 13.9 | 19.2 | 0.17 |
-| sharp_gap | early | 1-3k bets | 6-9 | 40.0 | -5.3 | -22.6 | 0.03 |
+| money_level | early | pin $1-2k | 11-9 | 55.0 | -5.8 | -10.1 | -0.24 |
+| money_level | early | pin limit <$1k | 26-15 | 63.4 | 14.0 | 19.2 | 0.17 |
+| sharp_gap | early | 1-3k bets | 6-9 | 40.0 | -5.2 | -22.6 | 0.03 |
 | sharp_gap | early | <1k bets | 135-114 | 54.2 | 4.2 | 8.4 | 0.07 |
-| sharp_gap | early | first seen late | 10-13 | 43.5 | 2.8 | 0.8 | 0.14 |
-| sharp_gap | early | pin $1-2k | 8-12 | 40.0 | -16.6 | -37.6 | -0.21 |
+| sharp_gap | early | first seen late | 10-13 | 43.5 | 2.9 | 0.8 | 0.14 |
+| sharp_gap | early | pin $1-2k | 8-12 | 40.0 | -16.7 | -37.6 | -0.21 |
 | sharp_gap | early | pin limit <$1k | 17-20 | 45.9 | -0.8 | -11.0 | 0.33 |
 | money_moving | early | 1-3k bets | 5-6 | 45.5 | -8.9 | -22.9 | 0.25 |
 | money_moving | early | <1k bets | 97-78 | 55.4 | 6.5 | 18.7 | 0.42 |
@@ -3332,23 +3332,23 @@ on with the games testing it. Use the forward table for any decision.
 | pin_value | early | <1k bets | 36-44 | 45.0 | -5.1 | -15.0 | 0.18 |
 | pin_value | early | first seen late | 5-8 | 38.5 | -11.2 | -27.9 | 0.08 |
 | pin_value | early | pin $1-2k | 9-20 | 31.0 | -19.1 | -41.9 | 0.33 |
-| pin_value | early | pin limit <$1k | 30-27 | 52.6 | 2.5 | -0.3 | 0.05 |
-| book_lag | early | <1k bets | 0-1 | 0.0 | -49.5 | -100.0 | -3.0 |
-| consensus_gap | early | 1-3k bets | 5-2 | 71.4 | 15.4 | 13.5 | 0.8 |
-| consensus_gap | early | <1k bets | 410-384 | 51.6 | -1.1 | -7.4 | 0.49 |
-| consensus_gap | early | first seen late | 24-26 | 48.0 | -6.4 | -21.4 | 0.02 |
+| pin_value | early | pin limit <$1k | 30-27 | 52.6 | 2.6 | -0.3 | 0.05 |
+| book_lag | early | <1k bets | 0-1 | 0.0 | -49.6 | -100.0 | -3.0 |
+| consensus_gap | early | 1-3k bets | 5-2 | 71.4 | 15.3 | 13.5 | 0.8 |
+| consensus_gap | early | <1k bets | 415-389 | 51.6 | -1.1 | -7.5 | 0.49 |
+| consensus_gap | early | first seen late | 24-26 | 48.0 | -6.5 | -21.4 | 0.02 |
 | consensus_gap | early | pin $1-2k | 19-16 | 54.3 | 0.4 | -2.1 | 0.31 |
 | consensus_gap | early | pin limit <$1k | 17-13 | 56.7 | 5.9 | 3.6 | 0.23 |
-| follow_move+money_level | early | 1-3k bets | 9-1 | 90.0 | 38.1 | 63.9 | 0.4 |
-| follow_move+sharp_gap | early | 1-3k bets | 6-3 | 66.7 | 22.1 | 29.0 | 0.21 |
+| follow_move+money_level | early | 1-3k bets | 9-1 | 90.0 | 38.2 | 63.9 | 0.4 |
+| follow_move+sharp_gap | early | 1-3k bets | 6-3 | 66.7 | 22.2 | 29.0 | 0.21 |
 | money_level+sharp_gap | early | 1-3k bets | 5-3 | 62.5 | 12.9 | 21.2 | 0.31 |
-| consensus_gap+money_moving | early | 1-3k bets | 3-1 | 75.0 | 19.8 | 15.8 | -0.23 |
-| consensus_gap+follow_move | early | 1-3k bets | 3-0 | 100.0 | 42.9 | 61.8 | 1.33 |
+| consensus_gap+money_moving | early | 1-3k bets | 3-1 | 75.0 | 19.7 | 15.8 | -0.23 |
+| consensus_gap+follow_move | early | 1-3k bets | 3-0 | 100.0 | 42.8 | 61.8 | 1.33 |
 | consensus_gap+money_level | early | 1-3k bets | 5-0 | 100.0 | 41.3 | 58.9 | 0.52 |
-| follow_move+rlm_quiet | early | 1-3k bets | 2-2 | 50.0 | 6.2 | -2.3 | 0.28 |
+| follow_move+rlm_quiet | early | 1-3k bets | 2-2 | 50.0 | 6.1 | -2.3 | 0.28 |
 | money_level+money_moving | early | 1-3k bets | 5-3 | 62.5 | 6.7 | 6.1 | 0.1 |
 | money_level+pin_move | early | 1-3k bets | 0-2 | 0.0 | -61.8 | -100.0 | 1.35 |
-| money_level+pin_value | early | 1-3k bets | 2-1 | 66.7 | 15.0 | 27.4 | 0.0 |
+| money_level+pin_value | early | 1-3k bets | 2-1 | 66.7 | 15.1 | 27.4 | 0.0 |
 | money_moving+pin_move | early | 1-3k bets | 0-3 | 0.0 | -58.6 | -100.0 | 0.9 |
 | money_moving+pin_value | early | 1-3k bets | 0-1 | 0.0 | -52.2 | -100.0 | 1.0 |
 | money_moving+sharp_gap | early | 1-3k bets | 2-3 | 40.0 | -10.4 | -20.6 | 0.7 |
@@ -3356,144 +3356,144 @@ on with the games testing it. Use the forward table for any decision.
 | pin_move+sharp_gap | early | 1-3k bets | 0-3 | 0.0 | -50.7 | -100.0 | 0.77 |
 | pin_value+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -52.2 | -100.0 | 1.0 |
 | follow_move+money_moving | early | 1-3k bets | 4-1 | 80.0 | 29.9 | 45.3 | 0.1 |
-| money_level+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -71.4 | -100.0 | 1.7 |
-| money_moving+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -71.4 | -100.0 | 1.7 |
+| money_level+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -71.5 | -100.0 | 1.7 |
+| money_moving+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -71.5 | -100.0 | 1.7 |
 | pin_move+pin_rlm | early | 1-3k bets | 0-2 | 0.0 | -50.0 | -100.0 | 0.65 |
-| pin_rlm+sharp_gap | early | 1-3k bets | 0-3 | 0.0 | -42.9 | -100.0 | 0.8 |
+| pin_rlm+sharp_gap | early | 1-3k bets | 0-3 | 0.0 | -42.8 | -100.0 | 0.8 |
 | follow_move+pin_value | early | 1-3k bets | 1-0 | 100.0 | 47.8 | 95.2 | -1.0 |
-| consensus_gap+pin_value | early | 1-3k bets | 1-0 | 100.0 | 49.5 | 87.0 | 0.0 |
-| follow_move+money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
+| consensus_gap+pin_value | early | 1-3k bets | 1-0 | 100.0 | 49.6 | 87.0 | 0.0 |
+| follow_move+money_delta | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
 | follow_move+rlm_ratio | early | 1-3k bets | 2-2 | 50.0 | 11.0 | -0.8 | -0.03 |
-| money_delta+money_moving | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
-| money_delta+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
-| money_delta+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
-| money_delta+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
-| money_moving+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.5 | -100.0 | 0.0 |
+| money_delta+money_moving | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
+| money_delta+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
+| money_delta+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
+| money_delta+sharp_gap | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
+| money_moving+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -49.6 | -100.0 | 0.0 |
 | money_moving+rlm_ratio | early | 1-3k bets | 1-1 | 50.0 | 11.0 | 3.0 | -1.1 |
 | rlm_quiet+rlm_ratio | early | 1-3k bets | 1-2 | 33.3 | -9.2 | -36.4 | 0.7 |
 | rlm_quiet+sharp_gap | early | 1-3k bets | 1-2 | 33.3 | -9.2 | -36.4 | 0.7 |
 | rlm_ratio+sharp_gap | early | 1-3k bets | 2-2 | 50.0 | 11.0 | -0.8 | -0.03 |
-| consensus_gap+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 71.4 | 106.0 | -2.2 |
+| consensus_gap+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 71.5 | 106.0 | -2.2 |
 | consensus_gap+sharp_gap | early | 1-3k bets | 1-1 | 50.0 | 11.0 | 3.0 | -0.6 |
-| money_level+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 71.4 | 106.0 | -2.2 |
-| follow_move+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -28.6 | -100.0 | 1.1 |
-| pin_rlm+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -28.6 | -100.0 | 1.1 |
-| pin_rlm+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -28.6 | -100.0 | 1.1 |
-| follow_move+money_level | early | <1k bets | 71-30 | 70.3 | 11.5 | 10.6 | 0.16 |
+| money_level+rlm_ratio | early | 1-3k bets | 1-0 | 100.0 | 71.5 | 106.0 | -2.2 |
+| follow_move+pin_rlm | early | 1-3k bets | 0-1 | 0.0 | -28.5 | -100.0 | 1.1 |
+| pin_rlm+rlm_quiet | early | 1-3k bets | 0-1 | 0.0 | -28.5 | -100.0 | 1.1 |
+| pin_rlm+rlm_ratio | early | 1-3k bets | 0-1 | 0.0 | -28.5 | -100.0 | 1.1 |
+| follow_move+money_level | early | <1k bets | 72-30 | 70.6 | 11.6 | 10.8 | 0.12 |
 | follow_move+sharp_gap | early | <1k bets | 65-47 | 58.0 | 9.6 | 27.9 | 0.24 |
 | money_level+sharp_gap | early | <1k bets | 96-61 | 61.1 | 4.8 | -1.1 | -0.06 |
 | follow_move+money_moving | early | <1k bets | 46-35 | 56.8 | 9.4 | 39.1 | 0.59 |
 | money_level+money_moving | early | <1k bets | 54-32 | 62.8 | 8.0 | 9.4 | 0.41 |
-| consensus_gap+money_level | early | <1k bets | 48-33 | 59.3 | -4.5 | -15.1 | -0.11 |
+| consensus_gap+money_level | early | <1k bets | 48-33 | 59.3 | -4.6 | -15.1 | -0.11 |
 | follow_move+rlm_quiet | early | <1k bets | 48-66 | 42.1 | 4.8 | 15.0 | 0.31 |
 | follow_move+rlm_ratio | early | <1k bets | 25-27 | 48.1 | 10.5 | 60.2 | 0.24 |
-| rlm_quiet+rlm_ratio | early | <1k bets | 18-18 | 50.0 | 14.4 | 80.5 | -0.11 |
-| rlm_quiet+sharp_gap | early | <1k bets | 21-24 | 46.7 | 9.6 | 57.5 | 0.1 |
+| rlm_quiet+rlm_ratio | early | <1k bets | 18-18 | 50.0 | 14.5 | 80.5 | -0.11 |
+| rlm_quiet+sharp_gap | early | <1k bets | 21-24 | 46.7 | 9.7 | 57.5 | 0.1 |
 | rlm_ratio+sharp_gap | early | <1k bets | 25-27 | 48.1 | 10.5 | 60.2 | 0.24 |
-| consensus_gap+follow_move | early | <1k bets | 67-43 | 60.9 | 5.1 | 12.4 | 1.03 |
+| consensus_gap+follow_move | early | <1k bets | 68-45 | 60.2 | 4.3 | 10.4 | 0.98 |
 | money_moving+rlm_quiet | early | <1k bets | 18-20 | 47.4 | 8.1 | 61.9 | 0.62 |
-| money_moving+rlm_ratio | early | <1k bets | 15-11 | 57.7 | 22.5 | 128.7 | 1.38 |
+| money_moving+rlm_ratio | early | <1k bets | 15-11 | 57.7 | 22.6 | 128.7 | 1.38 |
 | money_moving+sharp_gap | early | <1k bets | 60-47 | 56.1 | 9.3 | 34.1 | 0.47 |
-| consensus_gap+money_moving | early | <1k bets | 19-13 | 59.4 | 5.4 | 23.0 | 1.25 |
+| consensus_gap+money_moving | early | <1k bets | 19-13 | 59.4 | 5.3 | 23.0 | 1.25 |
 | consensus_gap+sharp_gap | early | <1k bets | 32-26 | 55.2 | -2.2 | -4.1 | -0.02 |
-| money_level+rlm_ratio | early | <1k bets | 6-9 | 40.0 | -1.6 | 9.1 | 1.16 |
+| money_level+rlm_ratio | early | <1k bets | 6-9 | 40.0 | -1.5 | 9.1 | 1.16 |
 | follow_move+pin_move | early | <1k bets | 11-16 | 40.7 | -9.2 | -18.6 | 0.13 |
 | follow_move+money_delta | early | <1k bets | 5-3 | 62.5 | 22.8 | 55.4 | 1.85 |
 | money_delta+money_level | early | <1k bets | 1-3 | 25.0 | -14.0 | -52.3 | 1.68 |
-| money_delta+money_moving | early | <1k bets | 6-6 | 50.0 | 12.2 | 19.5 | 2.36 |
-| money_delta+rlm_ratio | early | <1k bets | 3-3 | 50.0 | 14.4 | 42.6 | 2.47 |
-| money_delta+sharp_gap | early | <1k bets | 4-6 | 40.0 | 5.1 | 4.7 | 2.83 |
-| follow_move+pin_value | early | <1k bets | 10-8 | 55.6 | 5.4 | 5.9 | -0.44 |
+| money_delta+money_moving | early | <1k bets | 6-6 | 50.0 | 12.3 | 19.5 | 2.36 |
+| money_delta+rlm_ratio | early | <1k bets | 3-3 | 50.0 | 14.5 | 42.6 | 2.47 |
+| money_delta+sharp_gap | early | <1k bets | 4-6 | 40.0 | 5.2 | 4.7 | 2.83 |
+| follow_move+pin_value | early | <1k bets | 10-8 | 55.6 | 5.5 | 5.9 | -0.44 |
 | consensus_gap+pin_move | early | <1k bets | 6-4 | 60.0 | 3.7 | 10.2 | 0.4 |
 | consensus_gap+pin_value | early | <1k bets | 16-14 | 53.3 | 4.5 | 0.2 | 0.22 |
-| money_level+pin_move | early | <1k bets | 4-5 | 44.4 | -5.7 | -22.5 | -0.69 |
-| money_level+pin_value | early | <1k bets | 5-6 | 45.5 | -6.4 | -13.6 | 0.7 |
+| money_level+pin_move | early | <1k bets | 4-5 | 44.4 | -5.6 | -22.5 | -0.69 |
+| money_level+pin_value | early | <1k bets | 5-6 | 45.5 | -6.3 | -13.6 | 0.7 |
 | pin_move+pin_value | early | <1k bets | 8-14 | 36.4 | -14.3 | -30.7 | 0.37 |
-| money_moving+pin_value | early | <1k bets | 5-3 | 62.5 | 9.8 | 19.9 | 1.09 |
+| money_moving+pin_value | early | <1k bets | 5-3 | 62.5 | 9.7 | 19.9 | 1.09 |
 | pin_value+sharp_gap | early | <1k bets | 1-6 | 14.3 | -38.5 | -72.7 | 0.96 |
-| consensus_gap+money_delta | early | <1k bets | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
+| consensus_gap+money_delta | early | <1k bets | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
 | consensus_gap+rlm_ratio | early | <1k bets | 2-0 | 100.0 | 61.0 | 505.4 | 1.4 |
-| money_delta+pin_value | early | <1k bets | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
-| pin_value+rlm_ratio | early | <1k bets | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
-| follow_move+pin_rlm | early | <1k bets | 0-3 | 0.0 | -42.9 | -100.0 | -0.93 |
+| money_delta+pin_value | early | <1k bets | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
+| pin_value+rlm_ratio | early | <1k bets | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
+| follow_move+pin_rlm | early | <1k bets | 0-3 | 0.0 | -42.8 | -100.0 | -0.93 |
 | money_level+pin_rlm | early | <1k bets | 0-2 | 0.0 | -50.0 | -100.0 | 0.75 |
-| pin_rlm+rlm_ratio | early | <1k bets | 0-3 | 0.0 | -42.9 | -100.0 | -0.93 |
-| pin_rlm+sharp_gap | early | <1k bets | 0-4 | 0.0 | -39.3 | -100.0 | 0.25 |
-| pin_move+sharp_gap | early | <1k bets | 1-6 | 14.3 | -29.8 | -83.3 | -0.1 |
-| money_delta+rlm_quiet | early | <1k bets | 3-2 | 60.0 | 26.7 | 71.2 | 2.36 |
-| consensus_gap+rlm_quiet | early | <1k bets | 3-1 | 75.0 | 35.7 | 267.1 | 1.0 |
+| pin_rlm+rlm_ratio | early | <1k bets | 0-3 | 0.0 | -42.8 | -100.0 | -0.93 |
+| pin_rlm+sharp_gap | early | <1k bets | 0-4 | 0.0 | -39.2 | -100.0 | 0.25 |
+| pin_move+sharp_gap | early | <1k bets | 1-6 | 14.3 | -29.7 | -83.3 | -0.1 |
+| money_delta+rlm_quiet | early | <1k bets | 3-2 | 60.0 | 26.8 | 71.2 | 2.36 |
+| consensus_gap+rlm_quiet | early | <1k bets | 3-1 | 75.0 | 35.8 | 267.1 | 1.0 |
 | money_moving+pin_move | early | <1k bets | 4-2 | 66.7 | 16.7 | 28.2 | -0.17 |
-| pin_move+pin_rlm | early | <1k bets | 0-3 | 0.0 | -28.6 | -100.0 | -0.17 |
-| pin_move+rlm_ratio | early | <1k bets | 0-2 | 0.0 | -28.6 | -100.0 | -2.15 |
+| pin_move+pin_rlm | early | <1k bets | 0-3 | 0.0 | -28.5 | -100.0 | -0.17 |
+| pin_move+rlm_ratio | early | <1k bets | 0-2 | 0.0 | -28.5 | -100.0 | -2.15 |
 | pin_value+rlm_quiet | early | <1k bets | 1-1 | 50.0 | 0.0 | -4.5 | -1.0 |
 | pin_move+rlm_quiet | early | <1k bets | 1-2 | 33.3 | -10.4 | -36.4 | -2.1 |
-| pin_rlm+rlm_quiet | early | <1k bets | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
-| book_lag+consensus_gap | early | <1k bets | 0-1 | 0.0 | -49.5 | -100.0 | -3.0 |
+| pin_rlm+rlm_quiet | early | <1k bets | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
+| book_lag+consensus_gap | early | <1k bets | 0-1 | 0.0 | -49.6 | -100.0 | -3.0 |
 | money_delta+pin_move | early | <1k bets | 1-0 | 100.0 | 47.8 | 90.9 | 0.0 |
 | follow_move+rlm_quiet | early | first seen late | 2-5 | 28.6 | -17.9 | -45.8 | 1.11 |
-| money_level+money_moving | early | first seen late | 11-3 | 78.6 | 27.3 | 55.5 | 0.04 |
+| money_level+money_moving | early | first seen late | 11-3 | 78.6 | 27.2 | 55.5 | 0.04 |
 | money_level+sharp_gap | early | first seen late | 8-6 | 57.1 | 11.8 | 33.2 | 0.28 |
 | money_moving+sharp_gap | early | first seen late | 8-5 | 61.5 | 21.7 | 49.2 | 0.01 |
 | follow_move+pin_move | early | first seen late | 3-2 | 60.0 | 6.4 | 14.6 | 0.38 |
-| follow_move+pin_value | early | first seen late | 2-2 | 50.0 | 0.1 | -7.1 | 0.0 |
-| follow_move+sharp_gap | early | first seen late | 5-7 | 41.7 | -2.6 | -28.1 | 0.97 |
-| pin_move+pin_value | early | first seen late | 1-2 | 33.3 | -16.3 | -38.4 | 0.0 |
+| follow_move+pin_value | early | first seen late | 2-2 | 50.0 | 0.2 | -7.1 | 0.0 |
+| follow_move+sharp_gap | early | first seen late | 5-7 | 41.7 | -2.5 | -28.1 | 0.97 |
+| pin_move+pin_value | early | first seen late | 1-2 | 33.3 | -16.2 | -38.4 | 0.0 |
 | pin_move+rlm_quiet | early | first seen late | 1-1 | 50.0 | -11.0 | -5.8 | 0.95 |
-| pin_move+sharp_gap | early | first seen late | 2-2 | 50.0 | 0.8 | -3.8 | 0.0 |
-| pin_value+rlm_quiet | early | first seen late | 0-1 | 0.0 | -50.5 | -100.0 | 0.0 |
-| pin_value+sharp_gap | early | first seen late | 2-2 | 50.0 | 0.1 | -7.1 | 0.0 |
-| rlm_quiet+sharp_gap | early | first seen late | 0-3 | 0.0 | -35.9 | -100.0 | 2.3 |
-| consensus_gap+money_delta | early | first seen late | 0-1 | 0.0 | -28.6 | -100.0 | -2.7 |
+| pin_move+sharp_gap | early | first seen late | 2-2 | 50.0 | 0.9 | -3.8 | 0.0 |
+| pin_value+rlm_quiet | early | first seen late | 0-1 | 0.0 | -50.4 | -100.0 | 0.0 |
+| pin_value+sharp_gap | early | first seen late | 2-2 | 50.0 | 0.2 | -7.1 | 0.0 |
+| rlm_quiet+sharp_gap | early | first seen late | 0-3 | 0.0 | -35.8 | -100.0 | 2.3 |
+| consensus_gap+money_delta | early | first seen late | 0-1 | 0.0 | -28.5 | -100.0 | -2.7 |
 | consensus_gap+money_moving | early | first seen late | 2-1 | 66.7 | 17.4 | 2.7 | -0.5 |
-| consensus_gap+pin_rlm | early | first seen late | 0-1 | 0.0 | -28.6 | -100.0 | -2.7 |
-| consensus_gap+sharp_gap | early | first seen late | 2-2 | 50.0 | 11.1 | -7.1 | 0.27 |
+| consensus_gap+pin_rlm | early | first seen late | 0-1 | 0.0 | -28.5 | -100.0 | -2.7 |
+| consensus_gap+sharp_gap | early | first seen late | 2-2 | 50.0 | 11.2 | -7.1 | 0.27 |
 | follow_move+money_level | early | first seen late | 9-5 | 64.3 | 8.5 | -2.7 | 0.84 |
-| money_delta+money_moving | early | first seen late | 2-1 | 66.7 | 31.6 | 173.3 | -0.53 |
+| money_delta+money_moving | early | first seen late | 2-1 | 66.7 | 31.7 | 173.3 | -0.53 |
 | money_delta+pin_rlm | early | first seen late | 1-1 | 50.0 | 11.8 | 0.0 | -1.35 |
-| money_delta+sharp_gap | early | first seen late | 2-1 | 66.7 | 31.6 | 173.3 | -0.53 |
+| money_delta+sharp_gap | early | first seen late | 2-1 | 66.7 | 31.7 | 173.3 | -0.53 |
 | money_moving+pin_rlm | early | first seen late | 1-1 | 50.0 | 11.8 | 0.0 | -1.35 |
 | pin_rlm+sharp_gap | early | first seen late | 1-1 | 50.0 | 11.8 | 0.0 | -1.35 |
-| consensus_gap+follow_move | early | first seen late | 6-5 | 54.5 | -3.0 | -11.5 | 1.12 |
-| consensus_gap+money_level | early | first seen late | 4-1 | 80.0 | 17.5 | 25.1 | -0.2 |
-| consensus_gap+pin_move | early | first seen late | 2-0 | 100.0 | 40.4 | 86.6 | 0.95 |
-| consensus_gap+pin_value | early | first seen late | 3-5 | 37.5 | -11.6 | -30.6 | 0.5 |
+| consensus_gap+follow_move | early | first seen late | 6-5 | 54.5 | -3.1 | -11.5 | 1.12 |
+| consensus_gap+money_level | early | first seen late | 4-1 | 80.0 | 17.4 | 25.1 | -0.2 |
+| consensus_gap+pin_move | early | first seen late | 2-0 | 100.0 | 40.3 | 86.6 | 0.95 |
+| consensus_gap+pin_value | early | first seen late | 3-5 | 37.5 | -11.5 | -30.6 | 0.5 |
 | follow_move+money_moving | early | first seen late | 6-3 | 66.7 | 14.8 | -3.7 | 1.02 |
-| money_level+pin_move | early | first seen late | 2-1 | 66.7 | 17.9 | 28.2 | 0.0 |
-| money_level+pin_value | early | first seen late | 2-1 | 66.7 | 17.0 | 23.9 | 0.0 |
+| money_level+pin_move | early | first seen late | 2-1 | 66.7 | 18.0 | 28.2 | 0.0 |
+| money_level+pin_value | early | first seen late | 2-1 | 66.7 | 17.1 | 23.9 | 0.0 |
 | money_moving+pin_move | early | first seen late | 2-0 | 100.0 | 52.2 | 92.3 | 0.0 |
 | money_moving+pin_value | early | first seen late | 1-0 | 100.0 | 52.2 | 84.7 | 0.0 |
-| consensus_gap+rlm_ratio | early | first seen late | 1-0 | 100.0 | 49.5 | 87.0 | 0.0 |
-| follow_move+rlm_ratio | early | first seen late | 2-5 | 28.6 | -9.1 | -44.7 | 1.51 |
-| money_level+rlm_ratio | early | first seen late | 2-3 | 40.0 | -1.2 | -22.6 | 0.74 |
-| pin_value+rlm_ratio | early | first seen late | 1-0 | 100.0 | 49.5 | 87.0 | 0.0 |
-| rlm_ratio+sharp_gap | early | first seen late | 2-5 | 28.6 | -9.1 | -44.7 | 1.51 |
+| consensus_gap+rlm_ratio | early | first seen late | 1-0 | 100.0 | 49.6 | 87.0 | 0.0 |
+| follow_move+rlm_ratio | early | first seen late | 2-5 | 28.6 | -8.9 | -44.7 | 1.51 |
+| money_level+rlm_ratio | early | first seen late | 2-3 | 40.0 | -1.1 | -22.6 | 0.74 |
+| pin_value+rlm_ratio | early | first seen late | 1-0 | 100.0 | 49.6 | 87.0 | 0.0 |
+| rlm_ratio+sharp_gap | early | first seen late | 2-5 | 28.6 | -8.9 | -44.7 | 1.51 |
 | follow_move+money_delta | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | follow_move+pin_rlm | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | money_delta+money_level | early | first seen late | 2-0 | 100.0 | 61.8 | 310.0 | 0.55 |
 | money_delta+pin_move | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | money_delta+rlm_ratio | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | money_level+pin_rlm | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
-| money_moving+rlm_ratio | early | first seen late | 1-3 | 25.0 | -8.4 | -50.0 | 2.62 |
+| money_moving+rlm_ratio | early | first seen late | 1-3 | 25.0 | -8.3 | -50.0 | 2.62 |
 | pin_move+pin_rlm | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | pin_move+rlm_ratio | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
 | pin_rlm+rlm_ratio | early | first seen late | 1-0 | 100.0 | 52.2 | 100.0 | 0.0 |
-| consensus_gap+rlm_quiet | early | first seen late | 1-0 | 100.0 | 28.6 | 88.5 | 1.9 |
-| rlm_quiet+rlm_ratio | early | first seen late | 0-2 | 0.0 | -28.6 | -100.0 | 3.45 |
-| money_moving+rlm_quiet | early | first seen late | 0-1 | 0.0 | -28.6 | -100.0 | 7.8 |
+| consensus_gap+rlm_quiet | early | first seen late | 1-0 | 100.0 | 28.5 | 88.5 | 1.9 |
+| rlm_quiet+rlm_ratio | early | first seen late | 0-2 | 0.0 | -28.5 | -100.0 | 3.45 |
+| money_moving+rlm_quiet | early | first seen late | 0-1 | 0.0 | -28.5 | -100.0 | 7.8 |
 | pin_move+pin_value | early | pin $1-2k | 1-6 | 14.3 | -34.8 | -73.8 | 0.43 |
-| follow_move+rlm_quiet | early | pin $1-2k | 4-5 | 44.4 | 8.9 | -2.2 | -0.09 |
-| money_level+money_moving | early | pin $1-2k | 3-5 | 37.5 | -17.8 | -31.2 | 0.45 |
+| follow_move+rlm_quiet | early | pin $1-2k | 4-5 | 44.4 | 9.0 | -2.2 | -0.09 |
+| money_level+money_moving | early | pin $1-2k | 3-5 | 37.5 | -17.9 | -31.2 | 0.45 |
 | money_level+pin_value | early | pin $1-2k | 0-2 | 0.0 | -61.8 | -100.0 | 1.35 |
-| money_level+sharp_gap | early | pin $1-2k | 8-9 | 47.1 | -13.1 | -26.6 | -0.28 |
+| money_level+sharp_gap | early | pin $1-2k | 8-9 | 47.1 | -13.2 | -26.6 | -0.28 |
 | money_moving+pin_value | early | pin $1-2k | 0-3 | 0.0 | -58.6 | -100.0 | 1.23 |
 | money_moving+sharp_gap | early | pin $1-2k | 3-6 | 33.3 | -21.7 | -38.8 | 0.51 |
 | pin_value+sharp_gap | early | pin $1-2k | 0-3 | 0.0 | -58.6 | -100.0 | 1.23 |
 | consensus_gap+pin_value | early | pin $1-2k | 5-5 | 50.0 | 1.3 | -7.6 | 0.0 |
-| follow_move+money_level | early | pin $1-2k | 4-3 | 57.1 | -8.1 | -16.2 | -0.96 |
+| follow_move+money_level | early | pin $1-2k | 4-3 | 57.1 | -8.2 | -16.2 | -0.96 |
 | follow_move+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -50.0 | -100.0 | -1.4 |
 | follow_move+rlm_ratio | early | pin $1-2k | 0-3 | 0.0 | -50.7 | -100.0 | -0.93 |
-| follow_move+sharp_gap | early | pin $1-2k | 2-4 | 33.3 | -27.7 | -62.2 | -1.1 |
-| money_level+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -71.4 | -100.0 | 1.6 |
+| follow_move+sharp_gap | early | pin $1-2k | 2-4 | 33.3 | -27.8 | -62.2 | -1.1 |
+| money_level+pin_rlm | early | pin $1-2k | 0-2 | 0.0 | -71.5 | -100.0 | 1.6 |
 | money_level+rlm_ratio | early | pin $1-2k | 0-2 | 0.0 | -61.8 | -100.0 | 0.75 |
 | pin_rlm+rlm_ratio | early | pin $1-2k | 0-2 | 0.0 | -50.0 | -100.0 | -1.4 |
 | pin_rlm+sharp_gap | early | pin $1-2k | 0-4 | 0.0 | -50.0 | -100.0 | 0.68 |
@@ -3501,72 +3501,72 @@ on with the games testing it. Use the forward table for any decision.
 | consensus_gap+follow_move | early | pin $1-2k | 3-2 | 60.0 | 5.7 | 30.9 | -0.36 |
 | follow_move+pin_move | early | pin $1-2k | 3-8 | 27.3 | -24.3 | -39.4 | -0.41 |
 | follow_move+pin_value | early | pin $1-2k | 0-2 | 0.0 | -50.0 | -100.0 | 0.0 |
-| consensus_gap+money_level | early | pin $1-2k | 5-1 | 83.3 | 19.1 | 40.8 | -0.58 |
-| consensus_gap+sharp_gap | early | pin $1-2k | 4-1 | 80.0 | 17.2 | 31.0 | -1.56 |
+| consensus_gap+money_level | early | pin $1-2k | 5-1 | 83.3 | 19.0 | 40.8 | -0.58 |
+| consensus_gap+sharp_gap | early | pin $1-2k | 4-1 | 80.0 | 17.1 | 31.0 | -1.56 |
 | consensus_gap+rlm_quiet | early | pin $1-2k | 2-0 | 100.0 | 50.0 | 124.3 | 0.15 |
 | consensus_gap+money_moving | early | pin $1-2k | 2-2 | 50.0 | 0.0 | -10.1 | 0.6 |
 | follow_move+money_moving | early | pin $1-2k | 0-2 | 0.0 | -50.0 | -100.0 | 0.0 |
-| money_level+pin_move | early | pin $1-2k | 2-2 | 50.0 | -10.7 | -22.1 | -0.62 |
-| money_delta+money_level | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | 1.5 |
-| money_delta+money_moving | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | 1.5 |
-| money_delta+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | 1.5 |
+| money_level+pin_move | early | pin $1-2k | 2-2 | 50.0 | -10.8 | -22.1 | -0.62 |
+| money_delta+money_level | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | 1.5 |
+| money_delta+money_moving | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | 1.5 |
+| money_delta+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | 1.5 |
 | consensus_gap+pin_move | early | pin $1-2k | 3-2 | 60.0 | -2.0 | 5.9 | 0.4 |
-| pin_move+pin_rlm | early | pin $1-2k | 0-3 | 0.0 | -42.9 | -100.0 | 0.4 |
-| pin_move+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
-| pin_move+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
+| pin_move+pin_rlm | early | pin $1-2k | 0-3 | 0.0 | -42.8 | -100.0 | 0.4 |
+| pin_move+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
+| pin_move+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
 | pin_move+sharp_gap | early | pin $1-2k | 1-4 | 20.0 | -30.4 | -76.6 | -0.4 |
-| pin_rlm+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
-| rlm_quiet+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
-| rlm_quiet+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | -4.3 |
-| money_moving+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.6 | -100.0 | 0.0 |
+| pin_rlm+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
+| rlm_quiet+rlm_ratio | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
+| rlm_quiet+sharp_gap | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | -4.3 |
+| money_moving+rlm_quiet | early | pin $1-2k | 0-1 | 0.0 | -28.5 | -100.0 | 0.0 |
 | money_moving+pin_move | early | pin $1-2k | 1-2 | 33.3 | -23.8 | -37.4 | 0.9 |
-| money_moving+pin_rlm | early | pin $1-2k | 0-1 | 0.0 | -71.4 | -100.0 | 1.7 |
+| money_moving+pin_rlm | early | pin $1-2k | 0-1 | 0.0 | -71.5 | -100.0 | 1.7 |
 | follow_move+pin_move | early | pin limit <$1k | 8-9 | 47.1 | -1.8 | -9.9 | 0.53 |
-| follow_move+pin_value | early | pin limit <$1k | 11-6 | 64.7 | 14.4 | 23.6 | -0.53 |
-| consensus_gap+money_level | early | pin limit <$1k | 7-3 | 70.0 | 18.1 | 22.3 | 0.01 |
-| consensus_gap+pin_move | early | pin limit <$1k | 3-2 | 60.0 | 9.3 | 14.6 | 0.4 |
+| follow_move+pin_value | early | pin limit <$1k | 11-6 | 64.7 | 14.5 | 23.6 | -0.53 |
+| consensus_gap+money_level | early | pin limit <$1k | 7-3 | 70.0 | 18.2 | 22.3 | 0.01 |
+| consensus_gap+pin_move | early | pin limit <$1k | 3-2 | 60.0 | 9.4 | 14.6 | 0.4 |
 | consensus_gap+pin_value | early | pin limit <$1k | 12-9 | 57.1 | 8.2 | 8.0 | 0.31 |
 | follow_move+money_moving | early | pin limit <$1k | 14-6 | 70.0 | 20.9 | 34.0 | 0.21 |
-| follow_move+rlm_quiet | early | pin limit <$1k | 5-6 | 45.5 | -2.7 | -12.8 | 0.01 |
-| follow_move+sharp_gap | early | pin limit <$1k | 11-9 | 55.0 | 9.5 | 7.5 | 0.23 |
-| money_level+pin_move | early | pin limit <$1k | 2-5 | 28.6 | -18.8 | -44.8 | -0.14 |
+| follow_move+rlm_quiet | early | pin limit <$1k | 5-6 | 45.5 | -2.8 | -12.8 | 0.01 |
+| follow_move+sharp_gap | early | pin limit <$1k | 11-9 | 55.0 | 9.6 | 7.5 | 0.23 |
+| money_level+pin_move | early | pin limit <$1k | 2-5 | 28.6 | -18.7 | -44.8 | -0.14 |
 | money_level+pin_value | early | pin limit <$1k | 8-5 | 61.5 | 11.4 | 16.9 | 0.31 |
 | money_moving+rlm_quiet | early | pin limit <$1k | 3-3 | 50.0 | -0.4 | -4.5 | 0.33 |
-| money_moving+sharp_gap | early | pin limit <$1k | 9-5 | 64.3 | 17.3 | 26.1 | 0.11 |
+| money_moving+sharp_gap | early | pin limit <$1k | 9-5 | 64.3 | 17.4 | 26.1 | 0.11 |
 | pin_move+pin_value | early | pin limit <$1k | 7-10 | 41.2 | -10.1 | -21.1 | 0.48 |
-| rlm_quiet+sharp_gap | early | pin limit <$1k | 2-4 | 33.3 | -13.1 | -35.7 | 0.18 |
+| rlm_quiet+sharp_gap | early | pin limit <$1k | 2-4 | 33.3 | -13.2 | -35.7 | 0.18 |
 | consensus_gap+follow_move | early | pin limit <$1k | 4-1 | 80.0 | 29.9 | 43.8 | 0.5 |
-| consensus_gap+money_delta | early | pin limit <$1k | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
+| consensus_gap+money_delta | early | pin limit <$1k | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
 | consensus_gap+money_moving | early | pin limit <$1k | 7-1 | 87.5 | 35.0 | 53.9 | 0.39 |
 | consensus_gap+rlm_ratio | early | pin limit <$1k | 2-0 | 100.0 | 61.0 | 98.5 | -0.6 |
-| consensus_gap+sharp_gap | early | pin limit <$1k | 2-3 | 40.0 | -4.6 | -20.6 | -0.04 |
-| follow_move+money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.2 | 44.5 | 0.25 |
+| consensus_gap+sharp_gap | early | pin limit <$1k | 2-3 | 40.0 | -4.7 | -20.6 | -0.04 |
+| follow_move+money_delta | early | pin limit <$1k | 3-1 | 75.0 | 24.1 | 44.5 | 0.25 |
 | follow_move+money_level | early | pin limit <$1k | 15-6 | 71.4 | 23.5 | 36.3 | -0.04 |
 | follow_move+rlm_ratio | early | pin limit <$1k | 6-3 | 66.7 | 26.5 | 32.9 | -0.04 |
-| money_delta+money_level | early | pin limit <$1k | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
-| money_delta+money_moving | early | pin limit <$1k | 3-1 | 75.0 | 24.2 | 44.5 | 0.25 |
-| money_delta+pin_value | early | pin limit <$1k | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
-| money_delta+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 0.5 | -4.5 | 0.5 |
-| money_delta+sharp_gap | early | pin limit <$1k | 1-1 | 50.0 | 0.5 | -4.5 | 0.5 |
-| money_level+money_moving | early | pin limit <$1k | 14-5 | 73.7 | 23.5 | 37.0 | 0.09 |
-| money_level+rlm_ratio | early | pin limit <$1k | 4-1 | 80.0 | 43.0 | 62.0 | 0.1 |
-| money_level+sharp_gap | early | pin limit <$1k | 13-9 | 59.1 | 12.3 | 14.7 | 0.43 |
+| money_delta+money_level | early | pin limit <$1k | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
+| money_delta+money_moving | early | pin limit <$1k | 3-1 | 75.0 | 24.1 | 44.5 | 0.25 |
+| money_delta+pin_value | early | pin limit <$1k | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
+| money_delta+rlm_ratio | early | pin limit <$1k | 1-1 | 50.0 | 0.4 | -4.5 | 0.5 |
+| money_delta+sharp_gap | early | pin limit <$1k | 1-1 | 50.0 | 0.4 | -4.5 | 0.5 |
+| money_level+money_moving | early | pin limit <$1k | 14-5 | 73.7 | 23.6 | 37.0 | 0.09 |
+| money_level+rlm_ratio | early | pin limit <$1k | 4-1 | 80.0 | 43.1 | 62.0 | 0.1 |
+| money_level+sharp_gap | early | pin limit <$1k | 13-9 | 59.1 | 12.4 | 14.7 | 0.43 |
 | money_moving+pin_value | early | pin limit <$1k | 6-1 | 85.7 | 35.9 | 63.7 | 0.71 |
 | money_moving+rlm_ratio | early | pin limit <$1k | 3-1 | 75.0 | 36.0 | 54.7 | -0.88 |
-| pin_value+rlm_ratio | early | pin limit <$1k | 1-0 | 100.0 | 50.5 | 90.9 | 1.0 |
+| pin_value+rlm_ratio | early | pin limit <$1k | 1-0 | 100.0 | 50.4 | 90.9 | 1.0 |
 | pin_value+sharp_gap | early | pin limit <$1k | 2-4 | 33.3 | -16.1 | -37.0 | 0.5 |
 | rlm_ratio+sharp_gap | early | pin limit <$1k | 6-3 | 66.7 | 26.5 | 32.9 | -0.04 |
-| pin_move+sharp_gap | early | pin limit <$1k | 0-5 | 0.0 | -41.8 | -100.0 | 0.72 |
+| pin_move+sharp_gap | early | pin limit <$1k | 0-5 | 0.0 | -41.6 | -100.0 | 0.72 |
 | money_moving+pin_move | early | pin limit <$1k | 3-3 | 50.0 | -0.7 | -3.1 | -0.17 |
-| follow_move+pin_rlm | early | pin limit <$1k | 0-2 | 0.0 | -28.6 | -100.0 | 0.55 |
-| money_level+pin_rlm | early | pin limit <$1k | 0-1 | 0.0 | -28.6 | -100.0 | 0.0 |
-| pin_move+pin_rlm | early | pin limit <$1k | 0-2 | 0.0 | -28.6 | -100.0 | -0.2 |
-| pin_move+rlm_ratio | early | pin limit <$1k | 0-1 | 0.0 | -28.6 | -100.0 | 0.0 |
-| pin_rlm+rlm_ratio | early | pin limit <$1k | 0-2 | 0.0 | -28.6 | -100.0 | 0.55 |
-| pin_rlm+sharp_gap | early | pin limit <$1k | 0-3 | 0.0 | -28.6 | -100.0 | 0.23 |
+| follow_move+pin_rlm | early | pin limit <$1k | 0-2 | 0.0 | -28.5 | -100.0 | 0.55 |
+| money_level+pin_rlm | early | pin limit <$1k | 0-1 | 0.0 | -28.5 | -100.0 | 0.0 |
+| pin_move+pin_rlm | early | pin limit <$1k | 0-2 | 0.0 | -28.5 | -100.0 | -0.2 |
+| pin_move+rlm_ratio | early | pin limit <$1k | 0-1 | 0.0 | -28.5 | -100.0 | 0.0 |
+| pin_rlm+rlm_ratio | early | pin limit <$1k | 0-2 | 0.0 | -28.5 | -100.0 | 0.55 |
+| pin_rlm+sharp_gap | early | pin limit <$1k | 0-3 | 0.0 | -28.5 | -100.0 | 0.23 |
 | pin_move+rlm_quiet | early | pin limit <$1k | 1-2 | 33.3 | -17.4 | -36.4 | -0.33 |
 | pin_value+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | 0.0 | -4.5 | -1.0 |
-| money_delta+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | -0.8 | -4.5 | 0.0 |
-| rlm_quiet+rlm_ratio | early | pin limit <$1k | 2-2 | 50.0 | 5.8 | -3.5 | -0.22 |
-| pin_rlm+rlm_quiet | early | pin limit <$1k | 0-1 | 0.0 | -28.6 | -100.0 | 1.1 |
+| money_delta+rlm_quiet | early | pin limit <$1k | 1-1 | 50.0 | -0.9 | -4.5 | 0.0 |
+| rlm_quiet+rlm_ratio | early | pin limit <$1k | 2-2 | 50.0 | 5.7 | -3.5 | -0.22 |
+| pin_rlm+rlm_quiet | early | pin limit <$1k | 0-1 | 0.0 | -28.5 | -100.0 | 1.1 |
 | money_delta+pin_move | early | pin limit <$1k | 1-0 | 100.0 | 47.8 | 90.9 | 0.0 |
