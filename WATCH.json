@@ -1,9 +1,39 @@
 {
- "generated": "2026-12-22T09:07Z",
+ "generated": "2026-12-22T14:06Z",
  "counts": {
-  "broken": 0,
-  "loaded": 0,
-  "followed": 0
+  "broken": 1,
+  "loaded": 18,
+  "followed": 1
  },
- "broken": []
+ "broken": [
+  {
+   "g": "CIN@IND",
+   "a": "CIN",
+   "h": "IND",
+   "mk": "spread",
+   "side": "CIN",
+   "open": -7,
+   "now": -7.5,
+   "mv": -0.5,
+   "pp": -2.11,
+   "lpp": 1.38,
+   "ppp": -3.49,
+   "o_odds": -115,
+   "odds": 100,
+   "tix": 73,
+   "mny": 84,
+   "e_ts": "2026-12-22T0904Z",
+   "e_tix": 76,
+   "e_mny": 87,
+   "nb": 3216,
+   "st": "2026-12-26T21:30:00.000Z",
+   "snaps": 6,
+   "held": 5,
+   "lheld": 5,
+   "pin": -7.5,
+   "lim": 10000,
+   "bet_side": "IND",
+   "pin_verdict": "10 changes over 2026-12-21T0046Z -> 2026-12-22T0009Z; path ... 7.5 -> 7.5 -> 7.5 -> 7.5 -> 7.5 -> 7.5 -> 7.5 -> 7.5; extreme 7.5; now 7.5; limit $10,000; Pinnacle has NOT moved toward this side"
+  }
+ ]
 }
