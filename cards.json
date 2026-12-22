@@ -14010,9 +14010,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 37.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "23-20 (43)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-20-nfl-NE@KC-total-under",
@@ -14030,9 +14032,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 37.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "23-20 (43)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-nfl-NE@KC-total-under",
@@ -14050,9 +14054,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 37",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "23-20 (43)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-nfl-NE@KC-moneyline-away",
@@ -14071,9 +14077,11 @@
   "driver": "hand: FD +540 vs Pinnacle +445 ($50,000) -- price gap only, signals SPLIT and mostly toward KC; price gating is closed as a filter, logged to measure",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "price-only read; moneyline has no forward record"
+  "why_lean": "price-only read; moneyline has no forward record",
+  "final": "23-20",
+  "units_pl": 5.4
  },
  {
   "id": "2026-12-22-nfl-NE@KC-total-under",
@@ -14092,9 +14100,11 @@
   "driver": "\u00a78 5 core dual tier; Pin 39->37 $20,000; 81% tickets over / 35% money; pre-MNF re-quote (FD 0.5 past Pin)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "23-20 (43)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-BEL@ILST-spread-home",
@@ -14379,6 +14389,26 @@
   "why_lean": "market gate: spread has no forward record",
   "final": "31-21 (home -10)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-22-nfl-GB@CHI-total-over",
+  "given": "2026-12-22T10:44Z",
+  "sport": "nfl",
+  "game": "Green Bay Packers @ Chicago Bears",
+  "kickoff": "2026-12-25T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 49.5 (-114)",
+  "line": 49.5,
+  "price": -114,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 48.5 -> 50 (limit $3,000, 6 changes, last 4.7h ago); FanDuel 49.5 (-114), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
  },
  {
   "id": "2026-12-19-cbb-BEL@BRAD-total-under",

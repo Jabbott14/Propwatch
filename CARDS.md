@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-22T07:03Z
+Generated 2026-12-22T10:45Z
 
 ```
 
@@ -28,31 +28,31 @@ Generated 2026-12-22T07:03Z
   LEAN                             207-187  +9.78u  ROI +2.5%  hit 52.5%  n=394
 
 == NFL — by market (never pooled) ==
-  total                            30-25  +1.72u  ROI +3.1%  hit 54.5%  n=55  (break-even ~52.4%)
+  total                            30-29  -2.28u  ROI -3.9%  hit 50.8%  n=59  (break-even ~52.4%)
   spread                           27-29  -4.25u  ROI -7.6%  hit 48.2%  n=56  (break-even ~52.4%)
-  moneyline                        25-38  -0.57u  ROI -0.9%  hit 39.7%  n=63  (break-even ~varies by price)
+  moneyline                        26-38  +4.83u  ROI +7.6%  hit 40.6%  n=64  (break-even ~varies by price)
   half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22  (break-even ~52.4%)
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11  (break-even ~52.4%)
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
 -- NFL — by group --
-  CONVICTION                       15-15  -1.65u  ROI -5.5%  hit 50.0%  n=30
-  LEAN                             66-79  -0.15u  ROI -0.1%  hit 45.5%  n=145
+  CONVICTION                       15-19  -5.65u  ROI -16.6%  hit 44.1%  n=34
+  LEAN                             67-79  +5.25u  ROI +3.6%  hit 45.9%  n=146
   PIN-GAP                          23-20  -1.34u  ROI -3.1%  hit 53.5%  n=43
--- NFL — distinct plays (first entry per game/market/side; 82 re-quotes folded) --
-  total                            16-16  -1.67u  ROI -5.2%  hit 50.0%  n=32
+-- NFL — distinct plays (first entry per game/market/side; 85 re-quotes folded) --
+  total                            16-17  -2.67u  ROI -8.1%  hit 48.5%  n=33
   spread                           15-15  -1.42u  ROI -4.7%  hit 50.0%  n=30
-  moneyline                        12-18  -1.54u  ROI -5.1%  hit 40.0%  n=30
+  moneyline                        13-18  +3.86u  ROI +12.4%  hit 41.9%  n=31
   half/quarter/team total          11-11  +0.15u  ROI +0.7%  hit 50.0%  n=22
   player prop                      4-7  -3.39u  ROI -30.8%  hit 36.4%  n=11
   td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11
-  CONVICTION                       6-8  -2.62u  ROI -18.7%  hit 42.9%  n=14
-  LEAN                             45-52  -1.95u  ROI -2.0%  hit 46.4%  n=97
+  CONVICTION                       6-9  -3.62u  ROI -24.2%  hit 40.0%  n=15
+  LEAN                             46-52  +3.45u  ROI +3.5%  hit 46.9%  n=98
   PIN-GAP                          16-16  -3.20u  ROI -10.0%  hit 50.0%  n=32
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 68
+open: 64
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-1h_total-over           DET@MIN 1H Over 23.5 (+100)
   2026-12-21T01:20  LEAN       2026-12-21-nfl-DET@MIN-player_prop-over-kirk-cousins Kirk Cousins Over 252.5 Passing Yds (-113)
   2026-12-21T22:30  LEAN       2026-12-21-cbb-SCU@BSU-spread-away             SCU +4.5 (-110)
@@ -106,17 +106,13 @@ open: 68
   2026-12-22T01:00  LEAN       2026-12-21-cbb-SFA@AMCC-spread-home            AMCC +1.5 (-118)
   2026-12-22T01:00  LEAN       2026-12-21-cbb-SFA@AMCC-total-under            Under 144.5 (-114)
   2026-12-22T01:00  LEAN       2026-12-21-cbb-UNM@ORST-total-under            Under 167.5 (-110)
-  2026-12-22T01:15  CONVICTION 2026-12-16-nfl-NE@KC-total-under               Under 37.5 (-115)
-  2026-12-22T01:15  CONVICTION 2026-12-20-nfl-NE@KC-total-under               Under 36.5 (-105)
-  2026-12-22T01:15  CONVICTION 2026-12-21-nfl-NE@KC-total-under               Under 36.5 (-110)
-  2026-12-22T01:15  LEAN       2026-12-22-nfl-NE@KC-moneyline-away            New England Patriots ML +540
-  2026-12-22T01:15  CONVICTION 2026-12-22-nfl-NE@KC-total-under               Under 36.5 (-110)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-BEL@ILST-spread-home            ILST -7.5 (-120)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-KENT@UTEP-moneyline-away        KENT ML +142
   2026-12-22T02:00  LEAN       2026-12-21-cbb-KENT@UTEP-total-under           Under 141.5 (-110)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-NIU@ARIZ-spread-away            NIU +26.5 (-110)
   2026-12-22T02:00  LEAN       2026-12-21-cbb-NIU@ARIZ-total-over             Over 150.5 (-110)
   2026-12-23T01:00  LEAN       2026-12-22-cbb-CAN@DEP-total-over              Over 138.5 (-115)
+  2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-29T02:00  LEAN       2026-12-22-cbb-BEL@ILST-moneyline-away         BEL ML +265
   2026-12-29T02:00  LEAN       2026-12-22-cbb-BEL@ILST-total-under            Under 140.5 (-115)
   2026-12-29T02:00  LEAN       2026-12-22-cbb-KENT@UTEP-moneyline-away        KENT ML +136
