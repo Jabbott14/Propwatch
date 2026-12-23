@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-23T06:39Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-23T10:08Z by `props.py` in GitHub Actions. No Claude session.
 
-13520 FanDuel prop/period markets tracked this week; 2825 joined to a Pinnacle number.
+13730 FanDuel prop/period markets tracked this week; 2825 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,15 +20,9 @@ Generated 2026-12-23T06:39Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (8)
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Under    58.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Over  210.5 (-114) -> 214.5 (-114)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Under 210.5 (-114) -> 214.5 (-114)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 75.5 (-115)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 75.5 (-113)  pin O/U None/None  lim None  3 chg
+## MOVING (2)
+   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Under    58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  4 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
