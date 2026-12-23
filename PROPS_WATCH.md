@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-23T10:08Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-23T14:27Z by `props.py` in GitHub Actions. No Claude session.
 
-13730 FanDuel prop/period markets tracked this week; 2825 joined to a Pinnacle number.
+14177 FanDuel prop/period markets tracked this week; 2897 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,14 +20,47 @@ Generated 2026-12-23T10:08Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (2)
-   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Under    58.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  4 chg
+## MOVING (24)
+   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing + Rece Jaylen Warren Over     87.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  6 chg
+   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing + Rece Jaylen Warren Under    87.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  6 chg
+   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Over     26.5 (-114) -> 24.5 (-114)  pin O/U None/None  lim None  4 chg
+   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Under    26.5 (-114) -> 24.5 (-114)  pin O/U None/None  lim None  4 chg
+   Los Angeles Rams @ Seattle Seahawk Davante Adams - Receiving Yds  Davante Adams Over     47.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  4 chg
+   Los Angeles Rams @ Seattle Seahawk Davante Adams - Receiving Yds  Davante Adams Under    47.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  4 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 79.5 (-113)  pin O/U None/None  lim None  4 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 79.5 (-115)  pin O/U None/None  lim None  4 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Receiving Yds  Ashton Jeanty Over     26.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Receiving Yds  Ashton Jeanty Under    26.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  3 chg
+   Carolina Panthers @ Pittsburgh Ste DK Metcalf - Receiving Yds     DK Metcalf Over        45.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste DK Metcalf - Receiving Yds     DK Metcalf Under       45.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Receiving Yds   Josh Cameron Over      20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  2 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Receiving Yds   Josh Cameron Under     20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Michael Pittman Jr. - Receivin Michael Pittman Jr. Ov 10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Michael Pittman Jr. - Receivin Michael Pittman Jr. Un 10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Pat Freiermuth - Receiving Yds Pat Freiermuth Over    26.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Pat Freiermuth - Receiving Yds Pat Freiermuth Under   26.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Receiving Yds  Jaylen Warren Over     18.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Receiving Yds  Jaylen Warren Under    18.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Michael Mayer - Receiving Yds  Michael Mayer Over     29.5 (-114) -> 28.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Michael Mayer - Receiving Yds  Michael Mayer Under    29.5 (-114) -> 28.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (12)
+   Green Bay Packers @ Chicago Bears  Kalif Raymond - Total Receptio Kalif Raymond Over     3.5 (134) -> 3.5 (168)  pin O/U None/None  lim None  4 chg
+   Green Bay Packers @ Chicago Bears  Kalif Raymond - Total Receptio Kalif Raymond Under    3.5 (-180) -> 3.5 (-230)  pin O/U None/None  lim None  4 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Over   2.5 (118) -> 2.5 (-118)  pin O/U None/None  lim None  4 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Under  2.5 (-158) -> 2.5 (-112)  pin O/U None/None  lim None  4 chg
+   Tennessee Titans @ Las Vegas Raide Michael Mayer - Total Receptio Michael Mayer Over     3.5 (106) -> 3.5 (134)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Michael Mayer - Total Receptio Michael Mayer Under    3.5 (-140) -> 3.5 (-180)  pin O/U None/None  lim None  3 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Total Reception Josh Cameron Over      1.5 (-210) -> 1.5 (-166)  pin O/U None/None  lim None  2 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Total Reception Josh Cameron Under     1.5 (154) -> 1.5 (124)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Pat Freiermuth - Total Recepti Pat Freiermuth Over    2.5 (-172) -> 2.5 (-148)  pin O/U None/None  lim None  2 chg
+   Carolina Panthers @ Pittsburgh Ste Pat Freiermuth - Total Recepti Pat Freiermuth Under   2.5 (128) -> 2.5 (112)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Baker Mayfield - Passing TDs   Baker Mayfield Over    1.5 (106) -> 1.5 (120)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Baker Mayfield - Passing TDs   Baker Mayfield Under   1.5 (-140) -> 1.5 (-160)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (594)
+## RETRACED (596)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
