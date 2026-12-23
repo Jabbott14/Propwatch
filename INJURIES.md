@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-23 01:48 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-23 10:48 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -86,7 +86,6 @@ Fetched 2026-12-23 01:48 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | T.J. Hockenson | TE | Questionable | The Vikings listed Hockenson (chest) as a limited participant for Tuesday's practice estimate. |
 | New England Patriots | Drake Maye | QB | Out | Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. "As optimistic as I am about anybody else's chances at this point in time in the season," Vrabel said Tuesday, when asked if Henderson will play Week 16. |
-| New England Patriots | A.J. Brown | WR | Injured Reserve | Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports. |
 | New England Patriots | Caleb Lomu | OT | Injured Reserve | The Patriots placed Lomu (knee) on injured reserve Monday. |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Out | Saints coach Kellen Moore said Tuesday that Brown (knee) will not play Sunday against the Cardinals, Mike Triplett of NewOrleans.Football reports. |
