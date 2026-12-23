@@ -1,46 +1,16 @@
 {
- "generated": "2026-12-23T05:08Z",
+ "generated": "2026-12-23T06:39Z",
  "markets_tracked": 13520,
  "pinnacle_joined": 2825,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 10,
+  "MOVING": 8,
   "HELD, JUICE DRIFTING": 0,
   "RETRACED": 594
  },
  "buckets": {
   "PIN LEADING": [],
   "MOVING": [
-   {
-    "game": "Green Bay Packers @ Chicago Bears",
-    "market": "Savion Williams - Receiving Yds",
-    "runner": "Savion Williams Over",
-    "open": 21.5,
-    "open_odds": -114,
-    "now": 30.5,
-    "now_odds": -114,
-    "changes": 5,
-    "first": "2026-12-21T0423Z",
-    "last": "2026-12-23T0306Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Green Bay Packers @ Chicago Bears",
-    "market": "Savion Williams - Receiving Yds",
-    "runner": "Savion Williams Under",
-    "open": 21.5,
-    "open_odds": -114,
-    "now": 30.5,
-    "now_odds": -114,
-    "changes": 5,
-    "first": "2026-12-21T0423Z",
-    "last": "2026-12-23T0306Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
    {
     "game": "Houston Texans @ Philadelphia Eagles",
     "market": "Tanner McKee - Passing Yds",

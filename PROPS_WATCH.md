@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-23T05:08Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-23T06:39Z by `props.py` in GitHub Actions. No Claude session.
 
 13520 FanDuel prop/period markets tracked this week; 2825 joined to a Pinnacle number.
 
@@ -20,9 +20,7 @@ Generated 2026-12-23T05:08Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (10)
-   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Over   21.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Under  21.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  5 chg
+## MOVING (8)
    Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
    Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
    Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  3 chg
