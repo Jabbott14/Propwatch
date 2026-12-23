@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-23T08:07Z
+Generated 2026-12-23T10:48Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-23T08:07Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 74
+open: 76
   2026-12-22T23:00  LEAN       2026-12-22-cbb-AMER@PENN-total-under           Under 150.5 (-105)
   2026-12-22T23:00  LEAN       2026-12-22-cbb-BUFF@URI-moneyline-away         BUFF ML +205
   2026-12-22T23:00  LEAN       2026-12-22-cbb-BUFF@URI-total-over             Over 144.5 (-110)
@@ -117,7 +117,9 @@ open: 74
   2026-12-27T01:00  LEAN       2026-12-22-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +275
   2026-12-27T01:00  LEAN       2026-12-23-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +270
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
+  2026-12-27T18:00  LEAN       2026-12-23-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +176
   2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
+  2026-12-27T21:05  LEAN       2026-12-23-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +128
   2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
   2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)

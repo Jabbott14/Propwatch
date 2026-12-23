@@ -16386,6 +16386,26 @@
   "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-23-nfl-LAC@MIA-moneyline-home",
+  "given": "2026-12-23T10:48Z",
+  "sport": "nfl",
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "kickoff": "2026-12-27T18:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Miami Dolphins",
+  "pick": "Miami Dolphins ML +176",
+  "line": null,
+  "price": 176,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 192",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-22-nfl-TEN@LV-moneyline-away",
   "given": "2026-12-22T19:37Z",
   "sport": "nfl",
@@ -16404,6 +16424,26 @@
   "result": null,
   "retrace": "+0.7",
   "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-23-nfl-TEN@LV-moneyline-away",
+  "given": "2026-12-23T10:48Z",
+  "sport": "nfl",
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "kickoff": "2026-12-27T21:05:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Tennessee Titans",
+  "pick": "Tennessee Titans ML +128",
+  "line": null,
+  "price": 128,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 130",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
  },
  {
   "id": "2026-12-22-nfl-SF@KC-total-under",
