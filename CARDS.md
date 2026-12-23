@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-22T22:06Z
+Generated 2026-12-23T01:43Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-22T22:06Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 78
+open: 86
   2026-12-22T17:00  LEAN       2026-12-22-cbb-CCAR@WM-total-under             Under 158.5 (-110)
   2026-12-22T18:00  LEAN       2026-12-22-cbb-AAMU@NCST-total-under           Under 146.5 (-110)
   2026-12-22T18:00  LEAN       2026-12-22-cbb-TOWS@UCF-total-under            Under 143.5 (-110)
@@ -113,24 +113,32 @@ open: 78
   2026-12-23T02:00  LEAN       2026-12-22-cbb-HARV@SMC-total-under            Under 141.5 (-110)
   2026-12-23T02:00  LEAN       2026-12-22-cbb-LAS@BYU-total-over              Over 160.5 (-110)
   2026-12-23T02:00  LEAN       2026-12-22-cbb-SUU@UTAH-total-over             Over 147.5 (-115)
+  2026-12-23T02:00  LEAN       2026-12-23-cbb-HARV@SMC-total-under            Under 140.5 (-105)
+  2026-12-23T02:00  LEAN       2026-12-23-cbb-LAS@BYU-total-over              Over 160.5 (-115)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-EWU@WSU-total-under             Under 150.5 (-110)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-NDSU@CSN-moneyline-away         NDSU ML +190
   2026-12-23T03:00  LEAN       2026-12-22-cbb-NDSU@CSN-total-over             Over 165.5 (-110)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-PAC@SAC-moneyline-home          SAC ML +110
   2026-12-23T03:00  LEAN       2026-12-22-cbb-PAC@SAC-total-over              Over 144.5 (-110)
   2026-12-23T03:00  LEAN       2026-12-22-cbb-UCD@SEA-total-under             Under 142.5 (-105)
+  2026-12-23T03:00  LEAN       2026-12-23-cbb-PAC@SAC-total-over              Over 145.5 (-115)
+  2026-12-23T03:00  LEAN       2026-12-23-cbb-UCD@SEA-total-under             Under 141.5 (-105)
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-25T18:00  LEAN       2026-12-22-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +166
+  2026-12-25T18:00  LEAN       2026-12-23-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +150
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
+  2026-12-26T01:15  LEAN       2026-12-23-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +160
   2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
   2026-12-27T01:00  LEAN       2026-12-22-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +275
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
   2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
   2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
+  2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
+  2026-12-29T01:15  LEAN       2026-12-23-nfl-NYG@DET-moneyline-away          New York Giants ML +225
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
