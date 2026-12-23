@@ -58,5 +58,35 @@
    0,
    7
   ]
+ },
+ "401874411": {
+  "as": 23,
+  "away": "Arizona State Sun Devils",
+  "away_abbr": "ASU",
+  "away_grp": null,
+  "date": "2026-12-23T01:40Z",
+  "h1a": 14,
+  "h1h": 31,
+  "h2a": 9,
+  "h2h": 10,
+  "home": "Washington Huskies",
+  "home_abbr": "WASH",
+  "home_grp": null,
+  "hs": 41,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   14,
+   0,
+   6,
+   3
+  ],
+  "qh": [
+   14,
+   17,
+   7,
+   3
+  ]
  }
 }
