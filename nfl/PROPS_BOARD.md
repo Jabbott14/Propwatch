@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-23 08:09 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-23 11:00 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -16,7 +16,7 @@ This is analysis, not picks.
 | Thu 20:15 | Cj Stroud | pass_yds | under | 218.5 | 233.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Cj Stroud | rush_yds | under | 12.5 | 13.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Dalton Schultz | recv_yds | under | 21.5 | 24.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
-| Thu 20:15 | Devonta Smith | recv_yds | under | 55.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Thu 20:15 | Devonta Smith | recv_yds | under | 54.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Devonta Smith | receptions | under | 4.5 | 5.5 |  |  |  | +114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Jawhar Jordan | rush_yds | over | 33.5 | 29.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Marvin Harrison Jr | receptions | under | 2.5 | 2.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 361-280 fwd) |
