@@ -103,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917587": {
+  "as": 83,
+  "away": "Portland Pilots",
+  "away_abbr": "PORT",
+  "date": "2026-12-22T22:00Z",
+  "h1a": 28,
+  "h1h": 21,
+  "home": "Long Beach State Beach",
+  "home_abbr": "LBSU",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401918082": {
   "as": 61,
   "away": "Colgate Raiders",
