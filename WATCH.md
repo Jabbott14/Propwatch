@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-23T10:08Z by `watch.py`.
+Generated 2026-12-23T10:23Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-23T10:08Z
+PROPWATCH WATCH   2026-12-23T10:23Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (3)
