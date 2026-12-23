@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-23T19:18Z
+Generated 2026-12-23T19:22Z
 
 ```
 
@@ -52,12 +52,18 @@ Generated 2026-12-23T19:18Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 26
+open: 32
   2026-12-23T19:00  LEAN       2026-12-23-cbb-OHIO@RMU-total-over             Over 147.5 (-114)
+  2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-moneyline-away        GTWN ML +660
   2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-total-under           Under 148.5 (-110)
+  2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-moneyline-home          UNM ML -156
   2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-total-under             Under 163.5 (-110)
+  2026-12-23T23:00  LEAN       2026-12-23-cbb-MARQ@BUT-spread-away            MARQ -8.5 (-106)
   2026-12-23T23:00  LEAN       2026-12-23-cbb-MARQ@BUT-total-over             Over 145.5 (-115)
+  2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-moneyline-home         ORST ML -150
   2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-total-under            Under 168.5 (-105)
+  2026-12-24T01:00  LEAN       2026-12-23-cbb-IDHO@ASU-total-under            Under 145.5 (-110)
+  2026-12-24T01:00  LEAN       2026-12-23-cbb-SJU@HALL-moneyline-home         HALL ML +250
   2026-12-24T01:00  LEAN       2026-12-23-cbb-SJU@HALL-total-under            Under 142.5 (-110)
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
