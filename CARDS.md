@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-23T13:08Z
+Generated 2026-12-23T18:09Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-23T13:08Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 25
+open: 26
   2026-12-23T19:00  LEAN       2026-12-23-cbb-OHIO@RMU-total-over             Over 147.5 (-114)
   2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-total-under           Under 148.5 (-110)
   2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-total-under             Under 163.5 (-110)
@@ -74,6 +74,7 @@ open: 25
   2026-12-27T21:05  LEAN       2026-12-23-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +128
   2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
   2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
+  2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
