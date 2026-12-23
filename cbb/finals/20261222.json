@@ -1,4 +1,17 @@
 {
+ "401909704": {
+  "as": 73,
+  "away": "Bethune-Cookman Wildcats",
+  "away_abbr": "BCU",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 29,
+  "h1h": 33,
+  "home": "Florida State Seminoles",
+  "home_abbr": "FSU",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
  "401909724": {
   "as": 44,
   "away": "Binghamton Bearcats",
@@ -38,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909794": {
+  "as": 61,
+  "away": "Indiana State Sycamores",
+  "away_abbr": "INST",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 26,
+  "h1h": 46,
+  "home": "Kansas Jayhawks",
+  "home_abbr": "KU",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401911061": {
   "as": 54,
   "away": "Cornerstone CORNERSTNE",
@@ -50,6 +76,19 @@
   "hs": 102,
   "neutral": false,
   "ot": false
+ },
+ "401911062": {
+  "as": 59,
+  "away": "Buffalo Bulls",
+  "away_abbr": "BUF",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 24,
+  "h1h": 25,
+  "home": "Rhode Island Rams",
+  "home_abbr": "URI",
+  "hs": 67,
+  "neutral": false,
+  "ot": true
  },
  "401911317": {
   "as": 71,
@@ -74,6 +113,32 @@
   "home": "IU Indianapolis Jaguars",
   "home_abbr": "IUIN",
   "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401911833": {
+  "as": 84,
+  "away": "Western Carolina Catamounts",
+  "away_abbr": "WCU",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 48,
+  "h1h": 33,
+  "home": "Wofford Terriers",
+  "home_abbr": "WOF",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401912219": {
+  "as": 57,
+  "away": "American University Eagles",
+  "away_abbr": "AMER",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 29,
+  "h1h": 33,
+  "home": "Pennsylvania Quakers",
+  "home_abbr": "PENN",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -113,6 +178,32 @@
   "home": "Long Beach State Beach",
   "home_abbr": "LBSU",
   "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401917588": {
+  "as": 67,
+  "away": "Wyoming Cowboys",
+  "away_abbr": "WYO",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 30,
+  "h1h": 40,
+  "home": "Loyola Marymount Lions",
+  "home_abbr": "LMU",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401918063": {
+  "as": 57,
+  "away": "Northeastern Huskies",
+  "away_abbr": "NE",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 29,
+  "h1h": 31,
+  "home": "California Golden Bears",
+  "home_abbr": "CAL",
+  "hs": 73,
   "neutral": false,
   "ot": false
  },
@@ -168,6 +259,19 @@
   "neutral": true,
   "ot": false
  },
+ "401919814": {
+  "as": 49,
+  "away": "Long Island University Sharks",
+  "away_abbr": "LIU",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 34,
+  "h1h": 38,
+  "home": "San Diego State Aztecs",
+  "home_abbr": "SDSU",
+  "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
  "401920295": {
   "as": 44,
   "away": "Grace (CA) Talons",
@@ -207,6 +311,19 @@
   "neutral": false,
   "ot": true
  },
+ "401921164": {
+  "as": 70,
+  "away": "North Carolina A&T Aggies",
+  "away_abbr": "NCAT",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 33,
+  "h1h": 46,
+  "home": "Charlotte 49ers",
+  "home_abbr": "CLT",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401921759": {
   "as": 48,
   "away": "Towson Tigers",
@@ -230,6 +347,19 @@
   "home": "Kentucky Wildcats",
   "home_abbr": "UK",
   "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401921813": {
+  "as": 66,
+  "away": "Louisiana Ragin' Cajuns",
+  "away_abbr": "UL",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 38,
+  "h1h": 38,
+  "home": "LSU Tigers",
+  "home_abbr": "LSU",
+  "hs": 83,
   "neutral": false,
   "ot": false
  },
@@ -269,6 +399,19 @@
   "home": "James Madison Dukes",
   "home_abbr": "JMU",
   "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401925759": {
+  "as": 57,
+  "away": "Oakland Golden Grizzlies",
+  "away_abbr": "OAK",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 23,
+  "h1h": 51,
+  "home": "Michigan State Spartans",
+  "home_abbr": "MSU",
+  "hs": 100,
   "neutral": false,
   "ot": false
  },
@@ -321,6 +464,19 @@
   "home": "Montana State Bobcats",
   "home_abbr": "MTST",
   "hs": 115,
+  "neutral": false,
+  "ot": false
+ },
+ "401925903": {
+  "as": 73,
+  "away": "Norfolk State Spartans",
+  "away_abbr": "NORF",
+  "date": "2026-12-22T23:00Z",
+  "h1a": 36,
+  "h1h": 41,
+  "home": "Drexel Dragons",
+  "home_abbr": "DREX",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
