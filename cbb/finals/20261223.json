@@ -1,4 +1,17 @@
 {
+ "401920578": {
+  "as": 63,
+  "away": "Georgetown Hoyas",
+  "away_abbr": "GTWN",
+  "date": "2026-12-23T20:00Z",
+  "h1a": 20,
+  "h1h": 41,
+  "home": "UConn Huskies",
+  "home_abbr": "CONN",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
  "401920874": {
   "as": 69,
   "away": "NJIT Highlanders",
@@ -23,6 +36,19 @@
   "home_abbr": "RMU",
   "hs": 74,
   "neutral": false,
+  "ot": false
+ },
+ "401929173": {
+  "as": 73,
+  "away": "New Mexico Lobos",
+  "away_abbr": "UNM",
+  "date": "2026-12-23T20:30Z",
+  "h1a": 33,
+  "h1h": 23,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "hs": 61,
+  "neutral": true,
   "ot": false
  }
 }
