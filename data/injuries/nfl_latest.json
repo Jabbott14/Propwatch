@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T01:43:14.477634+00:00",
+ "fetched": "2026-12-23T01:48:32.255348+00:00",
  "n": 800,
  "rows": [
   {
@@ -4804,6 +4804,14 @@
   },
   {
    "team": "New York Jets",
+   "player": "Isaiah Davis",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Davis played 18 snaps on special teams and recorded three solo tackles during the Jets' 35-14 win over the Cardinals on Sunday.",
+   "date": "2026-12-23T01:37Z"
+  },
+  {
+   "team": "New York Jets",
    "player": "Jason Sanders",
    "pos": "PK",
    "status": "Active",
@@ -4969,14 +4977,6 @@
    "status": "Active",
    "detail": "McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.",
    "date": "2026-12-16T14:55Z"
-  },
-  {
-   "team": "New York Jets",
-   "player": "Isaiah Davis",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Davis didn't play any offensive snaps in Sunday's 24-22 loss to the Broncos.",
-   "date": "2026-12-16T02:47Z"
   },
   {
    "team": "New York Jets",
@@ -5604,6 +5604,14 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Nehemiah Pritchett",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Pritchett (hamstring) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports.",
+   "date": "2026-12-23T01:35Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Tyrice Knight",
    "pos": "LB",
    "status": "Active",
@@ -5632,14 +5640,6 @@
    "pos": "RB",
    "status": "Questionable",
    "detail": "Charbonnet (concussion) was listed as a non-participant for Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports.",
-   "date": "2026-12-23T01:05Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Nehemiah Pritchett",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
    "date": "2026-12-23T01:05Z"
   },
   {

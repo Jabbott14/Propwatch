@@ -5,27 +5,27 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-23T01:43Z
+Generated 2026-12-23T01:48Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            154-133  +5.71u  ROI +2.0%  hit 53.7%  n=287  (break-even ~52.4%)
-  spread                           49-48  -4.88u  ROI -5.0%  hit 50.5%  n=97  (break-even ~52.4%)
-  moneyline                        41-44  +16.54u  ROI +19.5%  hit 48.2%  n=85  (break-even ~varies by price)
+  total                            162-139  +6.98u  ROI +2.3%  hit 53.8%  n=301  (break-even ~52.4%)
+  spread                           49-50  -6.88u  ROI -7.0%  hit 49.5%  n=99  (break-even ~52.4%)
+  moneyline                        42-46  +14.76u  ROI +16.8%  hit 47.7%  n=88  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             241-221  +18.62u  ROI +4.0%  hit 52.2%  n=462
+  LEAN                             250-231  +16.12u  ROI +3.4%  hit 52.0%  n=481
 -- CBB — distinct plays (first entry per game/market/side; 8 re-quotes folded) --
-  total                            150-129  +6.19u  ROI +2.2%  hit 53.8%  n=279
-  spread                           49-48  -4.88u  ROI -5.0%  hit 50.5%  n=97
-  moneyline                        41-44  +16.54u  ROI +19.5%  hit 48.2%  n=85
+  total                            158-135  +7.46u  ROI +2.5%  hit 53.9%  n=293
+  spread                           49-50  -6.88u  ROI -7.0%  hit 49.5%  n=99
+  moneyline                        42-46  +14.76u  ROI +16.8%  hit 47.7%  n=88
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             237-217  +19.10u  ROI +4.2%  hit 52.2%  n=454
+  LEAN                             246-227  +16.60u  ROI +3.5%  hit 52.0%  n=473
 
 == NFL — by market (never pooled) ==
   total                            30-29  -2.28u  ROI -3.9%  hit 50.8%  n=59  (break-even ~52.4%)
@@ -52,26 +52,7 @@ Generated 2026-12-23T01:43Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 86
-  2026-12-22T17:00  LEAN       2026-12-22-cbb-CCAR@WM-total-under             Under 158.5 (-110)
-  2026-12-22T18:00  LEAN       2026-12-22-cbb-AAMU@NCST-total-under           Under 146.5 (-110)
-  2026-12-22T18:00  LEAN       2026-12-22-cbb-TOWS@UCF-total-under            Under 143.5 (-110)
-  2026-12-22T19:00  LEAN       2026-12-22-cbb-UTM@DAV-moneyline-home          DAV ML -450
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-COPP@JMU-total-over             Over 137.5 (-115)
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-JKST@LT-moneyline-away          JKST ML +640
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-JKST@LT-spread-away             JKST +12.5 (-110)
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-JKST@LT-total-under             Under 132.5 (-105)
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-UND@COLO-spread-away            UND +19.5 (-102)
-  2026-12-22T20:00  LEAN       2026-12-22-cbb-UND@COLO-total-under            Under 149.5 (-105)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-CSB@USD-total-over              Over 145.5 (-110)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-MVSU@OSU-total-under            Under 152.5 (-110)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-NCCU@SCAR-total-over            Over 135.5 (-115)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-PRE@WAKE-total-under            Under 147.5 (-110)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-STON@BRWN-moneyline-away        STON ML -225
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-STON@BRWN-total-under           Under 136.5 (-105)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-UCRV@UCLA-total-under           Under 153.5 (-110)
-  2026-12-22T21:00  LEAN       2026-12-22-cbb-USM@MISS-total-under            Under 147.5 (-110)
-  2026-12-22T22:00  LEAN       2026-12-22-cbb-PORT@LBSU-total-under           Under 147.5 (-110)
+open: 73
   2026-12-22T23:00  LEAN       2026-12-22-cbb-AMER@PENN-total-under           Under 150.5 (-105)
   2026-12-22T23:00  LEAN       2026-12-22-cbb-BUFF@URI-moneyline-away         BUFF ML +205
   2026-12-22T23:00  LEAN       2026-12-22-cbb-BUFF@URI-total-over             Over 144.5 (-110)
@@ -123,6 +104,9 @@ open: 86
   2026-12-23T03:00  LEAN       2026-12-22-cbb-UCD@SEA-total-under             Under 142.5 (-105)
   2026-12-23T03:00  LEAN       2026-12-23-cbb-PAC@SAC-total-over              Over 145.5 (-115)
   2026-12-23T03:00  LEAN       2026-12-23-cbb-UCD@SEA-total-under             Under 141.5 (-105)
+  2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-total-under           Under 148.5 (-110)
+  2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-total-under             Under 163.5 (-110)
+  2026-12-23T23:00  LEAN       2026-12-23-cbb-MARQ@BUT-total-over             Over 145.5 (-115)
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-25T18:00  LEAN       2026-12-22-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +166
@@ -139,6 +123,9 @@ open: 86
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
   2026-12-29T01:15  LEAN       2026-12-23-nfl-NYG@DET-moneyline-away          New York Giants ML +225
+  2026-12-30T02:00  LEAN       2026-12-23-cbb-SUU@UTAH-spread-away            SUU +15.5 (-118)
+  2026-12-30T03:00  LEAN       2026-12-23-cbb-CP@UNLV-total-over              Over 166.5 (-110)
+  2026-12-30T03:00  LEAN       2026-12-23-cbb-PAC@SAC-moneyline-home          SAC ML +102
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.

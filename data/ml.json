@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 01:43 UTC",
+ "generated": "2026-12-23 01:48 UTC",
  "frozen": "2026-12-13",
  "nfl": {
   "total_BACKTEST": {
@@ -40,9 +40,9 @@
    "units": -4.68
   },
   "total_FORWARD": {
-   "bets": 213,
-   "W": 114,
-   "units": 4.57
+   "bets": 227,
+   "W": 120,
+   "units": 2.03
   },
   "spread_BACKTEST": {
    "bets": 810,
@@ -50,9 +50,9 @@
    "units": -42.89
   },
   "spread_FORWARD": {
-   "bets": 175,
-   "W": 95,
-   "units": 6.75
+   "bets": 188,
+   "W": 101,
+   "units": 5.2
   },
   "moneyline_BACKTEST": {
    "bets": 700,
@@ -60,9 +60,9 @@
    "units": -114.92
   },
   "moneyline_FORWARD": {
-   "bets": 124,
-   "W": 57,
-   "units": -29.15
+   "bets": 128,
+   "W": 60,
+   "units": -29.4
   }
  }
 }
