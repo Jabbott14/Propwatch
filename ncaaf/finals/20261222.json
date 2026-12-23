@@ -28,5 +28,35 @@
    7,
    14
   ]
+ },
+ "401874410": {
+  "as": 13,
+  "away": "Toledo Rockets",
+  "away_abbr": "TOL",
+  "away_grp": null,
+  "date": "2026-12-22T22:00Z",
+  "h1a": 3,
+  "h1h": 14,
+  "h2a": 10,
+  "h2h": 7,
+  "home": "Georgia Southern Eagles",
+  "home_abbr": "GASO",
+  "home_grp": null,
+  "hs": 21,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   3,
+   0,
+   10,
+   0
+  ],
+  "qh": [
+   7,
+   7,
+   0,
+   7
+  ]
  }
 }
