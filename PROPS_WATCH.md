@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-23T00:07Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-23T05:08Z by `props.py` in GitHub Actions. No Claude session.
 
-13353 FanDuel prop/period markets tracked this week; 2796 joined to a Pinnacle number.
+13520 FanDuel prop/period markets tracked this week; 2825 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,75 +20,22 @@ Generated 2026-12-23T00:07Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (50)
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Rushing + Receiv Blake Corum Over       91.5 (-115) -> 93.5 (-113)  pin O/U None/None  lim None  11 chg
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Rushing + Receiv Blake Corum Under      91.5 (-113) -> 93.5 (-115)  pin O/U None/None  lim None  11 chg
-   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Over    81.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  8 chg
-   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Under   81.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  8 chg
-   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 74.5 (-115)  pin O/U None/None  lim None  7 chg
-   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 74.5 (-113)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Ove 103.5 (-114) -> 104.5 (-114)  pin O/U None/None  lim None  6 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Und 103.5 (-114) -> 104.5 (-114)  pin O/U None/None  lim None  6 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 26.5 (-105)  pin O/U None/None  lim None  5 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 26.5 (-115)  pin O/U None/None  lim None  5 chg
-   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing + Rece Jaylen Warren Over     87.5 (-114) -> 87.5 (-113)  pin O/U None/None  lim None  5 chg
-   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing + Rece Jaylen Warren Under    87.5 (-114) -> 87.5 (-115)  pin O/U None/None  lim None  5 chg
-   Los Angeles Rams @ Seattle Seahawk Cooper Kupp - Receiving Yds    Cooper Kupp Over       22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Seattle Seahawk Cooper Kupp - Receiving Yds    Cooper Kupp Under      22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Kansas City  1st Half Spread                San Francisco 49ers    -1.5 (100) -> -1.5 (-110)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Kansas City  1st Half Spread                Kansas City Chiefs     1.5 (-120) -> 1.5 (-110)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Ov 29.5 (-114) -> 26.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Un 29.5 (-114) -> 26.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Receiving Yds    Woody Marks Over       15.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Receiving Yds    Woody Marks Under      15.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Over     26.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Under    26.5 (-114) -> 25.5 (-114)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 64.5 (-114)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 64.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Receiving Yds    Blake Corum Over       10.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Receiving Yds    Blake Corum Under      10.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste Bryce Young - Passing Yds      Bryce Young Over       226.5 (-114) -> 228.5 (-114)  pin O/U None/None  lim None  2 chg
-   Carolina Panthers @ Pittsburgh Ste Bryce Young - Passing Yds      Bryce Young Under      226.5 (-114) -> 228.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Antonio Williams - Receiving Y Antonio Williams Over  40.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Antonio Williams - Receiving Y Antonio Williams Under 40.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  2 chg
-   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Over      257.5 (-114) -> 260.5 (-114)  pin O/U None/None  lim None  2 chg
-   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Under     257.5 (-114) -> 260.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 50.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 50.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Over      10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Under     10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      110.5 (-114) -> 109.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     110.5 (-114) -> 109.5 (-114)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Receiving Kenneth Walker III Ove 15.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Receiving Kenneth Walker III Und 15.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
-   New England Patriots @ New York Je Tommy DeVito - Passing Yds     Tommy DeVito Over      181.5 (-114) -> 185.5 (-114)  pin O/U None/None  lim None  2 chg
-   New England Patriots @ New York Je Tommy DeVito - Passing Yds     Tommy DeVito Under     181.5 (-114) -> 185.5 (-114)  pin O/U None/None  lim None  2 chg
-   New England Patriots @ New York Je Braelon Allen - Rushing + Rece Braelon Allen Over     67.5 (-114) -> 66.5 (-115)  pin O/U None/None  lim None  2 chg
-   New England Patriots @ New York Je Braelon Allen - Rushing + Rece Braelon Allen Under    67.5 (-114) -> 66.5 (-113)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Davante Adams - Receiving Yds  Davante Adams Over     47.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Davante Adams - Receiving Yds  Davante Adams Under    47.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Davante Adams - Total Receptio Davante Adams Over     4.5 (112) -> 3.5 (-162)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Davante Adams - Total Receptio Davante Adams Under    4.5 (-148) -> 3.5 (122)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Over          225.5 (-114) -> 229.5 (-114)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Under         225.5 (-114) -> 229.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (10)
+   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Over   21.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  5 chg
+   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Under  21.5 (-114) -> 30.5 (-114)  pin O/U None/None  lim None  5 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 180.5 (-114)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  3 chg
+   Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Under    58.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Over  210.5 (-114) -> 214.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Under 210.5 (-114) -> 214.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 75.5 (-115)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 75.5 (-113)  pin O/U None/None  lim None  3 chg
 
-## HELD, JUICE DRIFTING (14)
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Eli Stowers            0 (440) -> 0 (950)  pin O/U None/None  lim None  11 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Zach Ertz              0 (1200) -> 0 (1800)  pin O/U None/None  lim None  11 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Tank Bigsby            0 (290) -> 0 (195)  pin O/U None/None  lim None  10 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Eli Stowers            0 (1300) -> 0 (2200)  pin O/U None/None  lim None  10 chg
-   Houston Texans @ Philadelphia Eagl 1st PHI Eagles TD Scorer       Tank Bigsby            0 (440) -> 0 (330)  pin O/U None/None  lim None  4 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Ov 2.5 (-140) -> 2.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Un 2.5 (106) -> 2.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Total Receptions Blake Corum Over       1.5 (-108) -> 1.5 (-130)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Blake Corum - Total Receptions Blake Corum Under      1.5 (-122) -> 1.5 (-102)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Over     4.5 (-102) -> 4.5 (-122)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Under    4.5 (-130) -> 4.5 (-108)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Philadelphia Eagl 1st PHI Eagles TD Scorer       Eli Stowers            0 (750) -> 0 (1600)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Rushing Yds Fernando Mendoza Over  13.5 (-114) -> 13.5 (-146)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Rushing Yds Fernando Mendoza Under 13.5 (-114) -> 13.5 (112)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
-## RETRACED (592)
+## RETRACED (594)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
