@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-22 22:07 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-23 01:50 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -19,21 +19,23 @@ This is analysis, not picks.
 | Thu 20:15 | Devonta Smith | recv_yds | under | 57.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Devonta Smith | receptions | under | 4.5 | 5.5 |  |  |  | +118 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Jawhar Jordan | rush_yds | over | 33.5 | 29.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
-| Thu 20:15 | Marvin Harrison Jr | recv_yds | under | 28.5 | 29.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Thu 20:15 | Marvin Harrison Jr | receptions | under | 2.5 | 2.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 361-280 fwd) |
+| Thu 20:15 | Marvin Harrison Jr | recv_yds | under | 26.5 | 29.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Nico Collins | recv_yds | under | 51.5 | 58.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Nico Collins | receptions | under | 4.5 | 4.5 |  |  |  | -130 | fd_juice->under (128-102 fit · 361-280 fwd) |
-| Thu 20:15 | Tanner Mckee | pass_tds | over | 0.5 | 0.5 |  |  |  | -194 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Thu 20:15 | Tank Bigsby | anytime_td | over | 0.5 | 0.5 |  |  |  | +195 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Thu 20:15 | Tanner Mckee | pass_yds | under | 182.5 | 192.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
-| Thu 20:15 | Woody Marks | receptions | under | 2.5 | 2.5 |  |  |  | -132 | fd_juice->under (128-102 fit · 361-280 fwd) |
-| Thu 20:15 | Woody Marks | recv_yds | under | 14.5 | 15.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Thu 20:15 | Woody Marks | receptions | under | 2.5 | 2.5 |  |  |  | -148 | fd_juice->under (128-102 fit · 361-280 fwd) |
+| Thu 20:15 | Woody Marks | recv_yds | under | 13.5 | 15.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Woody Marks | rush_yds | over | 36.5 | 31.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Xavier Hutchinson | receptions | under | 2.5 | 3.5 |  |  |  | +124 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Thu 20:15 | Xavier Hutchinson | recv_yds | under | 27.5 | 29.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Fri 13:00 | Caleb Williams | pass_tds | under | 1.5 | 1.5 |  |  |  | +126 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 13:00 | Caleb Williams | rush_yds | under | 18.5 | 20.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Dandre Swift | recv_yds | over | 15.5 | 14.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Dandre Swift | receptions | over | 2.5 | 2.5 |  |  |  | -102 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Fri 13:00 | Dandre Swift | rush_yds | over | 46.5 | 44.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
-| Fri 13:00 | Hayden Large | anytime_td | over | 0.5 | 0.5 |  |  |  | +800 | td_steam->over (9-24 fit · 26-66 fwd) |
+| Fri 13:00 | Hayden Large | anytime_td | over | 0.5 | 0.5 |  |  |  | +850 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Fri 13:00 | Jonnu Smith | receptions | under | 1.5 | 2.5 |  |  |  | +112 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Jonnu Smith | recv_yds | under | 14.5 | 18.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Jordan Love | pass_yds | over | 264.5 | 248.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
@@ -41,8 +43,7 @@ This is analysis, not picks.
 | Fri 13:00 | Josh Jacobs | anytime_td | over | 0.5 | 0.5 |  |  |  | -150 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Fri 13:00 | Josh Jacobs | recv_yds | over | 18.5 | 17.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Josh Jacobs | rush_yds | over | 55.5 | 52.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
-| Fri 13:00 | Kalif Raymond | receptions | over | 3.5 | 3.5 |  |  |  | +120 | fd_juice->over (128-102 fit · 361-280 fwd) |
-| Fri 13:00 | Kalif Raymond | recv_yds | over | 27.5 | 26.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Fri 13:00 | Kalif Raymond | recv_yds | under | 25.5 | 26.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Kyle Monangai | rush_yds | over | 44.5 | 42.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Fri 13:00 | Luther Burden Iii | receptions | under | 4.5 | 4.5 |  |  |  | -102 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 13:00 | Luther Burden Iii | recv_yds | under | 55.5 | 57.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
@@ -83,6 +84,12 @@ This is analysis, not picks.
 | Fri 20:15 | Aj Barner | receptions | under | 2.5 | 2.5 |  |  |  | -130 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 20:15 | Aj Barner | recv_yds | under | 19.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Blake Corum | rush_yds | over | 76.5 | 73.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Fri 20:15 | Blake Corum | receptions | over | 1.5 | 1.5 |  |  |  | -130 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Fri 20:15 | Blake Corum | recv_yds | over | 11.5 | 10.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Fri 20:15 | Cooper Kupp | recv_yds | under | 21.5 | 22.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Fri 20:15 | Cooper Kupp | receptions | under | 2.5 | 2.5 |  |  |  | -140 | fd_juice->under (128-102 fit · 361-280 fwd) |
+| Fri 20:15 | Davante Adams | recv_yds | under | 45.5 | 47.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Fri 20:15 | Davante Adams | receptions | under | 3.5 | 4.5 |  |  |  | +122 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Jaxon Smithnjigba | recv_yds | under | 96.5 | 99.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Fri 20:15 | Jaxon Smithnjigba | receptions | under | 6.5 | 6.5 |  |  |  | -108 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Fri 20:15 | Kyren Williams | receptions | under | 2.5 | 2.5 |  |  |  | -114 | fd_juice->under (128-102 fit · 361-280 fwd) |
@@ -112,6 +119,8 @@ This is analysis, not picks.
 | Sat 16:30 | Tee Higgins | recv_yds | over | 76.5 | 70.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sat 16:30 | Tee Higgins | receptions | over | 4.5 | 4.5 |  |  |  | -158 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Sat 16:30 | Tyler Warren | recv_yds | over | 44.5 | 42.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sat 20:00 | Antonio Williams | receptions | over | 3.5 | 3.5 |  |  |  | -166 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Sat 20:00 | Antonio Williams | recv_yds | over | 42.5 | 40.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Chigoziem Okonkwo | receptions | over | 3.5 | 3.5 |  |  |  | +114 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Sat 20:00 | Chigoziem Okonkwo | recv_yds | over | 27.5 | 26.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sat 20:00 | Jacory Croskeymerritt | rush_yds | under | 49.5 | 53.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
@@ -122,12 +131,17 @@ This is analysis, not picks.
 | Sat 20:00 | Kirk Cousins | pass_tds | over | 1.5 | 1.5 |  |  |  | -158 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Sat 20:00 | Van Jefferson | anytime_td | over | 0.5 | 0.5 |  |  |  | +700 | td_steam->over (9-24 fit · 26-66 fwd) |
 | Sun 13:00 | Bryce Young | pass_tds | over | 1.5 | 1.5 |  |  |  | -112 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Sun 13:00 | Bryce Young | pass_yds | over | 228.5 | 226.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Harold Fannin Jr | recv_yds | over | 48.5 | 45.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Jalen Coker | recv_yds | under | 46.5 | 48.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Jaylen Warren | rush_yds | over | 63.5 | 61.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Rico Dowdle | rush_yds | over | 35.5 | 31.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sun 13:00 | Tommy Devito | pass_yds | over | 185.5 | 181.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Will Howard | pass_yds | under | 179.5 | 181.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sun 13:00 | Will Howard | rush_yds | under | 12.5 | 13.5 |  |  |  | -120 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Sun 16:05 | Cam Ward | pass_yds | over | 229.5 | 225.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Sun 16:05 | Fernando Mendoza | rush_yds | over | 13.5 | 13.5 |  |  |  | -146 | fd_juice->over (128-102 fit · 361-280 fwd) |
+| Sun 16:25 | Kenneth Walker Iii | recv_yds | over | 16.5 | 15.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 16:25 | Noah Gray | recv_yds | under | 18.5 | 19.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Sun 16:25 | Noah Gray | receptions | under | 2.5 | 2.5 |  |  |  | -205 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Sun 20:20 | Bhayshul Tuten | rush_yds | over | 66.5 | 62.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
@@ -135,8 +149,13 @@ This is analysis, not picks.
 | Sun 20:20 | Brenton Strange | recv_yds | over | 27.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
 | Sun 20:20 | Brian Thomas Jr | receptions | under | 1.5 | 1.5 |  |  |  | -172 | fd_juice->under (128-102 fit · 361-280 fwd) |
 | Sun 20:20 | Brian Thomas Jr | recv_yds | under | 13.5 | 14.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Sun 20:20 | Dak Prescott | pass_yds | over | 260.5 | 257.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Mon 20:15 | Cam Skattebo | recv_yds | under | 9.5 | 10.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
+| Mon 20:15 | Isaiah Likely | recv_yds | over | 50.5 | 46.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Mon 20:15 | Isaiah Likely | receptions | over | 4.5 | 4.5 |  |  |  | -122 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Mon 20:15 | Jahmyr Gibbs | receptions | over | 4.5 | 4.5 |  |  |  | +106 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Mon 20:15 | Jahmyr Gibbs | recv_yds | over | 36.5 | 33.5 |  |  |  | -114 | fd_move->over (240-231 fit · 646-622 fwd) |
+| Mon 20:15 | Jahmyr Gibbs | rush_yds | under | 109.5 | 110.5 |  |  |  | -114 | fd_move->under (240-231 fit · 646-622 fwd) |
 | Mon 20:15 | Jared Goff | pass_tds | over | 1.5 | 1.5 |  |  |  | -235 | fd_juice->over (128-102 fit · 361-280 fwd) |
 | Mon 20:15 | Jj Mccarthy | pass_tds | over | 1.5 | 1.5 |  |  |  | +140 | fd_juice->over (128-102 fit · 361-280 fwd) |
 
