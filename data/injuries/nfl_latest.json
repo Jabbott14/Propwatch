@@ -1,7 +1,15 @@
 {
- "fetched": "2026-12-23T19:22:23.027592+00:00",
+ "fetched": "2026-12-23T19:57:54.264294+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Head coach Mike LaFleur said Love (ankle) will be limited at Wednesday's practice, and he believes the Cardinals will activate the running back from injured reserve Thursday, Josh Weinfuss of ESPN.com reports.",
+   "date": "2026-12-23T19:24Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Teagan Quitoriano",
@@ -81,14 +89,6 @@
    "status": "Questionable",
    "detail": "Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports.",
    "date": "2026-12-21T22:15Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Jeremiyah Love",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports.",
-   "date": "2026-12-21T21:49Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -207,8 +207,8 @@
    "player": "Drake London",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "London (concussion) was present and in full uniform for the start of Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports.",
-   "date": "2026-12-23T18:04Z"
+   "detail": "London (concussion) was listed as a limited participant in Wednesday's practice.",
+   "date": "2026-12-23T19:41Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -1006,9 +1006,9 @@
    "team": "Chicago Bears",
    "player": "Colston Loveland",
    "pos": "TE",
-   "status": "Questionable",
-   "detail": "Bears head coach Ben Johnson said that Loveland (knee) \"looked normal\" in the tight end's return to practice Tuesday, Patrick Finley of the Chicago Sun-Times reports.",
-   "date": "2026-12-23T17:07Z"
+   "status": "Active",
+   "detail": "The Bears listed Loveland (knee) as a full participant in Wednesday's practice.",
+   "date": "2026-12-23T19:35Z"
   },
   {
    "team": "Chicago Bears",
@@ -1204,6 +1204,14 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports.",
+   "date": "2026-12-23T19:13Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Chase Brown",
    "pos": "RB",
    "status": "Questionable",
@@ -1233,14 +1241,6 @@
    "status": "Active",
    "detail": "Battle (neck) was a full participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
    "date": "2026-12-23T01:00Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati.",
-   "date": "2026-12-23T00:32Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1604,6 +1604,30 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Shavon Revel Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Cowboys head coach Brian Schottenheimer said Wednesday that Revel underwent surgery on a fractured finger Tuesday and has a chance to play in Week 16 versus the Jaguars, Todd Archer of ESPN.com reports.",
+   "date": "2026-12-23T19:26Z"
+  },
+  {
+   "team": "Dallas Cowboys",
+   "player": "DaRon Bland",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "detail": "Bland (ankle) will remain out for the Cowboys' final three games of the season after Dallas used its eighth and final designation for return from injured reserve on running back Tyler Goodson (knee) on Wednesday, Nick Harris of the Fort Worth Star-Telegram reports.",
+   "date": "2026-12-23T19:23Z"
+  },
+  {
+   "team": "Dallas Cowboys",
+   "player": "Tyler Goodson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Dallas opened Goodson's (knee) 21-day practice window Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
+   "date": "2026-12-23T19:19Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Jake Ferguson",
    "pos": "TE",
    "status": "Injured Reserve",
@@ -1641,14 +1665,6 @@
    "status": "Active",
    "detail": "Aubrey made his sole field-goal attempt but missed one of his three PATs in the Cowboys' 30-23 loss to the Rams on Sunday.",
    "date": "2026-12-22T03:59Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Shavon Revel Jr.",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports.",
-   "date": "2026-12-22T01:18Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -1785,22 +1801,6 @@
    "status": "Injured Reserve",
    "detail": "The Cowboys placed Bass (knee) on injured reserve Monday.",
    "date": "2026-12-08T01:09Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "LT Overton",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
-   "date": "2026-12-08T01:06Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Tyler Booker",
-   "pos": "G",
-   "status": "Active",
-   "detail": "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
-   "date": "2026-12-08T00:06Z"
   },
   {
    "team": "Denver Broncos",
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "detail": "Henderson (illness) wasn't present for Wednesday's practice, Mark Daniels reports.",
+   "date": "2026-12-23T19:44Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Reggie Gilliam",
    "pos": "FB",
    "status": "Doubtful",
@@ -4273,14 +4281,6 @@
    "status": "Out",
    "detail": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-22T19:42Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "TreVeyon Henderson",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. \"As optimistic as I am about anybody else's chances at this point in time in the season,\" Vrabel said Tuesday, when asked if Henderson will play Week 16.",
-   "date": "2026-12-22T17:43Z"
   },
   {
    "team": "New England Patriots",
@@ -5004,6 +5004,14 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Byron Young",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "Young is expected to miss the rest of the 2026 season with a pectoral injury, Jeremy Fowler of ESPN.com reports.",
+   "date": "2026-12-23T19:11Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Joe Milton III",
    "pos": "QB",
    "status": "Doubtful",
@@ -5017,14 +5025,6 @@
    "status": "Active",
    "detail": "Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",
    "date": "2026-12-23T15:18Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Byron Young",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-23T14:41Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5404,6 +5404,22 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports.",
+   "date": "2026-12-23T19:44Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports.",
+   "date": "2026-12-23T19:35Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Deommodore Lenoir",
    "pos": "CB",
    "status": "Questionable",
@@ -5537,22 +5553,6 @@
    "status": "Active",
    "detail": "Robinson didn't catch his only target against the Chargers in Thursday's 31-21 victory.",
    "date": "2026-12-19T00:41Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports.",
-   "date": "2026-12-18T21:57Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Mike Evans",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous right Achilles issue, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-18T20:21Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Kameron Johnson",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "The Buccaneers placed Johnson (ankle) on injured reserve Wednesday.",
+   "date": "2026-12-23T19:39Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Bucky Irving",
    "pos": "RB",
    "status": "Doubtful",
@@ -5817,14 +5825,6 @@
    "status": "Injured Reserve",
    "detail": "Tampa Bay placed Vea on injured reserve Wednesday due to an unspecified injury.",
    "date": "2026-12-23T16:54Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Kameron Johnson",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-23T16:45Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
