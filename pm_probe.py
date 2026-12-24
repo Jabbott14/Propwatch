@@ -16,10 +16,11 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "_pm_prob
 KAL = "https://api.elections.kalshi.com/trade-api/v2"
 GAMMA = "https://gamma-api.polymarket.com"
 DATA = "https://data-api.polymarket.com"
-UA = {"User-Agent": "propwatch-probe/1.0", "Accept": "application/json"}
+UA = {"User-Agent": "Mozilla/5.0 (propwatch-probe)"}
 
 
 def get(url, params=None):
+    time.sleep(0.6)   # Kalshi returned 429 after ~7 quick calls on the first probe
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     t = time.time()
@@ -52,8 +53,7 @@ k["series_call"] = meta
 nfl_series = []
 if ser:
     for s in ser.get("series") or []:
-        blob = json.dumps(s).upper()
-        if "NFL" in blob or "PRO FOOTBALL" in blob:
+        if (s.get("ticker") or "").upper().startswith("KXNFL"):
             nfl_series.append({"ticker": s.get("ticker"), "title": s.get("title")})
 for t in ("KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL"):
     if t not in [s["ticker"] for s in nfl_series]:
@@ -61,7 +61,9 @@ for t in ("KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL"):
 k["nfl_series"] = nfl_series[:40]
 k["events"] = {}
 sample_ticker = None
-for s in nfl_series[:12]:
+k["n_sports_series"] = len((ser or {}).get("series") or [])
+pri = [s for s in nfl_series if s["ticker"] in ("KXNFLGAME", "KXNFLSPREAD", "KXNFLTOTAL")]
+for s in (pri + [s for s in nfl_series if s not in pri])[:10]:
     meta, ev = get(f"{KAL}/events", {"series_ticker": s["ticker"], "status": "open",
                                      "with_nested_markets": "true", "limit": 50})
     row = {"call": meta}
@@ -95,8 +97,21 @@ if sample_ticker:
 
 # ---------------------------------------------------------------- Polymarket
 p = out["polymarket"]
-meta, evs = get(f"{GAMMA}/events", {"tag_slug": "nfl", "closed": "false", "limit": 100})
-p["events_call"] = meta
+p["variants"] = []
+evs = None
+for url, prm in ((f"{GAMMA}/events", {"tag_slug": "nfl", "closed": "false", "limit": 100}),
+                 (f"{GAMMA}/events", {"tag_slug": "nfl", "active": "true", "closed": "false"}),
+                 (f"{GAMMA}/events", {"series_slug": "nfl", "closed": "false"}),
+                 (f"{GAMMA}/markets", {"tag_slug": "nfl", "closed": "false", "limit": 100}),
+                 (f"{GAMMA}/sports", None)):
+    meta, body = get(url, prm)
+    meta["n"] = len(body) if isinstance(body, list) else None
+    p["variants"].append(meta)
+    if url.endswith("/sports") and isinstance(body, list):
+        p["sports"] = [x for x in body if "nfl" in json.dumps(x).lower()][:5]
+    if evs is None and isinstance(body, list) and body and url.endswith("/events"):
+        evs = body
+p["events_call"] = p["variants"][0]
 cond = None
 if isinstance(evs, list):
     p["n_events"] = len(evs)
@@ -134,6 +149,11 @@ if sb:
             if blk:
                 a.setdefault("sample", {})[b] = shape(blk)
         if a.get("sample"):
+            ev = lambda b: ((g.get("markets") or {}).get(b) or {}).get("event") or {}
+            a["game"] = {t["id"]: t.get("full_name") for t in g.get("teams", [])}
+            a["compare"] = {b: {m: [{f: o.get(f) for f in ("side", "team_id", "value", "odds", "bet_info")}
+                                    for o in ev(b).get(m, [])] for m in ("moneyline", "spread", "total")}
+                            for b in ("69", "15", "4727", "4795")}
             break
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
