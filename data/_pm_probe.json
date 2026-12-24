@@ -1,0 +1,548 @@
+{
+ "probed": "2026-12-24T22:16Z",
+ "kalshi": {
+  "series_call": {
+   "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports",
+   "status": 200,
+   "ms": 80,
+   "bytes": 7125785
+  },
+  "nfl_series": [
+   {
+    "ticker": "KXWPMOTY",
+    "title": "Walter Peyton Man of the Year"
+   },
+   {
+    "ticker": "KXWCPREPACK",
+    "title": "World Cup Prepack"
+   },
+   {
+    "ticker": "KXWBCPREPACK",
+    "title": "MVE WBC pre pack"
+   },
+   {
+    "ticker": "KXUFLTOTAL",
+    "title": "UFL Total"
+   },
+   {
+    "ticker": "KXUFLSPREAD",
+    "title": "UFL Spread"
+   },
+   {
+    "ticker": "KXTRADEOFFNFL",
+    "title": "Pro football trades offseason"
+   },
+   {
+    "ticker": "KXTESTNHLPERIODTOTAL",
+    "title": "Period Total"
+   },
+   {
+    "ticker": "KXTESTNHLGAMETEST",
+    "title": "NHL Game Winner"
+   },
+   {
+    "ticker": "KXTESTNHLF10GTEST",
+    "title": "NHL Goal 10 Min"
+   },
+   {
+    "ticker": "KXTENNCOACH",
+    "title": "Tennessee Pro Football Team Next Coach"
+   },
+   {
+    "ticker": "KXTEMPSAVES",
+    "title": "temp goalie saves"
+   },
+   {
+    "ticker": "KXTEMPPLAYERPTS",
+    "title": "Temp Player Pts"
+   },
+   {
+    "ticker": "KXTEMPNHLAST",
+    "title": "ast temp"
+   },
+   {
+    "ticker": "KXTEMNHLPERIODPSPREAD",
+    "title": "s"
+   },
+   {
+    "ticker": "KXSWIFTATTEND",
+    "title": "NFL Attendance Swift"
+   },
+   {
+    "ticker": "KXSUPERBOWLWHITEHOUSE",
+    "title": "WILL THE WINNERS OF THE PRO FOOTBALL CHAMPIONSHIP GO TO THE WHITE HOUSE? "
+   },
+   {
+    "ticker": "KXSUPDRAFTPICK",
+    "title": "Will player announce that he will enter Supplemental Draft"
+   },
+   {
+    "ticker": "KXSTARTINGQBWEEK1",
+    "title": "NFL Starting QB Week 1"
+   },
+   {
+    "ticker": "KXSDLA",
+    "title": "Serie de las Am\u00e9ricas Champion"
+   },
+   {
+    "ticker": "KXSBHOST",
+    "title": "Pro Football Championship Host"
+   },
+   {
+    "ticker": "KXRELOCATIONCHI",
+    "title": "Chicago Football Relocation"
+   },
+   {
+    "ticker": "KXRECORDNFLWORST",
+    "title": "worst football record"
+   },
+   {
+    "ticker": "KXRECORDNFLBEST",
+    "title": "best football record"
+   },
+   {
+    "ticker": "KXRAFMOV",
+    "title": "RAF Win Method"
+   },
+   {
+    "ticker": "KXRAFMATCH",
+    "title": "RAF Match Result"
+   },
+   {
+    "ticker": "KXPHILIPRIVERSNFL",
+    "title": "Philips Rivers Play This Year"
+   },
+   {
+    "ticker": "KXPAVIAPRESEASON",
+    "title": "Pavia Preseason"
+   },
+   {
+    "ticker": "KXOLYMPICSDATE",
+    "title": "Olympics Event to Start Before Date"
+   },
+   {
+    "ticker": "KXNHLTOTAL",
+    "title": "NHL Total Goals"
+   },
+   {
+    "ticker": "KXNHLTEAMTOTAL",
+    "title": "NHL Team Goals Scored During Game"
+   },
+   {
+    "ticker": "KXNHLSPREAD",
+    "title": "NHL Spread"
+   },
+   {
+    "ticker": "KXNHLSAVE",
+    "title": "Goaltender Saves"
+   },
+   {
+    "ticker": "KXNHLPTS",
+    "title": "Pro Hockey Points"
+   },
+   {
+    "ticker": "KXNHLGOAL",
+    "title": "NHL Goalscorer"
+   },
+   {
+    "ticker": "KXNHLGAME",
+    "title": "NHL Game"
+   },
+   {
+    "ticker": "KXNHLFTTS",
+    "title": "NHL First Team To Score"
+   },
+   {
+    "ticker": "KXNHLF10G",
+    "title": "NHL Goal in First 10 Minutes"
+   },
+   {
+    "ticker": "KXNHLAST",
+    "title": "Pro Hockey Assists"
+   },
+   {
+    "ticker": "KXNHL3PTOTAL",
+    "title": "3rd Period Total"
+   },
+   {
+    "ticker": "KXNHL3PSPREAD",
+    "title": "NHL 3rd Period Spread"
+   }
+  ],
+  "events": {
+   "KXWPMOTY": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWPMOTY&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 81,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXWCPREPACK": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWCPREPACK&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 81,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXWBCPREPACK": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWBCPREPACK&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 170,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXUFLTOTAL": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXUFLTOTAL&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 78,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXUFLSPREAD": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXUFLSPREAD&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 83,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXTRADEOFFNFL": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTRADEOFFNFL&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 78,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXTESTNHLPERIODTOTAL": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLPERIODTOTAL&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 79,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXTESTNHLGAMETEST": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLGAMETEST&status=open&with_nested_markets=true&limit=50",
+     "status": 429,
+     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    }
+   },
+   "KXTESTNHLF10GTEST": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLF10GTEST&status=open&with_nested_markets=true&limit=50",
+     "status": 429,
+     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    }
+   },
+   "KXTENNCOACH": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTENNCOACH&status=open&with_nested_markets=true&limit=50",
+     "status": 429,
+     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    }
+   },
+   "KXTEMPSAVES": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTEMPSAVES&status=open&with_nested_markets=true&limit=50",
+     "status": 429,
+     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    }
+   },
+   "KXTEMPPLAYERPTS": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTEMPPLAYERPTS&status=open&with_nested_markets=true&limit=50",
+     "status": 429,
+     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    }
+   }
+  }
+ },
+ "polymarket": {
+  "events_call": {
+   "url": "https://gamma-api.polymarket.com/events?tag_slug=nfl&closed=false&limit=100",
+   "status": 406,
+   "error": "{\"error\":\"gzip_required\",\"hint\":\"send the header Accept-Encoding: gzip. /events and /events/keyset pages with limit above 50 are served compressed only.\"}"
+  }
+ },
+ "actionnet": {
+  "call": {
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&bookIds=15%2C30%2C49%2C68%2C69%2C71%2C75%2C4727%2C4795",
+   "status": 200,
+   "ms": 577,
+   "bytes": 765704
+  },
+  "book_ids_seen": {
+   "15": 16,
+   "30": 16,
+   "49": 16,
+   "68": 16,
+   "69": 16,
+   "71": 16,
+   "75": 16,
+   "4727": 16,
+   "4795": 16
+  },
+  "sample": {
+   "4727": {
+    "event": {
+     "core_bet_type_6_team_score": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "option_type_id": "int",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "prop_type_id": "int",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "moneyline": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "int",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "spread": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "int",
+       "percentage_odds": "int",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "total": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "odds": "int",
+       "decimal_odds": "int",
+       "percentage_odds": "int",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ]
+    }
+   },
+   "4795": {
+    "event": {
+     "core_bet_type_6_team_score": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "option_type_id": "int",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "prop_type_id": "int",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "moneyline": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "int",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "NoneType",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "spread": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "team_id": "int",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "float",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ],
+     "total": [
+      {
+       "outcome_id": "str",
+       "market_id": "str",
+       "event_type": "str",
+       "event_id": "int",
+       "league_id": "int",
+       "book_id": "int",
+       "book_parent_id": "int",
+       "type": "str",
+       "side": "str",
+       "period": "str",
+       "odds": "int",
+       "decimal_odds": "float",
+       "percentage_odds": "float",
+       "value": "float",
+       "is_live": "bool",
+       "deeplink_id": "str",
+       "line_status": "str",
+       "bet_info": "dict",
+       "odds_coefficient_score": "float",
+       "is_alt_market": "bool",
+       "future_id": "int",
+       "odds_display": "str"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
