@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-24T04:10Z
+Generated 2026-12-24T09:11Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-24T04:10Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 32
+open: 34
   2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-moneyline-home         ORST ML -150
   2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-total-under            Under 168.5 (-105)
   2026-12-24T01:00  LEAN       2026-12-23-cbb-IDHO@ASU-total-under            Under 145.5 (-110)
@@ -67,6 +67,7 @@ open: 32
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
   2026-12-26T01:15  LEAN       2026-12-23-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +160
   2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
+  2026-12-27T01:00  PIN-GAP    2026-12-24-nfl-WAS@MIN-total-over              Over 42.5 (-110)
   2026-12-27T01:00  LEAN       2026-12-22-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +275
   2026-12-27T01:00  LEAN       2026-12-23-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +270
   2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
@@ -81,6 +82,7 @@ open: 32
   2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
   2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
   2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
+  2026-12-28T01:20  PIN-GAP    2026-12-24-nfl-JAX@DAL-total-over              Over 54.5 (-115)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
