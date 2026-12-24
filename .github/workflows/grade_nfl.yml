@@ -343,7 +343,7 @@ jobs:
               try:
                   import sys as _sys; _sys.path.insert(0, R())
                   import nfl_fdref
-                  _lob = nfl_fdref.load_lobby(R(), days=10)
+                  _lob = nfl_fdref.load_lobby(R(), since=nfl_fdref.FREEZE_FROM[:10])   # never a rolling window: it un-spliced graded history on 12-23
                   print("nfl_fdref splice:", nfl_fdref.splice(ser, games, _lob))
               except Exception as _e:
                   print(f"WARNING nfl_fdref splice failed: {type(_e).__name__}: {_e}")

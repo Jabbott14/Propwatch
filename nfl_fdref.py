@@ -32,10 +32,18 @@ def _ts(s):
     return dt.datetime.strptime(s, "%Y-%m-%dT%H%MZ").replace(tzinfo=dt.timezone.utc)
 
 
-def load_lobby(root, days=None):
-    """{(game, mkt, side_label): [(t, value, odds)]}, side_label = team name, 'over', 'under'."""
+def load_lobby(root, days=None, since=None):
+    """{(game, mkt, side_label): [(t, value, odds)]}, side_label = team name, 'over', 'under'.
+
+    since="YYYY-MM-DD" keeps every day from that date on. The grader MUST use it: it
+    used days=10, so on 2026-12-23 the 12-13 lobby files aged out and every graded
+    12-13/12-14 game silently reverted to Action Network's FROZEN line (KC@CIN close
+    49.5 -> 47.5, ATL@CLE's follow_move total flipped sides), moving forward records
+    with no new games -- follow_move total 36-17 -> 31-18."""
     out = collections.defaultdict(list)
     dirs = sorted(glob.glob(os.path.join(root, "props", "*")))
+    if since:
+        dirs = [d for d in dirs if os.path.basename(d) >= since]
     if days:
         dirs = dirs[-days:]
     for d in dirs:
