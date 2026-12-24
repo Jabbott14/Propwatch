@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T19:17:28.940449+00:00",
+ "fetched": "2026-12-24T19:58:32.871228+00:00",
  "n": 800,
  "rows": [
   {
@@ -1004,6 +1004,22 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Kyler Gordon",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Gordon (hamstring) has been ruled out for Friday's game against the Packers.",
+   "date": "2026-12-24T19:44Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Dillon Thieneman",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Thieneman (concussion) is listed as questionable for Friday's game against the Packers.",
+   "date": "2026-12-24T19:41Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Colston Loveland",
    "pos": "TE",
    "status": "Active",
@@ -1036,14 +1052,6 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Kyler Gordon",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-24T18:41Z"
-  },
-  {
-   "team": "Chicago Bears",
    "player": "Cam Lewis",
    "pos": "CB",
    "status": "Active",
@@ -1057,14 +1065,6 @@
    "status": "Active",
    "detail": "Booker (oblique) was listed as a full participant in Wednesday's practice.",
    "date": "2026-12-23T21:30Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Dillon Thieneman",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Thieneman (concussion) was listed as a full participant in Wednesday's practice.",
-   "date": "2026-12-23T20:33Z"
   },
   {
    "team": "Chicago Bears",
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "St. Brown (ribs) was not spotted during the open portion of Thursday's practice, Justin Rogers of DetroitFootball.net reports.",
+   "date": "2026-12-24T19:45Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Cade Mays",
    "pos": "C",
    "status": "Injured Reserve",
@@ -2025,14 +2033,6 @@
    "status": "Active",
    "detail": "Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports.",
    "date": "2026-12-22T15:50Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Head coach Dan Campbell said Tuesday that the Lions received \"good news just on the scan overall\" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. \"If he can play, he's going to play, but I would say this: We got to see where he's at, too,\" Campbell said. \"I mean, this is one of those injuries that's not going to feel good. It can affect you, so we'll see.\"",
-   "date": "2026-12-22T15:17Z"
   },
   {
    "team": "Detroit Lions",
@@ -2204,19 +2204,43 @@
   },
   {
    "team": "Green Bay Packers",
-   "player": "Christian Watson",
-   "pos": "WR",
+   "player": "Kamal Hadden",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-24T19:13Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Lukas Van Ness",
+   "pos": "DE",
    "status": "Active",
-   "detail": "Watson (quadricep) doesn't have a designation for Friday's game at Chicago, Adam Schefter of ESPN reports.",
-   "date": "2026-12-24T19:00Z"
+   "detail": null,
+   "date": "2026-12-24T19:13Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Brandon Cisse",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-24T19:12Z"
   },
   {
    "team": "Green Bay Packers",
    "player": "Josh Jacobs",
    "pos": "RB",
    "status": "Active",
-   "detail": "Jacobs (finger/illness) was a limited practice participant Wednesday, Matt Schneidman of The Athletic reports.",
-   "date": "2026-12-23T20:50Z"
+   "detail": "Jacobs (finger/illness) doesn't have a designation for Friday's game in Chicago, Adam Schefter of ESPN reports.",
+   "date": "2026-12-24T19:05Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Christian Watson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Watson (quadricep) doesn't have a designation for Friday's game at Chicago, Adam Schefter of ESPN reports.",
+   "date": "2026-12-24T19:00Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2236,35 +2260,11 @@
   },
   {
    "team": "Green Bay Packers",
-   "player": "Lukas Van Ness",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T22:11Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Kamal Hadden",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-22T22:10Z"
-  },
-  {
-   "team": "Green Bay Packers",
    "player": "Trey Smack",
    "pos": "PK",
    "status": "Active",
    "detail": "Smack went 4-for-4 on extra point tries in the Packers' 28-7 win over the Dolphins.",
    "date": "2026-12-22T20:49Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Brandon Cisse",
-   "pos": "CB",
-   "status": "Doubtful",
-   "detail": "doubtful",
-   "date": "2026-12-22T12:23Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2804,6 +2804,14 @@
   },
   {
    "team": "Jacksonville Jaguars",
+   "player": "Trevor Lawrence",
+   "pos": "QB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-24T19:48Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
    "player": "Travis Hunter",
    "pos": "WR",
    "status": "Questionable",
@@ -2856,14 +2864,6 @@
    "pos": "QB",
    "status": "Questionable",
    "detail": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury.",
-   "date": "2026-12-23T21:29Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Trevor Lawrence",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Lawrence (concussion) was listed as a full participant in Wednesday's practice.",
    "date": "2026-12-23T21:29Z"
   },
   {
@@ -4207,8 +4207,8 @@
    "player": "Rhamondre Stevenson",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports.",
-   "date": "2026-12-24T19:01Z"
+   "detail": "Stevenson (knee) wasn't spotted at practice Thursday, though he may just be getting a rest day, Mark Daniels of MassLive.com reports.",
+   "date": "2026-12-24T18:59Z"
   },
   {
    "team": "New England Patriots",
@@ -4404,6 +4404,14 @@
   },
   {
    "team": "New Orleans Saints",
+   "player": "Jordyn Tyson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Tyson (knee) practiced in full Thursday.",
+   "date": "2026-12-24T19:21Z"
+  },
+  {
+   "team": "New Orleans Saints",
    "player": "Jonas Sanker",
    "pos": "S",
    "status": "Questionable",
@@ -4433,14 +4441,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-23T23:29Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Jordyn Tyson",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Tyson was limited at Wednesday's practice due to a knee injury, Ross Jackson of WWL-TV reports.",
-   "date": "2026-12-23T21:56Z"
   },
   {
    "team": "New Orleans Saints",
@@ -5807,8 +5807,8 @@
    "player": "Bucky Irving",
    "pos": "RB",
    "status": "Doubtful",
-   "detail": "Irving (personal/ankle) wasn't spotted at Thursday's practice, River Wells of SI.com reports.",
-   "date": "2026-12-24T17:07Z"
+   "detail": "Irving (personal/ankle) remained a non-participant at Thursday's practice, Scott Smith of the Buccaneers' official site reports.",
+   "date": "2026-12-24T19:31Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
