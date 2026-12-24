@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-24T11:12Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-24T13:15Z by `props.py` in GitHub Actions. No Claude session.
 
-15089 FanDuel prop/period markets tracked this week; 3286 joined to a Pinnacle number.
+15112 FanDuel prop/period markets tracked this week; 3286 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -20,24 +20,35 @@ Generated 2026-12-24T11:12Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (12)
-   Houston Texans @ Philadelphia Eagl 2nd Half HOU Texans Total Poin Over                   10.5 (102) -> 9.5 (-154)  pin O/U None/None  lim None  16 chg
-   Houston Texans @ Philadelphia Eagl 2nd Half HOU Texans Total Poin Under                  10.5 (-130) -> 9.5 (120)  pin O/U None/None  lim None  15 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 231.5 (-114)  pin O/U None/None  lim None  7 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Under           223.5 (-114) -> 231.5 (-114)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Ove 103.5 (-114) -> 102.5 (-114)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Und 103.5 (-114) -> 102.5 (-114)  pin O/U None/None  lim None  7 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Over        83.5 (-114) -> 89.5 (-114)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing Yds       James Cook Under       83.5 (-114) -> 89.5 (-114)  pin O/U None/None  lim None  4 chg
+## MOVING (20)
+   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Over        97.5 (-114) -> 102.5 (-114)  pin O/U None/None  lim None  14 chg
+   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Under       97.5 (-114) -> 102.5 (-114)  pin O/U None/None  lim None  13 chg
+   Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -5.5 (-120)  pin O/U None/None  lim None  6 chg
+   Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 5.5 (-105)  pin O/U None/None  lim None  6 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Rushing Yds   Caleb Williams Over    20.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  4 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Rushing Yds   Caleb Williams Under   20.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing Y Kenneth Walker III Ove 83.5 (-114) -> 81.5 (-114)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing Y Kenneth Walker III Und 83.5 (-114) -> 81.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Rushing Yds     Tanner McKee Over      7.5 (-120) -> 8.5 (-113)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Rushing Yds     Tanner McKee Under     7.5 (-108) -> 8.5 (-113)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Receiving Yds   Stefon Diggs Over      41.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Receiving Yds   Stefon Diggs Under     41.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Over      4.5 (124) -> 3.5 (-152)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Under     4.5 (-166) -> 3.5 (114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Derrick Henry - Rushing Yds    Derrick Henry Over     60.5 (-114) -> 59.5 (-114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Derrick Henry - Rushing Yds    Derrick Henry Under    60.5 (-114) -> 59.5 (-114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Jacoby Brissett - Rushing Yds  Jacoby Brissett Over   6.5 (-106) -> 5.5 (-114)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Jacoby Brissett - Rushing Yds  Jacoby Brissett Under  6.5 (-122) -> 5.5 (-114)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Over     35.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Under    35.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Travis Etienne - Rushing Yds   Travis Etienne Over    52.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Travis Etienne - Rushing Yds   Travis Etienne Under   52.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (4)
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Over     3.5 (-102) -> 3.5 (-122)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Under    3.5 (-130) -> 3.5 (-106)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Dallas Goedert - Total Recepti Dallas Goedert Over    3.5 (116) -> 3.5 (144)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Dallas Goedert - Total Recepti Dallas Goedert Under   3.5 (-154) -> 3.5 (-194)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (618)
+## RETRACED (620)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
