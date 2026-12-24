@@ -8,10 +8,10 @@
   "vsin": null
  },
  "pin_leagues": [],
- "run_utc": "2026-12-24T15:21:04Z",
+ "run_utc": "2026-12-24T20:41:56Z",
  "tried": [
   {
-   "bytes": 287994,
+   "bytes": 288012,
    "kind": "fd_lobby",
    "score": 0,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>"
