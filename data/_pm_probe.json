@@ -1,309 +1,1773 @@
 {
- "probed": "2026-12-24T22:16Z",
+ "probed": "2026-12-24T22:18Z",
  "kalshi": {
   "series_call": {
    "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Sports",
    "status": 200,
-   "ms": 80,
+   "ms": 131,
    "bytes": 7125785
   },
   "nfl_series": [
    {
-    "ticker": "KXWPMOTY",
-    "title": "Walter Peyton Man of the Year"
+    "ticker": "KXNFLWPMOTY",
+    "title": "Walter Payton Man of the Year"
    },
    {
-    "ticker": "KXWCPREPACK",
-    "title": "World Cup Prepack"
+    "ticker": "KXNFLWORSTTOFIRST",
+    "title": "Pro Football Worst in Division to First"
    },
    {
-    "ticker": "KXWBCPREPACK",
-    "title": "MVE WBC pre pack"
+    "ticker": "KXNFLWINSWEEK",
+    "title": "NFL wins by week"
    },
    {
-    "ticker": "KXUFLTOTAL",
-    "title": "UFL Total"
+    "ticker": "KXNFLWINS-WAS",
+    "title": "Pro football wins Washington"
    },
    {
-    "ticker": "KXUFLSPREAD",
-    "title": "UFL Spread"
+    "ticker": "KXNFLWINSTREAK",
+    "title": "Pro Football Win Streak"
    },
    {
-    "ticker": "KXTRADEOFFNFL",
-    "title": "Pro football trades offseason"
+    "ticker": "KXNFLWINS-TEN",
+    "title": "Pro football wins Tennessee"
    },
    {
-    "ticker": "KXTESTNHLPERIODTOTAL",
-    "title": "Period Total"
+    "ticker": "KXNFLWINS-TB",
+    "title": "Pro football wins Tampa Bay"
    },
    {
-    "ticker": "KXTESTNHLGAMETEST",
-    "title": "NHL Game Winner"
+    "ticker": "KXNFLWINS-SF",
+    "title": "Pro football wins San Francisco"
    },
    {
-    "ticker": "KXTESTNHLF10GTEST",
-    "title": "NHL Goal 10 Min"
+    "ticker": "KXNFLWINS-SEA",
+    "title": "Pro football wins Seattle"
    },
    {
-    "ticker": "KXTENNCOACH",
-    "title": "Tennessee Pro Football Team Next Coach"
+    "ticker": "KXNFLWINS-PIT",
+    "title": "Pro football wins Pittsburgh"
    },
    {
-    "ticker": "KXTEMPSAVES",
-    "title": "temp goalie saves"
+    "ticker": "KXNFLWINS-PHI",
+    "title": "Pro football wins Philadelphia"
    },
    {
-    "ticker": "KXTEMPPLAYERPTS",
-    "title": "Temp Player Pts"
+    "ticker": "KXNFLWINS-NYJ",
+    "title": "Pro football wins New York J"
    },
    {
-    "ticker": "KXTEMPNHLAST",
-    "title": "ast temp"
+    "ticker": "KXNFLWINS-NYG",
+    "title": "Pro football wins New York G"
    },
    {
-    "ticker": "KXTEMNHLPERIODPSPREAD",
-    "title": "s"
+    "ticker": "KXNFLWINS-NO",
+    "title": "Pro football wins New Orleans"
    },
    {
-    "ticker": "KXSWIFTATTEND",
-    "title": "NFL Attendance Swift"
+    "ticker": "KXNFLWINS-NE",
+    "title": "Pro football wins New England"
    },
    {
-    "ticker": "KXSUPERBOWLWHITEHOUSE",
-    "title": "WILL THE WINNERS OF THE PRO FOOTBALL CHAMPIONSHIP GO TO THE WHITE HOUSE? "
+    "ticker": "KXNFLWINS-MIN",
+    "title": "Pro football wins Minnesota"
    },
    {
-    "ticker": "KXSUPDRAFTPICK",
-    "title": "Will player announce that he will enter Supplemental Draft"
+    "ticker": "KXNFLWINS-MIA",
+    "title": "Pro football wins Miami"
    },
    {
-    "ticker": "KXSTARTINGQBWEEK1",
-    "title": "NFL Starting QB Week 1"
+    "ticker": "KXNFLWINS-LV",
+    "title": "Pro football wins Las Vegas"
    },
    {
-    "ticker": "KXSDLA",
-    "title": "Serie de las Am\u00e9ricas Champion"
+    "ticker": "KXNFLWINS-LAC",
+    "title": "Pro football wins Los Angeles C"
    },
    {
-    "ticker": "KXSBHOST",
-    "title": "Pro Football Championship Host"
+    "ticker": "KXNFLWINS-LA",
+    "title": "Pro football wins Los Angeles R"
    },
    {
-    "ticker": "KXRELOCATIONCHI",
-    "title": "Chicago Football Relocation"
+    "ticker": "KXNFLWINS-KC",
+    "title": "Pro football wins Kansas City"
    },
    {
-    "ticker": "KXRECORDNFLWORST",
-    "title": "worst football record"
+    "ticker": "KXNFLWINS-JAC",
+    "title": "Pro football wins Jacksonville"
    },
    {
-    "ticker": "KXRECORDNFLBEST",
-    "title": "best football record"
+    "ticker": "KXNFLWINS-IND",
+    "title": "Pro football wins Indianapolis"
    },
    {
-    "ticker": "KXRAFMOV",
-    "title": "RAF Win Method"
+    "ticker": "KXNFLWINS-HOU",
+    "title": "Pro football wins Houston"
    },
    {
-    "ticker": "KXRAFMATCH",
-    "title": "RAF Match Result"
+    "ticker": "KXNFLWINS-GB",
+    "title": "Pro football wins Green Bay"
    },
    {
-    "ticker": "KXPHILIPRIVERSNFL",
-    "title": "Philips Rivers Play This Year"
+    "ticker": "KXNFLWINS-DET",
+    "title": "Pro football wins Detroit"
    },
    {
-    "ticker": "KXPAVIAPRESEASON",
-    "title": "Pavia Preseason"
+    "ticker": "KXNFLWINS-DEN",
+    "title": "Pro football wins Denver"
    },
    {
-    "ticker": "KXOLYMPICSDATE",
-    "title": "Olympics Event to Start Before Date"
+    "ticker": "KXNFLWINS-DAL",
+    "title": "Pro football wins Dallas"
    },
    {
-    "ticker": "KXNHLTOTAL",
-    "title": "NHL Total Goals"
+    "ticker": "KXNFLWINS-CLE",
+    "title": "Pro football wins Cleveland"
    },
    {
-    "ticker": "KXNHLTEAMTOTAL",
-    "title": "NHL Team Goals Scored During Game"
+    "ticker": "KXNFLWINS-CIN",
+    "title": "Pro football wins Cincinnati"
    },
    {
-    "ticker": "KXNHLSPREAD",
-    "title": "NHL Spread"
+    "ticker": "KXNFLWINS-CHI",
+    "title": "Pro football wins Chicago"
    },
    {
-    "ticker": "KXNHLSAVE",
-    "title": "Goaltender Saves"
+    "ticker": "KXNFLWINS-CAR",
+    "title": "Pro football wins Carolina"
    },
    {
-    "ticker": "KXNHLPTS",
-    "title": "Pro Hockey Points"
+    "ticker": "KXNFLWINS-BUF",
+    "title": "Pro football wins Buffalo"
    },
    {
-    "ticker": "KXNHLGOAL",
-    "title": "NHL Goalscorer"
+    "ticker": "KXNFLWINS-BAL",
+    "title": "Pro football wins Baltimore"
    },
    {
-    "ticker": "KXNHLGAME",
-    "title": "NHL Game"
+    "ticker": "KXNFLWINS-ATL",
+    "title": "Pro football wins Atlanta"
    },
    {
-    "ticker": "KXNHLFTTS",
-    "title": "NHL First Team To Score"
+    "ticker": "KXNFLWINS-ARI",
+    "title": "Pro football wins Arizona"
    },
    {
-    "ticker": "KXNHLF10G",
-    "title": "NHL Goal in First 10 Minutes"
+    "ticker": "KXNFLWINS-ANY",
+    "title": "Pro football wins any team"
    },
    {
-    "ticker": "KXNHLAST",
-    "title": "Pro Hockey Assists"
+    "ticker": "KXNFLWINS",
+    "title": "Pro Football Wins"
    },
    {
-    "ticker": "KXNHL3PTOTAL",
-    "title": "3rd Period Total"
+    "ticker": "KXNFLWINNINGSTREAK",
+    "title": "NFL Team Winning Streak"
    },
    {
-    "ticker": "KXNHL3PSPREAD",
-    "title": "NHL 3rd Period Spread"
+    "ticker": "KXNFLWINMARGIN",
+    "title": "Pro Football Win Margin"
    }
   ],
   "events": {
-   "KXWPMOTY": {
+   "KXNFLTOTAL": {
     "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWPMOTY&status=open&with_nested_markets=true&limit=50",
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLTOTAL&status=open&with_nested_markets=true&limit=50",
      "status": 200,
-     "ms": 81,
-     "bytes": 42
+     "ms": 100,
+     "bytes": 542617
     },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXWCPREPACK": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWCPREPACK&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 81,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXWBCPREPACK": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXWBCPREPACK&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 170,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXUFLTOTAL": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXUFLTOTAL&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 78,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXUFLSPREAD": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXUFLSPREAD&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 83,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXTRADEOFFNFL": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTRADEOFFNFL&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 78,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXTESTNHLPERIODTOTAL": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLPERIODTOTAL&status=open&with_nested_markets=true&limit=50",
-     "status": 200,
-     "ms": 79,
-     "bytes": 42
-    },
-    "n_events": 0,
-    "titles": [],
-    "n_markets": 0,
-    "markets": []
-   },
-   "KXTESTNHLGAMETEST": {
-    "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLGAMETEST&status=open&with_nested_markets=true&limit=50",
-     "status": 429,
-     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+    "n_events": 16,
+    "titles": [
+     "Houston vs Philadelphia: Total Points",
+     "Green Bay vs Chicago: Total Points",
+     "Buffalo vs Denver: Total Points",
+     "Los Angeles R vs Seattle: Total Points",
+     "Cincinnati vs Indianapolis: Total Points",
+     "Washington vs Minnesota: Total Points",
+     "Arizona vs New Orleans: Total Points",
+     "Carolina vs Pittsburgh: Total Points",
+     "Cleveland vs Baltimore: Total Points",
+     "Los Angeles C vs Miami: Total Points",
+     "New England vs New York J: Total Points",
+     "Tampa Bay vs Atlanta: Total Points",
+     "Tennessee vs Las Vegas: Total Points",
+     "San Francisco vs Kansas City: Total Points",
+     "Jacksonville vs Dallas: Total Points",
+     "New York G vs Detroit: Total Points"
+    ],
+    "n_markets": 304,
+    "markets": [
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+      "title": "Full Game: over 20.5 points scored?",
+      "yes_sub_title": "Over 20.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-24",
+      "title": "Full Game: over 23.5 points scored?",
+      "yes_sub_title": "Over 23.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-27",
+      "title": "Full Game: over 26.5 points scored?",
+      "yes_sub_title": "Over 26.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-30",
+      "title": "Full Game: over 29.5 points scored?",
+      "yes_sub_title": "Over 29.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-33",
+      "title": "Full Game: over 32.5 points scored?",
+      "yes_sub_title": "Over 32.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-36",
+      "title": "Full Game: over 35.5 points scored?",
+      "yes_sub_title": "Over 35.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-39",
+      "title": "Full Game: over 38.5 points scored?",
+      "yes_sub_title": "Over 38.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-40",
+      "title": "Full Game: over 39.5 points scored?",
+      "yes_sub_title": "Over 39.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-41",
+      "title": "Full Game: over 40.5 points scored?",
+      "yes_sub_title": "Over 40.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-42",
+      "title": "Full Game: over 41.5 points scored?",
+      "yes_sub_title": "Over 41.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-43",
+      "title": "Full Game: over 42.5 points scored?",
+      "yes_sub_title": "Over 42.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-44",
+      "title": "Full Game: over 43.5 points scored?",
+      "yes_sub_title": "Over 43.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2026-12-27T01:15:00Z",
+     "created_time": "2026-12-18T02:01:10.929545Z",
+     "early_close_condition": "This market will close and expire early if the event occurs.",
+     "event_ticker": "KXNFLTOTAL-26DEC24HOUPHI",
+     "exchange_index": 0,
+     "expected_expiration_time": "2026-12-25T04:15:00Z",
+     "expiration_value": "",
+     "floor_strike": 20.5,
+     "last_price_dollars": "0.9100",
+     "latest_expiration_time": "2026-12-27T01:15:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "0.0900",
+     "no_bid_dollars": "0.0800",
+     "no_sub_title": "Over 20.5 points",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2026-12-25T04:15:00Z",
+     "open_interest_fp": "10594.60",
+     "open_time": "2026-12-18T02:05:00Z",
+     "previous_price_dollars": "0.9100",
+     "previous_yes_ask_dollars": "0.9200",
+     "previous_yes_bid_dollars": "0.9100",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "",
+     "rules_primary": "If Houston and Philadelphia collectively score more than 20.5 points in the Hous",
+     "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way off",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 60,
+     "status": "active",
+     "strike_type": "greater",
+     "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+     "title": "Full Game: over 20.5 points scored?",
+     "updated_time": "2026-12-18T02:05:00.804669Z",
+     "volume_24h_fp": "13156.04",
+     "volume_fp": "14820.34",
+     "yes_ask_dollars": "0.9200",
+     "yes_ask_size_fp": "46498.79",
+     "yes_bid_dollars": "0.9100",
+     "yes_bid_size_fp": "41573.17"
     }
    },
-   "KXTESTNHLF10GTEST": {
+   "KXNFLSPREAD": {
     "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTESTNHLF10GTEST&status=open&with_nested_markets=true&limit=50",
-     "status": 429,
-     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLSPREAD&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 133,
+     "bytes": 758890
+    },
+    "n_events": 16,
+    "titles": [
+     "Houston vs Philadelphia: Spread",
+     "Green Bay vs Chicago: Spread",
+     "Buffalo vs Denver: Spread",
+     "Los Angeles R vs Seattle: Spread",
+     "Cincinnati vs Indianapolis: Spread",
+     "Washington vs Minnesota: Spread",
+     "Arizona vs New Orleans: Spread",
+     "Carolina vs Pittsburgh: Spread",
+     "Cleveland vs Baltimore: Spread",
+     "Los Angeles C vs Miami: Spread",
+     "New England vs New York J: Spread",
+     "Tampa Bay vs Atlanta: Spread",
+     "Tennessee vs Las Vegas: Spread",
+     "San Francisco vs Kansas City: Spread",
+     "Jacksonville vs Dallas: Spread",
+     "New York G vs Detroit: Spread"
+    ],
+    "n_markets": 407,
+    "markets": [
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU28",
+      "title": "Houston wins by over 27.5 points?",
+      "yes_sub_title": "Houston wins by over 27.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU24",
+      "title": "Houston wins by over 23.5 points?",
+      "yes_sub_title": "Houston wins by over 23.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU21",
+      "title": "Houston wins by over 20.5 points?",
+      "yes_sub_title": "Houston wins by over 20.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU18",
+      "title": "Houston wins by over 17.5 points?",
+      "yes_sub_title": "Houston wins by over 17.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU17",
+      "title": "Houston wins by over 16.5 points?",
+      "yes_sub_title": "Houston wins by over 16.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU15",
+      "title": "Houston wins by over 14.5 points?",
+      "yes_sub_title": "Houston wins by over 14.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU14",
+      "title": "Houston wins by over 13.5 points?",
+      "yes_sub_title": "Houston wins by over 13.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU11",
+      "title": "Houston wins by over 10.5 points?",
+      "yes_sub_title": "Houston wins by over 10.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU10",
+      "title": "Houston wins by over 9.5 points?",
+      "yes_sub_title": "Houston wins by over 9.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+      "title": "Houston wins by over 7.5 points?",
+      "yes_sub_title": "Houston wins by over 7.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU7",
+      "title": "Houston wins by over 6.5 points?",
+      "yes_sub_title": "Houston wins by over 6.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU6",
+      "title": "Houston wins by over 5.5 points?",
+      "yes_sub_title": "Houston wins by over 5.5 points",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2026-12-27T01:15:00Z",
+     "created_time": "2026-12-18T02:00:56.401449Z",
+     "custom_strike": {
+      "football_team": "96edbad3-1be5-4528-a3ed-c6e0c28c5fa0"
+     },
+     "early_close_condition": "This market will close and expire after a winner is declared.",
+     "event_ticker": "KXNFLSPREAD-26DEC24HOUPHI",
+     "exchange_index": 0,
+     "expected_expiration_time": "2026-12-25T04:15:00Z",
+     "expiration_value": "",
+     "floor_strike": 27.5,
+     "last_price_dollars": "0.0500",
+     "latest_expiration_time": "2026-12-27T01:15:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "0.9600",
+     "no_bid_dollars": "0.9500",
+     "no_sub_title": "Houston wins by over 27.5 points",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2026-12-25T04:15:00Z",
+     "open_interest_fp": "1905.19",
+     "open_time": "2026-12-18T02:05:00Z",
+     "previous_price_dollars": "0.0600",
+     "previous_yes_ask_dollars": "0.0600",
+     "previous_yes_bid_dollars": "0.0500",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "",
+     "rules_primary": "If Houston wins by more than 27.5 points in the Houston vs Philadelphia Pro Foot",
+     "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way off",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 60,
+     "status": "active",
+     "strike_type": "greater",
+     "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU28",
+     "title": "Houston wins by over 27.5 points?",
+     "updated_time": "2026-12-18T02:05:00.804669Z",
+     "volume_24h_fp": "1756.61",
+     "volume_fp": "2032.52",
+     "yes_ask_dollars": "0.0500",
+     "yes_ask_size_fp": "4384.13",
+     "yes_bid_dollars": "0.0400"
     }
    },
-   "KXTENNCOACH": {
+   "KXNFLGAME": {
     "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTENNCOACH&status=open&with_nested_markets=true&limit=50",
-     "status": 429,
-     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLGAME&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 74,
+     "bytes": 155398
+    },
+    "n_events": 32,
+    "titles": [
+     "Houston vs Philadelphia",
+     "Green Bay vs Chicago",
+     "Buffalo vs Denver",
+     "Los Angeles R vs Seattle",
+     "Cincinnati vs Indianapolis",
+     "Washington vs Minnesota",
+     "Arizona vs New Orleans",
+     "Carolina vs Pittsburgh",
+     "Cleveland vs Baltimore",
+     "Los Angeles C vs Miami",
+     "New England vs New York J",
+     "Tampa Bay vs Atlanta",
+     "Tennessee vs Las Vegas",
+     "San Francisco vs Kansas City",
+     "Jacksonville vs Dallas",
+     "New York G vs Detroit",
+     "Baltimore vs Cincinnati",
+     "Washington vs Jacksonville",
+     "Kansas City vs Los Angeles C",
+     "Buffalo vs Miami"
+    ],
+    "n_markets": 64,
+    "markets": [
+     {
+      "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
+      "title": "Philadelphia wins",
+      "yes_sub_title": "Philadelphia",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
+      "title": "Houston wins",
+      "yes_sub_title": "Houston",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25GBCHI-CHI",
+      "title": "Chicago wins",
+      "yes_sub_title": "Chicago",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T18:00:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
+      "title": "Green Bay wins",
+      "yes_sub_title": "Green Bay",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T18:00:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
+      "title": "Denver wins",
+      "yes_sub_title": "Denver",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T21:30:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25BUFDEN-BUF",
+      "title": "Buffalo wins",
+      "yes_sub_title": "Buffalo",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-27T21:30:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25LARSEA-SEA",
+      "title": "Seattle wins",
+      "yes_sub_title": "Seattle",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-28T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC25LARSEA-LAR",
+      "title": "Los Angeles R wins",
+      "yes_sub_title": "Los Angeles R",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-28T01:15:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC26CININD-IND",
+      "title": "Indianapolis wins",
+      "yes_sub_title": "Indianapolis",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-28T21:30:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC26CININD-CIN",
+      "title": "Cincinnati wins",
+      "yes_sub_title": "Cincinnati",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-28T21:30:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC26WASMIN-MIN",
+      "title": "Minnesota wins",
+      "yes_sub_title": "Minnesota",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-29T01:00:00Z"
+     },
+     {
+      "ticker": "KXNFLGAME-26DEC26WASMIN-WAS",
+      "title": "Washington wins",
+      "yes_sub_title": "Washington",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-29T01:00:00Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2026-12-27T01:15:00Z",
+     "created_time": "2026-12-15T05:01:05.829584Z",
+     "custom_strike": {
+      "football_team": "bc65405b-5bda-425c-b7c5-681c382e6a5a"
+     },
+     "early_close_condition": "This market will close and expire after a winner is declared.",
+     "event_ticker": "KXNFLGAME-26DEC24HOUPHI",
+     "exchange_index": 0,
+     "expected_expiration_time": "2026-12-25T04:15:00Z",
+     "expiration_value": "",
+     "last_price_dollars": "0.2800",
+     "latest_expiration_time": "2026-12-27T01:15:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "0.7300",
+     "no_bid_dollars": "0.7200",
+     "no_sub_title": "Philadelphia",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2026-12-25T04:15:00Z",
+     "open_interest_fp": "1694177.74",
+     "open_time": "2026-12-15T05:05:00Z",
+     "previous_price_dollars": "0.2500",
+     "previous_yes_ask_dollars": "0.2500",
+     "previous_yes_bid_dollars": "0.2400",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "",
+     "rules_primary": "If Philadelphia wins the Houston vs Philadelphia Pro Football game originally sc",
+     "rules_secondary": "The following market refers to the team who wins the Houston vs Philadelphia Pro",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 60,
+     "status": "active",
+     "strike_type": "structured",
+     "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
+     "title": "Philadelphia wins",
+     "updated_time": "2026-12-15T05:05:01.168499Z",
+     "volume_24h_fp": "1454955.92",
+     "volume_fp": "1904623.75",
+     "yes_ask_dollars": "0.2800",
+     "yes_ask_size_fp": "7924650.20",
+     "yes_bid_dollars": "0.2700",
+     "yes_bid_size_fp": "586569.62"
     }
    },
-   "KXTEMPSAVES": {
+   "KXNFLWPMOTY": {
     "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTEMPSAVES&status=open&with_nested_markets=true&limit=50",
-     "status": 429,
-     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWPMOTY&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 77,
+     "bytes": 97538
+    },
+    "n_events": 1,
+    "titles": [
+     "Walter Payton Man of the Year Award Winner?"
+    ],
+    "n_markets": 55,
+    "markets": [
+     {
+      "ticker": "KXNFLWPMOTY-27-KBEACHUM68",
+      "title": "Will Kelvin Beachum win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Kelvin Beachum",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-ATERRELL24",
+      "title": "Will A.J. Terrell Jr. win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "A.J. Terrell Jr.",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-DHENRY22",
+      "title": "Will Derrick Henry win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Derrick Henry",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-DDAWKINS73",
+      "title": "Will Dion Dawkins win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Dion Dawkins",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-ACORBETT63",
+      "title": "Will Austin Corbett win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Austin Corbett",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-DMOORE2",
+      "title": "Will DJ Moore win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "DJ Moore",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-TKARRAS64",
+      "title": "Will Ted Karras win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Ted Karras",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-GDELPIT9",
+      "title": "Will Grant Delpit win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Grant Delpit",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-STHOMAS90",
+      "title": "Will Solomon Thomas win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Solomon Thomas",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-GBOLLES72",
+      "title": "Will Garett Bolles win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Garett Bolles",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-DREADER98",
+      "title": "Will DJ Reader win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "DJ Reader",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWPMOTY-27-JLOVE10",
+      "title": "Will Jordan Love win the Walter Payton Man of the Year Award?",
+      "yes_sub_title": "Jordan Love",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2028-02-28T15:00:00Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2028-02-28T15:00:00Z",
+     "created_time": "2026-05-22T18:33:14.637517Z",
+     "custom_strike": {
+      "football_player": "b7960bad-7b27-4377-86a6-72151c29753c"
+     },
+     "early_close_condition": "This market will close and expire early if the event occurs.",
+     "event_ticker": "KXNFLWPMOTY-27",
+     "exchange_index": 0,
+     "expected_expiration_time": "2027-03-30T15:00:00Z",
+     "expiration_value": "",
+     "last_price_dollars": "0.5500",
+     "latest_expiration_time": "2028-02-28T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.9900",
+     "no_sub_title": "Kelvin Beachum",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2027-03-30T15:00:00Z",
+     "open_interest_fp": "1.00",
+     "open_time": "2026-05-22T19:00:00Z",
+     "previous_price_dollars": "0.5500",
+     "previous_yes_ask_dollars": "0.0100",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "",
+     "rules_primary": "If Kelvin Beachum wins the Pro Football Walter Payton Man of the Year Award in t",
+     "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way off",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 300,
+     "status": "active",
+     "strike_type": "structured",
+     "ticker": "KXNFLWPMOTY-27-KBEACHUM68",
+     "title": "Will Kelvin Beachum win the Walter Payton Man of the Year Award?",
+     "updated_time": "2026-11-30T23:32:44.185583Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "85.00",
+     "yes_ask_dollars": "0.0100",
+     "yes_ask_size_fp": "425.01",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00"
     }
    },
-   "KXTEMPPLAYERPTS": {
+   "KXNFLWORSTTOFIRST": {
     "call": {
-     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXTEMPPLAYERPTS&status=open&with_nested_markets=true&limit=50",
-     "status": 429,
-     "error": "{\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}"
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWORSTTOFIRST&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 118,
+     "bytes": 2815
+    },
+    "n_events": 1,
+    "titles": [
+     "Worst to First Division Winner"
+    ],
+    "n_markets": 1,
+    "markets": [
+     {
+      "ticker": "KXNFLWORSTTOFIRST-27-Y",
+      "title": "Will any team that finished in 4th place within their division during the 2025-26 Pro Football regular season finish in 1st place within their division during the 2026-27 regular season?",
+      "yes_sub_title": "Any team to go from worst to first in their division",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2027-01-24T15:00:00Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2027-01-24T15:00:00Z",
+     "created_time": "2026-07-08T16:14:29.597635Z",
+     "early_close_condition": "This market will close and expire early if the event occurs.",
+     "event_ticker": "KXNFLWORSTTOFIRST-27",
+     "exchange_index": 0,
+     "expected_expiration_time": "2027-01-17T15:00:00Z",
+     "expiration_value": "",
+     "last_price_dollars": "0.9900",
+     "latest_expiration_time": "2027-01-24T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "0.0500",
+     "no_bid_dollars": "0.0100",
+     "no_sub_title": "Any team to go from worst to first in their division",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2027-01-17T15:00:00Z",
+     "open_interest_fp": "1629.46",
+     "open_time": "2026-07-08T18:00:00Z",
+     "previous_price_dollars": "0.9900",
+     "previous_yes_ask_dollars": "0.9900",
+     "previous_yes_bid_dollars": "0.9500",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "",
+     "rules_primary": "If any NFL team that finished in 4th place within their division during the 2025",
+     "rules_secondary": "In order for the market to resolve to Yes, a team that finished in 4th place wit",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 300,
+     "status": "active",
+     "ticker": "KXNFLWORSTTOFIRST-27-Y",
+     "title": "Will any team that finished in 4th place within their division during the 2025-2",
+     "updated_time": "2026-11-30T23:33:38.761094Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "2674.67",
+     "yes_ask_dollars": "0.9900",
+     "yes_ask_size_fp": "153.49",
+     "yes_bid_dollars": "0.9500",
+     "yes_bid_size_fp": "10.00",
+     "yes_sub_title": "Any team to go from worst to first in their division"
     }
+   },
+   "KXNFLWINSWEEK": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWINSWEEK&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 82,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXNFLWINS-WAS": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWINS-WAS&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 62,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXNFLWINSTREAK": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWINSTREAK&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 59,
+     "bytes": 17851
+    },
+    "n_events": 1,
+    "titles": [
+     "Pro Football Longest Win Streak"
+    ],
+    "n_markets": 9,
+    "markets": [
+     {
+      "ticker": "KXNFLWINSTREAK-27-5",
+      "title": "Will any team win at least 5 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "5+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-11-17T17:43:30Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-6",
+      "title": "Will any team win at least 6 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "6+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-11-17T17:43:30Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-7",
+      "title": "Will any team win at least 7 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "7+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-11-30T16:21:34Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-8",
+      "title": "Will any team win at least 8 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "8+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-14T15:58:31Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-9",
+      "title": "Will any team win at least 9 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "9+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2027-02-07T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-10",
+      "title": "Will any team win at least 10 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "10+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2027-02-07T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-11",
+      "title": "Will any team win at least 11 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "11+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2027-02-07T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-12",
+      "title": "Will any team win at least 12 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "12+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2027-02-07T15:00:00Z"
+     },
+     {
+      "ticker": "KXNFLWINSTREAK-27-13",
+      "title": "Will any team win at least 13 consecutive games in the 2026-27 Pro Football regular season?",
+      "yes_sub_title": "13+ games",
+      "yes_bid": null,
+      "yes_ask": null,
+      "last_price": null,
+      "volume": null,
+      "volume_24h": null,
+      "open_interest": null,
+      "liquidity": null,
+      "close_time": "2026-12-08T19:57:55Z"
+     }
+    ],
+    "market_shape": {
+     "can_close_early": true,
+     "close_time": "2026-11-17T17:43:30Z",
+     "created_time": "2026-08-05T22:10:20.094843Z",
+     "early_close_condition": "This market will close and expire early if the event occurs.",
+     "event_ticker": "KXNFLWINSTREAK-27",
+     "exchange_index": 0,
+     "expected_expiration_time": "2027-01-31T15:00:00Z",
+     "expiration_value": "Yes",
+     "floor_strike": 5,
+     "last_price_dollars": "0.9900",
+     "latest_expiration_time": "2027-02-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "5+ games",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2027-01-31T15:00:00Z",
+     "open_interest_fp": "340.37",
+     "open_time": "2026-08-05T22:30:00Z",
+     "previous_price_dollars": "0.9900",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "str",
+       "start": "str",
+       "step": "str"
+      }
+     ],
+     "result": "yes",
+     "rules_primary": "If any team wins at least 5 consecutive games in the 2026-27 Pro Football regula",
+     "rules_secondary": "Only games from the 2026-27 Pro Football regular season are considered for this ",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 300,
+     "settlement_ts": "2026-11-17T17:48:34.656674Z",
+     "settlement_value_dollars": "1.0000",
+     "status": "finalized",
+     "strike_type": "greater_or_equal",
+     "subtitle": "5+ games",
+     "ticker": "KXNFLWINSTREAK-27-5",
+     "title": "Will any team win at least 5 consecutive games in the 2026-27 Pro Football regul",
+     "updated_time": "2026-11-30T23:33:23.966514Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "373.37",
+     "yes_ask_dollars": "1.0000"
+    }
+   },
+   "KXNFLWINS-TEN": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWINS-TEN&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 60,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   },
+   "KXNFLWINS-TB": {
+    "call": {
+     "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXNFLWINS-TB&status=open&with_nested_markets=true&limit=50",
+     "status": 200,
+     "ms": 72,
+     "bytes": 42
+    },
+    "n_events": 0,
+    "titles": [],
+    "n_markets": 0,
+    "markets": []
+   }
+  },
+  "n_sports_series": 4492,
+  "trades_call": {
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets/trades?ticker=KXNFLTOTAL-26DEC24HOUPHI-21&limit=200",
+   "status": 200,
+   "ms": 68,
+   "bytes": 27088
+  },
+  "trades_sample_ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+  "trades_n": 89,
+  "trades_shape": [
+   {
+    "count_fp": "208.91",
+    "created_time": "2026-12-24T22:17:14.114539Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0900",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "072801b3-9a29-bb20-f6fa-40cff67b28e5",
+    "yes_price_dollars": "0.9100"
+   }
+  ],
+  "trades_head": [
+   {
+    "count_fp": "208.91",
+    "created_time": "2026-12-24T22:17:14.114539Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0900",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "072801b3-9a29-bb20-f6fa-40cff67b28e5",
+    "yes_price_dollars": "0.9100"
+   },
+   {
+    "count_fp": "1.08",
+    "created_time": "2026-12-24T22:17:09.527924Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0800",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "0728005a-3a01-8324-4f17-61b8870bbdd9",
+    "yes_price_dollars": "0.9200"
+   },
+   {
+    "count_fp": "104.45",
+    "created_time": "2026-12-24T22:10:22.909316Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0900",
+    "taker_book_side": "ask",
+    "taker_outcome_side": "no",
+    "taker_side": "no",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "0728015c-b0a9-b19c-e60f-5c3903997315",
+    "yes_price_dollars": "0.9100"
+   },
+   {
+    "count_fp": "140.51",
+    "created_time": "2026-12-24T22:08:20.656927Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0800",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "072800ba-f0a1-bf34-6964-9ac1fb471641",
+    "yes_price_dollars": "0.9200"
+   },
+   {
+    "count_fp": "2.70",
+    "created_time": "2026-12-24T22:06:41.878331Z",
+    "is_block_trade": false,
+    "no_price_dollars": "0.0800",
+    "taker_book_side": "bid",
+    "taker_outcome_side": "yes",
+    "taker_side": "yes",
+    "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
+    "trade_id": "07280080-e581-853c-f6db-c8d7c407e8fd",
+    "yes_price_dollars": "0.9200"
+   }
+  ],
+  "orderbook_call": {
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLTOTAL-26DEC24HOUPHI-21/orderbook",
+   "status": 200,
+   "ms": 98,
+   "bytes": 1372
+  },
+  "orderbook_shape": {
+   "orderbook_fp": {
+    "no_dollars": [
+     [
+      "0.0100"
+     ]
+    ],
+    "yes_dollars": [
+     [
+      "0.0100"
+     ]
+    ]
    }
   }
  },
  "polymarket": {
+  "variants": [
+   {
+    "url": "https://gamma-api.polymarket.com/events?tag_slug=nfl&closed=false&limit=100",
+    "status": 406,
+    "error": "{\"error\":\"gzip_required\",\"hint\":\"send the header Accept-Encoding: gzip. /events and /events/keyset pages with limit above 50 are served compressed only.\"}",
+    "n": null
+   },
+   {
+    "url": "https://gamma-api.polymarket.com/events?tag_slug=nfl&active=true&closed=false",
+    "status": 200,
+    "ms": 702,
+    "bytes": 1845433,
+    "n": 20
+   },
+   {
+    "url": "https://gamma-api.polymarket.com/events?series_slug=nfl&closed=false",
+    "status": 200,
+    "ms": 150,
+    "bytes": 3,
+    "n": 0
+   },
+   {
+    "url": "https://gamma-api.polymarket.com/markets?tag_slug=nfl&closed=false&limit=100",
+    "status": 200,
+    "ms": 227,
+    "bytes": 549922,
+    "n": 100
+   },
+   {
+    "url": "https://gamma-api.polymarket.com/sports",
+    "status": 200,
+    "ms": 67,
+    "bytes": 157827,
+    "n": 497
+   }
+  ],
+  "sports": [
+   {
+    "id": 10,
+    "sport": "nfl",
+    "name": "NFL",
+    "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/nfl-helmet-blue-a1188621.png",
+    "resolution": "https://www.nfl.com/",
+    "ordering": "away",
+    "tags": "1,450,100639",
+    "primaryTagId": 450,
+    "series": "12185",
+    "createdAt": "2025-11-05T19:27:45.399303Z"
+   }
+  ],
   "events_call": {
    "url": "https://gamma-api.polymarket.com/events?tag_slug=nfl&closed=false&limit=100",
    "status": 406,
-   "error": "{\"error\":\"gzip_required\",\"hint\":\"send the header Accept-Encoding: gzip. /events and /events/keyset pages with limit above 50 are served compressed only.\"}"
+   "error": "{\"error\":\"gzip_required\",\"hint\":\"send the header Accept-Encoding: gzip. /events and /events/keyset pages with limit above 50 are served compressed only.\"}",
+   "n": null
+  },
+  "n_events": 20,
+  "titles": [
+   "Who will attend Taylor Swift and Travis Kelce's wedding?",
+   "Will Cardi B and Stefon Diggs get engaged in 2026?",
+   "Pro Football: 2027 Champion",
+   "Pro Football: 2027 NFC Champion ",
+   "Pro Football: 2027 AFC Champion ",
+   "Will the Chicago Bears leave Illinois by Dec. 31?",
+   "Pro Football: AFC North Champion",
+   "Pro Football: AFC West Champion",
+   "Pro Football: NFC East Champion",
+   "Pro Football: NFC North Champion",
+   "New Pro Football CBA agreed before the 2027-28 season?",
+   "Pro Football: 2026 MVP Winner",
+   "Mike Vrabel out as Patriots Head Coach by Dec 31, 2026?",
+   "Pro Football: Will There Be a Supplemental Draft in 2026?",
+   "Pro Football: Team to Make Postseason",
+   "2027 Pro Football Draft: 1st Overall Pick",
+   "Pro Football: 2026-27 Passing Yards Leader",
+   "Pro Football: 2026-27 Rushing Yards Leader",
+   "Pro Football: 2026-27 Receiving Yards Leader",
+   "Pro Football: 2026-27 Receptions Leader"
+  ],
+  "n_markets": 494,
+  "market_shape": {
+   "id": "2735416",
+   "question": "Will Kanye West attend Taylor Swift's wedding?",
+   "conditionId": "0x231a9e16b4ba76e3de83c39ab18cb146f29577023e320a53fcb60c9e257071e2",
+   "slug": "will-kanye-west-attend-taylor-swifts-wedding",
+   "resolutionSource": "",
+   "endDate": "2026-12-31T00:00:00Z",
+   "startDate": "2026-06-29T20:47:31.17183Z",
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-attend-taylor-swif",
+   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-attend-taylor-swif",
+   "description": "This market will resolve according to the named people who attend Taylor Swift a",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0\", \"1\"]",
+   "volume": "10566.039406000004",
+   "active": true,
+   "closed": true,
+   "createdAt": "2026-06-29T20:39:42.447747Z",
+   "updatedAt": "2026-07-15T03:16:52.744814Z",
+   "closedTime": "2026-07-14 12:11:29+00",
+   "new": false,
+   "featured": false,
+   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
+   "archived": false,
+   "resolvedBy": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+   "restricted": true,
+   "groupItemTitle": "Kanye West",
+   "groupItemThreshold": "15",
+   "questionID": "0x3bbc4e8d0872008397e5aa967811d652ba83efdddc96783f31a7795d9305de80",
+   "umaEndDate": "2026-07-14T12:11:29Z",
+   "enableOrderBook": true,
+   "orderPriceMinTickSize": 0.001,
+   "orderMinSize": 5,
+   "umaResolutionStatus": "resolved",
+   "volumeNum": 10566.039406000004,
+   "endDateIso": "2026-12-31",
+   "startDateIso": "2026-06-29",
+   "hasReviewedDates": true,
+   "clobTokenIds": "[\"68358844961203982489047876790442603000983851433017428884464572579011930749488\"",
+   "comboStatus": "disabled",
+   "umaBond": "500",
+   "umaReward": "5"
+  },
+  "top_markets": [
+   {
+    "question": "Will the Los Angeles Chargers win the 2027 NFL league championship?",
+    "conditionId": "0x6c9407f7841e7507ba435d540af237d742674ba05bac48998cf94f4b7ef5d909",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "5859460.886210999",
+    "volume24hr": null,
+    "liquidity": "0",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Tampa Bay Buccaneers win the 2027 NFL league championship?",
+    "conditionId": "0x2abc2ca23b04c1d8e170b33f1de93937eec740bf5b3e9309e250f3562f1a166b",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "4776360.369762",
+    "volume24hr": null,
+    "liquidity": null,
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Carolina Panthers win the 2027 NFL league championship?",
+    "conditionId": "0x1dd5f687b0f7aaa76ac2d2f2ea328ed825902e835a44cb4fa22f6c89848c26fb",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.0155\", \"0.9845\"]",
+    "volume": "4611928.92171",
+    "volume24hr": 12412.186105,
+    "liquidity": "184744.296600008",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Houston Texans win the 2027 NFL league championship?",
+    "conditionId": "0x7f1d878b72e5de3691768ef8fdc0f811405717166e2161e7e490c347980d9b8e",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "2948501.489272",
+    "volume24hr": null,
+    "liquidity": null,
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Cleveland Browns win the 2027 NFL league championship?",
+    "conditionId": "0xe7531981b81b96bbfb47af1fc6d45c1430543f928c154011651cf7df62f4160c",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.0055\", \"0.9945\"]",
+    "volume": "2930206.756393",
+    "volume24hr": 573.5768,
+    "liquidity": "207581.580863002",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the New York Jets win the 2027 NFL league championship?",
+    "conditionId": "0x508c917d0ee4a7a5535e825c3f85ee47d27fc1e72f88475d88daa4877da2a9d0",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "2915774.7653079997",
+    "volume24hr": null,
+    "liquidity": "0",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the New Orleans Saints win the 2027 NFL league championship?",
+    "conditionId": "0x850c5df4f71fbe41414e71df71213453a97615742a6194e42600015e2c255800",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "2693254.2036409997",
+    "volume24hr": null,
+    "liquidity": "0",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Las Vegas Raiders win the 2027 NFL league championship?",
+    "conditionId": "0xc771628162ee0100dc74e1c71c14ed067c3cc0f90e85e9f2c1038a33967c52a5",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "volume": "2532891.444133",
+    "volume24hr": null,
+    "liquidity": "0",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Jacksonville Jaguars win the 2027 NFL league championship?",
+    "conditionId": "0xdd6df6bc49de64cf38b2059cea20d00b86ef0c01b4c146e8930471d20f599cef",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.0775\", \"0.9225\"]",
+    "volume": "2472693.486302",
+    "volume24hr": 91.150257,
+    "liquidity": "102436.774719118",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Denver Broncos win the 2027 NFL league championship?",
+    "conditionId": "0x8e29cb5c6b8d6b8d259114ffca2796fb378d1e0575f8362fb93f4cb174fad405",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.052\", \"0.948\"]",
+    "volume": "2402689.540438",
+    "volume24hr": 29294.794342,
+    "liquidity": "140715.195748026",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the San Francisco 49ers win the 2027 NFL league championship?",
+    "conditionId": "0x6099e6b30c4ee1d3121e5ebe4760ebff446ec5d7eef1b9c43dd2e9cfd59a556c",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.312\", \"0.688\"]",
+    "volume": "2327293.087553",
+    "volume24hr": 26903.693222,
+    "liquidity": "309411.487488373",
+    "endDate": "2027-04-01T03:59:00Z"
+   },
+   {
+    "question": "Will the Washington Commanders win the 2027 NFL league championship?",
+    "conditionId": "0x2075c64a5dbb84d1232b1162c31136337b8595365ee2e1ea4f6c44b351aef58d",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.0015\", \"0.9985\"]",
+    "volume": "2318316.569383",
+    "volume24hr": 7364.19,
+    "liquidity": "140343.90016",
+    "endDate": "2027-04-01T03:59:00Z"
+   }
+  ],
+  "trades_call": {
+   "url": "https://data-api.polymarket.com/trades?market=0x6c9407f7841e7507ba435d540af237d742674ba05bac48998cf94f4b7ef5d909&limit=200",
+   "status": 410,
+   "error": "{\"error\":\"Data API v1 has been retired\",\"migration\":\"https://data-api.polymarket.com/v2/\",\"docs\":\"https://docs.polymarket.com/api-reference/data-api/overview\"}"
   }
  },
  "actionnet": {
   "call": {
    "url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&bookIds=15%2C30%2C49%2C68%2C69%2C71%2C75%2C4727%2C4795",
    "status": 200,
-   "ms": 577,
-   "bytes": 765704
+   "ms": 501,
+   "bytes": 765711
   },
   "book_ids_seen": {
    "15": 16,
@@ -542,6 +2006,428 @@
       }
      ]
     }
+   }
+  },
+  "game": {
+   "137": "Houston Texans",
+   "142": "Philadelphia Eagles"
+  },
+  "compare": {
+   "69": {
+    "moneyline": [
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": 0,
+      "odds": -310,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 77
+       },
+       "money": {
+        "value": 0,
+        "percent": 78
+       }
+      }
+     },
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 0,
+      "odds": 250,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 23
+       },
+       "money": {
+        "value": 0,
+        "percent": 22
+       }
+      }
+     }
+    ],
+    "spread": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 6.5,
+      "odds": -110,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 37
+       },
+       "money": {
+        "value": 0,
+        "percent": 34
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": -6.5,
+      "odds": -110,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 63
+       },
+       "money": {
+        "value": 0,
+        "percent": 66
+       }
+      }
+     }
+    ],
+    "total": [
+     {
+      "side": "over",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -112,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 74
+       },
+       "money": {
+        "value": 0,
+        "percent": 57
+       }
+      }
+     },
+     {
+      "side": "under",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -108,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 26
+       },
+       "money": {
+        "value": 0,
+        "percent": 43
+       }
+      }
+     }
+    ]
+   },
+   "15": {
+    "moneyline": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 0,
+      "odds": 242,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 23
+       },
+       "money": {
+        "value": 0,
+        "percent": 22
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": 0,
+      "odds": -303,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 77
+       },
+       "money": {
+        "value": 0,
+        "percent": 78
+       }
+      }
+     }
+    ],
+    "spread": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 6.5,
+      "odds": -110,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 37
+       },
+       "money": {
+        "value": 0,
+        "percent": 34
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": -6.5,
+      "odds": -110,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 63
+       },
+       "money": {
+        "value": 0,
+        "percent": 66
+       }
+      }
+     }
+    ],
+    "total": [
+     {
+      "side": "over",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -112,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 74
+       },
+       "money": {
+        "value": 0,
+        "percent": 57
+       }
+      }
+     },
+     {
+      "side": "under",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -108,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 26
+       },
+       "money": {
+        "value": 0,
+        "percent": 43
+       }
+      }
+     }
+    ]
+   },
+   "4727": {
+    "moneyline": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 0,
+      "odds": 257,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 23
+       },
+       "money": {
+        "value": 0,
+        "percent": 22
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": 0,
+      "odds": -270,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 77
+       },
+       "money": {
+        "value": 0,
+        "percent": 78
+       }
+      }
+     }
+    ],
+    "spread": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 6.5,
+      "odds": -100,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 37
+       },
+       "money": {
+        "value": 0,
+        "percent": 34
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": -6.5,
+      "odds": -104,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 63
+       },
+       "money": {
+        "value": 0,
+        "percent": 66
+       }
+      }
+     }
+    ],
+    "total": [
+     {
+      "side": "under",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -100,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 26
+       },
+       "money": {
+        "value": 0,
+        "percent": 43
+       }
+      }
+     },
+     {
+      "side": "over",
+      "team_id": null,
+      "value": 35.5,
+      "odds": -104,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 74
+       },
+       "money": {
+        "value": 0,
+        "percent": 57
+       }
+      }
+     }
+    ]
+   },
+   "4795": {
+    "moneyline": [
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": 0,
+      "odds": -264,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 77
+       },
+       "money": {
+        "value": 0,
+        "percent": 78
+       }
+      }
+     },
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 0,
+      "odds": 264,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 23
+       },
+       "money": {
+        "value": 0,
+        "percent": 22
+       }
+      }
+     }
+    ],
+    "spread": [
+     {
+      "side": "home",
+      "team_id": 142,
+      "value": 6.5,
+      "odds": -102,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 37
+       },
+       "money": {
+        "value": 0,
+        "percent": 34
+       }
+      }
+     },
+     {
+      "side": "away",
+      "team_id": 137,
+      "value": -6.5,
+      "odds": 102,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 63
+       },
+       "money": {
+        "value": 0,
+        "percent": 66
+       }
+      }
+     }
+    ],
+    "total": [
+     {
+      "side": "under",
+      "team_id": null,
+      "value": 34.5,
+      "odds": 115,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 26
+       },
+       "money": {
+        "value": 0,
+        "percent": 43
+       }
+      }
+     },
+     {
+      "side": "over",
+      "team_id": null,
+      "value": 34.5,
+      "odds": -115,
+      "bet_info": {
+       "tickets": {
+        "value": 0,
+        "percent": 74
+       },
+       "money": {
+        "value": 0,
+        "percent": 57
+       }
+      }
+     }
+    ]
    }
   }
  }
