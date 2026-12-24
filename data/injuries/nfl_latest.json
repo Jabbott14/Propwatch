@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T01:59:13.347693+00:00",
+ "fetched": "2026-12-24T10:53:53.346888+00:00",
  "n": 800,
  "rows": [
   {
@@ -1228,19 +1228,19 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Chase Brown",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports.",
-   "date": "2026-12-23T22:00Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "Joe Burrow",
    "pos": "QB",
    "status": "Questionable",
    "detail": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports.",
    "date": "2026-12-23T21:59Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Chase Brown",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports.",
+   "date": "2026-12-23T20:39Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -3623,7 +3623,7 @@
    "player": "Davante Adams",
    "pos": "WR",
    "status": "Injured Reserve",
-   "detail": "Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports.",
+   "detail": "Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports.",
    "date": "2026-12-23T22:36Z"
   },
   {
@@ -5087,7 +5087,7 @@
    "player": "Tank Bigsby",
    "pos": "RB",
    "status": "Active",
-   "detail": "Bigsby appears on track to serve as the Eagles' lead back Thursday versus the Texans with Will Shipley (abdomen) ruled out for Week 16 and with Saquon Barkley (neck) expected to be placed on injured reserve, Adam Schefter of ESPN reports.",
+   "detail": "Bigsby appears on track to serve as the Eagles' lead back Thursday versus the Texans due to Will Shipley (abdomen) being ruled out for Week 16 and with Saquon Barkley (neck) expected to be placed on injured reserve, Adam Schefter of ESPN reports.",
    "date": "2026-12-23T21:17Z"
   },
   {
@@ -5404,6 +5404,30 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Dominick Puni",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-24T02:27Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Upton Stout",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-24T02:27Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Siran Neal",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-24T02:26Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Isaac Guerendo",
    "pos": "RB",
    "status": "Out",
@@ -5577,30 +5601,6 @@
    "status": "Active",
    "detail": "Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.",
    "date": "2026-12-18T05:26Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Keenan Allen",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Allen brought in two of three targets for 13 yards in the 49ers' 31-21 win over the Chargers on Thursday.",
-   "date": "2026-12-18T05:09Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "George Kittle",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Kittle brought in four of six targets for 38 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday.",
-   "date": "2026-12-18T05:00Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Brock Purdy",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Purdy completed 24 of 33 passes for 327 yards with three touchdowns and one interception and rushed twice for 15 yards in the 49ers' 31-21 win over the Chargers on Thursday. He also lost a fumble.",
-   "date": "2026-12-18T04:43Z"
   },
   {
    "team": "Seattle Seahawks",

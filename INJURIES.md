@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-24 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-24 10:53 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -43,7 +43,7 @@ Fetched 2026-12-24 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | The Bears designated Scott (wrist) for return from injured reserve Tuesday. |
 | Chicago Bears | Ozzy Trapilo | OT | Injured Reserve | The Bears placed Trapilo (foot) on injured reserve Saturday. |
 | Cincinnati Bengals | Joe Burrow | QB | Questionable | The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports. |
-| Cincinnati Bengals | Chase Brown | RB | Questionable | Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports. |
+| Cincinnati Bengals | Chase Brown | RB | Questionable | Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine (hip) was listed as a limited participant for Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports. |
 | Cincinnati Bengals | Colbie Young | WR | Questionable | Young (ribs) was a limited participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports. |
 | Cleveland Browns | Quinshon Judkins | RB | Questionable | Judkins (concussion) was listed as a full practice participant Wednesday, Cordell Woodland of 105.7 The Fan Baltimore reports. |
@@ -88,7 +88,7 @@ Fetched 2026-12-24 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Kimani Vidal | RB | Questionable | Vidal (knee) was a limited participant in Wednesday's practice. |
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) didn't participate in Wednesday's practice. |
 | Los Angeles Chargers | David Njoku | TE | Questionable | Njoku was a limited participant in Wednesday's practice due to a foot injury. |
-| Los Angeles Rams | Davante Adams | WR | Injured Reserve | Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. |
+| Los Angeles Rams | Davante Adams | WR | Injured Reserve | Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. |
 | Los Angeles Rams | Puka Nacua | WR | Injured Reserve | Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Miami Dolphins | Jaylen Wright | RB | Questionable | Dolphins head coach Jeff Hafley said that Wright (shoulder) will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports. |
@@ -126,6 +126,7 @@ Fetched 2026-12-24 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports. |
+| San Francisco 49ers | Dominick Puni | G | Questionable | questionable |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) didn't practice Wednesday, Bob Condotta of The Seattle Times reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
