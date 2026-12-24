@@ -77,6 +77,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921738": {
+  "as": 60,
+  "away": "Idaho Vandals",
+  "away_abbr": "IDHO",
+  "date": "2026-12-24T01:00Z",
+  "h1a": 28,
+  "h1h": 26,
+  "home": "Arizona State Sun Devils",
+  "home_abbr": "ASU",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
  "401928827": {
   "as": 92,
   "away": "Ohio Bobcats",
