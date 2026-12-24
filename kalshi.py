@@ -109,12 +109,18 @@ def main():
 
 
 def write_md(now):
-    """Last 24h, per event: contracts traded and the share bought by YES-takers, per market."""
+    """Last 24h of taker DOLLARS, by the outcome they back.
+
+    First run (12-24) showed takers buying YES on BOTH sides of one game (PHI 95%, HOU 92%
+    of contracts) -- Kalshi takers favour YES contracts regardless of team, so per-contract
+    YES share is not a side. Buying NO on "Houston wins" backs Philadelphia. So for a game
+    winner: $ backing A = YES-taker $ in A's market + NO-taker $ in B's market, $ = price x
+    contracts. Spread/total rungs: $ backing YES vs NO at each rung."""
     cut = (now - timedelta(hours=24)).isoformat()
-    agg, titles, subt = {}, {}, {}
+    mk, evt = {}, {}
     base = os.path.join(ROOT, "raw", "kalshi")
     days = sorted(os.listdir(base))[-2:] if os.path.isdir(base) else []
-    seen = set()
+    seen, dol = set(), {}
     for dd in days:
         for fn in sorted(os.listdir(os.path.join(base, dd))):
             try:
@@ -122,37 +128,60 @@ def write_md(now):
             except Exception:
                 continue
             for m in s.get("markets") or []:
-                titles[m["ticker"]] = (m.get("event_ticker"), m.get("_series"))
-                subt[m["ticker"]] = m.get("yes_sub_title") or m.get("subtitle") or m.get("title")
+                mk[m["ticker"]] = m
             for ev, e in (s.get("events") or {}).items():
-                titles.setdefault(ev, e.get("title"))
+                evt[ev] = e.get("title") or ev
             for t, tr in (s.get("trades") or {}).items():
                 for x in tr:
                     if x.get("trade_id") in seen or (x.get("created_time") or "") < cut:
                         continue
                     seen.add(x.get("trade_id"))
                     n = fnum(x.get("count_fp")) or fnum(x.get("count")) or 0.0
-                    a = agg.setdefault(t, [0.0, 0.0, 0])
-                    a[0] += n
-                    a[1] += n if x.get("taker_side") == "yes" else 0.0
+                    yes = x.get("taker_side") == "yes"
+                    px = fnum(x.get("yes_price_dollars") if yes else x.get("no_price_dollars")) or 0.0
+                    a = dol.setdefault(t, [0.0, 0.0, 0])      # $ yes-takers, $ no-takers, trades
+                    a[0 if yes else 1] += n * px
                     a[2] += 1
-    rows = {}
-    for t, (n, y, k) in agg.items():
-        ev, ser = titles.get(t, (None, None)) if isinstance(titles.get(t), tuple) else (None, None)
-        rows.setdefault(ev, []).append((ser or "", t, subt.get(t) or t, n, y, k))
+    by_ev = {}
+    for t, a in dol.items():
+        m = mk.get(t) or {}
+        by_ev.setdefault(m.get("event_ticker"), []).append((t, m, a))
     L = ["# Kalshi NFL tape", "",
          f"Generated {now.strftime('%Y-%m-%d %H:%M UTC')} by `kalshi.py` in Actions. Last 24h of public trades.",
-         "`YES-taker %` = share of contracts bought by takers on the YES side (money BY SIDE, not",
-         "Action Network's undisclosed aggregate). **Collection only -- not a signal, untested.**", ""]
-    for ev in sorted(rows, key=lambda e: -sum(r[3] for r in rows[e])):
-        if not ev:
+         "Taker DOLLARS (price x contracts) by the outcome they back. Takers on Kalshi buy YES",
+         "contracts on both sides of a game, so contract YES-share is not a side; buying NO on",
+         "\"Houston wins\" backs Philadelphia. A favourite's contracts cost more, so its DOLLAR share",
+         "is inflated by price alone (same arithmetic as moneyline money% on Action Network) --",
+         "compare a game's share over time, not against 50%. **Collection only -- not a signal.**", ""]
+    games = []
+    for ev, rows in by_ev.items():
+        if not ev or not (mk.get(rows[0][0]) or {}).get("_series") == "KXNFLGAME":
             continue
-        L += [f"## {titles.get(ev) if isinstance(titles.get(ev), str) else ev}", "",
-              "| market | contract | contracts 24h | YES-taker % | trades |", "|---|---|---|---|---|"]
-        for ser, t, sub, n, y, k in sorted(rows[ev], key=lambda r: -r[3])[:12]:
-            L.append(f"| {ser.replace('KXNFL', '')} | {sub} | {n:,.0f} | {100 * y / n:.0f}% | {k} |" if n else "")
+        if len(rows) != 2:
+            continue
+        (ta, ma, aa), (tb, mb, ab) = rows
+        na, nb = ma.get("yes_sub_title") or ta, mb.get("yes_sub_title") or tb
+        back_a, back_b = aa[0] + ab[1], ab[0] + aa[1]
+        tot = back_a + back_b
+        if tot:
+            games.append((tot, evt.get(ev, ev), na, back_a, nb, back_b))
+    if games:
+        L += ["## Game winner: taker $ backing each team, 24h", "",
+              "| game | team | $ backing | share | team | $ backing | share |", "|---|---|---|---|---|---|---|"]
+        for tot, title, na, ba, nb, bb in sorted(games, reverse=True):
+            L.append(f"| {title} | {na} | ${ba:,.0f} | {100*ba/tot:.0f}% | {nb} | ${bb:,.0f} | {100*bb/tot:.0f}% |")
         L.append("")
-    if len(L) <= 6:
+    for ev, rows in sorted(by_ev.items(), key=lambda kv: -sum(r[2][0] + r[2][1] for r in kv[1])):
+        if not ev or (mk.get(rows[0][0]) or {}).get("_series") == "KXNFLGAME":
+            continue
+        L += [f"## {evt.get(ev, ev)}", "", "| rung | $ YES-takers | $ NO-takers | YES $ share | trades |",
+              "|---|---|---|---|---|"]
+        for t, m, a in sorted(rows, key=lambda r: -(r[2][0] + r[2][1]))[:10]:
+            tot = a[0] + a[1]
+            if tot:
+                L.append(f"| {m.get('yes_sub_title') or t} | ${a[0]:,.0f} | ${a[1]:,.0f} | {100*a[0]/tot:.0f}% | {a[2]} |")
+        L.append("")
+    if len(L) <= 7:
         L.append("No trades in the last 24h.")
     open(os.path.join(ROOT, "KALSHI.md"), "w").write("\n".join(L) + "\n")
 
