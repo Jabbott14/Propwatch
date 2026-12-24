@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-23T20:16Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-24T00:57Z by `props.py` in GitHub Actions. No Claude session.
 
-14772 FanDuel prop/period markets tracked this week; 3296 joined to a Pinnacle number.
+15072 FanDuel prop/period markets tracked this week; 3296 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 47-36, +7.2% (the only positive prop cell)
@@ -26,113 +26,43 @@ Generated 2026-12-23T20:16Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Any Time Touchdown Scorer      Jordan Love            0 (1000) -> 0 (850)  pin O/U 1.5/1.5  lim 250  10 chg
    Miami Dolphins @ Green Bay Packers Any Time Touchdown Scorer      Jordan Love            0 (750) -> 0 (700)  pin O/U 1.5/1.5  lim 250  9 chg
    Green Bay Packers @ Chicago Bears  1st Touchdown Scorer           Jordan Love            0 (4000) -> 0 (4000)  pin O/U 1.5/1.5  lim 250  7 chg
-   Green Bay Packers @ Chicago Bears  1st CHI Bears TD Scorer        Zavion Thomas          0 (2200) -> 0 (2500)  pin O/U 0.5/0.5  lim 250  6 chg
+   Green Bay Packers @ Chicago Bears  1st CHI Bears TD Scorer        Zavion Thomas          0 (2200) -> 0 (2700)  pin O/U 0.5/0.5  lim 250  7 chg
    Green Bay Packers @ Chicago Bears  CHI Bears 1st Drive - To Score Zavion Thomas          0 (8000) -> 0 (8000)  pin O/U 0.5/0.5  lim 250  6 chg
    Chicago Bears @ Buffalo Bills      CHI Bears 4th Drive - To Score Zavion Thomas          0 (10000) -> 0 (10000)  pin O/U 0.5/0.5  lim 250  1 chg
    Chicago Bears @ Buffalo Bills      CHI Bears 7th Drive - To Score Zavion Thomas          0 (8000) -> 0 (8000)  pin O/U 0.5/0.5  lim 250  1 chg
    Chicago Bears @ Buffalo Bills      CHI Bears 8th Drive - To Score Zavion Thomas          0 (8000) -> 0 (8000)  pin O/U 0.5/0.5  lim 250  1 chg
    Chicago Bears @ Buffalo Bills      CHI Bears 9th Drive - To Score Zavion Thomas          0 (7000) -> 0 (7000)  pin O/U 0.5/0.5  lim 250  1 chg
 
-## MOVING (78)
-   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 75.5 (-114)  pin O/U None/None  lim None  12 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Houston Texans         -4.5 (100) -> -3.5 (-125)  pin O/U None/None  lim None  11 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Philadelphia Eagles    4.5 (-120) -> 3.5 (105)  pin O/U None/None  lim None  11 chg
-   Buffalo Bills @ Denver Broncos     2nd Half Total                 Over                   23.5 (-120) -> 27.5 (-110)  pin O/U None/None  lim None  11 chg
-   Buffalo Bills @ Denver Broncos     2nd Half Total                 Under                  23.5 (100) -> 27.5 (-110)  pin O/U None/None  lim None  11 chg
-   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 75.5 (-114)  pin O/U None/None  lim None  11 chg
-   Buffalo Bills @ Denver Broncos     1st Half Total                 Over                   25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  10 chg
-   Buffalo Bills @ Denver Broncos     1st Half Total                 Under                  25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  10 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 95.5 (-115) -> 97.5 (-113)  pin O/U None/None  lim None  9 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Over        97.5 (-114) -> 101.5 (-113)  pin O/U None/None  lim None  8 chg
-   Buffalo Bills @ Denver Broncos     James Cook - Rushing + Receivi James Cook Under       97.5 (-114) -> 101.5 (-115)  pin O/U None/None  lim None  8 chg
-   New England Patriots @ New York Je 4th Quarter Total              Over                   10.5 (-108) -> 10.5 (-112)  pin O/U None/None  lim None  8 chg
-   New England Patriots @ New York Je 4th Quarter Total              Under                  10.5 (-114) -> 10.5 (-108)  pin O/U None/None  lim None  8 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 10.5 (-112)  pin O/U None/None  lim None  8 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 10.5 (-108)  pin O/U None/None  lim None  8 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Over   21.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  7 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Receiving Yd Savion Williams Under  21.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  7 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 95.5 (-114) -> 97.5 (-115)  pin O/U None/None  lim None  7 chg
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Over       233.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  6 chg
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Under      233.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 229.5 (-114)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Under           223.5 (-114) -> 229.5 (-114)  pin O/U None/None  lim None  6 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Over     26.5 (-114) -> 22.5 (-114)  pin O/U None/None  lim None  6 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Receiving Yds  Kalif Raymond Under    26.5 (-114) -> 22.5 (-114)  pin O/U None/None  lim None  6 chg
-   Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Over       248.5 (-114) -> 266.5 (-114)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Under      248.5 (-114) -> 266.5 (-114)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Rome Odunze - Receiving Yds    Rome Odunze Over       57.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Rome Odunze - Receiving Yds    Rome Odunze Under      57.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Over     42.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     Khalil Shakir - Receiving Yds  Khalil Shakir Under    42.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  5 chg
-   Cincinnati Bengals @ Indianapolis  Colbie Young - Receiving Yds   Colbie Young Over      10.5 (-114) -> 8.5 (-108)  pin O/U None/None  lim None  5 chg
-   Cincinnati Bengals @ Indianapolis  Colbie Young - Receiving Yds   Colbie Young Under     10.5 (-114) -> 8.5 (-120)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Over    233.5 (-114) -> 235.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Under   233.5 (-114) -> 235.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Over  74.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Under 74.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Luther Burden III - Receiving  Luther Burden III Over 57.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Luther Burden III - Receiving  Luther Burden III Unde 57.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Josh Jacobs - Receiving Yds    Josh Jacobs Over       17.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Josh Jacobs - Receiving Yds    Josh Jacobs Under      17.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     Courtland Sutton - Receiving Y Courtland Sutton Over  20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     Courtland Sutton - Receiving Y Courtland Sutton Under 20.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     D.J. Moore - Receiving Yds     D.J. Moore Over        50.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Denver Broncos     D.J. Moore - Receiving Yds     D.J. Moore Under       50.5 (-114) -> 55.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Over 26.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Unde 26.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 52.5 (-114)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 52.5 (-114)  pin O/U None/None  lim None  4 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Over     33.5 (-114) -> 31.5 (-115)  pin O/U None/None  lim None  4 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Under    33.5 (-114) -> 31.5 (-113)  pin O/U None/None  lim None  4 chg
-   Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       1.5 (-115) -> 3 (-110)  pin O/U None/None  lim None  3 chg
-   Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -1.5 (-105) -> -3 (-110)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Rome Odunze - Total Receptions Rome Odunze Over       3.5 (-172) -> 3.5 (-158)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Rome Odunze - Total Receptions Rome Odunze Under      3.5 (128) -> 3.5 (118)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Rushing Yds Fernando Mendoza Over  13.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Rushing Yds Fernando Mendoza Under 13.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Rushing + Re Savion Williams Over   39.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Rushing + Re Savion Williams Under  39.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
-   Buffalo Bills @ Denver Broncos     Dawson Knox - Receiving Yds    Dawson Knox Over       10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Denver Broncos     Dawson Knox - Receiving Yds    Dawson Knox Under      10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (18)
+   Green Bay Packers @ Chicago Bears  Chris Brooks - Rushing + Recei Chris Brooks Over      19.5 (-118) -> 17.5 (-118)  pin O/U None/None  lim None  4 chg
+   Green Bay Packers @ Chicago Bears  Chris Brooks - Rushing + Recei Chris Brooks Under     19.5 (-110) -> 17.5 (-110)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Over       11.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Under      11.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  3 chg
+   Jacksonville Jaguars @ Dallas Cowb J.K. Dobbins - Rushing Yds     J.K. Dobbins Over      29.5 (-114) -> 29.5 (-114)  pin O/U None/None  lim None  3 chg
+   Jacksonville Jaguars @ Dallas Cowb J.K. Dobbins - Rushing Yds     J.K. Dobbins Under     29.5 (-114) -> 29.5 (-114)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ Baltimore Raven Denzel Boston - Receiving Yds  Denzel Boston Over     34.5 (-114) -> 38.5 (-114)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ Baltimore Raven Denzel Boston - Receiving Yds  Denzel Boston Under    34.5 (-114) -> 38.5 (-114)  pin O/U None/None  lim None  3 chg
+   New England Patriots @ New York Je Demario Douglas - Receiving Yd Demario Douglas Over   23.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  3 chg
+   New England Patriots @ New York Je Demario Douglas - Receiving Yd Demario Douglas Under  23.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Over      104.5 (-114) -> 106.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Under     104.5 (-114) -> 106.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Over      85.5 (-114) -> 87.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Under     85.5 (-114) -> 87.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ladd McConkey - Receiving Yds  Ladd McConkey Over     60.5 (-114) -> 61.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ladd McConkey - Receiving Yds  Ladd McConkey Under    60.5 (-114) -> 61.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Tank Bigsby - Rushing Yds      Tank Bigsby Over       57.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Philadelphia Eagl Tank Bigsby - Rushing Yds      Tank Bigsby Under      57.5 (-114) -> 54.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (35)
-   Green Bay Packers @ Chicago Bears  To Score 2+ Touchdowns         Sam Roush              0 (3500) -> 0 (6000)  pin O/U 0.5/0.5  lim 250  18 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Tank Bigsby            0 (290) -> 0 (165)  pin O/U 0.5/0.5  lim 250  15 chg
-   Green Bay Packers @ Chicago Bears  Last Touchdown Scorer          Sam Roush              0 (1800) -> 0 (2500)  pin O/U 0.5/0.5  lim 250  14 chg
-   Green Bay Packers @ Chicago Bears  Any Time Touchdown Scorer      Luther Burden III      0 (130) -> 0 (170)  pin O/U None/None  lim None  13 chg
-   Green Bay Packers @ Chicago Bears  Any Time Touchdown Scorer      Sam Roush              0 (310) -> 0 (500)  pin O/U 0.5/0.5  lim 250  12 chg
-   Green Bay Packers @ Chicago Bears  1st CHI Bears TD Scorer        Sam Roush              0 (1000) -> 0 (1500)  pin O/U 0.5/0.5  lim 250  9 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Total Receptio Kalif Raymond Over     3.5 (134) -> 2.5 (-128)  pin O/U None/None  lim None  7 chg
-   Green Bay Packers @ Chicago Bears  Kalif Raymond - Total Receptio Kalif Raymond Under    3.5 (-180) -> 2.5 (-104)  pin O/U None/None  lim None  7 chg
-   Los Angeles Rams @ Seattle Seahawk Davante Adams - Total Receptio Davante Adams Under    4.5 (-148) -> 3.5 (-114)  pin O/U None/None  lim None  7 chg
-   Green Bay Packers @ Chicago Bears  1st Touchdown Scorer           Sam Roush              0 (1700) -> 0 (2500)  pin O/U 0.5/0.5  lim 250  6 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Total Recept Savion Williams Over   2.5 (-114) -> 2.5 (-205)  pin O/U None/None  lim None  6 chg
-   Green Bay Packers @ Chicago Bears  Savion Williams - Total Recept Savion Williams Under  2.5 (-114) -> 2.5 (152)  pin O/U None/None  lim None  6 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Total Recep Christian Watson Over  4.5 (-154) -> 4.5 (-158)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Total Recep Christian Watson Under 4.5 (116) -> 4.5 (118)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Jonnu Smith - Total Receptions Jonnu Smith Over       2.5 (144) -> 1.5 (-138)  pin O/U None/None  lim None  5 chg
-   Green Bay Packers @ Chicago Bears  Jonnu Smith - Total Receptions Jonnu Smith Under      2.5 (-194) -> 1.5 (104)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     Khalil Shakir - Total Receptio Khalil Shakir Over     3.5 (-148) -> 4.5 (-128)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Denver Broncos     Khalil Shakir - Total Receptio Khalil Shakir Under    3.5 (112) -> 4.5 (-104)  pin O/U None/None  lim None  5 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jacob Cowing           0 (4500) -> 0 (1800)  pin O/U None/None  lim None  5 chg
-   Cincinnati Bengals @ Indianapolis  Colbie Young - Total Reception Colbie Young Over      1.5 (124) -> 0.5 (-180)  pin O/U None/None  lim None  5 chg
-   Cincinnati Bengals @ Indianapolis  Colbie Young - Total Reception Colbie Young Under     1.5 (-166) -> 0.5 (134)  pin O/U None/None  lim None  5 chg
-   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Total Rece Chigoziem Okonkwo Over 3.5 (134) -> 3.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Total Rece Chigoziem Okonkwo Unde 3.5 (-180) -> 3.5 (-114)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      DeMarcus Robinson      0 (1400) -> 0 (600)  pin O/U None/None  lim None  3 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Brandin Cooks          0 (1400) -> 0 (1800)  pin O/U None/None  lim None  3 chg
-   Green Bay Packers @ Chicago Bears  Game Specials - Receiving      Savion Williams to rec 0 (700) -> 0 (500)  pin O/U None/None  lim None  3 chg
-   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Over     4.5 (126) -> 4.5 (102)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Under    4.5 (-168) -> 4.5 (-136)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 3.5 (-205)  pin O/U None/None  lim None  2 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 3.5 (152)  pin O/U None/None  lim None  2 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Bam Knight             0 (440) -> 0 (550)  pin O/U None/None  lim None  2 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Jalen McMillan - Total Recepti Jalen McMillan Over    2.5 (-158) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Jalen McMillan - Total Recepti Jalen McMillan Under   2.5 (118) -> 2.5 (-114)  pin O/U None/None  lim None  2 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Total Receptio Josh Williams Over     2.5 (-114) -> 2.5 (112)  pin O/U None/None  lim None  2 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Total Receptio Josh Williams Under    2.5 (-114) -> 2.5 (-148)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (7)
+   Cleveland Browns @ Baltimore Raven Any Time Touchdown Scorer      Dylan Sampson          0 (350) -> 0 (650)  pin O/U None/None  lim None  8 chg
+   Cleveland Browns @ Baltimore Raven 1st CLE Browns TD Scorer       Raheim Sanders         0 (310) -> 0 (1300)  pin O/U 0.5/0.5  lim 500  7 chg
+   Cleveland Browns @ Baltimore Raven Any Time Touchdown Scorer      Raheim Sanders         0 (125) -> 0 (550)  pin O/U 0.5/0.5  lim 500  5 chg
+   Cleveland Browns @ Baltimore Raven 1st Touchdown Scorer           Raheim Sanders         0 (650) -> 0 (2200)  pin O/U 0.5/0.5  lim 500  5 chg
+   Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Over       1.5 (-138) -> 1.5 (-148)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Under      1.5 (104) -> 1.5 (112)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ Baltimore Raven 1st CLE Browns TD Scorer       Dylan Sampson          0 (750) -> 0 (1500)  pin O/U None/None  lim None  3 chg
 
-## RETRACED (630)
+## RETRACED (622)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
