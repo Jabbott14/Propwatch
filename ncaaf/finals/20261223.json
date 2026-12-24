@@ -59,6 +59,36 @@
    0
   ]
  },
+ "401874414": {
+  "as": 20,
+  "away": "Liberty Flames",
+  "away_abbr": "LIB",
+  "away_grp": null,
+  "date": "2026-12-24T02:00Z",
+  "h1a": 3,
+  "h1h": 16,
+  "h2a": 17,
+  "h2h": 18,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "home_grp": null,
+  "hs": 34,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "qh": [
+   6,
+   10,
+   8,
+   10
+  ]
+ },
  "401915245": {
   "as": 50,
   "away": "Stanford Cardinal",
