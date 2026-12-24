@@ -1,4 +1,30 @@
 {
+ "401911194": {
+  "as": 54,
+  "away": "SE Louisiana Lions",
+  "away_abbr": "SELA",
+  "date": "2026-12-24T00:00Z",
+  "h1a": 28,
+  "h1h": 35,
+  "home": "Dayton Flyers",
+  "home_abbr": "DAY",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
+ "401917589": {
+  "as": 100,
+  "away": "Santa Clara Broncos",
+  "away_abbr": "SCU",
+  "date": "2026-12-23T23:00Z",
+  "h1a": 37,
+  "h1h": 46,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 85,
+  "neutral": true,
+  "ot": false
+ },
  "401920576": {
   "as": 80,
   "away": "Marquette Golden Eagles",
@@ -22,6 +48,19 @@
   "home": "UConn Huskies",
   "home_abbr": "CONN",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401920863": {
+  "as": 60,
+  "away": "WVU Tech Golden Bears",
+  "away_abbr": "WVUT",
+  "date": "2026-12-24T00:00Z",
+  "h1a": 29,
+  "h1h": 54,
+  "home": "Marshall Thundering Herd",
+  "home_abbr": "MRSH",
+  "hs": 105,
   "neutral": false,
   "ot": false
  },
