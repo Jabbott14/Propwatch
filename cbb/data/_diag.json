@@ -1,9 +1,9 @@
 {
  "an_rows": 0,
- "cycle": 21,
+ "cycle": 24,
  "cycle_sec": 0.1,
  "deferred_events": 0,
- "elapsed_min": 200.0,
+ "elapsed_min": 230.0,
  "errors": [],
  "event_rows": 0,
  "events_with_props": 111,
@@ -26,7 +26,7 @@
   "props": 0,
   "splits": 0
  },
- "run_utc": "2026-12-24T18:41:05Z",
+ "run_utc": "2026-12-24T19:11:05Z",
  "tiers": {
   "A": 0,
   "B": 0,
