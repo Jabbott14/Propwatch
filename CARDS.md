@@ -5,27 +5,27 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-24T01:49Z
+Generated 2026-12-24T01:59Z
 
 ```
 
 == CBB — by market (never pooled) ==
-  total                            177-163  -3.44u  ROI -1.0%  hit 52.1%  n=340  (break-even ~52.4%)
-  spread                           52-51  -5.16u  ROI -5.0%  hit 50.5%  n=103  (break-even ~52.4%)
-  moneyline                        46-53  +12.75u  ROI +12.9%  hit 46.5%  n=99  (break-even ~varies by price)
+  total                            180-164  -1.78u  ROI -0.5%  hit 52.3%  n=344  (break-even ~52.4%)
+  spread                           52-52  -6.16u  ROI -5.9%  hit 50.0%  n=104  (break-even ~52.4%)
+  moneyline                        47-54  +12.39u  ROI +12.3%  hit 46.5%  n=101  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             272-263  +5.41u  ROI +1.0%  hit 50.8%  n=535
+  LEAN                             276-266  +5.71u  ROI +1.1%  hit 50.9%  n=542
 -- CBB — distinct plays (first entry per game/market/side; 12 re-quotes folded) --
-  total                            172-156  -0.83u  ROI -0.3%  hit 52.4%  n=328
-  spread                           52-51  -5.16u  ROI -5.0%  hit 50.5%  n=103
-  moneyline                        46-53  +12.75u  ROI +12.9%  hit 46.5%  n=99
+  total                            175-157  +0.83u  ROI +0.2%  hit 52.7%  n=332
+  spread                           52-52  -6.16u  ROI -5.9%  hit 50.0%  n=104
+  moneyline                        47-54  +12.39u  ROI +12.3%  hit 46.5%  n=101
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             267-256  +8.02u  ROI +1.5%  hit 51.1%  n=523
+  LEAN                             271-259  +8.32u  ROI +1.6%  hit 51.1%  n=530
 
 == NFL — by market (never pooled) ==
   total                            30-29  -2.28u  ROI -3.9%  hit 50.8%  n=59  (break-even ~52.4%)
@@ -52,14 +52,7 @@ Generated 2026-12-24T01:49Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 38
-  2026-12-23T19:00  LEAN       2026-12-23-cbb-OHIO@RMU-total-over             Over 147.5 (-114)
-  2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-moneyline-away        GTWN ML +660
-  2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-total-under           Under 148.5 (-110)
-  2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-moneyline-home          UNM ML -156
-  2026-12-23T20:30  LEAN       2026-12-23-cbb-BSU@UNM-total-under             Under 163.5 (-110)
-  2026-12-23T23:00  LEAN       2026-12-23-cbb-MARQ@BUT-spread-away            MARQ -8.5 (-106)
-  2026-12-23T23:00  LEAN       2026-12-23-cbb-MARQ@BUT-total-over             Over 145.5 (-115)
+open: 31
   2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-moneyline-home         ORST ML -150
   2026-12-23T23:00  LEAN       2026-12-23-cbb-SCU@ORST-total-under            Under 168.5 (-105)
   2026-12-24T01:00  LEAN       2026-12-23-cbb-IDHO@ASU-total-under            Under 145.5 (-110)

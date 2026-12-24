@@ -15845,8 +15845,10 @@
   "driver": "cbb band C, weighted ROI +3.3, raw 2-2; Pin 148 ($500)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "92-74 (166)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-23-cbb-GTWN@CONN-moneyline-away",
@@ -15864,8 +15866,10 @@
   "driver": "cbb band C, weighted ROI +6.2, raw 8-2; Pin 678 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "63-87",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-cbb-GTWN@CONN-total-under",
@@ -15883,8 +15887,10 @@
   "driver": "cbb band C, weighted ROI +4.5, raw 6-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "63-87 (150)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-cbb-BSU@UNM-moneyline-home",
@@ -15902,8 +15908,10 @@
   "driver": "cbb band C, weighted ROI +6.2, raw 4-3; Pin -150 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways",
+  "final": "61-73",
+  "units_pl": 0.641
  },
  {
   "id": "2026-12-23-cbb-BSU@UNM-total-under",
@@ -15921,8 +15929,10 @@
   "driver": "cbb band C, weighted ROI +4.5, raw 6-1; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "61-73 (134)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-23-cbb-MARQ@BUT-spread-away",
@@ -15940,8 +15950,10 @@
   "driver": "cbb band C, weighted ROI +5.7, raw 6-1; Pin -8.5 ($3,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "L",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "80-77 (away +3)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-cbb-MARQ@BUT-total-over",
@@ -15959,8 +15971,10 @@
   "driver": "cbb band C, weighted ROI +4.9, raw 2-0; Pin none",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%",
+  "final": "80-77 (157)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-23-cbb-SCU@ORST-moneyline-home",
