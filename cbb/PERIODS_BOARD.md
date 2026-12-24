@@ -1,6 +1,6 @@
 # CBB period board
 
-Generated 2026-12-24 10:46 UTC. Live halves and half team totals where a signal has an
+Generated 2026-12-24 19:03 UTC. Live halves and half team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets. This is analysis, not picks.
