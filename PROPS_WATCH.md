@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-24T06:12Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-24T07:56Z by `props.py` in GitHub Actions. No Claude session.
 
 15031 FanDuel prop/period markets tracked this week; 3270 joined to a Pinnacle number.
 
