@@ -28,5 +28,35 @@
    0,
    15
   ]
+ },
+ "401874413": {
+  "as": 7,
+  "away": "UTSA Roadrunners",
+  "away_abbr": "UTSA",
+  "away_grp": null,
+  "date": "2026-12-23T22:30Z",
+  "h1a": 0,
+  "h1h": 31,
+  "h2a": 7,
+  "h2h": 0,
+  "home": "Air Force Falcons",
+  "home_abbr": "AFA",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   0,
+   0,
+   0,
+   7
+  ],
+  "qh": [
+   10,
+   21,
+   0,
+   0
+  ]
  }
 }
