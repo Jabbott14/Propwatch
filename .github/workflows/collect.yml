@@ -253,6 +253,11 @@ jobs:
               # every cycle: the signal sources
               archive("actionnet","https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game",
                       ts=ts,day=day,diag=diag)
+              # Prediction markets (Kalshi 4727, Polymarket 4795), added 2026-12-24. Kept in
+              # their OWN archive: folding them into raw/actionnet would put two new "books"
+              # into every cross-book median the graders compute and move HOLDOUT_FROM.
+              archive("actionnet_pm","https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&bookIds=4727,4795",
+                      ts=ts,day=day,diag=diag)
               lob=archive("fanduel",f"{FD}/content-managed-page?page=CUSTOM&customPageId=nfl&_ak={AK}",
                           ts=ts,day=day,diag=diag) if heavy else None
               if lob is None:
