@@ -1,0 +1,32 @@
+{
+ "401874415": {
+  "as": 34,
+  "away": "Wyoming Cowboys",
+  "away_abbr": "WYO",
+  "away_grp": null,
+  "date": "2026-12-24T19:30Z",
+  "h1a": 27,
+  "h1h": 10,
+  "h2a": 7,
+  "h2h": 16,
+  "home": "Tulane Green Wave",
+  "home_abbr": "TULN",
+  "home_grp": null,
+  "hs": 26,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   10,
+   17,
+   0,
+   7
+  ],
+  "qh": [
+   7,
+   3,
+   0,
+   16
+  ]
+ }
+}
