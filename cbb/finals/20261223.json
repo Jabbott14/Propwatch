@@ -1,4 +1,17 @@
 {
+ "401920576": {
+  "as": 80,
+  "away": "Marquette Golden Eagles",
+  "away_abbr": "MARQ",
+  "date": "2026-12-23T23:00Z",
+  "h1a": 38,
+  "h1h": 32,
+  "home": "Butler Bulldogs",
+  "home_abbr": "BTLR",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
  "401920578": {
   "as": 63,
   "away": "Georgetown Hoyas",
