@@ -58,5 +58,35 @@
    0,
    0
   ]
+ },
+ "401915245": {
+  "as": 50,
+  "away": "Stanford Cardinal",
+  "away_abbr": "STAN",
+  "away_grp": null,
+  "date": "2026-12-24T00:30Z",
+  "h1a": 30,
+  "h1h": 21,
+  "h2a": 20,
+  "h2h": 14,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   17,
+   13,
+   3,
+   17
+  ],
+  "qh": [
+   7,
+   14,
+   0,
+   14
+  ]
  }
 }
