@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2026-12-23 19:58 UTC from 116 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-24 01:49 UTC from 116 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -24,7 +24,7 @@ Weather records held: 132 (47 dome, 75 observed, 10 forecast). Graded games use 
 | total | pin_move_under | 4-6-0 | 40.0 | 52.7 | -2.44 | -24.4 |
 | total | pin_move_over | 11-5-0 | 68.8 | 52.9 | +4.79 | +29.9 |
 | total | follow_move_under | 3-7-0 | 30.0 | 52.5 | -4.37 | -43.7 |
-| total | follow_move_over | 4-4-0 | 50.0 | 52.8 | -0.44 | -5.4 |
+| total | follow_move_over | 3-4-0 | 42.9 | 52.8 | -1.34 | -19.2 |
 | total | rlm_under | 3-7-0 | 30.0 | 52.5 | -4.37 | -43.7 |
 | total | rlm_quiet_under | 2-7-0 | 22.2 | 52.4 | -5.24 | -58.2 |
 | total | pin_rlm_under | 2-2-0 | 50.0 | 52.2 | -0.24 | -5.9 |
@@ -45,7 +45,7 @@ Weather records held: 132 (47 dome, 75 observed, 10 forecast). Graded games use 
 | total | precip_under | 1-2-0 | 33.3 | 52.7 | -1.13 | -37.7 |
 | total | dome_over | 7-1-0 | 87.5 | 52.3 | +5.38 | +67.2 |
 | total | wind15+pin_under | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
-| spread | base_home | 17-13-0 | 56.7 | 51.9 | +2.98 | +9.9 |
+| spread | base_home | 17-13-0 | 56.7 | 52.0 | +2.98 | +9.9 |
 | spread | fade_public_65 | 12-5-0 | 70.6 | 52.0 | +6.31 | +37.1 |
 | spread | fade_public_75 | 3-3-0 | 50.0 | 52.3 | -0.20 | -3.3 |
 | spread | sharp_buy_10 | 1-2-0 | 33.3 | 52.0 | -1.05 | -34.9 |
@@ -58,7 +58,7 @@ Weather records held: 132 (47 dome, 75 observed, 10 forecast). Graded games use 
 | spread | consensus_4 | 3-4-0 | 42.9 | 51.7 | -1.00 | -14.3 |
 | spread | pin_gap_0.5 | 1-4-0 | 20.0 | 53.0 | -3.09 | -61.8 |
 | moneyline | base_home | 14-15-1 | 48.3 | 57.0 | -5.92 | -19.7 |
-| moneyline | fade_public_65 | 8-16-1 | 33.3 | 31.8 | +0.87 | +3.5 |
+| moneyline | fade_public_65 | 8-16-1 | 33.3 | 31.9 | +0.87 | +3.5 |
 | moneyline | fade_public_75 | 8-15-1 | 34.8 | 31.5 | +1.87 | +7.8 |
 | moneyline | sharp_buy_10 | 5-8-0 | 38.5 | 32.2 | +3.22 | +24.8 |
 | moneyline | sharp_buy_15 | 3-3-0 | 50.0 | 34.1 | +1.78 | +29.7 |
@@ -136,8 +136,8 @@ Weather records held: 132 (47 dome, 75 observed, 10 forecast). Graded games use 
 | total | fade65+sharp10+pin | 1-1-0 | 50.0 | 52.4 | -0.09 | -4.5 |
 | total | consensus_3 | 17-9-0 | 65.4 | 52.4 | +6.43 | +24.7 |
 | total | consensus_4 | 17-7-0 | 70.8 | 52.4 | +8.43 | +35.1 |
-| total | pin_gap_0.5 | 19-12-0 | 61.3 | 53.1 | +4.79 | +15.4 |
-| total | pin_gap_1 | 9-5-0 | 64.3 | 52.9 | +3.02 | +21.6 |
+| total | pin_gap_0.5 | 20-12-0 | 62.5 | 53.1 | +5.69 | +17.8 |
+| total | pin_gap_1 | 10-5-0 | 66.7 | 52.9 | +3.93 | +26.2 |
 | total | wind15_under | 2-0-0 | 100.0 | 52.2 | +1.83 | +91.6 |
 | total | precip_under | 8-4-0 | 66.7 | 52.6 | +3.31 | +27.6 |
 | total | dome_over | 20-12-0 | 62.5 | 52.3 | +6.14 | +19.2 |

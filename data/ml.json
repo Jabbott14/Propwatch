@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 19:58 UTC",
+ "generated": "2026-12-24 01:49 UTC",
  "frozen": "2026-12-13",
  "nfl": {
   "total_BACKTEST": {
@@ -8,9 +8,9 @@
    "units": 1.22
   },
   "total_FORWARD": {
-   "bets": 28,
-   "W": 16,
-   "units": 2.29
+   "bets": 29,
+   "W": 17,
+   "units": 3.2
   },
   "spread_BACKTEST": {
    "bets": 39,

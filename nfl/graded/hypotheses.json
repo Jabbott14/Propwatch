@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 19:58 UTC",
+ "generated": "2026-12-24 01:49 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -296,10 +296,10 @@
    "timing": "close",
    "hypothesis": "pin_gap_0.5",
    "market": "total",
-   "W": 19,
+   "W": 20,
    "L": 12,
    "P": 0,
-   "units": 4.786
+   "units": 5.695
   },
   {
    "half": "DISCOVERY",
@@ -316,10 +316,10 @@
    "timing": "close",
    "hypothesis": "pin_gap_1",
    "market": "total",
-   "W": 9,
+   "W": 10,
    "L": 5,
    "P": 0,
-   "units": 3.019
+   "units": 3.928
   },
   {
    "half": "DISCOVERY",
@@ -1186,10 +1186,10 @@
    "timing": "close",
    "hypothesis": "follow_move_over",
    "market": "total",
-   "W": 4,
+   "W": 3,
    "L": 4,
    "P": 0,
-   "units": -0.435
+   "units": -1.344
   },
   {
    "half": "FORWARD",

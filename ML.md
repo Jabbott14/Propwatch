@@ -1,6 +1,6 @@
 # Walk-forward ML
 
-Generated 2026-12-23 19:58 UTC by `ml.py`. Frozen 2026-12-13.
+Generated 2026-12-24 01:49 UTC by `ml.py`. Frozen 2026-12-13.
 
 One regularised logistic regression per sport x market, retrained before every
 game day on finished games only, then used to predict that day. Bets when the
@@ -18,7 +18,7 @@ question about leakage, not a discovery.
 | market | half | bets | W-L | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|---|
 | total | BACKTEST | 41 | 22-19 | 53.7 | 52.2 | +1.22 | +3.0 |
-| total | FORWARD | 28 | 16-12 | 57.1 | 52.6 | +2.29 | +8.2 |
+| total | FORWARD | 29 | 17-12 | 58.6 | 52.6 | +3.20 | +11.0 |
 | spread | BACKTEST | 39 | 21-18 | 53.8 | 52.8 | +0.96 | +2.5 |
 | spread | FORWARD | 29 | 17-12 | 58.6 | 52.0 | +3.95 | +13.6 |
 | moneyline | BACKTEST | 40 | 25-15 | 62.5 | 65.6 | -2.07 | -5.2 |

@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-23T23:09Z
+Generated 2026-12-24T01:49Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-23T23:09Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 32
+open: 38
   2026-12-23T19:00  LEAN       2026-12-23-cbb-OHIO@RMU-total-over             Over 147.5 (-114)
   2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-moneyline-away        GTWN ML +660
   2026-12-23T20:00  LEAN       2026-12-23-cbb-GTWN@CONN-total-under           Under 148.5 (-110)
@@ -66,9 +66,11 @@ open: 32
   2026-12-24T01:00  LEAN       2026-12-23-cbb-SJU@HALL-moneyline-home         HALL ML +250
   2026-12-24T01:00  LEAN       2026-12-23-cbb-SJU@HALL-total-under            Under 142.5 (-110)
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
+  2026-12-25T01:15  CONVICTION 2026-12-24-nfl-HOU@PHI-total-under             Under 35.5 (-104)
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-25T18:00  LEAN       2026-12-22-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +166
   2026-12-25T18:00  LEAN       2026-12-23-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +150
+  2026-12-25T18:00  LEAN       2026-12-24-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +154
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
   2026-12-26T01:15  LEAN       2026-12-23-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +160
   2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
@@ -76,6 +78,10 @@ open: 32
   2026-12-27T01:00  LEAN       2026-12-23-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +270
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
   2026-12-27T18:00  LEAN       2026-12-23-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +176
+  2026-12-27T18:00  LEAN       2026-12-24-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-110)
+  2026-12-27T18:00  LEAN       2026-12-24-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +180
+  2026-12-27T18:00  LEAN       2026-12-24-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
+  2026-12-27T18:00  LEAN       2026-12-24-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +130
   2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
   2026-12-27T21:05  LEAN       2026-12-23-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +128
   2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
