@@ -260,6 +260,23 @@ scorers; none could be graded, so none were logged. Now:
 - First retro-log (12-13/12-14 friend texts, 39 plays): halves/quarters 8-9, props 4-7,
   TDs pending the scorer feed. Prices on the 12-13 props were not recorded; graded at -110.
 
+## Prediction markets: Kalshi tape + Kalshi/Polymarket prices (2026-12-24)
+
+Justin: prediction markets publish every trade, so they show real money BY SIDE -- unlike
+our Action Network splits, which are an undisclosed aggregate copied onto every book row.
+- `kalshi.py` / `kalshi.yml` (hourly at :17): every open KXNFLGAME / KXNFLSPREAD /
+  KXNFLTOTAL market plus every public trade since the last run -> `raw/kalshi/`,
+  `data/kalshi_state.json`, `KALSHI.md`. First run: 775 markets, 160,852 trades, 0 errors.
+- **Contract YES-share is NOT a side.** Kalshi takers buy YES on both teams (first run:
+  PHI 95%, HOU 92% in one game). The by-side measure is taker DOLLARS backing an outcome:
+  YES $ in A's market + NO $ in B's. A favourite's dollar share is inflated by price alone.
+- `collect.yml` also archives AN's Kalshi (4727) and Polymarket (4795) PRICES each cycle
+  in `raw/actionnet_pm/` -- a SEPARATE folder so no grader median sees two new "books".
+  Their `bet_info` is the same copied consensus split, not their own action.
+- Polymarket's gamma API lists only NFL futures under tag `nfl`; game markets not found yet.
+- **Nothing here is a signal.** Forward-only from 2026-12-24; a rule built on it gets a
+  frozen name and date in `hypotheses.py` once games are graded against it.
+
 ## New ideas go in `hypotheses.py`, frozen and dated
 
 Added 2026-12-13 because nothing tested NEW ideas -- only the signals already built.
@@ -490,6 +507,10 @@ that shows up in the data is a finding.
   FanDuel (CHI@MIA quoted 40.5, lobby 39.5; KC@CIN 47.5 vs 49.5). `nfl_fdref.py` now splices
   the lobby line into the grader, `watch.fd_series` and `pinscan` from the freeze on.
   **Before quoting any FanDuel number, it must come from the lobby, not AN.**
+- **`nfl_fdref.load_lobby` must load from `FREEZE_FROM`, never a rolling window.** With
+  `days=10`, on 2026-12-23 the 12-13 lobby files aged out and 11 graded 12-13/12-14 games
+  reverted to AN's frozen line -- `follow_move` totals 36-17 -> 31-18 with zero new games.
+  Fixed 12-24. A record that moves without new games is a bug.
 - CBB series must be truncated at tip. Not doing so contaminated 26.7% of series and
   changed 10% of graded closes.
 - Moneyline openers are `[handicap, price]`; index 0 is a literal 0 for a moneyline.
