@@ -1,0 +1,25 @@
+name: pm_probe
+# Discovery only: what NFL data Kalshi / Polymarket / Action Network expose publicly.
+# Writes data/_pm_probe.json. Manual dispatch; the collector comes after the probe.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pm_probe
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: probe
+        run: python3 pm_probe.py
+      - name: commit
+        run: |
+          git config user.name propwatch
+          git config user.email propwatch@users.noreply.github.com
+          bash ci_push.sh "pm probe $(date -u +%FT%TZ)" "" "" data/_pm_probe.json
