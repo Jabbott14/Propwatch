@@ -16693,6 +16693,26 @@
   "units_pl": -1.0
  },
  {
+  "id": "2026-12-24-nfl-CLE@BAL-moneyline-home",
+  "given": "2026-12-24T04:10Z",
+  "sport": "nfl",
+  "game": "Cleveland Browns @ Baltimore Ravens",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Baltimore Ravens",
+  "pick": "Baltimore Ravens ML -162",
+  "line": null,
+  "price": -162,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -148 -> -171 (limit $20,000, 8 changes, last 2.0h ago); FanDuel -162, gap +0.013",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
   "id": "2026-12-22-nfl-TB@ATL-moneyline-home",
   "given": "2026-12-22T19:37Z",
   "sport": "nfl",
