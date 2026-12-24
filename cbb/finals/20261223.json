@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920577": {
+  "as": 75,
+  "away": "St. John's Red Storm",
+  "away_abbr": "SJU",
+  "date": "2026-12-24T01:00Z",
+  "h1a": 47,
+  "h1h": 32,
+  "home": "Seton Hall Pirates",
+  "home_abbr": "HALL",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
  "401920578": {
   "as": 63,
   "away": "Georgetown Hoyas",
