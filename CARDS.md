@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-24T17:56Z
+Generated 2026-12-24T19:12Z
 
 ```
 
@@ -52,8 +52,10 @@ Generated 2026-12-24T17:56Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 31
+open: 34
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
+  2026-12-25T01:15  LEAN       2026-12-24-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +260
+  2026-12-25T01:15  LEAN       2026-12-24-nfl-HOU@PHI-spread-home             Philadelphia Eagles +6.5 (-110)
   2026-12-25T01:15  CONVICTION 2026-12-24-nfl-HOU@PHI-total-under             Under 35.5 (-104)
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-25T18:00  LEAN       2026-12-22-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +166
@@ -70,6 +72,7 @@ open: 31
   2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
   2026-12-27T18:00  LEAN       2026-12-23-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +176
+  2026-12-27T18:00  LEAN       2026-12-24-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +130
   2026-12-27T18:00  LEAN       2026-12-24-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-110)
   2026-12-27T18:00  LEAN       2026-12-24-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +180
   2026-12-27T18:00  LEAN       2026-12-24-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
