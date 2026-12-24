@@ -16330,6 +16330,26 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-24-nfl-BUF@DEN-moneyline-home",
+  "given": "2026-12-24T17:56Z",
+  "sport": "nfl",
+  "game": "Buffalo Bills @ Denver Broncos",
+  "kickoff": "2026-12-25T21:30:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Denver Broncos",
+  "pick": "Denver Broncos ML +140",
+  "line": null,
+  "price": 140,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 153",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+1.1",
+  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-19-cbb-BEL@BRAD-total-under",
   "given": "2026-12-19T00:55Z",
   "sport": "cbb",
@@ -16370,6 +16390,26 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "74-113 (away -39)",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-24-nfl-LAR@SEA-total-under",
+  "given": "2026-12-24T17:56Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 39.5 (-115)",
+  "line": 39.5,
+  "price": -115,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 40.5 -> 39 (limit $5,000, 10 changes, last 1.4h ago); FanDuel 39.5 (-115), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
  },
  {
   "id": "2026-12-22-nfl-LAR@SEA-moneyline-away",

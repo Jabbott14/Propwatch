@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-24T14:12Z
+Generated 2026-12-24T17:56Z
 
 ```
 
@@ -52,13 +52,15 @@ Generated 2026-12-24T14:12Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 29
+open: 31
   2026-12-25T01:15  LEAN       2026-12-22-nfl-HOU@PHI-moneyline-home          Philadelphia Eagles ML +290
   2026-12-25T01:15  CONVICTION 2026-12-24-nfl-HOU@PHI-total-under             Under 35.5 (-104)
   2026-12-25T18:00  PIN-GAP    2026-12-22-nfl-GB@CHI-total-over               Over 49.5 (-114)
   2026-12-25T18:00  LEAN       2026-12-22-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +166
   2026-12-25T18:00  LEAN       2026-12-23-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +150
   2026-12-25T18:00  LEAN       2026-12-24-nfl-GB@CHI-moneyline-away           Green Bay Packers ML +154
+  2026-12-25T21:30  LEAN       2026-12-24-nfl-BUF@DEN-moneyline-home          Denver Broncos ML +140
+  2026-12-26T01:15  PIN-GAP    2026-12-24-nfl-LAR@SEA-total-under             Under 39.5 (-115)
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
   2026-12-26T01:15  LEAN       2026-12-23-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +160
   2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
