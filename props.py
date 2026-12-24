@@ -59,13 +59,13 @@ OUT_MD = os.path.join(ROOT, "PROPS_WATCH.md")
 PROP_LIMIT_NOTE = ("Pinnacle risks $1,000-$3,000 on a prop at kickoff vs $75,000 on a "
                    "side. A weak reference -- say so when leaning on it.")
 
-FWD = {  # nfl/PROPS_SCORECARD.md FORWARD/CLOSE, n=1359. Regenerate if that file moves.
-    "pin_lead": "47-36, +7.2% (the only positive prop cell)",
-    "fd_move": "371-383, -6.4% at CLOSE / 36-24, +14.1% at EARLY",
-    "fd_juice": "215-169, -1.2% (56.0% hit rate and still loses)",
-    "pin_value": "165-149, -1.8%",
-    "pin_price": "41-116, -27.3% DROP",
-    "td_steam": "15-43, -8.2% DROP",
+FWD = {  # nfl/PROPS_SCORECARD.md FORWARD/CLOSE, 2026-12-24, n=2284. Regenerate if it moves.
+    "pin_lead": "75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)",
+    "fd_move": "646-622, -2.9% at CLOSE / 66-42, +17.0% at EARLY (PROMOTE, z~2.1)",
+    "fd_juice": "361-280, +0.3% (56.3% hit rate, flat money)",
+    "pin_value": "277-300, -10.6% DROP",
+    "pin_price": "75-195, -19.3% DROP",
+    "td_steam": "26-66, -2.8%",
 }
 
 
@@ -97,6 +97,7 @@ def fd_series(days=7):
     """
     ser = defaultdict(list)
     meta = {}
+    seen = {}          # last snapshot each market was ACTIVE in, changed or not
     for d in week_dirs("props", days):
         for f in sorted(glob.glob(os.path.join(d, "*.jsonl.gz"))):
             try:
@@ -116,10 +117,13 @@ def fd_series(days=7):
                         continue
                     meta[key] = {"game": r.get("g"), "market": r.get("mn"),
                                  "runner": r.get("r"), "mt": r.get("mt")}
+                    seen[key] = r.get("t")
                     seq = ser[key]
                     pt = (r.get("t"), r.get("h"), r.get("o"))
                     if not seq or seq[-1][1:] != pt[1:]:
                         seq.append(pt)
+    for key, t in seen.items():
+        meta[key]["seen"] = t
     return ser, meta
 
 
@@ -131,17 +135,22 @@ def pin_props(days=7):
     `designation` -- engine defect 6. Matchups are read from every snapshot because an
     id in an older prices file may be absent from the newest matchups file.
     """
-    part, desc = {}, {}
+    part, desc, parent, games = {}, {}, {}, {}
     for d in week_dirs("raw/pin_matchups", days):
         for f in sorted(glob.glob(os.path.join(d, "*.json.gz"))):
             for m in (load_gz(f) or []):
                 if m.get("parentId") is None:
+                    al = {x.get("alignment"): x.get("name")
+                          for x in (m.get("participants") or [])}
+                    if al.get("away") and al.get("home"):
+                        games[m["id"]] = f"{al['away']} @ {al['home']}"
                     continue
                 sp = m.get("special") or {}
                 dsc = sp.get("description")
                 if not dsc:
                     continue
                 desc[m["id"]] = dsc
+                parent[m["id"]] = m.get("parentId")
                 for p in (m.get("participants") or []):
                     part[p["id"]] = (m["id"], p.get("name"))
 
@@ -164,7 +173,11 @@ def pin_props(days=7):
                         side = p["designation"].title()
                     if side not in ("Over", "Under"):
                         continue
-                    k = (desc[mid], side)
+                    # keyed by GAME too (2026-12-24): a description such as
+                    # "C.J. Stroud Total Passing Yards" recurs every week, and without
+                    # the game last week's closing number and this week's opener were
+                    # one series -- the new week's first posting read as a "move".
+                    k = (games.get(parent.get(mid)), desc[mid], side)
                     seq = ser[k]
                     pt = (ts, p.get("points"), p.get("price"), lim)
                     if not seq or seq[-1][1:3] != pt[1:3]:
@@ -176,39 +189,53 @@ def _norm(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
+# FanDuel stat suffix ("<Player> - Receiving Yds") -> Pinnacle's description suffix.
+# Only stats both books price as a player over/under. Exact, not substring.
+FD_TO_PIN_STAT = {
+    "receiving yds": "total receiving yards",
+    "rushing yds": "total rushing yards",
+    "passing yds": "total passing yards",
+    "passing tds": "total touchdown passes",
+    "total receptions": "total receptions",
+}
+
+
 def match_pin(meta_row, pin, fd_h):
     """Find the Pinnacle series for a FanDuel prop. Name-based by necessity -- the two
-    feeds share no id -- so it is scoped to the runner AND the stat, and a miss returns
-    None rather than a wrong match. An empty result here is evidence about the JOIN."""
-    runner = _norm(meta_row.get("runner"))
-    mkt = _norm(meta_row.get("market"))
-    if not runner or len(runner) < 5:
+    feeds share no id -- so it requires the SAME GAME, an EXACT "<player> <stat>"
+    description, and a similar number. A miss returns None rather than a wrong match.
+    An empty result here is evidence about the JOIN.
+
+    History, each caught by a number being absurd:
+    - "Cooper Kupp Most Receiving Yards" (game leader, handicap 0) once joined
+      Pinnacle's "Kupp Total Receiving Yards 26.5": 6 of 6 PIN LEADING, all false.
+    - Until 2026-12-24 the join was a SUBSTRING test on the runner. FanDuel's O/U
+      runners read "C.J. Stroud Over", which never appears in Pinnacle's text, so NO
+      real over/under prop ever joined. What did join were handicap-0 scorer, drive and
+      leader markets whose runner is a bare name ("6th Touchdown Scorer" -> Pinnacle
+      "Touchdowns 0.5"), across games, because Pinnacle's key carried no game. On
+      2026-12-24 that was 48 of 48 PIN LEADING entries, 40 of them finished games.
+    """
+    if fd_h is None or fd_h == 0:
         return None, None
-    stat_words = [w for w in mkt.split()
-                  if w in ("receiving", "rushing", "passing", "receptions",
-                           "touchdown", "touchdowns", "yards", "completions",
-                           "attempts", "interceptions")]
-    # A name match alone is not enough. "Cooper Kupp Most Receiving Yards" is a
-    # game-leader market at handicap 0; Pinnacle's "Cooper Kupp Total Receiving Yards"
-    # is a 26.5 over/under. They share a name and a stat and are different bets, and
-    # joining them put six of these in PIN LEADING -- 100% of that bucket -- all false.
-    # So the NUMBERS must agree too: a real match prices a similar handicap. This also
-    # drops leader and winner markets, which carry handicap 0, without naming them.
-    if fd_h is None:
+    mkt = meta_row.get("market") or ""
+    if " - " not in mkt:
         return None, None
-    best = None
-    for (dsc, side), seq in pin.items():
-        nd = _norm(dsc)
-        if runner not in nd:
-            continue
-        if stat_words and not all(w in nd for w in stat_words[:2]):
+    player, stat = mkt.split(" - ", 1)
+    pstat = FD_TO_PIN_STAT.get(_norm(stat))
+    if not pstat:
+        return None, None
+    want = _norm(player) + " " + pstat
+    game = meta_row.get("game")
+    best = {}
+    for (g, dsc, side), seq in pin.items():
+        if g != game or _norm(dsc) != want:
             continue
         pts = [x[1] for x in seq if x[1] is not None]
         if not pts:
             continue
-        if abs(pts[-1] - fd_h) > max(2.0, 0.25 * abs(pts[-1])):
+        if abs(pts[-1] - fd_h) > max(1.5, 0.15 * abs(pts[-1])):
             continue                      # numbers disagree -> not the same market
-        best = best or {}
         best[side] = seq
     if not best:
         return None, None
@@ -303,6 +330,13 @@ def main():
     for key, seq in ser.items():
         m = meta.get(key) or {}
         po, pu = match_pin(m, pin, seq[-1][1])
+        # 2026-12-24: Pinnacle prop series are keyed by description, which carries no
+        # game, so a player's THIS-week Pinnacle move also joined LAST week's finished
+        # FanDuel market (40 of 48 PIN LEADING entries were 12-20/21 games). A market
+        # FanDuel no longer lists cannot be "Pinnacle moved, FanDuel has not".
+        sa = _hours_ago(m.get("seen"), NOW)
+        if sa is None or sa > 2.0:
+            po = pu = None
         if po or pu:
             pin_hits += 1
         b = classify(seq, po, pu, NOW)
@@ -338,7 +372,7 @@ def main():
     for k, v in FWD.items():
         L.append(f"- `{k}` {v}")
     L += ["", f"**{PROP_LIMIT_NOTE}**", "",
-          "`PIN LEADING` is the only bucket backed by a positive forward cell. "
+          "`PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. "
           "A RETRACED market is a finished move, not a signal.", "", "```"]
     for b in order:
         rows = out["buckets"][b]

@@ -340,23 +340,33 @@ step carries `if: always()`, so the chain still continues — a crash just shows
 Justin, 2026-12-07: *"I feel like you never even feed me props either which we need to
 fix."* Five weeks of cards, zero props. The reason is measured, not an oversight.
 
-Props carry **n=1,359 forward** — against ~28 graded forward *games* on sides. It is the
-best-evidenced thing here. `nfl/PROPS_SCORECARD.md` FORWARD/CLOSE:
+Props carry the biggest forward sample here. **Refreshed 2026-12-24 from
+`nfl/PROPS_SCORECARD.md` FORWARD/CLOSE (2,284 forward props). The table that stood here
+until then (`pin_lead` 47-36 +7.2%) was stale, and every card prompt quoted it:**
 
-| signal | forward | ROI | status |
+| signal | forward CLOSE | ROI | status |
 |---|---|---|---|
-| `pin_price` | 41-116 | **−27.3%** | DROP |
-| `td_steam` | 15-43 | −8.2% | DROP — anytime-TD steam, the popular one |
-| `fd_move` | 371-383 | −6.4% | DROP |
-| `pin_value` | 165-149 | −1.8% | no edge |
-| `fd_juice` | 215-169 | −1.2% | no edge — **56.0% hit rate and still loses** |
-| **`pin_lead`** | **47-36** | **+7.2%** | the only positive cell |
+| `pin_value` | 277-300 | −10.6% | DROP |
+| `pin_price` | 75-195 | −19.3% | DROP |
+| `fd_move` | 646-622 | −2.9% | no edge |
+| `fd_juice` | 361-280 | +0.3% | no edge — **56.3% hit rate, flat money** |
+| `pin_lead` | **75-71** | **−3.7%** | **no edge — no longer the positive cell** |
+| `td_steam` | 26-66 | −2.8% | no edge |
+| **`fd_move` at EARLY** | **66-42** | **+17.0%** | the only positive prop cell, PROMOTE, n=108 |
 
-So the one defensible prop read is **`pin_lead`: Pinnacle moved, FanDuel has not yet** —
-the PIN LEADING bucket in `PROPS_WATCH.json`, and the only read ahead of the market
-rather than chasing it. Separately `fd_move` is **36-24, +14.1% at EARLY** against −6.4%
-at CLOSE: *when* you take a prop move may matter more than that it moved. n=60, a
-hypothesis, unpromoted.
+`fd_move` EARLY: hit 61.1% against 50.8% expected, z≈+2.1, which is **inside** the
+806-cell chance band (~18 cells at z≥2.0). *When* you take a prop move may matter more than
+that it moved. A hypothesis that has earned attention, not a reason to bet.
+
+**`PROPS_WATCH.json`'s PIN LEADING bucket was 100% false until 2026-12-24.** FanDuel's
+O/U runners read `"<Player> Over"`, so the substring join to Pinnacle never matched a real
+over/under prop. Only handicap-0 scorer, drive and leader markets joined, and they joined
+across games, because Pinnacle's prop key had no game in it: 48 of 48 entries, 40 of them
+finished games. `match_pin` now requires the same game, an exact `<player> <stat>`
+description via `FD_TO_PIN_STAT`, and a similar number, and a market FanDuel no longer
+lists cannot be PIN LEADING. Joins went from 3,443 (all junk) to 420. The `pin_lead`
+**grader** record above is computed in the props grader, not by `props.py`, so this fix
+does not change it. Whether that grader's join has the same defect is **untested**.
 
 `fd_juice` is the standing proof that hit rate is the wrong currency, alongside
 `money_level` on sides.
