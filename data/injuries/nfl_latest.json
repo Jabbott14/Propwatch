@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T01:43:24.821502+00:00",
+ "fetched": "2026-12-25T01:55:19.983861+00:00",
  "n": 800,
  "rows": [
   {
@@ -5006,9 +5006,9 @@
    "team": "Philadelphia Eagles",
    "player": "Moro Ojomo",
    "pos": "DT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-25T01:33Z"
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-25T01:48Z"
   },
   {
    "team": "Philadelphia Eagles",
