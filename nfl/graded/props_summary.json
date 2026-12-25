@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25 00:40 UTC",
+ "generated": "2026-12-25 01:16 UTC",
  "graded_props": 3174,
- "no_result": 331,
+ "no_result": 403,
  "over_base_rate": 0.4761,
  "min_n_to_propose": 50,
  "holdout_from": "2026-11-17",
