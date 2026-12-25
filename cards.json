@@ -16731,6 +16731,26 @@
   "units_pl": -1.0
  },
  {
+  "id": "2026-12-25-nfl-CIN@IND-spread-away",
+  "given": "2026-12-25T15:40Z",
+  "sport": "nfl",
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "team": "Cincinnati Bengals",
+  "pick": "Cincinnati Bengals -7.5 (-110)",
+  "line": -7.5,
+  "price": -110,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -7.5 -> -9.5 (limit $30,000, 8 changes, last 0.2h ago); FanDuel -7.5 (-110), gap +2",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
   "id": "2026-12-22-nfl-CIN@IND-moneyline-home",
   "given": "2026-12-22T14:55Z",
   "sport": "nfl",
