@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T07:13Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T08:16Z by `props.py` in GitHub Actions. No Claude session.
 
 15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
@@ -25,6 +25,8 @@ Generated 2026-12-25T07:13Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Under    63.5 (-114) -> 68.5 (-111)  pin O/U None/None  lim None  11 chg
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Over  211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
    Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Under 211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  7 chg
    Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Over       220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
    Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Under      220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Receiving Yds  D'Andre Swift Over     14.5 (-114) -> 16.5 (-113)  pin O/U 15.5/15.5  lim 500  4 chg
@@ -33,8 +35,6 @@ Generated 2026-12-25T07:13Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Under    44.5 (-114) -> 47.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
    Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Over  32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
    Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Under 32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Over  210.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  4 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Under 210.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  4 chg
    Los Angeles Rams @ Seattle Seahawk Tyler Higbee - Receiving Yds   Tyler Higbee Over      27.5 (-114) -> 26.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
    Los Angeles Rams @ Seattle Seahawk Tyler Higbee - Receiving Yds   Tyler Higbee Under     27.5 (-114) -> 26.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
    Los Angeles Rams @ Seattle Seahawk Max Klare - Receiving Yds      Max Klare Over         9.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  3 chg
@@ -52,20 +52,9 @@ Generated 2026-12-25T07:13Z by `props.py` in GitHub Actions. No Claude session.
    Washington Commanders @ Minnesota  Van Jefferson - Receiving Yds  Van Jefferson Over     10.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Minnesota  Van Jefferson - Receiving Yds  Van Jefferson Under    10.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (13)
-   Houston Texans @ Philadelphia Eagl Moneyline                      Philadelphia Eagles    0 (230) -> 0 (None)  pin O/U None/None  lim None  43 chg
-   Houston Texans @ Philadelphia Eagl Moneyline                      Houston Texans         0 (-280) -> 0 (None)  pin O/U None/None  lim None  42 chg
-   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Woody Marks            0 (410) -> 0 (None)  pin O/U None/None  lim None  34 chg
-   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Emari Demercado        0 (5000) -> 0 (None)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Woody Marks            0 (650) -> 0 (None)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Emari Demercado        0 (4500) -> 0 (None)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Houston Defense        0 (2700) -> 0 (None)  pin O/U None/None  lim None  21 chg
-   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Houston Defense        0 (2200) -> 0 (None)  pin O/U None/None  lim None  19 chg
+## HELD, JUICE DRIFTING (2)
    Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Matthew Stafford and S 0 (230) -> 0 (290)  pin O/U None/None  lim None  5 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (160) -> 0 (190)  pin O/U None/None  lim None  4 chg
-   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Cam Ward               0 (-150) -> 0 (-130)  pin O/U None/None  lim None  3 chg
-   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Fernando Mendoza       0 (116) -> 0 (102)  pin O/U None/None  lim None  2 chg
-   Tennessee Titans @ Las Vegas Raide Game Specials - Passing        Fernando Mendoza to re 0 (115) -> 0 (100)  pin O/U None/None  lim None  2 chg
 
 ## RETRACED (624)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
