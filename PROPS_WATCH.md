@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T09:35Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T10:19Z by `props.py` in GitHub Actions. No Claude session.
 
 15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
@@ -21,14 +21,14 @@ Generated 2026-12-25T09:35Z by `props.py` in GitHub Actions. No Claude session.
    none
 
 ## MOVING (8)
+   Buffalo Bills @ Denver Broncos     1st Half Spread                Buffalo Bills          -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  11 chg
+   Buffalo Bills @ Denver Broncos     1st Half Spread                Denver Broncos         2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  11 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  8 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  7 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Over  32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Under 32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Over        223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
+   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Under       223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
    Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Over 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
    Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Unde 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Seattle Seahawk Max Klare - Receiving Yds      Max Klare Over         9.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Seattle Seahawk Max Klare - Receiving Yds      Max Klare Under        9.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  3 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
