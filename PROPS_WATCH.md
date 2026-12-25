@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T12:03Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T13:04Z by `props.py` in GitHub Actions. No Claude session.
 
 15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
@@ -20,13 +20,19 @@ Generated 2026-12-25T12:03Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (6)
+## MOVING (12)
    Buffalo Bills @ Denver Broncos     1st Half Spread                Buffalo Bills          -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  11 chg
    Buffalo Bills @ Denver Broncos     1st Half Spread                Denver Broncos         2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  11 chg
+   Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -6.5 (-105)  pin O/U None/None  lim None  8 chg
+   Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 6.5 (-115)  pin O/U None/None  lim None  8 chg
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Over       52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Under      52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
+   San Francisco 49ers @ Kansas City  1st Half Spread                San Francisco 49ers    -1.5 (100) -> -1.5 (-110)  pin O/U None/None  lim None  6 chg
+   San Francisco 49ers @ Kansas City  1st Half Spread                Kansas City Chiefs     1.5 (-120) -> 1.5 (-110)  pin O/U None/None  lim None  6 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Over        223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Under       223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
+   San Francisco 49ers @ Kansas City  Rashee Rice - Receiving Yds    Rashee Rice Over       36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
+   San Francisco 49ers @ Kansas City  Rashee Rice - Receiving Yds    Rashee Rice Under      36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (0)
    none

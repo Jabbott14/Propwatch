@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25T12:03Z",
+ "generated": "2026-12-25T13:04Z",
  "markets_tracked": 15378,
  "pinnacle_joined": 348,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 6,
+  "MOVING": 12,
   "HELD, JUICE DRIFTING": 0,
   "RETRACED": 624
  },
@@ -42,6 +42,36 @@
     "pin_limit": null
    },
    {
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
+    "market": "1st Half Spread",
+    "runner": "Cincinnati Bengals",
+    "open": -6.5,
+    "open_odds": -105,
+    "now": -6.5,
+    "now_odds": -105,
+    "changes": 8,
+    "first": "2026-12-21T2010Z",
+    "last": "2026-12-25T1303Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
+    "market": "1st Half Spread",
+    "runner": "Indianapolis Colts",
+    "open": 6.5,
+    "open_odds": -115,
+    "now": 6.5,
+    "now_odds": -115,
+    "changes": 8,
+    "first": "2026-12-21T2010Z",
+    "last": "2026-12-25T1303Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
     "game": "Green Bay Packers @ Chicago Bears",
     "market": "Josh Jacobs - Rushing Yds",
     "runner": "Josh Jacobs Over",
@@ -72,6 +102,36 @@
     "pin_limit": 500
    },
    {
+    "game": "San Francisco 49ers @ Kansas City Chiefs",
+    "market": "1st Half Spread",
+    "runner": "San Francisco 49ers",
+    "open": -1.5,
+    "open_odds": 100,
+    "now": -1.5,
+    "now_odds": -110,
+    "changes": 6,
+    "first": "2026-12-21T1929Z",
+    "last": "2026-12-25T1212Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "San Francisco 49ers @ Kansas City Chiefs",
+    "market": "1st Half Spread",
+    "runner": "Kansas City Chiefs",
+    "open": 1.5,
+    "open_odds": -120,
+    "now": 1.5,
+    "now_odds": -110,
+    "changes": 6,
+    "first": "2026-12-21T1929Z",
+    "last": "2026-12-25T1212Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
     "game": "Buffalo Bills @ Denver Broncos",
     "market": "Josh Allen - Passing Yds",
     "runner": "Josh Allen Over",
@@ -100,6 +160,36 @@
     "pin_over": 238.5,
     "pin_under": 238.5,
     "pin_limit": 1000
+   },
+   {
+    "game": "San Francisco 49ers @ Kansas City Chiefs",
+    "market": "Rashee Rice - Receiving Yds",
+    "runner": "Rashee Rice Over",
+    "open": 36.5,
+    "open_odds": -114,
+    "now": 37.5,
+    "now_odds": -114,
+    "changes": 2,
+    "first": "2026-12-22T1605Z",
+    "last": "2026-12-25T1212Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "San Francisco 49ers @ Kansas City Chiefs",
+    "market": "Rashee Rice - Receiving Yds",
+    "runner": "Rashee Rice Under",
+    "open": 36.5,
+    "open_odds": -114,
+    "now": 37.5,
+    "now_odds": -114,
+    "changes": 2,
+    "first": "2026-12-22T1605Z",
+    "last": "2026-12-25T1212Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    }
   ],
   "HELD, JUICE DRIFTING": [],
