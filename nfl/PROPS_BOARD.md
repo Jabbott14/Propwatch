@@ -1,6 +1,6 @@
 # NFL prop board
 
-Generated 2026-12-25 05:41 UTC. Live props where at least one signal has an opinion, most
+Generated 2026-12-25 10:42 UTC. Live props where at least one signal has an opinion, most
 agreement first. Each call shows that signal's graded record so far.
 
 `Pin` is Pinnacle's number and the size it will take. Prop limits run $250-$3,000
@@ -17,11 +17,11 @@ This is analysis, not picks.
 | Fri 13:00 | Savion Williams | recv_yds | over | 32.5 | 21.5 | 34.5 | -2.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Bo Nix | pass_yds | over | 233.5 | 223.5 | 234.5 | -1.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Evan Engram | receptions | under | 1.5 | 2.5 | 1.5 |  | $500 | +118 | pin_price->under (51-57 fit · 78-203 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
-| Fri 16:30 | Josh Allen | pass_yds | over | 235.5 | 223.5 | 238.5 | -3.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
-| Fri 16:30 | Josh Allen | rush_yds | over | 40.5 | 37.5 | 40.5 |  | $500 | -113 | pin_price->over (51-57 fit · 78-203 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
+| Fri 16:30 | Josh Allen | pass_yds | over | 236.5 | 223.5 | 238.5 | -2.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Khalil Shakir | recv_yds | over | 53.5 | 42.5 | 55.5 | -2.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Rj Harvey | rush_yds | over | 18.5 | 14.5 | 19.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Troy Franklin | recv_yds | over | 6.5 | 5.5 | 6.5 |  | $500 | -113 | pin_price->over (51-57 fit · 78-203 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
+| Fri 16:30 | Ty Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +134 | pin_price->under (51-57 fit · 78-203 fwd); fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Blake Corum | rush_yds | under | 73.5 | 73.5 | 71.5 | 2.0 | $1000 | -113 | pin_value->under (141-127 fit · 281-311 fwd); pin_lead->under (22-22 fit · 75-75 fwd) |
 | Fri 20:15 | Jaxon Smithnjigba | recv_yds | under | 96.5 | 99.5 | 95.5 | 1.0 | $1000 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 16:30 | Tee Higgins | recv_yds | over | 74.5 | 70.5 | 76.5 | -2.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
@@ -45,9 +45,7 @@ This is analysis, not picks.
 | Fri 13:00 | Chris Brooks | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | -104 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 13:00 | Christian Watson | receptions | under | 4.5 | 4.5 | 4.5 |  | $1000 | +118 | pin_price->under (51-57 fit · 78-203 fwd) |
 | Fri 13:00 | Colston Loveland | receptions | under | 3.5 | 3.5 | 3.5 |  | $500 | -152 | fd_juice->under (128-102 fit · 368-286 fwd) |
-| Fri 13:00 | Dandre Swift | recv_yds | over | 15.5 | 14.5 | 15.5 |  | $500 | -113 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Dandre Swift | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | -102 | fd_juice->over (128-102 fit · 368-286 fwd) |
-| Fri 13:00 | Dandre Swift | rush_yds | over | 46.5 | 44.5 | 46.5 |  | $500 | -113 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Jonnu Smith | receptions | under | 1.5 | 2.5 | 1.5 |  | $500 | +112 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Jordan Love | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $1000 | -122 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Fri 13:00 | Jordan Love | rush_yds | over | 4.5 | 3.5 | 4.5 |  | $500 | -120 | fd_move->over (240-231 fit · 659-626 fwd) |
@@ -58,9 +56,9 @@ This is analysis, not picks.
 | Fri 13:00 | Kyle Monangai | rush_yds | over | 45.5 | 42.5 | 45.5 |  | $500 | -113 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Kyle Monangai | recv_yds | under | 6.5 | 6.5 | 6.5 |  | $500 | -125 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 13:00 | Luther Burden Iii | receptions | under | 4.5 | 4.5 |  |  |  | -122 | fd_juice->under (128-102 fit · 368-286 fwd) |
-| Fri 13:00 | Luther Burden Iii | recv_yds | under | 51.5 | 57.5 |  |  |  | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
+| Fri 13:00 | Luther Burden Iii | recv_yds | under | 53.5 | 57.5 |  |  |  | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Matthew Golden | receptions | under | 5.5 | 5.5 | 5.5 |  | $1000 | -172 | fd_juice->under (128-102 fit · 368-286 fwd) |
-| Fri 13:00 | Rome Odunze | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +165 | pin_price->over (51-57 fit · 78-203 fwd) |
+| Fri 13:00 | Rome Odunze | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +170 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 13:00 | Rome Odunze | recv_yds | under | 56.5 | 57.5 | 56.5 |  | $1000 | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Sam Roush | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +700 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 13:00 | Savion Williams | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | -172 | fd_juice->over (128-102 fit · 368-286 fwd) |
@@ -78,9 +76,8 @@ This is analysis, not picks.
 | Fri 16:30 | Jaylen Waddle | recv_yds | under | 38.5 | 39.5 | 38.5 |  | $500 | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Jonah Coleman | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | -102 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 16:30 | Jonah Coleman | recv_yds | under | 10.5 | 10.5 | 9.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd) |
-| Fri 16:30 | Josh Allen | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $1000 | -135 | fd_juice->over (128-102 fit · 368-286 fwd) |
-| Fri 16:30 | Josh Allen | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | -145 | td_steam->over (9-24 fit · 27-66 fwd) |
-| Fri 16:30 | Keon Coleman | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +360 | pin_price->over (51-57 fit · 78-203 fwd) |
+| Fri 16:30 | Josh Allen | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $1000 | -132 | fd_juice->over (128-102 fit · 368-286 fwd) |
+| Fri 16:30 | Keon Coleman | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +370 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 16:30 | Keon Coleman | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +102 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 16:30 | Khalil Shakir | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +240 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 16:30 | Khalil Shakir | receptions | over | 4.5 | 3.5 | 4.5 |  | $1000 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
@@ -89,7 +86,6 @@ This is analysis, not picks.
 | Fri 16:30 | Ray Davis | rush_yds | under | 3.5 | 3.5 | 3.5 |  | $500 | -130 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 16:30 | Rj Harvey | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +220 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 16:30 | Rj Harvey | receptions | over | 3.5 | 3.5 | 3.5 |  | $500 | -166 | fd_juice->over (128-102 fit · 368-286 fwd) |
-| Fri 16:30 | Ty Johnson | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +134 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 16:30 | Ty Johnson | rush_yds | under | 2.5 | 2.5 | 2.5 |  | $500 | -125 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Aj Barner | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | -130 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Aj Barner | recv_yds | under | 19.5 | 22.5 | 19.5 |  | $500 | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
@@ -105,15 +101,18 @@ This is analysis, not picks.
 | Fri 20:15 | Jaxon Smithnjigba | receptions | under | 6.5 | 6.5 | 6.5 |  | $1000 | -108 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Konata Mumpfield | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $500 | +370 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 20:15 | Kyren Williams | rush_yds | under | 20.5 | 23.5 | 20.5 |  | $500 | -113 | fd_move->under (240-231 fit · 659-626 fwd) |
-| Fri 20:15 | Matthew Stafford | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $1000 | +205 | pin_price->over (51-57 fit · 78-203 fwd) |
+| Fri 20:15 | Kyren Williams | receptions | under | 2.5 | 2.5 | 2.5 |  | $500 | -125 | fd_juice->under (128-102 fit · 368-286 fwd) |
+| Fri 20:15 | Matthew Stafford | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $1000 | +198 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Fri 20:15 | Matthew Stafford | rush_yds | under | 0.5 | 0.5 | 0.5 |  | $500 | -130 | fd_juice->under (128-102 fit · 368-286 fwd) |
+| Fri 20:15 | Max Klare | receptions | over | 1.5 | 1.5 |  |  |  | +154 | fd_juice->over (128-102 fit · 368-286 fwd) |
+| Fri 20:15 | Max Klare | recv_yds | over | 11.5 | 9.5 |  |  |  | -113 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Rashid Shaheed | receptions | under | 1.5 | 1.5 | 1.5 |  | $500 | +104 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Sam Darnold | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $1000 | -152 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Andrei Iosivas | receptions | over | 1.5 | 1.5 | 1.5 |  | $250 | +168 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Anthony Gould | recv_yds | over | 33.5 | 32.5 | 33.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 16:30 | Anthony Richardson | pass_tds | under | 1.5 | 1.5 | 1.5 |  | $250 | -260 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Anthony Richardson | rush_yds | over | 46.5 | 37.5 | 46.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
-| Sat 16:30 | Anthony Richardson | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $250 | +150 | td_steam->over (9-24 fit · 27-66 fwd) |
+| Sat 16:30 | Anthony Richardson | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $250 | +140 | td_steam->over (9-24 fit · 27-66 fwd) |
 | Sat 16:30 | Ashton Dulin | receptions | over | 1.5 | 1.5 | 1.5 |  | $250 | +118 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Colbie Young | recv_yds | under | 8.5 | 10.5 |  |  |  | -120 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 16:30 | Colbie Young | receptions | under | 0.5 | 1.5 |  |  |  | +134 | fd_move->under (240-231 fit · 659-626 fwd) |
@@ -127,7 +126,7 @@ This is analysis, not picks.
 | Sat 16:30 | Joe Burrow | pass_tds | under | 2.5 | 2.5 | 2.5 |  | $250 | -112 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Jonathan Taylor | recv_yds | under | 24.5 | 25.5 | 24.5 |  | $250 | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 16:30 | Jonathan Taylor | receptions | under | 3.5 | 3.5 | 3.5 |  | $250 | -138 | fd_juice->under (128-102 fit · 368-286 fwd) |
-| Sat 16:30 | Laquon Treadwell | receptions | under | 2.5 | 2.5 | 2.5 |  | $250 | -122 | fd_juice->under (128-102 fit · 368-286 fwd) |
+| Sat 16:30 | Laquon Treadwell | receptions | under | 2.5 | 2.5 | 2.5 |  | $250 | -130 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Laquon Treadwell | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $250 | +380 | pin_price->over (51-57 fit · 78-203 fwd) |
 | Sat 16:30 | Mike Gesicki | receptions | over | 1.5 | 1.5 | 1.5 |  | $250 | -172 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 16:30 | Samaje Perine | anytime_td | over | 0.5 | 0.5 | 0.5 |  | $250 | +150 | pin_price->over (51-57 fit · 78-203 fwd) |
@@ -136,7 +135,7 @@ This is analysis, not picks.
 | Sat 16:30 | Tyler Warren | recv_yds | over | 44.5 | 42.5 | 44.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Antonio Williams | receptions | over | 3.5 | 3.5 | 3.5 |  | $250 | -166 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 20:00 | Antonio Williams | recv_yds | over | 42.5 | 40.5 | 42.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
-| Sat 20:00 | Chigoziem Okonkwo | receptions | over | 3.5 | 3.5 |  |  |  | -102 | fd_juice->over (128-102 fit · 368-286 fwd) |
+| Sat 20:00 | Chigoziem Okonkwo | receptions | over | 3.5 | 3.5 |  |  |  | -108 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 20:00 | Chigoziem Okonkwo | recv_yds | over | 30.5 | 26.5 |  |  |  | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Jacory Croskeymerritt | rush_yds | under | 49.5 | 53.5 | 49.5 |  | $250 | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Jaden Bradley | recv_yds | under | 8.5 | 11.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
@@ -144,11 +143,10 @@ This is analysis, not picks.
 | Sat 20:00 | Jordan Addison | recv_yds | over | 49.5 | 42.5 | 49.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Justin Jefferson | recv_yds | over | 79.5 | 77.5 | 79.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Kirk Cousins | pass_yds | over | 241.5 | 241.5 | 241.5 |  | $250 | -114 | pin_price->over (51-57 fit · 78-203 fwd) |
-| Sat 20:00 | Kirk Cousins | pass_tds | over | 1.5 | 1.5 | 1.5 |  | $250 | -158 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Sat 20:00 | Myles Price | recv_yds | over | 13.5 | 11.5 | 13.5 |  | $250 | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Myles Price | receptions | under | 1.5 | 1.5 | 1.5 |  | $250 | +112 | pin_price->under (51-57 fit · 78-203 fwd) |
 | Sat 20:00 | Stefon Diggs | recv_yds | under | 39.5 | 41.5 | 39.5 |  | $250 | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
-| Sat 20:00 | Stefon Diggs | receptions | under | 3.5 | 4.5 | 3.5 |  | $250 | +114 | fd_move->under (240-231 fit · 659-626 fwd) |
+| Sat 20:00 | Stefon Diggs | receptions | under | 3.5 | 4.5 | 3.5 |  | $250 | +118 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Van Jefferson | anytime_td | over | 0.5 | 0.5 |  |  |  | +800 | td_steam->over (9-24 fit · 27-66 fwd) |
 | Sat 20:00 | Van Jefferson | recv_yds | under | 8.5 | 10.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sun 13:00 | Adonai Mitchell | recv_yds | under | 29.5 | 31.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
@@ -204,7 +202,8 @@ This is analysis, not picks.
 | Sun 13:00 | Jerry Jeudy | recv_yds | under | 18.5 | 19.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sun 13:00 | John Metchie Iii | anytime_td | over | 0.5 | 0.5 |  |  |  | +460 | td_steam->over (9-24 fit · 27-66 fwd) |
 | Sun 13:00 | Jordyn Tyson | receptions | under | 3.5 | 3.5 |  |  |  | -108 | fd_juice->under (128-102 fit · 368-286 fwd) |
-| Sun 13:00 | Justice Hill | recv_yds | under | 16.5 | 18.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
+| Sun 13:00 | Justice Hill | rush_yds | over | 23.5 | 22.5 |  |  |  | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
+| Sun 13:00 | Justice Hill | recv_yds | under | 17.5 | 18.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sun 13:00 | Justice Hill | receptions | under | 2.5 | 2.5 |  |  |  | +100 | fd_juice->under (128-102 fit · 368-286 fwd) |
 | Sun 13:00 | Juwan Johnson | recv_yds | under | 33.5 | 35.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Sun 13:00 | Juwan Johnson | receptions | under | 2.5 | 3.5 |  |  |  | +140 | fd_move->under (240-231 fit · 659-626 fwd) |
@@ -291,7 +290,7 @@ This is analysis, not picks.
 | Mon 20:15 | Jahmyr Gibbs | receptions | over | 4.5 | 4.5 |  |  |  | +106 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Mon 20:15 | Jahmyr Gibbs | recv_yds | over | 35.5 | 33.5 |  |  |  | -114 | fd_move->over (240-231 fit · 659-626 fwd) |
 | Mon 20:15 | Jahmyr Gibbs | rush_yds | under | 108.5 | 110.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
-| Mon 20:15 | Jared Goff | pass_tds | over | 1.5 | 1.5 |  |  |  | -240 | fd_juice->over (128-102 fit · 368-286 fwd) |
+| Mon 20:15 | Jared Goff | pass_tds | over | 1.5 | 1.5 |  |  |  | -235 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Mon 20:15 | Jj Mccarthy | pass_tds | over | 1.5 | 1.5 |  |  |  | +140 | fd_juice->over (128-102 fit · 368-286 fwd) |
 | Mon 20:15 | Malachi Fields | recv_yds | under | 36.5 | 37.5 |  |  |  | -114 | fd_move->under (240-231 fit · 659-626 fwd) |
 | Mon 20:15 | Tyrone Tracy Jr | receptions | over | 1.5 | 1.5 |  |  |  | +116 | fd_juice->over (128-102 fit · 368-286 fwd) |
@@ -303,12 +302,15 @@ This is analysis, not picks.
 |---|---|---|---|---|---|---|---|---|---|---|
 | Fri 13:00 | Chris Brooks | recv_yds | under | 11.5 | 10.5 | 9.5 | 2.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Colston Loveland | recv_yds | over | 27.5 | 30.5 | 30.5 | -3.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
+| Fri 13:00 | Dandre Swift | recv_yds | under | 16.5 | 14.5 | 15.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
+| Fri 13:00 | Dandre Swift | rush_yds | under | 47.5 | 44.5 | 46.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Jonnu Smith | recv_yds | over | 16.5 | 18.5 | 16.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 75-75 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Josh Jacobs | receptions | over | 2.5 | 3.5 | 3.5 | -1.0 | $500 | -158 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 13:00 | Matthew Golden | recv_yds | over | 72.5 | 73.5 | 73.5 | -1.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Dalton Kincaid | recv_yds | under | 41.5 | 35.5 | 39.5 | 2.0 | $1000 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
-| Fri 16:30 | James Cook | rush_yds | under | 91.5 | 83.5 | 89.5 | 2.0 | $1000 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
+| Fri 16:30 | James Cook | rush_yds | under | 92.5 | 83.5 | 89.5 | 3.0 | $1000 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Jonah Coleman | rush_yds | over | 47.5 | 59.5 | 49.5 | -2.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
+| Fri 16:30 | Josh Allen | rush_yds | under | 41.5 | 37.5 | 40.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Rj Harvey | recv_yds | under | 32.5 | 27.5 | 31.5 | 1.0 | $500 | -113 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 16:30 | Ty Johnson | recv_yds | over | 14.5 | 16.5 | 14.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 75-75 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Colby Parkinson | recv_yds | over | 30.5 | 32.5 | 32.5 | -2.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
@@ -317,14 +319,13 @@ This is analysis, not picks.
 | Fri 20:15 | Emanuel Wilson | recv_yds | over | 12.5 | 13.5 | 13.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Emanuel Wilson | rush_yds | over | 63.5 | 71.5 | 65.5 | -2.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Konata Mumpfield | recv_yds | over | 42.5 | 43.5 | 43.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
-| Fri 20:15 | Kyren Williams | receptions | over | 2.5 | 2.5 | 2.5 |  | $500 | -106 | pin_price->over (51-57 fit · 78-203 fwd); fd_juice->under (128-102 fit · 368-286 fwd) |
 | Fri 20:15 | Matthew Stafford | pass_yds | over | 195.5 | 211.5 | 203.5 | -8.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Rashid Shaheed | recv_yds | over | 16.5 | 19.5 | 16.5 |  | $500 | -113 | pin_lead->over (22-22 fit · 75-75 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Sam Darnold | pass_yds | over | 216.5 | 220.5 | 223.5 | -7.0 | $1000 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Sam Darnold | rush_yds | under | 5.5 | 4.5 | 4.5 | 1.0 | $500 | -120 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
 | Fri 20:15 | Tyler Higbee | recv_yds | over | 26.5 | 27.5 | 27.5 | -1.0 | $500 | -113 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 16:30 | Jonathan Taylor | rush_yds | over | 57.5 | 62.5 | 59.5 | -2.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
-| Sat 16:30 | Laquon Treadwell | recv_yds | over | 31.5 | 32.5 | 33.5 | -2.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
+| Sat 16:30 | Laquon Treadwell | recv_yds | over | 29.5 | 32.5 | 33.5 | -4.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Aaron Jones | rush_yds | over | 33.5 | 35.5 | 35.5 | -2.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Jayden Daniels | pass_yds | over | 187.5 | 198.5 | 193.5 | -6.0 | $250 | -114 | pin_value->over (141-127 fit · 281-311 fwd); fd_move->under (240-231 fit · 659-626 fwd) |
 | Sat 20:00 | Jordan Mason | rush_yds | under | 45.5 | 43.5 | 39.5 | 6.0 | $250 | -114 | pin_value->under (141-127 fit · 281-311 fwd); fd_move->over (240-231 fit · 659-626 fwd) |
