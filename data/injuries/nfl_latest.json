@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T01:55:19.983861+00:00",
+ "fetched": "2026-12-25T11:02:35.487461+00:00",
  "n": 800,
  "rows": [
   {
@@ -2404,6 +2404,46 @@
   },
   {
    "team": "Houston Texans",
+   "player": "Emari Demercado",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Demercado rushed 14 times for 54 yards and brought in one of two targets for eight yards in the Texans' 17-13 win over the Eagles on Thursday.",
+   "date": "2026-12-25T06:02Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Harrison secured six of eight targets for 66 yards and a touchdown in the Texans' 17-13 win over the Eagles on Thursday.",
+   "date": "2026-12-25T05:46Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "C.J. Stroud",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday.",
+   "date": "2026-12-25T05:26Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Nico Collins",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Collins secured three of five targets for eight yards and rushed once for five yards in the Texans' 17-13 win over the Eagles on Thursday.",
+   "date": "2026-12-25T04:57Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Woody Marks",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Marks (ankle) has returned to Thursday's game in Philadelphia, Aaron Wilson of KPRC 2 Houston reports.",
+   "date": "2026-12-25T03:20Z"
+  },
+  {
+   "team": "Houston Texans",
    "player": "Kayshon Boutte",
    "pos": "WR",
    "status": "Active",
@@ -2484,14 +2524,6 @@
   },
   {
    "team": "Houston Texans",
-   "player": "Emari Demercado",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Demercado played three snaps on special teams and didn't show up in the box score otherwise during the Texans' 16-10 loss to the Jaguars on Sunday.",
-   "date": "2026-12-23T01:52Z"
-  },
-  {
-   "team": "Houston Texans",
    "player": "Xavier Hutchinson",
    "pos": "WR",
    "status": "Active",
@@ -2569,38 +2601,6 @@
    "status": "Active",
    "detail": "Schultz caught five of eight targets for 36 yards during Sunday's 16-10 loss to the Jaguars.",
    "date": "2026-12-21T05:42Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Harrison caught four of five targets for 58 yards and a touchdown in Sunday's 16-10 loss to the Jaguars.",
-   "date": "2026-12-21T02:13Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Woody Marks",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Marks carried the ball four times for seven yards and caught three of five targets for nine yards in Sunday's 16-10 loss to the Jaguars.",
-   "date": "2026-12-21T02:07Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "C.J. Stroud",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Stroud completed 27 of 45 passes for 235 yards and one touchdown with two interceptions in Sunday's 16-10 loss to the Jaguars. He added 15 yards on three carries and lost a fumble.",
-   "date": "2026-12-21T02:04Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Nico Collins",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Collins caught five of seven targets for 37 yards in Sunday's 16-10 loss to the Jaguars.",
-   "date": "2026-12-21T01:57Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -4204,19 +4204,19 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Stevenson (knee) was listed as a limited practice participant Thursday.",
+   "date": "2026-12-24T21:23Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "DeMario Douglas",
    "pos": "WR",
    "status": "Active",
    "detail": "Douglas (ankle/hip) was a full participant in Thursday's practice.",
    "date": "2026-12-24T21:21Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports.",
-   "date": "2026-12-24T19:01Z"
   },
   {
    "team": "New England Patriots",
@@ -4804,14 +4804,6 @@
   },
   {
    "team": "New York Jets",
-   "player": "Caullin Lacy",
-   "pos": "WR",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T00:21Z"
-  },
-  {
-   "team": "New York Jets",
    "player": "Harrison Phillips",
    "pos": "DT",
    "status": "Active",
@@ -5003,12 +4995,68 @@
    "date": "2026-12-16T14:55Z"
   },
   {
+   "team": "New York Jets",
+   "player": "Isaiah Williams",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
+   "date": "2026-12-16T02:44Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Goedert secured all three targets for 39 yards in the Eagles' 17-13 loss to the Texans on Thursday.",
+   "date": "2026-12-25T06:12Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "AJ Dillon",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Dillon rushed 14 times for 44 yards and brought in two of four targets for 14 yards in the Eagles' 17-13 loss to the Texans on Thursday.",
+   "date": "2026-12-25T06:07Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Tanner McKee",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "McKee completed 14 of 26 passes for 119 yards with no touchdowns or interceptions and rushed once for five yards in the Eagles' 17-13 loss to the Texans on Thursday.",
+   "date": "2026-12-25T05:55Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Tank Bigsby",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Bigsby rushed 12 times for 69 yards and a touchdown and brought in both targets for minus-12 yards in the Eagles' 17-13 loss to the Texans on Thursday.",
+   "date": "2026-12-25T05:39Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "DeVonta Smith",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Smith secured three of seven targets for 44 yards in the Eagles' 17-13 loss to the Texans on Thursday.",
+   "date": "2026-12-25T05:11Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Jeremiah Trotter Jr.",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Trotter won't return to Thursday's contest against the Texans due to a knee injury.",
+   "date": "2026-12-25T02:09Z"
+  },
+  {
    "team": "Philadelphia Eagles",
    "player": "Moro Ojomo",
    "pos": "DT",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T01:48Z"
+   "detail": "Ojomo (groin) returned to Thursday's game versus the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",
+   "date": "2026-12-25T01:47Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5092,14 +5140,6 @@
   },
   {
    "team": "Philadelphia Eagles",
-   "player": "Tanner McKee",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Joe Milton will miss the rest of the season due to a high ankle sprain, and McKee is expected to start at quarterback for the Eagles for the rest of the year, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-24T00:23Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
    "player": "Nolan Smith Jr.",
    "pos": "LB",
    "status": "Active",
@@ -5124,14 +5164,6 @@
   },
   {
    "team": "Philadelphia Eagles",
-   "player": "AJ Dillon",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "The Eagles signed Dillon from the practice squad to the active roster Wednesday.",
-   "date": "2026-12-23T22:32Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
    "player": "Eli Stowers",
    "pos": "TE",
    "status": "Active",
@@ -5145,14 +5177,6 @@
    "status": "Injured Reserve",
    "detail": "The Eagles placed Milton (ankle) on injured reserve Wednesday.",
    "date": "2026-12-23T21:47Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Tank Bigsby",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Bigsby appears on track to serve as the Eagles' lead back Thursday versus the Texans due to Will Shipley (abdomen) being ruled out for Week 16 and Saquon Barkley (neck) being placed on injured reserve Wednesday.",
-   "date": "2026-12-23T21:17Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5177,30 +5201,6 @@
    "status": "Injured Reserve",
    "detail": "The Eagles placed Barkley (neck) on injured reserve Wednesday.",
    "date": "2026-12-23T21:08Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Cole Payton",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",
-   "date": "2026-12-23T15:18Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Zach Ertz",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-   "date": "2026-12-23T01:57Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Elijah Moore",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-   "date": "2026-12-23T01:53Z"
   },
   {
    "team": "Pittsburgh Steelers",

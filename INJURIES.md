@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-25 01:55 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-25 11:02 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -88,7 +88,7 @@ Fetched 2026-12-25 01:55 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports. |
 | New England Patriots | Caleb Lomu | OT | Injured Reserve | The Patriots placed Lomu (knee) on injured reserve Monday. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. |
-| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports. |
+| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was listed as a limited practice participant Thursday. |
 | New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Out | Saints head coach Kellen Moore said Tuesday that Brown (knee) won't play Sunday against the Cardinals, Mike Triplett of NewOrleans.Football reports. |
