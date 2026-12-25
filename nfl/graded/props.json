@@ -161057,6 +161057,56 @@
  },
  {
   "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tank dell",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 480,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1859,
+    "edge_pct": 7.82,
+    "td_open_odds": 400,
+    "td_move_pp": -2.8
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 400,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 400,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 480,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
   "player": "dallas goedert",
   "stat": "anytime_td",
   "kickoff": "2026-12-25T01:15:00.000Z",
@@ -161100,6 +161150,56 @@
     "side": "over",
     "line": 0.5,
     "odds": 600,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "will shipley",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 420,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 250,
+    "fair_over": 0.2397,
+    "edge_pct": 24.63,
+    "td_open_odds": 450,
+    "td_move_pp": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 450,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 450,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 420,
     "res": "L",
     "units": -1.0
    }
@@ -161890,6 +161990,52 @@
     "odds": -113,
     "res": "W",
     "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "kayshon boutte",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1400,
+    "td_move_pp": 7.6
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1500,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1400,
+    "td_move_pp": -0.4
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 600,
+    "res": "L",
+    "units": -1.0
    }
   }
  },
