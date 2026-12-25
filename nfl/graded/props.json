@@ -160529,5 +160529,2105 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "cj stroud",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 114.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 213.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 233.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 215.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4801,
+    "pin_gap": -2.0,
+    "move_pts": -20.0
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 233.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 233.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 213.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 213.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tanner mckee",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -140,
+     "under": 108
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5574,
+    "juice_c": [
+     42,
+     -28
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": -182,
+     "under": 136
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 108,
+    "res": "W",
+    "units": 1.08
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "cj stroud",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1500,
+    "fair_over": 0.4133,
+    "edge_pct": 0.03,
+    "juice_c": [
+     36,
+     -48
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 142,
+    "res": "W",
+    "units": 1.42
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -188,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tanner mckee",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 119.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 170.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 192.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 174.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4665,
+    "pin_gap": -4.0,
+    "move_pts": -22.0
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 192.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 192.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 170.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 170.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "woody marks",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 145,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.4101,
+    "edge_pct": 0.47,
+    "td_open_odds": 160,
+    "td_move_pp": 2.4
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 160,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 160,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 145,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "nico collins",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 200,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.3426,
+    "edge_pct": 2.77,
+    "td_open_odds": 165,
+    "td_move_pp": -4.4
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 165,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 165,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 200,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "devonta smith",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2983,
+    "edge_pct": 7.4,
+    "td_open_odds": 230,
+    "td_move_pp": -2.5
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 230,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 230,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 260,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tank bigsby",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 195,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over",
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.344,
+    "edge_pct": 1.47,
+    "td_open_odds": 290,
+    "td_move_pp": 8.3
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 290,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 290,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 195,
+    "res": "W",
+    "units": 1.95
+   },
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 195,
+    "res": "W",
+    "units": 1.95
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "xavier hutchinson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 320,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2411,
+    "edge_pct": 1.26,
+    "td_open_odds": 360,
+    "td_move_pp": 2.1
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 360,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 360,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 320,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dalton schultz",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 430,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1968,
+    "edge_pct": 4.3,
+    "td_open_odds": 380,
+    "td_move_pp": -2.0
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 380,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 380,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 430,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dallas goedert",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1686,
+    "edge_pct": 18.01,
+    "td_open_odds": 440,
+    "td_move_pp": -4.2
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 440,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 440,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 600,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "makai lemon",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 650,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1558,
+    "edge_pct": 16.84,
+    "td_open_odds": 550,
+    "td_move_pp": -2.1
+   },
+   "early": {
+    "t": "2026-12-21T0322Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 650,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "marvin harrison jr",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5714,
+    "juice_c": [
+     -18,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 2.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -158,
+    "res": "W",
+    "units": 0.633
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "nico collins",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 49.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 58.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 48.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5399,
+    "pin_gap": 1.0,
+    "move_pts": -9.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 58.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 58.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 49.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 49.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "xavier hutchinson",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_lead": "over",
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 1500,
+    "fair_over": 0.4222,
+    "juice_c": [
+     -18,
+     26
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 3.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "xavier hutchinson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 34.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 30.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5293,
+    "pin_gap": 4.0,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 34.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 34.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "devonta smith",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 44.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 55.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 58.5,
+    "calls": {
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 55.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4873,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 58.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 58.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 55.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 55.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "marvin harrison jr",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 66.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 35.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 28.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5795,
+    "pin_gap": 7.0,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 35.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 35.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dalton schultz",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -154,
+     "under": 116
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5654,
+    "juice_c": [
+     -16,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 2.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -154,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dalton schultz",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 23.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 21.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5471,
+    "pin_gap": 2.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 23.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 23.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "nico collins",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.415,
+    "edge_pct": 3.5,
+    "juice_c": [
+     56,
+     -248
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 4.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "devonta smith",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -152,
+     "under": 114
+    },
+    "open": 5.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5618,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 5.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 4.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "woody marks",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 114,
+     "under": -152
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.4509,
+    "juice_c": [
+     228,
+     -38
+    ]
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 2.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -152,
+    "res": "W",
+    "units": 0.658
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "woody marks",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 11.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 11.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "cj stroud",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 12.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 11.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5263,
+    "pin_gap": 1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 13.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 13.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "woody marks",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 68.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 52.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 31.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 50.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5384,
+    "pin_gap": 2.0,
+    "move_pts": 21.0
+   },
+   "early": {
+    "t": "2026-12-21T0523Z",
+    "line": 31.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 31.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 52.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 52.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tanner mckee",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 7.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_juice": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 500,
+    "fair_over": 0.4616,
+    "pin_gap": -1.0,
+    "juice_c": [
+     14,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "makai lemon",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 28.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_value": "under",
+     "pin_lead": "under"
+    },
+    "pin": 27.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5136,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "under",
+    "line": 28.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "makai lemon",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 104,
+     "under": -138
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_price": "under",
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 1500,
+    "fair_over": 0.4189,
+    "edge_pct": 0.23,
+    "juice_c": [
+     218,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 3.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -138,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -138,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dallas goedert",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 39.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 26.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 25.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 25.5,
+    "pin_lim": 1500,
+    "fair_over": 0.5199,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 25.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 25.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "dallas goedert",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 1500,
+    "fair_over": 0.3818,
+    "juice_c": [
+     18,
+     -26
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 3.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -180,
+    "res": "W",
+    "units": 0.556
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "eli stowers",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 10.5,
+    "pin_lim": 500,
+    "fair_over": 0.5157,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-23T1808Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {},
+    "pin": 10.5,
+    "pin_lim": 500,
+    "fair_over": 0.5176
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "eli stowers",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4401,
+    "juice_c": [
+     212,
+     -15
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1808Z",
+    "line": 1.5,
+    "odds": {
+     "over": -106,
+     "under": -125
+    },
+    "open": 1.5,
+    "calls": {},
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4803
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tank bigsby",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.3518,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-23T2209Z",
+    "line": 2.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -12,
+     18
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 130,
+    "res": "L",
+    "units": -1.0,
+    "clv": -1.0,
+    "clv_pct": 14.5
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 104,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tank bigsby",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": -12.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4958,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-23T2209Z",
+    "line": 8.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "tank bigsby",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 69.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 56.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 57.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 54.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5239,
+    "pin_gap": 2.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-23T2209Z",
+    "line": 54.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 57.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -3.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 54.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "clv": -2.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 56.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 56.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "aj dillon",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 44.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 14.5,
+    "pin_lim": 500,
+    "fair_over": 0.5021,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T2309Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": 0.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "foster moreau",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     11,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-12-24T2255Z",
+    "line": 3.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "player": "foster moreau",
+  "stat": "receptions",
+  "kickoff": "2026-12-25T01:15:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-25T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -122,
+     "under": -106
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     16,
+     -210
+    ]
+   },
+   "early": {
+    "t": "2026-12-24T2255Z",
+    "line": 0.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
