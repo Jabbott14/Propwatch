@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T08:16Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T09:17Z by `props.py` in GitHub Actions. No Claude session.
 
 15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
@@ -20,43 +20,20 @@ Generated 2026-12-25T08:16Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (30)
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Over     63.5 (-114) -> 68.5 (-115)  pin O/U None/None  lim None  11 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Under    63.5 (-114) -> 68.5 (-111)  pin O/U None/None  lim None  11 chg
-   Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Over  211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
-   Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Under 211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
+## MOVING (8)
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  8 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      149.5 (-114) -> 149.5 (-114)  pin O/U None/None  lim None  7 chg
-   Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Over       220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
-   Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Under      220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Receiving Yds  D'Andre Swift Over     14.5 (-114) -> 16.5 (-113)  pin O/U 15.5/15.5  lim 500  4 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Receiving Yds  D'Andre Swift Under    14.5 (-114) -> 16.5 (-113)  pin O/U 15.5/15.5  lim 500  4 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Over     44.5 (-114) -> 47.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Under    44.5 (-114) -> 47.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
    Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Over  32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
    Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Under 32.5 (-114) -> 29.5 (-114)  pin O/U 33.5/33.5  lim 250  4 chg
-   Los Angeles Rams @ Seattle Seahawk Tyler Higbee - Receiving Yds   Tyler Higbee Over      27.5 (-114) -> 26.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
-   Los Angeles Rams @ Seattle Seahawk Tyler Higbee - Receiving Yds   Tyler Higbee Under     27.5 (-114) -> 26.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
+   Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Over 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
+   Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Unde 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
    Los Angeles Rams @ Seattle Seahawk Max Klare - Receiving Yds      Max Klare Over         9.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  3 chg
    Los Angeles Rams @ Seattle Seahawk Max Klare - Receiving Yds      Max Klare Under        9.5 (-114) -> 11.5 (-113)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Seattle Seahawk Konata Mumpfield - Receiving Y Konata Mumpfield Over  43.5 (-114) -> 42.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
-   Los Angeles Rams @ Seattle Seahawk Konata Mumpfield - Receiving Y Konata Mumpfield Under 43.5 (-114) -> 42.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
-   Los Angeles Rams @ Seattle Seahawk Colby Parkinson - Receiving Yd Colby Parkinson Over   32.5 (-114) -> 30.5 (-113)  pin O/U 32.5/32.5  lim 500  3 chg
-   Los Angeles Rams @ Seattle Seahawk Colby Parkinson - Receiving Yd Colby Parkinson Under  32.5 (-114) -> 30.5 (-113)  pin O/U 32.5/32.5  lim 500  3 chg
-   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Total Rece Parker Washington Over 4.5 (-146) -> 5.5 (120)  pin O/U None/None  lim None  2 chg
-   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Total Rece Parker Washington Unde 4.5 (110) -> 5.5 (-160)  pin O/U None/None  lim None  2 chg
-   Cleveland Browns @ Baltimore Raven Justice Hill - Rushing Yds     Justice Hill Over      22.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  2 chg
-   Cleveland Browns @ Baltimore Raven Justice Hill - Rushing Yds     Justice Hill Under     22.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Seattle Seahawk Colby Parkinson - Total Recept Colby Parkinson Over   4.5 (130) -> 3.5 (-154)  pin O/U 4.5/4.5  lim 500  2 chg
-   Los Angeles Rams @ Seattle Seahawk Colby Parkinson - Total Recept Colby Parkinson Under  4.5 (-174) -> 3.5 (116)  pin O/U 4.5/4.5  lim 500  2 chg
-   Washington Commanders @ Minnesota  Van Jefferson - Receiving Yds  Van Jefferson Over     10.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Minnesota  Van Jefferson - Receiving Yds  Van Jefferson Under    10.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (2)
-   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Matthew Stafford and S 0 (230) -> 0 (290)  pin O/U None/None  lim None  5 chg
-   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (160) -> 0 (190)  pin O/U None/None  lim None  4 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
-## RETRACED (624)
+## RETRACED (626)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
