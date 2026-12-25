@@ -1,7 +1,31 @@
 {
- "fetched": "2026-12-25T19:04:33.402049+00:00",
+ "fetched": "2026-12-25T19:49:29.946526+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Karson Sharar",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Sharar (concussion) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports.",
+   "date": "2026-12-25T19:24Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Kedon Slovis",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports.",
+   "date": "2026-12-25T19:22Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a \"pitch count,\" Dani Sureck of the Cardinals' official site reports.",
+   "date": "2026-12-25T19:11Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Isaac Seumalo",
@@ -9,14 +33,6 @@
    "status": "Active",
    "detail": "Seumalo (shoulder) was a full participant in Thursday's practice, Darren Urban of the Cardinals' official site reports.",
    "date": "2026-12-24T23:07Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Jeremiyah Love",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "The Cardinals activated Love (ankle) from injured reserve Thursday, Darren Urban of the team's official site reports.",
-   "date": "2026-12-24T20:30Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -124,14 +140,6 @@
   },
   {
    "team": "Arizona Cardinals",
-   "player": "Kedon Slovis",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports.",
-   "date": "2026-12-21T22:15Z"
-  },
-  {
-   "team": "Arizona Cardinals",
    "player": "Carson Beck",
    "pos": "QB",
    "status": "Active",
@@ -193,14 +201,6 @@
    "status": "Active",
    "detail": "Allgeier rushed 14 times for 48 yards and hauled in his sole target for six yards during Sunday's 35-14 defeat to the Jets.",
    "date": "2026-12-21T01:33Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Trey McBride",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "McBride reeled in six of 11 targets for 71 yards during Sunday's 35-14 loss to the Jets.",
-   "date": "2026-12-21T00:43Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -1404,19 +1404,27 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Quinshon Judkins",
+   "pos": "RB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-25T19:33Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "KC Concepcion",
+   "pos": "WR",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-25T19:33Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Mason Graham",
    "pos": "DT",
    "status": "Active",
    "detail": null,
    "date": "2026-12-24T23:09Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Quinshon Judkins",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Judkins (concussion) practiced fully Thursday.",
-   "date": "2026-12-24T21:07Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1473,14 +1481,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-23T23:01Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "KC Concepcion",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice.",
-   "date": "2026-12-23T21:53Z"
   },
   {
    "team": "Cleveland Browns",

@@ -1,10 +1,10 @@
 # NFL injuries
 
-Fetched 2026-12-25 19:04 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-25 19:49 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
-- Arizona Cardinals: **Kedon Slovis** -- Questionable (Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports.)
+- Arizona Cardinals: **Kedon Slovis** -- Out (Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports.)
 - Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.)
 - Jacksonville Jaguars: **Quinn Ewers** -- Questionable (The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury.)
 - New England Patriots: **Drake Maye** -- Out (Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.)
@@ -15,11 +15,11 @@ Fetched 2026-12-25 19:04 UTC from ESPN. 800 entries across 32 teams. Offensive s
 
 | team | player | pos | status | detail |
 |---|---|---|---|---|
+| Arizona Cardinals | Kedon Slovis | QB | Out | Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports. |
 | Arizona Cardinals | Teagan Quitoriano | TE | Injured Reserve | The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Kedon Slovis | QB | Questionable | Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Jeremiyah Love | RB | Questionable | The Cardinals activated Love (ankle) from injured reserve Thursday, Darren Urban of the team's official site reports. |
+| Arizona Cardinals | Jeremiyah Love | RB | Questionable | Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a "pitch count," Dani Sureck of the Cardinals' official site reports. |
 | Arizona Cardinals | Ke'Shawn Williams | WR | Questionable | questionable |
 | Atlanta Falcons | Bijan Robinson | RB | Questionable | Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is "improving" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports. |
@@ -41,9 +41,7 @@ Fetched 2026-12-25 19:04 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Cincinnati Bengals | Chase Brown | RB | Questionable | Brown (ankle) is listed as questionable for Saturday's game against the Colts. |
 | Cincinnati Bengals | Colbie Young | WR | Questionable | Young (ribs) is listed as questionable for Saturday's game against the Colts. |
-| Cleveland Browns | Quinshon Judkins | RB | Questionable | Judkins (concussion) practiced fully Thursday. |
 | Cleveland Browns | Malachi Corley | WR | Questionable | Corley (quadriceps) was listed as a limited participant in Wednesday's practice. |
-| Cleveland Browns | KC Concepcion | WR | Questionable | The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | Howard (knee) is considered day-to-day ahead of the Browns' Week 16 matchup with the Ravens, Daniel Oyefusi of ESPN.com reports. |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
 | Dallas Cowboys | Tyler Goodson | RB | Injured Reserve | Goodson (knee) was a full participant in Thursday's practice, Patrik Walker of the Cowboys' official site reports. |
