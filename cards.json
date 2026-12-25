@@ -16552,6 +16552,26 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-25-nfl-LAR@SEA-total-under",
+  "given": "2026-12-25T01:15Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "kickoff": "2026-12-26T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 38.5 (+100)",
+  "line": 38.5,
+  "price": 100,
+  "group": "CONVICTION",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 39",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-19-cbb-ALST@AFA-moneyline-home",
   "given": "2026-12-19T00:55Z",
   "sport": "cbb",
@@ -17409,5 +17429,25 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "83-75",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-25-nfl-HOU@PHI-spread-home",
+  "given": "2026-12-25T01:15Z",
+  "sport": "nfl",
+  "game": "Houston Texans @ Philadelphia Eagles",
+  "kickoff": "2027-01-01T01:15:00Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Philadelphia Eagles",
+  "pick": "Philadelphia Eagles +6.5 (-112)",
+  "line": 6.5,
+  "price": -112,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 6.5",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: spread has no forward record"
  }
 ]
