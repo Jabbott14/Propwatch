@@ -647,4 +647,8 @@ jobs:
           # ci_push.sh (2026-12-22): a rebase CONFLICT used to wedge this loop mid-rebase and every
           # retry then failed on "unmerged files", discarding the run (grade-nfl 12-15, grade-periods
           # 12-20). It aborts, keeps this run's outputs on top of main, and retries.
-          bash ci_push.sh "nfl periods $(date -u +%FT%TZ)" "" "" nfl/graded nfl/PERIODS_SCORECARD.md nfl/PERIODS_BOARD.md
+          # history_guard (2026-12-24): a finished game's graded result must not move on its own
+          # (12-23: 11 games re-graded off a frozen line, nobody alerted). Commit anyway, then go RED.
+          HG=0; HG_NAME=periods python3 history_guard.py nfl/graded/periods.json || HG=$?
+          bash ci_push.sh "nfl periods $(date -u +%FT%TZ)" "" "" nfl/graded nfl/PERIODS_SCORECARD.md nfl/PERIODS_BOARD.md data/_history_guard_periods.json || exit 1
+          exit $HG

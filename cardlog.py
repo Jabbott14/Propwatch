@@ -656,11 +656,19 @@ def _quarters(game, kickoff):
     day = (kickoff or "")[:10]
     import glob, gzip
     files = []
+    # kickoff day through +2 days only. It used to take the newest 400 snapshots from
+    # kickoff day ON, so once ~400 newer snapshots existed (1-3 days) a late-graded period
+    # play could never find its final linescore -- the same rolling-window class as the
+    # nfl_fdref bug of 2026-12-23.
+    try:
+        last = (dt.date.fromisoformat(day) + dt.timedelta(days=2)).isoformat()
+    except ValueError:
+        last = "9999"
     for d in sorted(glob.glob(os.path.join(root, "raw", "actionnet", "*"))):
-        if os.path.basename(d) >= day:
+        if day <= os.path.basename(d) <= last:
             files += sorted(glob.glob(os.path.join(d, "*.json*")))
     q = None
-    for f in reversed(files[-400:]):
+    for f in reversed(files):
         try:
             with (gzip.open(f, "rt") if f.endswith(".gz") else open(f)) as fh:
                 d = json.load(fh)

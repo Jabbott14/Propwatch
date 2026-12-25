@@ -357,6 +357,20 @@ jobs:
 
 
           # ------------------------------------------------------------------ build
+          try:
+              _TDS = json.load(open(os.path.join(REPO, "data", "td_scorers.json")))
+          except Exception:
+              _TDS = {}
+
+
+          def td_settled(gm, ko, now):
+              """Is a missing nflverse row a real zero yet? Yes once ESPN marks the game
+              final in data/td_scorers.json, or 4+ days after kickoff (nflverse published)."""
+              if (_TDS.get(gm) or {}).get("final"):
+                  return True
+              return (now - ko).total_seconds() > 4 * 86400
+
+
           def build():
               games, FD, PIN, RES = load_games(), load_fd(), load_pin(), load_results()
               now = dt.datetime.now(dt.timezone.utc)
@@ -376,6 +390,12 @@ jobs:
                       if r and r["calls"]: live.append(dict(base, now=r))
                       continue
                   actual = (RES.get((who, wk)) or {}).get(stat)
+                  if actual is None and stat == "anytime_td" and not td_settled(gm, ko, now):
+                      # 2026-12-24: the zero-fill below graded EVERY anytime TD a loss in the
+                      # hours before nflverse published the week, then flipped the scorers to
+                      # wins (Skattebo, Richardson, Tucker 12-20; Raridon +750 12-22). Only
+                      # zero-fill once ESPN's scorer feed marks the game final, or 4+ days on.
+                      nores += 1; continue
                   if actual is None and stat == "anytime_td":
                       # A missing nflverse row means NO TD, not "unknown". You cannot score a
                       # rushing or receiving touchdown without appearing in the rushing or
@@ -719,4 +739,8 @@ jobs:
           # ci_push.sh (2026-12-22): a rebase CONFLICT used to wedge this loop mid-rebase and every
           # retry then failed on "unmerged files", discarding the run (grade-nfl 12-15, grade-periods
           # 12-20). It aborts, keeps this run's outputs on top of main, and retries.
-          bash ci_push.sh "nfl props $(date -u +%FT%TZ)" "" "" nfl/graded nfl/PROPS_SCORECARD.md nfl/PROPS_BOARD.md
+          # history_guard (2026-12-24): a finished game's graded result must not move on its own
+          # (12-23: 11 games re-graded off a frozen line, nobody alerted). Commit anyway, then go RED.
+          HG=0; HG_NAME=props python3 history_guard.py nfl/graded/props.json || HG=$?
+          bash ci_push.sh "nfl props $(date -u +%FT%TZ)" "" "" nfl/graded nfl/PROPS_SCORECARD.md nfl/PROPS_BOARD.md data/_history_guard_props.json || exit 1
+          exit $HG
