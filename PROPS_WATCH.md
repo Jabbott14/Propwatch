@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T00:32Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T00:39Z by `props.py` in GitHub Actions. No Claude session.
 
 15276 FanDuel prop/period markets tracked this week; 410 joined to a Pinnacle number.
 
@@ -36,10 +36,10 @@ Generated 2026-12-25T00:32Z by `props.py` in GitHub Actions. No Claude session.
    Buffalo Bills @ Denver Broncos     1st Half Total                 Under                  25.5 (-110) -> 24.5 (-110)  pin O/U None/None  lim None  11 chg
    Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Ov 29.5 (-114) -> 34.5 (-113)  pin O/U None/None  lim None  10 chg
    Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Un 29.5 (-114) -> 34.5 (-113)  pin O/U None/None  lim None  10 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 10.5 (-108)  pin O/U None/None  lim None  10 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 10.5 (-112)  pin O/U None/None  lim None  10 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Over   78.5 (-115) -> 83.5 (-113)  pin O/U None/None  lim None  10 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Under  78.5 (-113) -> 83.5 (-115)  pin O/U None/None  lim None  10 chg
+   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 233.5 (-113)  pin O/U 234.5/234.5  lim 1000  9 chg
+   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Under           223.5 (-114) -> 233.5 (-113)  pin O/U 234.5/234.5  lim 1000  9 chg
    Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing Yds    Jonah Coleman Over     59.5 (-114) -> 47.5 (-113)  pin O/U 49.5/49.5  lim 500  9 chg
    Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing Yds    Jonah Coleman Under    59.5 (-114) -> 47.5 (-113)  pin O/U 49.5/49.5  lim 500  9 chg
    Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 84.5 (-113)  pin O/U None/None  lim None  9 chg
@@ -83,8 +83,9 @@ Generated 2026-12-25T00:32Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      110.5 (-114) -> 108.5 (-114)  pin O/U None/None  lim None  3 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     110.5 (-114) -> 108.5 (-114)  pin O/U None/None  lim None  3 chg
 
-## HELD, JUICE DRIFTING (13)
+## HELD, JUICE DRIFTING (14)
    Houston Texans @ Philadelphia Eagl 1st HOU Texans TD Scorer       Kayshon Boutte         0 (3000) -> 0 (1200)  pin O/U None/None  lim None  25 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Marvin Harrison Jr.    0 (380) -> 0 (340)  pin O/U None/None  lim None  24 chg
    Houston Texans @ Philadelphia Eagl Game Specials - Receiving      Marvin Harrison Jr. to 0 (950) -> 0 (550)  pin O/U None/None  lim None  23 chg
    Green Bay Packers @ Chicago Bears  Most Receiving Yards           Matthew Golden         0 (200) -> 0 (210)  pin O/U None/None  lim None  22 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Kayshon Boutte         0 (1400) -> 0 (550)  pin O/U None/None  lim None  19 chg

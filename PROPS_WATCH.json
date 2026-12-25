@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T00:32Z",
+ "generated": "2026-12-25T00:39Z",
  "markets_tracked": 15276,
  "pinnacle_joined": 410,
  "counts": {
   "PIN LEADING": 2,
   "MOVING": 74,
-  "HELD, JUICE DRIFTING": 13,
+  "HELD, JUICE DRIFTING": 14,
   "RETRACED": 604
  },
  "buckets": {
@@ -253,36 +253,6 @@
     "pin_limit": null
    },
    {
-    "game": "Cleveland Browns @ Baltimore Ravens",
-    "market": "4th Quarter Total",
-    "runner": "Over",
-    "open": 11.5,
-    "open_odds": -108,
-    "now": 10.5,
-    "now_odds": -108,
-    "changes": 10,
-    "first": "2026-12-21T1929Z",
-    "last": "2026-12-24T2135Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Cleveland Browns @ Baltimore Ravens",
-    "market": "4th Quarter Total",
-    "runner": "Under",
-    "open": 11.5,
-    "open_odds": -114,
-    "now": 10.5,
-    "now_odds": -112,
-    "changes": 10,
-    "first": "2026-12-21T1929Z",
-    "last": "2026-12-24T2135Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
     "game": "Los Angeles Chargers @ Miami Dolphins",
     "market": "Omarion Hampton - Rushing + Receiving Yds",
     "runner": "Omarion Hampton Over",
@@ -311,6 +281,36 @@
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
+   },
+   {
+    "game": "Buffalo Bills @ Denver Broncos",
+    "market": "Bo Nix - Passing Yds",
+    "runner": "Bo Nix Over",
+    "open": 223.5,
+    "open_odds": -114,
+    "now": 233.5,
+    "now_odds": -113,
+    "changes": 9,
+    "first": "2026-12-21T0222Z",
+    "last": "2026-12-25T0034Z",
+    "pin_over": 234.5,
+    "pin_under": 234.5,
+    "pin_limit": 1000
+   },
+   {
+    "game": "Buffalo Bills @ Denver Broncos",
+    "market": "Bo Nix - Passing Yds",
+    "runner": "Bo Nix Under",
+    "open": 223.5,
+    "open_odds": -114,
+    "now": 233.5,
+    "now_odds": -113,
+    "changes": 9,
+    "first": "2026-12-21T0222Z",
+    "last": "2026-12-25T0034Z",
+    "pin_over": 234.5,
+    "pin_under": 234.5,
+    "pin_limit": 1000
    },
    {
     "game": "Buffalo Bills @ Denver Broncos",
@@ -955,6 +955,21 @@
     "changes": 25,
     "first": "2026-12-22T1705Z",
     "last": "2026-12-25T0031Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Houston Texans @ Philadelphia Eagles",
+    "market": "Any Time Touchdown Scorer",
+    "runner": "Marvin Harrison Jr.",
+    "open": 0,
+    "open_odds": 380,
+    "now": 0,
+    "now_odds": 340,
+    "changes": 24,
+    "first": "2026-12-21T0222Z",
+    "last": "2026-12-25T0025Z",
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
