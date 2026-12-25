@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T01:16:09.497271+00:00",
+ "fetched": "2026-12-25T01:43:24.821502+00:00",
  "n": 800,
  "rows": [
   {
@@ -5004,6 +5004,14 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Moro Ojomo",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-25T01:33Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Kelee Ringo",
    "pos": "CB",
    "status": "Active",
@@ -5193,14 +5201,6 @@
    "status": "Active",
    "detail": "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
    "date": "2026-12-23T01:53Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Jeremiah Trotter Jr.",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Trotter (knee) upgraded to full practice participation Tuesday.",
-   "date": "2026-12-23T00:57Z"
   },
   {
    "team": "Pittsburgh Steelers",
