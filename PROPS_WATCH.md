@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T03:17Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T06:12Z by `props.py` in GitHub Actions. No Claude session.
 
-15339 FanDuel prop/period markets tracked this week; 372 joined to a Pinnacle number.
+15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,131 +20,125 @@ Generated 2026-12-25T03:17Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (98)
-   Houston Texans @ Philadelphia Eagl 1st Half HOU Texans Total Poin Under                  10.5 (-115) -> 9.5 (108)  pin O/U None/None  lim None  38 chg
-   Houston Texans @ Philadelphia Eagl 1st Half HOU Texans Total Poin Over                   10.5 (-111) -> 9.5 (-144)  pin O/U None/None  lim None  37 chg
-   Houston Texans @ Philadelphia Eagl 4th Quarter Total              Over                   9.5 (-120) -> 8.5 (-118)  pin O/U None/None  lim None  36 chg
-   Houston Texans @ Philadelphia Eagl 4th Quarter Total              Under                  9.5 (-102) -> 8.5 (-112)  pin O/U None/None  lim None  35 chg
+## MOVING (76)
    Houston Texans @ Philadelphia Eagl 2nd Half HOU Texans Total Poin Over                   10.5 (102) -> 6.5 (-112)  pin O/U None/None  lim None  31 chg
    Houston Texans @ Philadelphia Eagl 2nd Half HOU Texans Total Poin Under                  10.5 (-130) -> 6.5 (-118)  pin O/U None/None  lim None  31 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Total                 Over                   19.5 (-105) -> 16.5 (-192)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Total                 Under                  19.5 (-115) -> 16.5 (150)  pin O/U None/None  lim None  25 chg
    Houston Texans @ Philadelphia Eagl 2nd Half Spread                Houston Texans         -3.5 (-120) -> 1.5 (-168)  pin O/U None/None  lim None  24 chg
    Houston Texans @ Philadelphia Eagl 2nd Half Spread                Philadelphia Eagles    3.5 (100) -> -1.5 (124)  pin O/U None/None  lim None  24 chg
    Houston Texans @ Philadelphia Eagl 2nd Half Total                 Over                   17.5 (-105) -> 12.5 (-132)  pin O/U None/None  lim None  24 chg
    Houston Texans @ Philadelphia Eagl 2nd Half Total                 Under                  17.5 (-115) -> 12.5 (100)  pin O/U None/None  lim None  24 chg
    Houston Texans @ Philadelphia Eagl Spread                         Houston Texans         -6.5 (-105) -> -2.5 (-172)  pin O/U None/None  lim None  22 chg
    Houston Texans @ Philadelphia Eagl Spread                         Philadelphia Eagles    6.5 (-115) -> 2.5 (128)  pin O/U None/None  lim None  22 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Philadelphia Eagles    4.5 (-120) -> -1.5 (194)  pin O/U None/None  lim None  21 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Spread                Houston Texans         -4.5 (100) -> 1.5 (-270)  pin O/U None/None  lim None  20 chg
    Houston Texans @ Philadelphia Eagl Total Points                   Over                   40.5 (-110) -> 29.5 (-138)  pin O/U None/None  lim None  19 chg
    Houston Texans @ Philadelphia Eagl Total Points                   Under                  40.5 (-110) -> 29.5 (104)  pin O/U None/None  lim None  19 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Over      192.5 (-114) -> 92.5 (-114)  pin O/U None/None  lim None  14 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing Yds     Tanner McKee Under     192.5 (-114) -> 92.5 (-114)  pin O/U None/None  lim None  14 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Ov 29.5 (-114) -> 26.5 (-108)  pin O/U 28.5/28.5  lim 1500  14 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Un 29.5 (-114) -> 26.5 (-122)  pin O/U 28.5/28.5  lim 1500  14 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing Yds      Woody Marks Over       31.5 (-114) -> 77.5 (-118)  pin O/U None/None  lim None  13 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing Yds      Woody Marks Under      31.5 (-114) -> 77.5 (-112)  pin O/U None/None  lim None  13 chg
+   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Ov 29.5 (-114) -> 26.5 (-108)  pin O/U None/None  lim None  14 chg
+   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Un 29.5 (-114) -> 26.5 (-122)  pin O/U None/None  lim None  14 chg
    Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Over       233.5 (-114) -> 128.5 (-114)  pin O/U None/None  lim None  12 chg
    Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing Yds      C.J. Stroud Under      233.5 (-114) -> 128.5 (-114)  pin O/U None/None  lim None  12 chg
    Houston Texans @ Philadelphia Eagl Nico Collins - Receiving Yds   Nico Collins Over      58.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  12 chg
    Houston Texans @ Philadelphia Eagl Nico Collins - Receiving Yds   Nico Collins Under     58.5 (-114) -> 19.5 (-114)  pin O/U None/None  lim None  12 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Over     63.5 (-114) -> 68.5 (-115)  pin O/U None/None  lim None  11 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Under    63.5 (-114) -> 68.5 (-111)  pin O/U None/None  lim None  11 chg
    Houston Texans @ Philadelphia Eagl Xavier Hutchinson - Receiving  Xavier Hutchinson Over 29.5 (-114) -> 14.5 (-122)  pin O/U None/None  lim None  10 chg
    Houston Texans @ Philadelphia Eagl Xavier Hutchinson - Receiving  Xavier Hutchinson Unde 29.5 (-114) -> 14.5 (-108)  pin O/U None/None  lim None  10 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Over   78.5 (-115) -> 83.5 (-113)  pin O/U None/None  lim None  10 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Under  78.5 (-113) -> 83.5 (-115)  pin O/U None/None  lim None  10 chg
    Houston Texans @ Philadelphia Eagl Tank Bigsby - Rushing Yds      Tank Bigsby Over       57.5 (-114) -> 81.5 (-108)  pin O/U None/None  lim None  10 chg
    Houston Texans @ Philadelphia Eagl Tank Bigsby - Rushing Yds      Tank Bigsby Under      57.5 (-114) -> 81.5 (-122)  pin O/U None/None  lim None  10 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 233.5 (-113)  pin O/U 234.5/234.5  lim 1000  9 chg
-   Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Under           223.5 (-114) -> 233.5 (-113)  pin O/U 234.5/234.5  lim 1000  9 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Ov 2.5 (-140) -> 3.5 (-215)  pin O/U 2.5/2.5  lim 1500  9 chg
-   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Un 2.5 (106) -> 3.5 (158)  pin O/U 2.5/2.5  lim 1500  9 chg
    Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Over     58.5 (-114) -> 21.5 (-118)  pin O/U None/None  lim None  9 chg
    Houston Texans @ Philadelphia Eagl DeVonta Smith - Receiving Yds  DeVonta Smith Under    58.5 (-114) -> 21.5 (-112)  pin O/U None/None  lim None  9 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Receiving Yds    Woody Marks Over       15.5 (-114) -> 4.5 (-122)  pin O/U None/None  lim None  9 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Receiving Yds    Woody Marks Under      15.5 (-114) -> 4.5 (-110)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Nico Collins - Total Reception Nico Collins Over      4.5 (-158) -> 4.5 (122)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Nico Collins - Total Reception Nico Collins Under     4.5 (118) -> 4.5 (-162)  pin O/U None/None  lim None  9 chg
    Green Bay Packers @ Chicago Bears  Matthew Golden - Receiving Yds Matthew Golden Over    73.5 (-114) -> 72.5 (-113)  pin O/U 73.5/73.5  lim 1000  9 chg
    Green Bay Packers @ Chicago Bears  Matthew Golden - Receiving Yds Matthew Golden Under   73.5 (-114) -> 72.5 (-113)  pin O/U 73.5/73.5  lim 1000  9 chg
    Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Over     33.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  9 chg
    Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Under    33.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  9 chg
-   Houston Texans @ Philadelphia Eagl Tank Bigsby - Total Receptions Tank Bigsby Over       2.5 (142) -> 2.5 (116)  pin O/U 2.5/2.5  lim 1000  9 chg
-   Houston Texans @ Philadelphia Eagl Tank Bigsby - Total Receptions Tank Bigsby Under      2.5 (-192) -> 2.5 (-154)  pin O/U 2.5/2.5  lim 1000  9 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Over    233.5 (-114) -> 231.5 (-113)  pin O/U 236.5/236.5  lim 1000  8 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Under   233.5 (-114) -> 231.5 (-113)  pin O/U 236.5/236.5  lim 1000  8 chg
+   Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Over  211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
+   Los Angeles Rams @ Seattle Seahawk Matthew Stafford - Passing Yds Matthew Stafford Under 211.5 (-114) -> 195.5 (-113)  pin O/U 203.5/203.5  lim 1000  8 chg
    Houston Texans @ Philadelphia Eagl DeVonta Smith - Total Receptio DeVonta Smith Over     5.5 (116) -> 2.5 (118)  pin O/U None/None  lim None  8 chg
    Houston Texans @ Philadelphia Eagl DeVonta Smith - Total Receptio DeVonta Smith Under    5.5 (-154) -> 2.5 (-158)  pin O/U None/None  lim None  8 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Over     63.5 (-114) -> 67.5 (-111)  pin O/U None/None  lim None  8 chg
-   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing + Rece D'Andre Swift Under    63.5 (-114) -> 67.5 (-115)  pin O/U None/None  lim None  8 chg
    Houston Texans @ Philadelphia Eagl Makai Lemon - Receiving Yds    Makai Lemon Over       28.5 (-114) -> 19.5 (-108)  pin O/U None/None  lim None  8 chg
    Houston Texans @ Philadelphia Eagl Makai Lemon - Receiving Yds    Makai Lemon Under      28.5 (-114) -> 19.5 (-122)  pin O/U None/None  lim None  8 chg
    Houston Texans @ Philadelphia Eagl Dalton Schultz - Receiving Yds Dalton Schultz Over    24.5 (-114) -> 4.5 (-122)  pin O/U None/None  lim None  7 chg
    Houston Texans @ Philadelphia Eagl Dalton Schultz - Receiving Yds Dalton Schultz Under   24.5 (-114) -> 4.5 (-108)  pin O/U None/None  lim None  7 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Total Receptions Woody Marks Over       2.5 (-114) -> 1.5 (138)  pin O/U 2.5/2.5  lim 500  7 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Total Receptions Woody Marks Under      2.5 (-114) -> 1.5 (-186)  pin O/U 2.5/2.5  lim 500  7 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Receiving Yds    Josh Jacobs Over       17.5 (-114) -> 18.5 (-113)  pin O/U 18.5/18.5  lim 500  7 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Receiving Yds    Josh Jacobs Under      17.5 (-114) -> 18.5 (-113)  pin O/U 18.5/18.5  lim 500  7 chg
+   Houston Texans @ Philadelphia Eagl Dalton Schultz - Total Recepti Dalton Schultz Over    2.5 (-138) -> 0.5 (-198)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Dalton Schultz - Total Recepti Dalton Schultz Under   2.5 (104) -> 0.5 (146)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Eli Stowers - Receiving Yds    Eli Stowers Over       10.5 (-114) -> 0.5 (172)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Eli Stowers - Receiving Yds    Eli Stowers Under      10.5 (-114) -> 0.5 (-235)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl AJ Dillon - Rushing Yds        AJ Dillon Over         13.5 (-114) -> 47.5 (-110)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl AJ Dillon - Rushing Yds        AJ Dillon Under        13.5 (-114) -> 47.5 (-120)  pin O/U None/None  lim None  6 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Receiving Yds  Josh Williams Over     18.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  5 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Receiving Yds  Josh Williams Under    18.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  5 chg
+   Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Over       220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
+   Los Angeles Rams @ Seattle Seahawk Sam Darnold - Passing Yds      Sam Darnold Under      220.5 (-114) -> 216.5 (-113)  pin O/U 223.5/223.5  lim 1000  4 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Receiving Yds  D'Andre Swift Over     14.5 (-114) -> 16.5 (-113)  pin O/U 15.5/15.5  lim 500  4 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Receiving Yds  D'Andre Swift Under    14.5 (-114) -> 16.5 (-113)  pin O/U 15.5/15.5  lim 500  4 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Total Receptions Josh Jacobs Over       3.5 (124) -> 2.5 (-158)  pin O/U 3.5/3.5  lim 500  4 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Total Receptions Josh Jacobs Under      3.5 (-166) -> 2.5 (118)  pin O/U 3.5/3.5  lim 500  4 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Over     44.5 (-114) -> 47.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
+   Green Bay Packers @ Chicago Bears  D'Andre Swift - Rushing Yds    D'Andre Swift Under    44.5 (-114) -> 47.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Over  210.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  4 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Under 210.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  4 chg
 
-## HELD, JUICE DRIFTING (106)
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing TDs      C.J. Stroud Over       1.5 (106) -> 1.5 (188)  pin O/U 1.5/1.5  lim 1500  44 chg
-   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing TDs      C.J. Stroud Under      1.5 (-140) -> 1.5 (-260)  pin O/U 1.5/1.5  lim 1500  44 chg
-   Houston Texans @ Philadelphia Eagl Moneyline                      Philadelphia Eagles    0 (230) -> 0 (152)  pin O/U None/None  lim None  42 chg
-   Houston Texans @ Philadelphia Eagl Moneyline                      Houston Texans         0 (-280) -> 0 (-196)  pin O/U None/None  lim None  41 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Zach Ertz              0 (1200) -> 0 (6500)  pin O/U None/None  lim None  41 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Dallas Goedert         0 (1300) -> 0 (None)  pin O/U None/None  lim None  41 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Woody Marks            0 (160) -> 0 (330)  pin O/U None/None  lim None  40 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Total Touchdowns      Over                   1.5 (-160) -> 1.5 (-118)  pin O/U None/None  lim None  39 chg
+## HELD, JUICE DRIFTING (54)
+   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing TDs      C.J. Stroud Over       1.5 (106) -> 1.5 (188)  pin O/U None/None  lim None  44 chg
+   Houston Texans @ Philadelphia Eagl C.J. Stroud - Passing TDs      C.J. Stroud Under      1.5 (-140) -> 1.5 (-260)  pin O/U None/None  lim None  44 chg
+   Houston Texans @ Philadelphia Eagl Moneyline                      Philadelphia Eagles    0 (230) -> 0 (None)  pin O/U None/None  lim None  43 chg
+   Houston Texans @ Philadelphia Eagl Moneyline                      Houston Texans         0 (-280) -> 0 (None)  pin O/U None/None  lim None  42 chg
    Houston Texans @ Philadelphia Eagl Game Specials - Rushing        Tank Bigsby to record  0 (450) -> 0 (300)  pin O/U None/None  lim None  38 chg
    Houston Texans @ Philadelphia Eagl 2nd PHI Eagles TD Scorer       Tank Bigsby            0 (440) -> 0 (750)  pin O/U None/None  lim None  37 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing TDs     Tanner McKee Over      0.5 (-182) -> 0.5 (370)  pin O/U 0.5/0.5  lim 1500  36 chg
-   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing TDs     Tanner McKee Under     0.5 (136) -> 0.5 (-600)  pin O/U 0.5/0.5  lim 1500  36 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing TDs     Tanner McKee Over      0.5 (-182) -> 0.5 (370)  pin O/U None/None  lim None  36 chg
+   Houston Texans @ Philadelphia Eagl Tanner McKee - Passing TDs     Tanner McKee Under     0.5 (136) -> 0.5 (-600)  pin O/U None/None  lim None  36 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Dalton Schultz         0 (380) -> 0 (1600)  pin O/U None/None  lim None  36 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Eli Stowers            0 (440) -> 0 (4000)  pin O/U None/None  lim None  36 chg
-   Houston Texans @ Philadelphia Eagl 1st Half PHI Eagles Total Poin Under                  6.5 (102) -> 6.5 (-114)  pin O/U None/None  lim None  35 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Rushing        Woody Marks to record  0 (5500) -> 0 (900)  pin O/U None/None  lim None  35 chg
+   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Woody Marks            0 (410) -> 0 (None)  pin O/U None/None  lim None  34 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      DeVonta Smith          0 (230) -> 0 (1000)  pin O/U None/None  lim None  33 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Tanner McKee           0 (5500) -> 0 (None)  pin O/U None/None  lim None  33 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Winner                Philadelphia Eagles    0 (225) -> 0 (-122)  pin O/U None/None  lim None  33 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Total Touchdowns      Under                  1.5 (126) -> 1.5 (-112)  pin O/U None/None  lim None  33 chg
    Houston Texans @ Philadelphia Eagl 2nd Half PHI Eagles Total Poin Over                   6.5 (-122) -> 6.5 (114)  pin O/U None/None  lim None  33 chg
-   Houston Texans @ Philadelphia Eagl 2nd HOU Texans TD Scorer       Woody Marks            0 (410) -> 0 (500)  pin O/U None/None  lim None  33 chg
    Houston Texans @ Philadelphia Eagl 2nd PHI Eagles TD Scorer       DeVonta Smith          0 (400) -> 0 (1100)  pin O/U None/None  lim None  33 chg
-   Houston Texans @ Philadelphia Eagl Most Passing Yards             Tanner McKee           0 (176) -> 0 (300)  pin O/U None/None  lim None  32 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Cade Stover            0 (900) -> 0 (5000)  pin O/U None/None  lim None  32 chg
    Houston Texans @ Philadelphia Eagl To Score 2+ Touchdowns         Tank Bigsby            0 (2500) -> 0 (700)  pin O/U None/None  lim None  32 chg
    Houston Texans @ Philadelphia Eagl 2nd Half PHI Eagles Total Poin Under                  6.5 (-104) -> 6.5 (-152)  pin O/U None/None  lim None  32 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Kayshon Boutte         0 (4000) -> 0 (None)  pin O/U None/None  lim None  32 chg
-   Houston Texans @ Philadelphia Eagl 4th Quarter Winner (3-Way)     Tie                    0 (500) -> 0 (390)  pin O/U None/None  lim None  31 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Xavier Hutchinson      0 (360) -> 0 (1100)  pin O/U None/None  lim None  31 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          DeVonta Smith          0 (800) -> 0 (None)  pin O/U None/None  lim None  30 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Winner                Houston Texans         0 (-290) -> 0 (-110)  pin O/U None/None  lim None  29 chg
-   Houston Texans @ Philadelphia Eagl 2nd HOU Texans TD Scorer       Kayshon Boutte         0 (3000) -> 0 (2200)  pin O/U None/None  lim None  29 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Marvin Harrison Jr.    0 (380) -> 0 (1200)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl To Score 2+ Touchdowns         Woody Marks            0 (1100) -> 0 (3500)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Nico Collins           0 (700) -> 0 (None)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Eli Stowers            0 (1300) -> 0 (None)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Philadelphia Defense   0 (3000) -> 0 (None)  pin O/U None/None  lim None  28 chg
-   Houston Texans @ Philadelphia Eagl Most Passing Yards             C.J. Stroud            0 (-235) -> 0 (-440)  pin O/U None/None  lim None  27 chg
+   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Emari Demercado        0 (5000) -> 0 (None)  pin O/U None/None  lim None  28 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Nico Collins           0 (165) -> 0 (900)  pin O/U None/None  lim None  27 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Dallas Goedert         0 (440) -> 0 (2200)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Tank Bigsby            0 (1000) -> 0 (None)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Xavier Hutchinson      0 (1400) -> 0 (None)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl 1st Half Winner (3-Way)        Houston Texans         0 (-220) -> 0 (230)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl 3rd Touchdown Scorer           Emari Demercado        0 (5000) -> 0 (650)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Rushing        Woody Marks to record  0 (4500) -> 0 (600)  pin O/U None/None  lim None  27 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Elijah Moore           0 (1100) -> 0 (5500)  pin O/U None/None  lim None  26 chg
    Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Emari Demercado        0 (1700) -> 0 (470)  pin O/U None/None  lim None  26 chg
-   Houston Texans @ Philadelphia Eagl To Score 2+ Touchdowns         Nico Collins           0 (1200) -> 0 (6000)  pin O/U None/None  lim None  26 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          Emari Demercado        0 (5000) -> 0 (None)  pin O/U None/None  lim None  26 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Rushing        Woody Marks to record  0 (12500) -> 0 (1800)  pin O/U None/None  lim None  26 chg
-   Houston Texans @ Philadelphia Eagl Last Touchdown Scorer          C.J. Stroud            0 (2200) -> 0 (None)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Receiving      Marvin Harrison Jr. to 0 (950) -> 0 (1200)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Receiving      Xavier Hutchinson to r 0 (4000) -> 0 (15000)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Rushing        Woody Marks to record  0 (490) -> 0 (-240)  pin O/U None/None  lim None  25 chg
-   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Philadelphia Defense   0 (950) -> 0 (2000)  pin O/U None/None  lim None  24 chg
-   Houston Texans @ Philadelphia Eagl 3rd Touchdown Scorer           Woody Marks            0 (650) -> 0 (750)  pin O/U None/None  lim None  24 chg
+   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Woody Marks            0 (650) -> 0 (None)  pin O/U None/None  lim None  25 chg
+   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Emari Demercado        0 (4500) -> 0 (None)  pin O/U None/None  lim None  25 chg
    Houston Texans @ Philadelphia Eagl 2nd HOU Texans TD Scorer       Nico Collins           0 (410) -> 0 (1000)  pin O/U None/None  lim None  24 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Receiving      DeVonta Smith and Nico 0 (850) -> 0 (7000)  pin O/U None/None  lim None  24 chg
-   Houston Texans @ Philadelphia Eagl Game Specials - Receiving      Marvin Harrison Jr. to 0 (3500) -> 0 (5500)  pin O/U None/None  lim None  24 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Kayshon Boutte         0 (1400) -> 0 (2000)  pin O/U None/None  lim None  23 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Tanner McKee           0 (1700) -> 0 (3000)  pin O/U None/None  lim None  22 chg
+   Houston Texans @ Philadelphia Eagl 4th Touchdown Scorer           Houston Defense        0 (2700) -> 0 (None)  pin O/U None/None  lim None  21 chg
+   Houston Texans @ Philadelphia Eagl 2nd HOU Texans TD Scorer       Dalton Schultz         0 (950) -> 0 (1900)  pin O/U None/None  lim None  20 chg
+   Houston Texans @ Philadelphia Eagl Game Specials - Rushing        C.J. Stroud to record  0 (4500) -> 0 (1400)  pin O/U None/None  lim None  20 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Houston Defense        0 (650) -> 0 (1900)  pin O/U None/None  lim None  19 chg
+   Houston Texans @ Philadelphia Eagl 3rd HOU Texans TD Scorer       Houston Defense        0 (2200) -> 0 (None)  pin O/U None/None  lim None  19 chg
+   Houston Texans @ Philadelphia Eagl Game Specials - Receiving      Nico Collins to record 0 (310) -> 0 (280)  pin O/U None/None  lim None  19 chg
+   Houston Texans @ Philadelphia Eagl Game Specials - Touchdowns     1+ TDs to be Scored in 0 (360) -> 0 (650)  pin O/U None/None  lim None  19 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      C.J. Stroud            0 (800) -> 0 (2200)  pin O/U None/None  lim None  15 chg
+   Houston Texans @ Philadelphia Eagl Any Time Touchdown Scorer      Makai Lemon            0 (550) -> 0 (2200)  pin O/U None/None  lim None  13 chg
+   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Ov 2.5 (-140) -> 3.5 (-215)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Marvin Harrison Jr. - Total Re Marvin Harrison Jr. Un 2.5 (106) -> 3.5 (158)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Tank Bigsby - Total Receptions Tank Bigsby Over       2.5 (142) -> 2.5 (116)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Tank Bigsby - Total Receptions Tank Bigsby Under      2.5 (-192) -> 2.5 (-154)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Game Specials - Touchdowns     Either Marvin Harrison 0 (155) -> 0 (550)  pin O/U None/None  lim None  9 chg
+   Houston Texans @ Philadelphia Eagl Dallas Goedert - Total Recepti Dallas Goedert Over    3.5 (116) -> 1.5 (-200)  pin O/U None/None  lim None  7 chg
+   Houston Texans @ Philadelphia Eagl Dallas Goedert - Total Recepti Dallas Goedert Under   3.5 (-154) -> 1.5 (148)  pin O/U None/None  lim None  7 chg
+   Houston Texans @ Philadelphia Eagl Makai Lemon - Total Receptions Makai Lemon Over       3.5 (-114) -> 2.5 (-225)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Makai Lemon - Total Receptions Makai Lemon Under      3.5 (-114) -> 2.5 (162)  pin O/U None/None  lim None  6 chg
+   Green Bay Packers @ Chicago Bears  Game Specials - Passing        Caleb Williams and Jor 0 (-120) -> 0 (-115)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Eli Stowers - Total Receptions Eli Stowers Over       1.5 (-106) -> 0.5 (158)  pin O/U None/None  lim None  6 chg
+   Houston Texans @ Philadelphia Eagl Eli Stowers - Total Receptions Eli Stowers Under      1.5 (-125) -> 0.5 (-215)  pin O/U None/None  lim None  6 chg
+   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Matthew Stafford and S 0 (230) -> 0 (290)  pin O/U None/None  lim None  5 chg
+   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (160) -> 0 (190)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl Kayshon Boutte - Total Recepti Kayshon Boutte Over    1.5 (116) -> 0.5 (148)  pin O/U None/None  lim None  4 chg
+   Houston Texans @ Philadelphia Eagl Kayshon Boutte - Total Recepti Kayshon Boutte Under   1.5 (-154) -> 0.5 (-200)  pin O/U None/None  lim None  4 chg
+   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Cam Ward               0 (-150) -> 0 (-130)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Fernando Mendoza       0 (116) -> 0 (102)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Game Specials - Passing        Fernando Mendoza to re 0 (115) -> 0 (100)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (600)
+## RETRACED (624)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
