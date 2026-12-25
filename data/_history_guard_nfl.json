@@ -25,6 +25,19 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "nfl/graded/games.json",
+     "old": 116,
+     "new": 117,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
   }
  ]
 }
