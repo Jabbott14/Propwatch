@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2026-12-25 00:39 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2026-12-25 01:16 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -11,10 +11,7 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 1h\|ml | home | 186 | 225 | 177 |  | $20000 | 186 | follow_move->home (91-87-10 fit · 291-240-15 fwd); pin_price->home (5-12 fit · 18-29 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 1h\|total | under | 17.5 | 19.5 | 17.5 |  | $10000 | -120 | follow_move->under (91-87-10 fit · 291-240-15 fwd); pin_price->under (5-12 fit · 18-29 fwd) |
 | Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|spread | away | -2.5 | 2.5 | 3.0 | -0.5 | $10000 | -120 | fd_juice->away (37-40 fit · 94-92 fwd); pin_value->away (53-47 fit · 74-90 fwd) |
-| Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|tt\|away | over | 13.5 | 13.5 | 13.5 |  | $2000 | -128 | fd_juice->over (37-40 fit · 94-92 fwd); pin_price->over (5-12 fit · 18-29 fwd) |
 | Sat 16:30 | Cincinnati Bengals @ Indianapolis Colts | 1h\|spread | home | 5.5 | 6.5 | 4.5 | 1.0 | $3000 | -110 | follow_move->home (91-87-10 fit · 291-240-15 fwd); pin_value->home (53-47 fit · 74-90 fwd) |
 | Sun 13:00 | New England Patriots @ New York Jets | 1h\|spread | away | 1.5 | -1.5 | -0.5 | -1.0 | $1000 | -120 | fd_juice->away (37-40 fit · 94-92 fwd); pin_value->away (53-47 fit · 74-90 fwd) |
 | Sun 13:00 | Carolina Panthers @ Pittsburgh Steelers | 1h\|total | under | 21.5 | 22.5 | 21.0 | 0.5 | $1000 | -110 | follow_move->under (91-87-10 fit · 291-240-15 fwd); pin_value->under (53-47 fit · 74-90 fwd) |
@@ -26,15 +23,6 @@ This is analysis, not picks.
 
 | kickoff (ET) | game | market | lean | FD | open | Pin | gap | limit | price | calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 1h\|spread | home | 3.5 | 4.5 | 3.5 |  | $30000 | -110 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 1h\|tt\|away | under | 10.5 | 10.5 | 10.5 |  | $2000 | -162 | fd_juice->under (37-40 fit · 94-92 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 2h\|ml | home | 178 | 210 |  |  |  | 178 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 2h\|spread | home | 3.5 | 3.5 |  |  |  | -125 | fd_juice->home (37-40 fit · 94-92 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 2h\|total | under | 16.5 | 17.5 |  |  |  | 105 | follow_move->under (91-87-10 fit · 291-240-15 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 2h\|tt\|away | under | 9.5 | 10.5 |  |  |  | 116 | follow_move->under (91-87-10 fit · 291-240-15 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | 2h\|tt\|home | over | 6.5 | 6.5 |  |  |  | -130 | fd_juice->over (37-40 fit · 94-92 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | q4\|ml | home | 152 | 176 |  |  |  | 152 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
-| Thu 20:15 | Houston Texans @ Philadelphia Eagles | q4\|spread | home | 1.5 | 2.5 |  |  |  | -112 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | 1h\|ml | away | 134 | -182 | -152 |  | $5000 | 134 | follow_move->away (91-87-10 fit · 291-240-15 fwd) |
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | 1h\|tt\|home | under | 13.5 | 13.5 | 13.5 |  | $2000 | -122 | fd_juice->under (37-40 fit · 94-92 fwd) |
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | 2h\|ml | away | 118 | -156 |  |  |  | 118 | follow_move->away (91-87-10 fit · 291-240-15 fwd) |
@@ -42,8 +30,9 @@ This is analysis, not picks.
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | 2h\|tt\|away | over | 10.5 | 10.5 |  |  |  | -106 | fd_juice->over (37-40 fit · 94-92 fwd) |
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | 2h\|tt\|home | under | 12.5 | 13.5 |  |  |  | 104 | follow_move->under (91-87-10 fit · 291-240-15 fwd) |
 | Fri 13:00 | Green Bay Packers @ Chicago Bears | q4\|ml | home | -144 | -142 |  |  |  | -144 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
-| Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|ml | away | -182 | 136 | 150 |  | $5000 | -182 | follow_move->away (91-87-10 fit · 291-240-15 fwd) |
+| Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|ml | away | -182 | 136 | 148 |  | $5000 | -182 | follow_move->away (91-87-10 fit · 291-240-15 fwd) |
 | Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|total | under | 24.5 | 25.5 | 24.5 |  | $5000 | -110 | follow_move->under (91-87-10 fit · 291-240-15 fwd) |
+| Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|tt\|away | over | 13.5 | 13.5 | 13.5 |  | $2000 | -128 | fd_juice->over (37-40 fit · 94-92 fwd) |
 | Fri 16:30 | Buffalo Bills @ Denver Broncos | 1h\|tt\|home | under | 10.5 | 10.5 | 10.5 |  | $2000 | -130 | fd_juice->under (37-40 fit · 94-92 fwd) |
 | Fri 16:30 | Buffalo Bills @ Denver Broncos | 2h\|ml | home | 100 | 118 |  |  |  | 100 | follow_move->home (91-87-10 fit · 291-240-15 fwd) |
 | Fri 16:30 | Buffalo Bills @ Denver Broncos | 2h\|spread | home | 1.5 | 1.5 |  |  |  | -135 | fd_juice->home (37-40 fit · 94-92 fwd) |

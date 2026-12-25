@@ -1,0 +1,17 @@
+{
+ "runs": [
+  {
+   "files": [
+    {
+     "file": "nfl/graded/periods.json",
+     "old": 1103,
+     "new": 1103,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
+  }
+ ]
+}
