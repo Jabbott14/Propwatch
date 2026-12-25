@@ -28,5 +28,35 @@
    0,
    16
   ]
+ },
+ "401874416": {
+  "as": 25,
+  "away": "San Diego State Aztecs",
+  "away_abbr": "SDSU",
+  "away_grp": null,
+  "date": "2026-12-25T00:00Z",
+  "h1a": 25,
+  "h1h": 26,
+  "h2a": 0,
+  "h2h": 21,
+  "home": "UNLV Rebels",
+  "home_abbr": "UNLV",
+  "home_grp": null,
+  "hs": 47,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   7,
+   18,
+   0,
+   0
+  ],
+  "qh": [
+   14,
+   12,
+   14,
+   7
+  ]
  }
 }
