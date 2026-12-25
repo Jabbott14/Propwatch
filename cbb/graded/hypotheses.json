@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 19:49 UTC",
+ "generated": "2026-12-25 23:55 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -370,6 +370,126 @@
    "L": 201,
    "P": 0,
    "units": 4.748
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "moneyline",
+   "W": 100,
+   "L": 324,
+   "P": 0,
+   "units": -113.325
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "spread",
+   "W": 75,
+   "L": 77,
+   "P": 0,
+   "units": -7.263
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "total",
+   "W": 168,
+   "L": 178,
+   "P": 0,
+   "units": -23.1
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "moneyline",
+   "W": 103,
+   "L": 160,
+   "P": 0,
+   "units": 54.946
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "spread",
+   "W": 90,
+   "L": 90,
+   "P": 0,
+   "units": -6.515
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "total",
+   "W": 160,
+   "L": 163,
+   "P": 0,
+   "units": -15.725
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "moneyline",
+   "W": 58,
+   "L": 195,
+   "P": 0,
+   "units": -76.574
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "spread",
+   "W": 36,
+   "L": 45,
+   "P": 0,
+   "units": -12.145
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "total",
+   "W": 133,
+   "L": 130,
+   "P": 0,
+   "units": -8.161
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "moneyline",
+   "W": 77,
+   "L": 131,
+   "P": 0,
+   "units": 38.835
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "spread",
+   "W": 66,
+   "L": 63,
+   "P": 0,
+   "units": -2.975
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "total",
+   "W": 185,
+   "L": 150,
+   "P": 0,
+   "units": 19.935
   },
   {
    "half": "DISCOVERY",
@@ -760,6 +880,116 @@
    "L": 9,
    "P": 0,
    "units": 10.264
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_nopin",
+   "market": "moneyline",
+   "W": 42,
+   "L": 82,
+   "P": 0,
+   "units": 14.688
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_nopin",
+   "market": "spread",
+   "W": 5,
+   "L": 4,
+   "P": 0,
+   "units": 0.561
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_nopin",
+   "market": "total",
+   "W": 36,
+   "L": 29,
+   "P": 0,
+   "units": 4.077
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_pin",
+   "market": "moneyline",
+   "W": 1,
+   "L": 1,
+   "P": 0,
+   "units": -0.115
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_pin",
+   "market": "spread",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.909
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_pin",
+   "market": "total",
+   "W": 0,
+   "L": 3,
+   "P": 0,
+   "units": -3.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_nopin",
+   "market": "moneyline",
+   "W": 27,
+   "L": 37,
+   "P": 0,
+   "units": 34.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_nopin",
+   "market": "spread",
+   "W": 3,
+   "L": 4,
+   "P": 0,
+   "units": -1.158
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_nopin",
+   "market": "total",
+   "W": 27,
+   "L": 12,
+   "P": 0,
+   "units": 12.809
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_pin",
+   "market": "moneyline",
+   "W": 1,
+   "L": 2,
+   "P": 0,
+   "units": -1.074
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_pin",
+   "market": "spread",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 1.0
   },
   {
    "half": "DISCOVERY",

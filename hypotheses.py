@@ -76,6 +76,11 @@ def r_signal_side(sig, side):
     return lambda c, g, s, mk: side if calls(s).get(sig) == side else None
 
 
+def r_signal_any(sig):
+    """whichever side sig called."""
+    return lambda c, g, s, mk: calls(s).get(sig) or None
+
+
 def r_fade(th):
     def f(c, g, s, mk):
         p = public(s, mk, th)
@@ -103,6 +108,11 @@ def r_and(base, cond):
 
 def c_signal(sig):
     return lambda c, g, s, mk, sd: calls(s).get(sig) == sd
+
+
+def c_not_signal(sig):
+    """sig did NOT call this side (silent, or called the other side)."""
+    return lambda c, g, s, mk, sd: calls(s).get(sig) != sd
 
 
 def c_sharp(gap):
@@ -205,6 +215,22 @@ def hypotheses(sport, core):
         ("steam_2", F0, ("total",), r_steam(2),
          "2+ other books moved the total one way, none the other -- follow (market-wide repricing)"),
         ("steam_3", F0, ("total",), r_steam(3), "same, 3+ books"),
+        # 2026-12-25, outside research on q_quiet_vs_ratio (claude/propwatch-microstructure.md).
+        # Mechanism: a retail number that moves with little money behind it was moved by
+        # something OTHER than its own handle -- copied from a market maker, or a head fake
+        # (a small bet on the wrong side to drag copycat books, then the real bet the other
+        # way). If copied, Pinnacle moved too and the move is real but already priced; if
+        # Pinnacle did not move with it, nothing backs the move. Prediction, declared before
+        # any game is graded: rlmq_nopin < rlmq_pin, and the gap is LARGER than for rlm_ratio,
+        # which has its own money behind it. Split by market; never pooled.
+        ("rlmq_pin", "2026-12-25", MARKETS, r_and(r_signal_any("rlm_quiet"), c_signal("pin_move")),
+         "rlm_quiet AND Pinnacle moved the same way (copied move)"),
+        ("rlmq_nopin", "2026-12-25", MARKETS, r_and(r_signal_any("rlm_quiet"), c_not_signal("pin_move")),
+         "rlm_quiet and Pinnacle did NOT move that way (unbacked move / head-fake shape)"),
+        ("rlmr_pin", "2026-12-25", MARKETS, r_and(r_signal_any("rlm_ratio"), c_signal("pin_move")),
+         "rlm_ratio AND Pinnacle moved the same way (control)"),
+        ("rlmr_nopin", "2026-12-25", MARKETS, r_and(r_signal_any("rlm_ratio"), c_not_signal("pin_move")),
+         "rlm_ratio and Pinnacle did NOT move that way (control)"),
     ]
     if sport == "nfl":
         H += [

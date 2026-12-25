@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 19:49 UTC",
+ "generated": "2026-12-25 23:55 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -400,6 +400,126 @@
    "L": 8,
    "P": 0,
    "units": 6.502
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "moneyline",
+   "W": 2,
+   "L": 11,
+   "P": 0,
+   "units": -6.79
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "spread",
+   "W": 3,
+   "L": 5,
+   "P": 1,
+   "units": -2.09
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_nopin",
+   "market": "total",
+   "W": 2,
+   "L": 3,
+   "P": 0,
+   "units": -1.221
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "moneyline",
+   "W": 10,
+   "L": 22,
+   "P": 0,
+   "units": -4.54
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "spread",
+   "W": 8,
+   "L": 21,
+   "P": 0,
+   "units": -13.372
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "total",
+   "W": 16,
+   "L": 11,
+   "P": 0,
+   "units": 3.542
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "moneyline",
+   "W": 2,
+   "L": 4,
+   "P": 0,
+   "units": 0.35
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "spread",
+   "W": 0,
+   "L": 5,
+   "P": 0,
+   "units": -5.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_nopin",
+   "market": "total",
+   "W": 0,
+   "L": 1,
+   "P": 0,
+   "units": -1.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "moneyline",
+   "W": 5,
+   "L": 15,
+   "P": 0,
+   "units": -8.34
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "spread",
+   "W": 3,
+   "L": 8,
+   "P": 0,
+   "units": -5.186
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "total",
+   "W": 9,
+   "L": 4,
+   "P": 0,
+   "units": 4.042
   },
   {
    "half": "DISCOVERY",
@@ -810,6 +930,46 @@
    "L": 2,
    "P": 0,
    "units": 5.394
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_nopin",
+   "market": "moneyline",
+   "W": 0,
+   "L": 1,
+   "P": 0,
+   "units": -1.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_nopin",
+   "market": "spread",
+   "W": 6,
+   "L": 11,
+   "P": 0,
+   "units": -5.574
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmq_pin",
+   "market": "spread",
+   "W": 3,
+   "L": 4,
+   "P": 0,
+   "units": -1.273
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "rlmr_nopin",
+   "market": "spread",
+   "W": 3,
+   "L": 3,
+   "P": 0,
+   "units": -0.407
   },
   {
    "half": "DISCOVERY",
@@ -1290,6 +1450,56 @@
    "L": 7,
    "P": 0,
    "units": -2.626
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "moneyline",
+   "W": 0,
+   "L": 1,
+   "P": 0,
+   "units": -1.0
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "spread",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.893
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "rlmq_pin",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.833
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "moneyline",
+   "W": 0,
+   "L": 1,
+   "P": 0,
+   "units": -1.0
+  },
+  {
+   "half": "FORWARD",
+   "timing": "close",
+   "hypothesis": "rlmr_pin",
+   "market": "total",
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "units": 0.833
   },
   {
    "half": "FORWARD",

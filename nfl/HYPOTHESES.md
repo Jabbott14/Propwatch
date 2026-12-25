@@ -1,13 +1,13 @@
 # NFL hypotheses
 
-Generated 2026-12-25 19:49 UTC from 117 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-25 23:55 UTC from 117 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
 played. A strong DISCOVERY row is a reason to watch, never to bet. Only FORWARD rows
 (games on or after the frozen date) can promote anything.
 
-**Multiple comparisons:** 51 hypothesis x market cells, each at two timings.
+**Multiple comparisons:** 63 hypothesis x market cells, each at two timings.
 At z>=1.65 chance alone lights up about 1 in 20.
 
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
@@ -40,6 +40,8 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | total | consensus_4 | 3-5-0 | 37.5 | 52.9 | -2.40 | -30.1 |
 | total | pin_gap_0.5 | 2-1-0 | 66.7 | 53.8 | +0.71 | +23.7 |
 | total | pin_gap_1 | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
+| total | rlmq_pin | 1-0-0 | 100.0 | 54.5 | +0.83 | +83.3 |
+| total | rlmr_pin | 1-0-0 | 100.0 | 54.5 | +0.83 | +83.3 |
 | total | wind15_under | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
 | total | precip_under | 2-2-0 | 50.0 | 53.2 | -0.30 | -7.4 |
 | total | dome_over | 7-1-0 | 87.5 | 52.3 | +5.36 | +67.0 |
@@ -56,6 +58,7 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | spread | consensus_3 | 5-6-0 | 45.5 | 52.0 | -1.25 | -11.3 |
 | spread | consensus_4 | 4-4-0 | 50.0 | 52.3 | -0.25 | -3.1 |
 | spread | pin_gap_0.5 | 1-4-0 | 20.0 | 53.0 | -3.09 | -61.8 |
+| spread | rlmq_pin | 1-0-0 | 100.0 | 52.8 | +0.89 | +89.3 |
 | moneyline | base_home | 14-16-1 | 46.7 | 56.4 | -7.18 | -23.2 |
 | moneyline | fade_public_65 | 8-17-1 | 32.0 | 31.4 | -0.09 | -0.3 |
 | moneyline | fade_public_75 | 8-16-1 | 33.3 | 31.1 | +0.91 | +3.6 |
@@ -67,6 +70,8 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | moneyline | fade65+sharp10+pin | 1-5-0 | 16.7 | 28.6 | -3.62 | -60.3 |
 | moneyline | consensus_3 | 4-6-0 | 40.0 | 32.8 | +0.23 | +2.3 |
 | moneyline | consensus_4 | 4-6-0 | 40.0 | 32.8 | +0.23 | +2.3 |
+| moneyline | rlmq_pin | 0-1-0 | 0.0 | 29.0 | -1.00 | -100.0 |
+| moneyline | rlmr_pin | 0-1-0 | 0.0 | 29.0 | -1.00 | -100.0 |
 
 ## FORWARD -- EARLY
 
@@ -138,6 +143,10 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | total | consensus_4 | 17-7-0 | 70.8 | 52.4 | +8.43 | +35.1 |
 | total | pin_gap_0.5 | 17-10-0 | 63.0 | 53.1 | +5.08 | +18.8 |
 | total | pin_gap_1 | 6-3-0 | 66.7 | 53.1 | +2.33 | +25.9 |
+| total | rlmq_pin | 16-11-0 | 59.3 | 52.4 | +3.54 | +13.1 |
+| total | rlmq_nopin | 2-3-0 | 40.0 | 52.5 | -1.22 | -24.4 |
+| total | rlmr_pin | 9-4-0 | 69.2 | 52.7 | +4.04 | +31.1 |
+| total | rlmr_nopin | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
 | total | wind15_under | 2-0-0 | 100.0 | 52.2 | +1.83 | +91.6 |
 | total | precip_under | 8-4-0 | 66.7 | 52.6 | +3.31 | +27.6 |
 | total | dome_over | 20-12-0 | 62.5 | 52.3 | +6.14 | +19.2 |
@@ -155,6 +164,10 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | spread | consensus_4 | 5-17-0 | 22.7 | 51.6 | -12.23 | -55.6 |
 | spread | pin_gap_0.5 | 7-6-0 | 53.8 | 53.2 | +0.16 | +1.2 |
 | spread | pin_gap_1 | 3-1-0 | 75.0 | 53.2 | +1.61 | +40.3 |
+| spread | rlmq_pin | 8-21-0 | 27.6 | 51.7 | -13.37 | -46.1 |
+| spread | rlmq_nopin | 3-5-1 | 37.5 | 51.8 | -2.09 | -23.2 |
+| spread | rlmr_pin | 3-8-0 | 27.3 | 51.7 | -5.19 | -47.1 |
+| spread | rlmr_nopin | 0-5-0 | 0.0 | 52.3 | -5.00 | -100.0 |
 | moneyline | base_home | 48-38-0 | 55.8 | 55.8 | -1.89 | -2.2 |
 | moneyline | fade_public_65 | 21-61-0 | 25.6 | 32.2 | -19.83 | -24.2 |
 | moneyline | fade_public_75 | 17-56-0 | 23.3 | 30.5 | -19.85 | -27.2 |
@@ -166,6 +179,10 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | moneyline | fade65+sharp10+pin | 2-5-0 | 28.6 | 37.0 | -2.76 | -39.4 |
 | moneyline | consensus_3 | 8-30-0 | 21.1 | 33.9 | -15.32 | -40.3 |
 | moneyline | consensus_4 | 8-20-0 | 28.6 | 34.8 | -5.32 | -19.0 |
+| moneyline | rlmq_pin | 10-22-0 | 31.2 | 33.6 | -4.54 | -14.2 |
+| moneyline | rlmq_nopin | 2-11-0 | 15.4 | 31.5 | -6.79 | -52.2 |
+| moneyline | rlmr_pin | 5-15-0 | 25.0 | 34.1 | -8.34 | -41.7 |
+| moneyline | rlmr_nopin | 2-4-0 | 33.3 | 31.1 | +0.35 | +5.8 |
 
 ## DISCOVERY -- EARLY
 
@@ -202,6 +219,9 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | spread | consensus_4 | 0-2-0 | 0.0 | 50.6 | -2.00 | -100.0 |
 | spread | pin_gap_0.5 | 5-2-0 | 71.4 | 53.5 | +2.38 | +34.0 |
 | spread | pin_gap_1 | 3-1-0 | 75.0 | 53.5 | +1.64 | +41.0 |
+| spread | rlmq_pin | 3-4-0 | 42.9 | 51.7 | -1.27 | -18.2 |
+| spread | rlmq_nopin | 6-11-0 | 35.3 | 52.1 | -5.57 | -32.8 |
+| spread | rlmr_nopin | 3-3-0 | 50.0 | 52.9 | -0.41 | -6.8 |
 | moneyline | base_home | 42-36-0 | 53.8 | 54.5 | -2.14 | -2.7 |
 | moneyline | fade_public_65 | 20-55-0 | 26.7 | 31.9 | -16.43 | -21.9 |
 | moneyline | fade_public_75 | 14-53-0 | 20.9 | 30.4 | -22.01 | -32.9 |
@@ -212,6 +232,7 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | moneyline | sharp10+pin | 1-2-0 | 33.3 | 48.5 | -1.35 | -45.0 |
 | moneyline | fade65+sharp10+pin | 0-2-0 | 0.0 | 42.4 | -2.00 | -100.0 |
 | moneyline | consensus_3 | 0-1-0 | 0.0 | 21.7 | -1.00 | -100.0 |
+| moneyline | rlmq_nopin | 0-1-0 | 0.0 | 21.7 | -1.00 | -100.0 |
 
 ## Definitions
 
@@ -244,6 +265,10 @@ Weather records held: 132 (47 dome, 76 observed, 9 forecast). Graded games use O
 | pin_gap_1 | 2026-12-15 | total, spread | same, >= 1 point |
 | steam_2 | 2026-12-13 | total | 2+ other books moved the total one way, none the other -- follow (market-wide repricing) |
 | steam_3 | 2026-12-13 | total | same, 3+ books |
+| rlmq_pin | 2026-12-25 | total, spread, moneyline | rlm_quiet AND Pinnacle moved the same way (copied move) |
+| rlmq_nopin | 2026-12-25 | total, spread, moneyline | rlm_quiet and Pinnacle did NOT move that way (unbacked move / head-fake shape) |
+| rlmr_pin | 2026-12-25 | total, spread, moneyline | rlm_ratio AND Pinnacle moved the same way (control) |
+| rlmr_nopin | 2026-12-25 | total, spread, moneyline | rlm_ratio and Pinnacle did NOT move that way (control) |
 | wind15_under | 2026-12-13 | total | outdoor, sustained wind >=15 mph at kickoff -- under (passing and kicking suffer) |
 | wind20_under | 2026-12-13 | total | same, >=20 mph |
 | cold25_under | 2026-12-13 | total | outdoor, <=25F -- under |
