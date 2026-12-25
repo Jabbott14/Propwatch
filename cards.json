@@ -16225,9 +16225,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 291",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+1.9",
-  "why_lean": "rule 3 retrace +1.9 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +1.9 (via board); market gate: moneyline has no forward record",
+  "final": "17-13",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-HOU@PHI-moneyline-home",
@@ -16245,9 +16247,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 248",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "17-13",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-HOU@PHI-spread-home",
@@ -16265,9 +16269,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 6.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "17-13 (home -4)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-24-nfl-HOU@PHI-total-under",
@@ -16285,9 +16291,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 36",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "17-13 (30)",
+  "units_pl": 0.962
  },
  {
   "id": "2026-12-25-nfl-HOU@PHI-moneyline-home",
@@ -16305,9 +16313,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 244",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "17-13",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-HOU@PHI-total-under",
@@ -16325,9 +16335,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 36",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "17-13 (30)",
+  "units_pl": 0.926
  },
  {
   "id": "2026-12-22-nfl-GB@CHI-total-over",
@@ -17446,8 +17458,10 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 6.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "17-13 (home -4)",
+  "units_pl": 0.893
  }
 ]
