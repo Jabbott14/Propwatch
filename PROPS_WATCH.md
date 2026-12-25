@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T13:04Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T14:06Z by `props.py` in GitHub Actions. No Claude session.
 
-15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
+15378 FanDuel prop/period markets tracked this week; 346 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,17 +20,21 @@ Generated 2026-12-25T13:04Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (12)
-   Buffalo Bills @ Denver Broncos     1st Half Spread                Buffalo Bills          -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  11 chg
-   Buffalo Bills @ Denver Broncos     1st Half Spread                Denver Broncos         2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  11 chg
+## MOVING (16)
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing + Rece Jonah Coleman Under    74.5 (-113) -> 61.5 (-111)  pin O/U None/None  lim None  24 chg
+   Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing + Rece Jonah Coleman Over     74.5 (-115) -> 61.5 (-115)  pin O/U None/None  lim None  22 chg
+   Buffalo Bills @ Denver Broncos     1st Half Total                 Over                   25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  12 chg
+   Buffalo Bills @ Denver Broncos     1st Half Total                 Under                  25.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  12 chg
+   Green Bay Packers @ Chicago Bears  Jordan Love - Rushing Yds      Jordan Love Over       3.5 (-114) -> 6.5 (-113)  pin O/U None/None  lim None  9 chg
+   Green Bay Packers @ Chicago Bears  Jordan Love - Rushing Yds      Jordan Love Under      3.5 (-114) -> 6.5 (-113)  pin O/U None/None  lim None  9 chg
    Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -6.5 (-105)  pin O/U None/None  lim None  8 chg
    Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 6.5 (-115)  pin O/U None/None  lim None  8 chg
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Over       52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Under      52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
    San Francisco 49ers @ Kansas City  1st Half Spread                San Francisco 49ers    -1.5 (100) -> -1.5 (-110)  pin O/U None/None  lim None  6 chg
    San Francisco 49ers @ Kansas City  1st Half Spread                Kansas City Chiefs     1.5 (-120) -> 1.5 (-110)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Over        223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
-   Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Under       223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half Spread                Arizona Cardinals      3.5 (-105) -> 4.5 (-120)  pin O/U None/None  lim None  5 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half Spread                New Orleans Saints     -3.5 (-115) -> -4.5 (100)  pin O/U None/None  lim None  5 chg
    San Francisco 49ers @ Kansas City  Rashee Rice - Receiving Yds    Rashee Rice Over       36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
    San Francisco 49ers @ Kansas City  Rashee Rice - Receiving Yds    Rashee Rice Under      36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
 
