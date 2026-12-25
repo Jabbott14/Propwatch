@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-12-25T01:00:44Z",
- "cycle": 8,
+ "run_utc": "2026-12-25T01:03:52Z",
+ "cycle": 9,
  "heavy": false,
  "games": 18,
  "rows": 5893,
- "props_gz": 58772,
+ "props_gz": 58776,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 22.5,
+ "elapsed_min": 25.6,
  "next_kickoff_h": 0.2,
  "cadence_min": 3,
  "closing_window": true,
@@ -15,13 +15,13 @@
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 594791,
-   "gz": 37322
+   "bytes": 594796,
+   "gz": 37328
   },
   {
    "name": "actionnet_pm",
-   "bytes": 336364,
-   "gz": 20702
+   "bytes": 336365,
+   "gz": 20710
   },
   {
    "name": "pin_prices",
