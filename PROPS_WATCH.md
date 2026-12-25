@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T11:01Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T12:03Z by `props.py` in GitHub Actions. No Claude session.
 
 15378 FanDuel prop/period markets tracked this week; 348 joined to a Pinnacle number.
 
@@ -23,15 +23,15 @@ Generated 2026-12-25T11:01Z by `props.py` in GitHub Actions. No Claude session.
 ## MOVING (6)
    Buffalo Bills @ Denver Broncos     1st Half Spread                Buffalo Bills          -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  11 chg
    Buffalo Bills @ Denver Broncos     1st Half Spread                Denver Broncos         2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  11 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Over       52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
+   Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing Yds      Josh Jacobs Under      52.5 (-114) -> 55.5 (-113)  pin O/U 54.5/54.5  lim 500  6 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Over        223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Passing Yds       Josh Allen Under       223.5 (-114) -> 236.5 (-113)  pin O/U 238.5/238.5  lim 1000  4 chg
-   Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Over 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
-   Green Bay Packers @ Chicago Bears  Luther Burden III - Rushing +  Luther Burden III Unde 55.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  4 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (626)
+## RETRACED (624)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg

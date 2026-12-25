@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T11:01Z",
+ "generated": "2026-12-25T12:03Z",
  "markets_tracked": 15378,
  "pinnacle_joined": 348,
  "counts": {
   "PIN LEADING": 0,
   "MOVING": 6,
   "HELD, JUICE DRIFTING": 0,
-  "RETRACED": 626
+  "RETRACED": 624
  },
  "buckets": {
   "PIN LEADING": [],
@@ -42,6 +42,36 @@
     "pin_limit": null
    },
    {
+    "game": "Green Bay Packers @ Chicago Bears",
+    "market": "Josh Jacobs - Rushing Yds",
+    "runner": "Josh Jacobs Over",
+    "open": 52.5,
+    "open_odds": -114,
+    "now": 55.5,
+    "now_odds": -113,
+    "changes": 6,
+    "first": "2026-12-21T0423Z",
+    "last": "2026-12-25T1131Z",
+    "pin_over": 54.5,
+    "pin_under": 54.5,
+    "pin_limit": 500
+   },
+   {
+    "game": "Green Bay Packers @ Chicago Bears",
+    "market": "Josh Jacobs - Rushing Yds",
+    "runner": "Josh Jacobs Under",
+    "open": 52.5,
+    "open_odds": -114,
+    "now": 55.5,
+    "now_odds": -113,
+    "changes": 6,
+    "first": "2026-12-21T0423Z",
+    "last": "2026-12-25T1131Z",
+    "pin_over": 54.5,
+    "pin_under": 54.5,
+    "pin_limit": 500
+   },
+   {
     "game": "Buffalo Bills @ Denver Broncos",
     "market": "Josh Allen - Passing Yds",
     "runner": "Josh Allen Over",
@@ -70,36 +100,6 @@
     "pin_over": 238.5,
     "pin_under": 238.5,
     "pin_limit": 1000
-   },
-   {
-    "game": "Green Bay Packers @ Chicago Bears",
-    "market": "Luther Burden III - Rushing + Receiving Yds",
-    "runner": "Luther Burden III Over",
-    "open": 55.5,
-    "open_odds": -113,
-    "now": 57.5,
-    "now_odds": -113,
-    "changes": 4,
-    "first": "2026-12-24T2315Z",
-    "last": "2026-12-25T0835Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Green Bay Packers @ Chicago Bears",
-    "market": "Luther Burden III - Rushing + Receiving Yds",
-    "runner": "Luther Burden III Under",
-    "open": 55.5,
-    "open_odds": -113,
-    "now": 57.5,
-    "now_odds": -113,
-    "changes": 4,
-    "first": "2026-12-24T2315Z",
-    "last": "2026-12-25T0835Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
    }
   ],
   "HELD, JUICE DRIFTING": [],
