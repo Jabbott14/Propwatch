@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-25T16:53Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-25T16:57Z by `props.py` in GitHub Actions. No Claude session.
 
 15478 FanDuel prop/period markets tracked this week; 826 joined to a Pinnacle number.
 
@@ -28,8 +28,8 @@ Generated 2026-12-25T16:53Z by `props.py` in GitHub Actions. No Claude session.
    Buffalo Bills @ Denver Broncos     Jonah Coleman - Rushing Yds    Jonah Coleman Under    59.5 (-114) -> 47.5 (-113)  pin O/U 47.5/47.5  lim 500  9 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Over    233.5 (-114) -> 231.5 (-113)  pin O/U 231.5/231.5  lim 1000  8 chg
    Green Bay Packers @ Chicago Bears  Caleb Williams - Passing Yds   Caleb Williams Under   233.5 (-114) -> 231.5 (-113)  pin O/U 231.5/231.5  lim 1000  8 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Over  74.5 (-114) -> 75.5 (-113)  pin O/U 71.5/71.5  lim 1000  7 chg
-   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Under 74.5 (-114) -> 75.5 (-113)  pin O/U 71.5/71.5  lim 1000  7 chg
+   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Over  74.5 (-114) -> 75.5 (-113)  pin O/U 73.5/73.5  lim 500  7 chg
+   Green Bay Packers @ Chicago Bears  Christian Watson - Receiving Y Christian Watson Under 74.5 (-114) -> 75.5 (-113)  pin O/U 73.5/73.5  lim 500  7 chg
    Green Bay Packers @ Chicago Bears  Chris Brooks - Receiving Yds   Chris Brooks Under     10.5 (-114) -> 11.5 (-113)  pin O/U 11.5/11.5  lim 500  7 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Rushing Yds       Josh Allen Over        37.5 (-114) -> 41.5 (-113)  pin O/U 41.5/41.5  lim 500  6 chg
    Buffalo Bills @ Denver Broncos     Josh Allen - Rushing Yds       Josh Allen Under       37.5 (-114) -> 41.5 (-113)  pin O/U 41.5/41.5  lim 500  6 chg
@@ -80,10 +80,10 @@ Generated 2026-12-25T16:53Z by `props.py` in GitHub Actions. No Claude session.
    Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 74.5 (-114)  pin O/U None/None  lim None  12 chg
    Cleveland Browns @ Baltimore Raven Justice Hill - Rushing + Recei Justice Hill Over      45.5 (-113) -> 45.5 (-113)  pin O/U None/None  lim None  11 chg
    Cleveland Browns @ Baltimore Raven Justice Hill - Rushing + Recei Justice Hill Under     45.5 (-115) -> 45.5 (-115)  pin O/U None/None  lim None  10 chg
+   Los Angeles Rams @ Seattle Seahawk Emanuel Wilson - Rushing + Rec Emanuel Wilson Over    89.5 (-114) -> 62.5 (-111)  pin O/U None/None  lim None  10 chg
+   Los Angeles Rams @ Seattle Seahawk Emanuel Wilson - Rushing + Rec Emanuel Wilson Under   89.5 (-114) -> 62.5 (-115)  pin O/U None/None  lim None  10 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Rushing Yds      Jordan Love Over       3.5 (-114) -> 6.5 (-113)  pin O/U 6.5/6.5  lim 500  9 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Rushing Yds      Jordan Love Under      3.5 (-114) -> 6.5 (-113)  pin O/U 6.5/6.5  lim 500  9 chg
-   Los Angeles Rams @ Seattle Seahawk Emanuel Wilson - Rushing + Rec Emanuel Wilson Over    89.5 (-114) -> 62.5 (-113)  pin O/U None/None  lim None  9 chg
-   Los Angeles Rams @ Seattle Seahawk Emanuel Wilson - Rushing + Rec Emanuel Wilson Under   89.5 (-114) -> 62.5 (-113)  pin O/U None/None  lim None  9 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Over       248.5 (-114) -> 266.5 (-113)  pin O/U 265.5/265.5  lim 1000  8 chg
    Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Under      248.5 (-114) -> 266.5 (-113)  pin O/U 265.5/265.5  lim 1000  8 chg
    Los Angeles Rams @ Seattle Seahawk Emanuel Wilson - Rushing Yds   Emanuel Wilson Over    71.5 (-114) -> 46.5 (-113)  pin O/U 47.5/47.5  lim 500  8 chg
@@ -119,32 +119,32 @@ Generated 2026-12-25T16:53Z by `props.py` in GitHub Actions. No Claude session.
 
 ## HELD, JUICE DRIFTING (31)
    Green Bay Packers @ Chicago Bears  Any Time Touchdown Scorer      Hayden Large           0 (1600) -> 0 (3500)  pin O/U None/None  lim None  38 chg
-   Los Angeles Rams @ Seattle Seahawk Last Touchdown Scorer          Velus Jones Jr.        0 (2500) -> 0 (8000)  pin O/U None/None  lim None  28 chg
+   Los Angeles Rams @ Seattle Seahawk 1st SEA Seahawks TD Scorer     Emanuel Wilson         0 (270) -> 0 (410)  pin O/U None/None  lim None  21 chg
    Los Angeles Rams @ Seattle Seahawk Most Passing Yards             Matthew Stafford       0 (104) -> 0 (150)  pin O/U None/None  lim None  20 chg
-   Los Angeles Rams @ Seattle Seahawk 1st SEA Seahawks TD Scorer     Emanuel Wilson         0 (270) -> 0 (400)  pin O/U None/None  lim None  20 chg
+   Los Angeles Rams @ Seattle Seahawk Any Time Touchdown Scorer      Emanuel Wilson         0 (-130) -> 0 (160)  pin O/U None/None  lim None  20 chg
    Los Angeles Rams @ Seattle Seahawk Most Passing Yards             Sam Darnold            0 (-136) -> 0 (-200)  pin O/U None/None  lim None  19 chg
    Los Angeles Rams @ Seattle Seahawk To Score 2+ Touchdowns         Emanuel Wilson         0 (500) -> 0 (1100)  pin O/U None/None  lim None  19 chg
-   Los Angeles Rams @ Seattle Seahawk Any Time Touchdown Scorer      Emanuel Wilson         0 (-130) -> 0 (155)  pin O/U None/None  lim None  19 chg
-   Los Angeles Rams @ Seattle Seahawk 1st Touchdown Scorer           Emanuel Wilson         0 (440) -> 0 (650)  pin O/U None/None  lim None  17 chg
+   Green Bay Packers @ Chicago Bears  Any Time Touchdown Scorer      Jonnu Smith            0 (400) -> 0 (650)  pin O/U None/None  lim None  18 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Touchdown Scorer           Emanuel Wilson         0 (440) -> 0 (700)  pin O/U None/None  lim None  18 chg
    Los Angeles Rams @ Seattle Seahawk Last Touchdown Scorer          Joe Mixon              0 (3000) -> 0 (1100)  pin O/U None/None  lim None  16 chg
    Los Angeles Rams @ Seattle Seahawk Any Time Touchdown Scorer      Velus Jones Jr.        0 (700) -> 0 (2700)  pin O/U None/None  lim None  14 chg
-   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Blake Corum            0 (-130) -> 0 (-200)  pin O/U None/None  lim None  13 chg
+   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Blake Corum            0 (-130) -> 0 (-210)  pin O/U None/None  lim None  14 chg
+   Los Angeles Rams @ Seattle Seahawk 1st Touchdown Scorer           Joe Mixon              0 (3300) -> 0 (1300)  pin O/U None/None  lim None  13 chg
+   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Emanuel Wilson         0 (-115) -> 0 (280)  pin O/U None/None  lim None  13 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Emanuel Wilson to reco 0 (240) -> 0 (750)  pin O/U None/None  lim None  13 chg
-   Los Angeles Rams @ Seattle Seahawk 1st Touchdown Scorer           Joe Mixon              0 (3300) -> 0 (1200)  pin O/U None/None  lim None  12 chg
    Los Angeles Rams @ Seattle Seahawk To Score 2+ Touchdowns         Joe Mixon              0 (15000) -> 0 (2500)  pin O/U None/None  lim None  12 chg
-   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Emanuel Wilson         0 (-115) -> 0 (270)  pin O/U None/None  lim None  12 chg
    Los Angeles Rams @ Seattle Seahawk Any Time Touchdown Scorer      Joe Mixon              0 (900) -> 0 (320)  pin O/U None/None  lim None  11 chg
+   Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Blake Corum and Emanue 0 (380) -> 0 (1000)  pin O/U None/None  lim None  11 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Emanuel Wilson to reco 0 (-115) -> 0 (270)  pin O/U None/None  lim None  10 chg
-   Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Blake Corum and Emanue 0 (380) -> 0 (900)  pin O/U None/None  lim None  10 chg
    Los Angeles Rams @ Seattle Seahawk 1st SEA Seahawks TD Scorer     Joe Mixon              0 (2200) -> 0 (800)  pin O/U None/None  lim None  9 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Emanuel Wilson to reco 0 (-125) -> 0 (210)  pin O/U None/None  lim None  9 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Rushing        Emanuel Wilson to reco 0 (700) -> 0 (3000)  pin O/U None/None  lim None  9 chg
    Green Bay Packers @ Chicago Bears  Jonnu Smith - Total Receptions Jonnu Smith Over       2.5 (144) -> 1.5 (-122)  pin O/U 1.5/1.5  lim 500  8 chg
    Green Bay Packers @ Chicago Bears  Jonnu Smith - Total Receptions Jonnu Smith Under      2.5 (-194) -> 1.5 (-108)  pin O/U 1.5/1.5  lim 500  8 chg
-   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (185) -> 0 (165)  pin O/U None/None  lim None  7 chg
-   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Matthew Stafford and S 0 (230) -> 0 (230)  pin O/U None/None  lim None  7 chg
+   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (185) -> 0 (170)  pin O/U None/None  lim None  8 chg
+   Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Matthew Stafford and S 0 (230) -> 0 (240)  pin O/U None/None  lim None  8 chg
+   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Joe Mixon              0 (4000) -> 0 (600)  pin O/U None/None  lim None  7 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (160) -> 0 (150)  pin O/U None/None  lim None  6 chg
-   Los Angeles Rams @ Seattle Seahawk Most Rushing Yards             Joe Mixon              0 (4000) -> 0 (550)  pin O/U None/None  lim None  6 chg
    Los Angeles Rams @ Seattle Seahawk Game Specials - Passing        Sam Darnold to record  0 (-120) -> 0 (-135)  pin O/U None/None  lim None  4 chg
    Los Angeles Rams @ Seattle Seahawk Jaxon Smith-Njigba - Total Rec Jaxon Smith-Njigba Ove 6.5 (-158) -> 6.5 (-138)  pin O/U 6.5/6.5  lim 1000  3 chg
    Los Angeles Rams @ Seattle Seahawk Tory Horton - Total Receptions Tory Horton Over       0.5 (-148) -> 0.5 (-130)  pin O/U 0.5/0.5  lim 500  2 chg
