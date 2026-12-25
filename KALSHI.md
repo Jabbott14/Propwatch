@@ -1,6 +1,6 @@
 # Kalshi NFL tape
 
-Generated 2026-12-25 10:26 UTC by `kalshi.py` in Actions. Last 24h of public trades.
+Generated 2026-12-25 17:43 UTC by `kalshi.py` in Actions. Last 24h of public trades.
 Taker DOLLARS (price x contracts) by the outcome they back. Takers on Kalshi buy YES
 contracts on both sides of a game, so contract YES-share is not a side; buying NO on
 "Houston wins" backs Philadelphia. A favourite's contracts cost more, so its DOLLAR share
@@ -11,507 +11,489 @@ compare a game's share over time, not against 50%. **Collection only -- not a si
 
 | game | team | $ backing | share | team | $ backing | share |
 |---|---|---|---|---|---|---|
-| Houston vs Philadelphia | Philadelphia | $3,290,141 | 42% | Houston | $4,481,356 | 58% |
-| Green Bay vs Chicago | Chicago | $482,945 | 69% | Green Bay | $220,740 | 31% |
-| Buffalo vs Denver | Denver | $135,616 | 34% | Buffalo | $259,987 | 66% |
-| Los Angeles R vs Seattle | Seattle | $74,289 | 64% | Los Angeles R | $42,523 | 36% |
-| San Francisco vs Kansas City | Kansas City | $15,775 | 20% | San Francisco | $63,507 | 80% |
-| New England vs New York J | New York J | $4,523 | 7% | New England | $60,144 | 93% |
-| Philadelphia vs San Francisco | San Francisco | $32,342 | 94% | Philadelphia | $2,233 | 6% |
-| Cleveland vs Baltimore | Baltimore | $8,683 | 37% | Cleveland | $15,089 | 63% |
-| Cincinnati vs Indianapolis | Indianapolis | $3,371 | 15% | Cincinnati | $18,582 | 85% |
-| Carolina vs Pittsburgh | Pittsburgh | $12,849 | 65% | Carolina | $6,988 | 35% |
-| Washington vs Minnesota | Minnesota | $10,412 | 70% | Washington | $4,499 | 30% |
-| Jacksonville vs Dallas | Dallas | $4,992 | 34% | Jacksonville | $9,784 | 66% |
-| New York G vs Detroit | Detroit | $4,999 | 46% | New York G | $5,788 | 54% |
-| Tennessee vs Las Vegas | Las Vegas | $7,637 | 83% | Tennessee | $1,601 | 17% |
-| Tampa Bay vs Atlanta | Atlanta | $6,444 | 74% | Tampa Bay | $2,283 | 26% |
-| Buffalo vs Miami | Miami | $1,189 | 16% | Buffalo | $6,095 | 84% |
-| Los Angeles C vs Miami | Miami | $3,112 | 46% | Los Angeles C | $3,596 | 54% |
-| Arizona vs New Orleans | New Orleans | $1,510 | 43% | Arizona | $1,973 | 57% |
-| Seattle vs Carolina | Carolina | $79 | 4% | Seattle | $2,160 | 96% |
-| Detroit vs Chicago | Chicago | $212 | 24% | Detroit | $663 | 76% |
-| Denver vs New England | New England | $423 | 52% | Denver | $390 | 48% |
-| Kansas City vs Los Angeles C | Los Angeles C | $203 | 32% | Kansas City | $425 | 68% |
-| Washington vs Jacksonville | Jacksonville | $166 | 27% | Washington | $452 | 73% |
-| Baltimore vs Cincinnati | Cincinnati | $222 | 39% | Baltimore | $345 | 61% |
-| New York G vs Dallas | Dallas | $98 | 19% | New York G | $418 | 81% |
-| Houston vs Green Bay | Green Bay | $313 | 64% | Houston | $174 | 36% |
-| Pittsburgh vs Tennessee | Tennessee | $77 | 28% | Pittsburgh | $202 | 72% |
-| Minnesota vs New York J | New York J | $17 | 9% | Minnesota | $176 | 91% |
-| Indianapolis vs Cleveland | Cleveland | $46 | 76% | Indianapolis | $14 | 24% |
-| Las Vegas vs Arizona | Las Vegas | $38 | 67% | Arizona | $19 | 33% |
-| Los Angeles R vs Tampa Bay | Tampa Bay | $1 | 2% | Los Angeles R | $54 | 98% |
-| New Orleans vs Atlanta | Atlanta | $14 | 35% | New Orleans | $25 | 65% |
+| Houston vs Philadelphia | Philadelphia | $3,147,365 | 42% | Houston | $4,262,955 | 58% |
+| Green Bay vs Chicago | Chicago | $1,534,810 | 70% | Green Bay | $662,869 | 30% |
+| Buffalo vs Denver | Denver | $214,236 | 35% | Buffalo | $402,972 | 65% |
+| Los Angeles R vs Seattle | Seattle | $119,897 | 60% | Los Angeles R | $78,934 | 40% |
+| San Francisco vs Kansas City | Kansas City | $14,629 | 19% | San Francisco | $61,839 | 81% |
+| New England vs New York J | New York J | $4,935 | 8% | New England | $59,256 | 92% |
+| Cincinnati vs Indianapolis | Indianapolis | $5,130 | 10% | Cincinnati | $46,102 | 90% |
+| Philadelphia vs San Francisco | San Francisco | $31,506 | 93% | Philadelphia | $2,208 | 7% |
+| Cleveland vs Baltimore | Baltimore | $8,588 | 36% | Cleveland | $15,459 | 64% |
+| Carolina vs Pittsburgh | Pittsburgh | $12,996 | 65% | Carolina | $7,018 | 35% |
+| Washington vs Minnesota | Minnesota | $11,612 | 71% | Washington | $4,633 | 29% |
+| Jacksonville vs Dallas | Dallas | $4,787 | 36% | Jacksonville | $8,347 | 64% |
+| Tampa Bay vs Atlanta | Atlanta | $6,175 | 47% | Tampa Bay | $6,834 | 53% |
+| Buffalo vs Miami | Miami | $1,855 | 16% | Buffalo | $10,083 | 84% |
+| New York G vs Detroit | Detroit | $3,938 | 44% | New York G | $5,071 | 56% |
+| Tennessee vs Las Vegas | Las Vegas | $4,455 | 74% | Tennessee | $1,535 | 26% |
+| Los Angeles C vs Miami | Miami | $3,140 | 55% | Los Angeles C | $2,573 | 45% |
+| Arizona vs New Orleans | New Orleans | $1,181 | 39% | Arizona | $1,822 | 61% |
+| New York G vs Dallas | New York G | $975 | 92% | Dallas | $87 | 8% |
+| Washington vs Jacksonville | Jacksonville | $295 | 39% | Washington | $455 | 61% |
+| Detroit vs Chicago | Chicago | $256 | 38% | Detroit | $422 | 62% |
+| Denver vs New England | New England | $319 | 53% | Denver | $288 | 47% |
+| Kansas City vs Los Angeles C | Los Angeles C | $216 | 38% | Kansas City | $346 | 62% |
+| Seattle vs Carolina | Carolina | $267 | 52% | Seattle | $246 | 48% |
+| Baltimore vs Cincinnati | Cincinnati | $182 | 37% | Baltimore | $304 | 63% |
+| Houston vs Green Bay | Green Bay | $294 | 61% | Houston | $184 | 39% |
+| Pittsburgh vs Tennessee | Pittsburgh | $207 | 75% | Tennessee | $70 | 25% |
+| Minnesota vs New York J | Minnesota | $164 | 93% | New York J | $12 | 7% |
+| Las Vegas vs Arizona | Las Vegas | $21 | 53% | Arizona | $19 | 47% |
+| Indianapolis vs Cleveland | Cleveland | $22 | 79% | Indianapolis | $6 | 21% |
+| Los Angeles R vs Tampa Bay | Tampa Bay | $1 | 4% | Los Angeles R | $24 | 96% |
+| New Orleans vs Atlanta | New Orleans | $6 | 62% | Atlanta | $4 | 38% |
 
 ## Houston vs Philadelphia: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Houston wins by over 6.5 points | $1,540,713 | $657,305 | 70% | 17615 |
-| Houston wins by over 7.5 points | $149,647 | $571,300 | 21% | 4739 |
-| Houston wins by over 5.5 points | $271,442 | $67,032 | 80% | 2671 |
-| Houston wins by over 9.5 points | $100,558 | $151,790 | 40% | 2198 |
-| Houston wins by over 3.5 points | $165,113 | $85,451 | 66% | 2152 |
-| Houston wins by over 13.5 points | $80,497 | $139,816 | 37% | 1888 |
-| Houston wins by over 4.5 points | $137,905 | $22,688 | 86% | 1555 |
-| Houston wins by over 10.5 points | $45,923 | $101,304 | 31% | 1965 |
-| Houston wins by over 2.5 points | $92,763 | $9,178 | 91% | 1535 |
-| Philadelphia wins by over 3.5 points | $61,128 | $13,921 | 81% | 694 |
+| Houston wins by over 6.5 points | $1,332,280 | $635,052 | 68% | 16144 |
+| Houston wins by over 7.5 points | $147,270 | $550,729 | 21% | 4452 |
+| Houston wins by over 5.5 points | $268,254 | $64,822 | 81% | 2595 |
+| Houston wins by over 9.5 points | $99,030 | $150,399 | 40% | 2120 |
+| Houston wins by over 3.5 points | $161,523 | $85,337 | 65% | 2072 |
+| Houston wins by over 13.5 points | $80,203 | $137,028 | 37% | 1848 |
+| Houston wins by over 4.5 points | $129,190 | $19,643 | 87% | 1466 |
+| Houston wins by over 10.5 points | $44,610 | $99,823 | 31% | 1911 |
+| Houston wins by over 2.5 points | $86,108 | $9,000 | 91% | 1431 |
+| Philadelphia wins by over 3.5 points | $61,034 | $10,813 | 85% | 664 |
 
 ## Houston vs Philadelphia: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 35.5 points | $295,155 | $527,350 | 36% | 9201 |
-| Over 38.5 points | $83,861 | $485,398 | 15% | 1535 |
-| Over 32.5 points | $152,213 | $246,065 | 38% | 3619 |
-| Over 29.5 points | $53,677 | $73,370 | 42% | 1573 |
-| Over 39.5 points | $12,781 | $51,386 | 20% | 755 |
-| Over 40.5 points | $12,034 | $48,571 | 20% | 625 |
-| Over 20.5 points | $42,848 | $5,500 | 89% | 548 |
-| Over 23.5 points | $33,438 | $6,053 | 85% | 463 |
-| Over 26.5 points | $25,391 | $13,681 | 65% | 643 |
-| Over 41.5 points | $6,594 | $25,056 | 21% | 354 |
+| Over 35.5 points | $273,657 | $486,706 | 36% | 8354 |
+| Over 38.5 points | $27,282 | $476,389 | 5% | 1385 |
+| Over 32.5 points | $149,153 | $245,505 | 38% | 3559 |
+| Over 29.5 points | $52,494 | $72,857 | 42% | 1542 |
+| Over 39.5 points | $12,455 | $50,249 | 20% | 724 |
+| Over 40.5 points | $11,896 | $48,260 | 20% | 591 |
+| Over 20.5 points | $41,949 | $4,982 | 89% | 518 |
+| Over 23.5 points | $31,283 | $5,966 | 84% | 444 |
+| Over 26.5 points | $22,910 | $13,552 | 63% | 614 |
+| Over 41.5 points | $5,763 | $24,903 | 19% | 333 |
 
 ## Green Bay vs Chicago: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Chicago wins by over 3.5 points | $105,556 | $113,155 | 48% | 2011 |
-| Chicago wins by over 2.5 points | $102,229 | $4,271 | 96% | 534 |
-| Chicago wins by over 4.5 points | $1,068 | $10,807 | 9% | 159 |
-| Chicago wins by over 6.5 points | $8,172 | $855 | 91% | 162 |
-| Chicago wins by over 5.5 points | $4,937 | $3,681 | 57% | 56 |
-| Green Bay wins by over 6.5 points | $8,295 | $139 | 98% | 55 |
-| Green Bay wins by over 1.5 points | $209 | $4,604 | 4% | 34 |
-| Green Bay wins by over 10.5 points | $0 | $4,489 | 0% | 6 |
-| Chicago wins by over 1.5 points | $3,556 | $601 | 86% | 41 |
-| Green Bay wins by over 14.5 points | $10 | $3,761 | 0% | 15 |
-
-## Buffalo vs Denver: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Buffalo wins by over 3.5 points | $219,855 | $36,085 | 86% | 1105 |
-| Buffalo wins by over 2.5 points | $64,560 | $6,093 | 91% | 318 |
-| Buffalo wins by over 4.5 points | $879 | $5,440 | 14% | 54 |
-| Buffalo wins by over 5.5 points | $4,994 | $249 | 95% | 39 |
-| Buffalo wins by over 6.5 points | $2,473 | $265 | 90% | 70 |
-| Buffalo wins by over 1.5 points | $2,043 | $1 | 100% | 22 |
-| Buffalo wins by over 9.5 points | $1,070 | $0 | 100% | 19 |
-| Denver wins by over 13.5 points | $4 | $843 | 0% | 4 |
-| Denver wins by over 6.5 points | $366 | $244 | 60% | 14 |
-| Denver wins by over 3.5 points | $64 | $413 | 13% | 12 |
+| Chicago wins by over 3.5 points | $619,284 | $500,284 | 55% | 7590 |
+| Chicago wins by over 2.5 points | $321,902 | $11,963 | 96% | 2174 |
+| Chicago wins by over 4.5 points | $4,361 | $146,766 | 3% | 558 |
+| Green Bay wins by over 3.5 points | $77,074 | $7,532 | 91% | 221 |
+| Chicago wins by over 6.5 points | $24,853 | $8,127 | 75% | 559 |
+| Chicago wins by over 5.5 points | $20,545 | $6,131 | 77% | 223 |
+| Chicago wins by over 7.5 points | $4,958 | $11,715 | 30% | 232 |
+| Green Bay wins by over 14.5 points | $43 | $14,560 | 0% | 40 |
+| Chicago wins by over 14.5 points | $121 | $13,474 | 1% | 73 |
+| Chicago wins by over 1.5 points | $11,659 | $1,188 | 91% | 168 |
 
 ## Green Bay vs Chicago: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 48.5 points | $53,694 | $87,508 | 38% | 967 |
-| Over 51.5 points | $496 | $39,061 | 1% | 50 |
-| Over 47.5 points | $26,094 | $1,347 | 95% | 215 |
-| Over 46.5 points | $12,179 | $164 | 99% | 101 |
-| Over 40.5 points | $6,855 | $517 | 93% | 56 |
-| Over 43.5 points | $5,967 | $588 | 91% | 62 |
-| Over 49.5 points | $3,504 | $1,686 | 68% | 48 |
-| Over 50.5 points | $379 | $1,799 | 17% | 47 |
-| Over 37.5 points | $1,686 | $123 | 93% | 26 |
-| Over 64.5 points | $120 | $1,068 | 10% | 13 |
+| Over 47.5 points | $298,174 | $49,901 | 86% | 2638 |
+| Over 48.5 points | $82,269 | $210,086 | 28% | 1999 |
+| Over 46.5 points | $55,693 | $143,189 | 28% | 481 |
+| Over 51.5 points | $2,377 | $48,024 | 5% | 137 |
+| Over 43.5 points | $35,191 | $952 | 97% | 294 |
+| Over 49.5 points | $5,853 | $19,625 | 23% | 200 |
+| Over 40.5 points | $17,473 | $723 | 96% | 169 |
+| Over 50.5 points | $4,475 | $11,066 | 29% | 159 |
+| Over 28.5 points | $10,525 | $1,755 | 86% | 75 |
+| Over 37.5 points | $8,112 | $197 | 98% | 75 |
 
-## Los Angeles R vs Seattle: Total Points
+## Buffalo vs Denver: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 41.5 points | $320 | $102,897 | 0% | 12 |
-| Over 39.5 points | $3,350 | $2,130 | 61% | 199 |
-| Over 37.5 points | $5,325 | $124 | 98% | 24 |
-| Over 40.5 points | $131 | $5,117 | 2% | 52 |
-| Over 38.5 points | $1,054 | $1,160 | 48% | 50 |
-| Over 34.5 points | $541 | $49 | 92% | 17 |
-| Over 61.5 points | $30 | $419 | 7% | 6 |
-| Over 55.5 points | $5 | $358 | 1% | 4 |
-| Over 42.5 points | $5 | $287 | 2% | 11 |
-| Over 43.5 points | $5 | $280 | 2% | 7 |
+| Buffalo wins by over 2.5 points | $103,667 | $158,421 | 40% | 796 |
+| Buffalo wins by over 3.5 points | $65,784 | $70,525 | 48% | 2395 |
+| Denver wins by over 13.5 points | $18 | $20,744 | 0% | 22 |
+| Denver wins by over 10.5 points | $9 | $20,062 | 0% | 12 |
+| Buffalo wins by over 4.5 points | $1,499 | $15,368 | 9% | 106 |
+| Buffalo wins by over 5.5 points | $9,968 | $1,206 | 89% | 81 |
+| Buffalo wins by over 6.5 points | $4,532 | $667 | 87% | 143 |
+| Buffalo wins by over 1.5 points | $3,474 | $89 | 97% | 65 |
+| Denver wins by over 7.5 points | $16 | $2,433 | 1% | 13 |
+| Buffalo wins by over 7.5 points | $754 | $1,250 | 38% | 62 |
 
 ## Los Angeles R vs Seattle: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Seattle wins by over 4.5 points | $314 | $50,542 | 1% | 51 |
-| Seattle wins by over 3.5 points | $21,682 | $15,229 | 59% | 595 |
-| Seattle wins by over 2.5 points | $14,640 | $10 | 100% | 69 |
-| Seattle wins by over 9.5 points | $128 | $2,084 | 6% | 14 |
-| Seattle wins by over 7.5 points | $429 | $1,368 | 24% | 26 |
-| Seattle wins by over 6.5 points | $970 | $243 | 80% | 44 |
-| Seattle wins by over 17.5 points | $5 | $863 | 1% | 6 |
-| Seattle wins by over 14.5 points | $0 | $616 | 0% | 4 |
-| Seattle wins by over 5.5 points | $269 | $122 | 69% | 16 |
-| Seattle wins by over 1.5 points | $329 | $52 | 86% | 13 |
+| Seattle wins by over 3.5 points | $204,502 | $45,862 | 82% | 1442 |
+| Seattle wins by over 4.5 points | $565 | $53,514 | 1% | 124 |
+| Seattle wins by over 2.5 points | $17,668 | $218 | 99% | 167 |
+| Seattle wins by over 5.5 points | $329 | $7,309 | 4% | 30 |
+| Seattle wins by over 1.5 points | $4,793 | $61 | 99% | 45 |
+| Seattle wins by over 9.5 points | $302 | $2,222 | 12% | 29 |
+| Seattle wins by over 7.5 points | $528 | $1,721 | 23% | 41 |
+| Seattle wins by over 6.5 points | $1,252 | $581 | 68% | 80 |
+| Los Angeles R wins by over 9.5 points | $32 | $1,082 | 3% | 11 |
+| Seattle wins by over 17.5 points | $5 | $883 | 1% | 8 |
 
-## San Francisco vs Kansas City: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| San Francisco wins by over 3.5 points | $12,716 | $50,658 | 20% | 291 |
-| San Francisco wins by over 2.5 points | $2,977 | $84 | 97% | 61 |
-| San Francisco wins by over 4.5 points | $115 | $1,164 | 9% | 15 |
-| San Francisco wins by over 6.5 points | $272 | $983 | 22% | 38 |
-| San Francisco wins by over 1.5 points | $655 | $288 | 69% | 9 |
-| San Francisco wins by over 9.5 points | $235 | $369 | 39% | 12 |
-| San Francisco wins by over 5.5 points | $142 | $151 | 48% | 8 |
-| Kansas City wins by over 2.5 points | $211 | $8 | 96% | 8 |
-| San Francisco wins by over 7.5 points | $102 | $98 | 51% | 16 |
-| San Francisco wins by over 10.5 points | $129 | $0 | 100% | 6 |
-
-## New England vs New York J: Spread
+## Los Angeles R vs Seattle: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| New York J wins by over 2.5 points | $57,533 | $5,504 | 91% | 227 |
-| New York J wins by over 3.5 points | $238 | $1,400 | 15% | 27 |
-| New England wins by over 6.5 points | $776 | $324 | 71% | 26 |
-| New England wins by over 2.5 points | $791 | $151 | 84% | 42 |
-| New England wins by over 1.5 points | $536 | $16 | 97% | 14 |
-| New England wins by over 7.5 points | $28 | $460 | 6% | 8 |
-| New York J wins by over 1.5 points | $126 | $193 | 39% | 19 |
-| New England wins by over 9.5 points | $60 | $125 | 32% | 4 |
-| New York J wins by over 4.5 points | $1 | $168 | 0% | 4 |
-| New York J wins by over 7.5 points | $76 | $69 | 53% | 11 |
-
-## San Francisco vs Kansas City: Total Points
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Over 47.5 points | $208 | $50,408 | 0% | 21 |
-| Over 54.5 points | $87 | $0 | 100% | 2 |
-| Over 48.5 points | $10 | $48 | 17% | 2 |
-| Over 50.5 points | $0 | $53 | 0% | 1 |
-| Over 45.5 points | $42 | $0 | 100% | 3 |
-| Over 36.5 points | $0 | $26 | 0% | 2 |
-| Over 63.5 points | $0 | $13 | 0% | 1 |
-| Over 46.5 points | $1 | $12 | 8% | 2 |
-| Over 57.5 points | $6 | $0 | 100% | 1 |
-| Over 51.5 points | $1 | $1 | 60% | 2 |
-
-## Jacksonville vs Dallas: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Jacksonville wins by over 4.5 points | $5 | $24,107 | 0% | 5 |
-| Jacksonville wins by over 3.5 points | $4,966 | $99 | 98% | 113 |
-| Jacksonville wins by over 6.5 points | $34 | $3,026 | 1% | 9 |
-| Jacksonville wins by over 2.5 points | $1,104 | $678 | 62% | 15 |
-| Jacksonville wins by over 14.5 points | $224 | $194 | 54% | 11 |
-| Jacksonville wins by over 7.5 points | $219 | $0 | 100% | 6 |
-| Jacksonville wins by over 5.5 points | $98 | $0 | 100% | 5 |
-| Jacksonville wins by over 1.5 points | $19 | $14 | 58% | 2 |
-| Jacksonville wins by over 9.5 points | $29 | $0 | 100% | 3 |
-| Dallas wins by over 4.5 points | $21 | $0 | 100% | 2 |
+| Over 41.5 points | $338 | $103,139 | 0% | 25 |
+| Over 38.5 points | $6,555 | $6,537 | 50% | 320 |
+| Over 40.5 points | $196 | $7,965 | 2% | 96 |
+| Over 39.5 points | $3,633 | $4,497 | 45% | 262 |
+| Over 37.5 points | $5,972 | $1,121 | 84% | 39 |
+| Over 34.5 points | $2,482 | $216 | 92% | 43 |
+| Over 31.5 points | $924 | $0 | 100% | 18 |
+| Over 28.5 points | $864 | $9 | 99% | 12 |
+| Over 61.5 points | $142 | $454 | 24% | 11 |
+| Over 42.5 points | $6 | $485 | 1% | 19 |
 
 ## Buffalo vs Denver: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 50.5 points | $19,153 | $382 | 98% | 146 |
-| Over 53.5 points | $4,174 | $4,259 | 49% | 238 |
-| Over 26.5 points | $1,323 | $3 | 100% | 12 |
-| Over 47.5 points | $802 | $0 | 100% | 12 |
-| Over 49.5 points | $556 | $49 | 92% | 24 |
-| Over 48.5 points | $470 | $38 | 92% | 16 |
-| Over 56.5 points | $39 | $403 | 9% | 14 |
-| Over 32.5 points | $424 | $2 | 100% | 9 |
-| Over 35.5 points | $235 | $47 | 83% | 4 |
-| Over 62.5 points | $19 | $258 | 7% | 7 |
+| Over 50.5 points | $54,625 | $1,234 | 98% | 461 |
+| Over 53.5 points | $15,482 | $10,875 | 59% | 735 |
+| Over 48.5 points | $22,708 | $2,667 | 89% | 119 |
+| Over 44.5 points | $4,314 | $0 | 100% | 19 |
+| Over 56.5 points | $273 | $3,918 | 7% | 42 |
+| Over 49.5 points | $3,122 | $53 | 98% | 69 |
+| Over 47.5 points | $2,308 | $0 | 100% | 42 |
+| Over 41.5 points | $1,789 | $9 | 99% | 22 |
+| Over 68.5 points | $224 | $1,352 | 14% | 13 |
+| Over 26.5 points | $1,441 | $15 | 99% | 21 |
+
+## San Francisco vs Kansas City: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| San Francisco wins by over 3.5 points | $11,563 | $50,677 | 19% | 259 |
+| San Francisco wins by over 2.5 points | $2,984 | $275 | 92% | 49 |
+| San Francisco wins by over 4.5 points | $82 | $1,606 | 5% | 12 |
+| San Francisco wins by over 6.5 points | $474 | $1,140 | 29% | 44 |
+| San Francisco wins by over 1.5 points | $828 | $288 | 74% | 9 |
+| San Francisco wins by over 9.5 points | $210 | $369 | 36% | 10 |
+| San Francisco wins by over 5.5 points | $82 | $151 | 35% | 7 |
+| San Francisco wins by over 7.5 points | $149 | $0 | 100% | 11 |
+| San Francisco wins by over 13.5 points | $118 | $0 | 100% | 8 |
+| San Francisco wins by over 14.5 points | $95 | $0 | 100% | 2 |
+
+## New England vs New York J: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| New York J wins by over 2.5 points | $57,565 | $4,915 | 92% | 195 |
+| New York J wins by over 3.5 points | $247 | $940 | 21% | 24 |
+| New England wins by over 6.5 points | $664 | $324 | 67% | 19 |
+| New England wins by over 2.5 points | $657 | $3 | 100% | 32 |
+| New England wins by over 7.5 points | $19 | $460 | 4% | 7 |
+| New York J wins by over 1.5 points | $63 | $241 | 21% | 21 |
+| New England wins by over 9.5 points | $60 | $125 | 32% | 4 |
+| New York J wins by over 5.5 points | $46 | $112 | 29% | 3 |
+| New England wins by over 1.5 points | $145 | $11 | 93% | 14 |
+| New York J wins by over 4.5 points | $1 | $146 | 1% | 2 |
+
+## San Francisco vs Kansas City: Total Points
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Over 47.5 points | $286 | $48,182 | 1% | 22 |
+| Over 54.5 points | $87 | $0 | 100% | 1 |
+| Over 48.5 points | $10 | $48 | 17% | 2 |
+| Over 45.5 points | $42 | $0 | 100% | 3 |
+| Over 36.5 points | $0 | $26 | 0% | 2 |
+| Over 51.5 points | $1 | $1 | 60% | 2 |
+| Over 42.5 points | $1 | $0 | 100% | 1 |
+| Over 46.5 points | $1 | $0 | 100% | 1 |
+
+## Jacksonville vs Dallas: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Jacksonville wins by over 4.5 points | $3 | $24,107 | 0% | 5 |
+| Jacksonville wins by over 3.5 points | $2,839 | $92 | 97% | 95 |
+| Jacksonville wins by over 2.5 points | $200 | $678 | 23% | 17 |
+| Jacksonville wins by over 14.5 points | $252 | $0 | 100% | 10 |
+| Dallas wins by over 1.5 points | $10 | $196 | 5% | 11 |
+| Jacksonville wins by over 6.5 points | $198 | $5 | 97% | 10 |
+| Jacksonville wins by over 7.5 points | $173 | $0 | 100% | 4 |
+| Jacksonville wins by over 5.5 points | $96 | $0 | 100% | 4 |
+| Jacksonville wins by over 1.5 points | $19 | $14 | 58% | 2 |
+| Jacksonville wins by over 9.5 points | $24 | $0 | 100% | 2 |
 
 ## Tennessee vs Las Vegas: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Las Vegas wins by over 2.5 points | $13,622 | $123 | 99% | 69 |
-| Las Vegas wins by over 3.5 points | $700 | $454 | 61% | 26 |
-| Tennessee wins by over 10.5 points | $0 | $261 | 0% | 1 |
-| Tennessee wins by over 2.5 points | $2 | $192 | 1% | 2 |
-| Las Vegas wins by over 5.5 points | $0 | $97 | 0% | 1 |
-| Tennessee wins by over 9.5 points | $28 | $0 | 100% | 1 |
+| Las Vegas wins by over 2.5 points | $10,334 | $449 | 96% | 74 |
+| Las Vegas wins by over 3.5 points | $611 | $563 | 52% | 30 |
 | Las Vegas wins by over 7.5 points | $0 | $22 | 0% | 1 |
-| Las Vegas wins by over 1.5 points | $10 | $0 | 100% | 3 |
-| Las Vegas wins by over 10.5 points | $5 | $0 | 100% | 1 |
+| Las Vegas wins by over 1.5 points | $5 | $0 | 100% | 2 |
+| Las Vegas wins by over 5.5 points | $4 | $0 | 100% | 1 |
+| Tennessee wins by over 2.5 points | $2 | $0 | 100% | 1 |
 | Las Vegas wins by over 4.5 points | $0 | $2 | 0% | 1 |
-
-## New York G vs Detroit: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Detroit wins by over 5.5 points | $5,592 | $4,615 | 55% | 56 |
-| Detroit wins by over 6.5 points | $1,354 | $508 | 73% | 91 |
-| Detroit wins by over 9.5 points | $441 | $0 | 100% | 5 |
-| Detroit wins by over 7.5 points | $33 | $156 | 18% | 3 |
-| Detroit wins by over 2.5 points | $151 | $0 | 100% | 8 |
-| Detroit wins by over 14.5 points | $75 | $0 | 100% | 2 |
-| Detroit wins by over 4.5 points | $0 | $25 | 0% | 2 |
-| Detroit wins by over 3.5 points | $12 | $0 | 100% | 3 |
-| New York G wins by over 2.5 points | $4 | $0 | 100% | 1 |
-| New York G wins by over 7.5 points | $1 | $0 | 100% | 1 |
+| Las Vegas wins by over 9.5 points | $0 | $1 | 0% | 1 |
+| Las Vegas wins by over 6.5 points | $0 | $1 | 0% | 1 |
 
 ## Cincinnati vs Indianapolis: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Cincinnati wins by over 7.5 points | $1,715 | $1,849 | 48% | 108 |
-| Cincinnati wins by over 6.5 points | $2,949 | $0 | 100% | 31 |
-| Cincinnati wins by over 14.5 points | $0 | $1,273 | 0% | 4 |
-| Cincinnati wins by over 9.5 points | $259 | $917 | 22% | 11 |
-| Cincinnati wins by over 5.5 points | $511 | $0 | 100% | 2 |
-| Cincinnati wins by over 4.5 points | $277 | $0 | 100% | 7 |
+| Cincinnati wins by over 7.5 points | $5,473 | $943 | 85% | 98 |
+| Cincinnati wins by over 6.5 points | $2,952 | $0 | 100% | 38 |
+| Cincinnati wins by over 9.5 points | $139 | $810 | 15% | 6 |
+| Cincinnati wins by over 2.5 points | $456 | $0 | 100% | 12 |
+| Cincinnati wins by over 4.5 points | $281 | $0 | 100% | 8 |
+| Cincinnati wins by over 5.5 points | $170 | $0 | 100% | 2 |
 | Cincinnati wins by over 20.5 points | $14 | $150 | 9% | 2 |
-| Cincinnati wins by over 2.5 points | $63 | $0 | 100% | 6 |
-| Cincinnati wins by over 17.5 points | $0 | $59 | 0% | 1 |
-| Cincinnati wins by over 10.5 points | $34 | $0 | 100% | 2 |
+| Cincinnati wins by over 16.5 points | $33 | $53 | 39% | 2 |
+| Cincinnati wins by over 10.5 points | $34 | $0 | 100% | 1 |
+| Cincinnati wins by over 3.5 points | $31 | $0 | 100% | 4 |
 
 ## Washington vs Minnesota: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Minnesota wins by over 7.5 points | $204 | $3,862 | 5% | 59 |
-| Minnesota wins by over 6.5 points | $3,386 | $155 | 96% | 87 |
-| Minnesota wins by over 14.5 points | $955 | $0 | 100% | 9 |
-| Minnesota wins by over 3.5 points | $578 | $0 | 100% | 9 |
-| Minnesota wins by over 2.5 points | $397 | $0 | 100% | 4 |
-| Minnesota wins by over 5.5 points | $272 | $0 | 100% | 8 |
-| Minnesota wins by over 9.5 points | $69 | $0 | 100% | 4 |
-| Minnesota wins by over 13.5 points | $7 | $0 | 100% | 1 |
-| Washington wins by over 2.5 points | $5 | $0 | 100% | 1 |
-| Minnesota wins by over 4.5 points | $0 | $2 | 0% | 2 |
+| Minnesota wins by over 7.5 points | $252 | $4,213 | 6% | 52 |
+| Minnesota wins by over 6.5 points | $2,567 | $787 | 77% | 77 |
+| Minnesota wins by over 14.5 points | $955 | $74 | 93% | 11 |
+| Minnesota wins by over 2.5 points | $392 | $0 | 100% | 2 |
+| Minnesota wins by over 5.5 points | $271 | $17 | 94% | 10 |
+| Minnesota wins by over 3.5 points | $152 | $0 | 100% | 9 |
+| Minnesota wins by over 20.5 points | $0 | $105 | 0% | 1 |
+| Minnesota wins by over 16.5 points | $0 | $104 | 0% | 1 |
+| Minnesota wins by over 10.5 points | $10 | $1 | 94% | 2 |
+| Minnesota wins by over 4.5 points | $5 | $2 | 67% | 3 |
+
+## New York G vs Detroit: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Detroit wins by over 5.5 points | $579 | $4,589 | 11% | 70 |
+| Detroit wins by over 6.5 points | $765 | $481 | 61% | 83 |
+| Detroit wins by over 3.5 points | $692 | $0 | 100% | 4 |
+| Detroit wins by over 9.5 points | $445 | $0 | 100% | 6 |
+| Detroit wins by over 7.5 points | $273 | $165 | 62% | 7 |
+| Detroit wins by over 2.5 points | $249 | $0 | 100% | 11 |
+| Detroit wins by over 14.5 points | $75 | $0 | 100% | 2 |
+| Detroit wins by over 4.5 points | $0 | $10 | 0% | 1 |
+| New York G wins by over 2.5 points | $4 | $0 | 100% | 1 |
+| Detroit wins by over 17.5 points | $1 | $0 | 100% | 2 |
 
 ## Carolina vs Pittsburgh: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Carolina wins by over 3.5 points | $1,257 | $2,603 | 33% | 90 |
-| Carolina wins by over 2.5 points | $2,128 | $472 | 82% | 94 |
-| Carolina wins by over 7.5 points | $124 | $490 | 20% | 11 |
-| Carolina wins by over 4.5 points | $481 | $1 | 100% | 5 |
+| Carolina wins by over 2.5 points | $2,267 | $276 | 89% | 87 |
+| Carolina wins by over 3.5 points | $745 | $1,783 | 29% | 70 |
 | Pittsburgh wins by over 4.5 points | $0 | $344 | 0% | 1 |
 | Carolina wins by over 17.5 points | $283 | $0 | 100% | 6 |
-| Carolina wins by over 6.5 points | $229 | $1 | 100% | 11 |
-| Carolina wins by over 9.5 points | $132 | $1 | 99% | 7 |
+| Carolina wins by over 9.5 points | $15 | $253 | 6% | 7 |
+| Carolina wins by over 6.5 points | $215 | $1 | 100% | 10 |
 | Pittsburgh wins by over 2.5 points | $107 | $0 | 100% | 8 |
 | Carolina wins by over 20.5 points | $53 | $0 | 100% | 4 |
+| Carolina wins by over 13.5 points | $48 | $0 | 100% | 1 |
+| Carolina wins by over 1.5 points | $21 | $7 | 76% | 5 |
+
+## Cleveland vs Baltimore: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Baltimore wins by over 2.5 points | $2,005 | $1,050 | 66% | 61 |
+| Baltimore wins by over 3.5 points | $1,135 | $1,564 | 42% | 52 |
+| Cleveland wins by over 6.5 points | $37 | $269 | 12% | 5 |
+| Cleveland wins by over 2.5 points | $100 | $0 | 100% | 3 |
+| Cleveland wins by over 10.5 points | $94 | $2 | 97% | 2 |
+| Cleveland wins by over 1.5 points | $67 | $0 | 100% | 5 |
+| Baltimore wins by over 7.5 points | $5 | $20 | 20% | 2 |
+| Cleveland wins by over 3.5 points | $18 | $0 | 100% | 1 |
+| Baltimore wins by over 1.5 points | $7 | $5 | 61% | 2 |
+| Baltimore wins by over 4.5 points | $0 | $3 | 0% | 1 |
 
 ## Jacksonville vs Dallas: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
 | Over 59.5 points | $364 | $2,311 | 14% | 17 |
-| Over 55.5 points | $590 | $1,138 | 34% | 36 |
-| Over 51.5 points | $236 | $117 | 67% | 4 |
-| Over 54.5 points | $95 | $10 | 91% | 11 |
-| Over 62.5 points | $90 | $0 | 100% | 11 |
-| Over 68.5 points | $81 | $0 | 100% | 8 |
-| Over 71.5 points | $52 | $0 | 100% | 6 |
-| Over 53.5 points | $31 | $7 | 81% | 3 |
+| Over 55.5 points | $694 | $115 | 86% | 37 |
+| Over 53.5 points | $128 | $0 | 100% | 3 |
+| Over 52.5 points | $115 | $0 | 100% | 3 |
+| Over 62.5 points | $89 | $0 | 100% | 9 |
+| Over 71.5 points | $52 | $0 | 100% | 5 |
+| Over 54.5 points | $15 | $10 | 62% | 3 |
+| Over 68.5 points | $15 | $0 | 100% | 4 |
 | Over 50.5 points | $1 | $13 | 5% | 4 |
 | Over 56.5 points | $10 | $0 | 100% | 1 |
-
-## Cleveland vs Baltimore: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Baltimore wins by over 2.5 points | $1,193 | $1,466 | 45% | 76 |
-| Baltimore wins by over 3.5 points | $98 | $1,663 | 6% | 54 |
-| Cleveland wins by over 2.5 points | $221 | $0 | 100% | 7 |
-| Cleveland wins by over 10.5 points | $94 | $2 | 97% | 2 |
-| Cleveland wins by over 6.5 points | $86 | $0 | 100% | 7 |
-| Cleveland wins by over 1.5 points | $58 | $0 | 100% | 3 |
-| Cleveland wins by over 3.5 points | $18 | $0 | 100% | 1 |
-| Baltimore wins by over 1.5 points | $7 | $5 | 61% | 2 |
-| Baltimore wins by over 7.5 points | $5 | $0 | 100% | 1 |
-| Baltimore wins by over 4.5 points | $0 | $3 | 0% | 1 |
-
-## Washington vs Minnesota: Total Points
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Over 42.5 points | $888 | $2,003 | 31% | 30 |
-| Over 43.5 points | $24 | $378 | 6% | 5 |
-| Over 45.5 points | $0 | $53 | 0% | 2 |
-| Over 46.5 points | $0 | $43 | 0% | 5 |
-| Over 37.5 points | $41 | $0 | 100% | 2 |
-| Over 52.5 points | $14 | $0 | 100% | 1 |
-| Over 44.5 points | $10 | $0 | 100% | 1 |
-| Over 40.5 points | $6 | $0 | 100% | 1 |
-| Over 58.5 points | $0 | $2 | 0% | 1 |
-| Over 31.5 points | $0 | $1 | 0% | 1 |
-
-## Tampa Bay vs Atlanta: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Tampa Bay wins by over 3.5 points | $306 | $1,653 | 16% | 13 |
-| Tampa Bay wins by over 2.5 points | $709 | $166 | 81% | 38 |
-| Tampa Bay wins by over 9.5 points | $119 | $1 | 99% | 4 |
-| Atlanta wins by over 1.5 points | $0 | $97 | 0% | 1 |
-| Tampa Bay wins by over 1.5 points | $9 | $0 | 100% | 2 |
-| Tampa Bay wins by over 7.5 points | $0 | $5 | 0% | 1 |
-| Tampa Bay wins by over 20.5 points | $4 | $0 | 100% | 3 |
-| Atlanta wins by over 5.5 points | $2 | $0 | 100% | 1 |
-| Atlanta wins by over 7.5 points | $0 | $1 | 0% | 1 |
-| Tampa Bay wins by over 6.5 points | $0 | $1 | 0% | 1 |
-
-## Tennessee vs Las Vegas: Total Points
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Over 50.5 points | $1,285 | $0 | 100% | 9 |
-| Over 51.5 points | $1,116 | $71 | 94% | 50 |
-| Over 49.5 points | $83 | $0 | 100% | 2 |
-| Over 54.5 points | $0 | $49 | 0% | 1 |
-| Over 53.5 points | $36 | $0 | 100% | 2 |
-| Over 52.5 points | $35 | $0 | 100% | 5 |
-| Over 60.5 points | $11 | $0 | 100% | 2 |
-| Over 63.5 points | $8 | $0 | 100% | 4 |
-| Over 66.5 points | $2 | $0 | 100% | 1 |
-| Over 69.5 points | $2 | $0 | 100% | 1 |
-
-## Los Angeles C vs Miami: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Los Angeles C wins by over 4.5 points | $594 | $568 | 51% | 47 |
-| Los Angeles C wins by over 5.5 points | $482 | $0 | 100% | 3 |
-| Los Angeles C wins by over 6.5 points | $201 | $0 | 100% | 7 |
-| Los Angeles C wins by over 3.5 points | $192 | $0 | 100% | 9 |
-| Miami wins by over 1.5 points | $40 | $0 | 100% | 4 |
-| Los Angeles C wins by over 2.5 points | $31 | $6 | 83% | 6 |
-| Los Angeles C wins by over 7.5 points | $0 | $1 | 0% | 1 |
-
-## Cincinnati vs Indianapolis: Total Points
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Over 53.5 points | $1,013 | $113 | 90% | 56 |
-| Over 72.5 points | $48 | $274 | 15% | 5 |
-| Over 69.5 points | $0 | $263 | 0% | 3 |
-| Over 60.5 points | $191 | $1 | 100% | 3 |
-| Over 54.5 points | $0 | $48 | 0% | 2 |
-| Over 48.5 points | $41 | $0 | 100% | 2 |
-| Over 57.5 points | $0 | $41 | 0% | 2 |
-| Over 30.5 points | $25 | $1 | 96% | 2 |
-| Over 33.5 points | $0 | $1 | 0% | 1 |
 
 ## Tampa Bay vs Atlanta: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 43.5 points | $141 | $1,178 | 11% | 2 |
-| Over 42.5 points | $101 | $290 | 26% | 10 |
-| Over 44.5 points | $22 | $290 | 7% | 2 |
-| Over 21.5 points | $1 | $0 | 100% | 1 |
+| Over 42.5 points | $68 | $1,545 | 4% | 12 |
+| Over 43.5 points | $0 | $1,178 | 0% | 1 |
+| Over 40.5 points | $0 | $688 | 0% | 3 |
 | Over 48.5 points | $0 | $1 | 0% | 1 |
 | Over 39.5 points | $1 | $0 | 100% | 1 |
 
-## Arizona vs New Orleans: Spread
+## Tennessee vs Las Vegas: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| New Orleans wins by over 6.5 points | $214 | $628 | 25% | 41 |
-| New Orleans wins by over 5.5 points | $523 | $0 | 100% | 5 |
-| New Orleans wins by over 13.5 points | $19 | $0 | 100% | 1 |
-| New Orleans wins by over 3.5 points | $5 | $0 | 100% | 1 |
-| New Orleans wins by over 7.5 points | $0 | $2 | 0% | 1 |
-| New Orleans wins by over 9.5 points | $0 | $1 | 0% | 1 |
-| New Orleans wins by over 10.5 points | $0 | $1 | 0% | 1 |
-| Arizona wins by over 13.5 points | $0 | $0 | 100% | 1 |
-| Arizona wins by over 14.5 points | $0 | $0 | 100% | 1 |
+| Over 50.5 points | $1,282 | $0 | 100% | 9 |
+| Over 51.5 points | $979 | $57 | 95% | 44 |
+| Over 54.5 points | $0 | $49 | 0% | 1 |
+| Over 52.5 points | $30 | $5 | 86% | 4 |
+| Over 53.5 points | $34 | $0 | 100% | 1 |
+| Over 69.5 points | $30 | $0 | 100% | 1 |
+| Over 49.5 points | $29 | $0 | 100% | 1 |
+| Over 60.5 points | $14 | $0 | 100% | 2 |
+| Over 63.5 points | $6 | $0 | 100% | 3 |
+| Over 45.5 points | $1 | $0 | 100% | 1 |
 
-## Los Angeles C vs Miami: Total Points
+## Washington vs Minnesota: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 41.5 points | $420 | $319 | 57% | 19 |
-| Over 35.5 points | $231 | $0 | 100% | 2 |
-| Over 32.5 points | $134 | $24 | 85% | 5 |
-| Over 42.5 points | $77 | $5 | 94% | 3 |
-| Over 39.5 points | $53 | $0 | 100% | 1 |
-| Over 44.5 points | $19 | $0 | 100% | 1 |
-| Over 38.5 points | $1 | $0 | 100% | 2 |
-| Over 47.5 points | $0 | $1 | 0% | 1 |
+| Over 42.5 points | $695 | $1,099 | 39% | 29 |
+| Over 43.5 points | $5 | $378 | 1% | 4 |
+| Over 46.5 points | $0 | $46 | 0% | 6 |
+| Over 37.5 points | $44 | $0 | 100% | 3 |
+| Over 52.5 points | $14 | $1 | 95% | 2 |
+| Over 58.5 points | $0 | $2 | 0% | 1 |
+
+## Los Angeles C vs Miami: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Los Angeles C wins by over 4.5 points | $612 | $356 | 63% | 44 |
+| Los Angeles C wins by over 6.5 points | $511 | $227 | 69% | 11 |
+| Los Angeles C wins by over 3.5 points | $204 | $19 | 92% | 14 |
+| Miami wins by over 1.5 points | $40 | $0 | 100% | 4 |
+| Los Angeles C wins by over 2.5 points | $31 | $2 | 93% | 6 |
+| Los Angeles C wins by over 20.5 points | $3 | $0 | 100% | 1 |
+| Miami wins by over 2.5 points | $0 | $1 | 0% | 1 |
+| Los Angeles C wins by over 7.5 points | $0 | $1 | 0% | 1 |
 
 ## Cleveland vs Baltimore: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 38.5 points | $479 | $123 | 80% | 4 |
+| Over 39.5 points | $560 | $132 | 81% | 2 |
+| Over 38.5 points | $425 | $123 | 78% | 3 |
 | Over 22.5 points | $287 | $0 | 100% | 3 |
-| Over 41.5 points | $74 | $170 | 30% | 14 |
+| Over 41.5 points | $76 | $131 | 37% | 15 |
 | Over 19.5 points | $121 | $0 | 100% | 2 |
 | Over 40.5 points | $0 | $23 | 0% | 2 |
 | Over 46.5 points | $0 | $1 | 0% | 1 |
 | Over 37.5 points | $1 | $0 | 100% | 1 |
-| Over 31.5 points | $0 | $0 | 100% | 1 |
 
-## Arizona vs New Orleans: Total Points
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Over 45.5 points | $470 | $4 | 99% | 9 |
-| Over 42.5 points | $53 | $0 | 100% | 3 |
-| Over 41.5 points | $49 | $0 | 100% | 3 |
-| Over 44.5 points | $19 | $1 | 93% | 2 |
-| Over 46.5 points | $17 | $0 | 100% | 1 |
-| Over 43.5 points | $5 | $0 | 100% | 1 |
-| Over 50.5 points | $0 | $1 | 0% | 1 |
-
-## New England vs New York J: Total Points
+## Tampa Bay vs Atlanta: Spread
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 41.5 points | $261 | $83 | 76% | 19 |
-| Over 46.5 points | $0 | $30 | 0% | 2 |
-| Over 43.5 points | $0 | $30 | 1% | 2 |
-| Over 49.5 points | $0 | $30 | 0% | 1 |
-| Over 40.5 points | $24 | $0 | 100% | 1 |
-| Over 52.5 points | $4 | $15 | 20% | 2 |
-| Over 39.5 points | $10 | $0 | 100% | 2 |
-| Over 61.5 points | $7 | $0 | 100% | 1 |
-| Over 37.5 points | $1 | $0 | 100% | 1 |
+| Tampa Bay wins by over 2.5 points | $710 | $208 | 77% | 35 |
+| Tampa Bay wins by over 3.5 points | $306 | $312 | 49% | 14 |
+| Tampa Bay wins by over 9.5 points | $0 | $327 | 0% | 4 |
+| Tampa Bay wins by over 7.5 points | $0 | $5 | 0% | 1 |
+| Tampa Bay wins by over 20.5 points | $4 | $0 | 100% | 3 |
+| Atlanta wins by over 7.5 points | $0 | $1 | 0% | 1 |
+| Atlanta wins by over 5.5 points | $0 | $1 | 0% | 1 |
+| Tampa Bay wins by over 6.5 points | $0 | $1 | 0% | 1 |
+
+## Cincinnati vs Indianapolis: Total Points
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Over 53.5 points | $1,043 | $322 | 76% | 60 |
+| Over 60.5 points | $191 | $4 | 98% | 4 |
+| Over 42.5 points | $61 | $0 | 100% | 1 |
+| Over 54.5 points | $0 | $48 | 0% | 2 |
+| Over 72.5 points | $48 | $0 | 100% | 3 |
+| Over 48.5 points | $41 | $0 | 100% | 2 |
+| Over 57.5 points | $0 | $41 | 0% | 2 |
+| Over 30.5 points | $25 | $1 | 96% | 2 |
+| Over 36.5 points | $3 | $0 | 100% | 1 |
+| Over 69.5 points | $0 | $2 | 0% | 2 |
+
+## Arizona vs New Orleans: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| New Orleans wins by over 6.5 points | $261 | $976 | 21% | 42 |
+| New Orleans wins by over 5.5 points | $548 | $7 | 99% | 6 |
+| New Orleans wins by over 13.5 points | $19 | $0 | 100% | 1 |
+| New Orleans wins by over 7.5 points | $0 | $7 | 0% | 2 |
+| New Orleans wins by over 3.5 points | $5 | $0 | 100% | 1 |
+| New Orleans wins by over 9.5 points | $0 | $3 | 0% | 2 |
+| New Orleans wins by over 10.5 points | $0 | $1 | 0% | 1 |
+| Arizona wins by over 13.5 points | $0 | $0 | 100% | 1 |
+
+## Los Angeles C vs Miami: Total Points
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Over 41.5 points | $285 | $800 | 26% | 20 |
+| Over 35.5 points | $231 | $0 | 100% | 2 |
+| Over 42.5 points | $5 | $122 | 4% | 5 |
+| Over 32.5 points | $0 | $24 | 0% | 1 |
+| Over 44.5 points | $19 | $0 | 100% | 1 |
+| Over 47.5 points | $0 | $1 | 0% | 1 |
+| Over 38.5 points | $1 | $0 | 100% | 1 |
 
 ## New York G vs Detroit: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 50.5 points | $135 | $194 | 41% | 21 |
-| Over 47.5 points | $53 | $0 | 100% | 1 |
+| Over 50.5 points | $212 | $96 | 69% | 29 |
+| Over 49.5 points | $162 | $2 | 99% | 3 |
 | Over 48.5 points | $8 | $0 | 100% | 1 |
-| Over 61.5 points | $6 | $0 | 100% | 1 |
-| Over 49.5 points | $0 | $2 | 0% | 1 |
-| Over 52.5 points | $0 | $0 | 0% | 1 |
+| Over 61.5 points | $0 | $0 | 100% | 1 |
+
+## Arizona vs New Orleans: Total Points
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Over 45.5 points | $432 | $2 | 100% | 6 |
+| Over 46.5 points | $17 | $0 | 100% | 1 |
+| Over 50.5 points | $0 | $1 | 0% | 1 |
+| Over 41.5 points | $1 | $0 | 100% | 1 |
+| Over 43.5 points | $0 | $0 | 100% | 1 |
 
 ## Carolina vs Pittsburgh: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
-| Over 42.5 points | $108 | $134 | 45% | 24 |
-| Over 37.5 points | $1 | $48 | 2% | 3 |
-| Over 43.5 points | $0 | $30 | 0% | 2 |
-| Over 31.5 points | $0 | $26 | 0% | 2 |
-| Over 40.5 points | $15 | $0 | 100% | 1 |
-| Over 49.5 points | $5 | $0 | 100% | 1 |
+| Over 42.5 points | $62 | $96 | 39% | 15 |
+| Over 31.5 points | $0 | $119 | 0% | 8 |
+| Over 37.5 points | $1 | $73 | 1% | 3 |
+| Over 40.5 points | $15 | $0 | 100% | 2 |
+| Over 44.5 points | $14 | $0 | 100% | 1 |
 | Over 46.5 points | $0 | $1 | 0% | 1 |
 | Over 41.5 points | $0 | $0 | 0% | 1 |
+
+## New England vs New York J: Total Points
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Over 41.5 points | $253 | $65 | 80% | 19 |
+| Over 40.5 points | $10 | $0 | 100% | 1 |
+| Over 52.5 points | $0 | $1 | 0% | 1 |
+| Over 46.5 points | $0 | $1 | 0% | 1 |
+| Over 37.5 points | $1 | $0 | 100% | 1 |
+
+## Baltimore vs Cincinnati: Spread
+
+| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
+|---|---|---|---|---|
+| Cincinnati wins by over 4.5 points | $19 | $0 | 100% | 3 |
+| Cincinnati wins by over 7.5 points | $10 | $0 | 100% | 1 |
+| Cincinnati wins by over 5.5 points | $0 | $5 | 0% | 1 |
+| Cincinnati wins by over 16.5 points | $1 | $0 | 100% | 1 |
 
 ## Baltimore vs Cincinnati: Total Points
 
 | rung | $ YES-takers | $ NO-takers | YES $ share | trades |
 |---|---|---|---|---|
 | Over 50.5 points | $0 | $11 | 0% | 2 |
-
-## Baltimore vs Cincinnati: Spread
-
-| rung | $ YES-takers | $ NO-takers | YES $ share | trades |
-|---|---|---|---|---|
-| Cincinnati wins by over 5.5 points | $0 | $5 | 0% | 1 |
-| Cincinnati wins by over 4.5 points | $1 | $0 | 100% | 1 |
-| Cincinnati wins by over 16.5 points | $1 | $0 | 100% | 1 |
 
