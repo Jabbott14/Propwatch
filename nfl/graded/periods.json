@@ -72283,5 +72283,574 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 118,
+     "away": -144
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 106,
+     "away": -130
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 106,
+     "away": -130
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 106,
+     "away": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -144,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 112,
+     "under": -138
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -138,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "home": -138,
+     "away": 112
+    },
+    "odds": {
+     "home": -138,
+     "away": 112
+    },
+    "open": -152,
+    "open_odds": {
+     "home": -152,
+     "away": 124
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 14
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "home": -152,
+     "away": 124
+    },
+    "odds": {
+     "home": -152,
+     "away": 124
+    },
+    "open": -152,
+    "open_odds": {
+     "home": -152,
+     "away": 124
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 112,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0,
+    "pin": 19.5,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 20.0,
+    "pin_lim": 3000,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_value": "home"
+    },
+    "move": 1.0,
+    "pin": -3.0,
+    "pin_lim": 30000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -125
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -3.0,
+    "pin_lim": 5000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 2.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "home",
+    "line": -2.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -118,
+     "under": -108
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 8.5,
+    "pin_lim": 2000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -118,
+     "under": -108
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -118,
+     "under": -108
+    },
+    "calls": {},
+    "pin": 8.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 1.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -115
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T0423Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -115
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
  }
 ]
