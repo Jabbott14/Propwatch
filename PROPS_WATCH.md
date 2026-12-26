@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T15:57Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T16:01Z by `props.py` in GitHub Actions. No Claude session.
 
 15448 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
@@ -20,13 +20,11 @@ Generated 2026-12-26T15:57Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (20)
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 1.5 (198)  pin O/U 1.5/1.5  lim 500  17 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 1.5 (-270)  pin O/U 1.5/1.5  lim 500  17 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Under  93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  16 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Over   93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 10.5 (126)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 10.5 (-162)  pin O/U None/None  lim None  15 chg
+## MOVING (16)
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 1.5 (205)  pin O/U 1.5/1.5  lim 500  18 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 1.5 (-280)  pin O/U 1.5/1.5  lim 500  18 chg
+   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 10.5 (124)  pin O/U None/None  lim None  16 chg
+   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 10.5 (-160)  pin O/U None/None  lim None  16 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -9.5 (-108)  pin O/U None/None  lim None  13 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 9.5 (-112)  pin O/U None/None  lim None  13 chg
    Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 26.5 (-110)  pin O/U None/None  lim None  12 chg
@@ -37,15 +35,13 @@ Generated 2026-12-26T15:57Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Indianapolis  Total Points                   Under                  51.5 (-105) -> 54.5 (-115)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Over                   7.5 (-106) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Under                  7.5 (-120) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
-   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Over     33.5 (-113) -> 36.5 (-111)  pin O/U None/None  lim None  4 chg
-   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Under    33.5 (-113) -> 36.5 (-115)  pin O/U None/None  lim None  4 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Over     9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Under    9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (666)
+## RETRACED (672)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
