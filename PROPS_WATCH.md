@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T09:31Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T10:31Z by `props.py` in GitHub Actions. No Claude session.
 
 15401 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
@@ -17,9 +17,8 @@ Generated 2026-12-26T09:31Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Ove 37.5 (-114) -> 49.5 (-113)  pin O/U 49.5/49.5  lim 1000  7 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Und 37.5 (-114) -> 49.5 (-113)  pin O/U 49.5/49.5  lim 1000  7 chg
+## PIN LEADING (0)
+   none
 
 ## MOVING (28)
    Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 75.5 (-113)  pin O/U None/None  lim None  14 chg
