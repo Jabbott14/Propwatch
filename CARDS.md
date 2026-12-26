@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-26T17:35Z
+Generated 2026-12-26T17:53Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-26T17:35Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 35
+open: 37
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
@@ -65,6 +65,7 @@ open: 35
   2026-12-27T01:00  PIN-GAP    2026-12-26-nfl-WAS@MIN-total-over              Over 42.5 (-115)
   2026-12-27T01:00  LEAN       2026-12-22-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +275
   2026-12-27T01:00  LEAN       2026-12-23-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +270
+  2026-12-27T01:00  LEAN       2026-12-26-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +265
   2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
   2026-12-27T18:00  PIN-GAP    2026-12-26-nfl-NE@NYJ-spread-home              New York Jets -2.5 (-120)
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
@@ -75,6 +76,7 @@ open: 35
   2026-12-27T18:00  LEAN       2026-12-24-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
   2026-12-27T18:00  LEAN       2026-12-24-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +130
   2026-12-27T18:00  LEAN       2026-12-25-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -158
+  2026-12-27T18:00  LEAN       2026-12-26-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +132
   2026-12-27T18:00  LEAN       2026-12-26-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +138
   2026-12-27T18:00  CONVICTION 2026-12-26-nfl-TB@ATL-total-under              Under 41.5 (-110)
   2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
