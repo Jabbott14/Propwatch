@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T17:54:11.749693+00:00",
+ "fetched": "2026-12-26T18:51:32.627366+00:00",
  "n": 800,
  "rows": [
   {
@@ -1494,7 +1494,7 @@
    "team": "Cleveland Browns",
    "player": "Quincy Williams",
    "pos": "LB",
-   "status": "Questionable",
+   "status": "Active",
    "detail": "Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports.",
    "date": "2026-12-25T19:44Z"
   },
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Christian Gonzalez",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets.",
+   "date": "2026-12-26T18:17Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Reggie Gilliam",
    "pos": "FB",
    "status": "Out",
@@ -4390,14 +4398,6 @@
    "team": "New England Patriots",
    "player": "Darius Muasau",
    "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-19T20:19Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Matt Pryor",
-   "pos": "OT",
    "status": "Active",
    "detail": null,
    "date": "2026-12-19T20:19Z"
