@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T13:57Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T14:59Z by `props.py` in GitHub Actions. No Claude session.
 
 15448 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
@@ -20,29 +20,35 @@ Generated 2026-12-26T13:57Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (18)
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 9.5 (-158)  pin O/U None/None  lim None  14 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 9.5 (124)  pin O/U None/None  lim None  14 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -8.5 (-115)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 8.5 (-105)  pin O/U None/None  lim None  12 chg
-   Washington Commanders @ Minnesota  4th Quarter Total              Over                   10.5 (-102) -> 10.5 (-116)  pin O/U None/None  lim None  9 chg
-   Washington Commanders @ Minnesota  4th Quarter Total              Under                  10.5 (-120) -> 10.5 (-106)  pin O/U None/None  lim None  9 chg
-   Carolina Panthers @ Pittsburgh Ste Chuba Hubbard - Rushing + Rece Chuba Hubbard Over     109.5 (-114) -> 104.5 (-115)  pin O/U None/None  lim None  9 chg
-   Carolina Panthers @ Pittsburgh Ste Chuba Hubbard - Rushing + Rece Chuba Hubbard Under    109.5 (-114) -> 104.5 (-113)  pin O/U None/None  lim None  9 chg
-   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Over                   7.5 (-106) -> 7.5 (-113)  pin O/U None/None  lim None  8 chg
-   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Under                  7.5 (-120) -> 7.5 (-113)  pin O/U None/None  lim None  8 chg
-   Washington Commanders @ Minnesota  1st Half Total                 Over                   21.5 (-110) -> 21.5 (-115)  pin O/U None/None  lim None  5 chg
-   Washington Commanders @ Minnesota  1st Half Total                 Under                  21.5 (-110) -> 21.5 (-105)  pin O/U None/None  lim None  5 chg
+## MOVING (22)
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 1.5 (198)  pin O/U 1.5/1.5  lim 500  17 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 1.5 (-270)  pin O/U 1.5/1.5  lim 500  17 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -9.5 (-108)  pin O/U None/None  lim None  13 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 9.5 (-112)  pin O/U None/None  lim None  13 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 26.5 (-110)  pin O/U None/None  lim None  12 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Under                  26.5 (-110) -> 26.5 (-110)  pin O/U None/None  lim None  12 chg
+   Cincinnati Bengals @ Indianapolis  Total Points                   Over                   51.5 (-115) -> 54.5 (-105)  pin O/U None/None  lim None  9 chg
+   Cincinnati Bengals @ Indianapolis  Total Points                   Under                  51.5 (-105) -> 54.5 (-115)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Over                   7.5 (-106) -> 7.5 (-108)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Under                  7.5 (-120) -> 7.5 (-118)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Over                   7.5 (-106) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Under                  7.5 (-120) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Over                   21.5 (-110) -> 21.5 (-105)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Under                  21.5 (-110) -> 21.5 (-115)  pin O/U None/None  lim None  6 chg
    Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Over      241.5 (-114) -> 244.5 (-113)  pin O/U 241.5/241.5  lim 1000  3 chg
    Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Under     241.5 (-114) -> 244.5 (-113)  pin O/U 241.5/241.5  lim 1000  3 chg
    Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Over    46.5 (-114) -> 48.5 (-113)  pin O/U 46.5/46.5  lim 1000  3 chg
    Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   46.5 (-114) -> 48.5 (-113)  pin O/U 46.5/46.5  lim 1000  3 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing Y Anthony Richardson Ove 198.5 (-114) -> 196.5 (-113)  pin O/U 198.5/198.5  lim 1000  3 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing Y Anthony Richardson Und 198.5 (-114) -> 196.5 (-113)  pin O/U 198.5/198.5  lim 1000  3 chg
+   San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Over     9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
+   San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Under    9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (2)
+## HELD, JUICE DRIFTING (4)
    Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Over       1.5 (-138) -> 1.5 (-122)  pin O/U 1.5/1.5  lim 500  4 chg
    Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Under      1.5 (104) -> 1.5 (-108)  pin O/U 1.5/1.5  lim 500  4 chg
+   Cincinnati Bengals @ Indianapolis  Chase Brown - Total Receptions Chase Brown Over       3.5 (-108) -> 3.5 (112)  pin O/U 3.5/3.5  lim 500  4 chg
+   Cincinnati Bengals @ Indianapolis  Chase Brown - Total Receptions Chase Brown Under      3.5 (-122) -> 3.5 (-148)  pin O/U 3.5/3.5  lim 500  4 chg
 
 ## RETRACED (668)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
