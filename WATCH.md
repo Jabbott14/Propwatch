@@ -1,41 +1,41 @@
 # Propwatch watch
 
-Generated 2026-12-26T13:57Z by `watch.py`.
+Generated 2026-12-26T14:58Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-26T13:57Z
+PROPWATCH WATCH   2026-12-26T14:58Z
 ====================================================================================
 
-## BROKEN — the number moved AGAINST heavy public money  (4)
+## BROKEN — the number moved AGAINST heavy public money  (3)
    the setup. Only visible because the prior state was recorded.
 
-   TB@ATL     total   over   public  77%/ 61% (entry 84%/85%)  42.5 (-115) -> 41.5 (-110) [held 85/347s, line 85/347s]  =  -3.9pp (line -2.8 price -1.1)  Pin 41 $3,000  books 41/41.5  8,759 bets  2026-12-27 18:00Z
-   CAR@PIT    spread  CAR    public  71%/ 72% (entry 68%/66%)  -3 (-110) -> -3 (-105) [held 316/347s, line 347/347s]  =  -1.2pp (line +0.0 price -1.2)  Pin -3 $20,000  books -3.5/-3  17,337 bets  2026-12-27 18:00Z
-   WAS@MIN    spread  MIN    public  69%/ 70% (entry 72%/83%)  -6.5 (-120) -> -7 (-108) [held 329/347s, line 329/347s]  =  -1.2pp (line +1.4 price -2.6)  Pin -7.5 $50,000  books -7/-6.5  27,979 bets  2026-12-27 01:00Z
-   CIN@IND    total   over   public  66%/ 57% (entry 73%/82%)  53.5 (-115) -> 53.5 (-106) [held 34/347s, line 347/347s]  =  -2.0pp (line +0.0 price -2.0)  Pin 53.5 $5,000  books 53.5  36,133 bets  2026-12-26 21:30Z
+   TB@ATL     total   over   public  76%/ 61% (entry 84%/85%)  42.5 (-115) -> 41.5 (-110) [held 88/350s, line 88/350s]  =  -3.9pp (line -2.8 price -1.1)  Pin 41 $5,000  books 41/41.5  8,850 bets  2026-12-27 18:00Z
+   CAR@PIT    spread  CAR    public  71%/ 72% (entry 68%/66%)  -3 (-110) -> -3 (-105) [held 319/350s, line 350/350s]  =  -1.2pp (line +0.0 price -1.2)  Pin -3 $30,000  books -3.5/-3  17,513 bets  2026-12-27 18:00Z
+   WAS@MIN    spread  MIN    public  69%/ 70% (entry 72%/83%)  -6.5 (-120) -> -7 (-108) [held 332/350s, line 332/350s]  =  -1.2pp (line +1.4 price -2.6)  Pin -7.5 $75,000  books -7/-6.5  29,237 bets  2026-12-27 01:00Z
 
-## LOADED — one-way money, number still on its opener  (9)
+## LOADED — one-way money, number still on its opener  (10)
    nothing has happened yet. Where to look, not what to bet.
 
-   NE@NYJ     spread  NE     public  88%/ 90% (entry 83%/92%)  2.5 (-104) -> 2.5 (+100) [held 341/347s, line 347/347s]  =  -1.0pp (line +0.0 price -1.0)  Pin 3 $20,000  books 2.5/3  17,584 bets  2026-12-27 18:00Z
-   NE@NYJ     total   over   public  85%/ 81% (entry 83%/84%)  40.5 (-115) -> 40.5 (-115) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41 $3,000  books 41/41.5  17,584 bets  2026-12-27 18:00Z
-   CLE@BAL    spread  CLE    public  85%/ 89% (entry 82%/83%)  3 (-110) -> 3 (-110) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $30,000  books 2.5/3  15,403 bets  2026-12-27 18:00Z
-   SF@KC      total   over   public  82%/ 84% (entry 76%/77%)  47.5 (-104) -> 47.5 (-104) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 47 $3,000  books 46.5/47/47.5  16,903 bets  2026-12-27 21:25Z
-   CLE@BAL    total   over   public  81%/ 76% (entry 82%/78%)  41.5 (-105) -> 41.5 (-105) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41.5 $3,000  books 40.5/41/41.5  15,403 bets  2026-12-27 18:00Z
-   CAR@PIT    total   over   public  79%/ 67% (entry 85%/72%)  42.5 (-115) -> 42.5 (-115) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43 $3,000  books 42.5/43  17,337 bets  2026-12-27 18:00Z
-   NYG@DET    spread  DET    public  74%/ 80% (entry 69%/72%)  -5.5 (-115) -> -5.5 (-115) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin -6 $30,000  books -6  10,778 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
-   TEN@LV     total   over   public  67%/ 73% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $5,000  books 51.5/52  16,080 bets  2026-12-27 21:05Z
-   NYG@DET    total   over   public  67%/ 73% (entry 82%/80%)  49.5 (-115) -> 49.5 (-115) [held 347/347s, line 347/347s]  =  +0.0pp (line +0.0 price +0.0)  Pin 50 $5,000  books 49.5/50/50.5  10,778 bets  2026-12-29 01:15Z
+   NE@NYJ     spread  NE     public  88%/ 90% (entry 83%/92%)  2.5 (-104) -> 2.5 (+100) [held 344/350s, line 350/350s]  =  -1.0pp (line +0.0 price -1.0)  Pin 3 $20,000  books 2.5/3  17,781 bets  2026-12-27 18:00Z
+   NE@NYJ     total   over   public  85%/ 81% (entry 83%/84%)  40.5 (-115) -> 40.5 (-115) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41 $3,000  books 41/41.5  17,781 bets  2026-12-27 18:00Z
+   CLE@BAL    spread  CLE    public  85%/ 89% (entry 82%/83%)  3 (-110) -> 3 (-110) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $30,000  books 2.5/3  15,534 bets  2026-12-27 18:00Z
+   CLE@BAL    total   over   public  81%/ 76% (entry 82%/78%)  41.5 (-105) -> 41.5 (-105) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41.5 $3,000  books 40.5/41/41.5  15,534 bets  2026-12-27 18:00Z
+   SF@KC      total   over   public  81%/ 83% (entry 76%/77%)  47.5 (-104) -> 47.5 (-104) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 47 $3,000  books 46.5/47/47.5  17,105 bets  2026-12-27 21:25Z
+   CAR@PIT    total   over   public  79%/ 67% (entry 85%/72%)  42.5 (-115) -> 42.5 (-115) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43 $5,000  books 42.5/43  17,513 bets  2026-12-27 18:00Z
+   NYG@DET    spread  DET    public  74%/ 80% (entry 69%/72%)  -5.5 (-115) -> -5.5 (-115) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin -6 $30,000  books -6  10,859 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   NYG@DET    total   over   public  67%/ 73% (entry 82%/80%)  49.5 (-115) -> 49.5 (-115) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 50 $5,000  books 49.5/50/50.5  10,859 bets  2026-12-29 01:15Z
+   CIN@IND    total   over   public  66%/ 61% (entry 73%/82%)  53.5 (-115) -> 53.5 (-115) [held 2/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 54.5 $10,000  books 53.5/54/54.5  38,021 bets  2026-12-26 21:30Z
+   TEN@LV     total   over   public  66%/ 73% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 350/350s, line 350/350s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $5,000  books 51.5/52  16,226 bets  2026-12-27 21:05Z
 
 ## FOLLOWED — the number moved WITH the public  (5)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   CIN@IND    spread  CIN    public  84%/ 87% (entry 74%/77%)  -7.5 (+100) -> -8.5 (-115) [held 8/347s, line 11/347s]  =  +6.2pp (line +2.8 price +3.5)  Pin -10 $50,000  books -9.5/-9  36,133 bets  2026-12-26 21:30Z
-   ARI@NO     total   over   public  83%/ 83% (entry 81%/72%)  44.5 (-110) -> 44.5 (-115) [held 275/347s, line 347/347s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44.5 $3,000  books 44.5/45/45.5  9,213 bets  2026-12-27 18:00Z
-   LAC@MIA    total   over   public  73%/ 71% (entry 77%/85%)  41.5 (-105) -> 41.5 (-110) [held 314/347s, line 347/347s]  =  +1.2pp (line +0.0 price +1.2)  Pin 41.5 $3,000  books 41.5/42/42.5  8,229 bets  2026-12-27 18:00Z
-   WAS@MIN    total   over   public  72%/ 65% (entry 79%/69%)  42.5 (-110) -> 42.5 (-115) [held 29/347s, line 347/347s]  =  +1.1pp (line +0.0 price +1.1)  Pin 43 $5,000  books 42.5/43  27,979 bets  2026-12-27 01:00Z
-   JAC@DAL    total   over   public  65%/ 73% (entry 65%/74%)  54.5 (-110) -> 55.5 (-105) [held 157/347s, line 157/347s]  =  +1.6pp (line +2.8 price -1.2)  Pin 55 $3,000  books 54.5/55/55.5  14,055 bets  2026-12-28 01:20Z
+   CIN@IND    spread  CIN    public  83%/ 87% (entry 74%/77%)  -7.5 (+100) -> -9.5 (-108) [held 2/350s, line 2/350s]  =  +7.4pp (line +5.5 price +1.9)  Pin -10 $75,000  books -9.5/-9  38,021 bets  2026-12-26 21:30Z
+   ARI@NO     total   over   public  83%/ 83% (entry 81%/72%)  44.5 (-110) -> 44.5 (-115) [held 278/350s, line 350/350s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44.5 $5,000  books 44.5/45/45.5  9,284 bets  2026-12-27 18:00Z
+   LAC@MIA    total   over   public  73%/ 71% (entry 77%/85%)  41.5 (-105) -> 41.5 (-110) [held 317/350s, line 350/350s]  =  +1.2pp (line +0.0 price +1.2)  Pin 41.5 $5,000  books 41.5/42/42.5  8,274 bets  2026-12-27 18:00Z
+   WAS@MIN    total   over   public  71%/ 66% (entry 79%/69%)  42.5 (-110) -> 42.5 (-115) [held 32/350s, line 350/350s]  =  +1.1pp (line +0.0 price +1.1)  Pin 43 $10,000  books 42.5/43  29,237 bets  2026-12-27 01:00Z
+   JAC@DAL    total   over   public  65%/ 73% (entry 65%/74%)  54.5 (-110) -> 55.5 (-105) [held 160/350s, line 160/350s]  =  +1.6pp (line +2.8 price -1.2)  Pin 55 $5,000  books 54.5/55/55.5  14,202 bets  2026-12-28 01:20Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
@@ -67,10 +67,9 @@ that opened before our first snapshot shows less movement than it really had.
    back, and the limit. A retrace means the move is spent and you would be
    buying the wrong end of it. No rows matched is evidence about the JOIN first.
 
-   TB@ATL     total   bet under (public on over)  6 changes over 2026-12-23T0006Z -> 2026-12-25T2129Z; path 42.5 -> 42.5 -> 42.5 -> 42.5 -> 41 -> 41; extreme 41; now 41; limit $3,000; still at its extreme, held 2 change(s)
+   TB@ATL     total   bet under (public on over)  7 changes over 2026-12-23T0006Z -> 2026-12-26T1427Z; path 42.5 -> 42.5 -> 42.5 -> 42.5 -> 41 -> 41 -> 41; extreme 41; now 41; limit $5,000; still at its extreme, held 3 change(s)
    CAR@PIT    spread  bet PIT   (public on CAR)  4 changes over 2026-12-23T0006Z -> 2026-12-25T1843Z; path 3 -> 3 -> 3 -> 3; extreme 3; now 3; limit $20,000; Pinnacle has NOT moved toward this side
    WAS@MIN    spread  bet WAS   (public on MIN)  4 changes over 2026-12-23T0006Z -> 2026-12-26T1325Z; path 7 -> 7 -> 7.5 -> 7.5; extreme 7; now 7.5; limit $50,000; RETRACED 0.5 off the extreme — a round trip is a finished move
-   CIN@IND    total   bet under (public on over)  17 changes over 2026-12-23T0006Z -> 2026-12-26T1356Z; path ... 53.5 -> 53.5 -> 52 -> 53.5 -> 53.5 -> 53.5 -> 53.5 -> 53.5; extreme 52; now 53.5; limit $5,000; RETRACED 1.5 off the extreme — a round trip is a finished move
 
 ------------------------------------------------------------------------------------
 ```
