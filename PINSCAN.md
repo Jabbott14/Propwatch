@@ -1,22 +1,22 @@
 # Pinnacle scan
 
-Generated 2026-12-26 14:07 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-26 14:17 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| FANDUEL BEHIND FRESH | 12-26T21:30 | Cincinnati Bengals @ Indianapolis Colts | Cincinnati Bengals -8.5 (-115) | -7.5 -> -10 | $50,000 | +1.5 | 0.2h ago |
-| FANDUEL BEHIND FRESH | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Over 42.5 (-115) | 41.5 -> 43 | $5,000 | +0.5 | 0.7h ago |
-| FANDUEL BEHIND FRESH | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Minnesota Vikings -7 (-108) | -7 -> -7.5 | $50,000 | +0.5 | 0.7h ago |
-| FANDUEL BEHIND FRESH | 12-27T18:00 | New England Patriots @ New York Jets | New York Jets -2.5 (-120) | -2.5 -> -3 | $20,000 | +0.5 | 0.5h ago |
-| FANDUEL BEHIND | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Under 41.5 (-110) | 42.5 -> 41 | $3,000 | +0.5 | 16.6h ago |
-| FANDUEL BEHIND | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-115) | -5.5 -> -6 | $30,000 | +0.5 | 41.1h ago |
-| FD caught up | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Over 41.5 (-105) | 40.5 -> 41.5 | $3,000 | +0 | 8.6h ago |
-| FD caught up | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens -3 (-110) | -2.5 -> -3 | $30,000 | +0 | 8.6h ago |
-| FD caught up | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | New Orleans Saints -6.5 (-110) | -6 -> -6.5 | $20,000 | +0 | 71.0h ago |
-| FD caught up | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Tampa Bay Buccaneers ML -172 | -153 -> -172 | $10,000 | +0.0pp | 16.9h ago |
-| FD caught up | 12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 55.5 (-105) | 54 -> 55 | $3,000 | -0.5 | 62.0h ago |
-| SPENT (retraced) | 12-27T18:00 | New England Patriots @ New York Jets | New York Jets ML -146 | -126 -> -152 | $10,000 | +1.0pp | 0.5h ago |
-| SPENT (retraced) | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens ML -158 | -148 -> -171 | $20,000 | +1.9pp | 8.6h ago |
-| SPENT (retraced) | 12-26T21:30 | Cincinnati Bengals @ Indianapolis Colts | Cincinnati Bengals ML -510 | -326 -> -396 | $30,000 | -3.8pp | 0.2h ago |
-| SPENT (retraced) | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +134 | +151 -> +138 | $20,000 | -0.7pp | 8.6h ago |
+| FANDUEL BEHIND FRESH | 12-26T21:30 | Cincinnati Bengals @ Indianapolis Colts | Cincinnati Bengals -8.5 (-115) | -7.5 -> -10 | $50,000 | +1.5 | 0.4h ago |
+| FANDUEL BEHIND FRESH | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Over 42.5 (-115) | 41.5 -> 43 | $5,000 | +0.5 | 0.9h ago |
+| FANDUEL BEHIND FRESH | 12-27T01:00 | Washington Commanders @ Minnesota Vikings | Minnesota Vikings -7 (-108) | -7 -> -7.5 | $50,000 | +0.5 | 0.9h ago |
+| FANDUEL BEHIND FRESH | 12-27T18:00 | New England Patriots @ New York Jets | New York Jets -2.5 (-120) | -2.5 -> -3 | $20,000 | +0.5 | 0.7h ago |
+| FANDUEL BEHIND | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Under 41.5 (-110) | 42.5 -> 41 | $3,000 | +0.5 | 16.8h ago |
+| FANDUEL BEHIND | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-115) | -5.5 -> -6 | $30,000 | +0.5 | 41.2h ago |
+| FD caught up | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Over 41.5 (-105) | 40.5 -> 41.5 | $3,000 | +0 | 8.7h ago |
+| FD caught up | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens -3 (-110) | -2.5 -> -3 | $30,000 | +0 | 8.7h ago |
+| FD caught up | 12-27T18:00 | Arizona Cardinals @ New Orleans Saints | New Orleans Saints -6.5 (-110) | -6 -> -6.5 | $20,000 | +0 | 71.2h ago |
+| FD caught up | 12-27T18:00 | Tampa Bay Buccaneers @ Atlanta Falcons | Tampa Bay Buccaneers ML -172 | -153 -> -172 | $10,000 | +0.0pp | 17.1h ago |
+| FD caught up | 12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 55.5 (-105) | 54 -> 55 | $3,000 | -0.5 | 62.1h ago |
+| SPENT (retraced) | 12-27T18:00 | New England Patriots @ New York Jets | New York Jets ML -146 | -126 -> -152 | $10,000 | +1.0pp | 0.7h ago |
+| SPENT (retraced) | 12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens ML -158 | -148 -> -171 | $20,000 | +1.9pp | 8.7h ago |
+| SPENT (retraced) | 12-26T21:30 | Cincinnati Bengals @ Indianapolis Colts | Cincinnati Bengals ML -510 | -326 -> -396 | $30,000 | -3.8pp | 0.4h ago |
+| SPENT (retraced) | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +134 | +151 -> +138 | $20,000 | -0.7pp | 8.7h ago |
