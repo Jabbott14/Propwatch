@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-26T10:35Z
+Generated 2026-12-26T10:36Z
 
 ```
 
@@ -33,10 +33,10 @@ Generated 2026-12-26T10:35Z
   moneyline                        26-50  -7.17u  ROI -9.4%  hit 34.2%  n=76  (break-even ~varies by price)
   half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23  (break-even ~52.4%)
   player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12  (break-even ~52.4%)
-  td scorer                        9-6  +5.40u  ROI +36.0%  hit 60.0%  n=15  (break-even ~varies by price)
+  td scorer                        9-8  +3.40u  ROI +20.0%  hit 52.9%  n=17  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       20-19  -0.81u  ROI -2.1%  hit 51.3%  n=39
-  LEAN                             72-94  -2.86u  ROI -1.7%  hit 43.4%  n=166
+  LEAN                             72-96  -4.86u  ROI -2.9%  hit 42.9%  n=168
   PIN-GAP                          25-21  -0.60u  ROI -1.3%  hit 54.3%  n=46
 -- NFL — distinct plays (first entry per game/market/side; 97 re-quotes folded) --
   total                            19-18  -0.89u  ROI -2.4%  hit 51.4%  n=37
@@ -44,19 +44,17 @@ Generated 2026-12-26T10:35Z
   moneyline                        13-22  -0.14u  ROI -0.4%  hit 37.1%  n=35
   half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23
   player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12
-  td scorer                        9-6  +5.40u  ROI +36.0%  hit 60.0%  n=15
+  td scorer                        9-8  +3.40u  ROI +20.0%  hit 52.9%  n=17
   CONVICTION                       9-9  -0.71u  ROI -3.9%  hit 50.0%  n=18
-  LEAN                             51-59  +3.34u  ROI +3.0%  hit 46.4%  n=110
+  LEAN                             51-61  +1.34u  ROI +1.2%  hit 45.5%  n=112
   PIN-GAP                          17-17  -3.33u  ROI -9.8%  hit 50.0%  n=34
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 37
+open: 35
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
-  2026-12-26T01:15  LEAN       2026-12-25-nfl-LAR@SEA-prop_anytime_td-yes-cooper-kupp Cooper Kupp Anytime TD (+360)
-  2026-12-26T01:15  LEAN       2026-12-25-nfl-LAR@SEA-prop_anytime_td-yes-kyren-williams Kyren Williams Anytime TD (+280)
   2026-12-26T01:15  LEAN       2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold Sam Darnold Under 227.5 Passing Yds (-113)
   2026-12-26T21:30  PIN-GAP    2026-12-25-nfl-CIN@IND-spread-away             Cincinnati Bengals -7.5 (-110)
   2026-12-26T21:30  PIN-GAP    2026-12-26-nfl-CIN@IND-spread-away             Cincinnati Bengals -7.5 (-115)

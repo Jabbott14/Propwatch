@@ -16779,9 +16779,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Cooper Kupp anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-LAR@SEA-prop_anytime_td-yes-kyren-williams",
@@ -16800,9 +16802,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Kyren Williams anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 01:51 UTC",
+ "generated": "2026-12-26 10:35 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -1086,20 +1086,20 @@
    "timing": "close",
    "hypothesis": "base_home",
    "market": "moneyline",
-   "W": 15,
+   "W": 16,
    "L": 17,
    "P": 1,
-   "units": -7.609
+   "units": -7.121
   },
   {
    "half": "FORWARD",
    "timing": "close",
    "hypothesis": "base_home",
    "market": "spread",
-   "W": 18,
+   "W": 19,
    "L": 15,
    "P": 0,
-   "units": 1.543
+   "units": 2.413
   },
   {
    "half": "FORWARD",
@@ -1107,19 +1107,19 @@
    "hypothesis": "base_over",
    "market": "total",
    "W": 20,
-   "L": 13,
+   "L": 14,
    "P": 0,
-   "units": 5.159
+   "units": 4.159
   },
   {
    "half": "FORWARD",
    "timing": "close",
    "hypothesis": "base_under",
    "market": "total",
-   "W": 13,
+   "W": 14,
    "L": 20,
    "P": 0,
-   "units": -8.321
+   "units": -7.451
   },
   {
    "half": "FORWARD",
@@ -1146,10 +1146,10 @@
    "timing": "close",
    "hypothesis": "consensus_3",
    "market": "total",
-   "W": 5,
+   "W": 6,
    "L": 7,
    "P": 0,
-   "units": -2.626
+   "units": -1.756
   },
   {
    "half": "FORWARD",
@@ -1176,10 +1176,10 @@
    "timing": "close",
    "hypothesis": "consensus_4",
    "market": "total",
-   "W": 4,
+   "W": 5,
    "L": 5,
    "P": 0,
-   "units": -1.535
+   "units": -0.665
   },
   {
    "half": "FORWARD",
@@ -1197,9 +1197,9 @@
    "hypothesis": "fade65+pin",
    "market": "moneyline",
    "W": 4,
-   "L": 11,
+   "L": 12,
    "P": 0,
-   "units": -4.92
+   "units": -5.92
   },
   {
    "half": "FORWARD",
@@ -1216,10 +1216,10 @@
    "timing": "close",
    "hypothesis": "fade65+pin",
    "market": "total",
-   "W": 6,
+   "W": 7,
    "L": 5,
    "P": 0,
-   "units": 0.284
+   "units": 1.153
   },
   {
    "half": "FORWARD",
@@ -1227,9 +1227,9 @@
    "hypothesis": "fade65+sharp10",
    "market": "moneyline",
    "W": 3,
-   "L": 8,
+   "L": 9,
    "P": 0,
-   "units": 0.44
+   "units": -0.56
   },
   {
    "half": "FORWARD",
@@ -1257,9 +1257,9 @@
    "hypothesis": "fade65+sharp10+pin",
    "market": "moneyline",
    "W": 1,
-   "L": 5,
+   "L": 6,
    "P": 0,
-   "units": -3.62
+   "units": -4.62
   },
   {
    "half": "FORWARD",
@@ -1287,9 +1287,9 @@
    "hypothesis": "fade_public_65",
    "market": "moneyline",
    "W": 8,
-   "L": 19,
+   "L": 20,
    "P": 1,
-   "units": -2.09
+   "units": -3.09
   },
   {
    "half": "FORWARD",
@@ -1306,10 +1306,10 @@
    "timing": "close",
    "hypothesis": "fade_public_65",
    "market": "total",
-   "W": 13,
+   "W": 14,
    "L": 15,
    "P": 0,
-   "units": -3.321
+   "units": -2.451
   },
   {
    "half": "FORWARD",
@@ -1317,9 +1317,9 @@
    "hypothesis": "fade_public_75",
    "market": "moneyline",
    "W": 8,
-   "L": 18,
+   "L": 19,
    "P": 1,
-   "units": -1.09
+   "units": -2.09
   },
   {
    "half": "FORWARD",
@@ -1336,10 +1336,10 @@
    "timing": "close",
    "hypothesis": "fade_public_75",
    "market": "total",
-   "W": 8,
+   "W": 9,
    "L": 8,
    "P": 0,
-   "units": -0.736
+   "units": 0.134
   },
   {
    "half": "FORWARD",
@@ -1356,10 +1356,10 @@
    "timing": "close",
    "hypothesis": "follow_move_under",
    "market": "total",
-   "W": 6,
+   "W": 7,
    "L": 7,
    "P": 0,
-   "units": -1.756
+   "units": -0.886
   },
   {
    "half": "FORWARD",
@@ -1376,10 +1376,10 @@
    "timing": "close",
    "hypothesis": "pin_gap_0.5",
    "market": "total",
-   "W": 2,
+   "W": 3,
    "L": 1,
    "P": 0,
-   "units": 0.711
+   "units": 1.58
   },
   {
    "half": "FORWARD",
@@ -1406,20 +1406,20 @@
    "timing": "close",
    "hypothesis": "pin_move_under",
    "market": "total",
-   "W": 6,
+   "W": 7,
    "L": 6,
    "P": 0,
-   "units": -0.716
+   "units": 0.153
   },
   {
    "half": "FORWARD",
    "timing": "close",
    "hypothesis": "pin_rlm_under",
    "market": "total",
-   "W": 3,
+   "W": 4,
    "L": 2,
    "P": 0,
-   "units": 0.596
+   "units": 1.465
   },
   {
    "half": "FORWARD",
@@ -1436,20 +1436,20 @@
    "timing": "close",
    "hypothesis": "rlm_quiet_under",
    "market": "total",
-   "W": 5,
+   "W": 6,
    "L": 7,
    "P": 0,
-   "units": -2.626
+   "units": -1.756
   },
   {
    "half": "FORWARD",
    "timing": "close",
    "hypothesis": "rlm_under",
    "market": "total",
-   "W": 6,
+   "W": 7,
    "L": 7,
    "P": 0,
-   "units": -1.756
+   "units": -0.886
   },
   {
    "half": "FORWARD",
@@ -1476,10 +1476,10 @@
    "timing": "close",
    "hypothesis": "rlmq_pin",
    "market": "total",
-   "W": 2,
+   "W": 3,
    "L": 0,
    "P": 0,
-   "units": 1.703
+   "units": 2.572
   },
   {
    "half": "FORWARD",
@@ -1496,10 +1496,10 @@
    "timing": "close",
    "hypothesis": "rlmr_pin",
    "market": "total",
-   "W": 1,
+   "W": 2,
    "L": 0,
    "P": 0,
-   "units": 0.833
+   "units": 1.703
   },
   {
    "half": "FORWARD",
@@ -1507,9 +1507,9 @@
    "hypothesis": "sharp10+pin",
    "market": "moneyline",
    "W": 1,
-   "L": 5,
+   "L": 6,
    "P": 0,
-   "units": -3.62
+   "units": -4.62
   },
   {
    "half": "FORWARD",
@@ -1537,9 +1537,9 @@
    "hypothesis": "sharp_buy_10",
    "market": "moneyline",
    "W": 5,
-   "L": 9,
+   "L": 10,
    "P": 0,
-   "units": 2.28
+   "units": 1.28
   },
   {
    "half": "FORWARD",
@@ -1567,9 +1567,9 @@
    "hypothesis": "sharp_buy_15",
    "market": "moneyline",
    "W": 3,
-   "L": 3,
+   "L": 4,
    "P": 0,
-   "units": 1.86
+   "units": 0.86
   },
   {
    "half": "FORWARD",
@@ -1616,20 +1616,20 @@
    "timing": "early",
    "hypothesis": "base_home",
    "market": "moneyline",
-   "W": 15,
+   "W": 16,
    "L": 17,
    "P": 1,
-   "units": -7.53
+   "units": -7.03
   },
   {
    "half": "FORWARD",
    "timing": "early",
    "hypothesis": "base_home",
    "market": "spread",
-   "W": 19,
+   "W": 20,
    "L": 14,
    "P": 0,
-   "units": 3.219
+   "units": 4.128
   },
   {
    "half": "FORWARD",
@@ -1637,19 +1637,19 @@
    "hypothesis": "base_over",
    "market": "total",
    "W": 20,
-   "L": 13,
+   "L": 14,
    "P": 0,
-   "units": 5.73
+   "units": 4.73
   },
   {
    "half": "FORWARD",
    "timing": "early",
    "hypothesis": "base_under",
    "market": "total",
-   "W": 13,
+   "W": 14,
    "L": 20,
    "P": 0,
-   "units": -8.228
+   "units": -7.319
   },
   {
    "half": "FORWARD",
@@ -1687,9 +1687,9 @@
    "hypothesis": "fade65+pin",
    "market": "moneyline",
    "W": 3,
-   "L": 7,
+   "L": 8,
    "P": 0,
-   "units": -2.9
+   "units": -3.9
   },
   {
    "half": "FORWARD",
@@ -1717,9 +1717,9 @@
    "hypothesis": "fade65+sharp10",
    "market": "moneyline",
    "W": 3,
-   "L": 4,
+   "L": 5,
    "P": 1,
-   "units": -0.24
+   "units": -1.24
   },
   {
    "half": "FORWARD",
@@ -1737,9 +1737,9 @@
    "hypothesis": "fade65+sharp10+pin",
    "market": "moneyline",
    "W": 1,
-   "L": 0,
+   "L": 1,
    "P": 0,
-   "units": 1.42
+   "units": 0.42
   },
   {
    "half": "FORWARD",
@@ -1757,9 +1757,9 @@
    "hypothesis": "fade_public_65",
    "market": "moneyline",
    "W": 9,
-   "L": 19,
+   "L": 20,
    "P": 1,
-   "units": -1.68
+   "units": -2.68
   },
   {
    "half": "FORWARD",
@@ -1776,10 +1776,10 @@
    "timing": "early",
    "hypothesis": "fade_public_65",
    "market": "total",
-   "W": 11,
+   "W": 12,
    "L": 15,
    "P": 0,
-   "units": -4.971
+   "units": -4.062
   },
   {
    "half": "FORWARD",
@@ -1787,9 +1787,9 @@
    "hypothesis": "fade_public_75",
    "market": "moneyline",
    "W": 8,
-   "L": 18,
+   "L": 19,
    "P": 1,
-   "units": -1.78
+   "units": -2.78
   },
   {
    "half": "FORWARD",
@@ -1806,10 +1806,10 @@
    "timing": "early",
    "hypothesis": "fade_public_75",
    "market": "total",
-   "W": 5,
+   "W": 6,
    "L": 6,
    "P": 0,
-   "units": -1.407
+   "units": -0.498
   },
   {
    "half": "FORWARD",
@@ -1897,9 +1897,9 @@
    "hypothesis": "sharp10+pin",
    "market": "moneyline",
    "W": 1,
-   "L": 1,
+   "L": 2,
    "P": 0,
-   "units": 0.42
+   "units": -0.58
   },
   {
    "half": "FORWARD",
@@ -1927,9 +1927,9 @@
    "hypothesis": "sharp_buy_10",
    "market": "moneyline",
    "W": 5,
-   "L": 6,
+   "L": 7,
    "P": 1,
-   "units": -0.33
+   "units": -1.33
   },
   {
    "half": "FORWARD",
@@ -1937,9 +1937,9 @@
    "hypothesis": "sharp_buy_10",
    "market": "spread",
    "W": 5,
-   "L": 3,
+   "L": 4,
    "P": 0,
-   "units": 1.483
+   "units": 0.483
   },
   {
    "half": "FORWARD",
@@ -1967,9 +1967,9 @@
    "hypothesis": "sharp_buy_15",
    "market": "spread",
    "W": 3,
-   "L": 0,
+   "L": 1,
    "P": 0,
-   "units": 2.705
+   "units": 1.705
   },
   {
    "half": "FORWARD",
