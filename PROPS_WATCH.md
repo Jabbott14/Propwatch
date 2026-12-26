@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T16:01Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T17:04Z by `props.py` in GitHub Actions. No Claude session.
 
-15448 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
+15692 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,14 +17,21 @@ Generated 2026-12-26T16:01Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (0)
-   none
+## PIN LEADING (4)
+   Cincinnati Bengals @ Indianapolis  Seth McGowan - Rushing Yds     Seth McGowan Over      24.5 (-114) -> 21.5 (-113)  pin O/U 21.5/21.5  lim 500  6 chg
+   Cincinnati Bengals @ Indianapolis  Seth McGowan - Rushing Yds     Seth McGowan Under     24.5 (-114) -> 21.5 (-113)  pin O/U 21.5/21.5  lim 500  6 chg
+   Cincinnati Bengals @ Indianapolis  Chase Brown - Rushing Yds      Chase Brown Over       54.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 1000  3 chg
+   Cincinnati Bengals @ Indianapolis  Chase Brown - Rushing Yds      Chase Brown Under      54.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 1000  3 chg
 
-## MOVING (16)
+## MOVING (36)
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 1.5 (205)  pin O/U 1.5/1.5  lim 500  18 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 1.5 (-280)  pin O/U 1.5/1.5  lim 500  18 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Under  93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  18 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Over   93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  17 chg
    Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 10.5 (124)  pin O/U None/None  lim None  16 chg
    Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 10.5 (-160)  pin O/U None/None  lim None  16 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 74.5 (-115)  pin O/U None/None  lim None  15 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 74.5 (-113)  pin O/U None/None  lim None  14 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -9.5 (-108)  pin O/U None/None  lim None  13 chg
    Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 9.5 (-112)  pin O/U None/None  lim None  13 chg
    Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 26.5 (-110)  pin O/U None/None  lim None  12 chg
@@ -35,13 +42,45 @@ Generated 2026-12-26T16:01Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Indianapolis  Total Points                   Under                  51.5 (-105) -> 54.5 (-115)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Over                   7.5 (-106) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Under                  7.5 (-120) -> 8.5 (-113)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Over 26.5 (-114) -> 32.5 (-113)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Unde 26.5 (-114) -> 32.5 (-113)  pin O/U None/None  lim None  8 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Over   62.5 (-114) -> 56.5 (-113)  pin O/U 57.5/57.5  lim 1000  6 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Under  62.5 (-114) -> 56.5 (-113)  pin O/U 57.5/57.5  lim 1000  6 chg
+   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Over     33.5 (-113) -> 38.5 (-111)  pin O/U None/None  lim None  6 chg
+   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Under    33.5 (-113) -> 38.5 (-115)  pin O/U None/None  lim None  6 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Receiving Yds   Tyler Warren Over      42.5 (-114) -> 46.5 (-113)  pin O/U 44.5/44.5  lim 1000  4 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Receiving Yds   Tyler Warren Under     42.5 (-114) -> 46.5 (-113)  pin O/U 44.5/44.5  lim 1000  4 chg
+   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing Yds    Samaje Perine Over     22.5 (-114) -> 26.5 (-113)  pin O/U 24.5/24.5  lim 500  4 chg
+   Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing Yds    Samaje Perine Under    22.5 (-114) -> 26.5 (-113)  pin O/U 24.5/24.5  lim 500  4 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Over    28.5 (-114) -> 26.5 (-113)  pin O/U 28.5/28.5  lim 500  3 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Under   28.5 (-114) -> 26.5 (-113)  pin O/U 28.5/28.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Over     9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Under    9.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ollie Gordon II - Receiving Yd Ollie Gordon II Over   10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ollie Gordon II - Receiving Yd Ollie Gordon II Under  10.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ollie Gordon II - Rushing + Re Ollie Gordon II Over   72.5 (-113) -> 71.5 (-113)  pin O/U None/None  lim None  2 chg
+   Los Angeles Chargers @ Miami Dolph Ollie Gordon II - Rushing + Re Ollie Gordon II Under  72.5 (-115) -> 71.5 (-115)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (17)
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      T.J. Hockenson         0 (200) -> 0 (160)  pin O/U None/None  lim None  11 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Samaje Perine to recor 0 (1000) -> 0 (600)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Total Rece Chigoziem Okonkwo Over 3.5 (134) -> 3.5 (-122)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Total Rece Chigoziem Okonkwo Unde 3.5 (-180) -> 3.5 (-108)  pin O/U None/None  lim None  8 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Passing TDs  Trevor Lawrence Over   1.5 (-162) -> 1.5 (-210)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Passing TDs  Trevor Lawrence Under  1.5 (122) -> 1.5 (154)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Dak Prescott           0 (320) -> 0 (410)  pin O/U None/None  lim None  6 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Samaje Perine to recor 0 (1300) -> 0 (750)  pin O/U None/None  lim None  5 chg
+   Los Angeles Chargers @ Miami Dolph Any Time Touchdown Scorer      Jaylen Wright          0 (500) -> 0 (750)  pin O/U None/None  lim None  4 chg
+   Los Angeles Chargers @ Miami Dolph Any Time Touchdown Scorer      Kaytron Allen          0 (500) -> 0 (1200)  pin O/U None/None  lim None  4 chg
+   Jacksonville Jaguars @ Dallas Cowb To Score 2+ Touchdowns         Javonte Williams       0 (290) -> 0 (240)  pin O/U None/None  lim None  3 chg
+   Los Angeles Chargers @ Miami Dolph 1st MIA Dolphins TD Scorer     Kaytron Allen          0 (1100) -> 0 (2500)  pin O/U None/None  lim None  3 chg
+   Los Angeles Chargers @ Miami Dolph 1st MIA Dolphins TD Scorer     Jaylen Wright          0 (1100) -> 0 (1700)  pin O/U None/None  lim None  3 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Over      4.5 (-130) -> 4.5 (-148)  pin O/U 4.5/4.5  lim 1000  2 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Under     4.5 (-102) -> 4.5 (112)  pin O/U 4.5/4.5  lim 1000  2 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Las Vegas Defense      0 (600) -> 0 (800)  pin O/U None/None  lim None  2 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Tennessee Defense      0 (600) -> 0 (800)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (672)
+## RETRACED (668)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
