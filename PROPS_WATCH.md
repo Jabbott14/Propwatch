@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T23:02Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T23:58Z by `props.py` in GitHub Actions. No Claude session.
 
-16224 FanDuel prop/period markets tracked this week; 540 joined to a Pinnacle number.
+16335 FanDuel prop/period markets tracked this week; 538 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -28,60 +28,56 @@ Generated 2026-12-26T23:02Z by `props.py` in GitHub Actions. No Claude session.
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Un 37.5 (-114) -> 42.5 (-113)  pin O/U 41.5/41.5  lim 250  4 chg
    Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Over      241.5 (-114) -> 244.5 (-113)  pin O/U 245.5/245.5  lim 2000  3 chg
    Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Under     241.5 (-114) -> 244.5 (-113)  pin O/U 245.5/245.5  lim 2000  3 chg
-   Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Over    46.5 (-114) -> 48.5 (-113)  pin O/U 48.5/48.5  lim 1000  3 chg
-   Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   46.5 (-114) -> 48.5 (-113)  pin O/U 48.5/48.5  lim 1000  3 chg
+   Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Over    46.5 (-114) -> 48.5 (-113)  pin O/U 48.5/48.5  lim 3000  3 chg
+   Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   46.5 (-114) -> 48.5 (-113)  pin O/U 48.5/48.5  lim 3000  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 4.5 (120)  pin O/U 4.5/4.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 4.5 (-160)  pin O/U 4.5/4.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 58.5 (-113)  pin O/U 57.5/57.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 53.5 (-114) -> 58.5 (-113)  pin O/U 57.5/57.5  lim 250  3 chg
 
-## MOVING (54)
-   Cincinnati Bengals @ Indianapolis  4th Quarter Total              Over                   14.5 (-110) -> 15.5 (-118)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-115) -> 12.5 (-112)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-111) -> 12.5 (-118)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Total              Under                  14.5 (-110) -> 15.5 (-112)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Spread                Indianapolis Colts     2.5 (100) -> 2.5 (-110)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Spread                Cincinnati Bengals     -2.5 (-120) -> -2.5 (-122)  pin O/U None/None  lim None  22 chg
-   Cincinnati Bengals @ Indianapolis  Total Points                   Over                   51.5 (-115) -> 62.5 (-136)  pin O/U None/None  lim None  21 chg
-   Cincinnati Bengals @ Indianapolis  Total Points                   Under                  51.5 (-105) -> 62.5 (102)  pin O/U None/None  lim None  21 chg
+## MOVING (50)
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing TDs       Joe Burrow Over        2.5 (-154) -> 3.5 (164)  pin O/U 2.5/2.5  lim 2000  58 chg
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing TDs       Joe Burrow Under       2.5 (116) -> 3.5 (-225)  pin O/U 2.5/2.5  lim 2000  58 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half CIN Bengals Total Poi Over                   14.5 (108) -> 20.5 (-220)  pin O/U None/None  lim None  46 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half CIN Bengals Total Poi Under                  14.5 (-138) -> 20.5 (162)  pin O/U None/None  lim None  46 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Spread             Cincinnati Bengals     -1.5 (-102) -> 1.5 (-146)  pin O/U None/None  lim None  42 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Spread             Indianapolis Colts     1.5 (-120) -> -1.5 (110)  pin O/U None/None  lim None  42 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Gould - Total Receptio Anthony Gould Over     2.5 (-122) -> 3.5 (-148)  pin O/U 2.5/2.5  lim 1000  29 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Gould - Total Receptio Anthony Gould Under    2.5 (-108) -> 3.5 (112)  pin O/U 2.5/2.5  lim 1000  29 chg
+   Cincinnati Bengals @ Indianapolis  Tahj Brooks - Rushing Yds      Tahj Brooks Over       12.5 (-113) -> 36.5 (-112)  pin O/U None/None  lim None  28 chg
+   Cincinnati Bengals @ Indianapolis  Tahj Brooks - Rushing Yds      Tahj Brooks Under      12.5 (-113) -> 36.5 (-118)  pin O/U None/None  lim None  28 chg
+   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Total Recep Laquon Treadwell Over  2.5 (-130) -> 1.5 (-154)  pin O/U 2.5/2.5  lim 500  27 chg
+   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Total Recep Laquon Treadwell Under 2.5 (-102) -> 1.5 (116)  pin O/U 2.5/2.5  lim 500  27 chg
+   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Over  32.5 (-114) -> 20.5 (-112)  pin O/U None/None  lim None  26 chg
+   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Under 32.5 (-114) -> 20.5 (-118)  pin O/U None/None  lim None  26 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Receiving Yd Jonathan Taylor Over   25.5 (-114) -> 8.5 (-125)  pin O/U None/None  lim None  26 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Receiving Yd Jonathan Taylor Under  25.5 (-114) -> 8.5 (-106)  pin O/U None/None  lim None  26 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Over      4.5 (-130) -> 6.5 (-102)  pin O/U None/None  lim None  25 chg
+   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Under     4.5 (-102) -> 6.5 (-130)  pin O/U None/None  lim None  25 chg
+   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Over      9.5 (-114) -> 3.5 (188)  pin O/U None/None  lim None  24 chg
+   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Under     9.5 (-114) -> 3.5 (-260)  pin O/U None/None  lim None  24 chg
+   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Over      22.5 (-114) -> 11.5 (194)  pin O/U None/None  lim None  23 chg
+   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Under     22.5 (-114) -> 11.5 (-270)  pin O/U None/None  lim None  23 chg
    Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -1.5 (160)  pin O/U None/None  lim None  20 chg
    Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 1.5 (-215)  pin O/U None/None  lim None  20 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing Yds       Joe Burrow Over        284.5 (-114) -> 204.5 (-114)  pin O/U None/None  lim None  19 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing Yds       Joe Burrow Under       284.5 (-114) -> 204.5 (-114)  pin O/U None/None  lim None  19 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 84.5 (-111)  pin O/U None/None  lim None  17 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 84.5 (-115)  pin O/U None/None  lim None  16 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Over    10.5 (-114) -> 0.5 (140)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Under   10.5 (-114) -> 0.5 (-188)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Gould - Receiving Yds  Anthony Gould Over     32.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Gould - Receiving Yds  Anthony Gould Under    32.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Over      9.5 (-114) -> 3.5 (112)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Under     9.5 (-114) -> 3.5 (-148)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Total Recepti Andrei Iosivas Over    1.5 (178) -> 0.5 (138)  pin O/U 1.5/1.5  lim 1000  14 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Total Recepti Andrei Iosivas Under   1.5 (-245) -> 0.5 (-186)  pin O/U 1.5/1.5  lim 1000  14 chg
-   Cincinnati Bengals @ Indianapolis  Tee Higgins - Total Receptions Tee Higgins Over       4.5 (-130) -> 1.5 (-205)  pin O/U None/None  lim None  14 chg
-   Cincinnati Bengals @ Indianapolis  Tee Higgins - Total Receptions Tee Higgins Under      4.5 (-102) -> 1.5 (152)  pin O/U None/None  lim None  14 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Over      22.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Under     22.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Gould - Total Receptio Anthony Gould Over     2.5 (-122) -> 3.5 (100)  pin O/U 2.5/2.5  lim 1000  13 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Gould - Total Receptio Anthony Gould Under    2.5 (-108) -> 3.5 (-132)  pin O/U 2.5/2.5  lim 1000  13 chg
+   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Over    10.5 (-114) -> 0.5 (188)  pin O/U None/None  lim None  19 chg
+   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Under   10.5 (-114) -> 0.5 (-260)  pin O/U None/None  lim None  19 chg
+   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Total Recepti Andrei Iosivas Over    1.5 (178) -> 0.5 (182)  pin O/U 1.5/1.5  lim 1000  18 chg
+   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Total Recepti Andrei Iosivas Under   1.5 (-245) -> 0.5 (-250)  pin O/U 1.5/1.5  lim 1000  18 chg
+   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Over       4.5 (-114) -> 10.5 (188)  pin O/U None/None  lim None  18 chg
+   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Under      4.5 (-114) -> 10.5 (-260)  pin O/U None/None  lim None  18 chg
+   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Over       0.5 (-125) -> 1.5 (182)  pin O/U 0.5/0.5  lim 500  18 chg
+   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Under      0.5 (-106) -> 1.5 (-250)  pin O/U 0.5/0.5  lim 500  18 chg
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Over        7.5 (-114) -> 0.5 (144)  pin O/U None/None  lim None  15 chg
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Under       7.5 (-114) -> 0.5 (-194)  pin O/U None/None  lim None  15 chg
    Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Over     33.5 (-113) -> 87.5 (-113)  pin O/U None/None  lim None  13 chg
    Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing + Rece Samaje Perine Under    33.5 (-113) -> 87.5 (-113)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Over      4.5 (-130) -> 6.5 (-118)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Tyler Warren - Total Reception Tyler Warren Under     4.5 (-102) -> 6.5 (-112)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Over       4.5 (-114) -> 10.5 (154)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Under      4.5 (-114) -> 10.5 (-210)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Over        7.5 (-114) -> 0.5 (-114)  pin O/U None/None  lim None  11 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Under       7.5 (-114) -> 0.5 (-114)  pin O/U None/None  lim None  11 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Over       0.5 (-125) -> 1.5 (152)  pin O/U 0.5/0.5  lim 500  11 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Under      0.5 (-106) -> 1.5 (-205)  pin O/U 0.5/0.5  lim 500  11 chg
    Cincinnati Bengals @ Indianapolis  Dohnte Meyers - Receiving Yds  Dohnte Meyers Over     6.5 (-114) -> 0.5 (188)  pin O/U None/None  lim None  10 chg
    Cincinnati Bengals @ Indianapolis  Dohnte Meyers - Receiving Yds  Dohnte Meyers Under    6.5 (-114) -> 0.5 (-260)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Over       11.5 (-114) -> 11.5 (-113)  pin O/U 13.5/13.5  lim 500  5 chg
-   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Under      11.5 (-114) -> 11.5 (-113)  pin O/U 13.5/13.5  lim 500  5 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Over      104.5 (-114) -> 108.5 (-113)  pin O/U None/None  lim None  5 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Under     104.5 (-114) -> 108.5 (-113)  pin O/U None/None  lim None  5 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Over      85.5 (-114) -> 88.5 (-113)  pin O/U 87.5/87.5  lim 250  4 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Under     85.5 (-114) -> 88.5 (-113)  pin O/U 87.5/87.5  lim 250  4 chg
+   Washington Commanders @ Minnesota  Spread                         Washington Commanders  6.5 (-105) -> 7.5 (-130)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  Spread                         Minnesota Vikings      -6.5 (-115) -> -7.5 (106)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Over       11.5 (-114) -> 11.5 (-113)  pin O/U 11.5/11.5  lim 1000  5 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Under      11.5 (-114) -> 11.5 (-113)  pin O/U 11.5/11.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Over    37.5 (-114) -> 40.5 (-114)  pin O/U 40.5/40.5  lim 250  3 chg
    New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Under   37.5 (-114) -> 40.5 (-114)  pin O/U 40.5/40.5  lim 250  3 chg
    Tampa Bay Buccaneers @ Atlanta Fal Cade Otton - Receiving Yds     Cade Otton Over        27.5 (-114) -> 25.5 (-113)  pin O/U 27.5/27.5  lim 250  3 chg
@@ -91,69 +87,69 @@ Generated 2026-12-26T23:02Z by `props.py` in GitHub Actions. No Claude session.
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Over    4.5 (-102) -> 5.5 (-102)  pin O/U None/None  lim None  2 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Under   4.5 (-125) -> 5.5 (-125)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (183)
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing TDs       Joe Burrow Over        2.5 (-154) -> 2.5 (194)  pin O/U 2.5/2.5  lim 2000  42 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Passing TDs       Joe Burrow Under       2.5 (116) -> 2.5 (-270)  pin O/U 2.5/2.5  lim 2000  42 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Jonathan Taylor        0 (370) -> 0 (145)  pin O/U None/None  lim None  37 chg
-   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Samaje Perine          0 (1800) -> 0 (850)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Jack Endries           0 (460) -> 0 (1200)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 0.5 (-112)  pin O/U 1.5/1.5  lim 1000  33 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 0.5 (-118)  pin O/U 1.5/1.5  lim 1000  33 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Tyler Warren           0 (1800) -> 0 (5500)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  Moneyline                      Indianapolis Colts     0 (370) -> 0 (320)  pin O/U None/None  lim None  32 chg
-   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Anthony Richardson     0 (360) -> 0 (-140)  pin O/U None/None  lim None  32 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Samaje Perine          0 (340) -> 0 (105)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Seth McGowan           0 (320) -> 0 (490)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Dohnte Meyers          0 (800) -> 0 (2000)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Ja'Marr Chase          0 (1300) -> 0 (15000)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Anthony Gould          0 (420) -> 0 (850)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tahj Brooks            0 (550) -> 0 (1000)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Indianapolis Colts     0 (158) -> 0 (144)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  5th Touchdown Scorer           Samaje Perine          0 (470) -> 0 (460)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner             Indianapolis Colts     0 (134) -> 0 (136)  pin O/U None/None  lim None  29 chg
+## HELD, JUICE DRIFTING (190)
+   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Jonathan Taylor        0 (370) -> 0 (175)  pin O/U None/None  lim None  49 chg
+   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Tyler Warren           0 (1800) -> 0 (8000)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Samaje Perine          0 (1800) -> 0 (8000)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Jack Endries           0 (460) -> 0 (2700)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Indianapolis Colts     0 (158) -> 0 (1500)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Winner             Indianapolis Colts     0 (134) -> 0 (-138)  pin O/U None/None  lim None  44 chg
+   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Anthony Richardson     0 (360) -> 0 (-460)  pin O/U None/None  lim None  44 chg
+   Cincinnati Bengals @ Indianapolis  Moneyline                      Cincinnati Bengals     0 (-480) -> 0 (-10000)  pin O/U None/None  lim None  43 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Winner             Cincinnati Bengals     0 (-164) -> 0 (106)  pin O/U None/None  lim None  43 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 0.5 (182)  pin O/U 1.5/1.5  lim 1000  43 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 0.5 (-250)  pin O/U 1.5/1.5  lim 1000  43 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Samaje Perine          0 (470) -> 0 (1200)  pin O/U None/None  lim None  43 chg
+   Cincinnati Bengals @ Indianapolis  Moneyline                      Indianapolis Colts     0 (370) -> 0 (1700)  pin O/U None/None  lim None  42 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Seth McGowan           0 (320) -> 0 (750)  pin O/U None/None  lim None  42 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Anthony Gould          0 (420) -> 0 (1200)  pin O/U None/None  lim None  42 chg
+   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Samaje Perine          0 (340) -> 0 (410)  pin O/U None/None  lim None  41 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Dohnte Meyers          0 (800) -> 0 (5500)  pin O/U None/None  lim None  41 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Cincinnati Bengals     0 (-186) -> 0 (-6000)  pin O/U None/None  lim None  41 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Tee Higgins            0 (400) -> 0 (850)  pin O/U None/None  lim None  41 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (420) -> 0 (100)  pin O/U None/None  lim None  41 chg
+   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Ja'Marr Chase          0 (1300) -> 0 (12500)  pin O/U None/None  lim None  40 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Mitchell Tinsley       0 (1000) -> 0 (6500)  pin O/U None/None  lim None  40 chg
+   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Joe Burrow             0 (-560) -> 0 (370)  pin O/U None/None  lim None  40 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (270) -> 0 (-110)  pin O/U None/None  lim None  40 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Samaje Perine          0 (290) -> 0 (500)  pin O/U None/None  lim None  39 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Winner (3-Way)     Indianapolis Colts     0 (155) -> 0 (-110)  pin O/U None/None  lim None  38 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tyler Warren           0 (200) -> 0 (500)  pin O/U None/None  lim None  38 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tahj Brooks            0 (550) -> 0 (700)  pin O/U None/None  lim None  38 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Joe Burrow             0 (1500) -> 0 (3500)  pin O/U None/None  lim None  38 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (700) -> 0 (500)  pin O/U None/None  lim None  38 chg
+   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Ja'Marr Chase          0 (270) -> 0 (600)  pin O/U None/None  lim None  37 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Joe Burrow             0 (380) -> 0 (3000)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Cam Grandy             0 (3000) -> 0 (7500)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Cincinnati Defense     0 (6000) -> 0 (700)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Ja'Marr Chase          0 (410) -> 0 (1600)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Mike Gesicki           0 (1600) -> 0 (3300)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Cincinnati Defense     0 (8000) -> 0 (1600)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Anthony Gould and Ja'M 0 (430) -> 0 (5000)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (140) -> 0 (-210)  pin O/U None/None  lim None  36 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Laquon Treadwell       0 (330) -> 0 (950)  pin O/U None/None  lim None  35 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (150) -> 0 (-170)  pin O/U None/None  lim None  34 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Anthony Richardson to  0 (900) -> 0 (-110)  pin O/U None/None  lim None  34 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Anthony Richardson and 0 (1200) -> 0 (4500)  pin O/U None/None  lim None  34 chg
+   Cincinnati Bengals @ Indianapolis  Most Receiving Yards           Anthony Gould          0 (1600) -> 0 (135)  pin O/U None/None  lim None  33 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Jonathan Taylor        0 (650) -> 0 (290)  pin O/U None/None  lim None  33 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Passing        Joe Burrow to record 2 0 (-250) -> 0 (-350)  pin O/U None/None  lim None  33 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Ja'Marr Chase and Tyle 0 (350) -> 0 (8000)  pin O/U None/None  lim None  33 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Ja'Marr Chase          0 (250) -> 0 (700)  pin O/U None/None  lim None  32 chg
+   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Seth McGowan           0 (2500) -> 0 (1200)  pin O/U None/None  lim None  32 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Jonathan Taylor, Tee H 0 (550) -> 0 (500)  pin O/U None/None  lim None  32 chg
+   Cincinnati Bengals @ Indianapolis  4th Quarter Winner (3-Way)     Cincinnati Bengals     0 (-135) -> 0 (135)  pin O/U None/None  lim None  31 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tee Higgins            0 (-125) -> 0 (480)  pin O/U None/None  lim None  31 chg
+   Cincinnati Bengals @ Indianapolis  Most Receiving Yards           Tee Higgins            0 (200) -> 0 (3000)  pin O/U None/None  lim None  31 chg
+   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Tahj Brooks            0 (1900) -> 0 (900)  pin O/U None/None  lim None  31 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Anthony Gould, Tee Hig 0 (1800) -> 0 (10000)  pin O/U None/None  lim None  31 chg
+   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Anthony Richardson     0 (1500) -> 0 (500)  pin O/U None/None  lim None  30 chg
+   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Drew Sample            0 (1000) -> 0 (4000)  pin O/U None/None  lim None  30 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (1100) -> 0 (2700)  pin O/U None/None  lim None  30 chg
+   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (1000) -> 0 (180)  pin O/U None/None  lim None  30 chg
    Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Samaje Perine          0 (-175) -> 0 (-130)  pin O/U None/None  lim None  29 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (270) -> 0 (700)  pin O/U None/None  lim None  29 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Spread             Indianapolis Colts     1.5 (-120) -> 2.5 (-120)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Mike Gesicki           0 (2500) -> 0 (550)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Joe Burrow             0 (-560) -> 0 (108)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  3rd CIN Bengals TD Scorer      Samaje Perine          0 (290) -> 0 (230)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Jonathan Taylor        0 (2000) -> 0 (1200)  pin O/U None/None  lim None  27 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Laquon Treadwell       0 (330) -> 0 (750)  pin O/U None/None  lim None  27 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Cincinnati Bengals     0 (-186) -> 0 (-200)  pin O/U None/None  lim None  27 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Anthony Gould and Ja'M 0 (430) -> 0 (1600)  pin O/U None/None  lim None  27 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tyler Warren           0 (200) -> 0 (440)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Total Touchdowns      Under                  3.5 (-190) -> 3.5 (-260)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 26.5 (-124)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (700) -> 0 (2700)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (420) -> 0 (165)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner (3-Way)     Indianapolis Colts     0 (155) -> 0 (165)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Ja'Marr Chase          0 (270) -> 0 (1600)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Mike Gesicki           0 (270) -> 0 (210)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Joe Burrow             0 (380) -> 0 (700)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 9.5 (114)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 9.5 (-152)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Ja'Marr Chase and Tee  0 (470) -> 0 (15000)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (390) -> 0 (850)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Winner                Cincinnati Bengals     0 (-330) -> 0 (-126)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Total Touchdowns      Over                   3.5 (148) -> 3.5 (184)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  5th Touchdown Scorer           Ja'Marr Chase          0 (410) -> 0 (650)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Ja'Marr Chase and Tyle 0 (350) -> 0 (1100)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Tyler Warren to record 0 (3000) -> 0 (410)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  Most Rushing Yards             Samaje Perine          0 (1600) -> 0 (-7000)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Winner                Indianapolis Colts     0 (250) -> 0 (-108)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Winner (3-Way)        Cincinnati Bengals     0 (-250) -> 0 (110)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  3rd CIN Bengals TD Scorer      Tahj Brooks            0 (1900) -> 0 (1900)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Anthony Gould, Tee Hig 0 (1800) -> 0 (12500)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Anthony Richardson to  0 (900) -> 0 (200)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Samaje Perine to recor 0 (4000) -> 0 (-145)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Ja'Marr Chase          0 (-210) -> 0 (160)  pin O/U None/None  lim None  22 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tee Higgins            0 (-125) -> 0 (250)  pin O/U None/None  lim None  22 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (140) -> 0 (-135)  pin O/U None/None  lim None  22 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Anthony Richardson     0 (1500) -> 0 (290)  pin O/U None/None  lim None  21 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Anthony Richardson     0 (185) -> 0 (220)  pin O/U None/None  lim None  21 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Drew Sample            0 (1000) -> 0 (2500)  pin O/U None/None  lim None  21 chg
 
-## RETRACED (690)
+## RETRACED (702)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
@@ -184,6 +180,10 @@ Generated 2026-12-26T23:02Z by `props.py` in GitHub Actions. No Claude session.
    Indianapolis Colts @ Tennessee Tit Cam Ward - Passing TDs         Cam Ward Under         1.5 (-128) -> 2.5 (-580)  pin O/U None/None  lim None  47 chg
    New Orleans Saints @ Tampa Bay Buc Total Points                   Over                   42.5 (-115) -> 48.5 (106)  pin O/U None/None  lim None  47 chg
    New Orleans Saints @ Tampa Bay Buc Total Points                   Under                  42.5 (-105) -> 48.5 (-140)  pin O/U None/None  lim None  47 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-115) -> 7.5 (104)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-111) -> 7.5 (-138)  pin O/U None/None  lim None  45 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -17.5 (-130)  pin O/U None/None  lim None  44 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 17.5 (-102)  pin O/U None/None  lim None  44 chg
    Green Bay Packers @ Chicago Bears  2nd Half Spread                Green Bay Packers      1.5 (-105) -> 10.5 (None)  pin O/U None/None  lim None  44 chg
    Green Bay Packers @ Chicago Bears  2nd Half Spread                Chicago Bears          -1.5 (-115) -> -10.5 (None)  pin O/U None/None  lim None  44 chg
    Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Over       50.5 (-115) -> 68.5 (None)  pin O/U None/None  lim None  44 chg
@@ -210,9 +210,5 @@ Generated 2026-12-26T23:02Z by `props.py` in GitHub Actions. No Claude session.
    Miami Dolphins @ Green Bay Packers Total Points                   Over                   42.5 (-120) -> 35.5 (1000)  pin O/U None/None  lim None  42 chg
    Miami Dolphins @ Green Bay Packers Total Points                   Under                  42.5 (100) -> 35.5 (-4500)  pin O/U None/None  lim None  42 chg
    Jacksonville Jaguars @ Houston Tex Quinn Ewers - Passing Yds      Quinn Ewers Over       179.5 (-113) -> 80.5 (182)  pin O/U None/None  lim None  41 chg
-   Jacksonville Jaguars @ Houston Tex Quinn Ewers - Passing Yds      Quinn Ewers Under      179.5 (-113) -> 80.5 (-250)  pin O/U None/None  lim None  41 chg
-   New Orleans Saints @ Tampa Bay Buc 4th Quarter Spread             New Orleans Saints     1.5 (-124) -> 3.5 (-260)  pin O/U None/None  lim None  41 chg
-   New Orleans Saints @ Tampa Bay Buc 4th Quarter Spread             Tampa Bay Buccaneers   -1.5 (102) -> -3.5 (182)  pin O/U None/None  lim None  41 chg
-   New Orleans Saints @ Tampa Bay Buc Cade Otton - Total Receptions  Cade Otton Over        3.5 (102) -> 2.5 (194)  pin O/U None/None  lim None  41 chg
 
 ```
