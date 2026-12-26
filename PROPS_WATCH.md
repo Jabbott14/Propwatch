@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T09:09Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T09:31Z by `props.py` in GitHub Actions. No Claude session.
 
-15401 FanDuel prop/period markets tracked this week; 0 joined to a Pinnacle number.
+15401 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,16 +17,45 @@ Generated 2026-12-26T09:09Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (0)
-   none
+## PIN LEADING (2)
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Ove 37.5 (-114) -> 49.5 (-113)  pin O/U 49.5/49.5  lim 1000  7 chg
+   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Rushing Y Anthony Richardson Und 37.5 (-114) -> 49.5 (-113)  pin O/U 49.5/49.5  lim 1000  7 chg
 
-## MOVING (0)
-   none
+## MOVING (28)
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 75.5 (-113)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 75.5 (-115)  pin O/U None/None  lim None  13 chg
+   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Over    22.5 (-118) -> 22.5 (-110)  pin O/U None/None  lim None  12 chg
+   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Under   22.5 (-110) -> 22.5 (-118)  pin O/U None/None  lim None  12 chg
+   Washington Commanders @ Minnesota  4th Quarter Total              Over                   10.5 (-102) -> 11.5 (-108)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  4th Quarter Total              Under                  10.5 (-120) -> 11.5 (-112)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  2nd Half MIN Vikings Total Poi Under                  11.5 (-113) -> 12.5 (-113)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jordan Mason - Rushing + Recei Jordan Mason Under     45.5 (-114) -> 51.5 (-115)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Over                   7.5 (-106) -> 8.5 (-113)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  1st Half WAS Commanders Total  Under                  7.5 (-120) -> 8.5 (-113)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  2nd Half MIN Vikings Total Poi Over                   11.5 (-113) -> 12.5 (-113)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Jordan Mason - Rushing + Recei Jordan Mason Over      45.5 (-114) -> 51.5 (-111)  pin O/U None/None  lim None  7 chg
+   Cincinnati Bengals @ Indianapolis  Seth McGowan - Rushing Yds     Seth McGowan Over      24.5 (-114) -> 21.5 (-113)  pin O/U 23.5/23.5  lim 500  6 chg
+   Cincinnati Bengals @ Indianapolis  Seth McGowan - Rushing Yds     Seth McGowan Under     24.5 (-114) -> 21.5 (-113)  pin O/U 23.5/23.5  lim 500  6 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Over        28.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  5 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Under       28.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  5 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Over                   21.5 (-110) -> 22.5 (-110)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Under                  21.5 (-110) -> 22.5 (-110)  pin O/U None/None  lim None  4 chg
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Over        7.5 (-114) -> 8.5 (-113)  pin O/U 7.5/7.5  lim 500  3 chg
+   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Under       7.5 (-114) -> 8.5 (-113)  pin O/U 7.5/7.5  lim 500  3 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Over      257.5 (-114) -> 261.5 (-114)  pin O/U None/None  lim None  3 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Under     257.5 (-114) -> 261.5 (-114)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ Baltimore Raven Jacoby Brissett - Rushing Yds  Jacoby Brissett Over   6.5 (-106) -> 6.5 (-114)  pin O/U 5.5/5.5  lim 250  3 chg
+   Cleveland Browns @ Baltimore Raven Jacoby Brissett - Rushing Yds  Jacoby Brissett Under  6.5 (-122) -> 6.5 (-114)  pin O/U 5.5/5.5  lim 250  3 chg
+   San Francisco 49ers @ Kansas City  Brock Purdy - Rushing Yds      Brock Purdy Over       16.5 (-114) -> 17.5 (-114)  pin O/U 16.5/16.5  lim 250  2 chg
+   San Francisco 49ers @ Kansas City  Brock Purdy - Rushing Yds      Brock Purdy Under      16.5 (-114) -> 17.5 (-114)  pin O/U 16.5/16.5  lim 250  2 chg
+   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Over    10.5 (-114) -> 9.5 (-114)  pin O/U 10.5/10.5  lim 250  2 chg
+   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Under   10.5 (-114) -> 9.5 (-114)  pin O/U 10.5/10.5  lim 250  2 chg
 
-## HELD, JUICE DRIFTING (0)
-   none
+## HELD, JUICE DRIFTING (2)
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Over        2.5 (106) -> 2.5 (-120)  pin O/U 2.5/2.5  lim 250  3 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Under       2.5 (-140) -> 2.5 (-110)  pin O/U 2.5/2.5  lim 250  3 chg
 
-## RETRACED (660)
+## RETRACED (666)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
