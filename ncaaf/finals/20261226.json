@@ -28,5 +28,35 @@
    3,
    10
   ]
+ },
+ "401874418": {
+  "as": 31,
+  "away": "James Madison Dukes",
+  "away_abbr": "JMU",
+  "away_grp": null,
+  "date": "2026-12-26T19:00Z",
+  "h1a": 21,
+  "h1h": 10,
+  "h2a": 10,
+  "h2h": 7,
+  "home": "Pittsburgh Panthers",
+  "home_abbr": "PITT",
+  "home_grp": null,
+  "hs": 17,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   7,
+   14,
+   7,
+   3
+  ],
+  "qh": [
+   0,
+   10,
+   7,
+   0
+  ]
  }
 }
