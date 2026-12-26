@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-26T12:34Z
+Generated 2026-12-26T16:59Z
 
 ```
 
@@ -54,6 +54,7 @@ Generated 2026-12-26T12:34Z
 
 open: 35
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
+  !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
   2026-12-26T01:15  LEAN       2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold Sam Darnold Under 227.5 Passing Yds (-113)
   2026-12-26T21:30  PIN-GAP    2026-12-25-nfl-CIN@IND-spread-away             Cincinnati Bengals -7.5 (-110)
