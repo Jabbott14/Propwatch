@@ -16357,9 +16357,11 @@
   "driver": "pin_gap: Pinnacle 48.5 -> 50 (limit $3,000, 6 changes, last 4.7h ago); FanDuel 49.5 (-114), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "19-21 (40)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-nfl-GB@CHI-moneyline-away",
@@ -16377,9 +16379,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 169",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "19-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-nfl-GB@CHI-moneyline-away",
@@ -16397,9 +16401,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 169",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "19-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-GB@CHI-moneyline-away",
@@ -16417,9 +16423,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 160",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "19-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-moneyline-away",
@@ -16437,9 +16445,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 162",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "19-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-moneyline-away-lean-144",
@@ -16458,9 +16468,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 157",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "19-21",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-prop_anytime_td-yes-christian-watson",
@@ -16542,9 +16554,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 48",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "19-21 (40)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-24-nfl-BUF@DEN-moneyline-home",
@@ -16562,9 +16576,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 153",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+1.1",
-  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record",
+  "final": "24-20",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-BUF@DEN-moneyline-home",
@@ -16582,9 +16598,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 146",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "24-20",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-BUF@DEN-prop_anytime_td-yes-khalil-shakir",
@@ -16830,6 +16848,27 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 39",
   "condition": null,
   "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
+  "id": "2026-12-26-nfl-LAR@SEA-total-under",
+  "given": "2026-12-26T01:00Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "kickoff": "2026-12-26T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "player": null,
+  "pick": "Under 38.5 (-115)",
+  "line": 38.5,
+  "price": -115,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 40.5 -> 38 ($20,000), FanDuel 38.5 behind +0.5; 18% of tickets on under",
+  "condition": null,
+  "units": 0.5,
   "result": null,
   "retrace": null,
   "why_lean": null
@@ -17186,6 +17225,26 @@
   "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
  },
  {
+  "id": "2026-12-26-nfl-NE@NYJ-spread-home",
+  "given": "2026-12-26T01:37Z",
+  "sport": "nfl",
+  "game": "New England Patriots @ New York Jets",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "team": "New York Jets",
+  "pick": "New York Jets -2.5 (-120)",
+  "line": -2.5,
+  "price": -120,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -2.5 -> -3 (limit $10,000, 15 changes, last 4.1h ago); FanDuel -2.5 (-120), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
   "id": "2026-12-22-nfl-TB@ATL-moneyline-home",
   "given": "2026-12-22T19:37Z",
   "sport": "nfl",
@@ -17346,6 +17405,46 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-26-nfl-TB@ATL-moneyline-home",
+  "given": "2026-12-26T01:37Z",
+  "sport": "nfl",
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "kickoff": "2026-12-27T18:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Atlanta Falcons",
+  "pick": "Atlanta Falcons ML +138",
+  "line": null,
+  "price": 138,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 151",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-26-nfl-TB@ATL-total-under",
+  "given": "2026-12-26T01:37Z",
+  "sport": "nfl",
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "kickoff": "2026-12-27T18:00:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 41.5 (-110)",
+  "line": 41.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 41",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-22-nfl-TEN@LV-moneyline-away",
   "given": "2026-12-22T19:37Z",
   "sport": "nfl",
@@ -17444,6 +17543,46 @@
   "result": null,
   "retrace": null,
   "why_lean": null
+ },
+ {
+  "id": "2026-12-26-nfl-SF@KC-moneyline-home",
+  "given": "2026-12-26T01:37Z",
+  "sport": "nfl",
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "kickoff": "2026-12-27T21:25:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Kansas City Chiefs",
+  "pick": "Kansas City Chiefs ML +134",
+  "line": null,
+  "price": 134,
+  "group": "LEAN",
+  "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 133",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-26-nfl-SF@KC-spread-home",
+  "given": "2026-12-26T01:37Z",
+  "sport": "nfl",
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "kickoff": "2026-12-27T21:25:00Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Kansas City Chiefs",
+  "pick": "Kansas City Chiefs +2.5 (+100)",
+  "line": 2.5,
+  "price": 100,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 3",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: spread has no forward record"
  },
  {
   "id": "2026-12-23-nfl-JAX@DAL-total-over",
@@ -17754,26 +17893,5 @@
   "why_lean": "market gate: spread has no forward record",
   "final": "17-13 (home -4)",
   "units_pl": 0.893
- },
- {
-  "id": "2026-12-26-nfl-LAR@SEA-total-under",
-  "given": "2026-12-26T01:00Z",
-  "sport": "nfl",
-  "game": "Los Angeles Rams @ Seattle Seahawks",
-  "kickoff": "2026-12-26T01:15:00Z",
-  "market": "total",
-  "side": "under",
-  "team": null,
-  "player": null,
-  "pick": "Under 38.5 (-115)",
-  "line": 38.5,
-  "price": -115,
-  "group": "PIN-GAP",
-  "driver": "pin_gap: Pinnacle 40.5 -> 38 ($20,000), FanDuel 38.5 behind +0.5; 18% of tickets on under",
-  "condition": null,
-  "units": 0.5,
-  "result": null,
-  "retrace": null,
-  "why_lean": null
  }
 ]
