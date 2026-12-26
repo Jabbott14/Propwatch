@@ -6,19 +6,19 @@
   "regular": 0
  },
  "an_rows": 1824,
- "cycle": 18,
+ "cycle": 21,
  "cycle_sec": 0.5,
  "deferred_events": 0,
- "elapsed_min": 170.0,
+ "elapsed_min": 200.0,
  "errors": [],
  "event_rows": 0,
  "events_with_tabs": 12,
  "gz": {
   "pin": 0,
   "props": 0,
-  "splits": 571
+  "splits": 750
  },
- "gz_kb_total": 0.6,
+ "gz_kb_total": 0.7,
  "keyframe": false,
  "lobby_events": 24,
  "lobby_rows": 204,
@@ -30,9 +30,9 @@
  "rows_written": {
   "pin": 0,
   "props": 0,
-  "splits": 10
+  "splits": 13
  },
- "run_utc": "2026-12-26T01:40:11Z",
+ "run_utc": "2026-12-26T02:10:11Z",
  "tiers": {
   "A": 0,
   "B": 0,
