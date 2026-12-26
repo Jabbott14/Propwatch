@@ -1,41 +1,41 @@
 # Propwatch watch
 
-Generated 2026-12-26T09:31Z by `watch.py`.
+Generated 2026-12-26T10:31Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-26T09:31Z
+PROPWATCH WATCH   2026-12-26T10:31Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (4)
    the setup. Only visible because the prior state was recorded.
 
-   TB@ATL     total   over   public  77%/ 61% (entry 84%/85%)  42.5 (-115) -> 41.5 (-110) [held 58/320s, line 58/320s]  =  -3.9pp (line -2.8 price -1.1)  Pin 41 $3,000  books 41.5  8,577 bets  2026-12-27 18:00Z
-   CAR@PIT    spread  CAR    public  71%/ 72% (entry 68%/66%)  -3 (-110) -> -3 (-105) [held 289/320s, line 320/320s]  =  -1.2pp (line +0.0 price -1.2)  Pin -3 $20,000  books -3.5/-3/-2.5  16,983 bets  2026-12-27 18:00Z
-   WAS@MIN    spread  MIN    public  69%/ 69% (entry 72%/83%)  -6.5 (-120) -> -7 (-108) [held 302/320s, line 302/320s]  =  -1.2pp (line +1.4 price -2.6)  Pin -7.5 $50,000  books -7.5/-7  24,743 bets  2026-12-27 01:00Z
-   CIN@IND    total   over   public  67%/ 67% (entry 73%/82%)  53.5 (-115) -> 53.5 (-106) [held 7/320s, line 320/320s]  =  -2.0pp (line +0.0 price -2.0)  Pin 53.5 $5,000  books 53.5  31,367 bets  2026-12-26 21:30Z
+   TB@ATL     total   over   public  77%/ 61% (entry 84%/85%)  42.5 (-115) -> 41.5 (-110) [held 64/326s, line 64/326s]  =  -3.9pp (line -2.8 price -1.1)  Pin 41 $3,000  books 41.5  8,577 bets  2026-12-27 18:00Z
+   CAR@PIT    spread  CAR    public  71%/ 72% (entry 68%/66%)  -3 (-110) -> -3 (-105) [held 295/326s, line 326/326s]  =  -1.2pp (line +0.0 price -1.2)  Pin -3 $20,000  books -3.5/-3/-2.5  17,019 bets  2026-12-27 18:00Z
+   WAS@MIN    spread  MIN    public  69%/ 69% (entry 72%/83%)  -6.5 (-120) -> -7 (-108) [held 308/326s, line 308/326s]  =  -1.2pp (line +1.4 price -2.6)  Pin -7.5 $50,000  books -7.5/-7  24,930 bets  2026-12-27 01:00Z
+   CIN@IND    total   over   public  67%/ 59% (entry 73%/82%)  53.5 (-115) -> 53.5 (-106) [held 13/326s, line 326/326s]  =  -2.0pp (line +0.0 price -2.0)  Pin 53.5 $5,000  books 53.5  31,690 bets  2026-12-26 21:30Z
 
 ## LOADED — one-way money, number still on its opener  (9)
    nothing has happened yet. Where to look, not what to bet.
 
-   NE@NYJ     spread  NE     public  88%/ 90% (entry 83%/92%)  2.5 (-104) -> 2.5 (+100) [held 314/320s, line 320/320s]  =  -1.0pp (line +0.0 price -1.0)  Pin 3 $20,000  books 2.5/3  17,221 bets  2026-12-27 18:00Z
-   NE@NYJ     total   over   public  85%/ 81% (entry 83%/84%)  40.5 (-115) -> 40.5 (-115) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41 $3,000  books 41/41.5  17,221 bets  2026-12-27 18:00Z
-   CLE@BAL    spread  CLE    public  85%/ 88% (entry 82%/83%)  3 (-110) -> 3 (-110) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $30,000  books 2.5/3  15,156 bets  2026-12-27 18:00Z
-   SF@KC      total   over   public  83%/ 80% (entry 76%/77%)  47.5 (-104) -> 47.5 (-104) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 47 $3,000  books 46.5/47/47.5  16,569 bets  2026-12-27 21:25Z
-   CLE@BAL    total   over   public  82%/ 77% (entry 82%/78%)  41.5 (-105) -> 41.5 (-105) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41.5 $3,000  books 40.5/41/41.5  15,156 bets  2026-12-27 18:00Z
-   CAR@PIT    total   over   public  80%/ 68% (entry 85%/72%)  42.5 (-115) -> 42.5 (-115) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43 $3,000  books 42.5/43  16,983 bets  2026-12-27 18:00Z
-   NYG@DET    spread  DET    public  74%/ 80% (entry 69%/72%)  -5.5 (-115) -> -5.5 (-115) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin -6 $30,000  books -6  10,592 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
-   NYG@DET    total   over   public  68%/ 74% (entry 82%/80%)  49.5 (-115) -> 49.5 (-115) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 50 $5,000  books 49.5/50/50.5  10,592 bets  2026-12-29 01:15Z
-   TEN@LV     total   over   public  67%/ 74% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 320/320s, line 320/320s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $5,000  books 51.5/52  15,822 bets  2026-12-27 21:05Z
+   NE@NYJ     spread  NE     public  88%/ 90% (entry 83%/92%)  2.5 (-104) -> 2.5 (+100) [held 320/326s, line 326/326s]  =  -1.0pp (line +0.0 price -1.0)  Pin 3 $20,000  books 2.5/3  17,246 bets  2026-12-27 18:00Z
+   NE@NYJ     total   over   public  85%/ 81% (entry 83%/84%)  40.5 (-115) -> 40.5 (-115) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41 $3,000  books 41/41.5  17,246 bets  2026-12-27 18:00Z
+   CLE@BAL    spread  CLE    public  85%/ 89% (entry 82%/83%)  3 (-110) -> 3 (-110) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 3 $30,000  books 2.5/3  15,181 bets  2026-12-27 18:00Z
+   CLE@BAL    total   over   public  82%/ 76% (entry 82%/78%)  41.5 (-105) -> 41.5 (-105) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41.5 $3,000  books 40.5/41/41.5  15,181 bets  2026-12-27 18:00Z
+   SF@KC      total   over   public  82%/ 84% (entry 76%/77%)  47.5 (-104) -> 47.5 (-104) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 47 $3,000  books 46.5/47/47.5  16,605 bets  2026-12-27 21:25Z
+   CAR@PIT    total   over   public  80%/ 68% (entry 85%/72%)  42.5 (-115) -> 42.5 (-115) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 43 $3,000  books 42.5/43  17,019 bets  2026-12-27 18:00Z
+   NYG@DET    spread  DET    public  74%/ 80% (entry 69%/72%)  -5.5 (-115) -> -5.5 (-115) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin -6 $30,000  books -6  10,597 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   NYG@DET    total   over   public  68%/ 74% (entry 82%/80%)  49.5 (-115) -> 49.5 (-115) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 50 $5,000  books 49.5/50/50.5  10,597 bets  2026-12-29 01:15Z
+   TEN@LV     total   over   public  67%/ 74% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 326/326s, line 326/326s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $5,000  books 51.5/52  15,852 bets  2026-12-27 21:05Z
 
 ## FOLLOWED — the number moved WITH the public  (5)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   CIN@IND    spread  CIN    public  84%/ 87% (entry 74%/77%)  -7.5 (+100) -> -7.5 (-120) [held 2/320s, line 320/320s]  =  +4.5pp (line +0.0 price +4.5)  Pin -9.5 $50,000  books -8.5  31,367 bets  2026-12-26 21:30Z   <-- FanDuel alone at its number
-   ARI@NO     total   over   public  84%/ 84% (entry 81%/72%)  44.5 (-110) -> 44.5 (-115) [held 248/320s, line 320/320s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44.5 $3,000  books 44.5/45/45.5  9,047 bets  2026-12-27 18:00Z
-   LAC@MIA    total   over   public  74%/ 72% (entry 77%/85%)  41.5 (-105) -> 41.5 (-110) [held 287/320s, line 320/320s]  =  +1.2pp (line +0.0 price +1.2)  Pin 41.5 $3,000  books 41.5/42/42.5  8,077 bets  2026-12-27 18:00Z
-   WAS@MIN    total   over   public  73%/ 65% (entry 79%/69%)  42.5 (-110) -> 42.5 (-115) [held 2/320s, line 320/320s]  =  +1.1pp (line +0.0 price +1.1)  Pin 43 $5,000  books 42.5/43  24,743 bets  2026-12-27 01:00Z
-   JAC@DAL    total   over   public  66%/ 73% (entry 65%/74%)  54.5 (-110) -> 55.5 (-105) [held 130/320s, line 130/320s]  =  +1.6pp (line +2.8 price -1.2)  Pin 55 $3,000  books 54.5/55/55.5  13,772 bets  2026-12-28 01:20Z
+   CIN@IND    spread  CIN    public  84%/ 87% (entry 74%/77%)  -7.5 (+100) -> -7.5 (-120) [held 8/326s, line 326/326s]  =  +4.5pp (line +0.0 price +4.5)  Pin -9.5 $50,000  books -9/-8.5  31,690 bets  2026-12-26 21:30Z
+   ARI@NO     total   over   public  84%/ 84% (entry 81%/72%)  44.5 (-110) -> 44.5 (-115) [held 254/326s, line 326/326s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44.5 $3,000  books 44.5/45/45.5  9,082 bets  2026-12-27 18:00Z
+   LAC@MIA    total   over   public  74%/ 72% (entry 77%/85%)  41.5 (-105) -> 41.5 (-110) [held 293/326s, line 326/326s]  =  +1.2pp (line +0.0 price +1.2)  Pin 41.5 $3,000  books 41.5/42/42.5  8,082 bets  2026-12-27 18:00Z
+   WAS@MIN    total   over   public  73%/ 65% (entry 79%/69%)  42.5 (-110) -> 42.5 (-115) [held 8/326s, line 326/326s]  =  +1.1pp (line +0.0 price +1.1)  Pin 43 $5,000  books 42.5/43  24,930 bets  2026-12-27 01:00Z
+   JAC@DAL    total   over   public  66%/ 73% (entry 65%/74%)  54.5 (-110) -> 55.5 (-105) [held 136/326s, line 136/326s]  =  +1.6pp (line +2.8 price -1.2)  Pin 55 $3,000  books 54.5/55/55.5  13,808 bets  2026-12-28 01:20Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
