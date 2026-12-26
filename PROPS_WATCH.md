@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T12:32Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T12:56Z by `props.py` in GitHub Actions. No Claude session.
 
-15423 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
+15445 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,15 +20,11 @@ Generated 2026-12-26T12:32Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (22)
+## MOVING (18)
+   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 9.5 (-158)  pin O/U None/None  lim None  14 chg
    Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 9.5 (124)  pin O/U None/None  lim None  14 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 9.5 (-160)  pin O/U None/None  lim None  13 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Under  93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  12 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -8.5 (-112)  pin O/U None/None  lim None  11 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 8.5 (-108)  pin O/U None/None  lim None  11 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Over   93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  11 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Over                   26.5 (-110) -> 26.5 (-105)  pin O/U None/None  lim None  10 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Total                 Under                  26.5 (-110) -> 26.5 (-115)  pin O/U None/None  lim None  10 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7.5 (-110) -> -8.5 (-115)  pin O/U None/None  lim None  12 chg
+   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7.5 (-110) -> 8.5 (-105)  pin O/U None/None  lim None  12 chg
    Washington Commanders @ Minnesota  4th Quarter Total              Over                   10.5 (-102) -> 10.5 (-116)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  4th Quarter Total              Under                  10.5 (-120) -> 10.5 (-106)  pin O/U None/None  lim None  9 chg
    Carolina Panthers @ Pittsburgh Ste Chuba Hubbard - Rushing + Rece Chuba Hubbard Over     109.5 (-114) -> 104.5 (-115)  pin O/U None/None  lim None  9 chg
@@ -50,7 +46,7 @@ Generated 2026-12-26T12:32Z by `props.py` in GitHub Actions. No Claude session.
    Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Under      1.5 (104) -> 1.5 (-108)  pin O/U 1.5/1.5  lim 500  4 chg
    Carolina Panthers @ Pittsburgh Ste 1st CAR Panthers TD Scorer     John Metchie III       0 (2500) -> 0 (3000)  pin O/U None/None  lim None  4 chg
 
-## RETRACED (666)
+## RETRACED (668)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Over                   47.5 (-115) -> 40.5 (-178)  pin O/U None/None  lim None  61 chg
    Indianapolis Colts @ Tennessee Tit Total Points                   Under                  47.5 (-105) -> 40.5 (132)  pin O/U None/None  lim None  61 chg
