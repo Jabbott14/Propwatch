@@ -8,7 +8,7 @@
   "vsin": null
  },
  "pin_leagues": [],
- "run_utc": "2026-12-26T04:46:00Z",
+ "run_utc": "2026-12-26T10:06:59Z",
  "tried": [
   {
    "bytes": 293395,
@@ -38,13 +38,13 @@
    "bytes": 2842,
    "kind": "actionnet",
    "score": 0,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261225"
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&date=20261226"
   },
   {
    "bytes": 2842,
    "kind": "actionnet",
    "score": 0,
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261225"
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&division=D1&date=20261226"
   },
   {
    "error": "HTTPError: HTTP Error 403: Forbidden",
