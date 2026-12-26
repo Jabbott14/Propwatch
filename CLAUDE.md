@@ -514,3 +514,14 @@ that shows up in the data is a finding.
 - CBB series must be truncated at tip. Not doing so contaminated 26.7% of series and
   changed 10% of graded closes.
 - Moneyline openers are `[handicap, price]`; index 0 is a literal 0 for a moneyline.
+
+## NCAAF (college football) -- graded automatically from 2026-12-26
+
+`.github/workflows/grade_ncaaf.yml` is `grade_cbb.yml` pointed at `ncaaf/` (the NCAAF collector was
+built from the CBB one and writes the same layout; `ncaaf/fdref.py` is a copy of `cbb/fdref.py`).
+Every 3 hours it writes `ncaaf/SCORECARD.md`, `ncaaf/BOARD.md`, `ncaaf/graded/{games,summary}.json`.
+No session work is needed for a CFB card: read `ncaaf/BOARD.md` exactly as you would `cbb/BOARD.md`.
+The signal rules were chosen on CBB, so EVERY NCAAF game is out-of-sample to them (0 fit / all
+forward). First run 2026-12-26: 99 graded games, 6 finals unmatched. Key numbers 3/7/10/14 apply.
+Same CBB code traps (Pinnacle row field order, truncate at kickoff). Bowl season is sparse; the real
+sample arrives next September.
