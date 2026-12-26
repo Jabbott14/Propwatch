@@ -17754,5 +17754,26 @@
   "why_lean": "market gate: spread has no forward record",
   "final": "17-13 (home -4)",
   "units_pl": 0.893
+ },
+ {
+  "id": "2026-12-26-nfl-LAR@SEA-total-under",
+  "given": "2026-12-26T01:00Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Seattle Seahawks",
+  "kickoff": "2026-12-26T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "player": null,
+  "pick": "Under 38.5 (-115)",
+  "line": 38.5,
+  "price": -115,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 40.5 -> 38 ($20,000), FanDuel 38.5 behind +0.5; 18% of tickets on under",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  }
 ]
