@@ -9,6 +9,11 @@ name: grade-ncaaf
 # It never changes its own rules. Proposals appear on the scorecard once a signal has
 # 30 graded games; a person approves any change.
 on:
+  # GitHub delivers ~10% of schedule events here (claude/propwatch-cron-delivery-defect-2026-12-11.md),
+  # so the grader runs whenever the NCAAF collector finishes; the cron is a backstop.
+  workflow_run:
+    workflows: [collect-ncaaf]
+    types: [completed]
   schedule:
     - cron: "19 */3 * * *"
   workflow_dispatch:
