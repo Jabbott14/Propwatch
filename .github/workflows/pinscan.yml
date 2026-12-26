@@ -26,6 +26,8 @@ jobs:
           fetch-depth: 1
       - name: scan loop (~5h, every 10 min)
         timeout-minutes: 320
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name propwatch
           git config user.email propwatch@users.noreply.github.com
@@ -37,6 +39,15 @@ jobs:
             if ! git diff --staged --quiet; then
               git commit -q -m "pinscan $(date -u +%FT%TZ)"
               for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 7; done
+            fi
+            # 2026-12-26: the NFL collector (public splits + FanDuel lines) is meant to run hourly but
+            # GitHub drops most schedule events -- Wednesday 12-23 got 10 snapshots. This loop runs
+            # reliably, so it starts collect.yml whenever no `snap` commit has landed for 60 min
+            # (at most one nudge per 60 min from this loop).
+            now=$(date +%s)
+            last_snap=$(git log -1 --format=%ct --grep='^snap ' 2>/dev/null || true)
+            if [ $(( now - ${last_snap:-0} )) -gt 3600 ] && [ $(( now - ${last_nudge:-0} )) -gt 3600 ]; then
+              gh workflow run collect.yml --ref "${{ github.ref_name }}" && last_nudge=$now || true
             fi
             sleep 600
           done
