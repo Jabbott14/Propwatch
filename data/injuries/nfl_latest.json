@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T17:52:59.292767+00:00",
+ "fetched": "2026-12-26T17:54:11.749693+00:00",
  "n": 800,
  "rows": [
   {
@@ -5204,6 +5204,14 @@
   },
   {
    "team": "Pittsburgh Steelers",
+   "player": "Darnell Washington",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Washington will be the Steelers' top tight end against the Panthers on Sunday due to the absence of Pat Freiermuth (knee/hamstring), Chris Halicke of DKPittsburghSports.com reports.",
+   "date": "2026-12-26T17:48Z"
+  },
+  {
+   "team": "Pittsburgh Steelers",
    "player": "Chris Boswell",
    "pos": "PK",
    "status": "Active",
@@ -5313,14 +5321,6 @@
    "status": "Active",
    "detail": "Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens.",
    "date": "2026-12-23T02:22Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
-   "player": "Darnell Washington",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Washington caught one of two targets for 10 yards during Sunday's 13-13 tie versus the Ravens.",
-   "date": "2026-12-22T02:21Z"
   },
   {
    "team": "Pittsburgh Steelers",
@@ -5604,6 +5604,14 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Velus Jones Jr.",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Jones caught his lone target for seven yards and recovered a fumble during the Seahawks' 20-13 win over the Rams on Friday.",
+   "date": "2026-12-26T17:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Cooper Kupp",
    "pos": "WR",
    "status": "Active",
@@ -5793,14 +5801,6 @@
    "status": "Active",
    "detail": "Reed (toe) is active for Saturday's game against Philadelphia.",
    "date": "2026-12-19T20:47Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Abraham Lucas",
-   "pos": "OT",
-   "status": "Active",
-   "detail": "Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-17T02:03Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
