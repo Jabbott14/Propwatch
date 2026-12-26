@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-26 01:37 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-26 01:51 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -69,7 +69,7 @@ Fetched 2026-12-26 01:37 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Ed Ingram | G | Out | Ingram (ankle) is officially listed as out for Thursday's game at Philadelphia. |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
 | Indianapolis Colts | Will Mallory | TE | Injured Reserve | Mallory (hamstring) was placed on IR on Saturday. |
-| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Out | Allen (shoulder) is listed as out for Sunday's game against Baltimore. |
+| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Out | Allen (shoulder) is listed as out for Sunday's game against Dallas. |
 | Jacksonville Jaguars | Cole Van Lanen | OT | Injured Reserve | The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday. |
 | Jacksonville Jaguars | Travis Hunter | WR | Questionable | Hunter (thumb) is listed as questionable for Sunday's game in Dallas. |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans. |
