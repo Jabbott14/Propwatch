@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-26 10:41 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-26 17:52 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -57,7 +57,7 @@ Fetched 2026-12-26 10:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | The Lions placed Sewell (knee) on injured reserve Saturday. |
 | Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
 | Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) was listed as limited on Friday's practice estimate. |
-| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | St. Brown (ribs) was listed as limited on Friday's practice estimate. |
+| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports. |
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports. |
 | Green Bay Packers | Kaleb Johnson | RB | Out | Johnson (coach's decision) is inactive for Friday's game against Chicago. |
 | Green Bay Packers | Travis Glover | OT | Out | inactive |
@@ -83,7 +83,7 @@ Fetched 2026-12-26 10:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | David Njoku | TE | Questionable | Njoku (foot) is questionable for Sunday's game against Miami. |
 | Los Angeles Rams | Ty Simpson | QB | Out | Simpson (coach's decision) is inactive for Friday's game versus the Seahawks, though he is listed as the team's emergency quarterback, Nate Atkins of The Athletic reports. |
 | Los Angeles Rams | Brennan Presley | WR | Out | inactive |
-| Los Angeles Rams | Davante Adams | WR | Injured Reserve | Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. |
+| Los Angeles Rams | Davante Adams | WR | Injured Reserve | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his hamstring, Sarah Barshop of ESPN.com reports. |
 | Los Angeles Rams | Puka Nacua | WR | Injured Reserve | Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Miami Dolphins | Jalen Reagor | WR | Out | Reagor (groin) has been ruled out for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports. |
@@ -109,8 +109,8 @@ Fetched 2026-12-26 10:41 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Philadelphia Eagles | Grant Calcaterra | TE | Out | inactive |
 | Philadelphia Eagles | Ajani Cornelius | OT | Out | inactive |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports. |
+| Pittsburgh Steelers | Pat Freiermuth | TE | Out | Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
-| Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week. |
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) was designated to return from the reserve/PUP list Wednesday. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Out | Samuel (shoulder) has been ruled out for Sunday's game in Kansas City, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Mike Evans | WR | Out | Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports. |
