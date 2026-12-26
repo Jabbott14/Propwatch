@@ -16491,9 +16491,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Christian Watson anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-prop_anytime_td-yes-kyle-monangai",
@@ -16512,9 +16514,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Kyle Monangai anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams",
@@ -16621,9 +16625,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Khalil Shakir anytime_td 1",
+  "units_pl": 2.4
  },
  {
   "id": "2026-12-25-nfl-BUF@DEN-prop_anytime_td-yes-pat-bryant",
@@ -16642,9 +16648,11 @@
   "driver": "hand, Christmas fun: TD in every tracked game (td_scorers.json, n=2-3 per team) vs FD implied; td_steam is a DROP signal so this is not a system play",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "TD props have no positive forward signal"
+  "why_lean": "TD props have no positive forward signal",
+  "final": "Pat Bryant anytime_td 1",
+  "units_pl": 1.8
  },
  {
   "id": "2026-12-19-cbb-BEL@BRAD-total-under",

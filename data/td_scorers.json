@@ -29,6 +29,16 @@
    "Mason Rudolph": 1
   }
  },
+ "Buffalo Bills @ Denver Broncos": {
+  "final": true,
+  "kickoff": "2026-12-25T21:30Z",
+  "scorers": {
+   "DJ Moore": 1,
+   "Dalton Kincaid": 1,
+   "Khalil Shakir": 1,
+   "Pat Bryant": 1
+  }
+ },
  "Buffalo Bills @ Green Bay Packers": {
   "final": true,
   "kickoff": "2026-12-14T01:20Z",
@@ -182,6 +192,16 @@
    "Jordan Addison": 1,
    "Justin Jefferson": 1,
    "T.J. Hockenson": 1
+  }
+ },
+ "Green Bay Packers @ Chicago Bears": {
+  "final": true,
+  "kickoff": "2026-12-25T18:00Z",
+  "scorers": {
+   "D'Andre Swift": 2,
+   "Matthew Golden": 1,
+   "Rome Odunze": 1,
+   "Savion Williams": 1
   }
  },
  "Green Bay Packers @ New Orleans Saints": {

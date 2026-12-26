@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-26T01:37Z
+Generated 2026-12-26T01:38Z
 
 ```
 
@@ -33,10 +33,10 @@ Generated 2026-12-26T01:37Z
   moneyline                        26-48  -5.17u  ROI -7.0%  hit 35.1%  n=74  (break-even ~varies by price)
   half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23  (break-even ~52.4%)
   player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12  (break-even ~52.4%)
-  td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11  (break-even ~varies by price)
+  td scorer                        9-6  +5.40u  ROI +36.0%  hit 60.0%  n=15  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       18-19  -2.81u  ROI -7.6%  hit 48.6%  n=37
-  LEAN                             70-90  -3.06u  ROI -1.9%  hit 43.8%  n=160
+  LEAN                             72-92  -0.86u  ROI -0.5%  hit 43.9%  n=164
   PIN-GAP                          23-21  -2.34u  ROI -5.3%  hit 52.3%  n=44
 -- NFL — distinct plays (first entry per game/market/side; 93 re-quotes folded) --
   total                            18-18  -1.76u  ROI -4.9%  hit 50.0%  n=36
@@ -44,20 +44,16 @@ Generated 2026-12-26T01:37Z
   moneyline                        13-21  +0.86u  ROI +2.5%  hit 38.2%  n=34
   half/quarter/team total          11-12  -0.85u  ROI -3.7%  hit 47.8%  n=23
   player prop                      5-7  -2.50u  ROI -20.9%  hit 41.7%  n=12
-  td scorer                        7-4  +3.20u  ROI +29.1%  hit 63.6%  n=11
+  td scorer                        9-6  +5.40u  ROI +36.0%  hit 60.0%  n=15
   CONVICTION                       8-9  -1.71u  ROI -10.1%  hit 47.1%  n=17
-  LEAN                             49-56  +2.14u  ROI +2.0%  hit 46.7%  n=105
+  LEAN                             51-58  +4.34u  ROI +4.0%  hit 46.8%  n=109
   PIN-GAP                          16-17  -4.20u  ROI -12.7%  hit 48.5%  n=33
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 44
-  2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_anytime_td-yes-christian-watson Christian Watson Anytime TD (+115)
-  2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_anytime_td-yes-kyle-monangai Kyle Monangai Anytime TD (+115)
+open: 40
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
-  2026-12-25T21:30  LEAN       2026-12-25-nfl-BUF@DEN-prop_anytime_td-yes-khalil-shakir Khalil Shakir Anytime TD (+240)
-  2026-12-25T21:30  LEAN       2026-12-25-nfl-BUF@DEN-prop_anytime_td-yes-pat-bryant Pat Bryant Anytime TD (+180)
   2026-12-26T01:15  PIN-GAP    2026-12-24-nfl-LAR@SEA-total-under             Under 39.5 (-115)
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
   2026-12-26T01:15  LEAN       2026-12-23-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +160
