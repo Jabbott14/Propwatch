@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-26T03:23Z
+Generated 2026-12-26T07:33Z
 
 ```
 
@@ -52,7 +52,8 @@ Generated 2026-12-26T03:23Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 40
+open: 42
+  !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
   2026-12-26T01:15  PIN-GAP    2026-12-24-nfl-LAR@SEA-total-under             Under 39.5 (-115)
   2026-12-26T01:15  LEAN       2026-12-22-nfl-LAR@SEA-moneyline-away          Los Angeles Rams ML +166
@@ -64,8 +65,10 @@ open: 40
   2026-12-26T01:15  CONVICTION 2026-12-25-nfl-LAR@SEA-total-under-conviction-38.5_100 Under 38.5 (+100)
   2026-12-26T01:15  PIN-GAP    2026-12-26-nfl-LAR@SEA-total-under             Under 38.5 (-115)
   2026-12-26T21:30  PIN-GAP    2026-12-25-nfl-CIN@IND-spread-away             Cincinnati Bengals -7.5 (-110)
+  2026-12-26T21:30  PIN-GAP    2026-12-26-nfl-CIN@IND-spread-away             Cincinnati Bengals -7.5 (-115)
   2026-12-26T21:30  LEAN       2026-12-22-nfl-CIN@IND-moneyline-home          Indianapolis Colts ML +265
   2026-12-27T01:00  PIN-GAP    2026-12-24-nfl-WAS@MIN-total-over              Over 42.5 (-110)
+  2026-12-27T01:00  PIN-GAP    2026-12-26-nfl-WAS@MIN-spread-home             Minnesota Vikings -7 (-108)
   2026-12-27T01:00  LEAN       2026-12-22-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +275
   2026-12-27T01:00  LEAN       2026-12-23-nfl-WAS@MIN-moneyline-away          Washington Commanders ML +270
   2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
