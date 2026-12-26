@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-26T12:56Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-26T13:57Z by `props.py` in GitHub Actions. No Claude session.
 
-15445 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
+15448 FanDuel prop/period markets tracked this week; 582 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -40,11 +40,9 @@ Generated 2026-12-26T12:56Z by `props.py` in GitHub Actions. No Claude session.
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing Y Anthony Richardson Ove 198.5 (-114) -> 196.5 (-113)  pin O/U 198.5/198.5  lim 1000  3 chg
    Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing Y Anthony Richardson Und 198.5 (-114) -> 196.5 (-113)  pin O/U 198.5/198.5  lim 1000  3 chg
 
-## HELD, JUICE DRIFTING (4)
-   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      John Metchie III       0 (1100) -> 0 (1200)  pin O/U None/None  lim None  12 chg
+## HELD, JUICE DRIFTING (2)
    Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Over       1.5 (-138) -> 1.5 (-122)  pin O/U 1.5/1.5  lim 500  4 chg
    Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Under      1.5 (104) -> 1.5 (-108)  pin O/U 1.5/1.5  lim 500  4 chg
-   Carolina Panthers @ Pittsburgh Ste 1st CAR Panthers TD Scorer     John Metchie III       0 (2500) -> 0 (3000)  pin O/U None/None  lim None  4 chg
 
 ## RETRACED (668)
    Baltimore Ravens @ Pittsburgh Stee Spread                         Pittsburgh Steelers    -2.5 (-115) -> -1.5 (920)  pin O/U None/None  lim None  61 chg

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T12:56Z",
- "markets_tracked": 15445,
+ "generated": "2026-12-26T13:57Z",
+ "markets_tracked": 15448,
  "pinnacle_joined": 582,
  "counts": {
   "PIN LEADING": 0,
   "MOVING": 18,
-  "HELD, JUICE DRIFTING": 4,
+  "HELD, JUICE DRIFTING": 2,
   "RETRACED": 668
  },
  "buckets": {
@@ -284,21 +284,6 @@
   ],
   "HELD, JUICE DRIFTING": [
    {
-    "game": "Carolina Panthers @ Pittsburgh Steelers",
-    "market": "Any Time Touchdown Scorer",
-    "runner": "John Metchie III",
-    "open": 0,
-    "open_odds": 1100,
-    "now": 0,
-    "now_odds": 1200,
-    "changes": 12,
-    "first": "2026-12-21T1737Z",
-    "last": "2026-12-26T1050Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
     "game": "Washington Commanders @ Minnesota Vikings",
     "market": "Myles Price - Total Receptions",
     "runner": "Myles Price Over",
@@ -327,21 +312,6 @@
     "pin_over": 1.5,
     "pin_under": 1.5,
     "pin_limit": 500
-   },
-   {
-    "game": "Carolina Panthers @ Pittsburgh Steelers",
-    "market": "1st CAR Panthers TD Scorer",
-    "runner": "John Metchie III",
-    "open": 0,
-    "open_odds": 2500,
-    "now": 0,
-    "now_odds": 3000,
-    "changes": 4,
-    "first": "2026-12-22T1805Z",
-    "last": "2026-12-26T1050Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
    }
   ],
   "RETRACED": [
