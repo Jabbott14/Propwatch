@@ -58,5 +58,35 @@
    7,
    0
   ]
+ },
+ "401874419": {
+  "as": 35,
+  "away": "Illinois Fighting Illini",
+  "away_abbr": "ILL",
+  "away_grp": null,
+  "date": "2026-12-26T20:30Z",
+  "h1a": 14,
+  "h1h": 7,
+  "h2a": 21,
+  "h2h": 7,
+  "home": "North Carolina Tar Heels",
+  "home_abbr": "UNC",
+  "home_grp": null,
+  "hs": 14,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   7,
+   7,
+   14,
+   7
+  ],
+  "qh": [
+   7,
+   0,
+   0,
+   7
+  ]
  }
 }
