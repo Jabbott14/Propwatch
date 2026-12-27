@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T10:24Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T11:25Z by `props.py` in GitHub Actions. No Claude session.
 
 8784 FanDuel prop/period markets tracked this week; 596 joined to a Pinnacle number.
 
@@ -63,26 +63,24 @@ Generated 2026-12-27T10:24Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
 
-## MOVING (14)
-   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Over    22.5 (-118) -> 20.5 (-118)  pin O/U None/None  lim None  15 chg
-   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Under   22.5 (-110) -> 20.5 (-108)  pin O/U None/None  lim None  15 chg
+## MOVING (12)
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 84.5 (-113)  pin O/U None/None  lim None  21 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 84.5 (-113)  pin O/U None/None  lim None  18 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half ARI Cardinals Total P Over                   9.5 (-115) -> 9.5 (-104)  pin O/U None/None  lim None  11 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half ARI Cardinals Total P Under                  9.5 (-111) -> 9.5 (-122)  pin O/U None/None  lim None  11 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 26.5 (100)  pin O/U None/None  lim None  11 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 26.5 (-120)  pin O/U None/None  lim None  11 chg
-   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Over                   26.5 (-125) -> 26.5 (-130)  pin O/U None/None  lim None  9 chg
-   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Under                  26.5 (105) -> 26.5 (105)  pin O/U None/None  lim None  9 chg
-   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Over    10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
-   San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Under   10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
-   San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Over     9.5 (-114) -> 7.5 (-113)  pin O/U 8.5/8.5  lim 500  4 chg
-   San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Under    9.5 (-114) -> 7.5 (-113)  pin O/U 8.5/8.5  lim 500  4 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Over 19.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 500  3 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Unde 19.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 500  3 chg
-   Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Over       9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
-   Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Under      9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
+   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Over    64.5 (-115) -> 59.5 (-115)  pin O/U None/None  lim None  6 chg
+   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Over   240.5 (-114) -> 239.5 (-113)  pin O/U 242.5/242.5  lim 500  5 chg
+   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Under  240.5 (-114) -> 239.5 (-113)  pin O/U 242.5/242.5  lim 500  5 chg
+   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Under   64.5 (-111) -> 59.5 (-111)  pin O/U None/None  lim None  5 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing Yds    Ashton Jeanty Over     43.5 (-114) -> 44.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing Yds    Ashton Jeanty Under    43.5 (-114) -> 44.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (249)
+## RETRACED (247)
    Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
