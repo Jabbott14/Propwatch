@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27T16:22Z",
+ "generated": "2026-12-27T17:19Z",
  "counts": {
   "broken": 2,
-  "loaded": 6,
-  "followed": 6
+  "loaded": 5,
+  "followed": 7
  },
  "broken": [
   {
@@ -25,15 +25,15 @@
    "e_ts": "2026-12-25T0002Z",
    "e_tix": 89,
    "e_mny": 86,
-   "nb": 39102,
+   "nb": 47538,
    "st": "2026-12-27T18:00:00.000Z",
-   "snaps": 450,
-   "held": 12,
-   "lheld": 450,
+   "snaps": 468,
+   "held": 30,
+   "lheld": 468,
    "pin": 44.5,
-   "lim": 10000,
+   "lim": 20000,
    "bet_side": "under",
-   "pin_verdict": "13 changes over 2026-12-24T0009Z -> 2026-12-27T1612Z; path ... 44.5 -> 44.5 -> 44.5 -> 45.5 -> 45.5 -> 45.5 -> 44.5 -> 44.5; extreme 44.5; now 44.5; limit $10,000; Pinnacle has NOT moved toward this side"
+   "pin_verdict": "15 changes over 2026-12-24T0009Z -> 2026-12-27T1715Z; path ... 44.5 -> 45.5 -> 45.5 -> 45.5 -> 44.5 -> 44.5 -> 44.5 -> 44.5; extreme 44.5; now 44.5; limit $20,000; Pinnacle has NOT moved toward this side"
   },
   {
    "g": "TB@ATL",
@@ -50,17 +50,17 @@
    "o_odds": -115,
    "odds": -115,
    "tix": 70,
-   "mny": 61,
+   "mny": 58,
    "e_ts": "2026-12-25T0002Z",
    "e_tix": 83,
    "e_mny": 85,
-   "nb": 31892,
+   "nb": 39167,
    "st": "2026-12-27T18:00:00.000Z",
-   "snaps": 450,
-   "held": 4,
-   "lheld": 16,
+   "snaps": 468,
+   "held": 22,
+   "lheld": 34,
    "pin": 41.0,
-   "lim": 10000,
+   "lim": 20000,
    "bet_side": "under",
    "pin_verdict": "14 changes over 2026-12-24T0009Z -> 2026-12-27T1514Z; path ... 41 -> 41 -> 41 -> 41 -> 41 -> 41 -> 41 -> 41; extreme 41; now 41; limit $10,000; still at its extreme, held 10 change(s)"
   }
