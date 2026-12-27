@@ -122,6 +122,19 @@
    "Samaje Perine": 1
   }
  },
+ "Cincinnati Bengals @ Indianapolis Colts": {
+  "final": true,
+  "kickoff": "2026-12-26T21:30Z",
+  "scorers": {
+   "Anthony Richardson Sr.": 1,
+   "Ja'Marr Chase": 1,
+   "Jonathan Taylor": 1,
+   "Mike Gesicki": 1,
+   "Samaje Perine": 2,
+   "Tee Higgins": 1,
+   "Tyler Warren": 1
+  }
+ },
  "Cleveland Browns @ New York Giants": {
   "final": true,
   "kickoff": "2026-12-20T18:00Z",
@@ -490,6 +503,15 @@
    "Jameson Williams": 2,
    "Jared Goff": 1,
    "Tony Pollard": 2
+  }
+ },
+ "Washington Commanders @ Minnesota Vikings": {
+  "final": true,
+  "kickoff": "2026-12-27T01:00Z",
+  "scorers": {
+   "Antonio Williams": 1,
+   "Jacory Croskey-Merritt": 1,
+   "Kirk Cousins": 1
   }
  },
  "Washington Commanders @ Tennessee Titans": {

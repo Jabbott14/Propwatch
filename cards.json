@@ -17060,9 +17060,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -9.5 (limit $30,000, 8 changes, last 0.2h ago); FanDuel -7.5 (-110), gap +2",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "41-23 (away +18)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-26-nfl-CIN@IND-spread-away",
@@ -17080,9 +17082,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -9.5 (limit $50,000, 10 changes, last 5.0h ago); FanDuel -7.5 (-115), gap +2",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "41-23 (away +18)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-26-nfl-CIN@IND-spread-away-pin-gap--9.5_-115",
@@ -17101,9 +17105,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -10 (limit $100,000, 19 changes, last 0.5h ago); FanDuel -9.5 (-115), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "41-23 (away +18)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-22-nfl-CIN@IND-moneyline-home",
@@ -17121,9 +17127,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 269",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.6",
-  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record",
+  "final": "41-23",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-WAS@MIN-total-over",
@@ -17141,9 +17149,11 @@
   "driver": "pin_gap: Pinnacle 41.5 -> 43 (limit $3,000, 5 changes, last 5.0h ago); FanDuel 42.5 (-110), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "17-10 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-26-nfl-WAS@MIN-spread-home",
@@ -17161,9 +17171,11 @@
   "driver": "pin_gap: Pinnacle -7 -> -7.5 (limit $50,000, 2 changes, last 5.0h ago); FanDuel -7 (-108), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "17-10 (home -7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-26-nfl-WAS@MIN-spread-home-pin-gap--7_-108",
@@ -17182,9 +17194,11 @@
   "driver": "pin_gap: Pinnacle -7 -> -7.5 (limit $100,000, 4 changes, last 0.5h ago); FanDuel -7 (-108), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "17-10 (home -7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-26-nfl-WAS@MIN-total-over",
@@ -17202,9 +17216,11 @@
   "driver": "pin_gap: Pinnacle 41.5 -> 43 (limit $3,000, 5 changes, last 16.0h ago); FanDuel 42.5 (-115), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "17-10 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-20-cbb-CARK@ORU-moneyline-away",
@@ -17264,9 +17280,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 273",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": "+0.7",
-  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record",
+  "final": "17-10",
+  "units_pl": 2.75
  },
  {
   "id": "2026-12-23-nfl-WAS@MIN-moneyline-away",
@@ -17284,9 +17302,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 273",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": "+0.7",
-  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record",
+  "final": "17-10",
+  "units_pl": 2.7
  },
  {
   "id": "2026-12-26-nfl-WAS@MIN-moneyline-away",
@@ -17304,9 +17324,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 287",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "17-10",
+  "units_pl": 2.65
  },
  {
   "id": "2026-12-26-nfl-WAS@MIN-moneyline-away-lean-265",
@@ -17325,9 +17347,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 287",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "17-10",
+  "units_pl": 2.65
  },
  {
   "id": "2026-12-27-nfl-WAS@MIN-prop_pass_yds-under-jayden-daniels",
