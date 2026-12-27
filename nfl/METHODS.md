@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-27 17:53 UTC by `methods.py` from 122 graded games. No Claude session.
+Generated 2026-12-27 17:54 UTC by `methods.py` from 122 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -133,7 +133,7 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Jacksonville Jaguars ML -188 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, money_moving | yes |
 | COOLING | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions ML -295 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, money_moving | yes |
 | TRIAL | 2026-12-27T18:00 | New England Patriots @ New York Jets | New York Jets ML -132 | `money_delta` 8-14 (+18.6%) | pin_rlm, money_moving, fade_public_65, sharp_gap | yes |
-| TRIAL | 2026-12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens ML -162 | `money_delta` 8-14 (+18.6%) | money_moving, follow_move, pin_move | yes |
+| TRIAL | 2026-12-27T18:00 | Cleveland Browns @ Baltimore Ravens | Baltimore Ravens ML -162 | `money_delta` 8-14 (+18.6%) | money_moving, follow_move | yes |
 | TRIAL | 2026-12-27T18:00 | Arizona Cardinals @ New Orleans Saints | Arizona Cardinals ML +320 | `money_delta` 8-14 (+18.6%) | pin_value, money_moving, fade_public_65, sharp_gap | yes |
 | TRIAL | 2026-12-27T18:00 | Carolina Panthers @ Pittsburgh Steelers | Pittsburgh Steelers ML +146 | `money_delta` 8-14 (+18.6%) | money_moving, fade_public_65, sharp_gap | yes |
 | TRIAL | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +136 | `money_delta` 8-14 (+18.6%) | old_strong, justin_fade+line+pin, pin_holding, justin_fade+line, pin_holding+good_number, justin_fade+line+pin+limit, pin_rlm, rlm_ratio, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move, pin_move | yes |

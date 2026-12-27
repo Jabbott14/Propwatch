@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:53Z",
+ "generated": "2026-12-27T17:54Z",
  "graded_games": 122,
  "methods": [
   {
@@ -4315,8 +4315,7 @@
    "methods": [
     "moneyline:money_delta",
     "moneyline:money_moving",
-    "moneyline:follow_move",
-    "moneyline:pin_move"
+    "moneyline:follow_move"
    ],
    "best_status": "TRIAL"
   },

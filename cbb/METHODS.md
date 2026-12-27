@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-27 17:53 UTC by `methods.py` from 2014 graded games. No Claude session.
+Generated 2026-12-27 17:54 UTC by `methods.py` from 2014 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -96,7 +96,4 @@ None (0 upcoming games in `cbb/graded/live.json`).
 
 ## What the search added this run
 
-1686 combinations tested.
-- **moneyline `auto_pin_value+fade60+pin_hold`**: backtest 26-81, +33.0% (in-sample; best of 1686 combinations tested). Forward record starts at 0-0.
-- **moneyline `auto_consensus_gap+fade60+fd_ok`**: backtest 44-94, +30.4% (in-sample; best of 1686 combinations tested). Forward record starts at 0-0.
-- **moneyline `auto_consensus_gap+fade60+pin_hold`**: backtest 44-109, +28.0% (in-sample; best of 1686 combinations tested). Forward record starts at 0-0.
+No search this run (trial slots or weekly quota full).
