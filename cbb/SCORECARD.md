@@ -1,6 +1,6 @@
 # CBB scorecard
 
-Generated 2026-12-27 14:02 UTC. 2014 graded games (4 finished games had no final score matched and are not graded).
+Generated 2026-12-27 17:51 UTC. 2014 graded games (4 finished games had no final score matched and are not graded).
 
 ## Read this first: fit vs forward
 
