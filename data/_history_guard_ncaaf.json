@@ -56,6 +56,19 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "ncaaf/graded/games.json",
+     "old": 104,
+     "new": 104,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
   }
  ]
 }
