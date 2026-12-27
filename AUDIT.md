@@ -1,10 +1,10 @@
 # Propwatch audit
 
-Generated 2026-12-26 by `audit.py`. Nobody asked for it; that is the point.
+Generated 2026-12-27 by `audit.py`. Nobody asked for it; that is the point.
 
 ```
 ==============================================================================
-PROPWATCH AUDIT   2026-12-26
+PROPWATCH AUDIT   2026-12-27
 ==============================================================================
 
 Nobody asked for this. That is the point -- the knowledge base only gets read when
@@ -18,9 +18,9 @@ a session opens it, and the guards only fire once a measurement is already wrong
   NFL grader       not in the last 1 commits (shallow clone — not a failure)
   CBB grader       not in the last 1 commits (shallow clone — not a failure)
 
-  data             all sources OK as of 2026-12-26T17:55:45Z
-  cbb              all sources OK as of 2026-12-26T17:48:00Z
-  ncaaf            all sources OK as of 2026-12-26T17:43:33Z
+  data             all sources OK as of 2026-12-27T17:59:56Z
+  cbb              all sources OK as of 2026-12-27T18:00:55Z
+  ncaaf            all sources OK as of 2026-12-27T17:57:31Z
 
   all feeds current.
 
@@ -28,43 +28,43 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   3 RECORDED (computed, graded by nothing) | 8 OPEN (not built)
 
-  [RECORDED]      34d  signals that are strict SUBSETS of other signals are graded against the wrong thing  <-- STALE
+  [RECORDED]      35d  signals that are strict SUBSETS of other signals are graded against the wrong thing  <-- STALE
              audit.py section 5 computes lift vs parent; the scorecard still grades vs base rate
              note: audit.py section 5 computes filter lift vs parent. Still RECORDED because the live SCORECARD continues to grade rlm_quiet/rlm_ratio/rlm/pin_rlm against a market base rate rather than their parent, so the board a person reads still shows the wrong comparison.
 
-  [RECORDED]      34d  retracement off the Pinnacle extreme -- a number that bottomed and climbed back is not the same as one still falling  <-- STALE
+  [RECORDED]      35d  retracement off the Pinnacle extreme -- a number that bottomed and climbed back is not the same as one still falling  <-- STALE
              pin_bounce, retraced -- display only
              note: pin_bounce and pin_extreme are stored on every close row but are not yet in the audit's feature list -- the path-layer features were graded first. Next one to wire in.
 
-  [RECORDED]      33d  the NFL collector dies silently and nothing notices  <-- STALE
+  [RECORDED]      34d  the NFL collector dies silently and nothing notices  <-- STALE
              audit.py section 0 (heartbeat) now checks it; the workflow itself is NOT fixed
              note: DEFECT. `snap` ran every ~10 min then STOPPED 2026-11-23T01:12Z -- fifteen minutes before the MIN@SF kickoff -- so that game has no closing data. Came back 10:56Z, 9.7h gap. Died again, 3h gap. Last run 14:46Z and was 7.6h cold when Monday's card was being built. CBB and NCAAF ran clean every 30 min through all of it, which is exactly why nothing looked wrong. collect.yml is cron '7 * * * *' with timeout-minutes 350, so ~6 runs overlap by design, and `continue-on-error: true` means a failing step never surfaces. Suspected cause is Actions concurrency/queue pressure on NFL Sunday (6 overlapping 5h50m snap jobs plus cbb, ncaaf and the graders), but THIS IS UNVERIFIED -- the Actions API was not reachable from the session that found it. Justin needs to read the Actions tab. A stale feed is the worst failure this project has because downstream it does not look like an error, it looks like a quiet market.
 
-  [OPEN    ]      34d  most-bet / most-watched games are where to fade the public -- NOT standalone, but combined with other signals  <-- stale
+  [OPEN    ]      35d  most-bet / most-watched games are where to fade the public -- NOT standalone, but combined with other signals  <-- stale
              volume slice runs on all 12 signals; audit.py section 5 now reports it per filter
              note: HIS CORRECTION, 2026-11-22, and it was right. The standalone form is measured and dead: fading the public INVERTS with volume, 52.1% under 1k bets -> 47.4% at 4k+, spreads 4k+ 43.0% / -17.9% on n=114. But I then closed the whole idea on 3 of 12 signals, which is not a test of it. His words: 'maybe it isn't that easy of just fading public but looking at most bet games and fading public w other signals involved as well -- we have many other different signals too.' Re-run across all 12: n-weighted aggregate is FLAT in every market (|z| all under 1.5), so volume is not a blanket conditioner. Per-cell, 9 of 26 signal x market cells rise monotonically with volume against 4.3 expected by chance, 4 fall -- a mild excess on correlated cells. Spread and total disagree in direction for the same signal (rlm_quiet spread lift +1.3 -> +11.8 with volume; total lift -9.0 -> -22.0). STAYS OPEN: the aggregate says no, the per-cell picture is not flat, NFL cannot check it (0 forward cells at n>=30), and everything above is FIT.
 
-  [OPEN    ]      34d  CFB limits scale differently than NFL, so raw limit comparison is wrong across sports  <-- stale
+  [OPEN    ]      35d  CFB limits scale differently than NFL, so raw limit comparison is wrong across sports  <-- stale
              raw limits still compared
 
-  [OPEN    ]      34d  steam = many books moving at once  <-- stale
+  [OPEN    ]      35d  steam = many books moving at once  <-- stale
              breadth (books-per-interval) only -- ordering is PERMANENTLY unmeasurable, all 7 books share our snapshot timestamp
              note: data is in hand; the breadth measurement has not been built
 
-  [OPEN    ]      34d  our own closing-line model, to price independently of the books  <-- stale
+  [OPEN    ]      35d  our own closing-line model, to price independently of the books  <-- stale
              needs hoopR
 
-  [OPEN    ]      34d  Circa as a second sharp reference alongside Pinnacle  <-- stale
+  [OPEN    ]      35d  Circa as a second sharp reference alongside Pinnacle  <-- stale
              raw/vsin_circa collected, never parsed
 
-  [OPEN    ]      34d  record each book's OWN observed change time, not our snapshot time  <-- stale
+  [OPEN    ]      35d  record each book's OWN observed change time, not our snapshot time  <-- stale
              collector change, not made -- this is the only thing that would make lead-lag measurable going forward
 
-  [OPEN    ]      34d  the BOOK'S OWN EXPOSURE -- which side the house needs. Upstream of why a number moves.  <-- stale
+  [OPEN    ]      35d  the BOOK'S OWN EXPOSURE -- which side the house needs. Upstream of why a number moves.  <-- stale
              not collected anywhere
              note: Justin shared a Patrick Everson / Prime Sportsbook post 2026-11-22 listing 'Biggest House Needs' (Lions -3.5, Panthers -2.5, Bills -16.5, Raiders +10.5, Giants +5.5) alongside sharp action and public plays. We collect tickets and money -- what BETTORS did. We have never had what the BOOK is holding. A book moves a number to balance its own book, so its liability is upstream of the move we measure; every signal in this system reads the move and infers backwards. HONEST LIMIT: this is not published as a feed. It appears in weekly columns written by people (Everson/Prime, VSIN liability reports, SuperBook). Treat it as a manual cross-check when Justin shares one, not a signal input, unless a structured source turns up. Also unresolved: Everson listed Lions -3.5 under BOTH 'Top Public Plays' and 'Biggest House Needs', which is not consistent under either reading of the term -- do not build on it until the convention is confirmed.
 
-  [OPEN    ]      34d  'the public' is one book's clientele, not a fact about the world  <-- stale
+  [OPEN    ]      35d  'the public' is one book's clientele, not a fact about the world  <-- stale
              every public/fade signal reads Action Network book 69 only
              note: MATERIAL LIMIT ON THE WHOLE FADE-THE-PUBLIC THESIS, found 2026-11-22 by cross-checking Justin's Everson post. Prime listed 'Dolphins +16.5' as a top public play while our Action Network data read 60% of tickets on BUFFALO -- the opposite side. Prime listed public on Ravens +2.5 where we read 49/50, no lean at all. rlm, rlm_quiet, rlm_ratio, sharp_gap and the volume slices all define 'the public' as FanDuel's ticket split via Action Network. If two books disagree about which side the public is on, then a fade signal is fading one book's customers, and its record is a statement about that book, not about public money. Nothing in the archive can currently test this because we have only ever had one source of splits. || 2026-12-18, THE PREMISE OF THIS ITEM IS WRONG IN A WAY THAT MATTERS, and the correction is bigger than the item. The splits in this archive are NOT FanDuel's. Action Network attaches ONE bet_info block to EVERY book row in a cell: over 3,240 snapshots the tickets/money percentages are identical to book 69's in 97.2-98.0% of cells for ids 15, 49, 68, 71 AND 75 alike, and bk30 carries none. Verified on individual cells too -- 23/36 on all six ids of the same game. An outside source reading this feed says the splits live on the consensus row (15). So every fade/RLM signal reads an ACTION NETWORK AGGREGATE of undisclosed composition, not one book's clientele. NOTHING NEEDS REGRADING -- the numbers are the same numbers and no record changes -- but the framing changes: the Everson/Prime disagreement is no longer 'two books' clienteles differ', it is 'we do not know what our splits aggregate'. Also closes the cheap hope that bk15's bet_info was a second source of splits: there is exactly one source, and there never was a per-book one.
 
@@ -75,15 +75,15 @@ a session opens it, and the guards only fire once a measurement is already wrong
 ## 2. ANOMALY SCAN, WITH THE MULTIPLE-COMPARISONS DENOMINATOR
 
   excluded as non-independent or unscoreable:
-      2562  period=all (fit+fwd re-counted)
-      1479  signal pair (derived from singles)
-      1385  market=both (pools base rates)
+      2583  period=all (fit+fwd re-counted)
+      1483  signal pair (derived from singles)
+      1397  market=both (pools base rates)
 
-  independent-ish cells with >=30 decisions: 665
+  independent-ish cells with >=30 decisions: 671
   z is hit rate against each cell's OWN base rate, not against break-even.
-    |z| >= 1.65  observed 76    expected-by-chance   65.8   nothing here
-    |z| >= 2.0   observed 44    expected-by-chance   30.3   marginally above chance
-    |z| >= 2.5   observed 13    expected-by-chance    8.3   marginally above chance
+    |z| >= 1.65  observed 79    expected-by-chance   66.4   nothing here
+    |z| >= 2.0   observed 46    expected-by-chance   30.5   marginally above chance
+    |z| >= 2.5   observed 12    expected-by-chance    8.3   marginally above chance
     |z| >= 3.0   observed 4     expected-by-chance    1.8   ABOVE CHANCE -- worth a look
 
   The expected column is not a caveat. It is the comparison. A cell is only
@@ -92,12 +92,12 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
   ### SIGN ASYMMETRY (direction, which the count test cannot see)
 
-  FWD   411 cells   232 positive / 179 negative   mean z +0.21   sign test p=0.010
-         money_moving       n= 40  mean z -0.24
-         pre_move           n=  2  mean z -0.23
-         sharp_gap          n= 49  mean z +0.10
-         follow_move        n= 59  mean z +0.39
-         rlm                n=  5  mean z +0.49
+  FWD   417 cells   244 positive / 173 negative   mean z +0.20   sign test p=0.001
+         money_moving       n= 40  mean z -0.26
+         pre_move           n=  2  mean z -0.07
+         money_delta        n= 32  mean z +0.13
+         follow_move        n= 59  mean z +0.37
+         rlm                n=  5  mean z +0.46
          pin_rlm            n= 15  mean z +0.54
 
   FIT   254 cells   143 positive / 111 negative   mean z +0.03   sign test p=0.052
@@ -113,21 +113,21 @@ a session opens it, and the guards only fire once a measurement is already wrong
   and the cells are not independent of each other (same games, nested slices), so
   the p-value above is optimistic. Treat it as a question, not a result.
 
-  ### FORWARD (out of sample -- evidence)  (411 cells)
+  ### FORWARD (out of sample -- evidence)  (417 cells)
 
   sport signal                 cp     mkt       slice             W-L   hit%  base%   edge    ROI%      z
-  nfl   pin_move               close  total     all             46-19   70.8   49.9   20.8    34.6   3.37
-  nfl   pin_move               close  total     40k+ bets       46-19   70.8   49.9   20.8    34.6   3.37
+  nfl   pin_move               close  total     all             46-20   69.7   50.0   19.7    32.6   3.20
+  nfl   pin_move               close  total     40k+ bets       46-20   69.7   50.0   19.7    32.6   3.20
   cbb   pin_value              close  spread    1-3k bets     207-152   57.7   50.0    7.6     7.7   2.90
-  nfl   follow_move            close  total     all             39-18   68.4   49.3   19.1    30.3   2.89
-  nfl   follow_move            close  total     40k+ bets       39-18   68.4   49.3   19.1    30.3   2.89
+  nfl   follow_move            close  total     all             39-19   67.2   49.4   17.9    28.1   2.72
+  nfl   follow_move            close  total     40k+ bets       39-19   67.2   49.4   17.9    28.1   2.72
   cbb   follow_move            early  moneyline all           394-336   54.0   49.0    4.9    -2.0   2.69
-  nfl   pin_move               close  total     pin $10-50k     36-17   67.9   49.7   18.2    29.3   2.65
+  nfl   pin_move               close  total     pin $10-50k     36-18   66.7   49.8   16.8    26.9   2.48
   cbb   follow_move            close  total     <1k bets        98-67   59.4   50.0    9.4    13.6   2.41
   cbb   pin_move               close  spread    3k+ bets       77-109   41.4   50.2   -8.8   -21.1  -2.40
   cbb   consensus_gap          close  total     3k+ bets        50-29   63.3   50.0   13.2    20.0   2.36
-  nfl   follow_move            close  total     pin $10-50k     31-16   66.0   48.9   17.0    25.8   2.34
   cbb   rlm_quiet              close  total     <1k bets        53-32   62.4   49.8   12.5    19.9   2.31
+  cbb   pin_value              close  total     all           366-306   54.5   50.0    4.4     3.3   2.31
 
   ### FIT (in sample -- hypotheses only)  (254 cells)
 
@@ -147,51 +147,51 @@ a session opens it, and the guards only fire once a measurement is already wrong
 
 ## 3. OPEN QUESTIONS, AGED
 
-  [   34d] Is the low-limit CBB totals cell real or is it where this dataset's noise concentrates?  <-- UNTOUCHED
+  [   35d] Is the low-limit CBB totals cell real or is it where this dataset's noise concentrates?  <-- UNTOUCHED
            why: pin_value reads 60.4% there vs 47.7% at high limits (totals only, spreads flat), and pin_rlm and rlm_ratio are ALSO better under $1k. The same corner keeps reappearing across unrelated signals. Either thin markets where Pinnacle has not done the work and FanDuel copies a lazy number, or noise. They look identical and it has never survived forward.
            next: forward-only test; the plausibility guard already flags it OUTSIDE RESEARCH 2026-11-27 (claude/propwatch-microstructure.md): the only peer-reviewed mechanism found (Krieger & Fodor 2013, CBB) points at game PROMINENCE, not the limit, and predicts the effect on SPREADS where we read nothing -- and the Pinnacle limit is substantially a clock. Pre-declared test there is a per-game power-conference prominence field, not another limit slice.  (owner: unassigned)
 
-  [   34d] Does cross-book BREADTH (how many books move within an interval) predict anything, given ordering is unmeasurable?  <-- UNTOUCHED
+  [   35d] Does cross-book BREADTH (how many books move within an interval) predict anything, given ordering is unmeasurable?  <-- UNTOUCHED
            why: the only survivable form of the steam idea. Data is in hand.
            next: build the breadth measurement  (owner: unassigned)
 
-  [   34d] Does the volume/attention thesis hold in NFL, where public bias is stronger?  <-- UNTOUCHED
+  [   35d] Does the volume/attention thesis hold in NFL, where public bias is stronger?  <-- UNTOUCHED
            why: it inverted in CBB, but NFL's n=43 cannot answer it either way. If the thesis is right anywhere it is probably NFL.
            next: most of a season of forward data  (owner: unassigned)
 
-  [   34d] Does rlm_ratio's lift over follow_move on totals (+8.1 pts, ROI -13.1 to +2.6, n=252, z=+2.03) survive forward?  <-- UNTOUCHED
+  [   35d] Does rlm_ratio's lift over follow_move on totals (+8.1 pts, ROI -13.1 to +2.6, n=252, z=+2.03) survive forward?  <-- UNTOUCHED
            why: the best-posed result the project has produced, because it is measured against the right denominator -- the parent signal on the same games, not a market base rate. pin_rlm shows the same direction on totals (+5.3 pts, ROI -9.2 to +1.3), which is weak support and not independent of it. FORWARD, 2026-11-22, once the date-field bug was fixed: lift +12.5 pts, ROI -34.8 to -11.0, n=28, z=+1.10. Direction reproduces out of sample. n=28 and z=1.10 are not evidence, but this is the FIRST thing in this project whose direction has held fit-to-forward at all, and note the parent is badly negative forward (34.0%) so part of the lift is the parent being bad.
            next: forward only, let n grow. Do not re-cut it in-sample. Watch whether the lift survives the parent improving.  (owner: unassigned)
 
-  [   34d] Why does rlm_ratio hold forward while rlm_quiet gets worse, when both are Justin's same reverse-movement idea?  <-- UNTOUCHED
+  [   35d] Why does rlm_ratio hold forward while rlm_quiet gets worse, when both are Justin's same reverse-movement idea?  <-- UNTOUCHED
            why: they are both filters on follow_move and they split cleanly. rlm_ratio (minority tickets + money share at >=1.2x the ticket share + line confirms) forward lift +12.5 on totals. rlm_quiet (minority tickets AND minority money + line confirms) forward lift -18.2 on the same market. The difference between them is the money ratio: rlm_ratio requires the money to be disproportionately heavy on that side, rlm_quiet requires it to be light. Same line confirmation, opposite money condition, opposite result.
            next: OUTSIDE RESEARCH 2026-12-25 (claude/propwatch-microstructure.md): two documented mechanisms for a retail number that moves with little money behind it -- (1) COPYING: retail books source and move lines off market makers (Pinnacle/Circa), so the move was caused by money elsewhere, already priced when we see it; (2) HEAD FAKES: a small bet on the side a bettor does NOT want, placed at a book others copy, to drag the market before the real bet goes the other way (ESPN Chalk; WNBA All-Star total 248->252 at Circa, copied to ~250 elsewhere, closed 197). rlm_ratio requires money on the moved-to side and so screens out both. Pre-declared test frozen 2026-12-25 in hypotheses.py: rlmq_pin / rlmq_nopin / rlmr_pin / rlmr_nopin. Prediction: nopin < pin, gap LARGER for rlm_quiet than rlm_ratio. DISCOVERY (in-sample, CBB close) does NOT support the second half: Pinnacle agreement helps both filters in all 3 markets, but the gap is no larger for rlm_quiet (totals ROI -4.9 vs -6.7, against rlm_ratio +6.0 vs -3.1), and rlm_quiet stays below rlm_ratio even where Pinnacle agrees. Mechanism exists; it does not yet explain the split. FORWARD decides; NFL n is too small to read.  (owner: unassigned)
 
-  [   34d] Should the scorecard's signal-PAIR rows be dropped for pairs that agree 100% of the time?  <-- UNTOUCHED
+  [   35d] Should the scorecard's signal-PAIR rows be dropped for pairs that agree 100% of the time?  <-- UNTOUCHED
            why: the pair rows exist on the theory that evidence combines. For follow_move+rlm_quiet, which agree 523/523, nothing combines -- the pair row is the child row with a different name, and both appeared in the forward anomaly list as separate cells with identical 24-61 records.
            next: decide whether to drop them or label them nested; either way the anomaly scan already excludes pairs  (owner: unassigned)
 
-  [   34d] For each of the 4 live signals: what mechanism does it trade against, documented OUTSIDE our archive?  <-- UNTOUCHED
+  [   35d] For each of the 4 live signals: what mechanism does it trade against, documented OUTSIDE our archive?  <-- UNTOUCHED
            why: a correlation with no mechanism is a hypothesis. The Pinnacle limit/news research was 5 minutes of outside reading and produced two register items. Nothing has been read that way about the other signals.
            next: one signal per week of outside reading  (owner: unassigned)
 
-  [   34d] Does an independent sharp source systematically disagree with follow_move after a number has already travelled?  <-- UNTOUCHED
+  [   35d] Does an independent sharp source systematically disagree with follow_move after a number has already travelled?  <-- UNTOUCHED
            why: 2026-11-22, Everson/Prime named sharp action on Saints +11.5 and Raiders +10 -- both the OPPOSITE side from our lean, and in both cases our lean came from follow_move chasing a 1-2 point move that had already happened. follow_move is our worst forward signal, mean z -0.76, +0.22 fit to negative forward. The same source CONFIRMED us where the move was still live: sharps took Bucs at +6.5/+5.5 (Pinnacle has since gone to 3.5) and Eagles at +4.5 (now 3.5). Two confirmations where we were early, two contradictions where we were late. That is a mechanism for the follow_move forward number, not a coincidence.
            next: log Everson's weekly post against our follow_move calls for the rest of the season. n will be tiny; it is a mechanism check, not a signal test.  (owner: unassigned)
 
-  [   33d] Why did price gating come back after being closed with evidence, and what stops the next recurrence?  <-- UNTOUCHED
+  [   34d] Why did price gating come back after being closed with evidence, and what stops the next recurrence?  <-- UNTOUCHED
            why: On 2026-11-22 the whole NFL card was ranked by FanDuel-vs-Pinnacle edge, two artifacts were built around it, and it was described as 'the only column that does not depend on a signal record'. Price gating is in the brain doc's CLOSED list -- the gap is non-monotonic, being a point WORSE than Pinnacle was the best bucket, and it had already been removed once for cutting plays with no support. Justin caught it the second time too, in nearly the same words. CLAUDE.md lists the closed items but a closed item is a fact to recall, not a check that fires. Day-one evidence was mixed: the four signal-only plays that price gating had excluded went 2-2, and the biggest price play (ARI +15.5, $100k limit) lost.
            next: consider making audit.py assert that the current ranking rule is not one of the closed ones -- a closed item that only lives in prose gets re-derived  (owner: unassigned)
 
-  [   32d] Does line_reversed hold forward as n grows? It is the only path feature on both sides of the holdout in both sports.  <-- UNTOUCHED
+  [   33d] Does line_reversed hold forward as n grows? It is the only path feature on both sides of the holdout in both sports.  <-- UNTOUCHED
            why: CBB fit totals 58.2% n=402 ROI +11.3 (z=+3.43); CBB FORWARD moneylines 55.2% n=192 ROI +17.0 (z=+1.85); NFL fit moneylines z=+2.05. A number that reverses at least once behaving differently from one that travels straight is also mechanically plausible -- a reversal means two opposing flows rather than one, so the close is a contested number rather than a settled one. 44 comparisons were made and ~2.2 were expected at |z|>=2, and the cells are not independent.
            next: forward only, let n grow. Do not promote to a SIGNAL yet -- that moves the holdout.  (owner: unassigned)
 
-  [   15d] What is Action Network book 49, and is it a derived row like book 15 rather than a sportsbook?
+  [   16d] What is Action Network book 49, and is it a derived row like book 15 rather than a sportsbook?
            why: Outside research named 15/30/68/69/71/75 and no catalogue names 49.
            next: NAME ANSWERED 2026-12-22: Action Network's own book directory (https://api.actionnetwork.com/web/v1/books, HTTP 200, archived in data/_an_books.json by probe_an.yml since 2026-12-20) names 49 = 'Caesars NV', and agrees with the four outside catalogues on every other id (15 Consensus, 30 Open, 68 DK NJ, 69 FanDuel NJ, 71 BetRivers NJ, 75 BetMGM NJ, 123 Caesars NJ). 49 is a Nevada instance, so its prices are not available to Justin in Florida either. Closed. Earlier text: SUBSTANCE ANSWERED 2026-12-18. bookaudit.py: 49 sits strictly outside the field in 2.44% of cells against consensus(15) at 0.03%. 49 is a TRADED book with narrow coverage (69.4% of cells); it stays in xbook.py. Lead effect decayed to +1.3/z=+0.98. Do not spend another session on the name; if AN's directory ever becomes reachable (probe_an.yml writes data/_an_books.json daily), read it for free.  (owner: unassigned)
 
-  [   15d] Does BetMGM moving first predict the CLOSE, or is leading only a property of how its prices are produced?
+  [   16d] Does BetMGM moving first predict the CLOSE, or is leading only a property of how its prices are produced?
            why: xbook.py reads BetMGM(75) +8.2pp over null, z=+6.87, and FanDuel(69) -10.1pp, z=-5.05, on 3,240 snapshots with the derived rows removed. The measurement is WHO MOVES FIRST and there is no ROI figure attached. The documented mechanism is model pricing (Entain/Angstrom), not sharp money.
            next: score each lead event by whether the leader's direction matched the eventual CLOSE, split by market -- NEVER pooled. Secondary: split lead events into NEWS-driven and FLOW-driven.  (owner: unassigned)
 
@@ -280,54 +280,54 @@ a session opens it, and the guards only fire once a measurement is already wrong
   ### NFL
 
   does rlm_quiet improve on its parent follow_move?
-    spread    all         with  31.6% n= 38 ROI  -38.3   without  51.7% n= 60 ROI   -1.0   lift  -20.1pt /  -37.4ROI  z -1.95
-    spread    all    FWD  with  39.3% n= 28 ROI  -23.0   without  48.5% n= 33 ROI   -7.3   lift   -9.2pt /  -15.7ROI  z -0.72
-    spread    3k+         with  31.6% n= 38 ROI  -38.3   without  51.7% n= 60 ROI   -1.0   lift  -20.1pt /  -37.4ROI  z -1.95
-    spread    3k+    FWD  with  39.3% n= 28 ROI  -23.0   without  48.5% n= 33 ROI   -7.3   lift   -9.2pt /  -15.7ROI  z -0.72
-    total     all         with  60.0% n= 35 ROI  +14.0   without  68.3% n= 41 ROI  +30.6   lift   -8.3pt /  -16.6ROI  z -0.75
-    total     all    FWD  with  64.3% n= 28 ROI  +22.3   without  72.4% n= 29 ROI  +38.1   lift   -8.1pt /  -15.8ROI  z -0.66
-    total     3k+         with  60.0% n= 35 ROI  +14.0   without  68.3% n= 41 ROI  +30.6   lift   -8.3pt /  -16.6ROI  z -0.75
-    total     3k+    FWD  with  64.3% n= 28 ROI  +22.3   without  72.4% n= 29 ROI  +38.1   lift   -8.1pt /  -15.8ROI  z -0.66
-    moneyline all         with  25.5% n= 47 ROI  -28.4   without  67.2% n= 61 ROI   -2.8   lift  -41.7pt /  -25.6ROI  z -4.30   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  33.3% n= 30 ROI   -4.1   without  60.5% n= 43 ROI  -15.5   lift  -27.1pt /  +11.4ROI  z -2.28   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  25.5% n= 47 ROI  -28.4   without  67.2% n= 61 ROI   -2.8   lift  -41.7pt /  -25.6ROI  z -4.30   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+    FWD  with  33.3% n= 30 ROI   -4.1   without  60.5% n= 43 ROI  -15.5   lift  -27.1pt /  +11.4ROI  z -2.28   [ML: read ROI only, hit lift is a dog/fav artifact]
+    spread    all         with  31.6% n= 38 ROI  -38.3   without  51.6% n= 62 ROI   -1.2   lift  -20.0pt /  -37.2ROI  z -1.96
+    spread    all    FWD  with  39.3% n= 28 ROI  -23.0   without  48.6% n= 35 ROI   -7.2   lift   -9.3pt /  -15.8ROI  z -0.74
+    spread    3k+         with  31.6% n= 38 ROI  -38.3   without  51.6% n= 62 ROI   -1.2   lift  -20.0pt /  -37.2ROI  z -1.96
+    spread    3k+    FWD  with  39.3% n= 28 ROI  -23.0   without  48.6% n= 35 ROI   -7.2   lift   -9.3pt /  -15.8ROI  z -0.74
+    total     all         with  60.0% n= 35 ROI  +14.0   without  66.7% n= 42 ROI  +27.5   lift   -6.7pt /  -13.5ROI  z -0.61
+    total     all    FWD  with  64.3% n= 28 ROI  +22.3   without  70.0% n= 30 ROI  +33.5   lift   -5.7pt /  -11.2ROI  z -0.46
+    total     3k+         with  60.0% n= 35 ROI  +14.0   without  66.7% n= 42 ROI  +27.5   lift   -6.7pt /  -13.5ROI  z -0.61
+    total     3k+    FWD  with  64.3% n= 28 ROI  +22.3   without  70.0% n= 30 ROI  +33.5   lift   -5.7pt /  -11.2ROI  z -0.46
+    moneyline all         with  25.5% n= 47 ROI  -28.4   without  66.7% n= 63 ROI   -4.0   lift  -41.1pt /  -24.4ROI  z -4.27   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  33.3% n= 30 ROI   -4.1   without  60.0% n= 45 ROI  -16.6   lift  -26.7pt /  +12.5ROI  z -2.26   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  25.5% n= 47 ROI  -28.4   without  66.7% n= 63 ROI   -4.0   lift  -41.1pt /  -24.4ROI  z -4.27   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+    FWD  with  33.3% n= 30 ROI   -4.1   without  60.0% n= 45 ROI  -16.6   lift  -26.7pt /  +12.5ROI  z -2.26   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does rlm_ratio improve on its parent follow_move?
-    moneyline all         with  25.9% n= 27 ROI  -33.3   without  56.8% n= 81 ROI   -7.4   lift  -30.9pt /  -25.9ROI  z -2.78   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  25.9% n= 27 ROI  -33.3   without  56.8% n= 81 ROI   -7.4   lift  -30.9pt /  -25.9ROI  z -2.78   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all         with  25.9% n= 27 ROI  -33.3   without  56.6% n= 83 ROI   -8.2   lift  -30.7pt /  -25.1ROI  z -2.77   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  25.9% n= 27 ROI  -33.3   without  56.6% n= 83 ROI   -8.2   lift  -30.7pt /  -25.1ROI  z -2.77   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does rlm improve on its parent follow_move?
-    spread    all         with  30.0% n= 40 ROI  -41.4   without  53.4% n= 58 ROI   +2.4   lift  -23.4pt /  -43.9ROI  z -2.30
-    spread    all    FWD  with  39.3% n= 28 ROI  -23.0   without  48.5% n= 33 ROI   -7.3   lift   -9.2pt /  -15.7ROI  z -0.72
-    spread    3k+         with  30.0% n= 40 ROI  -41.4   without  53.4% n= 58 ROI   +2.4   lift  -23.4pt /  -43.9ROI  z -2.30
-    spread    3k+    FWD  with  39.3% n= 28 ROI  -23.0   without  48.5% n= 33 ROI   -7.3   lift   -9.2pt /  -15.7ROI  z -0.72
-    total     all         with  60.0% n= 40 ROI  +13.9   without  69.4% n= 36 ROI  +33.1   lift   -9.4pt /  -19.2ROI  z -0.86
-    total     all    FWD  with  64.5% n= 31 ROI  +22.5   without  73.1% n= 26 ROI  +39.6   lift   -8.6pt /  -17.1ROI  z -0.69
-    total     3k+         with  60.0% n= 40 ROI  +13.9   without  69.4% n= 36 ROI  +33.1   lift   -9.4pt /  -19.2ROI  z -0.86
-    total     3k+    FWD  with  64.5% n= 31 ROI  +22.5   without  73.1% n= 26 ROI  +39.6   lift   -8.6pt /  -17.1ROI  z -0.69
-    moneyline all         with  26.9% n= 52 ROI  -25.8   without  69.6% n= 56 ROI   -2.8   lift  -42.7pt /  -23.0ROI  z -4.44   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  31.2% n= 32 ROI  -10.1   without  63.4% n= 41 ROI  -11.4   lift  -32.2pt /   +1.3ROI  z -2.73   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  26.9% n= 52 ROI  -25.8   without  69.6% n= 56 ROI   -2.8   lift  -42.7pt /  -23.0ROI  z -4.44   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+    FWD  with  31.2% n= 32 ROI  -10.1   without  63.4% n= 41 ROI  -11.4   lift  -32.2pt /   +1.3ROI  z -2.73   [ML: read ROI only, hit lift is a dog/fav artifact]
+    spread    all         with  30.0% n= 40 ROI  -41.4   without  53.3% n= 60 ROI   +2.1   lift  -23.3pt /  -43.6ROI  z -2.30
+    spread    all    FWD  with  39.3% n= 28 ROI  -23.0   without  48.6% n= 35 ROI   -7.2   lift   -9.3pt /  -15.8ROI  z -0.74
+    spread    3k+         with  30.0% n= 40 ROI  -41.4   without  53.3% n= 60 ROI   +2.1   lift  -23.3pt /  -43.6ROI  z -2.30
+    spread    3k+    FWD  with  39.3% n= 28 ROI  -23.0   without  48.6% n= 35 ROI   -7.2   lift   -9.3pt /  -15.8ROI  z -0.74
+    total     all         with  60.0% n= 40 ROI  +13.9   without  67.6% n= 37 ROI  +29.5   lift   -7.6pt /  -15.6ROI  z -0.69
+    total     all    FWD  with  64.5% n= 31 ROI  +22.5   without  70.4% n= 27 ROI  +34.5   lift   -5.9pt /  -11.9ROI  z -0.47
+    total     3k+         with  60.0% n= 40 ROI  +13.9   without  67.6% n= 37 ROI  +29.5   lift   -7.6pt /  -15.6ROI  z -0.69
+    total     3k+    FWD  with  64.5% n= 31 ROI  +22.5   without  70.4% n= 27 ROI  +34.5   lift   -5.9pt /  -11.9ROI  z -0.47
+    moneyline all         with  26.9% n= 52 ROI  -25.8   without  69.0% n= 58 ROI   -4.1   lift  -42.0pt /  -21.7ROI  z -4.40   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  31.2% n= 32 ROI  -10.1   without  62.8% n= 43 ROI  -12.7   lift  -31.5pt /   +2.6ROI  z -2.70   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  26.9% n= 52 ROI  -25.8   without  69.0% n= 58 ROI   -4.1   lift  -42.0pt /  -21.7ROI  z -4.40   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+    FWD  with  31.2% n= 32 ROI  -10.1   without  62.8% n= 43 ROI  -12.7   lift  -31.5pt /   +2.6ROI  z -2.70   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   does pin_rlm improve on its parent pin_move?
-    moneyline all         with  19.2% n= 26 ROI  -55.2   without  57.4% n= 61 ROI   -1.4   lift  -38.1pt /  -53.8ROI  z -3.27   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  19.2% n= 26 ROI  -55.2   without  57.4% n= 61 ROI   -1.4   lift  -38.1pt /  -53.8ROI  z -3.27   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all         with  19.2% n= 26 ROI  -55.2   without  58.1% n= 62 ROI   -1.0   lift  -38.8pt /  -54.1ROI  z -3.33   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  19.2% n= 26 ROI  -55.2   without  58.1% n= 62 ROI   -1.0   lift  -38.8pt /  -54.1ROI  z -3.33   [ML: read ROI only, hit lift is a dog/fav artifact]
 
   ### NCAAF
 
   does rlm_quiet improve on its parent follow_move?
-    total     all         with  48.1% n= 27 ROI   -7.4   without  45.0% n= 60 ROI  -14.0   lift   +3.1pt /   +6.6ROI  z +0.27
-    total     all    FWD  with  48.1% n= 27 ROI   -7.4   without  45.0% n= 60 ROI  -14.0   lift   +3.1pt /   +6.6ROI  z +0.27
-    total     3k+         with  46.2% n= 26 ROI  -11.3   without  44.8% n= 58 ROI  -14.4   lift   +1.3pt /   +3.0ROI  z +0.11
-    total     3k+    FWD  with  46.2% n= 26 ROI  -11.3   without  44.8% n= 58 ROI  -14.4   lift   +1.3pt /   +3.0ROI  z +0.11
+    total     all         with  48.1% n= 27 ROI   -7.4   without  42.2% n= 64 ROI  -19.4   lift   +6.0pt /  +12.0ROI  z +0.52
+    total     all    FWD  with  48.1% n= 27 ROI   -7.4   without  42.2% n= 64 ROI  -19.4   lift   +6.0pt /  +12.0ROI  z +0.52
+    total     3k+         with  46.2% n= 26 ROI  -11.3   without  41.9% n= 62 ROI  -19.9   lift   +4.2pt /   +8.6ROI  z +0.36
+    total     3k+    FWD  with  46.2% n= 26 ROI  -11.3   without  41.9% n= 62 ROI  -19.9   lift   +4.2pt /   +8.6ROI  z +0.36
 
   does rlm_ratio improve on its parent follow_move?
-    moneyline all         with  37.0% n= 27 ROI   -0.6   without  72.1% n= 68 ROI   -3.7   lift  -35.0pt /   +3.1ROI  z -3.17   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline all    FWD  with  37.0% n= 27 ROI   -0.6   without  72.1% n= 68 ROI   -3.7   lift  -35.0pt /   +3.1ROI  z -3.17   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+         with  34.6% n= 26 ROI   -5.8   without  71.2% n= 66 ROI   -5.0   lift  -36.6pt /   -0.9ROI  z -3.24   [ML: read ROI only, hit lift is a dog/fav artifact]
-    moneyline 3k+    FWD  with  34.6% n= 26 ROI   -5.8   without  71.2% n= 66 ROI   -5.0   lift  -36.6pt /   -0.9ROI  z -3.24   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all         with  35.7% n= 28 ROI   -4.1   without  72.2% n= 72 ROI   -3.2   lift  -36.5pt /   -0.9ROI  z -3.38   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline all    FWD  with  35.7% n= 28 ROI   -4.1   without  72.2% n= 72 ROI   -3.2   lift  -36.5pt /   -0.9ROI  z -3.38   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+         with  33.3% n= 27 ROI   -9.3   without  71.4% n= 70 ROI   -4.4   lift  -38.1pt /   -4.9ROI  z -3.44   [ML: read ROI only, hit lift is a dog/fav artifact]
+    moneyline 3k+    FWD  with  33.3% n= 27 ROI   -9.3   without  71.4% n= 70 ROI   -4.4   lift  -38.1pt /   -4.9ROI  z -3.44   [ML: read ROI only, hit lift is a dog/fav artifact]
 
 ## 6. RECORDED FEATURES, SCORED AS CONDITIONERS
 
@@ -340,75 +340,75 @@ a session opens it, and the guards only fire once a measurement is already wrong
   sport per  feature        mkt                         WITH                WITHOUT      z
   nfl   fit  deep_series    spread         36.9% n=179 -30.0       73.5% n=34 +36.8  -3.96
   cbb   fit  line_reversed  total          57.9% n=409 +10.8      49.1% n=3162 -6.3   3.39
-  nfl   fwd  deep_series    moneyline       45.1% n=474 +2.4       27.3% n=99 -53.3   3.28
+  nfl   fwd  deep_series    moneyline       45.5% n=486 +4.0       27.3% n=99 -53.3   3.34
   cbb   fwd  mny_gave_back  moneyline      42.4% n=2237 -7.5      47.0% n=2785 -0.3  -3.27
   cbb   fit  lim_slashed    spread          72.9% n=48 +41.5      49.3% n=3058 -6.5   3.25
   nfl   fit  mny_crossed    moneyline       21.1% n=38 -55.8      48.4% n=223 -15.8  -3.14
   cbb   fwd  lim_slashed    moneyline      54.4% n=215 +71.5      44.5% n=4807 -6.9   2.86
-  ncaaf fwd  key_crossed    spread         44.4% n=144 -16.2      58.3% n=345 +10.8  -2.80
   cbb   fit  line_ineff     moneyline      42.9% n=1063 -2.5      48.7% n=1198 +0.4  -2.79
   cbb   fwd  line_reversed  moneyline      47.3% n=1929 -1.0      43.5% n=3093 -5.1   2.63
   cbb   fit  lim_slashed    total           65.7% n=67 +25.6      49.8% n=3504 -4.9   2.58
-  nfl   fwd  mny_crossed    spread          51.8% n=166 -0.6      39.7% n=330 -23.8   2.57
   cbb   fwd  line_reversed  spread         46.3% n=683 -11.8      51.4% n=4823 -2.2  -2.51
   cbb   fwd  mny_crossed    total          52.4% n=5856 -0.0       47.5% n=734 -9.2   2.47
   nfl   fit  line_ineff     moneyline      40.7% n=209 -30.9       59.6% n=52 +15.6  -2.46
   cbb   fit  mny_crossed    total          49.1% n=2881 -6.3       54.2% n=690 +3.6  -2.42
-  nfl   fwd  deep_series    total          58.8% n=413 +12.0       73.3% n=75 +38.7  -2.37
+  ncaaf fwd  mny_gave_back  total          36.4% n=247 -31.0      46.8% n=278 -10.0  -2.39
+  nfl   fwd  deep_series    total          58.7% n=424 +11.8       73.3% n=75 +38.7  -2.39
+  nfl   fwd  mny_crossed    spread          51.8% n=166 -0.6      40.6% n=342 -22.1   2.38
   nfl   fit  mny_crossed    total           59.6% n=89 +13.4      43.4% n=113 -16.9   2.28
-  ncaaf fwd  mny_gave_back  moneyline       43.3% n=342 -5.8       53.7% n=162 -8.5  -2.19
-  nfl   fwd  mny_crossed    total           79.3% n=29 +49.6      59.9% n=459 +14.0   2.08
-  ncaaf fwd  line_reversed  spread          41.9% n=62 -20.0       56.0% n=427 +6.2  -2.07
+  ncaaf fwd  mny_gave_back  moneyline       42.9% n=364 -8.7       53.3% n=167 -6.9  -2.24
+  nfl   fwd  mny_crossed    total           79.3% n=29 +49.6      59.8% n=470 +13.7   2.09
   nfl   fit  line_reversed  moneyline       50.4% n=139 -8.2      37.7% n=122 -37.0   2.05
-  ncaaf fwd  mny_crossed    total          42.3% n=433 -19.1        55.7% n=61 +6.1  -1.99
-  ncaaf fwd  mny_gave_back  total          39.4% n=221 -25.4       47.6% n=273 -8.4  -1.84
-  ncaaf fwd  mny_gave_back  spread          50.9% n=285 -3.6      58.8% n=204 +11.9  -1.74
-  ncaaf fwd  line_ineff     total          40.0% n=240 -23.1       47.6% n=254 -9.3  -1.71
+  ncaaf fwd  key_crossed    spread          48.2% n=164 -9.5       57.5% n=351 +9.4  -1.99
+  ncaaf fwd  deep_series    total          40.1% n=444 -23.3        51.9% n=81 -1.4  -1.97
+  ncaaf fwd  line_ineff     moneyline      44.4% n=453 -10.8        56.4% n=78 +7.2  -1.97
   cbb   fit  mny_gave_back  spread         51.6% n=1173 -1.8      48.5% n=1933 -8.1   1.68
+  nfl   fwd  mny_gave_back  spread          48.1% n=241 -7.7      40.8% n=267 -21.8   1.66
+  ncaaf fwd  mny_crossed    total          40.6% n=456 -22.4        50.7% n=69 -3.5  -1.59
   nfl   fit  key_crossed    spread          31.7% n=41 -38.9      45.3% n=172 -14.7  -1.59
   nfl   fit  mny_gave_back  moneyline        51.1% n=90 +7.8      40.9% n=171 -37.1   1.57
-  ncaaf fwd  deep_series    total          42.4% n=413 -18.9        51.9% n=81 -1.4  -1.57
-  ncaaf fwd  line_ineff     moneyline       45.3% n=439 -9.6       55.4% n=65 +13.0  -1.52
   cbb   fwd  mny_gave_back  total          52.8% n=3070 +1.0      51.0% n=3520 -2.8   1.51
   nfl   fit  mny_gave_back  total           41.8% n=55 -20.1       53.7% n=147 +2.6  -1.51
-  ncaaf fwd  deep_series    spread          50.0% n=192 -5.4       56.9% n=297 +8.2  -1.50
   cbb   fwd  mny_crossed    moneyline      44.3% n=3615 -3.3      46.6% n=1407 -3.9  -1.49
   cbb   fit  line_reversed  moneyline       47.7% n=953 +8.6      44.7% n=1308 -7.9   1.42
-  nfl   fwd  mny_gave_back  spread          47.2% n=229 -9.4      40.8% n=267 -21.8   1.42
-  nfl   fwd  mny_gave_back  total          64.6% n=198 +23.0      58.6% n=290 +11.4   1.34
   cbb   fwd  lim_slashed    total           55.8% n=265 +6.6      51.7% n=6325 -1.4   1.33
+  ncaaf fwd  line_reversed  spread          47.1% n=68 -10.6       55.7% n=447 +5.5  -1.33
   cbb   fit  line_ineff     total           52.3% n=700 -0.0      49.5% n=2871 -5.4   1.31
   cbb   fit  mny_gave_back  moneyline       44.4% n=937 -3.7      47.1% n=1324 +1.0  -1.28
-  nfl   fwd  line_ineff     moneyline       42.8% n=533 -5.1       32.5% n=40 -35.9   1.27
-  ncaaf fwd  line_reversed  total           49.0% n=104 -6.0      42.6% n=390 -18.7   1.18
+  ncaaf fwd  deep_series    spread          51.4% n=218 -3.1       56.9% n=297 +8.2  -1.24
+  nfl   fwd  mny_gave_back  total          64.1% n=209 +22.0      58.6% n=290 +11.4   1.24
+  ncaaf fwd  mny_gave_back  spread          52.3% n=304 -1.1       57.8% n=211 +9.9  -1.24
+  ncaaf fwd  mny_crossed    moneyline      44.8% n=404 -21.0      50.4% n=127 +32.8  -1.10
+  nfl   fwd  line_ineff     moneyline       43.0% n=539 -3.1       34.8% n=46 -36.6   1.09
   nfl   fit  mny_crossed    spread          33.3% n=27 -37.2      44.1% n=186 -16.8  -1.06
+  nfl   fwd  deep_series    spread         45.3% n=426 -13.3       39.0% n=82 -24.7   1.05
   cbb   fit  mny_gave_back  total          49.3% n=2012 -5.7      51.1% n=1559 -2.6  -1.04
-  ncaaf fwd  line_ineff     spread          56.7% n=224 +7.2       52.1% n=265 -0.8   1.02
   cbb   fwd  mny_crossed    spread         51.2% n=3703 -2.7      49.8% n=1803 -4.8   0.99
-  ncaaf fwd  mny_crossed    moneyline      45.4% n=377 -20.0      50.4% n=127 +32.8  -0.98
-  nfl   fwd  line_ineff     spread          47.5% n=122 -8.3      42.5% n=374 -18.5   0.97
-  ncaaf fwd  mny_crossed    spread          55.4% n=368 +5.4       50.4% n=121 -5.1   0.96
-  nfl   fwd  deep_series    spread         44.7% n=414 -14.3       39.0% n=82 -24.7   0.94
+  nfl   fwd  line_ineff     total           57.6% n=139 +9.6      62.2% n=360 +18.2  -0.96
   cbb   fwd  line_ineff     moneyline      45.6% n=2467 -3.5      44.3% n=2555 -3.5   0.92
-  nfl   fwd  line_ineff     total          57.8% n=135 +10.0      62.3% n=353 +18.4  -0.92
-  nfl   fwd  mny_gave_back  moneyline      44.5% n=191 +13.8      40.8% n=382 -17.7   0.84
+  ncaaf fwd  deep_series    moneyline       45.2% n=425 -9.1       50.0% n=106 -4.0  -0.89
+  ncaaf fwd  line_reversed  total          45.5% n=112 -12.7      40.9% n=413 -21.9   0.88
+  nfl   fwd  line_reversed  moneyline       43.4% n=433 +0.9      39.5% n=152 -24.7   0.85
   cbb   fwd  line_reversed  total           50.5% n=830 -3.7      52.0% n=5760 -0.7  -0.84
+  nfl   fwd  line_ineff     spread          47.5% n=122 -8.3      43.3% n=386 -17.2   0.83
+  ncaaf fwd  line_ineff     total          40.0% n=240 -23.1      43.5% n=285 -17.2  -0.81
   cbb   fit  mny_crossed    spread         49.2% n=2146 -6.9       50.7% n=960 -3.2  -0.81
-  ncaaf fwd  deep_series    moneyline       45.7% n=398 -7.4       50.0% n=106 -4.0  -0.78
-  nfl   fwd  line_reversed  moneyline       43.0% n=421 -0.9      39.5% n=152 -24.7   0.75
   cbb   fit  line_ineff     spread          48.4% n=739 -8.2      50.0% n=2367 -5.0  -0.75
+  nfl   fwd  mny_gave_back  moneyline      44.5% n=191 +13.8      41.4% n=394 -15.2   0.72
   nfl   fit  deep_series    moneyline      43.6% n=218 -23.0       48.8% n=43 -14.7  -0.63
   cbb   fit  lim_slashed    moneyline        41.5% n=41 -8.5      46.1% n=2220 -0.8  -0.59
   cbb   fwd  line_ineff     spread         50.2% n=1860 -4.5      51.0% n=3646 -2.9  -0.58
   nfl   fit  line_ineff     total            53.4% n=58 +1.6       49.3% n=144 -5.7   0.53
-  nfl   fwd  line_ineff     tt_home         45.7% n=46 -14.0        50.8% n=59 -5.2  -0.53
+  nfl   fwd  line_ineff     tt_home         45.8% n=48 -13.8        50.8% n=59 -5.2  -0.52
   cbb   fit  line_reversed  spread          51.0% n=241 -4.0      49.5% n=2865 -5.9   0.45
-  nfl   fwd  line_ineff     tt_away          52.1% n=48 -1.6        55.8% n=52 +5.2  -0.37
+  ncaaf fwd  line_ineff     spread          55.7% n=230 +5.2       53.7% n=285 +1.9   0.45
+  ncaaf fwd  line_reversed  moneyline      45.7% n=444 -10.4        48.3% n=87 +3.7  -0.44
+  nfl   fwd  line_ineff     tt_away          52.0% n=50 -1.7        55.8% n=52 +5.2  -0.38
+  ncaaf fwd  mny_crossed    spread          55.0% n=387 +4.6       53.1% n=128 -0.2   0.38
   nfl   fit  mny_gave_back  spread          44.4% n=72 -15.4      41.8% n=141 -21.4   0.36
-  ncaaf fwd  line_reversed  moneyline       46.3% n=417 -8.9        48.3% n=87 +3.7  -0.34
-  nfl   fwd  mny_crossed    moneyline        43.5% n=85 +4.1       41.8% n=488 -9.2   0.30
+  nfl   fwd  key_crossed    spread         43.3% n=157 -17.1      44.7% n=351 -14.2  -0.30
   nfl   fit  deep_series    total           50.8% n=177 -2.8        48.0% n=25 -8.8   0.27
-  nfl   fwd  key_crossed    spread         43.0% n=151 -17.4      44.1% n=345 -15.4  -0.21
+  nfl   fwd  mny_crossed    moneyline        43.5% n=85 +4.1       42.2% n=500 -7.4   0.23
   cbb   fit  mny_crossed    moneyline      46.1% n=1493 -1.3       45.7% n=768 -0.4   0.20
   cbb   fwd  mny_gave_back  spread         50.6% n=1717 -3.8      50.8% n=3789 -3.2  -0.15
   cbb   fwd  line_ineff     total          51.9% n=2140 -0.9      51.8% n=4450 -1.1   0.04
@@ -418,19 +418,19 @@ a session opens it, and the guards only fire once a measurement is already wrong
   rows has not been tested; one that holds in both, and across sports, is the
   project's own standard for believing anything.
 
-  22 at |z|>=2.0 against ~3.8 expected. Above chance — worth a look.
+  21 at |z|>=2.0 against ~3.8 expected. Above chance — worth a look.
   ROI is the currency, not hit rate: money_level hit 73.4% and lost 14.87 units.
 
 ## 4. HOLDOUT AND FORWARD SAMPLE
 
-  cbb: holdout from 2026-11-21 (35d ago)
+  cbb: holdout from 2026-11-21 (36d ago)
          699 fit games, 1315 forward games
 
-  nfl: holdout from 2026-11-21 (35d ago)
-         43 fit games, 77 forward games
+  nfl: holdout from 2026-11-21 (36d ago)
+         43 fit games, 79 forward games
 
-  ncaaf: holdout from 2026-11-21 (35d ago)
-         0 fit games, 99 forward games
+  ncaaf: holdout from 2026-11-21 (36d ago)
+         0 fit games, 104 forward games
 
 ------------------------------------------------------------------------------
 The standing rule: search the project docs before investigating anything here.
