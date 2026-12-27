@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-27 17:54 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-27 18:32 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -36,6 +36,7 @@ Fetched 2026-12-27 17:54 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Teagan Quitoriano | TE | Injured Reserve | The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
+| Arizona Cardinals | Jon Gaines II | G | Questionable | questionable |
 | Atlanta Falcons | Jack Strand | QB | Out | Strand (coach's decision) is inactive for Sunday's game against the Browns |
 | Atlanta Falcons | Bijan Robinson | RB | Out | inactive |
 | Atlanta Falcons | Drake London | WR | Out | inactive |

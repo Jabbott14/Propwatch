@@ -1,7 +1,15 @@
 {
- "fetched": "2026-12-27T17:54:20.348081+00:00",
+ "fetched": "2026-12-27T18:32:39.836384+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jon Gaines II",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-27T18:24Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Andrew Wingard",
@@ -190,14 +198,6 @@
    "team": "Arizona Cardinals",
    "player": "Jared Harrison-Hunte",
    "pos": "DE",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-21T17:02Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Hayden Conner",
-   "pos": "G",
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:02Z"
@@ -604,6 +604,14 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "Tyler Bass",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Bass made one of his two field-goal attempts and all three PATs in the Bills' 24-20 win over the Broncos on Friday.",
+   "date": "2026-12-27T18:07Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "Ray Davis",
    "pos": "RB",
    "status": "Active",
@@ -753,14 +761,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:04Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Tyler Bass",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.",
-   "date": "2026-12-20T16:14Z"
   },
   {
    "team": "Buffalo Bills",
@@ -1004,6 +1004,14 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Cairo Santos",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Santos made all three of his extra-point tries during the Bears' 21-19 win over the Packers on Friday.",
+   "date": "2026-12-27T17:57Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Kyle Monangai",
    "pos": "RB",
    "status": "Doubtful",
@@ -1195,12 +1203,12 @@
    "date": "2026-12-23T02:20Z"
   },
   {
-   "team": "Chicago Bears",
-   "player": "Jahdae Walker",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.",
-   "date": "2026-12-23T02:13Z"
+   "team": "Cincinnati Bengals",
+   "player": "Shemar Stewart",
+   "pos": "DE",
+   "status": "Doubtful",
+   "detail": "doubtful",
+   "date": "2026-12-27T18:13Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1249,14 +1257,6 @@
    "status": "Questionable",
    "detail": "Hill (concussion/shoulder) has been ruled out for the rest of Saturday's game against the Colts.",
    "date": "2026-12-27T00:29Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Shemar Stewart",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Stewart (knee) has been ruled out for the remainder of Saturday's contest against Indianapolis.",
-   "date": "2026-12-26T23:47Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1804,6 +1804,14 @@
   },
   {
    "team": "Denver Broncos",
+   "player": "Wil Lutz",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Lutz made all four of his field-goal attempts in the Broncos' 24-20 loss to the Bills on Friday.",
+   "date": "2026-12-27T18:12Z"
+  },
+  {
+   "team": "Denver Broncos",
    "player": "Adam Trautman",
    "pos": "TE",
    "status": "Active",
@@ -1977,14 +1985,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-23T23:19Z"
-  },
-  {
-   "team": "Denver Broncos",
-   "player": "Wil Lutz",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Lutz made his sole field-goal attempt and all four PATs in the Broncos' 31-30 win over the Raiders on Sunday.",
-   "date": "2026-12-22T02:13Z"
   },
   {
    "team": "Denver Broncos",
@@ -2204,6 +2204,14 @@
   },
   {
    "team": "Green Bay Packers",
+   "player": "Trey Smack",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Smack went 2-for-2 on field goals and 1-for-1 on extra point tries in the Packers' 21-19 loss to Chicago on Friday.",
+   "date": "2026-12-27T18:03Z"
+  },
+  {
+   "team": "Green Bay Packers",
    "player": "MarShawn Lloyd",
    "pos": "RB",
    "status": "Active",
@@ -2353,14 +2361,6 @@
    "status": "Active",
    "detail": "Banks (elbow/shoulder) was listed as a full practice participant on Tuesday's estimated report.",
    "date": "2026-12-23T01:23Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Trey Smack",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Smack went 4-for-4 on extra point tries in the Packers' 28-7 win over the Dolphins.",
-   "date": "2026-12-22T20:49Z"
   },
   {
    "team": "Green Bay Packers",
@@ -3604,6 +3604,14 @@
   },
   {
    "team": "Los Angeles Rams",
+   "player": "Brandon McManus",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "McManus went 2-for-2 on field goals and 1-for-1 on extra point tries in the Rams' 20-13 loss to Seattle.",
+   "date": "2026-12-27T18:16Z"
+  },
+  {
+   "team": "Los Angeles Rams",
    "player": "Max Klare",
    "pos": "TE",
    "status": "Active",
@@ -3769,14 +3777,6 @@
    "status": "Active",
    "detail": "Young (thigh) was a full participant in Wednesday's practice.",
    "date": "2026-12-24T00:33Z"
-  },
-  {
-   "team": "Los Angeles Rams",
-   "player": "Brandon McManus",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "McManus made his sole field-goal attempt but missed one of his four PATs in the Rams' 30-23 win over the Cowboys.",
-   "date": "2026-12-22T04:04Z"
   },
   {
    "team": "Los Angeles Rams",
