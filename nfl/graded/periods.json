@@ -72852,5 +72852,854 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 104,
+     "under": -128
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -102,
+     "under": -120
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -108,
+     "away": -114
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -116,
+     "away": -106
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 164,
+     "away": -205
+    },
+    "odds": {
+     "home": 164,
+     "away": -205
+    },
+    "open": 134,
+    "open_odds": {
+     "home": 134,
+     "away": -164
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 30
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 138,
+     "away": -170
+    },
+    "odds": {
+     "home": 138,
+     "away": -170
+    },
+    "open": 134,
+    "open_odds": {
+     "home": 134,
+     "away": -164
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -170,
+    "odds": -170,
+    "res": "P",
+    "units": 0.0,
+    "took_default": true,
+    "clv": 4.3
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -205,
+    "odds": -205,
+    "res": "P",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -156,
+     "under": 122
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 124,
+     "under": -158
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 10.5,
+    "pin_lim": 3000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 116,
+     "under": -148
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 124,
+     "under": -158
+    },
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "edge_pct": 0.59
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 10.5,
+    "odds": 116,
+    "res": "W",
+    "units": 1.16,
+    "took_default": true,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -156,
+    "res": "W",
+    "units": 0.641,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 27.5,
+     "under": 27.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 27.0,
+    "pin_lim": 20000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 110
+    },
+    "open": 26.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 27.0,
+    "pin_lim": 2000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 26.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 27.5,
+    "odds": 105,
+    "res": "W",
+    "units": 1.05,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 27.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 300,
+     "away": -390
+    },
+    "odds": {
+     "home": 300,
+     "away": -390
+    },
+    "open": 250,
+    "open_odds": {
+     "home": 250,
+     "away": -330
+    },
+    "calls": {
+     "follow_move": "away",
+     "pin_price": "home"
+    },
+    "move": 50,
+    "pin": 250,
+    "pin_lim": 20000,
+    "edge_pct": 10.41
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 240,
+     "away": -310
+    },
+    "odds": {
+     "home": 240,
+     "away": -310
+    },
+    "open": 250,
+    "open_odds": {
+     "home": 250,
+     "away": -330
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_price": "home"
+    },
+    "move": -10,
+    "pin": 206,
+    "pin_lim": 2000,
+    "edge_pct": 7.51
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 240,
+    "odds": 240,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -4.4
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 240,
+    "odds": 240,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -4.4
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -390,
+    "odds": -390,
+    "res": "W",
+    "units": 0.256,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "home",
+    "line": 300,
+    "odds": 300,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 16.5,
+     "under": 16.5
+    },
+    "odds": {
+     "over": -142,
+     "under": 112
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "fd_juice": "over",
+     "pin_value": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 3000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 16.5,
+     "under": 16.5
+    },
+    "odds": {
+     "over": -118,
+     "under": -108
+    },
+    "open": 16.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 1000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 16.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 6.5,
+     "away": -6.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": 6.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_lead": "away"
+    },
+    "pin": 6.5,
+    "pin_lim": 30000
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 5.5,
+     "away": -5.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 6.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "home"
+    },
+    "move": -1.0,
+    "pin": 4.5,
+    "pin_lim": 3000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 5.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": -1.0
+   },
+   "pin_value": {
+    "side": "home",
+    "line": 5.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -6.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_lead": {
+    "side": "away",
+    "line": -6.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 112,
+     "under": -142
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 200,
+     "away": -245
+    },
+    "odds": {
+     "home": 200,
+     "away": -245
+    },
+    "open": 158,
+    "open_odds": {
+     "home": 158,
+     "away": -186
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 42
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 158,
+     "away": -186
+    },
+    "odds": {
+     "home": 158,
+     "away": -186
+    },
+    "open": 158,
+    "open_odds": {
+     "home": 158,
+     "away": -186
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -245,
+    "odds": -245,
+    "res": "W",
+    "units": 0.408,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cincinnati Bengals @ Indianapolis Colts",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-26T21:30:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-26T2129Z",
+    "line": {
+     "home": 4.5,
+     "away": -4.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-12-21T2110Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -120
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -4.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": true
+   }
+  }
  }
 ]
