@@ -1,6 +1,6 @@
 # NCAAF board
 
-Generated 2026-12-27 17:37 UTC. Upcoming games with a FanDuel line. Every game is listed;
+Generated 2026-12-27 17:38 UTC. Upcoming games with a FanDuel line. Every game is listed;
 nothing is cut.
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
