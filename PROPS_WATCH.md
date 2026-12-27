@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T00:54Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T03:01Z by `props.py` in GitHub Actions. No Claude session.
 
-8690 FanDuel prop/period markets tracked this week; 538 joined to a Pinnacle number.
+8744 FanDuel prop/period markets tracked this week; 468 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,130 +20,140 @@ Generated 2026-12-27T00:54Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (10)
    Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Over  210.5 (-114) -> 229.5 (-113)  pin O/U 231.5/231.5  lim 250  6 chg
    Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing Yds Fernando Mendoza Under 210.5 (-114) -> 229.5 (-113)  pin O/U 231.5/231.5  lim 250  6 chg
+   Cleveland Browns @ Baltimore Raven Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Over      31.5 (-114) -> 39.5 (-113)  pin O/U 39.5/39.5  lim 250  5 chg
+   Cleveland Browns @ Baltimore Raven Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Under     31.5 (-114) -> 39.5 (-113)  pin O/U 39.5/39.5  lim 250  5 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Ov 37.5 (-114) -> 42.5 (-113)  pin O/U 41.5/41.5  lim 250  4 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Un 37.5 (-114) -> 42.5 (-113)  pin O/U 41.5/41.5  lim 250  4 chg
-   Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Over      241.5 (-114) -> 244.5 (-113)  pin O/U 245.5/245.5  lim 2000  3 chg
-   Washington Commanders @ Minnesota  Kirk Cousins - Passing Yds     Kirk Cousins Under     241.5 (-114) -> 244.5 (-113)  pin O/U 245.5/245.5  lim 2000  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 4.5 (120)  pin O/U 4.5/4.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 4.5 (-160)  pin O/U 4.5/4.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 58.5 (-113)  pin O/U 57.5/57.5  lim 250  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 53.5 (-114) -> 58.5 (-113)  pin O/U 57.5/57.5  lim 250  3 chg
 
-## MOVING (50)
-   Cincinnati Bengals @ Indianapolis  2nd Half CIN Bengals Total Poi Over                   14.5 (108) -> 20.5 (-220)  pin O/U None/None  lim None  46 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half CIN Bengals Total Poi Under                  14.5 (-138) -> 20.5 (162)  pin O/U None/None  lim None  46 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Spread             Cincinnati Bengals     -1.5 (-102) -> 1.5 (-146)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Spread             Indianapolis Colts     1.5 (-120) -> -1.5 (110)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  Tahj Brooks - Rushing Yds      Tahj Brooks Over       12.5 (-113) -> 36.5 (-112)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  Tahj Brooks - Rushing Yds      Tahj Brooks Under      12.5 (-113) -> 36.5 (-118)  pin O/U None/None  lim None  28 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Total Recep Laquon Treadwell Over  2.5 (-130) -> 1.5 (-154)  pin O/U 2.5/2.5  lim 500  27 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Total Recep Laquon Treadwell Under 2.5 (-102) -> 1.5 (116)  pin O/U 2.5/2.5  lim 500  27 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Over  32.5 (-114) -> 20.5 (-112)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Laquon Treadwell - Receiving Y Laquon Treadwell Under 32.5 (-114) -> 20.5 (-118)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Receiving Yd Jonathan Taylor Over   25.5 (-114) -> 8.5 (-125)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Receiving Yd Jonathan Taylor Under  25.5 (-114) -> 8.5 (-106)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Total Touchdowns      Under                  3.5 (-190) -> 3.5 (-260)  pin O/U None/None  lim None  26 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Total Reception Jack Endries Over      1.5 (-112) -> 1.5 (None)  pin O/U 1.5/1.5  lim 1000  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Over                   10.5 (124) -> 9.5 (114)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half IND Colts Total Point Under                  10.5 (-158) -> 9.5 (-152)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half CIN Bengals Total Poi Over                   16.5 (-120) -> 16.5 (-148)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  1st Half CIN Bengals Total Poi Under                  16.5 (-106) -> 16.5 (112)  pin O/U None/None  lim None  25 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Total Reception Mike Gesicki Over      1.5 (-160) -> 1.5 (194)  pin O/U 1.5/1.5  lim 1000  24 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Total Reception Mike Gesicki Under     1.5 (120) -> 1.5 (-270)  pin O/U 1.5/1.5  lim 1000  24 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Over      9.5 (-114) -> 3.5 (188)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Receiving Yds   Jack Endries Under     9.5 (-114) -> 3.5 (-260)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Total Touchdowns      Over                   3.5 (148) -> 3.5 (184)  pin O/U None/None  lim None  24 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Over      22.5 (-114) -> 11.5 (194)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Mike Gesicki - Receiving Yds   Mike Gesicki Under     22.5 (-114) -> 11.5 (-270)  pin O/U None/None  lim None  23 chg
-   Cincinnati Bengals @ Indianapolis  Jack Endries - Total Reception Jack Endries Under     1.5 (-118) -> 1.5 (None)  pin O/U 1.5/1.5  lim 1000  22 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Spread                Cincinnati Bengals     -6.5 (-105) -> -1.5 (160)  pin O/U None/None  lim None  20 chg
-   Cincinnati Bengals @ Indianapolis  1st Half Spread                Indianapolis Colts     6.5 (-115) -> 1.5 (-215)  pin O/U None/None  lim None  20 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Over    10.5 (-114) -> 0.5 (188)  pin O/U None/None  lim None  19 chg
-   Cincinnati Bengals @ Indianapolis  Andrei Iosivas - Receiving Yds Andrei Iosivas Under   10.5 (-114) -> 0.5 (-260)  pin O/U None/None  lim None  19 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Over       4.5 (-114) -> 10.5 (188)  pin O/U None/None  lim None  18 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Receiving Yds    Deion Burks Under      4.5 (-114) -> 10.5 (-260)  pin O/U None/None  lim None  18 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Over       0.5 (-125) -> 1.5 (182)  pin O/U 0.5/0.5  lim 500  18 chg
-   Cincinnati Bengals @ Indianapolis  Deion Burks - Total Receptions Deion Burks Under      0.5 (-106) -> 1.5 (-250)  pin O/U 0.5/0.5  lim 500  18 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Over        7.5 (-114) -> 0.5 (144)  pin O/U None/None  lim None  15 chg
-   Cincinnati Bengals @ Indianapolis  Joe Burrow - Rushing Yds       Joe Burrow Under       7.5 (-114) -> 0.5 (-194)  pin O/U None/None  lim None  15 chg
-   Washington Commanders @ Minnesota  Spread                         Washington Commanders  6.5 (-105) -> 7.5 (-124)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Minnesota  Spread                         Minnesota Vikings      -6.5 (-115) -> -7.5 (104)  pin O/U None/None  lim None  10 chg
-   Cincinnati Bengals @ Indianapolis  Dohnte Meyers - Receiving Yds  Dohnte Meyers Over     6.5 (-114) -> 0.5 (188)  pin O/U None/None  lim None  10 chg
-   Cincinnati Bengals @ Indianapolis  Dohnte Meyers - Receiving Yds  Dohnte Meyers Under    6.5 (-114) -> 0.5 (-260)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Over    198.5 (-114) -> 184.5 (-113)  pin O/U 184.5/184.5  lim 2000  6 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Under   198.5 (-114) -> 184.5 (-113)  pin O/U 184.5/184.5  lim 2000  6 chg
-   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Over      43.5 (-114) -> 43.5 (-113)  pin O/U 45.5/45.5  lim 2000  6 chg
-   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Under     43.5 (-114) -> 43.5 (-113)  pin O/U 45.5/45.5  lim 2000  6 chg
-   Washington Commanders @ Minnesota  Justin Jefferson - Receiving Y Justin Jefferson Over  77.5 (-114) -> 80.5 (-113)  pin O/U 81.5/81.5  lim 1000  5 chg
-   Washington Commanders @ Minnesota  Justin Jefferson - Receiving Y Justin Jefferson Under 77.5 (-114) -> 80.5 (-113)  pin O/U 81.5/81.5  lim 1000  5 chg
-   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Over       11.5 (-114) -> 11.5 (-113)  pin O/U 11.5/11.5  lim 1000  5 chg
-   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Under      11.5 (-114) -> 11.5 (-113)  pin O/U 11.5/11.5  lim 1000  5 chg
-   Los Angeles Chargers @ Miami Dolph Greg Dulcich - Receiving Yds   Greg Dulcich Over      28.5 (-114) -> 29.5 (-113)  pin O/U 28.5/28.5  lim 250  3 chg
-   Los Angeles Chargers @ Miami Dolph Greg Dulcich - Receiving Yds   Greg Dulcich Under     28.5 (-114) -> 29.5 (-113)  pin O/U 28.5/28.5  lim 250  3 chg
+## MOVING (116)
+   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Over      1.5 (-146) -> 0.5 (-192)  pin O/U 1.5/1.5  lim 1000  26 chg
+   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Under     1.5 (110) -> 0.5 (142)  pin O/U 1.5/1.5  lim 1000  25 chg
+   Washington Commanders @ Minnesota  2nd Half MIN Vikings Total Poi Under                  11.5 (-113) -> 12.5 (-106)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Aaron Jones - Rushing + Receiv Aaron Jones Over       56.5 (-114) -> 53.5 (-111)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Aaron Jones - Rushing + Receiv Aaron Jones Under      56.5 (-114) -> 53.5 (-115)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 72.5 (-115)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Over                   7.5 (-106) -> 13.5 (-132)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  2nd Half WAS Commanders Total  Under                  7.5 (-120) -> 13.5 (100)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  2nd Half MIN Vikings Total Poi Over                   11.5 (-113) -> 12.5 (-125)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 72.5 (-111)  pin O/U None/None  lim None  17 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 95.5 (-115) -> 106.5 (-111)  pin O/U None/None  lim None  17 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 95.5 (-114) -> 106.5 (-115)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Spread                         Washington Commanders  6.5 (-105) -> 6.5 (-120)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  Spread                         Minnesota Vikings      -6.5 (-115) -> -6.5 (-110)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  2nd Half Total                 Over                   19.5 (-125) -> 25.5 (-112)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  2nd Half Total                 Under                  19.5 (105) -> 25.5 (-118)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Over                   21.5 (-110) -> 16.5 (-124)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Minnesota  1st Half Total                 Under                  21.5 (-110) -> 16.5 (-102)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Minnesota  2nd Half Spread                Washington Commanders  3.5 (-120) -> -1.5 (102)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Minnesota  2nd Half Spread                Minnesota Vikings      -3.5 (100) -> 1.5 (-134)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Over 26.5 (-114) -> 36.5 (-112)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Minnesota  Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Unde 26.5 (-114) -> 36.5 (-118)  pin O/U None/None  lim None  11 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 25.5 (-115)  pin O/U None/None  lim None  10 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 25.5 (-105)  pin O/U None/None  lim None  10 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half ARI Cardinals Total P Over                   9.5 (-115) -> 8.5 (-118)  pin O/U None/None  lim None  9 chg
+   Arizona Cardinals @ New Orleans Sa 1st Half ARI Cardinals Total P Under                  9.5 (-111) -> 8.5 (-108)  pin O/U None/None  lim None  9 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half NO Saints Total Point Over                   12.5 (-125) -> 13.5 (102)  pin O/U None/None  lim None  8 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half NO Saints Total Point Under                  12.5 (-102) -> 13.5 (-130)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Over    198.5 (-114) -> 237.5 (-112)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Passing Yds   Jayden Daniels Under   198.5 (-114) -> 237.5 (-118)  pin O/U None/None  lim None  8 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half TEN Titans Total Poin Over                   13.5 (102) -> 12.5 (-132)  pin O/U None/None  lim None  8 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half TEN Titans Total Poin Under                  13.5 (-130) -> 12.5 (104)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Over      43.5 (-114) -> 67.5 (-112)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jordan Mason - Rushing Yds     Jordan Mason Under     43.5 (-114) -> 67.5 (-118)  pin O/U None/None  lim None  8 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Tampa Bay Buccaneers   -2.5 (-116) -> -3.5 (-105)  pin O/U None/None  lim None  7 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Atlanta Falcons        2.5 (-104) -> 3.5 (-115)  pin O/U None/None  lim None  7 chg
+   Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      3.5 (-104) -> 7 (-110)  pin O/U None/None  lim None  7 chg
+   Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -3.5 (-116) -> -7 (-110)  pin O/U None/None  lim None  7 chg
+   Tennessee Titans @ Las Vegas Raide 1st Half Total                 Over                   26.5 (-110) -> 25.5 (-120)  pin O/U None/None  lim None  7 chg
+   Tennessee Titans @ Las Vegas Raide 1st Half Total                 Under                  26.5 (-110) -> 25.5 (100)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Receiving Yds   Stefon Diggs Over      41.5 (-114) -> 22.5 (-112)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Receiving Yds   Stefon Diggs Under     41.5 (-114) -> 22.5 (-118)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Over      4.5 (124) -> 2.5 (-122)  pin O/U 3.5/3.5  lim 1000  7 chg
+   Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Under     4.5 (-166) -> 2.5 (-108)  pin O/U 3.5/3.5  lim 1000  7 chg
+   Washington Commanders @ Minnesota  Justin Jefferson - Receiving Y Justin Jefferson Over  77.5 (-114) -> 43.5 (-118)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Justin Jefferson - Receiving Y Justin Jefferson Under 77.5 (-114) -> 43.5 (-112)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (-146) -> 4.5 (178)  pin O/U 3.5/3.5  lim 1000  7 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (110) -> 4.5 (-245)  pin O/U 3.5/3.5  lim 1000  7 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Receiving Yds Jordan Addison Over    42.5 (-114) -> 22.5 (-120)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Receiving Yds Jordan Addison Under   42.5 (-114) -> 22.5 (-110)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Total Points                   Over                   54.5 (-110) -> 54.5 (-114)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Total Points                   Under                  54.5 (-110) -> 54.5 (-106)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  1st Half Spread                Washington Commanders  4.5 (-120) -> 10.5 (-138)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  1st Half Spread                Minnesota Vikings      -4.5 (100) -> -10.5 (104)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  Justin Jefferson - Total Recep Justin Jefferson Over  6.5 (-130) -> 4.5 (154)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  Justin Jefferson - Total Recep Justin Jefferson Under 6.5 (-102) -> 4.5 (-210)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Over       11.5 (-114) -> 0.5 (154)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  Myles Price - Receiving Yds    Myles Price Under      11.5 (-114) -> 0.5 (-210)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Over       1.5 (-138) -> 0.5 (136)  pin O/U 1.5/1.5  lim 1000  6 chg
+   Washington Commanders @ Minnesota  Myles Price - Total Receptions Myles Price Under      1.5 (104) -> 0.5 (-182)  pin O/U 1.5/1.5  lim 1000  6 chg
 
-## HELD, JUICE DRIFTING (144)
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Jonathan Taylor        0 (370) -> 0 (175)  pin O/U None/None  lim None  49 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Tyler Warren           0 (1800) -> 0 (8000)  pin O/U None/None  lim None  45 chg
-   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Samaje Perine          0 (1800) -> 0 (8000)  pin O/U None/None  lim None  45 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Jack Endries           0 (460) -> 0 (2700)  pin O/U None/None  lim None  45 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Indianapolis Colts     0 (158) -> 0 (1500)  pin O/U None/None  lim None  45 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner             Indianapolis Colts     0 (134) -> 0 (-138)  pin O/U None/None  lim None  44 chg
-   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Anthony Richardson     0 (360) -> 0 (-460)  pin O/U None/None  lim None  44 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner             Cincinnati Bengals     0 (-164) -> 0 (106)  pin O/U None/None  lim None  43 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Ove 1.5 (154) -> 0.5 (182)  pin O/U 1.5/1.5  lim 1000  43 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Richardson - Passing T Anthony Richardson Und 1.5 (-210) -> 0.5 (-250)  pin O/U 1.5/1.5  lim 1000  43 chg
-   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Samaje Perine          0 (470) -> 0 (1200)  pin O/U None/None  lim None  43 chg
-   Cincinnati Bengals @ Indianapolis  Moneyline                      Cincinnati Bengals     0 (-370) -> 0 (-10000)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Seth McGowan           0 (320) -> 0 (750)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Anthony Gould          0 (420) -> 0 (1200)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  Moneyline                      Indianapolis Colts     0 (290) -> 0 (1700)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Samaje Perine          0 (340) -> 0 (410)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Dohnte Meyers          0 (800) -> 0 (5500)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half Winner                Cincinnati Bengals     0 (-186) -> 0 (-6000)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Tee Higgins            0 (400) -> 0 (850)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (420) -> 0 (100)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  To Score 3+ Touchdowns         Ja'Marr Chase          0 (1300) -> 0 (12500)  pin O/U None/None  lim None  40 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Mitchell Tinsley       0 (1000) -> 0 (6500)  pin O/U None/None  lim None  40 chg
-   Cincinnati Bengals @ Indianapolis  Most Passing Yards             Joe Burrow             0 (-560) -> 0 (370)  pin O/U None/None  lim None  40 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (270) -> 0 (-110)  pin O/U None/None  lim None  40 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Anthony Gould, Jonatha 0 (1800) -> 0 (6000)  pin O/U None/None  lim None  40 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Samaje Perine          0 (290) -> 0 (500)  pin O/U None/None  lim None  39 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner (3-Way)     Indianapolis Colts     0 (155) -> 0 (-110)  pin O/U None/None  lim None  38 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Mike Gesicki           0 (2500) -> 0 (1400)  pin O/U None/None  lim None  38 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tyler Warren           0 (200) -> 0 (500)  pin O/U None/None  lim None  38 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Joe Burrow             0 (1500) -> 0 (3500)  pin O/U None/None  lim None  38 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Ja'Marr Chase, Jonatha 0 (700) -> 0 (500)  pin O/U None/None  lim None  38 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Ja'Marr Chase          0 (270) -> 0 (600)  pin O/U None/None  lim None  37 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Joe Burrow             0 (380) -> 0 (3000)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Cam Grandy             0 (3000) -> 0 (7500)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  3rd IND Colts TD Scorer        Jonathan Taylor        0 (185) -> 0 (230)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Cincinnati Defense     0 (6000) -> 0 (700)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Ja'Marr Chase          0 (410) -> 0 (1600)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Cincinnati Defense     0 (8000) -> 0 (1600)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Anthony Gould and Ja'M 0 (430) -> 0 (5000)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (140) -> 0 (-210)  pin O/U None/None  lim None  36 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Laquon Treadwell       0 (330) -> 0 (950)  pin O/U None/None  lim None  35 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Mike Gesicki           0 (1000) -> 0 (1700)  pin O/U None/None  lim None  34 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (150) -> 0 (-170)  pin O/U None/None  lim None  34 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Anthony Richardson to  0 (900) -> 0 (-110)  pin O/U None/None  lim None  34 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Anthony Richardson and 0 (1200) -> 0 (4500)  pin O/U None/None  lim None  34 chg
-   Cincinnati Bengals @ Indianapolis  Most Receiving Yards           Anthony Gould          0 (1600) -> 0 (135)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  7th Touchdown Scorer           Jonathan Taylor        0 (650) -> 0 (290)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  6th Touchdown Scorer           Anthony Richardson     0 (1500) -> 0 (1500)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Passing        Joe Burrow to record 2 0 (-250) -> 0 (-350)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Receiving      Ja'Marr Chase and Tyle 0 (350) -> 0 (8000)  pin O/U None/None  lim None  33 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Ja'Marr Chase          0 (250) -> 0 (700)  pin O/U None/None  lim None  32 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Touchdowns     Jonathan Taylor, Tee H 0 (550) -> 0 (500)  pin O/U None/None  lim None  32 chg
-   Cincinnati Bengals @ Indianapolis  4th Quarter Winner (3-Way)     Cincinnati Bengals     0 (-135) -> 0 (135)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Tee Higgins            0 (-125) -> 0 (480)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  Most Receiving Yards           Tee Higgins            0 (200) -> 0 (3000)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  5th CIN Bengals TD Scorer      Tahj Brooks            0 (1900) -> 0 (900)  pin O/U None/None  lim None  31 chg
-   Cincinnati Bengals @ Indianapolis  To Score 2+ Touchdowns         Anthony Richardson     0 (1500) -> 0 (500)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  Any Time Touchdown Scorer      Drew Sample            0 (1000) -> 0 (4000)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  Game Specials - Rushing        Jonathan Taylor to rec 0 (1000) -> 0 (180)  pin O/U None/None  lim None  30 chg
-   Cincinnati Bengals @ Indianapolis  Anthony Gould - Total Receptio Anthony Gould Over     2.5 (-122) -> 3.5 (-148)  pin O/U 2.5/2.5  lim 1000  29 chg
+## HELD, JUICE DRIFTING (126)
+   Washington Commanders @ Minnesota  Most Receiving Yards           Jordan Addison         0 (600) -> 0 (4000)  pin O/U None/None  lim None  28 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Jordan Mason           0 (210) -> 0 (550)  pin O/U None/None  lim None  27 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Aaron Jones            0 (410) -> 0 (310)  pin O/U None/None  lim None  27 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Jayden Daniels         0 (900) -> 0 (25000)  pin O/U None/None  lim None  27 chg
+   Washington Commanders @ Minnesota  Most Receiving Yards           Stefon Diggs           0 (700) -> 0 (3500)  pin O/U None/None  lim None  25 chg
+   Washington Commanders @ Minnesota  Moneyline                      Minnesota Vikings      0 (-320) -> 0 (-480)  pin O/U None/None  lim None  23 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Antonio Williams       0 (440) -> 0 (750)  pin O/U None/None  lim None  23 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Jaden Bradley          0 (1500) -> 0 (4000)  pin O/U None/None  lim None  23 chg
+   Washington Commanders @ Minnesota  Most Receiving Yards           T.J. Hockenson         0 (500) -> 0 (3000)  pin O/U None/None  lim None  23 chg
+   Washington Commanders @ Minnesota  To Score 2+ Touchdowns         Jacory Croskey-Merritt 0 (750) -> 0 (470)  pin O/U None/None  lim None  22 chg
+   Washington Commanders @ Minnesota  To Score 2+ Touchdowns         T.J. Hockenson         0 (1700) -> 0 (6500)  pin O/U None/None  lim None  22 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Passing TDs   Jayden Daniels Under   0.5 (154) -> 0.5 (-215)  pin O/U 0.5/0.5  lim 1000  21 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      T.J. Hockenson         0 (200) -> 0 (390)  pin O/U None/None  lim None  21 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Jayden Daniels         0 (400) -> 0 (1000)  pin O/U None/None  lim None  21 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Stefon Diggs to record 0 (390) -> 0 (250)  pin O/U None/None  lim None  21 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Stefon Diggs to record 0 (430) -> 0 (800)  pin O/U None/None  lim None  21 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Jordan Mason to record 0 (4000) -> 0 (7000)  pin O/U None/None  lim None  21 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Passing TDs   Jayden Daniels Over    0.5 (-210) -> 0.5 (158)  pin O/U 0.5/0.5  lim 1000  20 chg
+   Washington Commanders @ Minnesota  2nd WAS Commanders TD Scorer   Jacory Croskey-Merritt 0 (240) -> 0 (550)  pin O/U None/None  lim None  20 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Rachaad White          0 (1100) -> 0 (2200)  pin O/U None/None  lim None  19 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Antonio Williams to re 0 (1500) -> 0 (500)  pin O/U None/None  lim None  19 chg
+   Washington Commanders @ Minnesota  Most Passing Yards             Kirk Cousins           0 (-260) -> 0 (830)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Most Receiving Yards           Antonio Williams       0 (700) -> 0 (-750)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  2nd WAS Commanders TD Scorer   Stefon Diggs           0 (700) -> 0 (850)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Antonio Williams to re 0 (350) -> 0 (135)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Aaron Jones to record  0 (380) -> 0 (-220)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Jordan Mason to record 0 (1100) -> 0 (-250)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  Game Specials - Touchdowns     Jacory Croskey-Merritt 0 (1600) -> 0 (4500)  pin O/U None/None  lim None  18 chg
+   Washington Commanders @ Minnesota  4th Quarter Winner             Washington Commanders  0 (152) -> 0 (118)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  3rd Touchdown Scorer           Jordan Mason           0 (800) -> 0 (550)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Justin Jefferson       0 (-120) -> 0 (240)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Jacory Croskey-Merritt 0 (115) -> 0 (200)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Jordan Mason           0 (165) -> 0 (260)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Chigoziem Okonkwo      0 (440) -> 0 (950)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  2nd Half Winner                Washington Commanders  0 (180) -> 0 (-176)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  2nd MIN Vikings TD Scorer      Justin Jefferson       0 (270) -> 0 (340)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Antonio Williams to re 0 (340) -> 0 (195)  pin O/U None/None  lim None  17 chg
+   Washington Commanders @ Minnesota  2nd Half Winner                Minnesota Vikings      0 (-215) -> 0 (130)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Jacory Croskey-Merritt 0 (100) -> 0 (-260)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Most Rushing Yards             Austin Ekeler          0 (2700) -> 0 (25000)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Chigoziem Okonkwo to r 0 (700) -> 0 (270)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Jordan Addison and Ste 0 (1700) -> 0 (6500)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Jacory Croskey-Merritt 0 (185) -> 0 (-190)  pin O/U None/None  lim None  16 chg
+   Washington Commanders @ Minnesota  Most Passing Yards             Jayden Daniels         0 (190) -> 0 (-2000)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Jordan Addison and Jus 0 (470) -> 0 (22500)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Jacory Croskey-Merritt 0 (2700) -> 0 (550)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Aaron Jones and Jordan 0 (4500) -> 0 (1100)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Game Specials - Touchdowns     Jacory Croskey-Merritt 0 (800) -> 0 (1900)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Game Specials - Touchdowns     Jacory Croskey-Merritt 0 (900) -> 0 (2700)  pin O/U None/None  lim None  15 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Aaron Jones            0 (150) -> 0 (300)  pin O/U None/None  lim None  14 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Antonio Williams and J 0 (1400) -> 0 (3000)  pin O/U None/None  lim None  14 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Jordan Addison and Jus 0 (1800) -> 0 (15000)  pin O/U None/None  lim None  14 chg
+   Washington Commanders @ Minnesota  Game Specials - Touchdowns     Aaron Jones, Jacory Cr 0 (750) -> 0 (2000)  pin O/U None/None  lim None  14 chg
+   Arizona Cardinals @ New Orleans Sa Moneyline                      New Orleans Saints     0 (-210) -> 0 (-360)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  4th Quarter Spread             Washington Commanders  1.5 (-108) -> 1.5 (-132)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Jordan Addison         0 (200) -> 0 (600)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  Any Time Touchdown Scorer      Van Jefferson          0 (1600) -> 0 (2000)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  To Score 2+ Touchdowns         Jordan Mason           0 (1200) -> 0 (2700)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  Game Specials - Receiving      Stefon Diggs to record 0 (1500) -> 0 (4000)  pin O/U None/None  lim None  13 chg
+   Washington Commanders @ Minnesota  Game Specials - Rushing        Aaron Jones to record  0 (6500) -> 0 (950)  pin O/U None/None  lim None  13 chg
 
-## RETRACED (234)
+## RETRACED (240)
    Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
@@ -193,8 +203,8 @@ Generated 2026-12-27T00:54Z by `props.py` in GitHub Actions. No Claude session.
    Green Bay Packers @ Chicago Bears  Josh Jacobs - Rushing + Receiv Josh Jacobs Under      74.5 (-114) -> 77.5 (-113)  pin O/U None/None  lim None  33 chg
    Buffalo Bills @ Denver Broncos     Bo Nix - Passing Yds           Bo Nix Over            223.5 (-114) -> 297.5 (-118)  pin O/U None/None  lim None  32 chg
    Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing + Re Jonathan Taylor Under  93.5 (-114) -> 86.5 (-113)  pin O/U None/None  lim None  32 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Over   62.5 (-114) -> 64.5 (-114)  pin O/U 56.5/56.5  lim 2000  32 chg
-   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Under  62.5 (-114) -> 64.5 (-114)  pin O/U 56.5/56.5  lim 2000  32 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Over   62.5 (-114) -> 64.5 (-114)  pin O/U None/None  lim None  32 chg
+   Cincinnati Bengals @ Indianapolis  Jonathan Taylor - Rushing Yds  Jonathan Taylor Under  62.5 (-114) -> 64.5 (-114)  pin O/U None/None  lim None  32 chg
    Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing Yds    Samaje Perine Over     22.5 (-114) -> 143.5 (-118)  pin O/U None/None  lim None  32 chg
    Cincinnati Bengals @ Indianapolis  Samaje Perine - Rushing Yds    Samaje Perine Under    22.5 (-114) -> 143.5 (-112)  pin O/U None/None  lim None  32 chg
    Cincinnati Bengals @ Indianapolis  Samaje Perine - Receiving Yds  Samaje Perine Over     7.5 (-113) -> 26.5 (174)  pin O/U None/None  lim None  32 chg
