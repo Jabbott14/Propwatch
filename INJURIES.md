@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-27 18:34 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-27 18:52 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -21,6 +21,7 @@ Fetched 2026-12-27 18:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New England Patriots: **Drake Maye** -- Out (Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action.)
 - New Orleans Saints: **Tyler Shough** -- Out (inactive)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
+- New York Jets: **Geno Smith** -- Questionable (questionable)
 - Pittsburgh Steelers: **Cooper Rush** -- Out (Rush (coach's decision) is inactive but will be the emergency third quarterback against the Panthers on Sunday, Teresa Varley of the Steelers' official site reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (inactive)
 - Seattle Seahawks: **Nick Mullens** -- Out (Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday.)
@@ -36,7 +37,7 @@ Fetched 2026-12-27 18:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Teagan Quitoriano | TE | Injured Reserve | The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Jon Gaines II | G | Questionable | questionable |
+| Arizona Cardinals | Jon Gaines II | G | Questionable | Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints. |
 | Atlanta Falcons | Jack Strand | QB | Out | Strand (coach's decision) is inactive for Sunday's game against the Browns |
 | Atlanta Falcons | Bijan Robinson | RB | Out | inactive |
 | Atlanta Falcons | Drake London | WR | Out | inactive |
@@ -140,6 +141,7 @@ Fetched 2026-12-27 18:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Jelani Woods | TE | Out | inactive |
 | New York Jets | Dylan Parham | G | Out | Parham (knee) is listed as inactive for Sunday's game versus the Patriots. |
 | New York Jets | Anez Cooper | G | Injured Reserve | Cooper (shoulder) has been ruled out for Sunday's matchup against the Patriots. |
+| New York Jets | Geno Smith | QB | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Out | inactive |
 | Philadelphia Eagles | Darius Cooper | WR | Out | inactive |
 | Philadelphia Eagles | Grant Calcaterra | TE | Out | inactive |

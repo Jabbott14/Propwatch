@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T18:34:05.400781+00:00",
+ "fetched": "2026-12-27T18:52:32.676722+00:00",
  "n": 800,
  "rows": [
   {
@@ -7,8 +7,8 @@
    "player": "Jon Gaines II",
    "pos": "G",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-27T18:24Z"
+   "detail": "Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints.",
+   "date": "2026-12-27T18:31Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -204,6 +204,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Jammie Robinson",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Robinson (wrist) is questionable to return for Sunday's matchup versus the Buccaneers, Tori McElhaney of the Falcons' official site reports.",
+   "date": "2026-12-27T18:41Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Jack Strand",
    "pos": "QB",
    "status": "Out",
@@ -390,14 +398,6 @@
    "team": "Atlanta Falcons",
    "player": "Robert Longerbeam",
    "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-21T17:03Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Jam Miller",
-   "pos": "RB",
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:03Z"
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Spencer Shrader",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Shrader made his sole field-goal attempt and two of his three PATs in the Colts' 41-23 loss to the Bengals on Saturday.",
+   "date": "2026-12-27T18:27Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Anthony Gould",
    "pos": "WR",
    "status": "Active",
@@ -2745,14 +2753,6 @@
    "status": "Active",
    "detail": "Burks caught his lone target for five yards in Sunday's 20-14 loss to the Titans.",
    "date": "2026-12-23T01:41Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Spencer Shrader",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Shrader made both of his extra-point tries during the Colts' 20-14 loss to the Titans on Sunday.",
-   "date": "2026-12-23T01:00Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3607,7 +3607,7 @@
    "player": "Brandon McManus",
    "pos": "PK",
    "status": "Active",
-   "detail": "McManus went 2-for-2 on field goals and 1-for-1 on extra point tries in the Rams' 20-13 loss to Seattle.",
+   "detail": "McManus went 2-for-2 on field goals and 1-for-1 on extra point tries in the Rams' 20-13 loss to Seattle on Friday.",
    "date": "2026-12-27T18:16Z"
   },
   {
@@ -4804,6 +4804,14 @@
   },
   {
    "team": "New York Jets",
+   "player": "Geno Smith",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-27T18:35Z"
+  },
+  {
+   "team": "New York Jets",
    "player": "Dylan Parham",
    "pos": "G",
    "status": "Out",
@@ -4945,14 +4953,6 @@
    "status": "Active",
    "detail": "Sadiq caught all four of his targets for 48 yards and a touchdown in Sunday's 35-14 win over the Cardinals.",
    "date": "2026-12-21T02:05Z"
-  },
-  {
-   "team": "New York Jets",
-   "player": "Geno Smith",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Smith completed 18 of 23 passes for 261 yards, two touchdowns and one interception while rushing twice for minus-1 yard in Sunday's 35-14 win over the Cardinals. He also lost two fumbles.",
-   "date": "2026-12-21T01:17Z"
   },
   {
    "team": "New York Jets",
@@ -5604,6 +5604,14 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Jason Myers",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Myers made both of his two field goal attempts and went 2-for-2 on extra point tries in the Seahawks' 20-13 win over the Rams.",
+   "date": "2026-12-27T18:34Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Joe Mixon",
    "pos": "RB",
    "status": "Active",
@@ -5788,19 +5796,19 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Jason Myers",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Myers converted all four of his field-goal attempts and a PAT in the Seahawks' 25-17 win over the Eagles on Saturday.",
-   "date": "2026-12-20T17:49Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Jarran Reed",
    "pos": "DT",
    "status": "Active",
    "detail": "Reed (toe) is active for Saturday's game against Philadelphia.",
    "date": "2026-12-19T20:47Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
+   "player": "David Walker",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Walker (neck) is questionable to return to Sunday's game against the Falcons.",
+   "date": "2026-12-27T18:39Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -5993,14 +6001,6 @@
    "status": "Active",
    "detail": "Mayfield completed 17 of 34 passes for 167 yards with no touchdowns and two interceptions while adding four carries for 32 yards in the Buccaneers' 32-20 loss to the Saints on Sunday. He also lost a fumble.",
    "date": "2026-12-21T02:04Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Tykee Smith",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Smith (ankle) does not have an injury designation for Sunday's game against the Saints.",
-   "date": "2026-12-19T00:10Z"
   },
   {
    "team": "Tennessee Titans",

@@ -16537,9 +16537,11 @@
   "driver": "hand: FanDuel moved past Pinnacle (pin_value channel, -1.8% fwd, no edge); correlated with our game under",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "no positive forward prop signal behind it"
+  "why_lean": "no positive forward prop signal behind it",
+  "final": "Savion Williams recv_yds 105",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-GB@CHI-total-under",
@@ -16825,9 +16827,11 @@
   "driver": "hand: FanDuel moved past Pinnacle (pin_value channel, -1.8% fwd, no edge); correlated with our game under",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "no positive forward prop signal behind it"
+  "why_lean": "no positive forward prop signal behind it",
+  "final": "Sam Darnold pass_yds 173",
+  "units_pl": 0.885
  },
  {
   "id": "2026-12-25-nfl-LAR@SEA-total-under",
@@ -17370,9 +17374,11 @@
   "driver": "PIN LEADING (pin_lead +7.2% fwd): Pinnacle 184.5 vs FanDuel 187.5, limit $1-2k",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "props: Pinnacle limit is a weak reference"
+  "why_lean": "props: Pinnacle limit is a weak reference",
+  "final": "Jayden Daniels pass_yds 218",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-WAS@MIN-prop_recv_yds-over-justin-jefferson",
@@ -17391,9 +17397,11 @@
   "driver": "PIN LEADING (pin_lead +7.2% fwd): Pinnacle 81.5 vs FanDuel 78.5, limit $1-2k",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "props: Pinnacle limit is a weak reference"
+  "why_lean": "props: Pinnacle limit is a weak reference",
+  "final": "Justin Jefferson recv_yds 59",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-20-cbb-USU@TLSA-moneyline-home",
