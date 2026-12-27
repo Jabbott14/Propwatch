@@ -48,6 +48,12 @@ HOLDOUT = "2026-11-21"                      # the engine's own signals were froz
 BORN = "2026-12-27T18:00"                   # combinations written the day this file was
 REG, LOG = P("data", "methods_registry.json"), P("data", "methods_log.json")
 
+# Every public ticket range, followed AND faded, in every market (Justin, 2026-12-27: "all
+# public tickets should be tracked"). Written after seeing that on NFL spreads 65-74% was
+# 5-17 and 75%+ was 12-6 since 11-21, so all of it is frozen at BANDS_BORN and starts 0-0.
+BANDS = {"50_59": (50, 60), "60_64": (60, 65), "65_74": (65, 75), "75_84": (75, 85), "85_100": (85, 101)}
+BANDS_BORN = "2026-12-27T19:00"
+
 SIGNALS = ("pin_move", "follow_move", "rlm", "rlm_quiet", "rlm_ratio", "pin_rlm", "sharp_gap",
            "money_level", "money_moving", "money_delta", "pin_value", "consensus_gap")
 # A full, near-kickoff Pinnacle limit. NFL: the usual closing limit. CBB limits are small.
@@ -68,7 +74,11 @@ LABEL = {"pin_move": "Pinnacle moved this way", "follow_move": "FanDuel moved th
          "fade_tix65": "65%+ of tickets on the other side",
          "public65": "65%+ of tickets on this side", "public75": "75%+ of tickets on this side",
          "pin_hold": "Pinnacle's move is holding", "full_limit": "Pinnacle at full limit",
-         "fd_ok": "FanDuel no worse than Pinnacle", "core3": "3 of the 5 original signals"}
+         "fd_ok": "FanDuel no worse than Pinnacle", "core3": "3 of the 5 original signals",
+         "dog": "underdog", "fav": "favorite"}
+for _b, (_lo, _hi) in BANDS.items():
+    LABEL["with_" + _b] = f"{_lo}-{_hi - 1}% of tickets on this side"
+    LABEL["fade_" + _b] = f"{_lo}-{_hi - 1}% of tickets on the other side"
 
 
 def atom(name, sport, mk, s, sd):
@@ -77,6 +87,17 @@ def atom(name, sport, mk, s, sd):
         return H.calls(s).get(name) == sd
     t, m = s.get("tix") or {}, s.get("mny") or {}
     o = H.other(mk, sd)
+    if name[5:] in BANDS:
+        lo, hi = BANDS[name[5:]]
+        x = t.get(sd if name.startswith("with_") else o) or 0
+        # an exact 50/50 split has no public side
+        return lo <= x < hi and x != 50
+    if name in ("dog", "fav"):
+        v = (s.get("line") if mk == "spread" else s.get("odds")) or {}
+        a, b = v.get(sd), v.get(o)
+        if mk == "total" or a is None or b is None or a == b:
+            return False
+        return (a > b) == (name == "dog")
     if name == "fade60":
         return (t.get(o) or 0) >= 60 and (m.get(o) or 0) >= 60
     if name == "fade_tix65":
@@ -127,6 +148,8 @@ def base():
             ("pin_holding", mk, ["pin_move", "pin_hold"], BORN, "pinnacle"),
             ("pin_holding+good_number", mk, ["pin_move", "pin_hold", "fd_ok"], BORN, "pinnacle"),
             ("old_strong", mk, ["core3"], "2026-12-03", "original rule")]
+        out += [(f"{w}_public_{b}", mk, [f"{w}_{b}"], BANDS_BORN, "public")
+                for b in BANDS for w in ("with", "fade")]
     return [dict(name=n, market=mk, atoms=a, frozen=f, kind=k) for n, mk, a, f, k in out]
 
 
@@ -188,8 +211,9 @@ def evolve(sport, games, reg, now):
                MAX_NEW_PER_WEEK - sum(m["frozen"] >= week for m in mine))
     if room <= 0:
         return [], 0
-    pool = list(SIGNALS) + ["fade60", "fade_tix65", "public65", "pin_hold", "full_limit", "fd_ok"]
-    passive = {"pin_hold", "full_limit", "fd_ok"}        # these qualify a side, never pick one
+    pool = list(SIGNALS) + (["fade60", "fade_tix65", "public65", "pin_hold", "full_limit", "fd_ok", "dog", "fav"]
+                            + [f"{w}_{b}" for b in BANDS for w in ("with", "fade")])
+    passive = {"pin_hold", "full_limit", "fd_ok", "dog", "fav"}        # these qualify a side, never pick one
     sets = [(g, mk, (g["markets"].get(mk) or {}).get("close")) for g in games for mk in MARKETS]
     # which (game, side) each atom covers, once, so the search is set intersection
     cover, res = {mk: collections.defaultdict(set) for mk in MARKETS}, {mk: {} for mk in MARKETS}
@@ -297,12 +321,14 @@ def run(sport, reg, log, now):
                 if (e.get("late") or {}).get("res"):
                     put(lt, e["late"]["res"], e["late"]["u"], e["late"]["price"])
         fs = stats(f)
+        _, sn = run_method(dict(m, frozen=HOLDOUT), sport,
+                           [g for g in games if H.kickoff(g) < m["frozen"]])
         st = status(fs, m["kind"] == "evolved")
         if st == "RETIRED" and not m.get("retired"):
             m["retired"] = nows
         if m.get("retired"):
             st = "RETIRED"
-        rows.append(dict(m, key=key(m), status=st, fwd=fs, back=stats(b), taken=stats(tk), late=stats(lt)))
+        rows.append(dict(m, key=key(m), status=st, fwd=fs, back=stats(b), taken=stats(tk), late=stats(lt), since=stats(sn)))
     order = {"LEAD": 0, "COOLING": 0, "TRIAL": 2, "BENCH": 3, "RETIRED": 4}   # cooling is a flag, not a demotion
     rows.sort(key=lambda r: (order[r["status"]], -r["fwd"]["score"], -r["back"]["score"]))
     for rank, r in enumerate(rows, 1):
@@ -321,7 +347,8 @@ def run(sport, reg, log, now):
                 if k in have:
                     have[k]["late"] = None    # it stopped firing: a late bettor would not have it
                 continue
-            now_ = dict(side=sd, at=nows, line=(s.get("line") or {}).get(sd), price=s["odds"][sd],
+            now_ = dict(side=sd, at=s.get("t") or nows,   # when the PRICE was seen, not when this ran
+                        line=(s.get("line") or {}).get(sd), price=s["odds"][sd],
                         pick=pick(g, r["market"], sd, s), res=None)
             plays[(H.kickoff(g), g["game"], r["market"], sd)].append((r, now_["pick"]))
             if k not in have:                 # first fire stands; later runs only move `late`
@@ -369,6 +396,15 @@ def report(sport, rows, plays, new, tested, ngames, nlive, now):
                      f"{'; '.join(LABEL[a] for a in r['atoms'])} | {f_(r['fwd'])} | "
                      f"{r['fwd']['recent_units']:+.1f}u{" COOLING" if r["status"] == "COOLING" else ""} | {f_(r['back'])} | {f_(r['taken'])} | {f_(r['late'])} | {r['frozen'][:10]} |")
         L.append("")
+    L += ["## Public ticket ranges: following the public", "",
+          "Fading is the other side of the same bet. FORWARD starts when the ranges were frozen.", "",
+          "| market | tickets | forward | backtest | backtest since 11-21 | fade backtest |", "|---|---|---|---|---|---|"]
+    by = {r["key"]: r for r in rows}
+    for mk in MARKETS:
+        for b, (lo, hi) in BANDS.items():
+            w, x = by[f"{mk}:with_public_{b}"], by[f"{mk}:fade_public_{b}"]
+            L.append(f"| {mk} | {lo}-{hi - 1}% | {f_(w['fwd'])} | {f_(w['back'])} | {f_(w['since'])} | {f_(x['back'])} |")
+    L.append("")
     L += ["## Plays on the board now", "",
           "Ordered by the best-ranked method behind each side. Methods overlap heavily, so ten "
           "names on one play is NOT ten reasons; read the best one.", ""]
