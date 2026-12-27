@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-27T17:53Z
+Generated 2026-12-27T17:54Z
 
 ```
 
@@ -56,7 +56,7 @@ Generated 2026-12-27T17:53Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 85
+open: 86
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
   !! STUCK: 2026-12-27-nfl-WAS@MIN-prop_pass_yds-under-jayden-daniels kicked off 2026-12-27T01:00 and is still open
@@ -144,6 +144,7 @@ open: 85
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
   2026-12-29T01:15  LEAN       2026-12-23-nfl-NYG@DET-moneyline-away          New York Giants ML +225
   2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-moneyline-home          Detroit Lions ML -295
+  2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-away             New York Giants +5.5 (+100)
   2026-12-29T01:15  PIN-MOVE   2026-12-27-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105 Over 50.5 (-105)
 

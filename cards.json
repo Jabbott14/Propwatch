@@ -19086,6 +19086,26 @@
   "why_lean": null
  },
  {
+  "id": "2026-12-27-nfl-NYG@DET-spread-away",
+  "given": "2026-12-27T17:54Z",
+  "sport": "nfl",
+  "game": "New York Giants @ Detroit Lions",
+  "kickoff": "2026-12-29T01:15:00Z",
+  "market": "spread",
+  "side": "away",
+  "team": "New York Giants",
+  "pick": "New York Giants +5.5 (+100)",
+  "line": 5.5,
+  "price": 100,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 6",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+0.5",
+  "why_lean": "rule 3 retrace 0.5 (via pin_series); market gate: spread has no forward record"
+ },
+ {
   "id": "2026-12-27-nfl-NYG@DET-total-over",
   "given": "2026-12-27T17:36Z",
   "sport": "nfl",
