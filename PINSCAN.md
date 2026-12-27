@@ -1,11 +1,11 @@
 # Pinnacle scan
 
-Generated 2026-12-27 20:34 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-27 20:45 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| FANDUEL BEHIND | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-120) | -5.5 -> -6 | $30,000 | +0.5 | 12.4h ago |
-| FD caught up FRESH | 12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 56.5 (-112) | 55 -> 56.5 | $30,000 | +0 | 2.6h ago |
-| FD caught up FRESH | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs +2.5 (-120) | +3 -> +2.5 | $100,000 | +0 | 0.1h ago |
-| FD caught up FRESH | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +110 | +145 -> +114 | $100,000 | -0.9pp | 0.1h ago |
+| FANDUEL BEHIND | 12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-120) | -5.5 -> -6 | $30,000 | +0.5 | 12.6h ago |
+| FD caught up FRESH | 12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 56.5 (-112) | 55 -> 56.5 | $30,000 | +0 | 2.8h ago |
+| FD caught up FRESH | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs +2.5 (-120) | +3 -> +2.5 | $100,000 | +0 | 0.3h ago |
+| FD caught up FRESH | 12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +110 | +145 -> +114 | $100,000 | -0.9pp | 0.3h ago |
