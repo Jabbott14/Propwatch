@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920083": {
+  "as": 33,
+  "away": "McDaniel Green Terror",
+  "away_abbr": "MCD",
+  "date": "2026-12-27T21:00Z",
+  "h1a": 18,
+  "h1h": 45,
+  "home": "George Mason Patriots",
+  "home_abbr": "GMU",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401925784": {
   "as": 77,
   "away": "Cleary University Cougars",
@@ -22,6 +35,19 @@
   "home": "Duquesne Dukes",
   "home_abbr": "DUQ",
   "hs": 100,
+  "neutral": false,
+  "ot": false
+ },
+ "401928799": {
+  "as": 70,
+  "away": "Our Lady of the Lake Saints",
+  "away_abbr": "OLLU",
+  "date": "2026-12-27T20:30Z",
+  "h1a": 37,
+  "h1h": 51,
+  "home": "Sam Houston Bearkats",
+  "home_abbr": "SHSU",
+  "hs": 94,
   "neutral": false,
   "ot": false
  }
