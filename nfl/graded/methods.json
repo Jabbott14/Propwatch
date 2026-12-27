@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:33Z",
+ "generated": "2026-12-27T18:34Z",
  "graded_games": 122,
  "methods": [
   {
@@ -6482,7 +6482,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "total",
    "side": "over",
-   "pick": "Over 55.5 (-112)",
+   "pick": "Over 56.5 (-112)",
    "methods": [
     "total:pin_move",
     "total:follow_move",
@@ -6594,7 +6594,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "total",
    "side": "under",
-   "pick": "Under 55.5 (-108)",
+   "pick": "Under 56.5 (-108)",
    "methods": [
     "total:money_moving",
     "total:fade_public_65_74",
@@ -6692,8 +6692,7 @@
     "moneyline:money_level",
     "moneyline:public_65",
     "moneyline:public_75",
-    "moneyline:with_public_85_100",
-    "moneyline:money_moving"
+    "moneyline:with_public_75_84"
    ],
    "best_status": "COOLING"
   },
@@ -6702,7 +6701,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "moneyline",
    "side": "away",
-   "pick": "Jacksonville Jaguars ML -188",
+   "pick": "Jacksonville Jaguars ML -184",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -6736,14 +6735,16 @@
    "methods": [
     "moneyline:money_delta",
     "moneyline:old_strong",
+    "moneyline:pin_value",
+    "moneyline:fade_public_75_84",
     "moneyline:justin_fade+line+pin",
     "moneyline:pin_holding",
-    "moneyline:fade_public_85_100",
     "moneyline:justin_fade+line",
     "moneyline:pin_holding+good_number",
     "moneyline:justin_fade+line+pin+limit",
     "moneyline:pin_rlm",
     "moneyline:rlm_ratio",
+    "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
@@ -6775,7 +6776,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "moneyline",
    "side": "home",
-   "pick": "Dallas Cowboys ML +158",
+   "pick": "Dallas Cowboys ML +154",
    "methods": [
     "moneyline:old_strong",
     "moneyline:justin_fade+line+pin",

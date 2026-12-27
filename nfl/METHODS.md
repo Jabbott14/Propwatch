@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-27 18:33 UTC by `methods.py` from 122 graded games. No Claude session.
+Generated 2026-12-27 18:34 UTC by `methods.py` from 122 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -148,25 +148,25 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| COOLING | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 55.5 (-112) | `pin_move` 46-20 (+32.6%) | follow_move, sharp_gap, money_level, auto_pin_move+money_level+pin_hold, pin_holding, auto_follow_move+money_level, pin_holding+good_number, auto_pin_move+money_level+full_limit, public_65, with_public_65_74 | yes |
+| COOLING | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Over 56.5 (-112) | `pin_move` 46-20 (+32.6%) | follow_move, sharp_gap, money_level, auto_pin_move+money_level+pin_hold, pin_holding, auto_follow_move+money_level, pin_holding+good_number, auto_pin_move+money_level+full_limit, public_65, with_public_65_74 | yes |
 | COOLING | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Over 50.5 (-105) | `pin_move` 46-20 (+32.6%) | follow_move, sharp_gap, money_level, money_moving, auto_pin_move+money_level+pin_hold, pin_holding, auto_follow_move+money_level, public_65, with_public_65_74 | yes |
 | LEAD | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Under 47.5 (-116) | `follow_move` 39-19 (+28.1%) | rlm, pin_value, rlm_quiet, old_strong, justin_fade+line, fade_public_65_74, fade_public_65 | yes |
 | LEAD | 2026-12-27T21:05 | Tennessee Titans @ Las Vegas Raiders | Over 51.5 (-115) | `sharp_gap` 44-29 (+15.1%) | money_level, with_public_60_64 | yes |
 | LEAD | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Over 47.5 (-104) | `sharp_gap` 44-29 (+15.1%) | money_level, money_moving, public_65, with_public_65_74 | yes |
 | LEAD | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Under 50.5 (-115) | `pin_value` 20-14 (+10.4%) | fade_public_65_74, fade_public_65 | yes |
 | LEAD | 2026-12-27T21:05 | Tennessee Titans @ Las Vegas Raiders | Under 51.5 (-105) | `money_moving` 42-34 (+5.0%) | fade_public_60_64 | yes |
-| LEAD | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Under 55.5 (-108) | `money_moving` 42-34 (+5.0%) | fade_public_65_74, fade_public_65 | yes |
+| LEAD | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Under 56.5 (-108) | `money_moving` 42-34 (+5.0%) | fade_public_65_74, fade_public_65 | yes |
 | LEAD | 2026-12-27T21:05 | Tennessee Titans @ Las Vegas Raiders | Tennessee Titans +3 (-112) | `sharp_gap` 37-32-1 (+3.0%) | pin_value, money_level, money_moving | yes |
 | LEAD | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs +2.5 (+100) | `sharp_gap` 37-32-1 (+3.0%) | fade_public_50_59, pin_holding+good_number, pin_holding, money_delta, follow_move, money_level, pin_move, money_moving | yes |
 | LEAD | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Dallas Cowboys +3.5 (-120) | `sharp_gap` 37-32-1 (+3.0%) | fade_public_50_59, money_level | yes |
 | LEAD | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -5.5 (-120) | `sharp_gap` 37-32-1 (+3.0%) | with_public_60_64, pin_value, money_level, money_moving | yes |
 | COOLING | 2026-12-27T21:05 | Tennessee Titans @ Las Vegas Raiders | Las Vegas Raiders ML -154 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_75_84, pin_holding, pin_holding+good_number, money_moving, sharp_gap, pin_move | yes |
-| COOLING | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | San Francisco 49ers ML -162 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_85_100, money_moving | yes |
-| COOLING | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Jacksonville Jaguars ML -188 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_85_100, money_moving | yes |
+| COOLING | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | San Francisco 49ers ML -162 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_75_84 | yes |
+| COOLING | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Jacksonville Jaguars ML -184 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_85_100, money_moving | yes |
 | COOLING | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions ML -295 | `money_level` 53-25-1 (+0.6%) | public_65, public_75, with_public_85_100, money_moving | yes |
-| TRIAL | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +136 | `money_delta` 8-14 (+18.6%) | old_strong, justin_fade+line+pin, pin_holding, fade_public_85_100, justin_fade+line, pin_holding+good_number, justin_fade+line+pin+limit, pin_rlm, rlm_ratio, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move, pin_move | yes |
+| TRIAL | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | Kansas City Chiefs ML +136 | `money_delta` 8-14 (+18.6%) | old_strong, pin_value, fade_public_75_84, justin_fade+line+pin, pin_holding, justin_fade+line, pin_holding+good_number, justin_fade+line+pin+limit, pin_rlm, rlm_ratio, money_moving, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move, pin_move | yes |
 | TRIAL | 2026-12-27T21:05 | Tennessee Titans @ Las Vegas Raiders | Tennessee Titans ML +130 | `old_strong` 9-13 (+18.4%) | fade_public_75_84, justin_fade+line, fade_public_65, rlm_quiet, rlm, follow_move | yes |
-| TRIAL | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Dallas Cowboys ML +158 | `old_strong` 9-13 (+18.4%) | justin_fade+line+pin, pin_holding, fade_public_85_100, justin_fade+line, justin_fade+line+pin+limit, pin_rlm, rlm_ratio, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move, pin_move | yes |
+| TRIAL | 2026-12-28T01:20 | Jacksonville Jaguars @ Dallas Cowboys | Dallas Cowboys ML +154 | `old_strong` 9-13 (+18.4%) | justin_fade+line+pin, pin_holding, fade_public_85_100, justin_fade+line, justin_fade+line+pin+limit, pin_rlm, rlm_ratio, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move, pin_move | yes |
 | TRIAL | 2026-12-29T01:15 | New York Giants @ Detroit Lions | New York Giants ML +240 | `old_strong` 9-13 (+18.4%) | pin_value, fade_public_85_100, justin_fade+line, rlm_ratio, fade_public_65, rlm_quiet, rlm, sharp_gap, follow_move | yes |
 | TRIAL | 2026-12-29T01:15 | New York Giants @ Detroit Lions | New York Giants +5.5 (+100) | `old_strong` 8-8 (-2.4%) | fade_public_60_64, justin_fade+line+pin, justin_fade+line, rlm_quiet, rlm, money_delta, follow_move, pin_move | yes |
 | TRIAL | 2026-12-27T21:25 | San Francisco 49ers @ Kansas City Chiefs | San Francisco 49ers -2.5 (-120) | `with_public_50_59` 0-0 | - | yes |
