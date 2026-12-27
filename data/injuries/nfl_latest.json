@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T06:26:41.956275+00:00",
+ "fetched": "2026-12-27T06:39:42.444546+00:00",
  "n": 800,
  "rows": [
   {
@@ -1204,6 +1204,22 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Chase caught all five of his targets for 30 yards and a touchdown in Saturday's 41-23 win over the Colts.",
+   "date": "2026-12-27T06:35Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Burrow completed 17 of 23 passes for 117 yards and four touchdowns in Saturday's 41-23 win over the Colts. He added eight yards on his only carry.",
+   "date": "2026-12-27T06:31Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Dax Hill",
    "pos": "CB",
    "status": "Questionable",
@@ -1324,14 +1340,6 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Burrow (ribs) doesn't carry an injury designation for Saturday's game against the Colts.",
-   "date": "2026-12-24T20:22Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "PJ Jules",
    "pos": "S",
    "status": "Active",
@@ -1393,14 +1401,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:10Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Gesicki didn't catch his only target during Sunday's 45-20 loss to the Panthers.",
-   "date": "2026-12-21T04:30Z"
   },
   {
    "team": "Cleveland Browns",
