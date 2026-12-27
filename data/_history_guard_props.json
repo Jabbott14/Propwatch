@@ -188,6 +188,19 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "nfl/graded/props.json",
+     "old": 3404,
+     "new": 3404,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
   }
  ]
 }
