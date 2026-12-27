@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-27T19:30Z by `watch.py`.
+Generated 2026-12-27T20:27Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-27T19:30Z
+PROPWATCH WATCH   2026-12-27T20:27Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -15,15 +15,15 @@ PROPWATCH WATCH   2026-12-27T19:30Z
 ## LOADED — one-way money, number still on its opener  (3)
    nothing has happened yet. Where to look, not what to bet.
 
-   SF@KC      total   over   public  73%/ 75% (entry 81%/83%)  47.5 (-104) -> 47.5 (-104) [held 496/496s, line 496/496s]  =  +0.0pp (line +0.0 price +0.0)  Pin 47 $30,000  books 47.5  77,189 bets  2026-12-27 21:25Z
-   NYG@DET    total   over   public  65%/ 71% (entry 76%/76%)  49.5 (-115) -> 50.5 (-105) [held 56/496s, line 56/496s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50/50.5  21,032 bets  2026-12-29 01:15Z
-   TEN@LV     total   over   public  63%/ 74% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 52/496s, line 496/496s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $30,000  books 51.5/52/52.5  73,398 bets  2026-12-27 21:05Z
+   SF@KC      total   over   public  72%/ 72% (entry 81%/83%)  47.5 (-104) -> 47.5 (-108) [held 6/514s, line 514/514s]  =  +0.9pp (line +0.0 price +0.9)  Pin 47 $30,000  books 47/47.5  84,005 bets  2026-12-27 21:25Z
+   NYG@DET    total   over   public  65%/ 71% (entry 76%/76%)  49.5 (-115) -> 50.5 (-105) [held 74/514s, line 74/514s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50/50.5  21,578 bets  2026-12-29 01:15Z
+   TEN@LV     total   over   public  62%/ 76% (entry 67%/76%)  51.5 (-115) -> 51.5 (-115) [held 70/514s, line 514/514s]  =  +0.0pp (line +0.0 price +0.0)  Pin 51.5 $30,000  books 51.5/52/52.5  80,062 bets  2026-12-27 21:05Z
 
 ## FOLLOWED — the number moved WITH the public  (2)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   JAC@DAL    total   over   public  67%/ 77% (entry 66%/74%)  54.5 (-115) -> 56.5 (-112) [held 17/496s, line 17/496s]  =  +4.8pp (line +5.5 price -0.7)  Pin 56.5 $30,000  books 56.5  59,908 bets  2026-12-28 01:20Z
-   NYG@DET    spread  DET    public  61%/ 66% (entry 73%/76%)  -5.5 (-115) -> -5.5 (-120) [held 56/496s, line 496/496s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  21,032 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   JAC@DAL    total   over   public  67%/ 77% (entry 66%/74%)  54.5 (-115) -> 56.5 (-112) [held 35/514s, line 35/514s]  =  +4.8pp (line +5.5 price -0.7)  Pin 56.5 $30,000  books 56.5  63,204 bets  2026-12-28 01:20Z
+   NYG@DET    spread  DET    public  61%/ 66% (entry 73%/76%)  -5.5 (-115) -> -5.5 (-120) [held 74/514s, line 514/514s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  21,578 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
