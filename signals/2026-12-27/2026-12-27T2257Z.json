@@ -1,0 +1,76 @@
+{
+ "ts": "2026-12-27T2257Z",
+ "signals": {
+  "San Francisco 49ers @ Kansas City Chiefs": {
+   "total": {
+    "pin_open": 47.0,
+    "pin_now": 35.0,
+    "pin_moved": -12.0,
+    "retail_open": 47.5,
+    "retail_now": 36.5,
+    "retail_moved": -11.0,
+    "gap": 1.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Tennessee Titans @ Las Vegas Raiders": {
+   "spread": {
+    "pin_open": -2.5,
+    "pin_now": -16.5,
+    "pin_moved": -14.0,
+    "retail_open": -3,
+    "retail_now": -13.5,
+    "retail_moved": -10.5,
+    "gap": 3.0,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 51.5,
+    "pin_now": 40.5,
+    "pin_moved": -11.0,
+    "retail_open": 51.5,
+    "retail_now": 37.5,
+    "retail_moved": -14.0,
+    "gap": -3.0,
+    "limit": 7500,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Detroit Lions": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -5.5,
+    "retail_now": -5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 50.0,
+    "pin_now": 50.0,
+    "pin_moved": 0.0,
+    "retail_open": 50.5,
+    "retail_now": 50.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
