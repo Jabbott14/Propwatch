@@ -88,5 +88,35 @@
    0,
    7
   ]
+ },
+ "401874420": {
+  "as": 41,
+  "away": "Marshall Thundering Herd",
+  "away_abbr": "MRSH",
+  "away_grp": null,
+  "date": "2026-12-26T22:30Z",
+  "h1a": 21,
+  "h1h": 17,
+  "h2a": 20,
+  "h2h": 7,
+  "home": "Central Michigan Chippewas",
+  "home_abbr": "CMU",
+  "home_grp": null,
+  "hs": 24,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   7,
+   14,
+   3,
+   17
+  ],
+  "qh": [
+   7,
+   10,
+   7,
+   0
+  ]
  }
 }
