@@ -1,0 +1,107 @@
+{
+ "ts": "2026-12-27T2048Z",
+ "signals": {
+  "San Francisco 49ers @ Kansas City Chiefs": {
+   "total": {
+    "pin_open": 47.0,
+    "pin_now": 47.0,
+    "pin_moved": 0.0,
+    "retail_open": 47.5,
+    "retail_now": 47.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 30000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Arizona Cardinals @ New Orleans Saints": {
+   "spread": {
+    "pin_open": -8.5,
+    "pin_now": -21.5,
+    "pin_moved": -13.0,
+    "retail_open": -10.5,
+    "retail_now": -25.5,
+    "retail_moved": -15.0,
+    "gap": -4.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 57.0,
+    "pin_now": 61.5,
+    "pin_moved": 4.5,
+    "retail_open": 56.5,
+    "retail_now": 60.5,
+    "retail_moved": 4.0,
+    "gap": -1.0,
+    "limit": 2000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Carolina Panthers @ Pittsburgh Steelers": {
+   "total": {
+    "pin_open": 26.5,
+    "pin_now": 21.5,
+    "pin_moved": -5.0,
+    "retail_open": 26.5,
+    "retail_now": 22.5,
+    "retail_moved": -4.0,
+    "gap": 1.0,
+    "limit": 3000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "Los Angeles Chargers @ Miami Dolphins": {
+   "total": {
+    "pin_open": 40.0,
+    "pin_now": 42.0,
+    "pin_moved": 2.0,
+    "retail_open": 39.5,
+    "retail_now": 39.5,
+    "retail_moved": 0.0,
+    "gap": -2.5,
+    "limit": 2000,
+    "flags": [
+     "PIN_LEADING",
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Detroit Lions": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -5.5,
+    "retail_now": -5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 50.0,
+    "pin_now": 50.0,
+    "pin_moved": 0.0,
+    "retail_open": 50.5,
+    "retail_now": 50.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
