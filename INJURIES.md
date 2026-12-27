@@ -1,17 +1,18 @@
 # NFL injuries
 
-Fetched 2026-12-27 06:39 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-27 13:55 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Kedon Slovis** -- Out (Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports.)
+- Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) isn't expected to return to the Ravens' lineup this season, Adam Schefter of ESPN reports.)
 - Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.)
 - Denver Broncos: **Sam Ehlinger** -- Out (Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday.)
 - Indianapolis Colts: **Shane Buechele** -- Out (Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals.)
 - Los Angeles Rams: **Ty Simpson** -- Out (Simpson (coach's decision) is inactive for Friday's game versus the Seahawks, though he is listed as the team's emergency quarterback, Nate Atkins of The Athletic reports.)
 - Minnesota Vikings: **Carson Wentz** -- Out (Wentz (coach's decision) is inactive and will be Minnesota's emergency third quarterback Saturday against the Commanders.)
 - Minnesota Vikings: **Max Brosmer** -- Out (inactive)
-- New England Patriots: **Drake Maye** -- Out (Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.)
+- New England Patriots: **Drake Maye** -- Out (Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action.)
 - New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
@@ -29,6 +30,7 @@ Fetched 2026-12-27 06:39 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Bijan Robinson | RB | Out | Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports. |
 | Atlanta Falcons | Drake London | WR | Out | London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports. |
 | Baltimore Ravens | Rashod Bateman | WR | Out | Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports. |
+| Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) isn't expected to return to the Ravens' lineup this season, Adam Schefter of ESPN reports. |
 | Baltimore Ravens | Devontez Walker | WR | Injured Reserve | Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports. |
 | Buffalo Bills | Skyler Bell | WR | Out | inactive |
 | Buffalo Bills | Keleki Latu | TE | Out | Latu (thumb) has been ruled out for Friday's game against the Broncos. |
@@ -101,7 +103,7 @@ Fetched 2026-12-27 06:39 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Max Brosmer | QB | Out | inactive |
 | Minnesota Vikings | Jeshaun Jones | WR | Out | inactive |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports. |
-| New England Patriots | Drake Maye | QB | Out | Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports. |
+| New England Patriots | Drake Maye | QB | Out | Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been ruled out for Sunday's game against the Jets. |
 | New England Patriots | Caleb Lomu | OT | Injured Reserve | The Patriots placed Lomu (knee) on injured reserve Monday. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports. |
@@ -132,7 +134,7 @@ Fetched 2026-12-27 06:39 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Chase Lundt | OT | Out | inactive |
 | Seattle Seahawks | Bobby Hart | OT | Out | inactive |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports. |
-| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports. |
+| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN. |
 | Tampa Bay Buccaneers | Kameron Johnson | WR | Injured Reserve | The Buccaneers placed Johnson (ankle) on injured reserve Wednesday. |
 | Tampa Bay Buccaneers | Tristan Wirfs | OT | Injured Reserve | The Buccaneers placed Wirfs (knee) on injured reserve Wednesday. |
 | Tampa Bay Buccaneers | Justin Skule | OT | Questionable | questionable |

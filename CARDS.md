@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-27T09:03Z
+Generated 2026-12-27T13:56Z
 
 ```
 
@@ -52,9 +52,11 @@ Generated 2026-12-27T09:03Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 32
+open: 35
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
+  !! STUCK: 2026-12-27-nfl-WAS@MIN-prop_pass_yds-under-jayden-daniels kicked off 2026-12-27T01:00 and is still open
+  !! STUCK: 2026-12-27-nfl-WAS@MIN-prop_recv_yds-over-justin-jefferson kicked off 2026-12-27T01:00 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
   2026-12-26T01:15  LEAN       2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold Sam Darnold Under 227.5 Passing Yds (-113)
   2026-12-27T01:00  LEAN       2026-12-27-nfl-WAS@MIN-prop_pass_yds-under-jayden-daniels Jayden Daniels Under 187.5 Passing Yds (-113)
@@ -74,6 +76,7 @@ open: 32
   2026-12-27T18:00  LEAN       2026-12-26-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +138
   2026-12-27T18:00  CONVICTION 2026-12-26-nfl-TB@ATL-total-under              Under 41.5 (-110)
   2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-108)
+  2026-12-27T18:00  CONVICTION 2026-12-27-nfl-TB@ATL-total-under              Under 41.5 (-114)
   2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
   2026-12-27T21:05  LEAN       2026-12-23-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +128
   2026-12-27T21:05  LEAN       2026-12-25-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +130
@@ -81,8 +84,10 @@ open: 32
   2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
   2026-12-27T21:25  LEAN       2026-12-26-nfl-SF@KC-moneyline-home            Kansas City Chiefs ML +134
   2026-12-27T21:25  LEAN       2026-12-26-nfl-SF@KC-spread-home               Kansas City Chiefs +2.5 (+100)
+  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-moneyline-home            Kansas City Chiefs ML +136
   2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
   2026-12-28T01:20  PIN-GAP    2026-12-24-nfl-JAX@DAL-total-over              Over 54.5 (-115)
+  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home          Dallas Cowboys ML +162
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
