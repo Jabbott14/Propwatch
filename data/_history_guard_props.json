@@ -129,6 +129,52 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "nfl/graded/props.json",
+     "old": 3228,
+     "new": 3404,
+     "changed": [
+      {
+       "key": "Green Bay Packers @ Chicago Bears|2026-12-25T18:00:00.000Z|None|None|None|None|savion williams|anytime_td",
+       "game": "Green Bay Packers @ Chicago Bears",
+       "when": "2026-12-25T18:00:00.000Z",
+       "calls": [
+        "close_graded:pin_price"
+       ]
+      },
+      {
+       "key": "Buffalo Bills @ Denver Broncos|2026-12-25T21:30:00.000Z|None|None|None|None|pat bryant|anytime_td",
+       "game": "Buffalo Bills @ Denver Broncos",
+       "when": "2026-12-25T21:30:00.000Z",
+       "calls": [
+        "close_graded:td_steam"
+       ]
+      },
+      {
+       "key": "Buffalo Bills @ Denver Broncos|2026-12-25T21:30:00.000Z|None|None|None|None|khalil shakir|anytime_td",
+       "game": "Buffalo Bills @ Denver Broncos",
+       "when": "2026-12-25T21:30:00.000Z",
+       "calls": [
+        "close_graded:pin_price"
+       ]
+      },
+      {
+       "key": "Buffalo Bills @ Denver Broncos|2026-12-25T21:30:00.000Z|None|None|None|None|dalton kincaid|anytime_td",
+       "game": "Buffalo Bills @ Denver Broncos",
+       "when": "2026-12-25T21:30:00.000Z",
+       "calls": [
+        "close_graded:pin_price"
+       ]
+      }
+     ],
+     "dropped": []
+    }
+   ],
+   "bad": 4,
+   "intended": null
   }
  ]
 }
