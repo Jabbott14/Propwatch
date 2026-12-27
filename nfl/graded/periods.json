@@ -73701,5 +73701,417 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "home": -184,
+     "away": 148
+    },
+    "odds": {
+     "home": -184,
+     "away": 148
+    },
+    "open": -188,
+    "open_odds": {
+     "home": -188,
+     "away": 152
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -188,
+     "away": 152
+    },
+    "odds": {
+     "home": -188,
+     "away": 152
+    },
+    "open": -188,
+    "open_odds": {
+     "home": -188,
+     "away": 152
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 148,
+    "odds": 148,
+    "res": "W",
+    "units": 1.48,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "fd_juice": "home",
+     "pin_value": "away"
+    },
+    "pin": -4.0,
+    "pin_lim": 10000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -4.0,
+    "pin_lim": 3000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -4.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "home": -290,
+     "away": 220
+    },
+    "odds": {
+     "home": -290,
+     "away": 220
+    },
+    "open": -270,
+    "open_odds": {
+     "home": -270,
+     "away": 210
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_price": "away"
+    },
+    "move": -20,
+    "pin": -238,
+    "pin_lim": 5000,
+    "edge_pct": 1.89
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -270,
+     "away": 210
+    },
+    "odds": {
+     "home": -270,
+     "away": 210
+    },
+    "open": -270,
+    "open_odds": {
+     "home": -270,
+     "away": 210
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -233,
+    "pin_lim": 2000,
+    "edge_pct": 0.03
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 210,
+    "odds": 210,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -290,
+    "odds": -290,
+    "res": "W",
+    "units": 0.345,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "away",
+    "line": 220,
+    "odds": 220,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "over": 21.5,
+     "under": 21.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 21.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 5000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 21.5,
+     "under": 21.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 21.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 2000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -125,
+     "under": 105
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Washington Commanders @ Minnesota Vikings",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T01:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T0059Z",
+    "line": {
+     "home": -220,
+     "away": 182
+    },
+    "odds": {
+     "home": -220,
+     "away": 182
+    },
+    "open": -215,
+    "open_odds": {
+     "home": -215,
+     "away": 180
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -5
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -215,
+     "away": 180
+    },
+    "odds": {
+     "home": -215,
+     "away": 180
+    },
+    "open": -215,
+    "open_odds": {
+     "home": -215,
+     "away": 180
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -220,
+    "odds": -220,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
  }
 ]
