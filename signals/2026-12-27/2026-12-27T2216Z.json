@@ -1,0 +1,48 @@
+{
+ "ts": "2026-12-27T2216Z",
+ "signals": {
+  "Tennessee Titans @ Las Vegas Raiders": {
+   "spread": {
+    "pin_open": -2.5,
+    "pin_now": -8.0,
+    "pin_moved": -5.5,
+    "retail_open": -3,
+    "retail_now": -9.5,
+    "retail_moved": -6.5,
+    "gap": -1.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  },
+  "New York Giants @ Detroit Lions": {
+   "spread": {
+    "pin_open": -6.0,
+    "pin_now": -6.0,
+    "pin_moved": 0.0,
+    "retail_open": -5.5,
+    "retail_now": -5.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 50000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   },
+   "total": {
+    "pin_open": 50.0,
+    "pin_now": 50.0,
+    "pin_moved": 0.0,
+    "retail_open": 50.5,
+    "retail_now": 50.5,
+    "retail_moved": 0.0,
+    "gap": 0.5,
+    "limit": 10000,
+    "flags": [
+     "RETAIL_SOFT"
+    ]
+   }
+  }
+ }
+}
