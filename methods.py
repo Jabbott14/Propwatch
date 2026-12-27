@@ -75,6 +75,7 @@ LABEL = {"pin_move": "Pinnacle moved this way", "follow_move": "FanDuel moved th
          "public65": "65%+ of tickets on this side", "public75": "75%+ of tickets on this side",
          "pin_hold": "Pinnacle's move is holding", "full_limit": "Pinnacle at full limit",
          "fd_ok": "FanDuel no worse than Pinnacle", "core3": "3 of the 5 original signals",
+         "low_tix": "under 50% of tickets on this side",
          "dog": "underdog", "fav": "favorite"}
 for _b, (_lo, _hi) in BANDS.items():
     LABEL["with_" + _b] = f"{_lo}-{_hi - 1}% of tickets on this side"
@@ -98,6 +99,8 @@ def atom(name, sport, mk, s, sd):
         if mk == "total" or a is None or b is None or a == b:
             return False
         return (a > b) == (name == "dog")
+    if name == "low_tix":
+        return 0 < (t.get(sd) or 0) < 50
     if name == "fade60":
         return (t.get(o) or 0) >= 60 and (m.get(o) or 0) >= 60
     if name == "fade_tix65":
@@ -145,6 +148,10 @@ def base():
             ("justin_fade+line+pin", mk, ["fade60", "follow_move", "pin_move"], BORN, "justin"),
             ("justin_fade+line+pin+limit", mk,
              ["fade60", "follow_move", "pin_move", "pin_hold", "full_limit"], BORN, "justin"),
+            # His second pattern: a low-ticket side with a money gap, line moving toward it.
+            ("justin_quiet_money", mk, ["low_tix", "sharp_gap", "follow_move"], "2026-12-27T21:15", "justin"),
+            ("justin_quiet_money+pin", mk, ["low_tix", "sharp_gap", "follow_move", "pin_move"],
+             "2026-12-27T21:15", "justin"),
             ("pin_holding", mk, ["pin_move", "pin_hold"], BORN, "pinnacle"),
             ("pin_holding+good_number", mk, ["pin_move", "pin_hold", "fd_ok"], BORN, "pinnacle"),
             ("old_strong", mk, ["core3"], "2026-12-03", "original rule")]
