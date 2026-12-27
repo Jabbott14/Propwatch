@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T09:24Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T10:24Z by `props.py` in GitHub Actions. No Claude session.
 
 8784 FanDuel prop/period markets tracked this week; 596 joined to a Pinnacle number.
 
@@ -17,7 +17,7 @@ Generated 2026-12-27T09:24Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (42)
+## PIN LEADING (44)
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Over     51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Under    51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    Carolina Panthers @ Pittsburgh Ste Will Howard - Passing Yds      Will Howard Over       181.5 (-114) -> 176.5 (-113)  pin O/U 176.5/176.5  lim 500  6 chg
@@ -44,6 +44,8 @@ Generated 2026-12-27T09:24Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Under         225.5 (-114) -> 230.5 (-113)  pin O/U 230.5/230.5  lim 500  4 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Over      85.5 (-114) -> 88.5 (-113)  pin O/U 88.5/88.5  lim 500  4 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Under     85.5 (-114) -> 88.5 (-113)  pin O/U 88.5/88.5  lim 500  4 chg
+   Cleveland Browns @ Baltimore Raven Mark Andrews - Receiving Yds   Mark Andrews Over      23.5 (-114) -> 22.5 (-113)  pin O/U 22.5/22.5  lim 500  3 chg
+   Cleveland Browns @ Baltimore Raven Mark Andrews - Receiving Yds   Mark Andrews Under     23.5 (-114) -> 22.5 (-113)  pin O/U 22.5/22.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Brock Purdy - Passing Yds      Brock Purdy Over       259.5 (-114) -> 255.5 (-113)  pin O/U 255.5/255.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Brock Purdy - Passing Yds      Brock Purdy Under      259.5 (-114) -> 255.5 (-113)  pin O/U 255.5/255.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Kaelon Black - Rushing Yds     Kaelon Black Over      26.5 (-114) -> 27.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
@@ -61,29 +63,19 @@ Generated 2026-12-27T09:24Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
 
-## MOVING (24)
+## MOVING (14)
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Over    22.5 (-118) -> 20.5 (-118)  pin O/U None/None  lim None  15 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Under   22.5 (-110) -> 20.5 (-108)  pin O/U None/None  lim None  15 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 26.5 (100)  pin O/U None/None  lim None  11 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 26.5 (-120)  pin O/U None/None  lim None  11 chg
    Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Over                   26.5 (-125) -> 26.5 (-130)  pin O/U None/None  lim None  9 chg
    Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Under                  26.5 (105) -> 26.5 (105)  pin O/U None/None  lim None  9 chg
-   New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 90.5 (-113) -> 90.5 (-113)  pin O/U None/None  lim None  8 chg
-   New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 66.5 (-114) -> 66.5 (-113)  pin O/U 67.5/67.5  lim 500  7 chg
-   New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 66.5 (-114) -> 66.5 (-113)  pin O/U 67.5/67.5  lim 500  7 chg
-   New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 90.5 (-115) -> 90.5 (-113)  pin O/U None/None  lim None  6 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Over    10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Under   10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Over     9.5 (-114) -> 7.5 (-113)  pin O/U 8.5/8.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Brandin Cooks - Receiving Yds  Brandin Cooks Under    9.5 (-114) -> 7.5 (-113)  pin O/U 8.5/8.5  lim 500  4 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Over    64.5 (-115) -> 60.5 (-111)  pin O/U None/None  lim None  4 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Under   64.5 (-111) -> 60.5 (-115)  pin O/U None/None  lim None  4 chg
    San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Over 19.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Unde 19.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 500  3 chg
-   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 73.5 (-114)  pin O/U 74.5/74.5  lim 250  2 chg
-   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 73.5 (-114)  pin O/U 74.5/74.5  lim 250  2 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Receiving Yds Tyler Allgeier Over    7.5 (-113) -> 6.5 (-113)  pin O/U 7.5/7.5  lim 500  2 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Receiving Yds Tyler Allgeier Under   7.5 (-113) -> 6.5 (-113)  pin O/U 7.5/7.5  lim 500  2 chg
    Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Over       9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
    Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Under      9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
 
