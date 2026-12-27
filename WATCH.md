@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-27T21:24Z by `watch.py`.
+Generated 2026-12-27T22:38Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-27T21:24Z
+PROPWATCH WATCH   2026-12-27T22:38Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -12,17 +12,16 @@ PROPWATCH WATCH   2026-12-27T21:24Z
 
    none
 
-## LOADED — one-way money, number still on its opener  (2)
+## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   SF@KC      total   over   public  72%/ 66% (entry 81%/83%)  47.5 (-104) -> 47.5 (-108) [held 24/532s, line 532/532s]  =  +0.9pp (line +0.0 price +0.9)  Pin 47 $30,000  books 47/47.5  97,611 bets  2026-12-27 21:25Z
-   NYG@DET    total   over   public  64%/ 71% (entry 76%/76%)  49.5 (-115) -> 50.5 (-105) [held 92/532s, line 92/532s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50/50.5  22,507 bets  2026-12-29 01:15Z
+   NYG@DET    total   over   public  63%/ 71% (entry 76%/76%)  49.5 (-115) -> 50.5 (-105) [held 100/540s, line 100/540s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50/50.5  23,087 bets  2026-12-29 01:15Z
 
 ## FOLLOWED — the number moved WITH the public  (2)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   JAC@DAL    total   over   public  66%/ 78% (entry 66%/74%)  54.5 (-115) -> 56.5 (-112) [held 53/532s, line 53/532s]  =  +4.8pp (line +5.5 price -0.7)  Pin 56.5 $30,000  books 56.5  68,657 bets  2026-12-28 01:20Z
-   NYG@DET    spread  DET    public  61%/ 67% (entry 73%/76%)  -5.5 (-115) -> -5.5 (-120) [held 92/532s, line 532/532s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  22,507 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   JAC@DAL    total   over   public  66%/ 78% (entry 66%/74%)  54.5 (-115) -> 56.5 (-112) [held 61/540s, line 61/540s]  =  +4.8pp (line +5.5 price -0.7)  Pin 56.5 $30,000  books 56.5  75,099 bets  2026-12-28 01:20Z
+   NYG@DET    spread  DET    public  62%/ 67% (entry 73%/76%)  -5.5 (-115) -> -5.5 (-120) [held 100/540s, line 540/540s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  23,087 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
