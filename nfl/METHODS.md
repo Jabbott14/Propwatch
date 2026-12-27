@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-27 17:49 UTC by `methods.py` from 122 graded games. No Claude session.
+Generated 2026-12-27 17:53 UTC by `methods.py` from 122 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -157,10 +157,7 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 ## What the search added this run
 
-1036 combinations tested.
-- **total `auto_pin_move+money_level+pin_hold`**: backtest 25-9, +40.4% (in-sample; best of 1036 combinations tested). Forward record starts at 0-0.
-- **total `auto_follow_move+money_level`**: backtest 26-11, +34.5% (in-sample; best of 1036 combinations tested). Forward record starts at 0-0.
-- **total `auto_pin_move+money_level+full_limit`**: backtest 31-15, +28.6% (in-sample; best of 1036 combinations tested). Forward record starts at 0-0.
+No search this run (trial slots or weekly quota full).
 
 ## Props (forward, from their own grader)
 

@@ -1,100 +1,92 @@
 # CBB methods, ranked
 
-Generated 2026-12-27 17:45 UTC by `methods.py` from 2014 graded games. No Claude session.
+Generated 2026-12-27 17:53 UTC by `methods.py` from 2014 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
-**TAKEN** = the number on the board when the method first fired (log starts 2026-12-27).
+**TAKEN FIRST / LATE** = numbers actually on the board, when the method first fired and on the last board before kickoff (log starts 2026-12-27). The honest test of when to bet.
 
 LEAD = 30+ forward bets, profitable, last 20 not losing. COOLING = profitable, last 20 losing. TRIAL = under 30 bets. BENCH = 30+ and losing.
 
 66 methods are ranked side by side, so a few will look good by luck.
 
-## LEAD (4)
+## PROVEN SO FAR (11)
 
-| # | market | method | needs | forward | last 20 | backtest | taken | since |
-|---|---|---|---|---|---|---|---|---|
-| 1 | total | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 129-102 (+7.2%) | +1.1u | 77-66 (+3.2%) | 0-0 | 2026-11-21 |
-| 2 | moneyline | `pin_move` | Pinnacle moved this way | 241-257 (+6.1%) | +0.8u | 104-106 (+1.8%) | 0-0 | 2026-11-21 |
-| 3 | total | `consensus_gap` | FanDuel better than the other books | 162-126 (+6.4%) | +0.7u | 107-102 (-3.3%) | 0-0 | 2026-11-21 |
-| 4 | spread | `fade_public_65` | 65%+ of tickets on the other side | 71-62 (+2.4%) | +3.0u | 284-254 (+1.0%) | 0-0 | 2026-12-13 |
+| # | market | method | needs | forward | last 20 | backtest | taken first | taken late | since |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | moneyline | `old_strong` | 3 of the 5 original signals | 52-85 (+25.4%) | -2.0u COOLING | 81-143 (-2.0%) | 0-0 | 0-0 | 2026-12-03 |
+| 2 | total | `old_strong` | 3 of the 5 original signals | 80-57 (+12.1%) | -0.9u COOLING | 158-159 (-4.3%) | 0-0 | 0-0 | 2026-12-03 |
+| 3 | total | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 129-102 (+7.2%) | +1.1u | 77-66 (+3.2%) | 0-0 | 0-0 | 2026-11-21 |
+| 4 | moneyline | `pin_move` | Pinnacle moved this way | 241-257 (+6.1%) | +0.8u | 104-106 (+1.8%) | 0-0 | 0-0 | 2026-11-21 |
+| 5 | total | `consensus_gap` | FanDuel better than the other books | 162-126 (+6.4%) | +0.7u | 107-102 (-3.3%) | 0-0 | 0-0 | 2026-11-21 |
+| 6 | spread | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 49-38 (+7.4%) | -4.8u COOLING | 25-24 (-2.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 7 | total | `pin_value` | FanDuel's number better than Pinnacle's | 366-306 (+3.3%) | -1.1u COOLING | 181-161 (+0.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 8 | moneyline | `pin_value` | FanDuel's number better than Pinnacle's | 27-64 (+4.7%) | -4.0u COOLING | 18-55 (+13.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 9 | spread | `fade_public_65` | 65%+ of tickets on the other side | 71-62 (+2.4%) | +3.0u | 284-254 (+1.0%) | 0-0 | 0-0 | 2026-12-13 |
+| 10 | total | `money_delta` | big money swing this way | 246-219 (+1.4%) | -6.6u COOLING | 147-135 (-0.2%) | 0-0 | 0-0 | 2026-11-21 |
+| 11 | total | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 196-176 (+1.1%) | -4.6u COOLING | 122-104 (+3.4%) | 0-0 | 0-0 | 2026-11-21 |
 
-## COOLING (7)
+## TRIAL (24)
 
-| # | market | method | needs | forward | last 20 | backtest | taken | since |
-|---|---|---|---|---|---|---|---|---|
-| 5 | moneyline | `old_strong` | 3 of the 5 original signals | 52-85 (+25.4%) | -2.0u | 81-143 (-2.0%) | 0-0 | 2026-12-03 |
-| 6 | total | `old_strong` | 3 of the 5 original signals | 80-57 (+12.1%) | -0.9u | 158-159 (-4.3%) | 0-0 | 2026-12-03 |
-| 7 | spread | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 49-38 (+7.4%) | -4.8u | 25-24 (-2.5%) | 0-0 | 2026-11-21 |
-| 8 | total | `pin_value` | FanDuel's number better than Pinnacle's | 366-306 (+3.3%) | -1.1u | 181-161 (+0.5%) | 0-0 | 2026-11-21 |
-| 9 | moneyline | `pin_value` | FanDuel's number better than Pinnacle's | 27-64 (+4.7%) | -4.0u | 18-55 (+13.5%) | 0-0 | 2026-11-21 |
-| 10 | total | `money_delta` | big money swing this way | 246-219 (+1.4%) | -6.6u | 147-135 (-0.2%) | 0-0 | 2026-11-21 |
-| 11 | total | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 196-176 (+1.1%) | -4.6u | 122-104 (+3.4%) | 0-0 | 2026-11-21 |
-
-## TRIAL (27)
-
-| # | market | method | needs | forward | last 20 | backtest | taken | since |
-|---|---|---|---|---|---|---|---|---|
-| 12 | moneyline | `auto_pin_value+fade60+pin_hold` | FanDuel's number better than Pinnacle's; public (60%+ tickets and money) on the other side; Pinnacle's move is holding | 0-0 | +0.0u | 26-81 (+33.0%) | 0-0 | 2026-12-27 |
-| 13 | moneyline | `auto_consensus_gap+fade60+fd_ok` | FanDuel better than the other books; public (60%+ tickets and money) on the other side; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 44-94 (+30.4%) | 0-0 | 2026-12-27 |
-| 14 | moneyline | `auto_consensus_gap+fade60+pin_hold` | FanDuel better than the other books; public (60%+ tickets and money) on the other side; Pinnacle's move is holding | 0-0 | +0.0u | 44-109 (+28.0%) | 0-0 | 2026-12-27 |
-| 15 | moneyline | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 99-157 (+21.0%) | 0-0 | 2026-12-27 |
-| 16 | moneyline | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 70-128 (+13.5%) | 0-0 | 2026-12-27 |
-| 17 | spread | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 71-55 (+8.5%) | 0-0 | 2026-12-27 |
-| 18 | moneyline | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 138-133 (+4.1%) | 0-0 | 2026-12-27 |
-| 19 | moneyline | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 266-297 (+2.8%) | 0-0 | 2026-12-27 |
-| 20 | spread | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 36-30 (+5.3%) | 0-0 | 2026-12-27 |
-| 21 | total | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 392-339 (+2.2%) | 0-0 | 2026-12-27 |
-| 22 | spread | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 128-113 (+2.3%) | 0-0 | 2026-12-27 |
-| 23 | total | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 501-457 (-0.1%) | 0-0 | 2026-12-27 |
-| 24 | moneyline | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 1203-396 (-4.0%) | 0-0 | 2026-12-27 |
-| 25 | moneyline | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 1238-434 (-4.4%) | 0-0 | 2026-12-27 |
-| 26 | total | `rlm` | line moved against the public | 0-0 | +0.0u | 0-0 | 0-0 | 2026-11-21 |
-| 27 | spread | `rlm` | line moved against the public | 0-0 | +0.0u | 0-0 | 0-0 | 2026-11-21 |
-| 28 | moneyline | `rlm` | line moved against the public | 0-0 | +0.0u | 0-0 | 0-0 | 2026-11-21 |
-| 29 | total | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 582-574 (-4.5%) | 0-0 | 2026-12-27 |
-| 30 | total | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 757-755 (-4.9%) | 0-0 | 2026-12-27 |
-| 31 | total | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 142-146 (-5.3%) | 0-0 | 2026-12-27 |
-| 32 | spread | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 365-372 (-5.7%) | 0-0 | 2026-12-27 |
-| 33 | total | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 292-307 (-6.3%) | 0-0 | 2026-12-27 |
-| 34 | spread | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 456-476 (-6.4%) | 0-0 | 2026-12-27 |
-| 35 | total | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 66-73 (-8.9%) | 0-0 | 2026-12-27 |
-| 36 | moneyline | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 193-473 (-8.8%) | 0-0 | 2026-12-27 |
-| 37 | spread | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 316-355 (-10.6%) | 0-0 | 2026-12-27 |
-| 38 | spread | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 90-131 (-22.8%) | 0-0 | 2026-12-27 |
+| # | market | method | needs | forward | last 20 | backtest | taken first | taken late | since |
+|---|---|---|---|---|---|---|---|---|---|
+| 12 | moneyline | `auto_pin_value+fade60+pin_hold` | FanDuel's number better than Pinnacle's; public (60%+ tickets and money) on the other side; Pinnacle's move is holding | 0-0 | +0.0u | 26-81 (+33.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 13 | moneyline | `auto_consensus_gap+fade60+fd_ok` | FanDuel better than the other books; public (60%+ tickets and money) on the other side; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 44-94 (+30.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 14 | moneyline | `auto_consensus_gap+fade60+pin_hold` | FanDuel better than the other books; public (60%+ tickets and money) on the other side; Pinnacle's move is holding | 0-0 | +0.0u | 44-109 (+28.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 15 | moneyline | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 99-157 (+21.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 16 | moneyline | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 70-128 (+13.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 17 | spread | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 71-55 (+8.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 18 | moneyline | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 138-133 (+4.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 19 | moneyline | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 266-297 (+2.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 20 | spread | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 36-30 (+5.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 21 | total | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 392-339 (+2.2%) | 0-0 | 0-0 | 2026-12-27 |
+| 22 | spread | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 128-113 (+2.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 23 | total | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 501-457 (-0.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 24 | moneyline | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 1203-396 (-4.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 25 | moneyline | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 1238-434 (-4.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 29 | total | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 582-574 (-4.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 30 | total | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 757-755 (-4.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 31 | total | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 142-146 (-5.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 32 | spread | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 365-372 (-5.7%) | 0-0 | 0-0 | 2026-12-27 |
+| 33 | total | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 292-307 (-6.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 34 | spread | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 456-476 (-6.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 35 | total | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 66-73 (-8.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 36 | moneyline | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 193-473 (-8.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 37 | spread | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 316-355 (-10.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 38 | spread | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 90-131 (-22.8%) | 0-0 | 0-0 | 2026-12-27 |
 
 ## BENCH (28)
 
-| # | market | method | needs | forward | last 20 | backtest | taken | since |
-|---|---|---|---|---|---|---|---|---|
-| 39 | total | `pin_move` | Pinnacle moved this way | 401-366 (-0.2%) | +8.4u | 202-195 (-2.7%) | 0-0 | 2026-11-21 |
-| 40 | spread | `pin_value` | FanDuel's number better than Pinnacle's | 312-276 (-0.8%) | +2.4u | 163-150 (-2.5%) | 0-0 | 2026-11-21 |
-| 41 | spread | `money_level` | majority of the money | 607-564 (-1.4%) | -2.6u | 320-335 (-7.1%) | 0-0 | 2026-11-21 |
-| 42 | total | `follow_move` | FanDuel moved this way | 573-544 (-2.0%) | +0.8u | 301-305 (-5.0%) | 0-0 | 2026-11-21 |
-| 43 | total | `rlm_quiet` | line moved toward the low-ticket, low-money side | 240-233 (-2.4%) | +1.0u | 88-108 (-14.0%) | 0-0 | 2026-11-21 |
-| 44 | spread | `follow_move` | FanDuel moved this way | 463-450 (-2.7%) | -4.6u | 250-266 (-7.5%) | 0-0 | 2026-11-21 |
-| 45 | spread | `pin_move` | Pinnacle moved this way | 376-363 (-2.7%) | -0.9u | 195-216 (-9.3%) | 0-0 | 2026-11-21 |
-| 46 | spread | `consensus_gap` | FanDuel better than the other books | 110-101 (-2.9%) | -3.4u | 86-75 (-1.0%) | 0-0 | 2026-11-21 |
-| 47 | spread | `rlm_quiet` | line moved toward the low-ticket, low-money side | 118-120 (-4.3%) | +1.1u | 47-47 (-3.7%) | 0-0 | 2026-11-21 |
-| 48 | total | `sharp_gap` | money % above ticket % | 616-624 (-5.1%) | -8.5u | 328-345 (-6.8%) | 0-0 | 2026-11-21 |
-| 49 | spread | `old_strong` | 3 of the 5 original signals | 47-48 (-5.2%) | -2.9u | 77-78 (-4.3%) | 0-0 | 2026-12-03 |
-| 50 | moneyline | `money_level` | majority of the money | 832-356 (-5.2%) | +2.0u | 423-160 (-4.2%) | 0-0 | 2026-11-21 |
-| 51 | spread | `money_moving` | money shifting this way | 572-577 (-5.2%) | -2.7u | 326-321 (-4.2%) | 0-0 | 2026-11-21 |
-| 52 | total | `fade_public_65` | 65%+ of tickets on the other side | 168-173 (-5.4%) | -0.9u | 587-584 (-3.8%) | 0-0 | 2026-12-13 |
-| 53 | spread | `sharp_gap` | money % above ticket % | 568-581 (-5.9%) | -2.7u | 329-318 (-3.3%) | 0-0 | 2026-11-21 |
-| 54 | total | `money_moving` | money shifting this way | 613-634 (-6.0%) | -8.5u | 323-353 (-8.6%) | 0-0 | 2026-11-21 |
-| 55 | spread | `money_delta` | big money swing this way | 183-189 (-6.2%) | -1.0u | 125-128 (-5.6%) | 0-0 | 2026-11-21 |
-| 56 | total | `money_level` | majority of the money | 638-663 (-6.9%) | +2.7u | 358-329 (-0.6%) | 0-0 | 2026-11-21 |
-| 57 | spread | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 60-64 (-7.5%) | -6.7u | 42-44 (-6.8%) | 0-0 | 2026-11-21 |
-| 58 | moneyline | `follow_move` | FanDuel moved this way | 548-555 (-7.6%) | -4.6u | 321-205 (-3.8%) | 0-0 | 2026-11-21 |
-| 59 | moneyline | `money_delta` | big money swing this way | 125-284 (-8.2%) | -16.1u | 50-169 (-20.4%) | 0-0 | 2026-11-21 |
-| 60 | moneyline | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 74-197 (-9.7%) | -2.0u | 39-77 (+17.1%) | 0-0 | 2026-11-21 |
-| 61 | moneyline | `rlm_quiet` | line moved toward the low-ticket, low-money side | 149-374 (-10.7%) | -7.2u | 54-110 (-1.5%) | 0-0 | 2026-11-21 |
-| 62 | moneyline | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 96-246 (-11.7%) | -8.0u | 39-80 (+1.9%) | 0-0 | 2026-11-21 |
-| 63 | moneyline | `consensus_gap` | FanDuel better than the other books | 322-264 (-11.7%) | -7.1u | 141-279 (-20.0%) | 0-0 | 2026-11-21 |
-| 64 | moneyline | `money_moving` | money shifting this way | 478-617 (-11.8%) | -9.9u | 214-321 (-8.3%) | 0-0 | 2026-11-21 |
-| 65 | moneyline | `sharp_gap` | money % above ticket % | 476-624 (-11.9%) | -9.9u | 206-331 (-10.0%) | 0-0 | 2026-11-21 |
-| 66 | moneyline | `fade_public_65` | 65%+ of tickets on the other side | 73-268 (-27.6%) | -17.7u | 361-970 (-13.2%) | 0-0 | 2026-12-13 |
+| # | market | method | needs | forward | last 20 | backtest | taken first | taken late | since |
+|---|---|---|---|---|---|---|---|---|---|
+| 39 | total | `pin_move` | Pinnacle moved this way | 401-366 (-0.2%) | +8.4u | 202-195 (-2.7%) | 0-0 | 0-0 | 2026-11-21 |
+| 40 | spread | `pin_value` | FanDuel's number better than Pinnacle's | 312-276 (-0.8%) | +2.4u | 163-150 (-2.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 41 | spread | `money_level` | majority of the money | 607-564 (-1.4%) | -2.6u | 320-335 (-7.1%) | 0-0 | 0-0 | 2026-11-21 |
+| 42 | total | `follow_move` | FanDuel moved this way | 573-544 (-2.0%) | +0.8u | 301-305 (-5.0%) | 0-0 | 0-0 | 2026-11-21 |
+| 43 | total | `rlm_quiet` | line moved toward the low-ticket, low-money side | 240-233 (-2.4%) | +1.0u | 88-108 (-14.0%) | 0-0 | 0-0 | 2026-11-21 |
+| 44 | spread | `follow_move` | FanDuel moved this way | 463-450 (-2.7%) | -4.6u | 250-266 (-7.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 45 | spread | `pin_move` | Pinnacle moved this way | 376-363 (-2.7%) | -0.9u | 195-216 (-9.3%) | 0-0 | 0-0 | 2026-11-21 |
+| 46 | spread | `consensus_gap` | FanDuel better than the other books | 110-101 (-2.9%) | -3.4u | 86-75 (-1.0%) | 0-0 | 0-0 | 2026-11-21 |
+| 47 | spread | `rlm_quiet` | line moved toward the low-ticket, low-money side | 118-120 (-4.3%) | +1.1u | 47-47 (-3.7%) | 0-0 | 0-0 | 2026-11-21 |
+| 48 | total | `sharp_gap` | money % above ticket % | 616-624 (-5.1%) | -8.5u | 328-345 (-6.8%) | 0-0 | 0-0 | 2026-11-21 |
+| 49 | spread | `old_strong` | 3 of the 5 original signals | 47-48 (-5.2%) | -2.9u | 77-78 (-4.3%) | 0-0 | 0-0 | 2026-12-03 |
+| 50 | moneyline | `money_level` | majority of the money | 832-356 (-5.2%) | +2.0u | 423-160 (-4.2%) | 0-0 | 0-0 | 2026-11-21 |
+| 51 | spread | `money_moving` | money shifting this way | 572-577 (-5.2%) | -2.7u | 326-321 (-4.2%) | 0-0 | 0-0 | 2026-11-21 |
+| 52 | total | `fade_public_65` | 65%+ of tickets on the other side | 168-173 (-5.4%) | -0.9u | 587-584 (-3.8%) | 0-0 | 0-0 | 2026-12-13 |
+| 53 | spread | `sharp_gap` | money % above ticket % | 568-581 (-5.9%) | -2.7u | 329-318 (-3.3%) | 0-0 | 0-0 | 2026-11-21 |
+| 54 | total | `money_moving` | money shifting this way | 613-634 (-6.0%) | -8.5u | 323-353 (-8.6%) | 0-0 | 0-0 | 2026-11-21 |
+| 55 | spread | `money_delta` | big money swing this way | 183-189 (-6.2%) | -1.0u | 125-128 (-5.6%) | 0-0 | 0-0 | 2026-11-21 |
+| 56 | total | `money_level` | majority of the money | 638-663 (-6.9%) | +2.7u | 358-329 (-0.6%) | 0-0 | 0-0 | 2026-11-21 |
+| 57 | spread | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 60-64 (-7.5%) | -6.7u | 42-44 (-6.8%) | 0-0 | 0-0 | 2026-11-21 |
+| 58 | moneyline | `follow_move` | FanDuel moved this way | 548-555 (-7.6%) | -4.6u | 321-205 (-3.8%) | 0-0 | 0-0 | 2026-11-21 |
+| 59 | moneyline | `money_delta` | big money swing this way | 125-284 (-8.2%) | -16.1u | 50-169 (-20.4%) | 0-0 | 0-0 | 2026-11-21 |
+| 60 | moneyline | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 74-197 (-9.7%) | -2.0u | 39-77 (+17.1%) | 0-0 | 0-0 | 2026-11-21 |
+| 61 | moneyline | `rlm_quiet` | line moved toward the low-ticket, low-money side | 149-374 (-10.7%) | -7.2u | 54-110 (-1.5%) | 0-0 | 0-0 | 2026-11-21 |
+| 62 | moneyline | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 96-246 (-11.7%) | -8.0u | 39-80 (+1.9%) | 0-0 | 0-0 | 2026-11-21 |
+| 63 | moneyline | `consensus_gap` | FanDuel better than the other books | 322-264 (-11.7%) | -7.1u | 141-279 (-20.0%) | 0-0 | 0-0 | 2026-11-21 |
+| 64 | moneyline | `money_moving` | money shifting this way | 478-617 (-11.8%) | -9.9u | 214-321 (-8.3%) | 0-0 | 0-0 | 2026-11-21 |
+| 65 | moneyline | `sharp_gap` | money % above ticket % | 476-624 (-11.9%) | -9.9u | 206-331 (-10.0%) | 0-0 | 0-0 | 2026-11-21 |
+| 66 | moneyline | `fade_public_65` | 65%+ of tickets on the other side | 73-268 (-27.6%) | -17.7u | 361-970 (-13.2%) | 0-0 | 0-0 | 2026-12-13 |
 
 ## Plays on the board now
 

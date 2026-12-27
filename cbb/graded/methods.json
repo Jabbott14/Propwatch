@@ -1,187 +1,7 @@
 {
- "generated": "2026-12-27T17:45Z",
+ "generated": "2026-12-27T17:53Z",
  "graded_games": 2014,
  "methods": [
-  {
-   "name": "pin_rlm",
-   "market": "total",
-   "atoms": [
-    "pin_rlm"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "total:pin_rlm",
-   "status": "LEAD",
-   "fwd": {
-    "n": 231,
-    "rec": "129-102",
-    "units": 16.69,
-    "roi": 7.2,
-    "hit": 55.8,
-    "breakeven": 52.0,
-    "recent_units": 1.05,
-    "recent_n": 20,
-    "score": 5.88
-   },
-   "back": {
-    "n": 143,
-    "rec": "77-66",
-    "units": 4.53,
-    "roi": 3.2,
-    "hit": 53.8,
-    "breakeven": 52.1,
-    "recent_units": -4.68,
-    "recent_n": 20,
-    "score": 1.84
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 1
-  },
-  {
-   "name": "pin_move",
-   "market": "moneyline",
-   "atoms": [
-    "pin_move"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:pin_move",
-   "status": "LEAD",
-   "fwd": {
-    "n": 498,
-    "rec": "241-257",
-    "units": 30.35,
-    "roi": 6.1,
-    "hit": 48.4,
-    "breakeven": 48.6,
-    "recent_units": 0.8,
-    "recent_n": 20,
-    "score": 5.49
-   },
-   "back": {
-    "n": 210,
-    "rec": "104-106",
-    "units": 3.84,
-    "roi": 1.8,
-    "hit": 49.5,
-    "breakeven": 51.0,
-    "recent_units": -3.36,
-    "recent_n": 20,
-    "score": 1.04
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 2
-  },
-  {
-   "name": "consensus_gap",
-   "market": "total",
-   "atoms": [
-    "consensus_gap"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "total:consensus_gap",
-   "status": "LEAD",
-   "fwd": {
-    "n": 288,
-    "rec": "162-126",
-    "units": 18.41,
-    "roi": 6.4,
-    "hit": 56.2,
-    "breakeven": 52.9,
-    "recent_units": 0.68,
-    "recent_n": 20,
-    "score": 5.37
-   },
-   "back": {
-    "n": 209,
-    "rec": "107-102",
-    "units": -6.93,
-    "roi": -3.3,
-    "hit": 51.2,
-    "breakeven": 53.0,
-    "recent_units": 8.39,
-    "recent_n": 20,
-    "score": -3.46
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 3
-  },
-  {
-   "name": "fade_public_65",
-   "market": "spread",
-   "atoms": [
-    "fade_tix65"
-   ],
-   "frozen": "2026-12-13",
-   "kind": "public",
-   "key": "spread:fade_public_65",
-   "status": "LEAD",
-   "fwd": {
-    "n": 133,
-    "rec": "71-62",
-    "units": 3.24,
-    "roi": 2.4,
-    "hit": 53.4,
-    "breakeven": 52.1,
-    "recent_units": 3.03,
-    "recent_n": 20,
-    "score": 1.16
-   },
-   "back": {
-    "n": 538,
-    "rec": "284-254",
-    "units": 5.19,
-    "roi": 1.0,
-    "hit": 52.8,
-    "breakeven": 52.3,
-    "recent_units": 0.95,
-    "recent_n": 20,
-    "score": 0.68
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 4
-  },
   {
    "name": "old_strong",
    "market": "moneyline",
@@ -225,7 +45,18 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 5
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 1
   },
   {
    "name": "old_strong",
@@ -270,7 +101,186 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 6
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 2
+  },
+  {
+   "name": "pin_rlm",
+   "market": "total",
+   "atoms": [
+    "pin_rlm"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "total:pin_rlm",
+   "status": "LEAD",
+   "fwd": {
+    "n": 231,
+    "rec": "129-102",
+    "units": 16.69,
+    "roi": 7.2,
+    "hit": 55.8,
+    "breakeven": 52.0,
+    "recent_units": 1.05,
+    "recent_n": 20,
+    "score": 5.88
+   },
+   "back": {
+    "n": 143,
+    "rec": "77-66",
+    "units": 4.53,
+    "roi": 3.2,
+    "hit": 53.8,
+    "breakeven": 52.1,
+    "recent_units": -4.68,
+    "recent_n": 20,
+    "score": 1.84
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 3
+  },
+  {
+   "name": "pin_move",
+   "market": "moneyline",
+   "atoms": [
+    "pin_move"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:pin_move",
+   "status": "LEAD",
+   "fwd": {
+    "n": 498,
+    "rec": "241-257",
+    "units": 30.35,
+    "roi": 6.1,
+    "hit": 48.4,
+    "breakeven": 48.6,
+    "recent_units": 0.8,
+    "recent_n": 20,
+    "score": 5.49
+   },
+   "back": {
+    "n": 210,
+    "rec": "104-106",
+    "units": 3.84,
+    "roi": 1.8,
+    "hit": 49.5,
+    "breakeven": 51.0,
+    "recent_units": -3.36,
+    "recent_n": 20,
+    "score": 1.04
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 4
+  },
+  {
+   "name": "consensus_gap",
+   "market": "total",
+   "atoms": [
+    "consensus_gap"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "total:consensus_gap",
+   "status": "LEAD",
+   "fwd": {
+    "n": 288,
+    "rec": "162-126",
+    "units": 18.41,
+    "roi": 6.4,
+    "hit": 56.2,
+    "breakeven": 52.9,
+    "recent_units": 0.68,
+    "recent_n": 20,
+    "score": 5.37
+   },
+   "back": {
+    "n": 209,
+    "rec": "107-102",
+    "units": -6.93,
+    "roi": -3.3,
+    "hit": 51.2,
+    "breakeven": 53.0,
+    "recent_units": 8.39,
+    "recent_n": 20,
+    "score": -3.46
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 5
   },
   {
    "name": "pin_rlm",
@@ -315,7 +325,18 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 7
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 6
   },
   {
    "name": "pin_value",
@@ -360,7 +381,18 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 8
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 7
   },
   {
    "name": "pin_value",
@@ -395,6 +427,73 @@
     "score": 8.27
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 8
+  },
+  {
+   "name": "fade_public_65",
+   "market": "spread",
+   "atoms": [
+    "fade_tix65"
+   ],
+   "frozen": "2026-12-13",
+   "kind": "public",
+   "key": "spread:fade_public_65",
+   "status": "LEAD",
+   "fwd": {
+    "n": 133,
+    "rec": "71-62",
+    "units": 3.24,
+    "roi": 2.4,
+    "hit": 53.4,
+    "breakeven": 52.1,
+    "recent_units": 3.03,
+    "recent_n": 20,
+    "score": 1.16
+   },
+   "back": {
+    "n": 538,
+    "rec": "284-254",
+    "units": 5.19,
+    "roi": 1.0,
+    "hit": 52.8,
+    "breakeven": 52.3,
+    "recent_units": 0.95,
+    "recent_n": 20,
+    "score": 0.68
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -450,6 +549,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 10
   },
   {
@@ -495,6 +605,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 11
   },
   {
@@ -507,7 +628,7 @@
    ],
    "sport": "cbb",
    "kind": "evolved",
-   "frozen": "2026-12-27T17:45",
+   "frozen": "2026-12-27T17:53",
    "why": "backtest 26-81, +33.0% (in-sample; best of 1686 combinations tested)",
    "key": "moneyline:auto_pin_value+fade60+pin_hold",
    "status": "TRIAL",
@@ -544,6 +665,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 12
   },
   {
@@ -556,7 +688,7 @@
    ],
    "sport": "cbb",
    "kind": "evolved",
-   "frozen": "2026-12-27T17:45",
+   "frozen": "2026-12-27T17:53",
    "why": "backtest 44-94, +30.4% (in-sample; best of 1686 combinations tested)",
    "key": "moneyline:auto_consensus_gap+fade60+fd_ok",
    "status": "TRIAL",
@@ -593,6 +725,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 13
   },
   {
@@ -605,7 +748,7 @@
    ],
    "sport": "cbb",
    "kind": "evolved",
-   "frozen": "2026-12-27T17:45",
+   "frozen": "2026-12-27T17:53",
    "why": "backtest 44-109, +28.0% (in-sample; best of 1686 combinations tested)",
    "key": "moneyline:auto_consensus_gap+fade60+pin_hold",
    "status": "TRIAL",
@@ -632,6 +775,17 @@
     "score": 22.71
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -679,6 +833,17 @@
     "score": 18.29
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -738,6 +903,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 16
   },
   {
@@ -775,6 +951,17 @@
     "score": 5.97
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -832,6 +1019,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 18
   },
   {
@@ -868,6 +1066,17 @@
     "score": 2.44
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -927,6 +1136,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 20
   },
   {
@@ -964,6 +1184,17 @@
     "score": 1.93
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1020,6 +1251,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 22
   },
   {
@@ -1056,6 +1298,17 @@
     "score": -0.25
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1111,6 +1364,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 24
   },
   {
@@ -1146,6 +1410,17 @@
     "score": -4.36
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1201,6 +1476,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 26
   },
   {
@@ -1236,6 +1522,17 @@
     "score": -4.5
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1291,6 +1588,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 28
   },
   {
@@ -1336,6 +1644,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 29
   },
   {
@@ -1371,6 +1690,17 @@
     "score": -4.93
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1428,6 +1758,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 31
   },
   {
@@ -1465,6 +1806,17 @@
     "score": -5.69
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1521,6 +1873,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 33
   },
   {
@@ -1557,6 +1920,17 @@
     "score": -6.32
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1616,6 +1990,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 35
   },
   {
@@ -1652,6 +2037,17 @@
     "score": -8.62
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1707,6 +2103,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 37
   },
   {
@@ -1742,6 +2149,17 @@
     "score": -20.63
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1797,6 +2215,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 39
   },
   {
@@ -1832,6 +2261,17 @@
     "score": -2.64
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1887,6 +2327,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 41
   },
   {
@@ -1922,6 +2373,17 @@
     "score": -5.0
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1977,6 +2439,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 43
   },
   {
@@ -2012,6 +2485,17 @@
     "score": -7.37
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2067,6 +2551,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 45
   },
   {
@@ -2102,6 +2597,17 @@
     "score": -1.59
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2157,6 +2663,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 47
   },
   {
@@ -2192,6 +2709,17 @@
     "score": -6.66
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2247,6 +2775,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 49
   },
   {
@@ -2282,6 +2821,17 @@
     "score": -4.26
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2337,6 +2887,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 51
   },
   {
@@ -2372,6 +2933,17 @@
     "score": -3.78
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2427,6 +2999,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 53
   },
   {
@@ -2462,6 +3045,17 @@
     "score": -8.43
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2517,6 +3111,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 55
   },
   {
@@ -2552,6 +3157,17 @@
     "score": -0.74
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2607,6 +3223,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 57
   },
   {
@@ -2642,6 +3269,17 @@
     "score": -3.86
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2697,6 +3335,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 59
   },
   {
@@ -2732,6 +3381,17 @@
     "score": 12.65
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2787,6 +3447,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 61
   },
   {
@@ -2822,6 +3493,17 @@
     "score": 0.61
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2877,6 +3559,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 63
   },
   {
@@ -2912,6 +3605,17 @@
     "score": -8.13
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -2967,6 +3671,17 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
    "rank": 65
   },
   {
@@ -3002,6 +3717,17 @@
     "score": -13.03
    },
    "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,

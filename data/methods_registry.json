@@ -36,5 +36,44 @@
   "kind": "evolved",
   "frozen": "2026-12-27T17:49",
   "why": "backtest 31-15, +28.6% (in-sample; best of 1036 combinations tested)"
+ },
+ {
+  "name": "auto_pin_value+fade60+pin_hold",
+  "market": "moneyline",
+  "atoms": [
+   "pin_value",
+   "fade60",
+   "pin_hold"
+  ],
+  "sport": "cbb",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:53",
+  "why": "backtest 26-81, +33.0% (in-sample; best of 1686 combinations tested)"
+ },
+ {
+  "name": "auto_consensus_gap+fade60+fd_ok",
+  "market": "moneyline",
+  "atoms": [
+   "consensus_gap",
+   "fade60",
+   "fd_ok"
+  ],
+  "sport": "cbb",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:53",
+  "why": "backtest 44-94, +30.4% (in-sample; best of 1686 combinations tested)"
+ },
+ {
+  "name": "auto_consensus_gap+fade60+pin_hold",
+  "market": "moneyline",
+  "atoms": [
+   "consensus_gap",
+   "fade60",
+   "pin_hold"
+  ],
+  "sport": "cbb",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:53",
+  "why": "backtest 44-109, +28.0% (in-sample; best of 1686 combinations tested)"
  }
 ]
