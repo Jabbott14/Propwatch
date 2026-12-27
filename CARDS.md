@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-27T14:04Z
+Generated 2026-12-27T17:31Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-27T14:04Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 44
+open: 45
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
   !! STUCK: 2026-12-27-nfl-WAS@MIN-prop_pass_yds-under-jayden-daniels kicked off 2026-12-27T01:00 and is still open
@@ -78,6 +78,7 @@ open: 44
   2026-12-27T18:00  LEAN       2026-12-26-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +138
   2026-12-27T18:00  CONVICTION 2026-12-26-nfl-TB@ATL-total-under              Under 41.5 (-110)
   2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +132
+  2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-spread-home             Pittsburgh Steelers +2.5 (+100)
   2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-108)
   2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home-lean--3.0_-108 Baltimore Ravens -3 (-108)
   2026-12-27T18:00  LEAN       2026-12-27-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
