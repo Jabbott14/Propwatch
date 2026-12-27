@@ -118,5 +118,35 @@
    7,
    0
   ]
+ },
+ "401874422": {
+  "as": 3,
+  "away": "Minnesota Golden Gophers",
+  "away_abbr": "MINN",
+  "away_grp": null,
+  "date": "2026-12-27T00:30Z",
+  "h1a": 3,
+  "h1h": 10,
+  "h2a": 0,
+  "h2h": 14,
+  "home": "UCF Knights",
+  "home_abbr": "UCF",
+  "home_grp": null,
+  "hs": 24,
+  "neutral": true,
+  "ot": false,
+  "phase": "bowl",
+  "qa": [
+   3,
+   0,
+   0,
+   0
+  ],
+  "qh": [
+   0,
+   10,
+   7,
+   7
+  ]
  }
 }
