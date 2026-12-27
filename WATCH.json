@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27T05:58Z",
+ "generated": "2026-12-27T06:00Z",
  "counts": {
   "broken": 2,
-  "loaded": 12,
-  "followed": 0
+  "loaded": 11,
+  "followed": 1
  },
  "broken": [
   {
@@ -20,20 +20,20 @@
    "ppp": -1.11,
    "o_odds": -115,
    "odds": -110,
-   "tix": 74,
-   "mny": 65,
+   "tix": 73,
+   "mny": 66,
    "e_ts": "2026-12-25T0002Z",
    "e_tix": 83,
    "e_mny": 85,
-   "nb": 12970,
+   "nb": 15130,
    "st": "2026-12-27T18:00:00.000Z",
-   "snaps": 379,
-   "held": 206,
-   "lheld": 206,
+   "snaps": 382,
+   "held": 209,
+   "lheld": 209,
    "pin": 41.0,
    "lim": 5000,
    "bet_side": "under",
-   "pin_verdict": "7 changes over 2026-12-24T0009Z -> 2026-12-26T1427Z; path 42.5 -> 42.5 -> 42.5 -> 42.5 -> 41 -> 41 -> 41; extreme 41; now 41; limit $5,000; still at its extreme, held 3 change(s)"
+   "pin_verdict": "8 changes over 2026-12-24T0009Z -> 2026-12-27T0502Z; path 42.5 -> 42.5 -> 42.5 -> 42.5 -> 41 -> 41 -> 41 -> 41; extreme 41; now 41; limit $5,000; still at its extreme, held 4 change(s)"
   },
   {
    "g": "TEN@LV",
@@ -50,15 +50,15 @@
    "o_odds": -115,
    "odds": -110,
    "tix": 63,
-   "mny": 71,
+   "mny": 69,
    "e_ts": "2026-12-25T0631Z",
    "e_tix": 67,
    "e_mny": 76,
-   "nb": 21401,
+   "nb": 24158,
    "st": "2026-12-27T21:05:00.000Z",
-   "snaps": 379,
-   "held": 3,
-   "lheld": 379,
+   "snaps": 382,
+   "held": 6,
+   "lheld": 382,
    "pin": 51.5,
    "lim": 5000,
    "bet_side": "under",
