@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T08:02Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T09:02Z by `props.py` in GitHub Actions. No Claude session.
 
-8783 FanDuel prop/period markets tracked this week; 596 joined to a Pinnacle number.
+8784 FanDuel prop/period markets tracked this week; 596 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,7 +17,7 @@ Generated 2026-12-27T08:02Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (40)
+## PIN LEADING (42)
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Over     51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Under    51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    Carolina Panthers @ Pittsburgh Ste Will Howard - Passing Yds      Will Howard Over       181.5 (-114) -> 176.5 (-113)  pin O/U 176.5/176.5  lim 500  6 chg
@@ -56,21 +56,21 @@ Generated 2026-12-27T08:02Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Under     14.5 (-114) -> 15.5 (-113)  pin O/U 15.5/15.5  lim 500  3 chg
    Tampa Bay Buccaneers @ Atlanta Fal Cade Otton - Receiving Yds     Cade Otton Over        27.5 (-114) -> 25.5 (-113)  pin O/U 25.5/25.5  lim 500  3 chg
    Tampa Bay Buccaneers @ Atlanta Fal Cade Otton - Receiving Yds     Cade Otton Under       27.5 (-114) -> 25.5 (-113)  pin O/U 25.5/25.5  lim 500  3 chg
+   Los Angeles Chargers @ Miami Dolph Greg Dulcich - Receiving Yds   Greg Dulcich Over      28.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 500  3 chg
+   Los Angeles Chargers @ Miami Dolph Greg Dulcich - Receiving Yds   Greg Dulcich Under     28.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 500  3 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
 
 ## MOVING (24)
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Over    22.5 (-118) -> 20.5 (-118)  pin O/U None/None  lim None  15 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Under   22.5 (-110) -> 20.5 (-108)  pin O/U None/None  lim None  15 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Over   78.5 (-115) -> 85.5 (-113)  pin O/U None/None  lim None  13 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 11.5 (-108)  pin O/U None/None  lim None  12 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  12 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Under  78.5 (-113) -> 85.5 (-113)  pin O/U None/None  lim None  12 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 26.5 (100)  pin O/U None/None  lim None  11 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 26.5 (-120)  pin O/U None/None  lim None  11 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Over                   26.5 (-125) -> 26.5 (-130)  pin O/U None/None  lim None  9 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Under                  26.5 (105) -> 26.5 (105)  pin O/U None/None  lim None  9 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 90.5 (-113) -> 90.5 (-113)  pin O/U None/None  lim None  8 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 66.5 (-114) -> 66.5 (-113)  pin O/U 67.5/67.5  lim 500  7 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 66.5 (-114) -> 66.5 (-113)  pin O/U 67.5/67.5  lim 500  7 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 90.5 (-115) -> 90.5 (-113)  pin O/U None/None  lim None  6 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Over    10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing Yds   Emmett Johnson Under   10.5 (-114) -> 8.5 (-113)  pin O/U 9.5/9.5  lim 500  4 chg
@@ -84,11 +84,13 @@ Generated 2026-12-27T08:02Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 73.5 (-114)  pin O/U 74.5/74.5  lim 250  2 chg
    Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Receiving Yds Tyler Allgeier Over    7.5 (-113) -> 6.5 (-113)  pin O/U 7.5/7.5  lim 500  2 chg
    Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Receiving Yds Tyler Allgeier Under   7.5 (-113) -> 6.5 (-113)  pin O/U 7.5/7.5  lim 500  2 chg
+   Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Over       9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
+   Cleveland Browns @ Baltimore Raven Josh Cuevas - Receiving Yds    Josh Cuevas Under      9.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (247)
+## RETRACED (249)
    Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
