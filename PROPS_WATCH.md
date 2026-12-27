@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T13:27Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T14:03Z by `props.py` in GitHub Actions. No Claude session.
 
-8803 FanDuel prop/period markets tracked this week; 594 joined to a Pinnacle number.
+8832 FanDuel prop/period markets tracked this week; 592 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,11 +20,15 @@ Generated 2026-12-27T13:27Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (68)
+## MOVING (96)
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 95.5 (-115) -> 106.5 (-113)  pin O/U None/None  lim None  22 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 95.5 (-114) -> 106.5 (-113)  pin O/U None/None  lim None  22 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     75.5 (-114) -> 84.5 (-115)  pin O/U None/None  lim None  22 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    75.5 (-115) -> 84.5 (-111)  pin O/U None/None  lim None  19 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Under    33.5 (-114) -> 31.5 (-113)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Over  75.5 (-113) -> 71.5 (-111)  pin O/U None/None  lim None  20 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing + Rece Josh Williams Over     33.5 (-114) -> 31.5 (-113)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing + R Javonte Williams Under 75.5 (-115) -> 71.5 (-115)  pin O/U None/None  lim None  19 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing TDs     Daniel Jones Under     1.5 (-205) -> 0.5 (198)  pin O/U 1.5/1.5  lim 500  15 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing TDs     Daniel Jones Over      1.5 (152) -> 0.5 (-270)  pin O/U 1.5/1.5  lim 500  14 chg
    Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Total              Over                   11.5 (-114) -> 10.5 (-114)  pin O/U None/None  lim None  13 chg
    Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Total              Under                  11.5 (-108) -> 10.5 (-108)  pin O/U None/None  lim None  12 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 25.5 (-115)  pin O/U None/None  lim None  12 chg
@@ -33,10 +37,14 @@ Generated 2026-12-27T13:27Z by `props.py` in GitHub Actions. No Claude session.
    Jacksonville Jaguars @ Dallas Cowb 4th Quarter Total              Under                  15.5 (-116) -> 14.5 (-106)  pin O/U None/None  lim None  11 chg
    Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Over                   26.5 (-125) -> 27.5 (100)  pin O/U None/None  lim None  10 chg
    Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Under                  26.5 (105) -> 27.5 (-120)  pin O/U None/None  lim None  10 chg
+   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Ove 103.5 (-114) -> 97.5 (-113)  pin O/U None/None  lim None  10 chg
+   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing + Kenneth Walker III Und 103.5 (-114) -> 97.5 (-113)  pin O/U None/None  lim None  10 chg
    Jacksonville Jaguars @ Dallas Cowb 2nd Half Total                 Over                   26.5 (-120) -> 26.5 (-120)  pin O/U None/None  lim None  9 chg
    Jacksonville Jaguars @ Dallas Cowb 2nd Half Total                 Under                  26.5 (100) -> 26.5 (100)  pin O/U None/None  lim None  9 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Under     104.5 (-114) -> 108.5 (-113)  pin O/U None/None  lim None  9 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 90.5 (-113) -> 87.5 (-113)  pin O/U None/None  lim None  9 chg
+   Los Angeles Chargers @ Miami Dolph 4th Quarter Total              Over                   10.5 (-114) -> 12.5 (-108)  pin O/U None/None  lim None  8 chg
+   Los Angeles Chargers @ Miami Dolph 4th Quarter Total              Under                  10.5 (-108) -> 12.5 (-112)  pin O/U None/None  lim None  8 chg
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Over     51.5 (-114) -> 68.5 (-113)  pin O/U 65.5/65.5  lim 500  8 chg
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Under    51.5 (-114) -> 68.5 (-113)  pin O/U 65.5/65.5  lim 500  8 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing + Recei Tony Pollard Over      104.5 (-114) -> 108.5 (-113)  pin O/U None/None  lim None  8 chg
@@ -48,50 +56,47 @@ Generated 2026-12-27T13:27Z by `props.py` in GitHub Actions. No Claude session.
    Jacksonville Jaguars @ Dallas Cowb 1st Half DAL Cowboys Total Poi Under                  12.5 (-104) -> 13.5 (-130)  pin O/U None/None  lim None  7 chg
    San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Over         19.5 (-114) -> 13.5 (-113)  pin O/U 14.5/14.5  lim 500  7 chg
    San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Under        19.5 (-114) -> 13.5 (-113)  pin O/U 14.5/14.5  lim 500  7 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Receiving Yds   Brock Bowers Over      71.5 (-114) -> 81.5 (-113)  pin O/U 79.5/79.5  lim 500  7 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Receiving Yds   Brock Bowers Under     71.5 (-114) -> 81.5 (-113)  pin O/U 79.5/79.5  lim 500  7 chg
    New England Patriots @ New York Je Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 90.5 (-115) -> 87.5 (-113)  pin O/U None/None  lim None  7 chg
    Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Over    64.5 (-115) -> 55.5 (-115)  pin O/U None/None  lim None  7 chg
    Carolina Panthers @ Pittsburgh Ste Jalen Coker - Receiving Yds    Jalen Coker Over       48.5 (-114) -> 39.5 (-113)  pin O/U 44.5/44.5  lim 500  6 chg
    Carolina Panthers @ Pittsburgh Ste Jalen Coker - Receiving Yds    Jalen Coker Under      48.5 (-114) -> 39.5 (-113)  pin O/U 44.5/44.5  lim 500  6 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Over      5.5 (-122) -> 6.5 (-102)  pin O/U 5.5/5.5  lim 500  6 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Under     5.5 (-106) -> 6.5 (-130)  pin O/U 5.5/5.5  lim 500  6 chg
    Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing + Rec Tyler Allgeier Under   64.5 (-111) -> 55.5 (-111)  pin O/U None/None  lim None  6 chg
+   Los Angeles Chargers @ Miami Dolph Total Points                   Over                   42.5 (-115) -> 42.5 (-108)  pin O/U None/None  lim None  5 chg
+   Los Angeles Chargers @ Miami Dolph Total Points                   Under                  42.5 (-105) -> 42.5 (-112)  pin O/U None/None  lim None  5 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 29.5 (-113)  pin O/U 27.5/27.5  lim 500  5 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 29.5 (-113)  pin O/U 27.5/27.5  lim 500  5 chg
+   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing Y Kenneth Walker III Ove 83.5 (-114) -> 76.5 (-113)  pin O/U 80.5/80.5  lim 500  5 chg
+   San Francisco 49ers @ Kansas City  Kenneth Walker III - Rushing Y Kenneth Walker III Und 83.5 (-114) -> 76.5 (-113)  pin O/U 80.5/80.5  lim 500  5 chg
    Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Over   240.5 (-114) -> 239.5 (-113)  pin O/U 242.5/242.5  lim 500  5 chg
    Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Under  240.5 (-114) -> 239.5 (-113)  pin O/U 242.5/242.5  lim 500  5 chg
    Tampa Bay Buccaneers @ Atlanta Fal Brian Robinson Jr. - Rushing Y Brian Robinson Jr. Ove 55.5 (-114) -> 65.5 (-113)  pin O/U 59.5/59.5  lim 500  5 chg
    Tampa Bay Buccaneers @ Atlanta Fal Brian Robinson Jr. - Rushing Y Brian Robinson Jr. Und 55.5 (-114) -> 65.5 (-113)  pin O/U 59.5/59.5  lim 500  5 chg
    San Francisco 49ers @ Kansas City  Keenan Allen - Receiving Yds   Keenan Allen Over      38.5 (-114) -> 47.5 (-113)  pin O/U 43.5/43.5  lim 500  5 chg
    San Francisco 49ers @ Kansas City  Keenan Allen - Receiving Yds   Keenan Allen Under     38.5 (-114) -> 47.5 (-113)  pin O/U 43.5/43.5  lim 500  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing Yds Javonte Williams Over  57.5 (-114) -> 53.5 (-113)  pin O/U 55.5/55.5  lim 500  4 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Rushing Yds Javonte Williams Under 57.5 (-114) -> 53.5 (-113)  pin O/U 55.5/55.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Kaelon Black - Rushing Yds     Kaelon Black Over      26.5 (-114) -> 29.5 (-113)  pin O/U 27.5/27.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Kaelon Black - Rushing Yds     Kaelon Black Under     26.5 (-114) -> 29.5 (-113)  pin O/U 27.5/27.5  lim 500  4 chg
-   Los Angeles Chargers @ Miami Dolph Justin Herbert - Rushing Yds   Justin Herbert Over    26.5 (-114) -> 20.5 (-113)  pin O/U 23.5/23.5  lim 500  4 chg
-   Los Angeles Chargers @ Miami Dolph Justin Herbert - Rushing Yds   Justin Herbert Under   26.5 (-114) -> 20.5 (-113)  pin O/U 23.5/23.5  lim 500  4 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Over 19.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  4 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Receiving  DeMarcus Robinson Unde 19.5 (-114) -> 16.5 (-113)  pin O/U None/None  lim None  4 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing Yds   Tyler Allgeier Over    52.5 (-113) -> 45.5 (-113)  pin O/U 49.5/49.5  lim 500  4 chg
-   Arizona Cardinals @ New Orleans Sa Tyler Allgeier - Rushing Yds   Tyler Allgeier Under   52.5 (-113) -> 45.5 (-113)  pin O/U 49.5/49.5  lim 500  4 chg
-   Carolina Panthers @ Pittsburgh Ste Bryce Young - Rushing Yds      Bryce Young Under      3.5 (-102) -> 2.5 (-106)  pin O/U 3.5/3.5  lim 500  3 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing Yds    Ashton Jeanty Over     43.5 (-114) -> 44.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Rushing Yds    Ashton Jeanty Under    43.5 (-114) -> 44.5 (-113)  pin O/U 43.5/43.5  lim 500  3 chg
-   Arizona Cardinals @ New Orleans Sa Audric Estime - Rushing Yds    Audric Estime Over     30.5 (-114) -> 29.5 (-113)  pin O/U 30.5/30.5  lim 500  3 chg
-   Arizona Cardinals @ New Orleans Sa Audric Estime - Rushing Yds    Audric Estime Under    30.5 (-114) -> 29.5 (-113)  pin O/U 30.5/30.5  lim 500  3 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing Yds    Josh Williams Over     11.5 (-114) -> 10.5 (-113)  pin O/U 11.5/11.5  lim 500  3 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Josh Williams - Rushing Yds    Josh Williams Under    11.5 (-114) -> 10.5 (-113)  pin O/U 11.5/11.5  lim 500  3 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Sean Tucker - Rushing Yds      Sean Tucker Over       75.5 (-114) -> 79.5 (-113)  pin O/U 75.5/75.5  lim 500  3 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Sean Tucker - Rushing Yds      Sean Tucker Under      75.5 (-114) -> 79.5 (-113)  pin O/U 75.5/75.5  lim 500  3 chg
-   San Francisco 49ers @ Kansas City  Jordan Watkins - Receiving Yds Jordan Watkins Over    31.5 (-114) -> 32.5 (-113)  pin O/U 31.5/31.5  lim 500  3 chg
-   San Francisco 49ers @ Kansas City  Jordan Watkins - Receiving Yds Jordan Watkins Under   31.5 (-114) -> 32.5 (-113)  pin O/U 31.5/31.5  lim 500  3 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Khalil Herbert - Rushing Yds   Khalil Herbert Over    9.5 (-114) -> 7.5 (-113)  pin O/U None/None  lim None  3 chg
 
-## HELD, JUICE DRIFTING (25)
+## HELD, JUICE DRIFTING (43)
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      George Kittle          0 (125) -> 0 (115)  pin O/U None/None  lim None  11 chg
+   San Francisco 49ers @ Kansas City  Game Specials - Rushing        Kenneth Walker III to  0 (-160) -> 0 (-135)  pin O/U None/None  lim None  11 chg
    Arizona Cardinals @ New Orleans Sa Most Rushing Yards             Tyler Allgeier         0 (125) -> 0 (185)  pin O/U None/None  lim None  11 chg
+   Cleveland Browns @ Baltimore Raven Any Time Touchdown Scorer      Harold Fannin Jr.      0 (230) -> 0 (200)  pin O/U None/None  lim None  10 chg
    Tampa Bay Buccaneers @ Atlanta Fal Any Time Touchdown Scorer      Brian Robinson Jr.     0 (-145) -> 0 (-120)  pin O/U None/None  lim None  10 chg
    Arizona Cardinals @ New Orleans Sa Most Rushing Yards             Jeremiyah Love         0 (650) -> 0 (430)  pin O/U None/None  lim None  9 chg
+   San Francisco 49ers @ Kansas City  Game Specials - Rushing        Kenneth Walker III to  0 (-165) -> 0 (-135)  pin O/U None/None  lim None  8 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Over   2.5 (118) -> 2.5 (-148)  pin O/U 2.5/2.5  lim 500  6 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Under  2.5 (-158) -> 2.5 (112)  pin O/U 2.5/2.5  lim 500  6 chg
    San Francisco 49ers @ Kansas City  Noah Gray - Total Receptions   Noah Gray Over         2.5 (140) -> 1.5 (-122)  pin O/U 1.5/1.5  lim 500  6 chg
+   San Francisco 49ers @ Kansas City  Most Rushing Yards             Kenneth Walker III     0 (-260) -> 0 (-175)  pin O/U None/None  lim None  6 chg
    Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Brock Bowers           0 (-105) -> 0 (-115)  pin O/U None/None  lim None  6 chg
    Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Brian Robinson Jr. to  0 (750) -> 0 (600)  pin O/U None/None  lim None  6 chg
+   Arizona Cardinals @ New Orleans Sa Game Specials - Rushing        Tyler Allgeier to reco 0 (550) -> 0 (650)  pin O/U None/None  lim None  6 chg
    Carolina Panthers @ Pittsburgh Ste Jalen Coker - Total Receptions Jalen Coker Over       3.5 (-158) -> 3.5 (112)  pin O/U 3.5/3.5  lim 500  5 chg
    Carolina Panthers @ Pittsburgh Ste Jalen Coker - Total Receptions Jalen Coker Under      3.5 (118) -> 3.5 (-148)  pin O/U 3.5/3.5  lim 500  5 chg
    New England Patriots @ New York Je Game Specials - Rushing        Rhamondre Stevenson to 0 (100) -> 0 (120)  pin O/U None/None  lim None  5 chg
@@ -100,16 +105,29 @@ Generated 2026-12-27T13:27Z by `props.py` in GitHub Actions. No Claude session.
    Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Brian Robinson Jr. to  0 (135) -> 0 (115)  pin O/U None/None  lim None  5 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 4.5 (-102)  pin O/U 4.5/4.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 4.5 (-130)  pin O/U 4.5/4.5  lim 500  4 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Sean Tucker to record  0 (-130) -> 0 (-150)  pin O/U None/None  lim None  4 chg
    Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Brian Robinson Jr. to  0 (130) -> 0 (105)  pin O/U None/None  lim None  4 chg
    Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Brian Robinson Jr. and 0 (410) -> 0 (300)  pin O/U None/None  lim None  4 chg
+   Carolina Panthers @ Pittsburgh Ste Roman Wilson - Receiving Yds   Roman Wilson Under     5.5 (-128) -> 5.5 (-104)  pin O/U 5.5/5.5  lim 500  3 chg
+   Cleveland Browns @ Baltimore Raven Elijah Sarratt - Total Recepti Elijah Sarratt Over    1.5 (116) -> 1.5 (148)  pin O/U None/None  lim None  3 chg
+   Cleveland Browns @ Baltimore Raven Elijah Sarratt - Total Recepti Elijah Sarratt Under   1.5 (-154) -> 1.5 (-200)  pin O/U None/None  lim None  3 chg
    San Francisco 49ers @ Kansas City  Jordan Watkins - Total Recepti Jordan Watkins Over    2.5 (-108) -> 2.5 (114)  pin O/U 2.5/2.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Jordan Watkins - Total Recepti Jordan Watkins Under   2.5 (-122) -> 2.5 (-152)  pin O/U 2.5/2.5  lim 500  3 chg
    Tampa Bay Buccaneers @ Atlanta Fal Game Specials - Rushing        Brian Robinson Jr. to  0 (340) -> 0 (280)  pin O/U None/None  lim None  3 chg
+   Tennessee Titans @ Las Vegas Raide Game Specials - Receiving      Brock Bowers to record 0 (135) -> 0 (120)  pin O/U None/None  lim None  3 chg
+   Carolina Panthers @ Pittsburgh Ste Roman Wilson - Receiving Yds   Roman Wilson Over      5.5 (-102) -> 5.5 (-122)  pin O/U 5.5/5.5  lim 500  2 chg
+   Arizona Cardinals @ New Orleans Sa Devaughn Vele - Total Receptio Devaughn Vele Over     2.5 (-102) -> 2.5 (-125)  pin O/U 2.5/2.5  lim 500  2 chg
+   Arizona Cardinals @ New Orleans Sa Devaughn Vele - Total Receptio Devaughn Vele Under    2.5 (-130) -> 2.5 (-106)  pin O/U 2.5/2.5  lim 500  2 chg
+   Cleveland Browns @ Baltimore Raven Derrick Henry - Total Receptio Derrick Henry Under    1.5 (-114) -> 1.5 (-130)  pin O/U 1.5/1.5  lim 500  2 chg
    San Francisco 49ers @ Kansas City  DeMarcus Robinson - Total Rece DeMarcus Robinson Over 1.5 (-130) -> 1.5 (-114)  pin O/U 1.5/1.5  lim 500  2 chg
    Arizona Cardinals @ New Orleans Sa Game Specials - Rushing        Tyler Allgeier to reco 0 (180) -> 0 (210)  pin O/U None/None  lim None  2 chg
    Arizona Cardinals @ New Orleans Sa Game Specials - Rushing        Tyler Allgeier to reco 0 (210) -> 0 (260)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Khalil Herbert - Total Recepti Khalil Herbert Over    1.5 (-102) -> 1.5 (-148)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Khalil Herbert - Total Recepti Khalil Herbert Under   1.5 (-130) -> 1.5 (112)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Chris Blair - Total Receptions Chris Blair Over       1.5 (102) -> 1.5 (-114)  pin O/U None/None  lim None  2 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Chris Blair - Total Receptions Chris Blair Under      1.5 (-136) -> 1.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (251)
+## RETRACED (249)
    Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
