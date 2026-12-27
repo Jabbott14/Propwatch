@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T06:40Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-27T07:01Z by `props.py` in GitHub Actions. No Claude session.
 
 8783 FanDuel prop/period markets tracked this week; 596 joined to a Pinnacle number.
 
@@ -17,7 +17,7 @@ Generated 2026-12-27T06:40Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (44)
+## PIN LEADING (42)
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Over     51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    San Francisco 49ers @ Kansas City  George Kittle - Receiving Yds  George Kittle Under    51.5 (-114) -> 65.5 (-113)  pin O/U 65.5/65.5  lim 500  7 chg
    Carolina Panthers @ Pittsburgh Ste Will Howard - Passing Yds      Will Howard Over       181.5 (-114) -> 176.5 (-113)  pin O/U 176.5/176.5  lim 500  6 chg
@@ -46,8 +46,6 @@ Generated 2026-12-27T06:40Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Rushing Yds     Tony Pollard Under     85.5 (-114) -> 88.5 (-113)  pin O/U 88.5/88.5  lim 500  4 chg
    San Francisco 49ers @ Kansas City  Brock Purdy - Passing Yds      Brock Purdy Over       259.5 (-114) -> 255.5 (-113)  pin O/U 255.5/255.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Brock Purdy - Passing Yds      Brock Purdy Under      259.5 (-114) -> 255.5 (-113)  pin O/U 255.5/255.5  lim 500  3 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 4.5 (120)  pin O/U 4.5/4.5  lim 500  3 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 4.5 (-160)  pin O/U 4.5/4.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Kaelon Black - Rushing Yds     Kaelon Black Over      26.5 (-114) -> 27.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Kaelon Black - Rushing Yds     Kaelon Black Under     26.5 (-114) -> 27.5 (-113)  pin O/U 27.5/27.5  lim 500  3 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 58.5 (-113)  pin O/U 58.5/58.5  lim 500  3 chg
@@ -63,18 +61,35 @@ Generated 2026-12-27T06:40Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 66.5 (-114)  pin O/U 66.5/66.5  lim 250  2 chg
 
-## MOVING (35)
+## MOVING (20)
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Over    22.5 (-118) -> 21.5 (-115)  pin O/U None/None  lim None  14 chg
    San Francisco 49ers @ Kansas City  Emmett Johnson - Rushing + Rec Emmett Johnson Under   22.5 (-110) -> 21.5 (-111)  pin O/U None/None  lim None  14 chg
-   Washington Commanders @ Minnesota  Total Points                   Over                   43.5 (-110) -> 36.5 (-280)  pin O/U None/None  lim None  13 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Over   78.5 (-115) -> 85.5 (-113)  pin O/U None/None  lim None  13 chg
    Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 11.5 (-108)  pin O/U None/None  lim None  12 chg
    Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  12 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing + Re Omarion Hampton Under  78.5 (-113) -> 85.5 (-113)  pin O/U None/None  lim None  12 chg
-   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (-146) -> 5.5 (None)  pin O/U None/None  lim None  9 chg
-   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (110) -> 5.5 (None)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Over      4.5 (124) -> 1.5 (None)  pin O/U None/None  lim None  8 chg
    Washington Commanders @ Minnesota  Stefon Diggs - Total Reception Stefon Diggs Under     4.5 (-166) -> 1.5 (None)  pin O/U None/None  lim None  8 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Over    28.5 (-114) -> 7.5 (-198)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Under   28.5 (-114) -> 7.5 (146)  pin O/U None/None  lim None  7 chg
+   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
+   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Over     35.5 (-114) -> 35.5 (-113)  pin O/U 33.5/33.5  lim 500  5 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Under    35.5 (-114) -> 35.5 (-113)  pin O/U 33.5/33.5  lim 500  5 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Over     3.5 (-102) -> 3.5 (116)  pin O/U 2.5/2.5  lim 500  4 chg
+   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Under    3.5 (-130) -> 3.5 (-154)  pin O/U 2.5/2.5  lim 500  4 chg
+   Arizona Cardinals @ New Orleans Sa Reggie Virgil - Receiving Yds  Reggie Virgil Over     32.5 (-114) -> 32.5 (-113)  pin O/U 30.5/30.5  lim 500  4 chg
+   Arizona Cardinals @ New Orleans Sa Reggie Virgil - Receiving Yds  Reggie Virgil Under    32.5 (-114) -> 32.5 (-113)  pin O/U 30.5/30.5  lim 500  4 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 73.5 (-114)  pin O/U 74.5/74.5  lim 250  2 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 73.5 (-114)  pin O/U 74.5/74.5  lim 250  2 chg
+
+## HELD, JUICE DRIFTING (18)
+   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Over      1.5 (-146) -> 0.5 (None)  pin O/U None/None  lim None  27 chg
+   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Under     1.5 (110) -> 0.5 (None)  pin O/U None/None  lim None  26 chg
+   Washington Commanders @ Minnesota  Moneyline                      Minnesota Vikings      0 (-320) -> 0 (4000)  pin O/U None/None  lim None  25 chg
+   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Jacory Croskey-Merritt 0 (240) -> 0 (None)  pin O/U None/None  lim None  22 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Over    3.5 (-146) -> 5.5 (None)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Minnesota  Jordan Addison - Total Recepti Jordan Addison Under   3.5 (110) -> 5.5 (None)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Minnesota  Justin Jefferson - Total Recep Justin Jefferson Over  6.5 (-130) -> 6.5 (None)  pin O/U None/None  lim None  8 chg
    Washington Commanders @ Minnesota  Justin Jefferson - Total Recep Justin Jefferson Under 6.5 (-102) -> 6.5 (None)  pin O/U None/None  lim None  8 chg
    Washington Commanders @ Minnesota  T.J. Hockenson - Total Recepti T.J. Hockenson Over    4.5 (-122) -> 6.5 (None)  pin O/U None/None  lim None  7 chg
@@ -85,38 +100,10 @@ Generated 2026-12-27T06:40Z by `props.py` in GitHub Actions. No Claude session.
    Washington Commanders @ Minnesota  T.J. Hockenson - Receiving Yds T.J. Hockenson Under   46.5 (-114) -> 54.5 (None)  pin O/U None/None  lim None  7 chg
    Washington Commanders @ Minnesota  Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 53.5 (-114) -> 123.5 (-125)  pin O/U None/None  lim None  7 chg
    Washington Commanders @ Minnesota  Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 53.5 (-114) -> 123.5 (-106)  pin O/U None/None  lim None  7 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Over    28.5 (-114) -> 7.5 (-198)  pin O/U None/None  lim None  7 chg
-   Washington Commanders @ Minnesota  Jayden Daniels - Rushing Yds   Jayden Daniels Under   28.5 (-114) -> 7.5 (146)  pin O/U None/None  lim None  7 chg
    Washington Commanders @ Minnesota  Antonio Williams - Total Recep Antonio Williams Over  3.5 (-152) -> 5.5 (None)  pin O/U None/None  lim None  6 chg
    Washington Commanders @ Minnesota  Antonio Williams - Total Recep Antonio Williams Under 3.5 (114) -> 5.5 (None)  pin O/U None/None  lim None  6 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  65.5 (-114) -> 72.5 (-113)  pin O/U 70.5/70.5  lim 500  6 chg
-   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Over     35.5 (-114) -> 35.5 (-113)  pin O/U 33.5/33.5  lim 500  5 chg
-   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Receiving Yds  Juwan Johnson Under    35.5 (-114) -> 35.5 (-113)  pin O/U 33.5/33.5  lim 500  5 chg
-   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Over     3.5 (-102) -> 3.5 (116)  pin O/U 2.5/2.5  lim 500  4 chg
-   Arizona Cardinals @ New Orleans Sa Juwan Johnson - Total Receptio Juwan Johnson Under    3.5 (-130) -> 3.5 (-154)  pin O/U 2.5/2.5  lim 500  4 chg
-   Arizona Cardinals @ New Orleans Sa Reggie Virgil - Receiving Yds  Reggie Virgil Over     32.5 (-114) -> 32.5 (-113)  pin O/U 30.5/30.5  lim 500  4 chg
-   Arizona Cardinals @ New Orleans Sa Reggie Virgil - Receiving Yds  Reggie Virgil Under    32.5 (-114) -> 32.5 (-113)  pin O/U 30.5/30.5  lim 500  4 chg
-   New England Patriots @ New York Je Mason Taylor - Receiving Yds   Mason Taylor Over      21.5 (-114) -> 20.5 (-113)  pin O/U 20.5/20.5  lim 500  3 chg
-   New England Patriots @ New York Je Mason Taylor - Receiving Yds   Mason Taylor Under     21.5 (-114) -> 20.5 (-113)  pin O/U 20.5/20.5  lim 500  3 chg
 
-## HELD, JUICE DRIFTING (14)
-   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Over      1.5 (-146) -> 0.5 (None)  pin O/U None/None  lim None  27 chg
-   Washington Commanders @ Minnesota  Kirk Cousins - Passing TDs     Kirk Cousins Under     1.5 (110) -> 0.5 (None)  pin O/U None/None  lim None  26 chg
-   Washington Commanders @ Minnesota  Moneyline                      Minnesota Vikings      0 (-320) -> 0 (4000)  pin O/U None/None  lim None  25 chg
-   Washington Commanders @ Minnesota  Moneyline                      Washington Commanders  0 (260) -> 0 (-142)  pin O/U None/None  lim None  24 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Van Jefferson          0 (3000) -> 0 (None)  pin O/U None/None  lim None  23 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Jacory Croskey-Merritt 0 (240) -> 0 (None)  pin O/U None/None  lim None  22 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Stefon Diggs           0 (700) -> 0 (None)  pin O/U None/None  lim None  20 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Rachaad White          0 (2200) -> 0 (None)  pin O/U None/None  lim None  18 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Antonio Williams       0 (900) -> 0 (None)  pin O/U None/None  lim None  16 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Chigoziem Okonkwo      0 (900) -> 0 (None)  pin O/U None/None  lim None  15 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Jayden Daniels         0 (850) -> 0 (None)  pin O/U None/None  lim None  12 chg
-   Washington Commanders @ Minnesota  3rd WAS Commanders TD Scorer   Austin Ekeler          0 (1300) -> 0 (None)  pin O/U None/None  lim None  12 chg
-   New England Patriots @ New York Je Mason Taylor - Total Reception Mason Taylor Over      2.5 (-132) -> 2.5 (-102)  pin O/U 2.5/2.5  lim 500  3 chg
-   New England Patriots @ New York Je Mason Taylor - Total Reception Mason Taylor Under     2.5 (100) -> 2.5 (-130)  pin O/U 2.5/2.5  lim 500  3 chg
-
-## RETRACED (247)
+## RETRACED (249)
    Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
