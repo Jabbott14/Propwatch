@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:53Z",
+ "generated": "2026-12-27T20:02Z",
  "graded_games": 122,
  "methods": [
   {
@@ -6550,21 +6550,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 47.5 (-104)",
-   "methods": [
-    "total:sharp_gap",
-    "total:money_level",
-    "total:money_moving",
-    "total:public_65",
-    "total:with_public_65_74"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-29T01:15:00.000Z",
    "game": "New York Giants @ Detroit Lions",
    "market": "total",
@@ -6576,6 +6561,20 @@
     "total:fade_public_65"
    ],
    "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2026-12-27T21:25:00.000Z",
+   "game": "San Francisco 49ers @ Kansas City Chiefs",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 47.5 (-104)",
+   "methods": [
+    "total:money_level",
+    "total:money_moving",
+    "total:public_65",
+    "total:with_public_65_74"
+   ],
+   "best_status": "COOLING"
   },
   {
    "kickoff": "2026-12-27T21:05:00.000Z",
@@ -6590,28 +6589,15 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 56.5 (-108)",
-   "methods": [
-    "total:money_moving",
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-27T21:05:00.000Z",
    "game": "Tennessee Titans @ Las Vegas Raiders",
    "market": "spread",
    "side": "away",
-   "pick": "Tennessee Titans +3 (-112)",
+   "pick": "Tennessee Titans +2.5 (+100)",
    "methods": [
     "spread:sharp_gap",
-    "spread:pin_value",
-    "spread:money_level",
+    "spread:fade_public_50_59",
+    "spread:money_delta",
     "spread:money_moving"
    ],
    "best_status": "LEAD"
@@ -6621,7 +6607,7 @@
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "market": "spread",
    "side": "home",
-   "pick": "Kansas City Chiefs +2.5 (+100)",
+   "pick": "Kansas City Chiefs +2.5 (-110)",
    "methods": [
     "spread:sharp_gap",
     "spread:fade_public_50_59",
@@ -6668,15 +6654,12 @@
    "game": "Tennessee Titans @ Las Vegas Raiders",
    "market": "moneyline",
    "side": "home",
-   "pick": "Las Vegas Raiders ML -154",
+   "pick": "Las Vegas Raiders ML -148",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
     "moneyline:public_75",
     "moneyline:with_public_75_84",
-    "moneyline:pin_holding",
-    "moneyline:pin_holding+good_number",
-    "moneyline:money_moving",
     "moneyline:sharp_gap",
     "moneyline:pin_move"
    ],
@@ -6687,7 +6670,7 @@
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "market": "moneyline",
    "side": "away",
-   "pick": "San Francisco 49ers ML -162",
+   "pick": "San Francisco 49ers ML -146",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -6701,7 +6684,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "moneyline",
    "side": "away",
-   "pick": "Jacksonville Jaguars ML -184",
+   "pick": "Jacksonville Jaguars ML -180",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -6731,16 +6714,14 @@
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "market": "moneyline",
    "side": "home",
-   "pick": "Kansas City Chiefs ML +136",
+   "pick": "Kansas City Chiefs ML +124",
    "methods": [
     "moneyline:money_delta",
     "moneyline:old_strong",
-    "moneyline:pin_value",
     "moneyline:fade_public_75_84",
     "moneyline:justin_fade+line+pin",
     "moneyline:pin_holding",
     "moneyline:justin_fade+line",
-    "moneyline:pin_holding+good_number",
     "moneyline:justin_fade+line+pin+limit",
     "moneyline:pin_rlm",
     "moneyline:rlm_ratio",
@@ -6759,11 +6740,12 @@
    "game": "Tennessee Titans @ Las Vegas Raiders",
    "market": "moneyline",
    "side": "away",
-   "pick": "Tennessee Titans ML +130",
+   "pick": "Tennessee Titans ML +126",
    "methods": [
     "moneyline:old_strong",
     "moneyline:fade_public_75_84",
     "moneyline:justin_fade+line",
+    "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
@@ -6776,7 +6758,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "market": "moneyline",
    "side": "home",
-   "pick": "Dallas Cowboys ML +154",
+   "pick": "Dallas Cowboys ML +152",
    "methods": [
     "moneyline:old_strong",
     "moneyline:justin_fade+line+pin",
@@ -6835,11 +6817,34 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2026-12-28T01:20:00.000Z",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 56.5 (-108)",
+   "methods": [
+    "total:fade_public_65_74",
+    "total:fade_public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-27T21:05:00.000Z",
+   "game": "Tennessee Titans @ Las Vegas Raiders",
+   "market": "spread",
+   "side": "home",
+   "pick": "Las Vegas Raiders -2.5 (-120)",
+   "methods": [
+    "spread:with_public_50_59"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2026-12-27T21:25:00.000Z",
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "market": "spread",
    "side": "away",
-   "pick": "San Francisco 49ers -2.5 (-120)",
+   "pick": "San Francisco 49ers -2.5 (-110)",
    "methods": [
     "spread:with_public_50_59"
    ],
@@ -6856,17 +6861,6 @@
     "spread:money_moving"
    ],
    "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "spread",
-   "side": "home",
-   "pick": "Las Vegas Raiders -3 (-108)",
-   "methods": [
-    "spread:follow_move"
-   ],
-   "best_status": "BENCH"
   }
  ]
 }
