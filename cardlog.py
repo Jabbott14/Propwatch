@@ -871,7 +871,8 @@ def summary(ledger):
 
     for sport in sorted({e["sport"] for e in graded}):
         s = [e for e in graded if e["sport"] == sport]
-        lines.append(f"\n== {sport.upper()} — by market (never pooled) ==")
+        start = len(lines)
+        lines.append(f"\n== {sport.upper()} — every logged entry, re-quotes counted each time (never pooled) ==")
         for mk in ("total", "spread", "moneyline", "half/quarter/team total",
                    "player prop", "td scorer"):
             rows = [e for e in s if market_family(e["market"]) == mk]
@@ -898,6 +899,7 @@ def summary(ledger):
             return list(out.values())
         d = _first(s)
         if len(d) != len(s):
+            cut = len(lines)
             lines.append(f"-- {sport.upper()} — distinct plays (first entry per "
                          f"game/market/side; {len(s) - len(d)} re-quotes folded) --")
             for mk in ("total", "spread", "moneyline", "half/quarter/team total",
@@ -907,6 +909,8 @@ def summary(ledger):
                     rec(rows, f"  {mk}")
             for grp in sorted({e.get("group") or "?" for e in s}):
                 rec(_first([e for e in s if (e.get("group") or "?") == grp]), f"  {grp}")
+            # one bet, one result: the distinct record leads (Justin, 2026-12-27)
+            lines[start:] = [f"\n#### {sport.upper()}"] + lines[cut:] + lines[start:cut]
 
     cond = [e for e in ledger if e.get("condition") and e.get("result")]
     if cond:

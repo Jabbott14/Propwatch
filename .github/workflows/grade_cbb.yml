@@ -1734,6 +1734,8 @@ jobs:
                         open(C("graded", "summary.json"), "w"), indent=1)
               open(C("SCORECARD.md"), "w").write(scorecard_md(summary, graded, unmatched, brs, gen))
               open(C("BOARD.md"), "w").write(board_md(upcoming, summary, gen))
+              # upcoming games with every signal call, for methods.py (2026-12-27)
+              json.dump(upcoming, open(C("graded", "live.json"), "w"))
               print(f"graded games: {len(graded)}   upcoming on board: {len(upcoming)}   "
                     f"finished but no final matched: {unmatched}")
               print(f"holdout {HOLDOUT_FROM}: {nfit} fit games, {len(graded)-nfit} forward games")

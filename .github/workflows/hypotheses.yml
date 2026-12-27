@@ -33,6 +33,8 @@ jobs:
         run: python3 cardlog.py maintain
       - name: hypotheses
         run: python3 hypotheses.py nfl cbb
+      - name: method league (rank every method, evolve trials, log live plays)
+        run: python3 methods.py nfl cbb
       - name: walk-forward ML
         run: |
           python3 -m pip install -q numpy
@@ -46,4 +48,5 @@ jobs:
           git config user.email propwatch@users.noreply.github.com
           bash ci_push.sh "hypotheses $(date -u +%FT%TZ)" "python3 cardlog.py maintain" "cards.json CARDS.md" \
             cards.json CARDS.md data/td_scorers.json data/weather/nfl.json data/injuries raw/espn_injuries INJURIES.md nfl/HYPOTHESES.md nfl/graded/hypotheses.json \
-            cbb/HYPOTHESES.md cbb/graded/hypotheses.json ML.md data/ml.json
+            cbb/HYPOTHESES.md cbb/graded/hypotheses.json \
+            nfl/METHODS.md nfl/graded/methods.json cbb/METHODS.md cbb/graded/methods.json data/methods_registry.json data/methods_log.json ML.md data/ml.json

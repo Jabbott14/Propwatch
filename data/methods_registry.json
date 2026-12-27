@@ -1,0 +1,40 @@
+[
+ {
+  "name": "auto_pin_move+money_level+pin_hold",
+  "market": "total",
+  "atoms": [
+   "pin_move",
+   "money_level",
+   "pin_hold"
+  ],
+  "sport": "nfl",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:49",
+  "why": "backtest 25-9, +40.4% (in-sample; best of 1036 combinations tested)"
+ },
+ {
+  "name": "auto_follow_move+money_level",
+  "market": "total",
+  "atoms": [
+   "follow_move",
+   "money_level"
+  ],
+  "sport": "nfl",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:49",
+  "why": "backtest 26-11, +34.5% (in-sample; best of 1036 combinations tested)"
+ },
+ {
+  "name": "auto_pin_move+money_level+full_limit",
+  "market": "total",
+  "atoms": [
+   "pin_move",
+   "money_level",
+   "full_limit"
+  ],
+  "sport": "nfl",
+  "kind": "evolved",
+  "frozen": "2026-12-27T17:49",
+  "why": "backtest 31-15, +28.6% (in-sample; best of 1036 combinations tested)"
+ }
+]

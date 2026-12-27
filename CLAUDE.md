@@ -21,6 +21,26 @@ Also search `propwatch-line-value-state.md` specifically before any line / money
 Pinnacle question. It is a parallel knowledge base with its own numbered rules and it
 does not show up in casual search.
 
+## Best methods: read `nfl/METHODS.md` / `cbb/METHODS.md` FIRST (2026-12-27)
+
+`methods.py` ranks every method (each signal, the public side, fading the public, Justin's own
+combination in steps, the old STRONG rule, and machine-found trials) by its own FORWARD record,
+one bet per game, and lists every live play under the best-ranked method behind it. It runs in
+`hypotheses.yml` after each NFL/CBB grade. Justin: *"self learn and evolve this so I can just ask
+you see what our best methods are."* When he asks what is working, or for a card, answer from it.
+
+- **"STRONG" is not our best signal.** §8 CONVICTION is one tracked method (`old_strong`), 9-9 on
+  distinct plays at 2026-12-27. Lead a card with the top-ranked methods, not with that label.
+- **Never quote `pin_move` totals as 22-3 / +67.7%.** That was 11-21..12-04; since 12-05 it is 24-17.
+- Methods overlap. Ten names on one play is not ten reasons.
+- Forward counts only from a method's frozen date. `backtest` is never a reason to bet.
+- `evolve()` tests about 1,000 combinations and starts at most 3 trials a week per sport at 0-0.
+  A trial at 30 forward bets either ranks or is retired by code. Do not promote one by hand.
+- To add an idea of Justin's: a row in `methods.base()` with today's date. Changing a rule means a
+  new name and a new date.
+- Stale board before a card? `bash rebuild_board.sh nfl` (~3 min), then read METHODS.md.
+- Engine signals, thresholds, `MARKET_GATE` and `HOLDOUT_FROM` were not touched by this.
+
 ## The five rules that caught every false finding
 
 Five false findings were caught in one session. None was caught by care. Each was caught

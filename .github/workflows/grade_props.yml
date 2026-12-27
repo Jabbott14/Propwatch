@@ -432,7 +432,10 @@ jobs:
                               # when the number moved, and percentage points of implied probability
                               # on the taken side, which is always available.
                               gr[sig]["clv"] = round((cl["line"] - r["line"]) * (1 if side == "over" else -1), 1)
-                              a_, b_ = imp(r["odds"][side]), imp(cl["odds"][side])
+                              # a suspended leg has a null price; dec(None) killed every run from
+                              # 2026-12-26T07:35Z until 2026-12-27
+                              o1, o2 = r["odds"][side], cl["odds"][side]
+                              a_, b_ = (imp(x) if x is not None else None for x in (o1, o2))
                               if a_ is not None and b_ is not None:
                                   gr[sig]["clv_pct"] = round(100 * (b_ - a_), 1)
                       rec[cp + "_graded"] = gr
