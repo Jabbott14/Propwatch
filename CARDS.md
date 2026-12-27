@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-27T02:52Z
+Generated 2026-12-27T04:02Z
 
 ```
 
@@ -52,7 +52,7 @@ Generated 2026-12-27T02:52Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 43
+open: 44
   !! STUCK: 2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams kicked off 2026-12-25T18:00 and is still open
   !! STUCK: 2026-12-25-nfl-LAR@SEA-prop_pass_yds-under-sam-darnold kicked off 2026-12-26T01:15 and is still open
   2026-12-25T18:00  LEAN       2026-12-25-nfl-GB@CHI-prop_recv_yds-under-savion-williams Savion Williams Under 34.5 Receiving Yds (-113)
@@ -73,6 +73,7 @@ open: 43
   2026-12-27T01:00  LEAN       2026-12-27-nfl-WAS@MIN-prop_recv_yds-over-justin-jefferson Justin Jefferson Over 78.5 Receiving Yds (-113)
   2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
   2026-12-27T18:00  PIN-GAP    2026-12-26-nfl-NE@NYJ-spread-home              New York Jets -2.5 (-120)
+  2026-12-27T18:00  PIN-GAP    2026-12-27-nfl-ARI@NO-spread-home              New Orleans Saints -7 (-110)
   2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
   2026-12-27T18:00  LEAN       2026-12-23-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +176
   2026-12-27T18:00  LEAN       2026-12-24-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +130
