@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T03:24Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T03:28Z by `props.py` in GitHub Actions. No Claude session.
 
 10444 FanDuel prop/period markets tracked this week; 66 joined to a Pinnacle number.
 
@@ -17,9 +17,11 @@ Generated 2026-12-28T03:24Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (4)
+## PIN LEADING (6)
    Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Over    62.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 3000  10 chg
    Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Under   62.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 3000  10 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 67.5 (-113)  pin O/U 69.5/69.5  lim 250  5 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 67.5 (-113)  pin O/U 69.5/69.5  lim 250  5 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 69.5 (-113)  pin O/U 69.5/69.5  lim 250  4 chg
    New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 69.5 (-113)  pin O/U 69.5/69.5  lim 250  4 chg
 

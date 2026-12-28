@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28T03:24Z",
+ "generated": "2026-12-28T03:28Z",
  "markets_tracked": 10444,
  "pinnacle_joined": 66,
  "counts": {
-  "PIN LEADING": 4,
+  "PIN LEADING": 6,
   "MOVING": 82,
   "HELD, JUICE DRIFTING": 95,
   "RETRACED": 511
@@ -39,6 +39,36 @@
     "pin_over": 69.5,
     "pin_under": 69.5,
     "pin_limit": 3000
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Amon-Ra St. Brown - Receiving Yds",
+    "runner": "Amon-Ra St. Brown Over",
+    "open": 74.5,
+    "open_odds": -114,
+    "now": 67.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-23T2009Z",
+    "last": "2026-12-28T0117Z",
+    "pin_over": 69.5,
+    "pin_under": 69.5,
+    "pin_limit": 250
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Amon-Ra St. Brown - Receiving Yds",
+    "runner": "Amon-Ra St. Brown Under",
+    "open": 74.5,
+    "open_odds": -114,
+    "now": 67.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-23T2009Z",
+    "last": "2026-12-28T0117Z",
+    "pin_over": 69.5,
+    "pin_under": 69.5,
+    "pin_limit": 250
    },
    {
     "game": "New York Giants @ Detroit Lions",
