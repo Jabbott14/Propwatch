@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T12:21Z
+Generated 2026-12-28T12:33Z
 
 ```
 
@@ -60,9 +60,15 @@ Generated 2026-12-28T12:21Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 14
+open: 24
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens George Pickens Over 72.5 Receiving Yds (-113)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott Dak Prescott Over 12.5 Rushing Yds (-113)
+  2026-12-29T00:00  LEAN       2026-12-28-cbb-JKST@MISS-total-under           Under 140.5 (-105)
+  2026-12-29T00:00  LEAN       2026-12-28-cbb-WEBB@UK-total-under             Under 147.5 (-110)
+  2026-12-29T00:30  LEAN       2026-12-28-cbb-CAMP@MSST-total-under           Under 153.5 (-105)
+  2026-12-29T00:30  LEAN       2026-12-28-cbb-MVSU@TTU-total-under            Under 134.5 (-114)
+  2026-12-29T01:00  LEAN       2026-12-28-cbb-ULM@OKLA-total-under            Under 142.5 (-105)
+  2026-12-29T01:00  LEAN       2026-12-28-cbb-WSU@LSU-total-under             Under 152.5 (-110)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  PIN-GAP    2026-12-28-nfl-NYG@DET-spread-home             Detroit Lions -6.5 (-112)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
@@ -75,6 +81,10 @@ open: 14
   2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-home             Detroit Lions -5.5 (-120)
   2026-12-29T01:15  PIN-MOVE   2026-12-27-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105 Over 50.5 (-105)
+  2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
+  2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
+  2026-12-29T23:00  LEAN       2026-12-28-cbb-SYR@FSU-total-under             Under 156.5 (-115)
+  2026-12-30T01:00  LEAN       2026-12-28-cbb-NCST@MIA-total-under            Under 155.5 (-114)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
