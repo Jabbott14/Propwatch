@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T12:33Z
+Generated 2026-12-28T14:58Z
 
 ```
 
@@ -60,9 +60,12 @@ Generated 2026-12-28T12:33Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 24
+open: 26
+  !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens kicked off 2026-12-28T01:20 and is still open
+  !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott kicked off 2026-12-28T01:20 and is still open
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens George Pickens Over 72.5 Receiving Yds (-113)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott Dak Prescott Over 12.5 Rushing Yds (-113)
+  2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-JKST@MISS-total-under           Under 140.5 (-105)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-WEBB@UK-total-under             Under 147.5 (-110)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-CAMP@MSST-total-under           Under 153.5 (-105)
@@ -81,6 +84,7 @@ open: 24
   2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-home             Detroit Lions -5.5 (-120)
   2026-12-29T01:15  PIN-MOVE   2026-12-27-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105 Over 50.5 (-105)
+  2026-12-29T02:00  LEAN       2026-12-28-cbb-IW@ARIZ-total-over              Over 151.5 (-110)
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T23:00  LEAN       2026-12-28-cbb-SYR@FSU-total-under             Under 156.5 (-115)

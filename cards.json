@@ -19711,6 +19711,25 @@
   "units_pl": -1.0
  },
  {
+  "id": "2026-12-28-cbb-CHSO@ODU-total-over",
+  "given": "2026-12-28T14:58Z",
+  "sport": "cbb",
+  "game": "CHSO@ODU",
+  "kickoff": "2026-12-28T22:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 144.5 (-115)",
+  "line": 144.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +3.2, raw 3-1; Pin 146 ($250)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
   "id": "2026-12-28-cbb-JKST@MISS-total-under",
   "given": "2026-12-28T12:33Z",
   "sport": "cbb",
@@ -20153,6 +20172,25 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "65-61 (away +4)",
   "units_pl": 0.926
+ },
+ {
+  "id": "2026-12-28-cbb-IW@ARIZ-total-over",
+  "given": "2026-12-28T14:58Z",
+  "sport": "cbb",
+  "game": "IW@ARIZ",
+  "kickoff": "2026-12-29T02:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 151.5 (-110)",
+  "line": 151.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +3.2, raw 4-1; Pin 152.5 ($250)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-28-cbb-COR@WASH-total-under",
