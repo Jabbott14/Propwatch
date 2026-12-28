@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-28T15:09Z by `watch.py`.
+Generated 2026-12-28T16:18Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-28T15:09Z
+PROPWATCH WATCH   2026-12-28T16:18Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -15,12 +15,12 @@ PROPWATCH WATCH   2026-12-28T15:09Z
 ## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   NYG@DET    total   over   public  59%/ 68% (entry 71%/75%)  49.5 (-115) -> 50.5 (-105) [held 167/409s, line 167/409s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 50/50.5  36,093 bets  2026-12-29 01:15Z
+   NYG@DET    total   over   public  58%/ 68% (entry 71%/75%)  49.5 (-115) -> 50.5 (-105) [held 174/416s, line 174/416s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50.5 $20,000  books 50/50.5  39,773 bets  2026-12-29 01:15Z
 
 ## FOLLOWED — the number moved WITH the public  (1)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   NYG@DET    spread  DET    public  67%/ 69% (entry 75%/79%)  -5.5 (-115) -> -6.5 (-115) [held 17/409s, line 24/409s]  =  +2.8pp (line +2.8 price +0.0)  Pin -7 $60,000  books -6.5  36,093 bets  2026-12-29 01:15Z
+   NYG@DET    spread  DET    public  67%/ 69% (entry 75%/79%)  -5.5 (-115) -> -7 (-105) [held 2/416s, line 7/416s]  =  +1.9pp (line +4.1 price -2.3)  Pin -7.5 $75,000  books -7  39,773 bets  2026-12-29 01:15Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
