@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T20:23Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T21:19Z by `props.py` in GitHub Actions. No Claude session.
 
-11973 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
+12023 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -18,54 +18,40 @@ Generated 2026-12-28T20:23Z by `props.py` in GitHub Actions. No Claude session.
 
 ```
 ## PIN LEADING (6)
-   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Under       1.5 (158) -> 2.5 (-210)  pin O/U 2.5/2.5  lim 500  17 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Over        1.5 (-215) -> 2.5 (158)  pin O/U 2.5/2.5  lim 500  16 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Under       1.5 (158) -> 2.5 (-210)  pin O/U 2.5/2.5  lim 500  19 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Over        1.5 (-215) -> 2.5 (158)  pin O/U 2.5/2.5  lim 500  18 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      110.5 (-114) -> 103.5 (-113)  pin O/U 103.5/103.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     110.5 (-114) -> 103.5 (-113)  pin O/U 103.5/103.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 500  5 chg
    New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 500  5 chg
 
-## MOVING (62)
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 56.5 (-113)  pin O/U None/None  lim None  20 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 56.5 (-113)  pin O/U None/None  lim None  20 chg
-   New York Giants @ Detroit Lions    2nd Half Total                 Over                   23.5 (-120) -> 23.5 (-120)  pin O/U None/None  lim None  10 chg
-   New York Giants @ Detroit Lions    2nd Half Total                 Under                  23.5 (100) -> 23.5 (100)  pin O/U None/None  lim None  10 chg
-   Buffalo Bills @ Miami Dolphins     Spread                         Buffalo Bills          -16.5 (-105) -> -16.5 (-110)  pin O/U None/None  lim None  10 chg
-   Buffalo Bills @ Miami Dolphins     Spread                         Miami Dolphins         16.5 (-115) -> 16.5 (-110)  pin O/U None/None  lim None  10 chg
-   Kansas City Chiefs @ Los Angeles C Total Points                   Over                   46.5 (-105) -> 43.5 (-110)  pin O/U None/None  lim None  9 chg
-   Kansas City Chiefs @ Los Angeles C Total Points                   Under                  46.5 (-115) -> 43.5 (-110)  pin O/U None/None  lim None  9 chg
-   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Over                   13.5 (-120) -> 14.5 (112)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Under                  13.5 (-102) -> 14.5 (-136)  pin O/U None/None  lim None  8 chg
+## MOVING (48)
+   New York Giants @ Detroit Lions    2nd Half Total                 Over                   23.5 (-120) -> 23.5 (-125)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    2nd Half Total                 Under                  23.5 (100) -> 23.5 (105)  pin O/U None/None  lim None  11 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Spread             Cincinnati Bengals     -1.5 (-104) -> -2.5 (-108)  pin O/U None/None  lim None  9 chg
+   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Over                   10.5 (120) -> 9.5 (-160)  pin O/U None/None  lim None  9 chg
+   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Under                  10.5 (-154) -> 9.5 (124)  pin O/U None/None  lim None  9 chg
    New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Over    37.5 (-114) -> 37.5 (-113)  pin O/U 39.5/39.5  lim 500  7 chg
    New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Under   37.5 (-114) -> 37.5 (-113)  pin O/U 39.5/39.5  lim 500  7 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 57.5 (-114)  pin O/U None/None  lim None  7 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 57.5 (-114)  pin O/U None/None  lim None  7 chg
    New York Giants @ Detroit Lions    1st Half Total                 Over                   24.5 (105) -> 25.5 (-115)  pin O/U None/None  lim None  6 chg
    New York Giants @ Detroit Lions    1st Half Total                 Under                  24.5 (-125) -> 25.5 (-105)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Detroit Lions    1st Half Spread                New York Giants        4.5 (-115) -> 5.5 (-110)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Detroit Lions    1st Half Spread                Detroit Lions          -4.5 (-105) -> -5.5 (-110)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Miami Dolphins     Total Points                   Over                   47.5 (-105) -> 44.5 (-110)  pin O/U None/None  lim None  5 chg
-   Buffalo Bills @ Miami Dolphins     Total Points                   Under                  47.5 (-115) -> 44.5 (-110)  pin O/U None/None  lim None  5 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 43.5 (100)  pin O/U None/None  lim None  5 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 43.5 (-120)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Over                   11.5 (-116) -> 10.5 (-114)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 1st Half LA Chargers Total Poi Over                   8.5 (-115) -> 8.5 (-115)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 1st Half LA Chargers Total Poi Under                  8.5 (-111) -> 8.5 (-111)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Over      49.5 (-114) -> 44.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Under     49.5 (-114) -> 44.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
-   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Under                  11.5 (-106) -> 10.5 (-108)  pin O/U None/None  lim None  4 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Over                   7.5 (-115) -> 7.5 (-115)  pin O/U None/None  lim None  4 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Under                  7.5 (-111) -> 7.5 (-111)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Over     34.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Under    34.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  3 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Spread             Baltimore Ravens       1.5 (-118) -> 2.5 (-114)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Over      5.5 (-104) -> 6.5 (112)  pin O/U 5.5/5.5  lim 1000  5 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Under     5.5 (-128) -> 6.5 (-148)  pin O/U 5.5/5.5  lim 1000  5 chg
+   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Over     49.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  4 chg
+   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Under    49.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  4 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Over      223.5 (-114) -> 224.5 (-113)  pin O/U 223.5/223.5  lim 1000  3 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Under     223.5 (-114) -> 224.5 (-113)  pin O/U 223.5/223.5  lim 1000  3 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Over  64.5 (-113) -> 68.5 (-113)  pin O/U 64.5/64.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Under 64.5 (-113) -> 68.5 (-113)  pin O/U 64.5/64.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Over       42.5 (-113) -> 46.5 (-113)  pin O/U 42.5/42.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Under      42.5 (-113) -> 46.5 (-113)  pin O/U 42.5/42.5  lim 500  3 chg
    Denver Broncos @ New England Patri 1st Half Spread                Denver Broncos         -1.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  3 chg
    Denver Broncos @ New England Patri 1st Half Spread                New England Patriots   1.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 2nd Half Spread                Philadelphia Eagles    7.5 (-120) -> 6.5 (105)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 2nd Half Spread                San Francisco 49ers    -7.5 (100) -> -6.5 (-125)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Over  64.5 (-113) -> 63.5 (-113)  pin O/U 64.5/64.5  lim 500  2 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Under 64.5 (-113) -> 63.5 (-113)  pin O/U 64.5/64.5  lim 500  2 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Over       42.5 (-113) -> 41.5 (-113)  pin O/U 42.5/42.5  lim 500  2 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Under      42.5 (-113) -> 41.5 (-113)  pin O/U 42.5/42.5  lim 500  2 chg
    Denver Broncos @ New England Patri 1st Half NE Patriots Total Poi Over                   9.5 (-104) -> 8.5 (-115)  pin O/U None/None  lim None  2 chg
    Denver Broncos @ New England Patri 1st Half NE Patriots Total Poi Under                  9.5 (-122) -> 8.5 (-111)  pin O/U None/None  lim None  2 chg
    Denver Broncos @ New England Patri 2nd Half Total                 Over                   18.5 (-115) -> 19.5 (100)  pin O/U None/None  lim None  2 chg
@@ -86,15 +72,28 @@ Generated 2026-12-28T20:23Z by `props.py` in GitHub Actions. No Claude session.
    Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 25.5 (-110)  pin O/U None/None  lim None  2 chg
    Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Over                   10.5 (-115) -> 11.5 (-111)  pin O/U None/None  lim None  2 chg
    Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Under                  10.5 (-111) -> 11.5 (-115)  pin O/U None/None  lim None  2 chg
+   Philadelphia Eagles @ San Francisc 1st Half Spread                Philadelphia Eagles    9.5 (100) -> 10.5 (-125)  pin O/U None/None  lim None  2 chg
+   Philadelphia Eagles @ San Francisc 1st Half Spread                San Francisco 49ers    -9.5 (-120) -> -10.5 (105)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (5)
-   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Samaje Perine          0 (140) -> 0 (115)  pin O/U None/None  lim None  6 chg
+## HELD, JUICE DRIFTING (16)
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (-130) -> 0 (105)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      J.J McCarthy           0 (1000) -> 0 (650)  pin O/U None/None  lim None  9 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Sam LaPorta            0 (900) -> 0 (650)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (350) -> 0 (260)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Over   1.5 (144) -> 1.5 (-112)  pin O/U 1.5/1.5  lim 500  5 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Under  1.5 (-194) -> 1.5 (-118)  pin O/U 1.5/1.5  lim 500  5 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (1200) -> 0 (750)  pin O/U None/None  lim None  4 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Over       4.5 (-102) -> 4.5 (-106)  pin O/U 4.5/4.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Under      4.5 (-130) -> 4.5 (-125)  pin O/U 4.5/4.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Over  4.5 (116) -> 4.5 (-112)  pin O/U 4.5/4.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Under 4.5 (-154) -> 4.5 (-118)  pin O/U 4.5/4.5  lim 500  3 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Jameson Williams and M 0 (290) -> 0 (240)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 4th Quarter Spread             Philadelphia Eagles    3.5 (-122) -> 3.5 (-138)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Over                   6.5 (-113) -> 6.5 (100)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Under                  6.5 (-113) -> 6.5 (-128)  pin O/U None/None  lim None  3 chg
    Philadelphia Eagles @ San Francisc 4th Quarter Winner (3-Way)     San Francisco 49ers    0 (-220) -> 0 (-190)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (529)
+## RETRACED (527)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
