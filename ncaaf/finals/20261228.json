@@ -1,0 +1,32 @@
+{
+ "401874423": {
+  "as": 34,
+  "away": "Army Black Knights",
+  "away_abbr": "ARMY",
+  "away_grp": null,
+  "date": "2026-12-28T19:00Z",
+  "h1a": 27,
+  "h1h": 12,
+  "h2a": 7,
+  "h2h": 6,
+  "home": "Virginia Tech Hokies",
+  "home_abbr": "VT",
+  "home_grp": null,
+  "hs": 18,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   7,
+   20,
+   7,
+   0
+  ],
+  "qh": [
+   7,
+   5,
+   0,
+   6
+  ]
+ }
+}
