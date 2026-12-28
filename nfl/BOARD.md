@@ -1,6 +1,6 @@
 # NFL board
 
-Generated 2026-12-28 01:38 UTC. Upcoming games with a FanDuel line, grouped by how many signals
+Generated 2026-12-28 05:58 UTC. Upcoming games with a FanDuel line, grouped by how many signals
 agree on each market. Every game is listed; nothing is cut. Each call shows that
 signal's graded CLOSE record so far, so you can see which ones are earning.
 
@@ -10,30 +10,6 @@ points. `public` names the ticket majority when it is over 60% — when the line
 moved the other way, `rlm` fires.
 
 This is analysis, not picks.
-
-## FLAGGED — reverse line movement with split confirmation
-
-The crowd holds the tickets on the other side, the money on this side is
-outsized relative to its ticket count (>= 1.2x), and the number moved
-here anyway. Pinnacle tier first: that is the sharp book moving, not a retail
-book reacting to its own flow.
-
-
-`moved` is **that tier's own book** moving — Pinnacle's number for the Pinnacle
-tier, FanDuel's for the FanDuel tier. `FD now` is what you would actually be
-buying. Those are two different books and this table used to print one next to
-the other in a single row.
-
-`retraced` is how far Pinnacle's number has already come BACK against the move
-in the `moved` column. `moved` compares first-seen with current, so a number
-that went 136.5 -> 131 -> 135 prints as a drop while it is actually climbing.
-A large `retraced` means the move is finished and reversing, and you would be
-buying the wrong end of it. This is shown, not gated -- it is not a signal.
-
-| tier | game | market | side | book | moved | retraced | FD now | tickets | money/tix | record |
-|---|---|---|---|---|---|---|---|---|---|---|
-| FanDuel moved vs public | New York Giants @ Detroit Lions | moneyline | away | FanDuel | 250 -> 240 | — | 240 | 3% | 1.67 | 6-14 fit · 18-24 fwd |
-| line moved off the public (no ratio test) | New York Giants @ Detroit Lions | spread | away | FanDuel | 6.5 -> 5.5 | **+0.5** | 5.5 | 38% | 0.84 | 9-32 fit · 44-51-2 fwd |
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
 unit risked, and contributes nothing until it has 30 decided outcomes. A signal
@@ -59,14 +35,19 @@ outcomes. No asterisk means the lean rests on fitted numbers only.
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | New York Giants @ Detroit Lions | total | over | +60.5 | 5-1 | 50.5 (-105) | 48.5 | 2 | 50 ($10,000) | +0.5 |  | 63% / 71% | 24405 | follow_move->over (10-9 fit · 42-20 fwd*); money_level->over (23-19 fit · 46-41 fwd*); sharp_gap->over (21-22 fit · 48-32 fwd*); money_moving->over (15-18 fit · 46-37 fwd*); pin_value->under (12-11 fit · 21-19 fwd*); pin_move->over (14-13 fit · 48-21 fwd*) |
+| Mon 20:15 | New York Giants @ Detroit Lions | total | over **SPLIT** | +54.6 | 5-2 | 50.5 (-105) | 48.5 | 2 | 50 ($10,000) | +0.5 |  | 62% / 67% | 27449 | money_delta->under (4-7 fit · 18-16 fwd*); follow_move->over (10-9 fit · 42-21 fwd*); money_level->over (23-19 fit · 46-42 fwd*); sharp_gap->over (21-22 fit · 48-33 fwd*); money_moving->over (15-18 fit · 46-38 fwd*); pin_value->under (12-11 fit · 21-19 fwd*); pin_move->over (14-13 fit · 48-22 fwd*) |
+
+## C  weighted ROI 0 to +10%
+
+| kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Mon 20:15 | New York Giants @ Detroit Lions | moneyline | home **SPLIT** | +2.3 | 4-2 | -320 (-320) | -300 | 1.2 | -293 ($30,000) |  |  | 96% / 95% | 27449 | follow_move->home (17-18 fit · 43-40-1 fwd*); money_level->home (35-7 fit · 60-27-1 fwd*); sharp_gap->away (21-19 fit · 30-51-1 fwd*); money_moving->home (14-19 fit · 38-43-1 fwd*); pin_value->away (2-7 fit · 7-19 fwd); pin_move->home (15-11 fit · 31-37 fwd*) |
+| Mon 20:15 | New York Giants @ Detroit Lions | spread | home | +2.6 | 5-1 | -6.5 (-112) | -6.5 |  | -7 ($50,000) | +0.5 |  | 63% / 69% | 27449 | money_delta->away (3-14 fit · 17-18-1 fwd*); money_level->home (25-17 fit · 38-47-2 fwd*); sharp_gap->home (17-25 fit · 41-35-2 fwd*); money_moving->home (10-21 fit · 34-47-2 fwd*); pin_value->home (16-3 fit · 18-19 fwd*); pin_move->home (8-10 fit · 29-39-1 fwd*) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | kickoff (ET) | game | market | lean | wt ROI | raw | FD now | open | move | Pin | gap | public | tix / money (lean) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mon 20:15 | New York Giants @ Detroit Lions | moneyline | away **SPLIT** | -1.8 | 5-2 | 240 (+240) | 250 | 0.3 | 234 ($30,000) |  | home 97% | 3% / 5% | 24405 | follow_move->away (17-18 fit · 43-39-1 fwd*); rlm->away (4-16 fit · 11-23 fwd*); rlm_ratio->away (3-7 fit · 5-13 fwd); rlm_quiet->away (2-15 fit · 10-21 fwd*); money_level->home (35-7 fit · 59-27-1 fwd*); sharp_gap->away (21-19 fit · 30-50-1 fwd*); money_moving->home (14-19 fit · 38-42-1 fwd*) |
-| Mon 20:15 | New York Giants @ Detroit Lions | spread | away **SPLIT** | -3.7 | 5-4 | 5.5 (+100) | 6.5 | 1 | 6 ($50,000) | -0.5 | home 62% | 38% / 32% | 24405 | money_delta->away (3-14 fit · 17-18-1 fwd*); follow_move->away (16-21 fit · 31-35-2 fwd*); rlm->away (1-11 fit · 11-17-2 fwd); rlm_quiet->away (1-9 fit · 11-17-2 fwd); money_level->home (25-17 fit · 38-46-2 fwd*); sharp_gap->home (17-25 fit · 41-34-2 fwd*); money_moving->home (10-21 fit · 33-47-2 fwd*); pin_value->home (16-3 fit · 18-19 fwd*); pin_move->away (8-10 fit · 29-38-1 fwd*) |
-| Mon 20:15 | New York Giants @ Detroit Lions | tt_home | over | +0 | 1-1 | 28.5 (-106) | 27.5 | 1 | 27.5 ($2,000) | +1 |  | 0% / 0% | 24405 | follow_move->over (9-10 fit · 27-30 fwd*); pin_value->under (17-12 fit · 31-30 fwd*) |
-| Mon 20:15 | New York Giants @ Detroit Lions | tt_away | under | +0 | 1-0 | 21.5 (-113) | 21.5 |  | 20.5 ($2,000) | -1 |  | 0% / 0% | 24405 | pin_value->under (14-12 fit · 30-28 fwd*) |
+| Mon 20:15 | New York Giants @ Detroit Lions | tt_home | over | +0 | 1-1 | 28.5 (-115) | 27.5 | 1 | 27.5 ($2,000) | +1 |  | 0% / 0% | 27449 | follow_move->over (9-10 fit · 27-31 fwd*); pin_value->under (17-12 fit · 32-30 fwd*) |
+| Mon 20:15 | New York Giants @ Detroit Lions | tt_away | under | +0 | 1-0 | 21.5 (-115) | 21.5 |  | 20.5 ($2,000) | -1 |  | 0% / 0% | 27449 | pin_value->under (14-12 fit · 31-28 fwd*) |
 
