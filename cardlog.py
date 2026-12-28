@@ -830,7 +830,8 @@ def add(ledger, plays, given=None):
     return ledger, added
 
 
-GAMES_BY_SPORT = {"nfl": GAMES, "cbb": "cbb/graded/games.json"}
+GAMES_BY_SPORT = {"nfl": GAMES, "cbb": "cbb/graded/games.json",
+                  "ncaaf": "ncaaf/graded/games.json"}
 
 
 def grade(ledger):
