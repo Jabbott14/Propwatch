@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T00:56Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T03:24Z by `props.py` in GitHub Actions. No Claude session.
 
-10390 FanDuel prop/period markets tracked this week; 160 joined to a Pinnacle number.
+10444 FanDuel prop/period markets tracked this week; 66 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -18,136 +18,136 @@ Generated 2026-12-28T00:56Z by `props.py` in GitHub Actions. No Claude session.
 
 ```
 ## PIN LEADING (4)
-   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
-   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 250  3 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 250  3 chg
+   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Over    62.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 3000  10 chg
+   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Under   62.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 3000  10 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 69.5 (-113)  pin O/U 69.5/69.5  lim 250  4 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 69.5 (-113)  pin O/U 69.5/69.5  lim 250  4 chg
 
-## MOVING (116)
-   San Francisco 49ers @ Kansas City  Spread                         San Francisco 49ers    -2.5 (-116) -> 13.5 (100)  pin O/U None/None  lim None  46 chg
-   San Francisco 49ers @ Kansas City  Spread                         Kansas City Chiefs     2.5 (-104) -> -13.5 (-132)  pin O/U None/None  lim None  46 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Spread             Kansas City Chiefs     1.5 (-152) -> -6.5 (-128)  pin O/U None/None  lim None  46 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing TDs         Cam Ward Over          1.5 (-125) -> 0.5 (360)  pin O/U 1.5/1.5  lim 500  45 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing TDs         Cam Ward Under         1.5 (-106) -> 0.5 (-580)  pin O/U 1.5/1.5  lim 500  44 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Spread             San Francisco 49ers    -1.5 (126) -> 6.5 (-104)  pin O/U None/None  lim None  43 chg
-   Tennessee Titans @ Las Vegas Raide Total Points                   Under                  51.5 (-115) -> 26.5 (-192)  pin O/U None/None  lim None  41 chg
-   Tennessee Titans @ Las Vegas Raide 4th Quarter Spread             Tennessee Titans       1.5 (-150) -> -6.5 (-182)  pin O/U None/None  lim None  41 chg
-   Tennessee Titans @ Las Vegas Raide 4th Quarter Spread             Las Vegas Raiders      -1.5 (124) -> 6.5 (136)  pin O/U None/None  lim None  41 chg
-   Tennessee Titans @ Las Vegas Raide Total Points                   Over                   51.5 (-105) -> 26.5 (142)  pin O/U None/None  lim None  40 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Total              Under                  13.5 (-114) -> 16.5 (-120)  pin O/U None/None  lim None  40 chg
-   San Francisco 49ers @ Kansas City  Brock Purdy - Passing TDs      Brock Purdy Over       1.5 (-140) -> 0.5 (210)  pin O/U 1.5/1.5  lim 1000  40 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Las Vegas Raiders      -1.5 (110) -> 6.5 (210)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Over                   10.5 (-111) -> 10.5 (-104)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Under                  10.5 (-115) -> 10.5 (-128)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Kansas City  2nd Half Spread                San Francisco 49ers    -1.5 (105) -> 8.5 (-166)  pin O/U None/None  lim None  38 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Total              Over                   13.5 (-108) -> 16.5 (-110)  pin O/U None/None  lim None  37 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Tennessee Titans       1.5 (-130) -> -6.5 (-300)  pin O/U None/None  lim None  36 chg
-   San Francisco 49ers @ Kansas City  2nd Half Spread                Kansas City Chiefs     1.5 (-125) -> -8.5 (122)  pin O/U None/None  lim None  36 chg
-   San Francisco 49ers @ Kansas City  Brock Purdy - Passing TDs      Brock Purdy Under      1.5 (106) -> 0.5 (-300)  pin O/U 1.5/1.5  lim 1000  36 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Over          225.5 (-114) -> 225.5 (None)  pin O/U 239.5/239.5  lim 500  35 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Under         225.5 (-114) -> 225.5 (None)  pin O/U 239.5/239.5  lim 500  35 chg
-   San Francisco 49ers @ Kansas City  2nd Half Total                 Over                   23.5 (-110) -> 19.5 (-130)  pin O/U None/None  lim None  32 chg
-   San Francisco 49ers @ Kansas City  2nd Half Total                 Under                  23.5 (-110) -> 19.5 (-104)  pin O/U None/None  lim None  32 chg
-   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Receiving Yds    Gunnar Helm Over       35.5 (-114) -> 7.5 (140)  pin O/U None/None  lim None  32 chg
-   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Receiving Yds    Gunnar Helm Under      35.5 (-114) -> 7.5 (-188)  pin O/U None/None  lim None  32 chg
-   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Over     4.5 (126) -> 2.5 (-152)  pin O/U None/None  lim None  31 chg
-   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Under    4.5 (-168) -> 2.5 (114)  pin O/U None/None  lim None  31 chg
-   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Total Receptions Gunnar Helm Over       4.5 (100) -> 1.5 (134)  pin O/U None/None  lim None  31 chg
-   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Total Receptions Gunnar Helm Under      4.5 (-132) -> 1.5 (-180)  pin O/U None/None  lim None  31 chg
-   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Over        28.5 (-114) -> 8.5 (164)  pin O/U None/None  lim None  29 chg
-   Tennessee Titans @ Las Vegas Raide Elic Ayomanor - Total Receptio Elic Ayomanor Over     4.5 (106) -> 3.5 (128)  pin O/U 4.5/4.5  lim 500  29 chg
-   Tennessee Titans @ Las Vegas Raide Elic Ayomanor - Total Receptio Elic Ayomanor Under    4.5 (-140) -> 3.5 (-172)  pin O/U 4.5/4.5  lim 500  29 chg
-   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Over     2.5 (144) -> 6.5 (198)  pin O/U None/None  lim None  29 chg
-   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Under    2.5 (-194) -> 6.5 (-280)  pin O/U None/None  lim None  29 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Over      14.5 (-114) -> 44.5 (118)  pin O/U None/None  lim None  28 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Under     14.5 (-114) -> 44.5 (-158)  pin O/U None/None  lim None  28 chg
-   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Under       28.5 (-114) -> 8.5 (-225)  pin O/U None/None  lim None  28 chg
-   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Over     25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
-   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Under    25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Ov 37.5 (-114) -> 15.5 (-118)  pin O/U None/None  lim None  27 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Un 37.5 (-114) -> 15.5 (-112)  pin O/U None/None  lim None  27 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 3.5 (-152)  pin O/U 4.5/4.5  lim 1000  27 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 3.5 (114)  pin O/U 4.5/4.5  lim 1000  27 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Over     3.5 (-122) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
-   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Under    3.5 (-108) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Over      3.5 (134) -> 5.5 (100)  pin O/U None/None  lim None  27 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 20.5 (154)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 53.5 (-114) -> 20.5 (-210)  pin O/U None/None  lim None  26 chg
-   Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Under     3.5 (-180) -> 5.5 (-132)  pin O/U None/None  lim None  26 chg
-   Tennessee Titans @ Las Vegas Raide Jack Bech - Receiving Yds      Jack Bech Over         24.5 (-114) -> 0.5 (194)  pin O/U None/None  lim None  26 chg
-   Tennessee Titans @ Las Vegas Raide Jack Bech - Receiving Yds      Jack Bech Under        24.5 (-114) -> 0.5 (-270)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing Yds  Patrick Mahomes Over   242.5 (-114) -> 188.5 (162)  pin O/U None/None  lim None  24 chg
-   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing Yds  Patrick Mahomes Under  242.5 (-114) -> 188.5 (-220)  pin O/U None/None  lim None  24 chg
-   San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Over         19.5 (-114) -> 0.5 (194)  pin O/U None/None  lim None  23 chg
-   San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Under        19.5 (-114) -> 0.5 (-270)  pin O/U None/None  lim None  23 chg
-   San Francisco 49ers @ Kansas City  Rashee Rice - Total Receptions Rashee Rice Over       3.5 (-114) -> 6.5 (182)  pin O/U None/None  lim None  22 chg
-   San Francisco 49ers @ Kansas City  Rashee Rice - Total Receptions Rashee Rice Under      3.5 (-114) -> 6.5 (-250)  pin O/U None/None  lim None  22 chg
-   Tennessee Titans @ Las Vegas Raide Daniel Bellinger - Receiving Y Daniel Bellinger Over  9.5 (-114) -> 1.5 (162)  pin O/U None/None  lim None  22 chg
-   Tennessee Titans @ Las Vegas Raide Daniel Bellinger - Receiving Y Daniel Bellinger Under 9.5 (-114) -> 1.5 (-220)  pin O/U None/None  lim None  22 chg
+## MOVING (82)
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half DAL Cowboys Total Poi Over                   13.5 (-102) -> 17.5 (-102)  pin O/U None/None  lim None  25 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half DAL Cowboys Total Poi Under                  13.5 (-125) -> 17.5 (-130)  pin O/U None/None  lim None  25 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing TDs     Dak Prescott Over      1.5 (-136) -> 3.5 (-174)  pin O/U None/None  lim None  25 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing TDs     Dak Prescott Under     1.5 (102) -> 3.5 (130)  pin O/U None/None  lim None  25 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half JAX Jaguars Total Poi Over                   14.5 (112) -> 16.5 (-118)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half JAX Jaguars Total Poi Under                  14.5 (-142) -> 16.5 (-112)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Over                   26.5 (-125) -> 31.5 (-102)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Total                 Under                  26.5 (105) -> 31.5 (-126)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Total                 Over                   26.5 (-120) -> 33.5 (-116)  pin O/U None/None  lim None  16 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Total                 Under                  26.5 (100) -> 33.5 (-116)  pin O/U None/None  lim None  16 chg
+   Jacksonville Jaguars @ Dallas Cowb Spread                         Jacksonville Jaguars   -3.5 (-110) -> -1.5 (100)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb Spread                         Dallas Cowboys         3.5 (-110) -> 1.5 (-132)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb Total Points                   Over                   54.5 (-105) -> 70.5 (-114)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb Total Points                   Under                  54.5 (-115) -> 70.5 (-114)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Spread                Jacksonville Jaguars   -2.5 (-110) -> -7.5 (-110)  pin O/U None/None  lim None  13 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Spread                Dallas Cowboys         2.5 (-110) -> 7.5 (-120)  pin O/U None/None  lim None  13 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Spread                Jacksonville Jaguars   -1.5 (-115) -> 2.5 (-116)  pin O/U None/None  lim None  10 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Spread                Dallas Cowboys         1.5 (-105) -> -2.5 (-116)  pin O/U None/None  lim None  10 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Over      257.5 (-114) -> 304.5 (-114)  pin O/U 266.5/266.5  lim 3000  10 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Passing Yds     Dak Prescott Under     257.5 (-114) -> 304.5 (-114)  pin O/U 266.5/266.5  lim 3000  10 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Over   2.5 (118) -> 4.5 (132)  pin O/U None/None  lim None  9 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Total Recept Brenton Strange Under  2.5 (-158) -> 4.5 (-178)  pin O/U None/None  lim None  9 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 52.5 (-114)  pin O/U None/None  lim None  8 chg
+   Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 52.5 (-114)  pin O/U None/None  lim None  8 chg
+   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Receiving  Parker Washington Over 73.5 (-114) -> 41.5 (-114)  pin O/U None/None  lim None  8 chg
+   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Receiving  Parker Washington Unde 73.5 (-114) -> 41.5 (-114)  pin O/U None/None  lim None  8 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Receiving Yds   Josh Cameron Over      20.5 (-114) -> 0.5 (116)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Receiving Yds   Josh Cameron Under     20.5 (-114) -> 0.5 (-154)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Jakobi Meyers - Receiving Yds  Jakobi Meyers Over     47.5 (-114) -> 60.5 (-118)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Jakobi Meyers - Receiving Yds  Jakobi Meyers Under    47.5 (-114) -> 60.5 (-114)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Total Recep Javonte Williams Over  2.5 (-125) -> 0.5 (-200)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Total Recep Javonte Williams Under 2.5 (-106) -> 0.5 (148)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Nate Boerkircher - Receiving Y Nate Boerkircher Over  8.5 (-114) -> 0.5 (108)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Nate Boerkircher - Receiving Y Nate Boerkircher Under 8.5 (-114) -> 0.5 (-144)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Ryan Flournoy - Receiving Yds  Ryan Flournoy Over     27.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Ryan Flournoy - Receiving Yds  Ryan Flournoy Under    27.5 (-114) -> 9.5 (-114)  pin O/U None/None  lim None  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Ryan Flournoy - Total Receptio Ryan Flournoy Over     2.5 (-144) -> 1.5 (164)  pin O/U 2.5/2.5  lim 1000  7 chg
+   Jacksonville Jaguars @ Dallas Cowb Ryan Flournoy - Total Receptio Ryan Flournoy Under    2.5 (108) -> 1.5 (-225)  pin O/U 2.5/2.5  lim 1000  7 chg
+   Jacksonville Jaguars @ Dallas Cowb CeeDee Lamb - Total Receptions CeeDee Lamb Over       6.5 (-138) -> 5.5 (-166)  pin O/U 6.5/6.5  lim 3000  6 chg
+   Jacksonville Jaguars @ Dallas Cowb CeeDee Lamb - Total Receptions CeeDee Lamb Under      6.5 (104) -> 5.5 (124)  pin O/U 6.5/6.5  lim 3000  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Total Reception Josh Cameron Over      1.5 (-210) -> 0.5 (112)  pin O/U 1.5/1.5  lim 1000  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Josh Cameron - Total Reception Josh Cameron Under     1.5 (154) -> 0.5 (-148)  pin O/U 1.5/1.5  lim 1000  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Receiving Y Javonte Williams Over  12.5 (-114) -> 3.5 (-110)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Javonte Williams - Receiving Y Javonte Williams Under 12.5 (-114) -> 3.5 (-120)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Total Rece Parker Washington Over 4.5 (-146) -> 3.5 (-104)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Parker Washington - Total Rece Parker Washington Unde 4.5 (110) -> 3.5 (-128)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb George Pickens - Total Recepti George Pickens Over    5.5 (102) -> 10.5 (120)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb George Pickens - Total Recepti George Pickens Under   5.5 (-136) -> 10.5 (-160)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Brevyn Spann-Ford - Receiving  Brevyn Spann-Ford Over 16.5 (-114) -> 60.5 (-120)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb Brevyn Spann-Ford - Receiving  Brevyn Spann-Ford Unde 16.5 (-114) -> 60.5 (-110)  pin O/U None/None  lim None  6 chg
+   Jacksonville Jaguars @ Dallas Cowb George Pickens - Receiving Yds George Pickens Over    72.5 (-114) -> 91.5 (-114)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb George Pickens - Receiving Yds George Pickens Under   72.5 (-114) -> 91.5 (-114)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Jakobi Meyers - Total Receptio Jakobi Meyers Over     3.5 (-174) -> 5.5 (-152)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Jakobi Meyers - Total Receptio Jakobi Meyers Under    3.5 (130) -> 5.5 (116)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Receiving Yds Bhayshul Tuten Over    13.5 (-114) -> 2.5 (-118)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Bhayshul Tuten - Receiving Yds Bhayshul Tuten Under   13.5 (-114) -> 2.5 (-112)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Rushing Yds  Trevor Lawrence Over   11.5 (-114) -> 5.5 (-122)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Rushing Yds  Trevor Lawrence Under  11.5 (-114) -> 5.5 (-108)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Rushing Yds     Dak Prescott Over      12.5 (-114) -> 3.5 (-112)  pin O/U None/None  lim None  5 chg
+   Jacksonville Jaguars @ Dallas Cowb Dak Prescott - Rushing Yds     Dak Prescott Under     12.5 (-114) -> 3.5 (-118)  pin O/U None/None  lim None  5 chg
 
-## HELD, JUICE DRIFTING (277)
-   San Francisco 49ers @ Kansas City  Moneyline                      San Francisco 49ers    0 (-148) -> 0 (8000)  pin O/U None/None  lim None  50 chg
-   San Francisco 49ers @ Kansas City  Moneyline                      Kansas City Chiefs     0 (126) -> 0 (-6000)  pin O/U None/None  lim None  50 chg
-   Tennessee Titans @ Las Vegas Raide To Score 2+ Touchdowns         Ashton Jeanty          0 (310) -> 0 (2700)  pin O/U None/None  lim None  48 chg
-   San Francisco 49ers @ Kansas City  2nd Half Winner                San Francisco 49ers    0 (-130) -> 0 (8500)  pin O/U None/None  lim None  47 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Tennessee Titans       0 (106) -> 0 (None)  pin O/U None/None  lim None  44 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jordan Watkins         0 (1000) -> 0 (3000)  pin O/U None/None  lim None  44 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Jack Bech              0 (550) -> 0 (6000)  pin O/U None/None  lim None  44 chg
-   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Brock Bowers           0 (390) -> 0 (None)  pin O/U None/None  lim None  43 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Las Vegas Raiders      0 (-124) -> 0 (None)  pin O/U None/None  lim None  42 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Winner             Kansas City Chiefs     0 (102) -> 0 (-1800)  pin O/U None/None  lim None  42 chg
-   San Francisco 49ers @ Kansas City  2nd Half Winner                Kansas City Chiefs     0 (110) -> 0 (-5000)  pin O/U None/None  lim None  42 chg
-   San Francisco 49ers @ Kansas City  1st SF 49ers TD Scorer         George Kittle          0 (430) -> 0 (900)  pin O/U None/None  lim None  42 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Winner             San Francisco 49ers    0 (-124) -> 0 (730)  pin O/U None/None  lim None  41 chg
-   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Christian McCaffrey    0 (330) -> 0 (10000)  pin O/U None/None  lim None  41 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Keenan Allen           0 (185) -> 0 (1100)  pin O/U None/None  lim None  41 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Jalen Nailor           0 (550) -> 0 (6000)  pin O/U None/None  lim None  41 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Winner (3-Way)     Kansas City Chiefs     0 (120) -> 0 (-350)  pin O/U None/None  lim None  40 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Kaelon Black           0 (320) -> 0 (4500)  pin O/U None/None  lim None  40 chg
-   San Francisco 49ers @ Kansas City  Most Passing Yards             Patrick Mahomes        0 (118) -> 0 (1060)  pin O/U None/None  lim None  40 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Over  1.5 (-154) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  40 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      DeMarcus Robinson      0 (1400) -> 0 (2200)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Kansas City  1st SF 49ers TD Scorer         Christian McCaffrey    0 (190) -> 0 (850)  pin O/U None/None  lim None  39 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Gunnar Helm            0 (180) -> 0 (1600)  pin O/U None/None  lim None  39 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Tre Tucker             0 (270) -> 0 (3500)  pin O/U None/None  lim None  39 chg
-   Tennessee Titans @ Las Vegas Raide 2nd TEN Titans TD Scorer       Daniel Bellinger       0 (1700) -> 0 (None)  pin O/U None/None  lim None  39 chg
-   San Francisco 49ers @ Kansas City  4th Quarter Winner (3-Way)     San Francisco 49ers    0 (-105) -> 0 (1200)  pin O/U None/None  lim None  38 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Travis Kelce           0 (185) -> 0 (950)  pin O/U None/None  lim None  38 chg
-   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Under  1.5 (-146) -> 1.5 (-350)  pin O/U 1.5/1.5  lim 1000  38 chg
-   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Kenneth Walker III     0 (440) -> 0 (700)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (116) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  38 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Xavier Restrepo        0 (190) -> 0 (1800)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide 2nd TEN Titans TD Scorer       Tony Pollard           0 (155) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Tony Pollard           0 (430) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Gunnar Helm            0 (1400) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Elic Ayomanor          0 (1600) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Fernando Mendoza       0 (116) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   San Francisco 49ers @ Kansas City  Most Passing Yards             Brock Purdy            0 (-156) -> 0 (-3500)  pin O/U None/None  lim None  37 chg
-   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Over   1.5 (110) -> 1.5 (240)  pin O/U 1.5/1.5  lim 1000  37 chg
-   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Josh Downs             0 (1700) -> 0 (5000)  pin O/U None/None  lim None  37 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Ashton Jeanty          0 (440) -> 0 (950)  pin O/U None/None  lim None  37 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Tre Tucker             0 (1600) -> 0 (3500)  pin O/U None/None  lim None  37 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Cam Ward               0 (1700) -> 0 (None)  pin O/U None/None  lim None  37 chg
-   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Kenneth Walker III     0 (320) -> 0 (5500)  pin O/U None/None  lim None  36 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Christian McCaffrey    0 (-185) -> 0 (850)  pin O/U None/None  lim None  36 chg
-   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Jalen Nailor           0 (1600) -> 0 (None)  pin O/U None/None  lim None  36 chg
-   Tennessee Titans @ Las Vegas Raide 4th Quarter Winner             Las Vegas Raiders      0 (-124) -> 0 (740)  pin O/U None/None  lim None  35 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      George Kittle          0 (125) -> 0 (900)  pin O/U None/None  lim None  35 chg
-   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Christian McCaffrey    0 (390) -> 0 (1000)  pin O/U None/None  lim None  35 chg
-   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Kaelon Black           0 (1800) -> 0 (6000)  pin O/U None/None  lim None  35 chg
-   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Xavier Restrepo        0 (1500) -> 0 (None)  pin O/U None/None  lim None  35 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Brandin Cooks          0 (1400) -> 0 (6000)  pin O/U None/None  lim None  34 chg
-   San Francisco 49ers @ Kansas City  3rd KC Chiefs TD Scorer        Noah Gray              0 (1400) -> 0 (7500)  pin O/U None/None  lim None  34 chg
-   San Francisco 49ers @ Kansas City  3rd KC Chiefs TD Scorer        Emmett Johnson         0 (2000) -> 0 (4000)  pin O/U None/None  lim None  34 chg
-   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Cam Ward               0 (230) -> 0 (3000)  pin O/U None/None  lim None  34 chg
-   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Over      5.5 (-122) -> 7.5 (118)  pin O/U 6.5/6.5  lim 1000  34 chg
-   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Under     5.5 (-106) -> 7.5 (-158)  pin O/U 6.5/6.5  lim 1000  34 chg
-   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Jack Bech              0 (1600) -> 0 (None)  pin O/U None/None  lim None  34 chg
-   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Cam Ward               0 (-150) -> 0 (None)  pin O/U None/None  lim None  34 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Josh Downs             0 (300) -> 0 (4500)  pin O/U None/None  lim None  33 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Luke Farrell           0 (1500) -> 0 (7500)  pin O/U None/None  lim None  33 chg
+## HELD, JUICE DRIFTING (95)
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Josh Cameron           0 (410) -> 0 (1000)  pin O/U None/None  lim None  33 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Brevyn Spann-Ford      0 (430) -> 0 (370)  pin O/U None/None  lim None  32 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Passing Yards             Trevor Lawrence        0 (-104) -> 0 (630)  pin O/U None/None  lim None  27 chg
+   Jacksonville Jaguars @ Dallas Cowb Moneyline                      Jacksonville Jaguars   0 (-198) -> 0 (-113)  pin O/U None/None  lim None  26 chg
+   Jacksonville Jaguars @ Dallas Cowb Moneyline                      Dallas Cowboys         0 (166) -> 0 (-113)  pin O/U None/None  lim None  26 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd JAX Jaguars TD Scorer      Parker Washington      0 (500) -> 0 (490)  pin O/U None/None  lim None  26 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Receiving Yards           Brevyn Spann-Ford      0 (12500) -> 0 (2200)  pin O/U None/None  lim None  25 chg
+   Jacksonville Jaguars @ Dallas Cowb 4th Quarter Total              Over                   15.5 (-106) -> 16.5 (-126)  pin O/U None/None  lim None  24 chg
+   Jacksonville Jaguars @ Dallas Cowb 4th Quarter Winner             Dallas Cowboys         0 (112) -> 0 (140)  pin O/U None/None  lim None  24 chg
+   Jacksonville Jaguars @ Dallas Cowb 4th Quarter Winner             Jacksonville Jaguars   0 (-138) -> 0 (-190)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Winner                Jacksonville Jaguars   0 (-156) -> 0 (170)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb 2nd Half Winner                Dallas Cowboys         0 (132) -> 0 (-230)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Passing TDs  Trevor Lawrence Under  1.5 (122) -> 1.5 (194)  pin O/U 1.5/1.5  lim 2000  23 chg
+   Jacksonville Jaguars @ Dallas Cowb To Score 2+ Touchdowns         Parker Washington      0 (850) -> 0 (2200)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Brian Thomas Jr.       0 (470) -> 0 (750)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Passing Yards             Dak Prescott           0 (-125) -> 0 (-1200)  pin O/U None/None  lim None  23 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Winner                Jacksonville Jaguars   0 (-164) -> 0 (-1600)  pin O/U None/None  lim None  22 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Winner                Dallas Cowboys         0 (134) -> 0 (660)  pin O/U None/None  lim None  22 chg
+   Jacksonville Jaguars @ Dallas Cowb Trevor Lawrence - Passing TDs  Trevor Lawrence Over   1.5 (-162) -> 1.5 (-270)  pin O/U 1.5/1.5  lim 2000  22 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd JAX Jaguars TD Scorer      Bhayshul Tuten         0 (220) -> 0 (270)  pin O/U None/None  lim None  22 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st DAL Cowboys TD Scorer      George Pickens         0 (500) -> 0 (800)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           J.K. Dobbins           0 (1800) -> 0 (7000)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           Dak Prescott           0 (1900) -> 0 (850)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Touchdowns     George Pickens, Javont 0 (480) -> 0 (700)  pin O/U None/None  lim None  21 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Total Touchdowns      Over                   3.5 (146) -> 3.5 (102)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st DAL Cowboys TD Scorer      Javonte Williams       0 (185) -> 0 (115)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Receiving Yards           CeeDee Lamb            0 (150) -> 0 (-120)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        Bhayshul Tuten to reco 0 (360) -> 0 (210)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Touchdowns     Bhayshul Tuten, CeeDee 0 (450) -> 0 (260)  pin O/U None/None  lim None  20 chg
+   Jacksonville Jaguars @ Dallas Cowb 4th Quarter Spread             Jacksonville Jaguars   -1.5 (118) -> -1.5 (-110)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb To Score 2+ Touchdowns         Bhayshul Tuten         0 (290) -> 0 (130)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Trevor Lawrence        0 (420) -> 0 (750)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           Bhayshul Tuten         0 (480) -> 0 (2700)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Receiving Yards           Parker Washington      0 (260) -> 0 (1700)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        J.K. Dobbins to record 0 (470) -> 0 (300)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        Javonte Williams to re 0 (1100) -> 0 (6000)  pin O/U None/None  lim None  19 chg
+   Jacksonville Jaguars @ Dallas Cowb 4th Quarter Spread             Dallas Cowboys         1.5 (-142) -> 1.5 (-120)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st DAL Cowboys TD Scorer      CeeDee Lamb            0 (350) -> 0 (470)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Tanner Koziol          0 (2000) -> 0 (6000)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           Javonte Williams       0 (460) -> 0 (125)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      C.J. Williams          0 (750) -> 0 (4000)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        Javonte Williams to re 0 (160) -> 0 (550)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Touchdowns     CeeDee Lamb, Javonte W 0 (1100) -> 0 (1800)  pin O/U None/None  lim None  18 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Winner (3-Way)        Jacksonville Jaguars   0 (-135) -> 0 (-900)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half DAL Cowboys Total Poi Under                  12.5 (-104) -> 13.5 (-130)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb To Score 2+ Touchdowns         Jakobi Meyers          0 (1400) -> 0 (340)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      CeeDee Lamb            0 (-115) -> 0 (-105)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      J.K. Dobbins           0 (270) -> 0 (430)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Rushing Yards             Bhayshul Tuten         0 (-115) -> 0 (-165)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        Bhayshul Tuten and Jav 0 (650) -> 0 (1300)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Touchdowns     CeeDee Lamb, Javonte W 0 (390) -> 0 (550)  pin O/U None/None  lim None  17 chg
+   Jacksonville Jaguars @ Dallas Cowb Any Time Touchdown Scorer      Brenton Strange        0 (350) -> 0 (700)  pin O/U None/None  lim None  16 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           Parker Washington      0 (1000) -> 0 (4000)  pin O/U None/None  lim None  16 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        J.K. Dobbins to record 0 (550) -> 0 (150)  pin O/U None/None  lim None  15 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Rushing        Bhayshul Tuten to reco 0 (900) -> 0 (1000)  pin O/U None/None  lim None  15 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Receiving Yards           Ryan Flournoy          0 (3000) -> 0 (25000)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb Game Specials - Touchdowns     CeeDee Lamb, George Pi 0 (2200) -> 0 (4000)  pin O/U None/None  lim None  14 chg
+   Jacksonville Jaguars @ Dallas Cowb 1st Half Winner (3-Way)        Dallas Cowboys         0 (155) -> 0 (800)  pin O/U None/None  lim None  13 chg
+   Jacksonville Jaguars @ Dallas Cowb 3rd Touchdown Scorer           Brenton Strange        0 (2200) -> 0 (8000)  pin O/U None/None  lim None  13 chg
+   Jacksonville Jaguars @ Dallas Cowb Most Receiving Yards           George Pickens         0 (250) -> 0 (150)  pin O/U None/None  lim None  13 chg
 
-## RETRACED (503)
+## RETRACED (511)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
