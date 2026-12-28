@@ -1,12 +1,13 @@
 # NFL injuries
 
-Fetched 2026-12-28 01:45 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-28 12:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Kedon Slovis** -- Out (inactive)
 - Arizona Cardinals: **Joey Aguilar** -- Out (inactive)
 - Atlanta Falcons: **Jack Strand** -- Out (Strand (coach's decision) is inactive for Sunday's game against the Browns.)
+- Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.)
 - Carolina Panthers: **Haynes King** -- Out (King (coach's decision) is inactive but will be the emergency third quarterback against the Steelers on Sunday, Darin Gantt of the Panthers' official site reports.)
 - Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.)
@@ -45,6 +46,7 @@ Fetched 2026-12-28 01:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Drake London | WR | Out | inactive |
 | Atlanta Falcons | Austin Hooper | TE | Out | Hooper (coach's decision) is inactive for Sunday's game against the Buccaneers. |
 | Atlanta Falcons | Cameron Williams | OT | Out | inactive |
+| Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports. |
 | Baltimore Ravens | Adam Randall | RB | Out | Randall (coach's decision) is inactive for Sunday's game against the Browns. |
 | Baltimore Ravens | Emery Jones Jr. | OT | Out | inactive |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN. |
@@ -77,6 +79,8 @@ Fetched 2026-12-28 01:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Dallas Cowboys | Elijah Klein | G | Out | inactive |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
+| Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports. |
+| Dallas Cowboys | Luke Schoonmaker | TE | Questionable | Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports. |
 | Denver Broncos | Sam Ehlinger | QB | Out | Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday. |
 | Denver Broncos | Dallen Bentley | TE | Out | inactive |
 | Denver Broncos | Kage Casey | OT | Out | inactive |
@@ -106,6 +110,8 @@ Fetched 2026-12-28 01:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Travis Hunter | WR | Out | Hunter (thumb) is listed as inactive Sunday in Dallas. |
 | Jacksonville Jaguars | Daniel Faalele | G | Out | Faalele (ankle) is inactive for Sunday night's contest against the Cowboys. |
 | Jacksonville Jaguars | Cole Van Lanen | OT | Injured Reserve | The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday. |
+| Jacksonville Jaguars | Brian Thomas Jr. | WR | Questionable | Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars. |
+| Jacksonville Jaguars | Josh Cameron | WR | Questionable | Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys. |
 | Kansas City Chiefs | Garrett Nussmeier | QB | Out | Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday. |
 | Kansas City Chiefs | Diego Pounds | OT | Out | inactive |
 | Kansas City Chiefs | Fred Johnson | OT | Out | inactive |

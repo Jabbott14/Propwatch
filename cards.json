@@ -19297,9 +19297,11 @@
   "driver": "session 16:10 ET. TD price move plus usage (scheme/2026-12-27). +135->+125; 39% targets last game",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "George Pickens anytime_td 2",
+  "units_pl": 1.25
  },
  {
   "id": "2026-12-27-nfl-JAX@DAL-prop_anytime_td-yes-parker-washington",
@@ -19501,9 +19503,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. rec line 22.5->29.5, Pinnacle 29.5",
   "condition": null,
   "units": 0.05,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Brenton Strange anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-JAX@DAL-prop_anytime_td-yes-jakobi-meyers",
@@ -19522,9 +19526,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. +175->+160; 20-43% targets",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Jakobi Meyers anytime_td 1",
+  "units_pl": 1.6
  },
  {
   "id": "2026-12-28-nfl-JAX@DAL-prop_anytime_td-yes-trevor-lawrence",
@@ -19543,9 +19549,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. +420->+370",
   "condition": null,
   "units": 0.05,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Trevor Lawrence anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens",
@@ -19629,9 +19637,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. price is straight multiplication; a book's same-game price will differ",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Parker Washington anytime_td 0; George Pickens anytime_td 2",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+brenton-strange",
@@ -19650,9 +19660,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. price is straight multiplication; a book's same-game price will differ",
   "condition": null,
   "units": 0.05,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Parker Washington anytime_td 0; George Pickens anytime_td 2; Brenton Strange anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+javonte-williams",
@@ -19671,9 +19683,11 @@
   "driver": "SNF TD/prop spray, session 19:15 ET, prices 00:05Z. price is straight multiplication; a book's same-game price will differ",
   "condition": null,
   "units": 0.05,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Parker Washington anytime_td 0; George Pickens anytime_td 2; Javonte Williams anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-21-cbb-HOW@UTEP-spread-away",
