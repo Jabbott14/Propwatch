@@ -1,4 +1,17 @@
 {
+ "401911269": {
+  "as": 41,
+  "away": "Roberts Wesleyan Redhawks",
+  "away_abbr": "RWC",
+  "date": "2026-12-28T19:00Z",
+  "h1a": 13,
+  "h1h": 47,
+  "home": "St. Bonaventure Bonnies",
+  "home_abbr": "SBU",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401919767": {
   "as": 46,
   "away": "Manhattanville Valiants",
@@ -9,6 +22,32 @@
   "home": "Fairleigh Dickinson Knights",
   "home_abbr": "FDU",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401920884": {
+  "as": 60,
+  "away": "Fort Lauderdale Eagles",
+  "away_abbr": "UFTL",
+  "date": "2026-12-28T19:00Z",
+  "h1a": 25,
+  "h1h": 49,
+  "home": "Jacksonville Dolphins",
+  "home_abbr": "JAX",
+  "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401922216": {
+  "as": 55,
+  "away": "Florida Tech Panthers",
+  "away_abbr": "FIT",
+  "date": "2026-12-28T19:00Z",
+  "h1a": 25,
+  "h1h": 34,
+  "home": "Florida Gulf Coast Eagles",
+  "home_abbr": "FGCU",
+  "hs": 78,
   "neutral": false,
   "ot": false
  },
@@ -35,6 +74,19 @@
   "home": "Drexel Dragons",
   "home_abbr": "DREX",
   "hs": 121,
+  "neutral": false,
+  "ot": false
+ },
+ "401927356": {
+  "as": 65,
+  "away": "Truett McConnell Bears",
+  "away_abbr": "TMCN",
+  "date": "2026-12-28T19:00Z",
+  "h1a": 28,
+  "h1h": 56,
+  "home": "North Carolina Central Eagles",
+  "home_abbr": "NCCU",
+  "hs": 98,
   "neutral": false,
   "ot": false
  }
