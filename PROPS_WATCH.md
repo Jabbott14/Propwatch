@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T14:07Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T15:09Z by `props.py` in GitHub Actions. No Claude session.
 
-11035 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
+11262 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,24 +17,31 @@ Generated 2026-12-28T14:07Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (0)
-   none
+## PIN LEADING (8)
+   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Under       1.5 (158) -> 2.5 (-215)  pin O/U 2.5/2.5  lim 250  12 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Over        1.5 (-215) -> 2.5 (162)  pin O/U 2.5/2.5  lim 250  11 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 250  6 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 250  6 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Over    37.5 (-114) -> 39.5 (-113)  pin O/U 39.5/39.5  lim 250  5 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Under   37.5 (-114) -> 39.5 (-113)  pin O/U 39.5/39.5  lim 250  5 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 250  5 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 250  5 chg
 
-## MOVING (32)
+## MOVING (36)
    New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 60.5 (-113)  pin O/U None/None  lim None  10 chg
    New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 60.5 (-113)  pin O/U None/None  lim None  10 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Over                   10.5 (120) -> 9.5 (-158)  pin O/U None/None  lim None  5 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Under                  10.5 (-154) -> 9.5 (124)  pin O/U None/None  lim None  5 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 55.5 (-115)  pin O/U None/None  lim None  5 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 55.5 (-113)  pin O/U None/None  lim None  5 chg
-   Indianapolis Colts @ Cleveland Bro Total Points                   Over                   41.5 (100) -> 39.5 (-112)  pin O/U None/None  lim None  4 chg
-   Indianapolis Colts @ Cleveland Bro Total Points                   Under                  41.5 (-120) -> 39.5 (-108)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing + Receiv Chase Brown Over       64.5 (-115) -> 69.5 (-113)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing + Receiv Chase Brown Under      64.5 (-113) -> 69.5 (-115)  pin O/U None/None  lim None  4 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Over                   13.5 (-120) -> 14.5 (112)  pin O/U None/None  lim None  6 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Under                  13.5 (-102) -> 14.5 (-136)  pin O/U None/None  lim None  6 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 55.5 (-114)  pin O/U None/None  lim None  6 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 55.5 (-114)  pin O/U None/None  lim None  6 chg
+   Minnesota Vikings @ New York Jets  Total Points                   Over                   39.5 (-110) -> 37.5 (-112)  pin O/U None/None  lim None  5 chg
+   Minnesota Vikings @ New York Jets  Total Points                   Under                  39.5 (-110) -> 37.5 (-108)  pin O/U None/None  lim None  5 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing Yds     Justice Hill Over      39.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing Yds     Justice Hill Under     39.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng 1st Half Spread                Baltimore Ravens       4.5 (-110) -> 6.5 (-110)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng 1st Half Spread                Cincinnati Bengals     -4.5 (-110) -> -6.5 (-110)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro Spread                         Indianapolis Colts     5.5 (100) -> 4.5 (-105)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Cleveland Bro Spread                         Cleveland Browns       -5.5 (-120) -> -4.5 (-115)  pin O/U None/None  lim None  3 chg
    Baltimore Ravens @ Cincinnati Beng Chase Brown - Receiving Yds    Chase Brown Over       16.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
    Baltimore Ravens @ Cincinnati Beng Chase Brown - Receiving Yds    Chase Brown Under      16.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
    Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Passing Yds  Jacoby Brissett Over   239.5 (-114) -> 236.5 (-114)  pin O/U None/None  lim None  2 chg
@@ -47,15 +54,21 @@ Generated 2026-12-28T14:07Z by `props.py` in GitHub Actions. No Claude session.
    Baltimore Ravens @ Cincinnati Beng Mike Gesicki - Receiving Yds   Mike Gesicki Under     23.5 (-114) -> 22.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Over       63.5 (-114) -> 65.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Under      63.5 (-114) -> 65.5 (-114)  pin O/U None/None  lim None  2 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Over     34.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Under    34.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Rushing Yds  Jacoby Brissett Over   6.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Rushing Yds  Jacoby Brissett Under  6.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Over     49.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  2 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Under    49.5 (-114) -> 51.5 (-114)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half Spread                Seattle Seahawks       -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half Spread                Carolina Panthers      1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (1)
-   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Justice Hill           0 (320) -> 0 (450)  pin O/U None/None  lim None  5 chg
+## HELD, JUICE DRIFTING (3)
+   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Passing TDs  Jacoby Brissett Over   1.5 (128) -> 1.5 (114)  pin O/U None/None  lim None  5 chg
+   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Passing TDs  Jacoby Brissett Under  1.5 (-172) -> 1.5 (-152)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Carolina Panthe 1st SEA Seahawks TD Scorer     Zach Charbonnet        0 (280) -> 0 (240)  pin O/U None/None  lim None  4 chg
 
 ## RETRACED (517)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
