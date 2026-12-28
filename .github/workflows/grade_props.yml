@@ -371,6 +371,9 @@ jobs:
               return (now - ko).total_seconds() > 4 * 86400
 
 
+          ACTUALS = []
+
+
           def build():
               games, FD, PIN, RES = load_games(), load_fd(), load_pin(), load_results()
               now = dt.datetime.now(dt.timezone.utc)
@@ -410,6 +413,8 @@ jobs:
                       actual = 0.0
                   if actual is None:
                       nores += 1; continue
+                  if (now - ko).days <= 21:      # every settled prop, signal or not, for cardlog.py
+                      ACTUALS.append({"game": gm, "kickoff": gi[0], "player": who, "stat": stat, "actual": actual})
                   f0 = min(ser)
                   e_t = (T(f0) + dt.timedelta(minutes=EARLY_MIN)).strftime("%Y-%m-%dT%H%MZ")
                   last = (ko - dt.timedelta(minutes=1)).strftime("%Y-%m-%dT%H%MZ")
@@ -713,6 +718,7 @@ jobs:
               nfit = sum(1 for g in graded if period_of(g) == "fit")
               os.makedirs(C("graded"), exist_ok=True)
               json.dump(graded, open(C("graded", "props.json"), "w"), indent=1)
+              json.dump(ACTUALS, open(C("graded", "prop_actuals.json"), "w"))
               json.dump({"generated": gen, "graded_props": len(graded), "no_result": nores,
                          "over_base_rate": round(orate, 4), "min_n_to_propose": MIN_N,
                          "holdout_from": HOLDOUT_FROM, "fit_props": nfit,

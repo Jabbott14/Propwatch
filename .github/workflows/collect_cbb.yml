@@ -29,4 +29,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run collect_cbb.yml --ref "${{ github.ref_name }}"
+        run: |
+          gh workflow run collect_cbb.yml --ref "${{ github.ref_name }}"
+          # 2026-12-28: grade_cbb had only a cron, which GitHub mostly drops
+          gh workflow run grade_cbb.yml --ref "${{ github.ref_name }}" || true

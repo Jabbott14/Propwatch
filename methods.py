@@ -43,7 +43,9 @@ P = lambda *a: os.path.join(ROOT, *a)
 MARKETS = ("total", "spread", "moneyline")
 MIN_N, RECENT, PRIOR_N, PRIOR_ROI = 30, 20, 30, -0.045
 MAX_TRIALS, MAX_NEW_PER_WEEK = 12, 3        # per sport
-EVOLVE_MIN_N = {"nfl": 20, "cbb": 60}
+# NCAAF only ranks: ~104 games and a season ending in January cannot support a search. Turn it on
+# in the 2027 season.
+EVOLVE_MIN_N = {"nfl": 20, "cbb": 60, "ncaaf": 10**6}
 HOLDOUT = "2026-11-21"                      # the engine's own signals were frozen here
 BORN = "2026-12-27T18:00"                   # combinations written the day this file was
 REG, LOG = P("data", "methods_registry.json"), P("data", "methods_log.json")
@@ -58,7 +60,8 @@ SIGNALS = ("pin_move", "follow_move", "rlm", "rlm_quiet", "rlm_ratio", "pin_rlm"
            "money_level", "money_moving", "money_delta", "pin_value", "consensus_gap")
 # A full, near-kickoff Pinnacle limit. NFL: the usual closing limit. CBB limits are small.
 FULL_LIMIT = {"nfl": {"total": 20000, "spread": 75000, "moneyline": 75000},
-              "cbb": {"total": 1000, "spread": 3000, "moneyline": 1000}}
+              "cbb": {"total": 1000, "spread": 3000, "moneyline": 1000},
+              "ncaaf": {"total": 3000, "spread": 10000, "moneyline": 5000}}
 CORE = ("follow_move", "pin_move", "rlm", "rlm_quiet", "pin_rlm")
 
 LABEL = {"pin_move": "Pinnacle moved this way", "follow_move": "FanDuel moved this way",

@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: grade-nfl
@@ -1822,3 +1823,11 @@ jobs:
           HG=0; HG_NAME=nfl python3 history_guard.py nfl/graded/games.json || HG=$?
           bash ci_push.sh "nfl grade $(date -u +%FT%TZ)" "" "" nfl/graded nfl/SCORECARD.md nfl/BOARD.md data/_history_guard_nfl.json || exit 1
           exit $HG
+
+      - name: re-rank the methods on these grades
+        # 2026-12-28: a run started by collect.yml's token never fired hypotheses' workflow_run
+        # trigger, so METHODS.md went 6h stale and missed the last board before kickoff.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hypotheses.yml --ref "${{ github.ref_name }}" || true

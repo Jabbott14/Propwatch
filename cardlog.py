@@ -217,8 +217,10 @@ def kickoff_utc(et_cell, gen_at):
     # ET is UTC-5 in December (EST); NFL regular season never runs in EDT past Nov.
     want_utc_h = int(m.group(2)) + 5
     cand = gen_at.replace(minute=int(m.group(3)), second=0, microsecond=0)
-    cand = cand.replace(hour=want_utc_h % 24) + dt.timedelta(days=want_utc_h // 24)
-    for _ in range(8):
+    cand = cand.replace(hour=want_utc_h % 24) + dt.timedelta(days=want_utc_h // 24 - 1)
+    # Starts a day early: from 00:00 UTC, tonight's 19:00+ ET game is on the CURRENT UTC date, and
+    # starting a day later rolled it to next week (8 entries, found 2026-12-28).
+    for _ in range(10):
         # the weekday of the ET calendar day, not the UTC one
         if (cand - dt.timedelta(hours=5)).weekday() == wd and cand >= gen_at:
             return cand.strftime("%Y-%m-%dT%H:%M:00Z")
@@ -741,6 +743,17 @@ def grade_prop(e):
         return {"result": res, "final": "; ".join(x["final"] for x in legs),
                 "units_pl": _units(e.get("price"), res)}
     act = _PROPS.get((e["game"], (e.get("player") or "").lower(), stat))
+    if act is None:
+        # props.json keeps only props a signal called; prop_actuals.json has every settled one
+        # (2026-12-28: two hand-given SNF props sat open with their results known).
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                   "nfl", "graded", "prop_actuals.json")) as fh:
+                k = lambda s: re.sub(r"[^a-z ]", "", (s or "").lower()).strip()
+                act = next((x["actual"] for x in json.load(fh) if x["game"] == e["game"]
+                            and x["stat"] == stat and k(x["player"]) == k(e.get("player"))), None)
+        except (FileNotFoundError, json.JSONDecodeError):
+            pass
     if act is None and stat == "anytime_td":
         # props.json only holds TD results for markets that carried a signal call; the
         # ESPN scorer feed (tdscorers.py) covers every finished game.

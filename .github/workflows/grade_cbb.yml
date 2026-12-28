@@ -12,6 +12,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: grade-cbb
   cancel-in-progress: false
@@ -1766,3 +1767,11 @@ jobs:
           HG=0; HG_NAME=cbb python3 history_guard.py cbb/graded/games.json || HG=$?
           bash ci_push.sh "grade-cbb $(date -u +%FT%TZ)" "" "" cbb/graded cbb/SCORECARD.md cbb/BOARD.md cbb/PREDECLARED.md data/_history_guard_cbb.json || exit 1
           exit $HG
+
+      - name: re-rank the methods on these grades
+        # 2026-12-28: a run started by collect.yml's token never fired hypotheses' workflow_run
+        # trigger, so METHODS.md went 6h stale and missed the last board before kickoff.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hypotheses.yml --ref "${{ github.ref_name }}" || true
