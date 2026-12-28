@@ -89,5 +89,18 @@
   "hs": 98,
   "neutral": false,
   "ot": false
+ },
+ "401928393": {
+  "as": 70,
+  "away": "College of Biblical Studies Ambassadors",
+  "away_abbr": "CBS",
+  "date": "2026-12-28T20:00Z",
+  "h1a": 41,
+  "h1h": 31,
+  "home": "Grambling Tigers",
+  "home_abbr": "GRAM",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
  }
 }
