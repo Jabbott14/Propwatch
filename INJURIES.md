@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-28 23:03 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-28 23:48 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -18,6 +18,7 @@ Fetched 2026-12-28 23:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 |---|---|---|---|---|
 | Arizona Cardinals | Kedon Slovis | QB | Out | out |
 | Arizona Cardinals | Jon Gaines II | G | Out | out |
+| Arizona Cardinals | Teagan Quitoriano | TE | Injured Reserve | The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Out | Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a "better update" is expected Wednesday, Marc Raimondi of ESPN.com reports. |
@@ -50,7 +51,6 @@ Fetched 2026-12-28 23:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) is listed as questionable for Monday's game against the Giants. |
 | Detroit Lions | Amon-Ra St. Brown | WR | Questionable | According to Tom Pelissero of Netflix, St. Brown (ribs) has a "good chance" to play Monday night against the Giants. |
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports. |
-| Green Bay Packers | Tucker Kraft | TE | Injured Reserve | Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Tank Dell | WR | Out | out |
 | Houston Texans | Marlin Klein | TE | Out | out |
@@ -71,7 +71,7 @@ Fetched 2026-12-28 23:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Sunday's matchup against Miami. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's "less likely than likely" Adams (hamstring) will be able to play against the Buccaneers on Sunday. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
-| Los Angeles Rams | Colby Parkinson | TE | Questionable | questionable |
+| Los Angeles Rams | Colby Parkinson | TE | Questionable | Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports. |
 | Los Angeles Rams | David Quessenberry | OT | Questionable | questionable |
 | Miami Dolphins | Malik Willis | QB | Out | Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports. |
 | Miami Dolphins | Jalen Reagor | WR | Out | out |

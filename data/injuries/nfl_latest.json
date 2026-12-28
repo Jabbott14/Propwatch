@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T23:03:26.706208+00:00",
+ "fetched": "2026-12-28T23:48:45.581469+00:00",
  "n": 800,
  "rows": [
   {
@@ -156,14 +156,6 @@
   },
   {
    "team": "Arizona Cardinals",
-   "player": "Phillip Dorsett II",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "The Cardinals elevated Dorsett from the practice squad to the active roster Saturday, Josh Weinfuss of ESPN.com reports.",
-   "date": "2026-12-27T01:09Z"
-  },
-  {
-   "team": "Arizona Cardinals",
    "player": "Cody Simon",
    "pos": "LB",
    "status": "Active",
@@ -201,6 +193,14 @@
    "status": "Injured Reserve",
    "detail": "The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports.",
    "date": "2026-12-24T00:58Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Teagan Quitoriano",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "detail": "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.",
+   "date": "2026-12-22T23:24Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -2204,6 +2204,14 @@
   },
   {
    "team": "Green Bay Packers",
+   "player": "Zaire Franklin",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "The NFL is unlikely to suspend Franklin following his tackle on Kyle Monangai (knee) during the Packers' 21-19 loss to the Bears on Friday, Jonathan Jones of The Athletic reports.",
+   "date": "2026-12-28T23:18Z"
+  },
+  {
+   "team": "Green Bay Packers",
    "player": "Kamal Hadden",
    "pos": "CB",
    "status": "Out",
@@ -2393,14 +2401,6 @@
    "status": "Active",
    "detail": "Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.",
    "date": "2026-12-19T01:32Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Tucker Kraft",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "detail": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
-   "date": "2026-12-17T16:58Z"
   },
   {
    "team": "Houston Texans",
@@ -3604,6 +3604,14 @@
   },
   {
    "team": "Los Angeles Rams",
+   "player": "Colby Parkinson",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports.",
+   "date": "2026-12-28T23:06Z"
+  },
+  {
+   "team": "Los Angeles Rams",
    "player": "Myles Garrett",
    "pos": "DE",
    "status": "Active",
@@ -3625,14 +3633,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-28T21:42Z"
-  },
-  {
-   "team": "Los Angeles Rams",
-   "player": "Colby Parkinson",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-28T21:33Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -3804,6 +3804,14 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Brady Cook",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Cook will likely be the Dolphins' backup quarterback behind Kyle McCord for the final two games of the regular season due to the absence of Malik Willis (groin), Barry Jackson of the Miami Herald reports.",
+   "date": "2026-12-28T23:10Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Kyle McCord",
    "pos": "QB",
    "status": "Active",
@@ -3854,14 +3862,6 @@
    "team": "Miami Dolphins",
    "player": "Alan Herron",
    "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-28T18:35Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Brady Cook",
-   "pos": "QB",
    "status": "Active",
    "detail": null,
    "date": "2026-12-28T18:35Z"
