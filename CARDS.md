@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T22:59Z
+Generated 2026-12-28T23:04Z
 
 ```
 
@@ -60,7 +60,7 @@ Generated 2026-12-28T22:59Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 43
+open: 45
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHS@-moneyline-away             Charleston Southern Buccaneers ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-moneyline-away         CHSO ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
@@ -95,6 +95,7 @@ open: 43
   2026-12-29T02:00  LEAN       2026-12-28-cbb-IW@ARIZ-total-over              Over 151.5 (-110)
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
+  2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
   2026-12-29T23:00  LEAN       2026-12-28-cbb-SYR@FSU-total-under             Under 156.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-28-cbb-DRKE@INST-total-over            Over 140.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-28-cbb-SIE@FAIR-total-under            Under 165.5 (-110)
@@ -103,6 +104,7 @@ open: 43
   2026-12-30T01:00  LEAN       2026-12-28-cbb-ORU@TCU-total-over              Over 152.5 (-115)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-UIC@MURR-total-under            Under 152.5 (-110)
   2026-12-30T02:00  LEAN       2026-12-28-cbb-SIU@ASU-total-under             Under 147.5 (-110)
+  2026-12-30T03:00  LEAN       2026-12-28-cbb-AFA@UTAH-total-under            Under 163.5 (-110)
   2026-12-30T03:00  LEAN       2026-12-28-cbb-SDST@NEV-total-over             Over 148.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.

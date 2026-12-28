@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T22:58:58.378856+00:00",
+ "fetched": "2026-12-28T23:03:26.706208+00:00",
  "n": 800,
  "rows": [
   {
@@ -1604,6 +1604,14 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Luke Schoonmaker",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-28T22:55Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Zacch Pickens",
    "pos": "DT",
    "status": "Active",
@@ -1689,14 +1697,6 @@
    "status": "Questionable",
    "detail": "Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports.",
    "date": "2026-12-28T05:06Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Luke Schoonmaker",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports.",
-   "date": "2026-12-28T03:22Z"
   },
   {
    "team": "Dallas Cowboys",

@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-28 22:58 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-28 23:03 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -39,7 +39,7 @@ Fetched 2026-12-28 22:58 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (back) is questionable to return to Friday's game against the Packers. |
 | Cincinnati Bengals | Chase Brown | RB | Out | Head coach Zac Taylor said Monday that the Bengals are going to take it day-to-day with Brown (ankle) ahead of Thursday night's game against the Ravens, Kelsey Conway of The Cincinnati Enquirer reports. |
 | Cincinnati Bengals | Colbie Young | WR | Out | out |
-| Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports. |
+| Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports. |

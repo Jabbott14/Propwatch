@@ -20481,6 +20481,25 @@
   "why_lean": "band C: weighted ROI below +20%"
  },
  {
+  "id": "2026-12-28-cbb-HARV@BRY-total-under",
+  "given": "2026-12-28T23:04Z",
+  "sport": "cbb",
+  "game": "HARV@BRY",
+  "kickoff": "2026-12-29T19:00:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 132.5 (-110)",
+  "line": 132.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +1, raw 4-1; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
+ },
+ {
   "id": "2026-12-28-cbb-SYR@FSU-total-under",
   "given": "2026-12-28T12:33Z",
   "sport": "cbb",
@@ -20694,6 +20713,25 @@
   "why_lean": "band C: weighted ROI below +20%",
   "final": "83-75",
   "units_pl": -1.0
+ },
+ {
+  "id": "2026-12-28-cbb-AFA@UTAH-total-under",
+  "given": "2026-12-28T23:04Z",
+  "sport": "cbb",
+  "game": "AFA@UTAH",
+  "kickoff": "2026-12-30T03:00:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 163.5 (-110)",
+  "line": 163.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +5.9, raw 1-0; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-28-cbb-SDST@NEV-total-over",
