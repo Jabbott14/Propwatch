@@ -183036,5 +183036,1466 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "dak prescott",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 287.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 267.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 257.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 266.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5293,
+    "pin_gap": 1.0,
+    "move_pts": 10.0
+   },
+   "early": {
+    "t": "2026-12-22T0112Z",
+    "line": 257.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 257.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 267.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 267.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "dak prescott",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -160,
+     "under": 122
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5867,
+    "juice_c": [
+     -24,
+     20
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0112Z",
+    "line": 1.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -160,
+    "res": "W",
+    "units": 0.625
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "trevor lawrence",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 141.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 257.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 252.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 257.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5127,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-22T0115Z",
+    "line": 252.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 252.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 257.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "trevor lawrence",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -190,
+     "under": 144
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 2000,
+    "fair_over": 0.6227,
+    "juice_c": [
+     -28,
+     22
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0115Z",
+    "line": 1.5,
+    "odds": {
+     "over": -160,
+     "under": 120
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -190,
+    "res": "W",
+    "units": 0.526
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "parker washington",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -110,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4779,
+    "td_open_odds": 120,
+    "td_move_pp": 6.9
+   },
+   "early": {
+    "t": "2026-12-22T0142Z",
+    "line": 0.5,
+    "odds": {
+     "over": 120,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 120,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "ceedee lamb",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 6.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5755,
+    "juice_c": [
+     -34,
+     24
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 6.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -172,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "josh cameron",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4895,
+    "juice_c": [
+     92,
+     -266
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 1.5,
+    "odds": {
+     "over": -210,
+     "under": 154
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -112,
+    "res": "W",
+    "units": 0.893
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "josh cameron",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 20.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 16.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 20.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 20.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "javonte williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "parker washington",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 5.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 3000,
+    "fair_over": 0.4483,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 4.5,
+    "odds": {
+     "over": -146,
+     "under": 110
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 5.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "jakobi meyers",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 3.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5625,
+    "juice_c": [
+     30,
+     -22
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 3.5,
+    "odds": {
+     "over": -174,
+     "under": 130
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "jakobi meyers",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 41.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 45.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 47.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 47.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5314,
+    "pin_gap": -2.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 47.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 47.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 45.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 45.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brenton strange",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5636,
+    "juice_c": [
+     -266,
+     270
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 2.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brenton strange",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 40.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 29.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 22.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 29.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5042,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 22.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 22.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 29.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "parker washington",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 80.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 73.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 79.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5084,
+    "pin_gap": 1.0,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 73.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 73.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 80.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 80.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "javonte williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4483,
+    "juice_c": [
+     23,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 2.5,
+    "odds": {
+     "over": -125,
+     "under": -106
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -130,
+    "res": "W",
+    "units": 0.769
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brian thomas jr",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 1.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     10,
+     -14
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brian thomas jr",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "ceedee lamb",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 72.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 87.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 85.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 85.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5242,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 85.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 85.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 87.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 87.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "bhayshul tuten",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 55.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 69.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 62.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 69.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5404,
+    "edge_pct": 1.87,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 62.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 62.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 69.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 69.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "javonte williams",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 42.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 57.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 52.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5263,
+    "pin_gap": 1.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-22T0152Z",
+    "line": 57.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 57.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "jk dobbins",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 79.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 31.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 29.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 31.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5148,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-22T0202Z",
+    "line": 29.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 29.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 31.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "nate boerkircher",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -188,
+     "under": 140
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-23T1508Z",
+    "line": 1.5,
+    "odds": {
+     "over": 182,
+     "under": -250
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "ryan flournoy",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 30.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 27.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 29.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5063,
+    "pin_gap": 1.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 27.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 27.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 30.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 30.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "ryan flournoy",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": -166,
+     "under": 124
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5936,
+    "juice_c": [
+     -22,
+     16
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1608Z",
+    "line": 2.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -166,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brevyn spannford",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 93.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 16.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5364,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T1908Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "brevyn spannford",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 2.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.6344,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T1908Z",
+    "line": 1.5,
+    "odds": {
+     "over": -210,
+     "under": 154
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -160,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 120,
+    "res": "W",
+    "units": 1.2
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "kavontae turpin",
+  "stat": "receptions",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 0.5,
+    "odds": {
+     "over": -144,
+     "under": 108
+    },
+    "open": 0.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5444,
+    "juice_c": [
+     22,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T2109Z",
+    "line": 0.5,
+    "odds": {
+     "over": -166,
+     "under": 124
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 108,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Jacksonville Jaguars @ Dallas Cowboys",
+  "player": "chris rodriguez jr",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-28T01:20:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-28T0119Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4873,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-26T1845Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
