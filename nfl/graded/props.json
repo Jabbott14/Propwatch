@@ -180128,5 +180128,2913 @@
     "units": 0.885
    }
   }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "cam ward",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 225.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 235.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 225.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 239.5,
+    "pin_lim": 500,
+    "fair_over": 0.5021,
+    "pin_gap": -4.0,
+    "move_pts": 10.0
+   },
+   "early": {
+    "t": "2026-12-23T0006Z",
+    "line": 229.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 225.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 4.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 229.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0,
+    "clv": 6.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 235.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 235.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "fernando mendoza",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 241.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 231.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 210.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 231.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5073,
+    "move_pts": 21.0
+   },
+   "early": {
+    "t": "2026-12-23T0006Z",
+    "line": 210.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 210.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 231.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "cam ward",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 15.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 14.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T0006Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "fernando mendoza",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 500,
+    "fair_over": 0.5063,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-23T0006Z",
+    "line": 13.5,
+    "odds": {
+     "over": -146,
+     "under": 112
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -32,
+     226
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -146,
+    "res": "W",
+    "units": 0.685,
+    "clv": 6.0,
+    "clv_pct": -6.3
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "tony pollard",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 44.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 15.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 14.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 14.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "ashton jeanty",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 56.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 33.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 26.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 35.5,
+    "pin_lim": 500,
+    "fair_over": 0.4822,
+    "pin_gap": -2.0,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 26.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 26.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 33.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 33.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "brock bowers",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 99.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 81.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 71.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 82.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4916,
+    "pin_gap": -1.0,
+    "move_pts": 10.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 71.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 71.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 81.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 81.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "tre tucker",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 28.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 36.5,
+    "pin_lim": 500,
+    "fair_over": 0.5536,
+    "edge_pct": 4.36,
+    "move_pts": 8.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 28.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 28.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "brock bowers",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 6.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 5.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 6.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4852,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 5.5,
+    "odds": {
+     "over": -122,
+     "under": -106
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 6.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "tre tucker",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": -140,
+     "under": 106
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.5625,
+    "juice_c": [
+     -246,
+     246
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 2.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -140,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "tony pollard",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 51.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 91.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 85.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 90.5,
+    "pin_lim": 500,
+    "fair_over": 0.4979,
+    "pin_gap": 1.0,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 85.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 85.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 91.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 91.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "ashton jeanty",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 101.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 47.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 43.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 46.5,
+    "pin_lim": 500,
+    "fair_over": 0.5343,
+    "pin_gap": 1.0,
+    "move_pts": 4.0
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 43.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 43.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 47.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 47.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "jack bech",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 0.5,
+    "odds": {
+     "over": 400,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 550,
+    "td_move_pp": 4.6
+   },
+   "early": {
+    "t": "2026-12-23T0106Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 550,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 400,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "ashton jeanty",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 3.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.585,
+    "juice_c": [
+     -36,
+     226
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1308Z",
+    "line": 3.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -158,
+    "res": "W",
+    "units": 0.633
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "tony pollard",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 3.5,
+    "odds": {
+     "over": 144,
+     "under": -194
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 500,
+    "fair_over": 0.38,
+    "juice_c": [
+     10,
+     -14
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1708Z",
+    "line": 3.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -194,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "xavier restrepo",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 30.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 49.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 52.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 52.5,
+    "pin_lim": 500,
+    "fair_over": 0.4382,
+    "pin_gap": -3.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-26T0432Z",
+    "line": 52.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 52.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 49.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 49.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "elic ayomanor",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 42.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 51.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 51.5,
+    "pin_lim": 500,
+    "fair_over": 0.5127,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-26T0432Z",
+    "line": 51.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 51.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 53.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "gunnar helm",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 4.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 500,
+    "fair_over": 0.4222,
+    "juice_c": [
+     12,
+     -16
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T1742Z",
+    "line": 4.5,
+    "odds": {
+     "over": 100,
+     "under": -132
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 4.5,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "gunnar helm",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 36.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 37.5,
+    "pin_lim": 500,
+    "fair_over": 0.5021,
+    "pin_gap": -1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-26T1742Z",
+    "line": 35.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "daniel bellinger",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5404,
+    "juice_c": [
+     8,
+     -206
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T1855Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "daniel bellinger",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 500,
+    "fair_over": 0.5063,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-26T1855Z",
+    "line": 9.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 9.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "calvin ridley",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 2.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.4033,
+    "juice_c": [
+     -10,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T1855Z",
+    "line": 2.5,
+    "odds": {
+     "over": 144,
+     "under": -194
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 134,
+    "res": "W",
+    "units": 1.34
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "calvin ridley",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 101.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 27.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 25.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 27.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-26T1855Z",
+    "line": 25.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 25.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 27.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "jalen nailor",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 500,
+    "fair_over": 0.4737,
+    "pin_gap": -2.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-26T1956Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "jalen nailor",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 1.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4364,
+    "juice_c": [
+     234,
+     -40
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T1956Z",
+    "line": 1.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "ian thomas",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 65.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 5.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-27T1544Z",
+    "line": 8.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 9.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "clv": 3.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 5.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "player": "ian thomas",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "week": 16,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": 0.5,
+    "odds": {
+     "over": -225,
+     "under": 164
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-27T1544Z",
+    "line": 1.5,
+    "odds": {
+     "over": 172,
+     "under": -235
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     38,
+     -55
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -235,
+    "res": "L",
+    "units": -1.0,
+    "clv": 1.0,
+    "clv_pct": -32.3
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 0.5,
+    "odds": 164,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "jordan watkins",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 0.5,
+    "odds": {
+     "over": 460,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1000,
+    "td_move_pp": 8.8
+   },
+   "early": {
+    "t": "2026-12-22T1605Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1000,
+    "td_move_pp": 3.4
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 460,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "kyle juszczyk",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1000,
+    "td_move_pp": 5.2
+   },
+   "early": {
+    "t": "2026-12-22T1605Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1200,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1000,
+    "td_move_pp": -1.4
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 600,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "demarcus robinson",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 0.5,
+    "odds": {
+     "over": 600,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "td_open_odds": 1400,
+    "td_move_pp": 7.6
+   },
+   "early": {
+    "t": "2026-12-22T1605Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1100,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1400,
+    "td_move_pp": 1.7
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 600,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "brock purdy",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -122,
+     "under": -106
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5157,
+    "juice_c": [
+     18,
+     -212
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "patrick mahomes",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -128
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4707,
+    "juice_c": [
+     -212,
+     18
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 1.5,
+    "odds": {
+     "over": 114,
+     "under": -152
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "brock purdy",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 206.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 253.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 259.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 255.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4616,
+    "pin_gap": -2.0,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 259.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 259.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 253.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 253.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "noah gray",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 19.5,
+    "calls": {
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 15.5,
+    "pin_lim": 500,
+    "fair_over": 0.4937,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 19.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 19.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 15.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "rashee rice",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 56.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 37.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 36.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 37.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5355,
+    "edge_pct": 0.95,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 36.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 36.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "noah gray",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5795,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 2.5,
+    "odds": {
+     "over": 140,
+     "under": -188
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 128,
+    "res": "W",
+    "units": 1.28
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "george kittle",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 27.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 68.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 51.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 67.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5052,
+    "pin_gap": 1.0,
+    "move_pts": 17.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 51.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 51.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 68.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 68.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "george kittle",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 5.5,
+    "odds": {
+     "over": -118,
+     "under": -112
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4895,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 4.5,
+    "odds": {
+     "over": 126,
+     "under": -168
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 5.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "christian mccaffrey",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 27.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 42.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 37.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 42.5,
+    "pin_lim": 1000,
+    "fair_over": 0.519,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 37.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 37.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 42.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "christian mccaffrey",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_move": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5199,
+    "edge_pct": 2.97,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 3.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "kenneth walker iii",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 16.5,
+    "pin_lim": 500,
+    "fair_over": 0.5105,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "kenneth walker iii",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 65.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 76.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 83.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 77.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4779,
+    "pin_gap": -1.0,
+    "move_pts": -7.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 83.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 83.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 76.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 76.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "patrick mahomes",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 13.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 11.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 11.5,
+    "pin_lim": 500,
+    "fair_over": 0.5272,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 11.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 11.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "kaelon black",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 10.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 29.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 26.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 27.5,
+    "pin_lim": 500,
+    "fair_over": 0.5,
+    "pin_gap": 2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 26.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 26.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 29.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 29.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "christian mccaffrey",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 20.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 58.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 53.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 58.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 53.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 53.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 58.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "brock purdy",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.5157,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "emmett johnson",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 24.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 8.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 500,
+    "fair_over": 0.4822,
+    "pin_gap": -1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-22T1705Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "emmett johnson",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4263,
+    "juice_c": [
+     -26,
+     36
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1508Z",
+    "line": 1.5,
+    "odds": {
+     "over": 118,
+     "under": -158
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -26,
+     36
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18,
+    "clv": 0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 118,
+    "res": "W",
+    "units": 1.18
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "xavier worthy",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4189,
+    "juice_c": [
+     -10,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T1508Z",
+    "line": 1.5,
+    "odds": {
+     "over": 140,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "keenan allen",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 79.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 44.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 38.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 46.5,
+    "pin_lim": 500,
+    "fair_over": 0.4758,
+    "pin_gap": -2.0,
+    "move_pts": 6.0
+   },
+   "early": {
+    "t": "2026-12-25T2233Z",
+    "line": 38.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 38.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 44.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 44.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "keenan allen",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 500,
+    "fair_over": 0.4937,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-25T2233Z",
+    "line": 4.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": 120,
+    "res": "W",
+    "units": 1.2,
+    "clv": 0.0,
+    "clv_pct": 5.0
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "demarcus robinson",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 1.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5169,
+    "juice_c": [
+     16,
+     -12
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T0317Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -114,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "jordan watkins",
+  "stat": "receptions",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 2.5,
+    "odds": {
+     "over": 114,
+     "under": -152
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 2.5,
+    "pin_lim": 500,
+    "fair_over": 0.4596,
+    "juice_c": [
+     222,
+     -30
+    ]
+   },
+   "early": {
+    "t": "2026-12-26T0317Z",
+    "line": 2.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 2.5,
+    "odds": -152,
+    "res": "W",
+    "units": 0.658
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "demarcus robinson",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 74.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 16.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 19.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 19.5,
+    "pin_lim": 500,
+    "fair_over": 0.4616,
+    "pin_gap": -3.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-26T0317Z",
+    "line": 19.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 19.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 16.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 16.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "jordan watkins",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 32.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 31.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 31.5,
+    "pin_lim": 500,
+    "fair_over": 0.5042,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-26T0317Z",
+    "line": 31.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 31.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 32.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 32.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "player": "kyle juszczyk",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "week": 16,
+  "actual": -1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-27T0602Z",
+    "line": 6.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
