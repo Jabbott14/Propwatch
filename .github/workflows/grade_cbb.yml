@@ -1750,6 +1750,10 @@ jobs:
                             f"  exp {r.get('expected_pct')}  edge {r.get('edge_pts')}"
                             f"  roi {r['roi_pct']}  clv {r.get('clv_avg', '-')}  {r['proposal']}")
           PY
+      - name: pre-declared tests
+        # 2026-12-28: TEST 1 was recomputed by hand in every weekly review; it is arithmetic, so it runs here.
+        continue-on-error: true
+        run: python3 cbb/predeclared.py
       - name: commit
         run: |
           git config user.name propwatch
@@ -1760,5 +1764,5 @@ jobs:
           # history_guard (2026-12-24): a finished game's graded result must not move on its own
           # (12-23: 11 games re-graded off a frozen line, nobody alerted). Commit anyway, then go RED.
           HG=0; HG_NAME=cbb python3 history_guard.py cbb/graded/games.json || HG=$?
-          bash ci_push.sh "grade-cbb $(date -u +%FT%TZ)" "" "" cbb/graded cbb/SCORECARD.md cbb/BOARD.md data/_history_guard_cbb.json || exit 1
+          bash ci_push.sh "grade-cbb $(date -u +%FT%TZ)" "" "" cbb/graded cbb/SCORECARD.md cbb/BOARD.md cbb/PREDECLARED.md data/_history_guard_cbb.json || exit 1
           exit $HG
