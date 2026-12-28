@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T21:35Z
+Generated 2026-12-28T21:37Z
 
 ```
 
@@ -60,17 +60,20 @@ Generated 2026-12-28T21:35Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 26
+open: 36
   !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens kicked off 2026-12-28T01:20 and is still open
   !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott kicked off 2026-12-28T01:20 and is still open
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens George Pickens Over 72.5 Receiving Yds (-113)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott Dak Prescott Over 12.5 Rushing Yds (-113)
+  2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-moneyline-away         CHSO ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-JKST@MISS-total-under           Under 140.5 (-105)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-WEBB@UK-total-under             Under 147.5 (-110)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-CAMP@MSST-total-under           Under 153.5 (-105)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-MVSU@TTU-total-under            Under 134.5 (-114)
+  2026-12-29T00:30  LEAN       2026-12-28-cbb-STET@CARK-total-under           Under 156.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-ULM@OKLA-total-under            Under 142.5 (-105)
+  2026-12-29T01:00  LEAN       2026-12-28-cbb-UWF@TARL-total-under            Under 139.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-WSU@LSU-total-under             Under 152.5 (-110)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  PIN-GAP    2026-12-28-nfl-NYG@DET-spread-home             Detroit Lions -6.5 (-112)
@@ -88,7 +91,14 @@ open: 26
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T23:00  LEAN       2026-12-28-cbb-SYR@FSU-total-under             Under 156.5 (-115)
+  2026-12-30T00:00  LEAN       2026-12-28-cbb-DRKE@INST-total-over            Over 140.5 (-115)
+  2026-12-30T00:00  LEAN       2026-12-28-cbb-SIE@FAIR-total-under            Under 165.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NCST@MIA-total-under            Under 155.5 (-114)
+  2026-12-30T01:00  LEAN       2026-12-28-cbb-NEOM@KSU-total-over             Over 149.5 (-115)
+  2026-12-30T01:00  LEAN       2026-12-28-cbb-ORU@TCU-total-over              Over 152.5 (-115)
+  2026-12-30T01:00  LEAN       2026-12-28-cbb-UIC@MURR-total-under            Under 152.5 (-110)
+  2026-12-30T02:00  LEAN       2026-12-28-cbb-SIU@ASU-total-under             Under 147.5 (-110)
+  2026-12-30T03:00  LEAN       2026-12-28-cbb-SDST@NEV-total-over             Over 148.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
