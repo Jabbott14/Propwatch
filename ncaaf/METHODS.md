@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2026-12-28 21:35 UTC by `methods.py` from 104 graded games. No Claude session.
+Generated 2026-12-28 21:37 UTC by `methods.py` from 104 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -8,7 +8,7 @@ Generated 2026-12-28 21:35 UTC by `methods.py` from 104 graded games. No Claude 
 
 LEAD = 30+ forward bets, profitable, last 20 not losing. COOLING = profitable, last 20 losing. TRIAL = under 30 bets. BENCH = 30+ and losing.
 
-99 methods are ranked side by side, so a few will look good by luck.
+100 methods are ranked side by side, so a few will look good by luck.
 
 ## PROVEN SO FAR (7)
 
@@ -22,7 +22,7 @@ LEAD = 30+ forward bets, profitable, last 20 not losing. COOLING = profitable, l
 | 6 | spread | `pin_move` | Pinnacle moved this way | 39-33 (+2.7%) | -3.1u COOLING | 0-0 | 0-0 | 0-0 | 2026-11-21 |
 | 7 | total | `money_level` | majority of the money | 55-49 (+1.1%) | +6.8u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
 
-## TRIAL (72)
+## TRIAL (73)
 
 | # | market | method | needs | forward | last 20 | backtest | taken first | taken late | since |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,90 +34,91 @@ LEAD = 30+ forward bets, profitable, last 20 not losing. COOLING = profitable, l
 | 13 | moneyline | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 10-18 (-4.1%) | +1.8u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
 | 14 | total | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 33-17 (+26.8%) | 0-0 | 0-0 | 2026-12-27 |
 | 15 | moneyline | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 12-6 (+45.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 16 | spread | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 8-1 (+68.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 17 | spread | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 8-1 (+68.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 18 | total | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 16-7 (+33.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 19 | total | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 16-8 (+28.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 20 | total | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 17-9 (+25.5%) | 0-0 | 0-0 | 2026-12-27 |
-| 21 | moneyline | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 32-19 (+14.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 22 | moneyline | `with_public_85_100` | 85-100% of tickets on this side | 0-0 | +0.0u | 64-13 (+10.6%) | 0-0 | 0-0 | 2026-12-27 |
-| 23 | moneyline | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 76-21 (+8.6%) | 0-0 | 0-0 | 2026-12-27 |
-| 24 | spread | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 17-11 (+15.6%) | 0-0 | 0-0 | 2026-12-27 |
-| 25 | spread | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 26-19 (+11.2%) | 0-0 | 0-0 | 2026-12-27 |
-| 26 | moneyline | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 73-21 (+6.4%) | 0-0 | 0-0 | 2026-12-27 |
-| 27 | total | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 13-9 (+12.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 28 | moneyline | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 3-0 (+74.6%) | 0-0 | 0-0 | 2026-12-27 |
-| 29 | moneyline | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 3-4 (+32.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 30 | spread | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 33-27 (+4.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 31 | moneyline | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 4-6 (+19.0%) | 0-0 | 0-0 | 2026-12-27 |
-| 32 | total | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 4-2 (+28.7%) | 0-0 | 0-0 | 2026-12-27 |
-| 33 | spread | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 26-21 (+4.5%) | 0-0 | 0-0 | 2026-12-27 |
-| 34 | moneyline | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 8-9 (+6.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 35 | moneyline | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 2-1 (+32.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 36 | spread | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 16-14 (+1.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 37 | total | `fade_public_85_100` | 85-100% of tickets on the other side | 0-0 | +0.0u | 2-1 (+28.4%) | 0-0 | 0-0 | 2026-12-27 |
-| 38 | total | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 4-3 (+10.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 39 | moneyline | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 5-9 (+0.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 40 | spread | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 10-9 (-1.2%) | 0-0 | 0-0 | 2026-12-27 |
-| 41 | moneyline | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 1-1 (+0.0%) | 0-0 | 0-0 | 2026-12-27 |
-| 42 | moneyline | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 1-1 (-2.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 44 | total | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 16-16 (-4.5%) | 0-0 | 0-0 | 2026-12-27 |
-| 49 | total | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 16-16 (-4.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 50 | moneyline | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 10-19 (-7.4%) | 0-0 | 0-0 | 2026-12-27 |
-| 51 | spread | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 9-10 (-9.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 52 | moneyline | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 7-16 (-9.0%) | 0-0 | 0-0 | 2026-12-27 |
-| 53 | spread | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 3-4 (-18.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 54 | total | `with_public_85_100` | 85-100% of tickets on this side | 0-0 | +0.0u | 1-2 (-34.6%) | 0-0 | 0-0 | 2026-12-27 |
-| 55 | moneyline | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 9-8 (-12.5%) | 0-0 | 0-0 | 2026-12-27 |
-| 56 | moneyline | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 1-2 (-40.0%) | 0-0 | 0-0 | 2026-12-27 |
-| 57 | total | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 10-12 (-12.4%) | 0-0 | 0-0 | 2026-12-27 |
-| 58 | spread | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 14-16 (-11.3%) | 0-0 | 0-0 | 2026-12-27 |
-| 59 | total | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 30-34 (-10.2%) | 0-0 | 0-0 | 2026-12-27 |
-| 60 | spread | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 5-7 (-21.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 61 | spread | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 6-9 (-23.5%) | 0-0 | 0-0 | 2026-12-27 |
-| 62 | total | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 9-13 (-21.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 63 | total | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 23-29 (-15.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 64 | spread | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 1-4 (-61.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 65 | moneyline | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 0-3 (-100.0%) | 0-0 | 0-0 | 2026-12-27 |
-| 66 | spread | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 10-15 (-23.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 67 | spread | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 19-26 (-19.2%) | 0-0 | 0-0 | 2026-12-27 |
-| 68 | total | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 8-16 (-36.1%) | 0-0 | 0-0 | 2026-12-27 |
-| 69 | total | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 7-16 (-41.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 70 | spread | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 1-8 (-79.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 71 | total | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 9-20 (-40.9%) | 0-0 | 0-0 | 2026-12-27 |
-| 72 | moneyline | `fade_public_85_100` | 85-100% of tickets on the other side | 0-0 | +0.0u | 13-64 (-33.7%) | 0-0 | 0-0 | 2026-12-27 |
-| 73 | total | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 3-14 (-66.8%) | 0-0 | 0-0 | 2026-12-27 |
-| 74 | spread | `fade_public_65` | 65%+ of tickets on the other side | 1-1 (-9.0%) | -0.2u | 10-16 (-27.8%) | 0-0 | 0-0 | 2026-12-13 |
-| 75 | total | `rlm_quiet` | line moved toward the low-ticket, low-money side | 13-14 (-7.4%) | -2.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 76 | moneyline | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 7-20 (-9.1%) | +0.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 77 | total | `consensus_gap` | FanDuel better than the other books | 6-9 (-23.7%) | -3.5u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 78 | spread | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 6-9 (-24.4%) | -3.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 79 | moneyline | `old_strong` | 3 of the 5 original signals | 2-6 (-40.8%) | -3.3u | 3-5 (+16.2%) | 0-0 | 0-0 | 2026-12-03 |
-| 80 | total | `old_strong` | 3 of the 5 original signals | 0-5 (-100.0%) | -5.0u | 5-8 (-25.6%) | 0-0 | 0-0 | 2026-12-03 |
-| 81 | moneyline | `fade_public_65` | 65%+ of tickets on the other side | 5-17 (-41.0%) | -7.0u | 16-59 (-25.0%) | 0-0 | 0-0 | 2026-12-13 |
-| 82 | total | `fade_public_65` | 65%+ of tickets on the other side | 2-10 (-67.9%) | -8.2u | 15-23 (-24.5%) | 0-0 | 0-0 | 2026-12-13 |
-| 83 | total | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 3-16 (-69.7%) | -13.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 84 | total | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 1-14 (-87.6%) | -13.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 16 | total | `mined_bigger_bets_other_side` | ticket % 10+ points above money %; Pinnacle at its highest limit | 0-0 | +0.0u | 26-13 (+28.0%) | 0-0 | 0-0 | 2026-12-28 |
+| 17 | spread | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 8-1 (+68.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 18 | spread | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 8-1 (+68.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 19 | total | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 16-7 (+33.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 20 | total | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 16-8 (+28.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 21 | total | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 17-9 (+25.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 22 | moneyline | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 32-19 (+14.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 23 | moneyline | `with_public_85_100` | 85-100% of tickets on this side | 0-0 | +0.0u | 64-13 (+10.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 24 | moneyline | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 76-21 (+8.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 25 | spread | `public_65` | 65%+ of tickets on this side | 0-0 | +0.0u | 17-11 (+15.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 26 | spread | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 26-19 (+11.2%) | 0-0 | 0-0 | 2026-12-27 |
+| 27 | moneyline | `public_75` | 75%+ of tickets on this side | 0-0 | +0.0u | 73-21 (+6.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 28 | total | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 13-9 (+12.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 29 | moneyline | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 3-0 (+74.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 30 | moneyline | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 3-4 (+32.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 31 | spread | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 33-27 (+4.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 32 | moneyline | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 4-6 (+19.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 33 | total | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 4-2 (+28.7%) | 0-0 | 0-0 | 2026-12-27 |
+| 34 | spread | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 26-21 (+4.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 35 | moneyline | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 8-9 (+6.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 36 | moneyline | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 2-1 (+32.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 37 | spread | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 16-14 (+1.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 38 | total | `fade_public_85_100` | 85-100% of tickets on the other side | 0-0 | +0.0u | 2-1 (+28.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 39 | total | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 4-3 (+10.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 40 | moneyline | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 5-9 (+0.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 41 | spread | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 10-9 (-1.2%) | 0-0 | 0-0 | 2026-12-27 |
+| 42 | moneyline | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 1-1 (+0.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 43 | moneyline | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 1-1 (-2.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 45 | total | `with_public_50_59` | 50-59% of tickets on this side | 0-0 | +0.0u | 16-16 (-4.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 50 | total | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 16-16 (-4.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 51 | moneyline | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 10-19 (-7.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 52 | spread | `with_public_65_74` | 65-74% of tickets on this side | 0-0 | +0.0u | 9-10 (-9.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 53 | moneyline | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 7-16 (-9.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 54 | spread | `justin_fade+line+pin` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 3-4 (-18.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 55 | total | `with_public_85_100` | 85-100% of tickets on this side | 0-0 | +0.0u | 1-2 (-34.6%) | 0-0 | 0-0 | 2026-12-27 |
+| 56 | moneyline | `with_public_75_84` | 75-84% of tickets on this side | 0-0 | +0.0u | 9-8 (-12.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 57 | moneyline | `with_public_60_64` | 60-64% of tickets on this side | 0-0 | +0.0u | 1-2 (-40.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 58 | total | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 10-12 (-12.4%) | 0-0 | 0-0 | 2026-12-27 |
+| 59 | spread | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 14-16 (-11.3%) | 0-0 | 0-0 | 2026-12-27 |
+| 60 | total | `pin_holding` | Pinnacle moved this way; Pinnacle's move is holding | 0-0 | +0.0u | 30-34 (-10.2%) | 0-0 | 0-0 | 2026-12-27 |
+| 61 | spread | `justin_fade+line` | public (60%+ tickets and money) on the other side; FanDuel moved this way | 0-0 | +0.0u | 5-7 (-21.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 62 | spread | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 6-9 (-23.5%) | 0-0 | 0-0 | 2026-12-27 |
+| 63 | total | `fade_public_60_64` | 60-64% of tickets on the other side | 0-0 | +0.0u | 9-13 (-21.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 64 | total | `pin_holding+good_number` | Pinnacle moved this way; Pinnacle's move is holding; FanDuel no worse than Pinnacle | 0-0 | +0.0u | 23-29 (-15.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 65 | spread | `justin_fade+line+pin+limit` | public (60%+ tickets and money) on the other side; FanDuel moved this way; Pinnacle moved this way; Pinnacle's move is holding; Pinnacle at full limit | 0-0 | +0.0u | 1-4 (-61.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 66 | moneyline | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 0-3 (-100.0%) | 0-0 | 0-0 | 2026-12-27 |
+| 67 | spread | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 10-15 (-23.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 68 | spread | `fade_public_50_59` | 50-59% of tickets on the other side | 0-0 | +0.0u | 19-26 (-19.2%) | 0-0 | 0-0 | 2026-12-27 |
+| 69 | total | `fade_public_65_74` | 65-74% of tickets on the other side | 0-0 | +0.0u | 8-16 (-36.1%) | 0-0 | 0-0 | 2026-12-27 |
+| 70 | total | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 7-16 (-41.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 71 | spread | `fade_public_75_84` | 75-84% of tickets on the other side | 0-0 | +0.0u | 1-8 (-79.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 72 | total | `justin_quiet_money` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way | 0-0 | +0.0u | 9-20 (-40.9%) | 0-0 | 0-0 | 2026-12-27 |
+| 73 | moneyline | `fade_public_85_100` | 85-100% of tickets on the other side | 0-0 | +0.0u | 13-64 (-33.7%) | 0-0 | 0-0 | 2026-12-27 |
+| 74 | total | `justin_quiet_money+pin` | under 50% of tickets on this side; money % above ticket %; FanDuel moved this way; Pinnacle moved this way | 0-0 | +0.0u | 3-14 (-66.8%) | 0-0 | 0-0 | 2026-12-27 |
+| 75 | spread | `fade_public_65` | 65%+ of tickets on the other side | 1-1 (-9.0%) | -0.2u | 10-16 (-27.8%) | 0-0 | 0-0 | 2026-12-13 |
+| 76 | total | `rlm_quiet` | line moved toward the low-ticket, low-money side | 13-14 (-7.4%) | -2.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 77 | moneyline | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 7-20 (-9.1%) | +0.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 78 | total | `consensus_gap` | FanDuel better than the other books | 6-9 (-23.7%) | -3.5u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 79 | spread | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 6-9 (-24.4%) | -3.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 80 | moneyline | `old_strong` | 3 of the 5 original signals | 2-6 (-40.8%) | -3.3u | 3-5 (+16.2%) | 0-0 | 0-0 | 2026-12-03 |
+| 81 | total | `old_strong` | 3 of the 5 original signals | 0-5 (-100.0%) | -5.0u | 5-8 (-25.6%) | 0-0 | 0-0 | 2026-12-03 |
+| 82 | moneyline | `fade_public_65` | 65%+ of tickets on the other side | 5-17 (-41.0%) | -7.0u | 16-59 (-25.0%) | 0-0 | 0-0 | 2026-12-13 |
+| 83 | total | `fade_public_65` | 65%+ of tickets on the other side | 2-10 (-67.9%) | -8.2u | 15-23 (-24.5%) | 0-0 | 0-0 | 2026-12-13 |
+| 84 | total | `rlm_ratio` | FanDuel moved against the public, bigger money on this side | 3-16 (-69.7%) | -13.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 85 | total | `pin_rlm` | Pinnacle moved against the public, bigger money on this side | 1-14 (-87.6%) | -13.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
 
 ## BENCH (15)
 
 | # | market | method | needs | forward | last 20 | backtest | taken first | taken late | since |
 |---|---|---|---|---|---|---|---|---|---|
-| 85 | spread | `sharp_gap` | money % above ticket % | 54-49 (-0.2%) | -3.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 86 | spread | `money_moving` | money shifting this way | 54-49 (-0.2%) | -3.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 87 | spread | `money_delta` | big money swing this way | 21-20 (-2.8%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 88 | spread | `pin_value` | FanDuel's number better than Pinnacle's | 26-24 (-3.2%) | +0.5u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 89 | moneyline | `follow_move` | FanDuel moved this way | 62-38 (-3.5%) | +1.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 90 | moneyline | `money_delta` | big money swing this way | 11-28 (-13.3%) | +1.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 91 | total | `money_moving` | money shifting this way | 48-55 (-11.0%) | -4.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 92 | total | `sharp_gap` | money % above ticket % | 48-55 (-11.1%) | -4.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 93 | total | `pin_move` | Pinnacle moved this way | 32-38 (-12.4%) | -2.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 94 | moneyline | `consensus_gap` | FanDuel better than the other books | 26-30 (-14.6%) | -6.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 95 | total | `pin_value` | FanDuel's number better than Pinnacle's | 20-25 (-15.7%) | -4.9u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 96 | total | `follow_move` | FanDuel moved this way | 40-51 (-15.8%) | -4.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 97 | moneyline | `sharp_gap` | money % above ticket % | 31-67 (-21.4%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 98 | total | `money_delta` | big money swing this way | 15-25 (-28.3%) | -6.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
-| 99 | moneyline | `money_moving` | money shifting this way | 35-64 (-22.6%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 86 | spread | `sharp_gap` | money % above ticket % | 54-49 (-0.2%) | -3.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 87 | spread | `money_moving` | money shifting this way | 54-49 (-0.2%) | -3.1u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 88 | spread | `money_delta` | big money swing this way | 21-20 (-2.8%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 89 | spread | `pin_value` | FanDuel's number better than Pinnacle's | 26-24 (-3.2%) | +0.5u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 90 | moneyline | `follow_move` | FanDuel moved this way | 62-38 (-3.5%) | +1.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 91 | moneyline | `money_delta` | big money swing this way | 11-28 (-13.3%) | +1.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 92 | total | `money_moving` | money shifting this way | 48-55 (-11.0%) | -4.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 93 | total | `sharp_gap` | money % above ticket % | 48-55 (-11.1%) | -4.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 94 | total | `pin_move` | Pinnacle moved this way | 32-38 (-12.4%) | -2.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 95 | moneyline | `consensus_gap` | FanDuel better than the other books | 26-30 (-14.6%) | -6.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 96 | total | `pin_value` | FanDuel's number better than Pinnacle's | 20-25 (-15.7%) | -4.9u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 97 | total | `follow_move` | FanDuel moved this way | 40-51 (-15.8%) | -4.6u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 98 | moneyline | `sharp_gap` | money % above ticket % | 31-67 (-21.4%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 99 | total | `money_delta` | big money swing this way | 15-25 (-28.3%) | -6.7u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
+| 100 | moneyline | `money_moving` | money shifting this way | 35-64 (-22.6%) | -1.2u | 0-0 | 0-0 | 0-0 | 2026-11-21 |
 
 ## Public ticket ranges: following the public
 
@@ -215,24 +216,24 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-28T22:00 | DUKE@ARI | Duke Blue Devils ML +385 | `pin_value` 3-11 (+18.1%) | fade_public_85_100, fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers ML +120 | `rlm_quiet` 8-16 (-3.9%) | rlm_ratio, justin_quiet_money, justin_fade+line, fade_public_85_100, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | TRIAL | 2027-01-01T21:00 | BYU@UGA | BYU Cougars ML +640 | `rlm_quiet` 8-16 (-3.9%) | rlm_ratio, justin_quiet_money, justin_fade+line, fade_public_85_100, fade_public_65, follow_move, consensus_gap, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-28T22:00 | DUKE@ARI | Under 50.5 (-108) | `mined_bigger_bets_other_side` 0-0 | fade_public_50_59, pin_holding, pin_holding+good_number, pin_move, pin_value | yes |
+| TRIAL | 2026-12-30T02:00 | HOU@ORE | Under 59.5 (-105) | `mined_bigger_bets_other_side` 0-0 | with_public_50_59 | yes |
+| TRIAL | 2026-12-30T16:30 | LOU@AUB | Under 49.5 (-110) | `mined_bigger_bets_other_side` 0-0 | justin_fade+line+pin, justin_fade+line, pin_holding, fade_public_60_64, rlm_quiet, old_strong, pin_move, follow_move | yes |
+| TRIAL | 2027-01-02T01:00 | TEX@WF | Over 46.5 (-110) | `mined_bigger_bets_other_side` 0-0 | with_public_50_59, pin_value | yes |
+| TRIAL | 2027-01-02T20:30 | MEM@LT | Under 55.5 (-114) | `mined_bigger_bets_other_side` 0-0 | with_public_50_59, pin_holding, pin_move, follow_move | yes |
 | TRIAL | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -156 | `with_public_85_100` 0-0 | public_65, public_75 | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison ML -400 | `with_public_85_100` 0-0 | public_65, public_75 | yes |
 | TRIAL | 2026-12-29T22:30 | OKST@CLEM | Oklahoma State Cowboys +2.5 (-105) | `with_public_50_59` 0-0 | - | yes |
 | TRIAL | 2026-12-29T22:30 | OKST@CLEM | Oklahoma State Cowboys ML +118 | `fade_public_75_84` 0-0 | fade_public_65, money_delta | yes |
 | TRIAL | 2027-01-02T17:00 | OU@WIS | Under 37.5 (-110) | `fade_public_85_100` 0-0 | fade_public_65 | yes |
-| TRIAL | 2026-12-30T16:30 | LOU@AUB | Under 49.5 (-110) | `justin_fade+line+pin` 0-0 | justin_fade+line, pin_holding, fade_public_60_64, rlm_quiet, old_strong, pin_move, follow_move | yes |
 | TRIAL | 2026-12-30T20:00 | PSU@UK | Under 44.5 (-105) | `justin_fade+line+pin` 0-0 | justin_fade+line, pin_holding, fade_public_65_74, justin_quiet_money, justin_quiet_money+pin, rlm_quiet, old_strong, fade_public_65, money_moving, sharp_gap, pin_move, follow_move, money_delta | yes |
 | TRIAL | 2027-01-01T00:30 | BAY@MIZ | Under 42.5 (-110) | `justin_fade+line+pin` 0-0 | justin_fade+line, fade_public_75_84, rlm_quiet, old_strong, fade_public_65, pin_move, follow_move | yes |
 | TRIAL | 2026-12-28T22:00 | DUKE@ARI | Duke Blue Devils +12.5 (-110) | `fade_public_65_74` 0-0 | fade_public_65 | yes |
 | TRIAL | 2026-12-30T20:00 | PSU@UK | Penn State Nittany Lions +4.5 (-110) | `fade_public_65_74` 0-0 | fade_public_65 | yes |
 | TRIAL | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers +2.5 (-106) | `fade_public_65_74` 0-0 | fade_public_65 | yes |
 | TRIAL | 2026-12-31T20:45 | USC@MISS | USC Trojans ML -113 | `with_public_50_59` 0-0 | consensus_gap | yes |
-| TRIAL | 2026-12-30T02:00 | HOU@ORE | Under 59.5 (-105) | `with_public_50_59` 0-0 | - | yes |
 | TRIAL | 2026-12-31T00:30 | MIA@UTAH | Under 59.5 (-110) | `with_public_50_59` 0-0 | - | yes |
 | TRIAL | 2026-12-31T20:45 | USC@MISS | Under 66.5 (-115) | `with_public_50_59` 0-0 | - | yes |
-| TRIAL | 2027-01-02T01:00 | TEX@WF | Over 46.5 (-110) | `with_public_50_59` 0-0 | pin_value | yes |
-| TRIAL | 2027-01-02T20:30 | MEM@LT | Under 55.5 (-114) | `with_public_50_59` 0-0 | pin_holding, pin_move, follow_move | yes |
-| TRIAL | 2026-12-28T22:00 | DUKE@ARI | Under 50.5 (-108) | `fade_public_50_59` 0-0 | pin_holding, pin_holding+good_number, pin_move, pin_value | yes |
 | TRIAL | 2027-01-01T21:00 | BYU@UGA | Under 49.5 (-100) | `fade_public_50_59` 0-0 | - | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Under 52.5 (-116) | `fade_public_50_59` 0-0 | - | yes |
 | TRIAL | 2026-12-31T00:30 | MIA@UTAH | Miami (FL) Hurricanes ML -113 | `with_public_60_64` 0-0 | - | yes |

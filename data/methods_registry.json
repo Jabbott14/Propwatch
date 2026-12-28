@@ -75,5 +75,55 @@
   "kind": "evolved",
   "frozen": "2026-12-27T17:53",
   "why": "backtest 44-109, +28.0% (in-sample; best of 1686 combinations tested)"
+ },
+ {
+  "sport": "cbb",
+  "name": "mined_quiet_side_full_limit",
+  "market": "total",
+  "atoms": [
+   "full_limit",
+   "fade_50_59"
+  ],
+  "frozen": "2026-12-28T22:00",
+  "kind": "evolved",
+  "why": "71-39 then 27-15"
+ },
+ {
+  "sport": "cbb",
+  "name": "mined_sharp_steady_low_total",
+  "market": "spread",
+  "atoms": [
+   "sharp_gap",
+   "steady_move",
+   "low_total"
+  ],
+  "frozen": "2026-12-28T22:00",
+  "kind": "evolved",
+  "why": "47-27 then 37-23"
+ },
+ {
+  "sport": "cbb",
+  "name": "mined_swing_quiet_game",
+  "market": "total",
+  "atoms": [
+   "money_delta",
+   "fd_ok",
+   "quiet"
+  ],
+  "frozen": "2026-12-28T22:00",
+  "kind": "evolved",
+  "why": "49-23 then 23-16"
+ },
+ {
+  "sport": "ncaaf",
+  "name": "mined_bigger_bets_other_side",
+  "market": "total",
+  "atoms": [
+   "gap_neg10",
+   "limit_peak"
+  ],
+  "frozen": "2026-12-28T22:00",
+  "kind": "evolved",
+  "why": "17-6 then 9-7, 39 games"
  }
 ]

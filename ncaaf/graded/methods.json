@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:35Z",
+ "generated": "2026-12-28T21:37Z",
  "graded_games": 104,
  "methods": [
   {
@@ -1010,6 +1010,76 @@
    "rank": 15
   },
   {
+   "sport": "ncaaf",
+   "name": "mined_bigger_bets_other_side",
+   "market": "total",
+   "atoms": [
+    "gap_neg10",
+    "limit_peak"
+   ],
+   "frozen": "2026-12-28T22:00",
+   "kind": "evolved",
+   "why": "17-6 then 9-7, 39 games",
+   "key": "total:mined_bigger_bets_other_side",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 39,
+    "rec": "26-13",
+    "units": 10.92,
+    "roi": 28.0,
+    "hit": 66.7,
+    "breakeven": 52.0,
+    "recent_units": 1.11,
+    "recent_n": 20,
+    "score": 13.88
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 39,
+    "rec": "26-13",
+    "units": 10.92,
+    "roi": 28.0,
+    "hit": 66.7,
+    "breakeven": 52.0,
+    "recent_units": 1.11,
+    "recent_n": 20,
+    "score": 13.88
+   },
+   "rank": 16
+  },
+  {
    "name": "public_75",
    "market": "spread",
    "atoms": [
@@ -1074,7 +1144,7 @@
     "recent_n": 9,
     "score": 12.25
    },
-   "rank": 16
+   "rank": 17
   },
   {
    "name": "with_public_75_84",
@@ -1141,7 +1211,7 @@
     "recent_n": 9,
     "score": 12.25
    },
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "with_public_75_84",
@@ -1208,7 +1278,7 @@
     "recent_n": 20,
     "score": 11.93
    },
-   "rank": 18
+   "rank": 19
   },
   {
    "name": "with_public_65_74",
@@ -1275,7 +1345,7 @@
     "recent_n": 20,
     "score": 9.99
    },
-   "rank": 19
+   "rank": 20
   },
   {
    "name": "public_75",
@@ -1342,7 +1412,7 @@
     "recent_n": 20,
     "score": 9.43
    },
-   "rank": 20
+   "rank": 21
   },
   {
    "name": "pin_holding",
@@ -1410,7 +1480,7 @@
     "recent_n": 20,
     "score": 7.32
    },
-   "rank": 21
+   "rank": 22
   },
   {
    "name": "with_public_85_100",
@@ -1477,7 +1547,7 @@
     "recent_n": 20,
     "score": 6.38
    },
-   "rank": 22
+   "rank": 23
   },
   {
    "name": "public_65",
@@ -1544,7 +1614,7 @@
     "recent_n": 20,
     "score": 5.47
    },
-   "rank": 23
+   "rank": 24
   },
   {
    "name": "public_65",
@@ -1611,7 +1681,7 @@
     "recent_n": 20,
     "score": 5.2
    },
-   "rank": 24
+   "rank": 25
   },
   {
    "name": "with_public_50_59",
@@ -1678,7 +1748,7 @@
     "recent_n": 20,
     "score": 4.91
    },
-   "rank": 25
+   "rank": 26
   },
   {
    "name": "public_75",
@@ -1745,7 +1815,7 @@
     "recent_n": 20,
     "score": 3.8
    },
-   "rank": 26
+   "rank": 27
   },
   {
    "name": "with_public_60_64",
@@ -1812,7 +1882,7 @@
     "recent_n": 20,
     "score": 2.86
    },
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "with_public_65_74",
@@ -1879,7 +1949,7 @@
     "recent_n": 3,
     "score": 2.69
    },
-   "rank": 28
+   "rank": 29
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -1950,7 +2020,7 @@
     "recent_n": 7,
     "score": 2.57
    },
-   "rank": 29
+   "rank": 30
   },
   {
    "name": "pin_holding",
@@ -2018,7 +2088,7 @@
     "recent_n": 20,
     "score": 1.39
    },
-   "rank": 30
+   "rank": 31
   },
   {
    "name": "justin_fade+line+pin",
@@ -2087,7 +2157,7 @@
     "recent_n": 10,
     "score": 1.38
    },
-   "rank": 31
+   "rank": 32
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -2158,7 +2228,7 @@
     "recent_n": 6,
     "score": 1.04
    },
-   "rank": 32
+   "rank": 33
   },
   {
    "name": "pin_holding+good_number",
@@ -2227,7 +2297,7 @@
     "recent_n": 20,
     "score": 0.96
    },
-   "rank": 33
+   "rank": 34
   },
   {
    "name": "fade_public_75_84",
@@ -2294,7 +2364,7 @@
     "recent_n": 17,
     "score": -0.37
    },
-   "rank": 34
+   "rank": 35
   },
   {
    "name": "fade_public_60_64",
@@ -2361,7 +2431,7 @@
     "recent_n": 3,
     "score": -1.1
    },
-   "rank": 35
+   "rank": 36
   },
   {
    "name": "with_public_60_64",
@@ -2428,7 +2498,7 @@
     "recent_n": 20,
     "score": -1.28
    },
-   "rank": 36
+   "rank": 37
   },
   {
    "name": "fade_public_85_100",
@@ -2495,7 +2565,7 @@
     "recent_n": 3,
     "score": -1.51
    },
-   "rank": 37
+   "rank": 38
   },
   {
    "name": "justin_fade+line+pin",
@@ -2564,7 +2634,7 @@
     "recent_n": 7,
     "score": -1.69
    },
-   "rank": 38
+   "rank": 39
   },
   {
    "name": "justin_quiet_money+pin",
@@ -2634,7 +2704,7 @@
     "recent_n": 14,
     "score": -2.98
    },
-   "rank": 39
+   "rank": 40
   },
   {
    "name": "fade_public_65_74",
@@ -2701,7 +2771,7 @@
     "recent_n": 19,
     "score": -3.21
    },
-   "rank": 40
+   "rank": 41
   },
   {
    "name": "with_public_50_59",
@@ -2768,7 +2838,7 @@
     "recent_n": 2,
     "score": -4.22
    },
-   "rank": 41
+   "rank": 42
   },
   {
    "name": "fade_public_50_59",
@@ -2835,7 +2905,7 @@
     "recent_n": 2,
     "score": -4.4
    },
-   "rank": 42
+   "rank": 43
   },
   {
    "name": "rlm",
@@ -2902,7 +2972,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 43
+   "rank": 44
   },
   {
    "name": "with_public_50_59",
@@ -2969,7 +3039,7 @@
     "recent_n": 20,
     "score": -4.5
    },
-   "rank": 44
+   "rank": 45
   },
   {
    "name": "rlm",
@@ -3036,7 +3106,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 45
+   "rank": 46
   },
   {
    "name": "with_public_85_100",
@@ -3103,7 +3173,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 46
+   "rank": 47
   },
   {
    "name": "fade_public_85_100",
@@ -3170,7 +3240,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 47
+   "rank": 48
   },
   {
    "name": "rlm",
@@ -3237,7 +3307,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "fade_public_50_59",
@@ -3304,7 +3374,7 @@
     "recent_n": 20,
     "score": -4.72
    },
-   "rank": 49
+   "rank": 50
   },
   {
    "name": "justin_quiet_money",
@@ -3373,7 +3443,7 @@
     "recent_n": 20,
     "score": -5.94
    },
-   "rank": 50
+   "rank": 51
   },
   {
    "name": "with_public_65_74",
@@ -3440,7 +3510,7 @@
     "recent_n": 19,
     "score": -6.35
    },
-   "rank": 51
+   "rank": 52
   },
   {
    "name": "justin_fade+line",
@@ -3508,7 +3578,7 @@
     "recent_n": 20,
     "score": -6.45
    },
-   "rank": 52
+   "rank": 53
   },
   {
    "name": "justin_fade+line+pin",
@@ -3577,7 +3647,7 @@
     "recent_n": 7,
     "score": -7.08
    },
-   "rank": 53
+   "rank": 54
   },
   {
    "name": "with_public_85_100",
@@ -3644,7 +3714,7 @@
     "recent_n": 3,
     "score": -7.24
    },
-   "rank": 54
+   "rank": 55
   },
   {
    "name": "with_public_75_84",
@@ -3711,7 +3781,7 @@
     "recent_n": 17,
     "score": -7.38
    },
-   "rank": 55
+   "rank": 56
   },
   {
    "name": "with_public_60_64",
@@ -3778,7 +3848,7 @@
     "recent_n": 3,
     "score": -7.73
    },
-   "rank": 56
+   "rank": 57
   },
   {
    "name": "justin_fade+line",
@@ -3846,7 +3916,7 @@
     "recent_n": 20,
     "score": -7.83
    },
-   "rank": 57
+   "rank": 58
   },
   {
    "name": "fade_public_60_64",
@@ -3913,7 +3983,7 @@
     "recent_n": 20,
     "score": -7.89
    },
-   "rank": 58
+   "rank": 59
   },
   {
    "name": "pin_holding",
@@ -3981,7 +4051,7 @@
     "recent_n": 20,
     "score": -8.39
    },
-   "rank": 59
+   "rank": 60
   },
   {
    "name": "justin_fade+line",
@@ -4049,7 +4119,7 @@
     "recent_n": 12,
     "score": -9.45
    },
-   "rank": 60
+   "rank": 61
   },
   {
    "name": "justin_quiet_money+pin",
@@ -4119,7 +4189,7 @@
     "recent_n": 15,
     "score": -10.83
    },
-   "rank": 61
+   "rank": 62
   },
   {
    "name": "fade_public_60_64",
@@ -4186,7 +4256,7 @@
     "recent_n": 20,
     "score": -11.52
    },
-   "rank": 62
+   "rank": 63
   },
   {
    "name": "pin_holding+good_number",
@@ -4255,7 +4325,7 @@
     "recent_n": 20,
     "score": -11.65
    },
-   "rank": 63
+   "rank": 64
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -4326,7 +4396,7 @@
     "recent_n": 5,
     "score": -12.69
    },
-   "rank": 64
+   "rank": 65
   },
   {
    "name": "fade_public_65_74",
@@ -4393,7 +4463,7 @@
     "recent_n": 3,
     "score": -13.18
    },
-   "rank": 65
+   "rank": 66
   },
   {
    "name": "justin_quiet_money",
@@ -4462,7 +4532,7 @@
     "recent_n": 20,
     "score": -13.26
    },
-   "rank": 66
+   "rank": 67
   },
   {
    "name": "fade_public_50_59",
@@ -4529,7 +4599,7 @@
     "recent_n": 20,
     "score": -13.3
    },
-   "rank": 67
+   "rank": 68
   },
   {
    "name": "fade_public_65_74",
@@ -4596,7 +4666,7 @@
     "recent_n": 20,
     "score": -18.56
    },
-   "rank": 68
+   "rank": 69
   },
   {
    "name": "fade_public_75_84",
@@ -4663,7 +4733,7 @@
     "recent_n": 20,
     "score": -20.75
    },
-   "rank": 69
+   "rank": 70
   },
   {
    "name": "fade_public_75_84",
@@ -4730,7 +4800,7 @@
     "recent_n": 9,
     "score": -21.87
    },
-   "rank": 70
+   "rank": 71
   },
   {
    "name": "justin_quiet_money",
@@ -4799,7 +4869,7 @@
     "recent_n": 20,
     "score": -22.38
    },
-   "rank": 71
+   "rank": 72
   },
   {
    "name": "fade_public_85_100",
@@ -4866,7 +4936,7 @@
     "recent_n": 20,
     "score": -25.52
    },
-   "rank": 72
+   "rank": 73
   },
   {
    "name": "justin_quiet_money+pin",
@@ -4936,7 +5006,7 @@
     "recent_n": 17,
     "score": -27.02
    },
-   "rank": 73
+   "rank": 74
   },
   {
    "name": "fade_public_65",
@@ -5003,7 +5073,7 @@
     "recent_n": 20,
     "score": -15.31
    },
-   "rank": 74
+   "rank": 75
   },
   {
    "name": "rlm_quiet",
@@ -5070,7 +5140,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 75
+   "rank": 76
   },
   {
    "name": "pin_rlm",
@@ -5137,7 +5207,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 76
+   "rank": 77
   },
   {
    "name": "consensus_gap",
@@ -5204,7 +5274,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 77
+   "rank": 78
   },
   {
    "name": "rlm_ratio",
@@ -5271,7 +5341,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 78
+   "rank": 79
   },
   {
    "name": "old_strong",
@@ -5338,7 +5408,7 @@
     "recent_n": 8,
     "score": -0.13
    },
-   "rank": 79
+   "rank": 80
   },
   {
    "name": "old_strong",
@@ -5405,7 +5475,7 @@
     "recent_n": 13,
     "score": -10.87
    },
-   "rank": 80
+   "rank": 81
   },
   {
    "name": "fade_public_65",
@@ -5472,7 +5542,7 @@
     "recent_n": 20,
     "score": -19.16
    },
-   "rank": 81
+   "rank": 82
   },
   {
    "name": "fade_public_65",
@@ -5539,7 +5609,7 @@
     "recent_n": 20,
     "score": -15.68
    },
-   "rank": 82
+   "rank": 83
   },
   {
    "name": "rlm_ratio",
@@ -5606,7 +5676,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 83
+   "rank": 84
   },
   {
    "name": "pin_rlm",
@@ -5673,7 +5743,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 84
+   "rank": 85
   },
   {
    "name": "sharp_gap",
@@ -5740,7 +5810,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 85
+   "rank": 86
   },
   {
    "name": "money_moving",
@@ -5807,7 +5877,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 86
+   "rank": 87
   },
   {
    "name": "money_delta",
@@ -5874,7 +5944,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 87
+   "rank": 88
   },
   {
    "name": "pin_value",
@@ -5941,7 +6011,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 88
+   "rank": 89
   },
   {
    "name": "follow_move",
@@ -6008,7 +6078,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 89
+   "rank": 90
   },
   {
    "name": "money_delta",
@@ -6075,7 +6145,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 90
+   "rank": 91
   },
   {
    "name": "money_moving",
@@ -6142,7 +6212,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 91
+   "rank": 92
   },
   {
    "name": "sharp_gap",
@@ -6209,7 +6279,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 92
+   "rank": 93
   },
   {
    "name": "pin_move",
@@ -6276,7 +6346,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "consensus_gap",
@@ -6343,7 +6413,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 94
+   "rank": 95
   },
   {
    "name": "pin_value",
@@ -6410,7 +6480,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 95
+   "rank": 96
   },
   {
    "name": "follow_move",
@@ -6477,7 +6547,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 96
+   "rank": 97
   },
   {
    "name": "sharp_gap",
@@ -6544,7 +6614,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 97
+   "rank": 98
   },
   {
    "name": "money_delta",
@@ -6611,7 +6681,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 98
+   "rank": 99
   },
   {
    "name": "money_moving",
@@ -6678,7 +6748,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 99
+   "rank": 100
   }
  ],
  "plays": [
@@ -7829,6 +7899,81 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2026-12-28T22:00:00.000Z",
+   "game": "DUKE@ARI",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 50.5 (-108)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:fade_public_50_59",
+    "total:pin_holding",
+    "total:pin_holding+good_number",
+    "total:pin_move",
+    "total:pin_value"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-30T02:00:00.000Z",
+   "game": "HOU@ORE",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 59.5 (-105)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:with_public_50_59"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-30T16:30:00.000Z",
+   "game": "LOU@AUB",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 49.5 (-110)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:justin_fade+line+pin",
+    "total:justin_fade+line",
+    "total:pin_holding",
+    "total:fade_public_60_64",
+    "total:rlm_quiet",
+    "total:old_strong",
+    "total:pin_move",
+    "total:follow_move"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "game": "TEX@WF",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 46.5 (-110)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:with_public_50_59",
+    "total:pin_value"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-02T20:30:00.000Z",
+   "game": "MEM@LT",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 55.5 (-114)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:with_public_50_59",
+    "total:pin_holding",
+    "total:pin_move",
+    "total:follow_move"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "OU@WIS",
    "market": "moneyline",
@@ -7887,24 +8032,6 @@
    "methods": [
     "total:fade_public_85_100",
     "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-30T16:30:00.000Z",
-   "game": "LOU@AUB",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 49.5 (-110)",
-   "methods": [
-    "total:justin_fade+line+pin",
-    "total:justin_fade+line",
-    "total:pin_holding",
-    "total:fade_public_60_64",
-    "total:rlm_quiet",
-    "total:old_strong",
-    "total:pin_move",
-    "total:follow_move"
    ],
    "best_status": "TRIAL"
   },
@@ -7999,17 +8126,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-30T02:00:00.000Z",
-   "game": "HOU@ORE",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 59.5 (-105)",
-   "methods": [
-    "total:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-31T00:30:00.000Z",
    "game": "MIA@UTAH",
    "market": "total",
@@ -8028,47 +8144,6 @@
    "pick": "Under 66.5 (-115)",
    "methods": [
     "total:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-02T01:00:00.000Z",
-   "game": "TEX@WF",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 46.5 (-110)",
-   "methods": [
-    "total:with_public_50_59",
-    "total:pin_value"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-02T20:30:00.000Z",
-   "game": "MEM@LT",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 55.5 (-114)",
-   "methods": [
-    "total:with_public_50_59",
-    "total:pin_holding",
-    "total:pin_move",
-    "total:follow_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 50.5 (-108)",
-   "methods": [
-    "total:fade_public_50_59",
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:pin_move",
-    "total:pin_value"
    ],
    "best_status": "TRIAL"
   },
