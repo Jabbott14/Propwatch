@@ -1,45 +1,15 @@
 {
- "generated": "2026-12-28T23:03Z",
+ "generated": "2026-12-28T23:15Z",
  "markets_tracked": 12194,
  "pinnacle_joined": 50,
  "counts": {
-  "PIN LEADING": 4,
-  "MOVING": 36,
-  "HELD, JUICE DRIFTING": 10,
-  "RETRACED": 533
+  "PIN LEADING": 2,
+  "MOVING": 38,
+  "HELD, JUICE DRIFTING": 12,
+  "RETRACED": 531
  },
  "buckets": {
   "PIN LEADING": [
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Jared Goff - Passing TDs",
-    "runner": "Jared Goff Under",
-    "open": 1.5,
-    "open_odds": 158,
-    "now": 2.5,
-    "now_odds": -196,
-    "changes": 21,
-    "first": "2026-12-22T1204Z",
-    "last": "2026-12-28T2250Z",
-    "pin_over": 2.5,
-    "pin_under": 2.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Jared Goff - Passing TDs",
-    "runner": "Jared Goff Over",
-    "open": 1.5,
-    "open_odds": -215,
-    "now": 2.5,
-    "now_odds": 148,
-    "changes": 20,
-    "first": "2026-12-22T1204Z",
-    "last": "2026-12-28T2250Z",
-    "pin_over": 2.5,
-    "pin_under": 2.5,
-    "pin_limit": 500
-   },
    {
     "game": "New York Giants @ Detroit Lions",
     "market": "Jahmyr Gibbs - Rushing Yds",
@@ -311,6 +281,36 @@
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jameson Williams - Receiving Yds",
+    "runner": "Jameson Williams Over",
+    "open": 64.5,
+    "open_odds": -113,
+    "now": 68.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-28T0956Z",
+    "last": "2026-12-28T2300Z",
+    "pin_over": 66.5,
+    "pin_under": 66.5,
+    "pin_limit": 1000
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jameson Williams - Receiving Yds",
+    "runner": "Jameson Williams Under",
+    "open": 64.5,
+    "open_odds": -113,
+    "now": 68.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-28T0956Z",
+    "last": "2026-12-28T2300Z",
+    "pin_over": 66.5,
+    "pin_under": 66.5,
+    "pin_limit": 1000
    },
    {
     "game": "Baltimore Ravens @ Cincinnati Bengals",
@@ -646,6 +646,21 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
+    "market": "Most Receiving Yards",
+    "runner": "Jameson Williams",
+    "open": 0,
+    "open_odds": 260,
+    "now": 0,
+    "now_odds": 220,
+    "changes": 8,
+    "first": "2026-12-28T1549Z",
+    "last": "2026-12-28T2315Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
     "market": "Game Specials - Receiving",
     "runner": "Sam LaPorta to record 25+ Receiving Yards in Each Half",
     "open": 0,
@@ -658,6 +673,51 @@
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Game Specials - Receiving",
+    "runner": "Sam LaPorta to record 40+ Receiving Yards in Each Half",
+    "open": 0,
+    "open_odds": 1200,
+    "now": 0,
+    "now_odds": 850,
+    "changes": 8,
+    "first": "2026-12-28T1739Z",
+    "last": "2026-12-28T2300Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jameson Williams - Total Receptions",
+    "runner": "Jameson Williams Over",
+    "open": 4.5,
+    "open_odds": 116,
+    "now": 4.5,
+    "now_odds": 106,
+    "changes": 6,
+    "first": "2026-12-28T0956Z",
+    "last": "2026-12-28T2315Z",
+    "pin_over": 4.5,
+    "pin_under": 4.5,
+    "pin_limit": 1000
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jameson Williams - Total Receptions",
+    "runner": "Jameson Williams Under",
+    "open": 4.5,
+    "open_odds": -154,
+    "now": 4.5,
+    "now_odds": -140,
+    "changes": 6,
+    "first": "2026-12-28T0956Z",
+    "last": "2026-12-28T2315Z",
+    "pin_over": 4.5,
+    "pin_under": 4.5,
+    "pin_limit": 1000
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -688,36 +748,6 @@
     "pin_over": 1.5,
     "pin_under": 1.5,
     "pin_limit": 500
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Jameson Williams - Total Receptions",
-    "runner": "Jameson Williams Over",
-    "open": 4.5,
-    "open_odds": 116,
-    "now": 4.5,
-    "now_odds": 102,
-    "changes": 4,
-    "first": "2026-12-28T0956Z",
-    "last": "2026-12-28T2239Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 1000
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Jameson Williams - Total Receptions",
-    "runner": "Jameson Williams Under",
-    "open": 4.5,
-    "open_odds": -154,
-    "now": 4.5,
-    "now_odds": -136,
-    "changes": 4,
-    "first": "2026-12-28T0956Z",
-    "last": "2026-12-28T2239Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 1000
    },
    {
     "game": "Buffalo Bills @ Miami Dolphins",

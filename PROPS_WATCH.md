@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T23:03Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T23:15Z by `props.py` in GitHub Actions. No Claude session.
 
 12194 FanDuel prop/period markets tracked this week; 50 joined to a Pinnacle number.
 
@@ -17,13 +17,11 @@ Generated 2026-12-28T23:03Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (4)
-   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Under       1.5 (158) -> 2.5 (-196)  pin O/U 2.5/2.5  lim 500  21 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Over        1.5 (-215) -> 2.5 (148)  pin O/U 2.5/2.5  lim 500  20 chg
+## PIN LEADING (2)
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      110.5 (-114) -> 103.5 (-113)  pin O/U 103.5/103.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     110.5 (-114) -> 103.5 (-113)  pin O/U 103.5/103.5  lim 1000  5 chg
 
-## MOVING (36)
+## MOVING (38)
    New York Giants @ Detroit Lions    2nd Half Total                 Over                   23.5 (-120) -> 24.5 (100)  pin O/U None/None  lim None  12 chg
    New York Giants @ Detroit Lions    2nd Half Total                 Under                  23.5 (100) -> 24.5 (-120)  pin O/U None/None  lim None  12 chg
    Buffalo Bills @ Miami Dolphins     Spread                         Buffalo Bills          -16.5 (-105) -> -17.5 (100)  pin O/U None/None  lim None  11 chg
@@ -40,6 +38,8 @@ Generated 2026-12-28T23:03Z by `props.py` in GitHub Actions. No Claude session.
    New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Under     5.5 (-128) -> 6.5 (-148)  pin O/U 5.5/5.5  lim 2000  5 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Rushing Yds     J.J McCarthy Over      12.5 (-114) -> 14.5 (-113)  pin O/U None/None  lim None  5 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Rushing Yds     J.J McCarthy Under     12.5 (-114) -> 14.5 (-113)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Over  64.5 (-113) -> 68.5 (-113)  pin O/U 66.5/66.5  lim 1000  5 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Under 64.5 (-113) -> 68.5 (-113)  pin O/U 66.5/66.5  lim 1000  5 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Over     49.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Under    49.5 (-114) -> 45.5 (-114)  pin O/U None/None  lim None  4 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Over      223.5 (-114) -> 224.5 (-113)  pin O/U 223.5/223.5  lim 2000  3 chg
@@ -61,19 +61,21 @@ Generated 2026-12-28T23:03Z by `props.py` in GitHub Actions. No Claude session.
    Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 53.5 (-114)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 53.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (10)
+## HELD, JUICE DRIFTING (12)
    New York Giants @ Detroit Lions    J.J McCarthy - Passing TDs     J.J McCarthy Over      1.5 (148) -> 1.5 (130)  pin O/U 1.5/1.5  lim 500  16 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Passing TDs     J.J McCarthy Under     1.5 (-200) -> 1.5 (-170)  pin O/U 1.5/1.5  lim 500  16 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Jameson Williams       0 (260) -> 0 (220)  pin O/U None/None  lim None  8 chg
    New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (350) -> 0 (300)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (1200) -> 0 (850)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Over  4.5 (116) -> 4.5 (106)  pin O/U 4.5/4.5  lim 1000  6 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Under 4.5 (-154) -> 4.5 (-140)  pin O/U 4.5/4.5  lim 1000  6 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Over   1.5 (144) -> 1.5 (-112)  pin O/U 1.5/1.5  lim 500  5 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Under  1.5 (-194) -> 1.5 (-118)  pin O/U 1.5/1.5  lim 500  5 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Over  4.5 (116) -> 4.5 (102)  pin O/U 4.5/4.5  lim 1000  4 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Under 4.5 (-154) -> 4.5 (-136)  pin O/U 4.5/4.5  lim 1000  4 chg
    Buffalo Bills @ Miami Dolphins     1st Half Total Touchdowns - MI Over                   0.5 (-106) -> 0.5 (108)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Jacksonvil Antonio Williams - Total Recep Antonio Williams Over  4.5 (112) -> 4.5 (-102)  pin O/U None/None  lim None  2 chg
    Washington Commanders @ Jacksonvil Antonio Williams - Total Recep Antonio Williams Under 4.5 (-148) -> 4.5 (-130)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (533)
+## RETRACED (531)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
