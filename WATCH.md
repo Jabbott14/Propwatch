@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-28T00:55Z by `watch.py`.
+Generated 2026-12-28T02:55Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-28T00:55Z
+PROPWATCH WATCH   2026-12-28T02:55Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -15,13 +15,12 @@ PROPWATCH WATCH   2026-12-28T00:55Z
 ## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   NYG@DET    total   over   public  63%/ 71% (entry 71%/75%)  49.5 (-115) -> 50.5 (-105) [held 134/376s, line 134/376s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50.5  24,243 bets  2026-12-29 01:15Z
+   NYG@DET    total   over   public  63%/ 71% (entry 71%/75%)  49.5 (-115) -> 50.5 (-105) [held 142/384s, line 142/384s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50.5  24,405 bets  2026-12-29 01:15Z
 
-## FOLLOWED — the number moved WITH the public  (2)
+## FOLLOWED — the number moved WITH the public  (1)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   JAC@DAL    total   over   public  65%/ 77% (entry 67%/75%)  55.5 (-105) -> 56.5 (-110) [held 18/376s, line 95/376s]  =  +3.9pp (line +2.8 price +1.2)  Pin 56.5 $30,000  books 56.5/57  120,750 bets  2026-12-28 01:20Z
-   NYG@DET    spread  DET    public  62%/ 68% (entry 75%/79%)  -5.5 (-115) -> -5.5 (-120) [held 134/376s, line 376/376s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  24,243 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   NYG@DET    spread  DET    public  62%/ 68% (entry 75%/79%)  -5.5 (-115) -> -5.5 (-120) [held 142/384s, line 384/384s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  24,405 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
