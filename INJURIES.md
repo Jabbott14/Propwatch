@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-28 22:39 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-28 22:58 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -48,7 +48,7 @@ Fetched 2026-12-28 22:39 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
 | Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
 | Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) is listed as questionable for Monday's game against the Giants. |
-| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | St. Brown (ribs) remains a game-time decision for Monday night's game against the Giants, Lisa Salters of ESPN reports. |
+| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | According to Tom Pelissero of Netflix, St. Brown (ribs) has a "good chance" to play Monday night against the Giants. |
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports. |
 | Green Bay Packers | Tucker Kraft | TE | Injured Reserve | Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |

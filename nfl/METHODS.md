@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-28 22:40 UTC by `methods.py` from 131 graded games. No Claude session.
+Generated 2026-12-28 22:59 UTC by `methods.py` from 131 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -154,9 +154,9 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| COOLING | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Over 50.5 (-105) | `pin_move` 48-22 (+30.5%) | follow_move, sharp_gap, money_moving, with_public_50_59, pin_holding, auto_follow_move+money_level, auto_pin_move+money_level+full_limit, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level | yes |
+| COOLING | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Over 50.5 (-112) | `pin_move` 48-22 (+30.5%) | follow_move, sharp_gap, money_moving, with_public_50_59, pin_holding, auto_follow_move+money_level, auto_pin_move+money_level+full_limit, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level | yes |
 | LEAD | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions ML -335 | `money_level` 60-27-1 (+3.0%) | public_75, pin_holding, public_65, with_public_85_100, money_moving, follow_move, pin_move | yes |
-| LEAD | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Under 50.5 (-115) | `money_delta` 18-16 (+0.9%) | fade_public_50_59 | yes |
+| LEAD | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Under 50.5 (-108) | `money_delta` 18-16 (+0.9%) | fade_public_50_59 | yes |
 | TRIAL | 2026-12-29T01:15 | New York Giants @ Detroit Lions | New York Giants +7 (-115) | `fade_public_65` 14-6-1 (+35.1%) | fade_public_65_74, money_delta, money_moving | yes |
 | TRIAL | 2026-12-29T01:15 | New York Giants @ Detroit Lions | Detroit Lions -7 (-105) | `pin_holding` 4-2-1 (+27.5%) | pin_holding+good_number, with_public_65_74, public_65, pin_value, follow_move, money_level, pin_move | yes |
 | TRIAL | 2026-12-29T01:15 | New York Giants @ Detroit Lions | New York Giants ML +270 | `fade_public_85_100` 0-1 (-100.0%) | fade_public_65, sharp_gap | yes |

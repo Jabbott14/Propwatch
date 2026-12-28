@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:40Z",
+ "generated": "2026-12-28T22:59Z",
  "graded_games": 131,
  "methods": [
   {
@@ -6899,7 +6899,7 @@
    "game": "New York Giants @ Detroit Lions",
    "market": "total",
    "side": "over",
-   "pick": "Over 50.5 (-105)",
+   "pick": "Over 50.5 (-112)",
    "methods": [
     "total:pin_move",
     "total:follow_move",
@@ -6938,7 +6938,7 @@
    "game": "New York Giants @ Detroit Lions",
    "market": "total",
    "side": "under",
-   "pick": "Under 50.5 (-115)",
+   "pick": "Under 50.5 (-108)",
    "methods": [
     "total:money_delta",
     "total:fade_public_50_59"

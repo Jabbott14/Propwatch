@@ -110,10 +110,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -252,10 +252,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -458,10 +458,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -903,10 +903,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -1133,10 +1133,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -1578,7 +1578,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -2125,10 +2125,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -2219,10 +2219,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -2313,10 +2313,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -2815,7 +2815,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -3005,7 +3005,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -4404,7 +4404,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -4618,7 +4618,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 270,
    "price": 270,
    "pick": "New York Giants ML +270",
@@ -4847,7 +4847,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 7,
    "price": -115,
    "pick": "New York Giants +7 (-115)",
@@ -5092,7 +5092,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -5489,7 +5489,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 270,
    "price": 270,
    "pick": "New York Giants ML +270",
@@ -5703,7 +5703,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -5837,7 +5837,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -6067,7 +6067,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -6393,7 +6393,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -6631,7 +6631,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 7,
    "price": -115,
    "pick": "New York Giants +7 (-115)",
@@ -6780,7 +6780,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -7135,7 +7135,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 270,
    "price": 270,
    "pick": "New York Giants ML +270",
@@ -7274,10 +7274,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -115,
-   "pick": "Under 50.5 (-115)",
+   "price": -108,
+   "pick": "Under 50.5 (-108)",
    "res": null
   }
  },
@@ -7296,7 +7296,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 7,
    "price": -115,
    "pick": "New York Giants +7 (-115)",
@@ -7318,7 +7318,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -7340,7 +7340,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -7362,7 +7362,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -7384,10 +7384,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -115,
-   "pick": "Under 50.5 (-115)",
+   "price": -108,
+   "pick": "Under 50.5 (-108)",
    "res": null
   }
  },
@@ -7406,7 +7406,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 7,
    "price": -115,
    "pick": "New York Giants +7 (-115)",
@@ -7428,7 +7428,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -7450,10 +7450,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -7472,7 +7472,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -7,
    "price": -105,
    "pick": "Detroit Lions -7 (-105)",
@@ -7494,7 +7494,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": -335,
    "price": -335,
    "pick": "Detroit Lions ML -335",
@@ -15836,10 +15836,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },
@@ -15858,10 +15858,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-28T2118Z",
+   "at": "2026-12-28T2250Z",
    "line": 50.5,
-   "price": -105,
-   "pick": "Over 50.5 (-105)",
+   "price": -112,
+   "pick": "Over 50.5 (-112)",
    "res": null
   }
  },

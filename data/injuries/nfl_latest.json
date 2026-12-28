@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T22:39:42.228077+00:00",
+ "fetched": "2026-12-28T22:58:58.378856+00:00",
  "n": 800,
  "rows": [
   {
@@ -604,6 +604,14 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "Zach Davidson",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "The Bills signed Davidson to the active roster Monday.",
+   "date": "2026-12-28T21:19Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "Dalton Kincaid",
    "pos": "TE",
    "status": "Questionable",
@@ -793,14 +801,6 @@
    "status": "Active",
    "detail": "Shavers brought in a 10-yard catch for a touchdown on his lone target during Sunday's 40-37 victory against Green Bay.",
    "date": "2026-12-15T05:59Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Connor McGovern",
-   "pos": "C",
-   "status": "Active",
-   "detail": "McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",
-   "date": "2026-12-14T03:32Z"
   },
   {
    "team": "Carolina Panthers",
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "According to Tom Pelissero of Netflix, St. Brown (ribs) has a \"good chance\" to play Monday night against the Giants.",
+   "date": "2026-12-28T22:32Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Cedrick Wilson Jr.",
    "pos": "WR",
    "status": "Active",
@@ -2015,24 +2023,8 @@
    "player": "Lucky Jackson",
    "pos": "WR",
    "status": "Active",
-   "detail": "The Lions elevated Jackson from the practice squad to the Active/Inactive list Monday.",
+   "detail": "The Lions elevated Jackson from the practice squad to the active roster Monday.",
    "date": "2026-12-28T21:32Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Payton Turner",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-28T21:10Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "St. Brown (ribs) remains a game-time decision for Monday night's game against the Giants, Lisa Salters of ESPN reports.",
-   "date": "2026-12-28T21:02Z"
   },
   {
    "team": "Detroit Lions",
@@ -2201,6 +2193,14 @@
    "status": "Active",
    "detail": "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
    "date": "2026-12-19T02:47Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Keith Abney II",
+   "pos": "CB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-14T16:31Z"
   },
   {
    "team": "Green Bay Packers",
@@ -3604,6 +3604,22 @@
   },
   {
    "team": "Los Angeles Rams",
+   "player": "Myles Garrett",
+   "pos": "DE",
+   "status": "Active",
+   "detail": "Rams head coach Sean McVay said Monday that Garrett is dealing with a swollen knee, and the team will continue to manage his practice reps, Cameron DaSilva of Rams Wire reports.",
+   "date": "2026-12-28T22:50Z"
+  },
+  {
+   "team": "Los Angeles Rams",
+   "player": "Emmanuel Forbes Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Forbes sustained a dislocated elbow in Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports.",
+   "date": "2026-12-28T22:38Z"
+  },
+  {
+   "team": "Los Angeles Rams",
    "player": "David Quessenberry",
    "pos": "OT",
    "status": "Questionable",
@@ -3753,22 +3769,6 @@
    "status": "Active",
    "detail": "Corum rushed 13 times for 56 yards and a touchdown and brought in three of four targets for nine yards in the Rams' 20-13 loss to the Seahawks on Friday.",
    "date": "2026-12-26T05:20Z"
-  },
-  {
-   "team": "Los Angeles Rams",
-   "player": "Emmanuel Forbes Jr.",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Forbes (elbow) is questionable to return to Friday's game against the Seahawks.",
-   "date": "2026-12-26T02:00Z"
-  },
-  {
-   "team": "Los Angeles Rams",
-   "player": "Myles Garrett",
-   "pos": "DE",
-   "status": "Active",
-   "detail": "Garrett (knee) is listed as active Friday at Seattle, Nate Atkins of The Athletic reports.",
-   "date": "2026-12-25T23:59Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -4604,19 +4604,19 @@
   },
   {
    "team": "New York Giants",
+   "player": "Ben Sauls",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "The Giants elevated Sauls from the practice squad to the active roster ahead of Monday night's game against the Lions, Dan Salomone of the Giants' official site reports.",
+   "date": "2026-12-28T22:37Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Dominic Zvada",
    "pos": "PK",
    "status": "Active",
    "detail": "Zvada won't be called upon to handle kicking duties in Monday's game against the Lions, as head coach John Harbaugh noted earlier in the week that Ben Sauls will be elevated from the practice squad to serve as the Giants' kicker \"for this week,\" Dan Duggan of The Athletic reports.",
    "date": "2026-12-27T14:54Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Ben Sauls",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Giants head coach John Harbaugh said that Sauls will be elevated from the practice squad to handle kicking duties in Monday's game at Detroit, Dan Duggan of The Athletic reports.",
-   "date": "2026-12-27T14:50Z"
   },
   {
    "team": "New York Giants",
