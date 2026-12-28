@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T12:34Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T12:58Z by `props.py` in GitHub Actions. No Claude session.
 
-10766 FanDuel prop/period markets tracked this week; 0 joined to a Pinnacle number.
+11033 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,41 +20,14 @@ Generated 2026-12-28T12:34Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (16)
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  36.5 (-114) -> 34.5 (-111)  pin O/U None/None  lim None  15 chg
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   36.5 (-114) -> 34.5 (-115)  pin O/U None/None  lim None  12 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 61.5 (-111)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 61.5 (-115)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Dallas Cowboys   Spread                         New York Giants        2.5 (-110) -> 2.5 (-115)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   Spread                         Dallas Cowboys         -2.5 (-110) -> -2.5 (-105)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 260.5 (-113)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 260.5 (-113)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Over      49.5 (-114) -> 46.5 (-113)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Under     49.5 (-114) -> 46.5 (-113)  pin O/U None/None  lim None  3 chg
-   Philadelphia Eagles @ San Francisc Spread                         Philadelphia Eagles    17.5 (-115) -> 17.5 (-112)  pin O/U None/None  lim None  3 chg
-   Philadelphia Eagles @ San Francisc Spread                         San Francisco 49ers    -17.5 (-105) -> -17.5 (-108)  pin O/U None/None  lim None  3 chg
-   Denver Broncos @ New England Patri Total Points                   Over                   39.5 (100) -> 38.5 (-115)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ New England Patri Total Points                   Under                  39.5 (-120) -> 38.5 (-105)  pin O/U None/None  lim None  2 chg
+## MOVING (2)
+   Indianapolis Colts @ Cleveland Bro Total Points                   Over                   41.5 (100) -> 39.5 (-112)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro Total Points                   Under                  41.5 (-120) -> 39.5 (-108)  pin O/U None/None  lim None  4 chg
 
-## HELD, JUICE DRIFTING (14)
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Sam LaPorta            0 (105) -> 0 (135)  pin O/U None/None  lim None  9 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Jameson Williams       0 (105) -> 0 (140)  pin O/U None/None  lim None  9 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tay Martin             0 (1100) -> 0 (2200)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      DeAndre Carter         0 (1100) -> 0 (2200)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Sam LaPorta            0 (420) -> 0 (550)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Jameson Williams       0 (420) -> 0 (550)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Isaac TeSlaa           0 (210) -> 0 (340)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Jameson Williams       0 (800) -> 0 (1000)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Sam LaPorta            0 (800) -> 0 (950)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Isaac TeSlaa           0 (750) -> 0 (1200)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    1st Touchdown Scorer           Jameson Williams       0 (700) -> 0 (900)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (-130) -> 0 (-115)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Over     4.5 (-102) -> 4.5 (-148)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Under    4.5 (-130) -> 4.5 (112)  pin O/U None/None  lim None  3 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
-## RETRACED (519)
+## RETRACED (517)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
