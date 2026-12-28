@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T17:20Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T18:21Z by `props.py` in GitHub Actions. No Claude session.
 
-11417 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
+11592 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,78 +17,78 @@ Generated 2026-12-28T17:20Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (10)
+## PIN LEADING (6)
    New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Under       1.5 (158) -> 2.5 (-210)  pin O/U 2.5/2.5  lim 500  15 chg
    New York Giants @ Detroit Lions    Jared Goff - Passing TDs       Jared Goff Over        1.5 (-215) -> 2.5 (158)  pin O/U 2.5/2.5  lim 500  14 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 500  6 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 500  6 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      110.5 (-114) -> 103.5 (-113)  pin O/U 100.5/100.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     110.5 (-114) -> 103.5 (-113)  pin O/U 100.5/100.5  lim 1000  5 chg
    New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 500  5 chg
    New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 67.5 (-113)  pin O/U 67.5/67.5  lim 500  5 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 257.5 (-113)  pin O/U 260.5/260.5  lim 500  4 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 257.5 (-113)  pin O/U 260.5/260.5  lim 500  4 chg
 
-## MOVING (46)
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     149.5 (-114) -> 143.5 (-113)  pin O/U None/None  lim None  16 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 59.5 (-111)  pin O/U None/None  lim None  16 chg
-   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 59.5 (-115)  pin O/U None/None  lim None  16 chg
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      149.5 (-114) -> 143.5 (-113)  pin O/U None/None  lim None  14 chg
+## MOVING (52)
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     149.5 (-114) -> 143.5 (-111)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 56.5 (-115)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 56.5 (-111)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      149.5 (-114) -> 143.5 (-115)  pin O/U None/None  lim None  16 chg
    Kansas City Chiefs @ Los Angeles C Spread                         Kansas City Chiefs     -8.5 (-104) -> -7 (-112)  pin O/U None/None  lim None  10 chg
    Kansas City Chiefs @ Los Angeles C Spread                         Los Angeles Chargers   8.5 (-116) -> 7 (-108)  pin O/U None/None  lim None  10 chg
-   New York Giants @ Detroit Lions    Spread                         New York Giants        6.5 (-115) -> 7 (-115)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Spread                         Detroit Lions          -6.5 (-105) -> -7 (-105)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Over                   10.5 (120) -> 10.5 (122)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half BAL Ravens Total Poin Under                  10.5 (-154) -> 10.5 (-156)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 74.5 (-113)  pin O/U 74.5/74.5  lim 1000  6 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 74.5 (-113)  pin O/U 74.5/74.5  lim 1000  6 chg
+   Buffalo Bills @ Miami Dolphins     Spread                         Buffalo Bills          -16.5 (-105) -> -16.5 (-110)  pin O/U None/None  lim None  10 chg
+   Buffalo Bills @ Miami Dolphins     Spread                         Miami Dolphins         16.5 (-115) -> 16.5 (-110)  pin O/U None/None  lim None  10 chg
+   Kansas City Chiefs @ Los Angeles C Total Points                   Over                   46.5 (-105) -> 43.5 (-110)  pin O/U None/None  lim None  9 chg
+   Kansas City Chiefs @ Los Angeles C Total Points                   Under                  46.5 (-115) -> 43.5 (-110)  pin O/U None/None  lim None  9 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Over                   13.5 (-120) -> 13.5 (-136)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng 4th Quarter Total              Under                  13.5 (-102) -> 13.5 (110)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 57.5 (-114)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 57.5 (-114)  pin O/U None/None  lim None  7 chg
    New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Over      10.5 (-114) -> 7.5 (-113)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    1st Half Spread                New York Giants        4.5 (-115) -> 4.5 (-110)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    1st Half Spread                Detroit Lions          -4.5 (-105) -> -4.5 (-110)  pin O/U None/None  lim None  5 chg
    New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Under     10.5 (-114) -> 7.5 (-113)  pin O/U None/None  lim None  5 chg
-   Minnesota Vikings @ New York Jets  Total Points                   Over                   39.5 (-110) -> 37.5 (-112)  pin O/U None/None  lim None  5 chg
-   Minnesota Vikings @ New York Jets  Total Points                   Under                  39.5 (-110) -> 37.5 (-108)  pin O/U None/None  lim None  5 chg
+   Buffalo Bills @ Miami Dolphins     Total Points                   Over                   47.5 (-105) -> 44.5 (-110)  pin O/U None/None  lim None  5 chg
+   Buffalo Bills @ Miami Dolphins     Total Points                   Under                  47.5 (-115) -> 44.5 (-110)  pin O/U None/None  lim None  5 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 43.5 (100)  pin O/U None/None  lim None  5 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 43.5 (-120)  pin O/U None/None  lim None  5 chg
+   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Over                   11.5 (-116) -> 10.5 (-114)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 257.5 (-113)  pin O/U 260.5/260.5  lim 500  4 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 257.5 (-113)  pin O/U 260.5/260.5  lim 500  4 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Under  7.5 (-114) -> 8.5 (-113)  pin O/U 7.5/7.5  lim 500  4 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Over      49.5 (-114) -> 44.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Under     49.5 (-114) -> 44.5 (-113)  pin O/U 46.5/46.5  lim 500  4 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Rushing Yds     J.J McCarthy Over      12.5 (-114) -> 13.5 (-113)  pin O/U 12.5/12.5  lim 500  4 chg
    New York Giants @ Detroit Lions    J.J McCarthy - Rushing Yds     J.J McCarthy Under     12.5 (-114) -> 13.5 (-113)  pin O/U 12.5/12.5  lim 500  4 chg
-   Detroit Lions @ Chicago Bears      Spread                         Detroit Lions          3.5 (-110) -> 4.5 (-115)  pin O/U None/None  lim None  4 chg
-   Detroit Lions @ Chicago Bears      Spread                         Chicago Bears          -3.5 (-110) -> -4.5 (-105)  pin O/U None/None  lim None  4 chg
-   Kansas City Chiefs @ Los Angeles C 1st Half LA Chargers Total Poi Over                   8.5 (-115) -> 9.5 (-104)  pin O/U None/None  lim None  4 chg
-   Kansas City Chiefs @ Los Angeles C 1st Half LA Chargers Total Poi Under                  8.5 (-111) -> 9.5 (-122)  pin O/U None/None  lim None  4 chg
+   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Under                  11.5 (-106) -> 10.5 (-108)  pin O/U None/None  lim None  4 chg
+   Kansas City Chiefs @ Los Angeles C 2nd Half Total                 Over                   21.5 (100) -> 20.5 (-110)  pin O/U None/None  lim None  4 chg
+   Kansas City Chiefs @ Los Angeles C 2nd Half Total                 Under                  21.5 (-120) -> 20.5 (-110)  pin O/U None/None  lim None  4 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Over   7.5 (-114) -> 8.5 (-113)  pin O/U 7.5/7.5  lim 500  3 chg
-   Indianapolis Colts @ Cleveland Bro Spread                         Indianapolis Colts     5.5 (100) -> 4.5 (-105)  pin O/U None/None  lim None  3 chg
-   Indianapolis Colts @ Cleveland Bro Spread                         Cleveland Browns       -5.5 (-120) -> -4.5 (-115)  pin O/U None/None  lim None  3 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Over     34.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  3 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Under    34.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  3 chg
    Kansas City Chiefs @ Los Angeles C 1st Half Spread                Kansas City Chiefs     -5.5 (-110) -> -4.5 (-105)  pin O/U None/None  lim None  3 chg
    Kansas City Chiefs @ Los Angeles C 1st Half Spread                Los Angeles Chargers   5.5 (-110) -> 4.5 (-115)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Over                   7.5 (-115) -> 8.5 (-113)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Under                  7.5 (-111) -> 8.5 (-113)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half Total                 Over                   21.5 (100) -> 20.5 (-120)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half Total                 Under                  21.5 (-120) -> 20.5 (100)  pin O/U None/None  lim None  3 chg
    Seattle Seahawks @ Carolina Panthe 2nd Half SEA Seahawks Total Po Over                   11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  3 chg
    Seattle Seahawks @ Carolina Panthe 2nd Half SEA Seahawks Total Po Under                  11.5 (-113) -> 10.5 (-113)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Over     34.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Under    34.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    Jalin Hyatt - Receiving Yds    Jalin Hyatt Over       3.5 (-113) -> 4.5 (-102)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Jalin Hyatt - Receiving Yds    Jalin Hyatt Under      3.5 (-113) -> 4.5 (-125)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Over  64.5 (-113) -> 63.5 (-113)  pin O/U 64.5/64.5  lim 500  2 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Under 64.5 (-113) -> 63.5 (-113)  pin O/U 64.5/64.5  lim 500  2 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Over       42.5 (-113) -> 41.5 (-113)  pin O/U 42.5/42.5  lim 500  2 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Under      42.5 (-113) -> 41.5 (-113)  pin O/U 42.5/42.5  lim 500  2 chg
    Kansas City Chiefs @ Los Angeles C Rashee Rice - Receiving Yds    Rashee Rice Over       42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
    Kansas City Chiefs @ Los Angeles C Rashee Rice - Receiving Yds    Rashee Rice Under      42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half Spread                Seattle Seahawks       -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  2 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half Spread                Carolina Panthers      1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  2 chg
    Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing + Rece Chuba Hubbard Over     96.5 (-113) -> 95.5 (-114)  pin O/U None/None  lim None  2 chg
    Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing + Rece Chuba Hubbard Under    96.5 (-115) -> 95.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Jalin Hyatt - Receiving Yds    Jalin Hyatt Over       3.5 (-113) -> 4.5 (-113)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Detroit Lions    Jalin Hyatt - Receiving Yds    Jalin Hyatt Under      3.5 (-113) -> 4.5 (-113)  pin O/U None/None  lim None  2 chg
    Denver Broncos @ New England Patri 1st Half Spread                Denver Broncos         -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  2 chg
    Denver Broncos @ New England Patri 1st Half Spread                New England Patriots   1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (9)
-   New York Giants @ Dallas Cowboys   Moneyline                      New York Giants        0 (116) -> 0 (124)  pin O/U None/None  lim None  10 chg
-   New York Giants @ Dallas Cowboys   Moneyline                      Dallas Cowboys         0 (-136) -> 0 (-146)  pin O/U None/None  lim None  10 chg
+## HELD, JUICE DRIFTING (7)
    New York Giants @ Detroit Lions    Any Time Touchdown Scorer      J.J McCarthy           0 (1000) -> 0 (500)  pin O/U None/None  lim None  7 chg
-   Seattle Seahawks @ Carolina Panthe Any Time Touchdown Scorer      Emanuel Wilson         0 (370) -> 0 (270)  pin O/U None/None  lim None  6 chg
+   Seattle Seahawks @ Carolina Panthe Any Time Touchdown Scorer      Emanuel Wilson         0 (370) -> 0 (250)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Samaje Perine          0 (140) -> 0 (115)  pin O/U None/None  lim None  6 chg
    New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Over      5.5 (-104) -> 5.5 (-192)  pin O/U 5.5/5.5  lim 1000  4 chg
    New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Under     5.5 (-128) -> 5.5 (142)  pin O/U 5.5/5.5  lim 1000  4 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Over   1.5 (144) -> 1.5 (102)  pin O/U 1.5/1.5  lim 500  4 chg
    New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Under  1.5 (-194) -> 1.5 (-136)  pin O/U 1.5/1.5  lim 500  4 chg
-   Seattle Seahawks @ Carolina Panthe 1st SEA Seahawks TD Scorer     Zach Charbonnet        0 (280) -> 0 (240)  pin O/U None/None  lim None  4 chg
 
-## RETRACED (521)
+## RETRACED (529)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
