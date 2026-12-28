@@ -1,4 +1,25 @@
 {
- "generated": "2026-12-28 03:21 UTC",
- "hits": []
+ "generated": "2026-12-28 03:31 UTC",
+ "hits": [
+  {
+   "game": "New York Giants @ Detroit Lions",
+   "market": "moneyline",
+   "side": "Detroit Lions",
+   "kickoff": "2026-12-29T01:15:00.000Z",
+   "pin_path": "-264 -> -294",
+   "pin_now": -294,
+   "pin_limit": 30000,
+   "pin_changes": 4,
+   "last_change": "2026-12-28T0323Z",
+   "hours_since": 0.1,
+   "move": 0.021,
+   "live": true,
+   "fresh": true,
+   "gap": -0.016,
+   "fd_now": "-320",
+   "fd_val": null,
+   "fd_odds": -320,
+   "fd_src": "lobby"
+  }
+ ]
 }
