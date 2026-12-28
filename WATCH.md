@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-27T23:34Z by `watch.py`.
+Generated 2026-12-28T00:29Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-27T23:34Z
+PROPWATCH WATCH   2026-12-28T00:29Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -15,13 +15,13 @@ PROPWATCH WATCH   2026-12-27T23:34Z
 ## LOADED — one-way money, number still on its opener  (1)
    nothing has happened yet. Where to look, not what to bet.
 
-   NYG@DET    total   over   public  63%/ 71% (entry 76%/76%)  49.5 (-115) -> 50.5 (-105) [held 109/549s, line 109/549s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50.5  23,471 bets  2026-12-29 01:15Z
+   NYG@DET    total   over   public  63%/ 71% (entry 71%/75%)  49.5 (-115) -> 50.5 (-105) [held 126/368s, line 126/368s]  =  +0.5pp (line +2.8 price -2.3)  Pin 50 $10,000  books 49.5/50.5  23,829 bets  2026-12-29 01:15Z
 
 ## FOLLOWED — the number moved WITH the public  (2)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   JAC@DAL    total   over   public  65%/ 77% (entry 66%/74%)  54.5 (-115) -> 56.5 (-116) [held 6/549s, line 70/549s]  =  +5.7pp (line +5.5 price +0.2)  Pin 56.5 $30,000  books 56.5/57  81,612 bets  2026-12-28 01:20Z
-   NYG@DET    spread  DET    public  62%/ 68% (entry 73%/76%)  -5.5 (-115) -> -5.5 (-120) [held 109/549s, line 549/549s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  23,471 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
+   JAC@DAL    total   over   public  65%/ 77% (entry 67%/75%)  55.5 (-105) -> 56.5 (-110) [held 10/368s, line 87/368s]  =  +3.9pp (line +2.8 price +1.2)  Pin 56.5 $30,000  books 56.5/57  96,708 bets  2026-12-28 01:20Z
+   NYG@DET    spread  DET    public  62%/ 68% (entry 75%/79%)  -5.5 (-115) -> -5.5 (-120) [held 126/368s, line 368/368s]  =  +1.1pp (line +0.0 price +1.1)  Pin -6 $50,000  books -6  23,829 bets  2026-12-29 01:15Z   <-- FanDuel alone at its number
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
