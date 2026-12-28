@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925716": {
+  "as": 84,
+  "away": "Morris Hornets",
+  "away_abbr": "MRRS",
+  "date": "2026-12-28T20:00Z",
+  "h1a": 39,
+  "h1h": 53,
+  "home": "Winthrop Eagles",
+  "home_abbr": "WIN",
+  "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
  "401926823": {
   "as": 48,
   "away": "Cairn Highlanders",
@@ -87,6 +100,19 @@
   "home": "North Carolina Central Eagles",
   "home_abbr": "NCCU",
   "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401928363": {
+  "as": 67,
+  "away": "Southern New Orleans Knights",
+  "away_abbr": "SUNO",
+  "date": "2026-12-28T20:00Z",
+  "h1a": 39,
+  "h1h": 42,
+  "home": "Southern Jaguars",
+  "home_abbr": "SOU",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
