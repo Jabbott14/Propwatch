@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 15:36 UTC",
+ "generated": "2026-12-28 15:46 UTC",
  "hits": [
   {
    "game": "New York Giants @ Detroit Lions",
@@ -8,17 +8,37 @@
    "kickoff": "2026-12-29T01:15:00.000Z",
    "pin_path": "-6 -> -7",
    "pin_now": -7.0,
-   "pin_limit": 50000,
-   "pin_changes": 6,
-   "last_change": "2026-12-28T1257Z",
-   "hours_since": 2.7,
+   "pin_limit": 60000,
+   "pin_changes": 7,
+   "last_change": "2026-12-28T1528Z",
+   "hours_since": 0.3,
    "move": 1.0,
    "live": true,
    "fresh": true,
-   "gap": 0.5,
-   "fd_now": "-6.5 (-115)",
-   "fd_val": -6.5,
-   "fd_odds": -115,
+   "gap": 0.0,
+   "fd_now": "-7 (-108)",
+   "fd_val": -7,
+   "fd_odds": -108,
+   "fd_src": "lobby"
+  },
+  {
+   "game": "New York Giants @ Detroit Lions",
+   "market": "moneyline",
+   "side": "Detroit Lions",
+   "kickoff": "2026-12-29T01:15:00.000Z",
+   "pin_path": "-264 -> -297",
+   "pin_now": -297,
+   "pin_limit": 30000,
+   "pin_changes": 8,
+   "last_change": "2026-12-28T1528Z",
+   "hours_since": 0.3,
+   "move": 0.023,
+   "live": true,
+   "fresh": true,
+   "gap": -0.025,
+   "fd_now": "-340",
+   "fd_val": null,
+   "fd_odds": -340,
    "fd_src": "lobby"
   }
  ]
