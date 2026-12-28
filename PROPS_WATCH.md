@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-27T23:34Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
 
-10889 FanDuel prop/period markets tracked this week; 156 joined to a Pinnacle number.
+10390 FanDuel prop/period markets tracked this week; 160 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -21,190 +21,190 @@ Generated 2026-12-27T23:34Z by `props.py` in GitHub Actions. No Claude session.
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
 
-## MOVING (208)
-   New England Patriots @ New York Je Spread                         New England Patriots   3 (-105) -> 33.5 (1100)  pin O/U None/None  lim None  62 chg
-   New England Patriots @ New York Je Spread                         New York Jets          -3 (-115) -> -33.5 (-4500)  pin O/U None/None  lim None  62 chg
-   Los Angeles Chargers @ Miami Dolph Spread                         Los Angeles Chargers   -3.5 (-115) -> 1.5 (-5000)  pin O/U None/None  lim None  57 chg
-   Los Angeles Chargers @ Miami Dolph Spread                         Miami Dolphins         3.5 (-105) -> -1.5 (1200)  pin O/U None/None  lim None  57 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Spread             Arizona Cardinals      1.5 (-126) -> 9.5 (None)  pin O/U None/None  lim None  55 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Total Points                   Over                   43.5 (-104) -> 37.5 (-112)  pin O/U None/None  lim None  54 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Total Points                   Under                  43.5 (-116) -> 37.5 (-118)  pin O/U None/None  lim None  54 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Spread             New Orleans Saints     -1.5 (104) -> -9.5 (None)  pin O/U None/None  lim None  54 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half NO Saints Total Point Over                   12.5 (-125) -> 19.5 (-154)  pin O/U None/None  lim None  53 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half NO Saints Total Point Under                  12.5 (-102) -> 19.5 (116)  pin O/U None/None  lim None  53 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Spread             Atlanta Falcons        1.5 (-148) -> 2.5 (270)  pin O/U None/None  lim None  52 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Total              Over                   11.5 (-114) -> 3.5 (188)  pin O/U None/None  lim None  51 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half CAR Panthers Total Po Over                   10.5 (108) -> 10.5 (164)  pin O/U None/None  lim None  50 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half CAR Panthers Total Po Under                  10.5 (-138) -> 10.5 (-225)  pin O/U None/None  lim None  50 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half ATL Falcons Total Poi Over                   9.5 (-130) -> 3.5 (142)  pin O/U None/None  lim None  50 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half ATL Falcons Total Poi Under                  9.5 (102) -> 3.5 (-192)  pin O/U None/None  lim None  50 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Spread             Cleveland Browns       1.5 (-154) -> -5.5 (-122)  pin O/U None/None  lim None  47 chg
-   Los Angeles Chargers @ Miami Dolph 4th Quarter Spread             Los Angeles Chargers   -1.5 (112) -> 9.5 (320)  pin O/U None/None  lim None  46 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Total              Under                  11.5 (-108) -> 3.5 (-260)  pin O/U None/None  lim None  46 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Spread             Tampa Bay Buccaneers   -1.5 (122) -> -2.5 (-400)  pin O/U None/None  lim None  46 chg
-   New England Patriots @ New York Je 4th Quarter Spread             New England Patriots   1.5 (-146) -> 2.5 (280)  pin O/U None/None  lim None  46 chg
-   New England Patriots @ New York Je 4th Quarter Spread             New York Jets          -1.5 (120) -> -2.5 (-410)  pin O/U None/None  lim None  46 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Over                   9.5 (-138) -> 0.5 (114)  pin O/U None/None  lim None  45 chg
-   Los Angeles Chargers @ Miami Dolph 4th Quarter Spread             Miami Dolphins         1.5 (-136) -> -9.5 (-480)  pin O/U None/None  lim None  45 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Total                 Under                  20.5 (-110) -> 12.5 (-110)  pin O/U None/None  lim None  45 chg
-   New England Patriots @ New York Je 2nd Half NE Patriots Total Poi Over                   9.5 (-111) -> 0.5 (168)  pin O/U None/None  lim None  45 chg
-   New England Patriots @ New York Je 2nd Half NE Patriots Total Poi Under                  9.5 (-115) -> 0.5 (-230)  pin O/U None/None  lim None  45 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Spread             Baltimore Ravens       -1.5 (126) -> 5.5 (-110)  pin O/U None/None  lim None  45 chg
-   Arizona Cardinals @ New Orleans Sa Trey McBride - Total Reception Trey McBride Over      6.5 (-122) -> 2.5 (None)  pin O/U None/None  lim None  45 chg
-   Arizona Cardinals @ New Orleans Sa Trey McBride - Total Reception Trey McBride Under     6.5 (-108) -> 2.5 (None)  pin O/U None/None  lim None  45 chg
-   Los Angeles Chargers @ Miami Dolph Malik Willis - Passing Yds     Malik Willis Over      192.5 (-114) -> 241.5 (-106)  pin O/U None/None  lim None  45 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half PIT Steelers Total Po Under                  9.5 (108) -> 0.5 (-152)  pin O/U None/None  lim None  44 chg
-   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing Yds    Jaylen Warren Over     61.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  44 chg
-   Carolina Panthers @ Pittsburgh Ste Jaylen Warren - Rushing Yds    Jaylen Warren Under    61.5 (-114) -> 23.5 (-114)  pin O/U None/None  lim None  44 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half TB Buccaneers Total P Over                   10.5 (102) -> 5.5 (-158)  pin O/U None/None  lim None  44 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half TB Buccaneers Total P Under                  10.5 (-130) -> 5.5 (118)  pin O/U None/None  lim None  44 chg
-   Los Angeles Chargers @ Miami Dolph Malik Willis - Passing Yds     Malik Willis Under     192.5 (-114) -> 241.5 (-125)  pin O/U None/None  lim None  44 chg
-   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Receiving  Harold Fannin Jr. Over 45.5 (-114) -> 62.5 (-118)  pin O/U None/None  lim None  43 chg
-   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Receiving  Harold Fannin Jr. Unde 45.5 (-114) -> 62.5 (-112)  pin O/U None/None  lim None  43 chg
-   Arizona Cardinals @ New Orleans Sa Trey McBride - Receiving Yds   Trey McBride Over      61.5 (-114) -> 22.5 (None)  pin O/U None/None  lim None  43 chg
-   Arizona Cardinals @ New Orleans Sa Trey McBride - Receiving Yds   Trey McBride Under     61.5 (-114) -> 22.5 (None)  pin O/U None/None  lim None  43 chg
-   Arizona Cardinals @ New Orleans Sa Simi Fehoko - Total Receptions Simi Fehoko Under      1.5 (128) -> 2.5 (-225)  pin O/U None/None  lim None  43 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Total                 Over                   20.5 (-110) -> 12.5 (-120)  pin O/U None/None  lim None  42 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Total                 Over                   21.5 (-115) -> 24.5 (106)  pin O/U None/None  lim None  42 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Total                 Under                  21.5 (-105) -> 24.5 (-142)  pin O/U None/None  lim None  42 chg
-   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Total Rece Harold Fannin Jr. Over 4.5 (-114) -> 5.5 (-144)  pin O/U None/None  lim None  42 chg
-   Cleveland Browns @ Baltimore Raven Harold Fannin Jr. - Total Rece Harold Fannin Jr. Unde 4.5 (-114) -> 5.5 (108)  pin O/U None/None  lim None  42 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Sean Tucker - Rushing Yds      Sean Tucker Over       75.5 (-114) -> 124.5 (None)  pin O/U None/None  lim None  42 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Sean Tucker - Rushing Yds      Sean Tucker Under      75.5 (-114) -> 124.5 (None)  pin O/U None/None  lim None  42 chg
-   Arizona Cardinals @ New Orleans Sa Simi Fehoko - Total Receptions Simi Fehoko Over       1.5 (-172) -> 2.5 (162)  pin O/U None/None  lim None  42 chg
-   New England Patriots @ New York Je 2nd Half Spread                New England Patriots   1.5 (-120) -> 16.5 (118)  pin O/U None/None  lim None  41 chg
-   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing TDs         Cam Ward Over          1.5 (-125) -> 0.5 (100)  pin O/U 1.5/1.5  lim 500  41 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Zachariah Branch - Total Recep Zachariah Branch Over  3.5 (-114) -> 3.5 (154)  pin O/U None/None  lim None  41 chg
-   Los Angeles Chargers @ Miami Dolph 4th Quarter Total              Under                  10.5 (-108) -> 10.5 (-310)  pin O/U None/None  lim None  40 chg
-   New England Patriots @ New York Je 2nd Half Total                 Over                   19.5 (-120) -> 17.5 (-106)  pin O/U None/None  lim None  40 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Over                   25.5 (-110) -> 14.5 (-112)  pin O/U None/None  lim None  40 chg
-   Tennessee Titans @ Las Vegas Raide 2nd Half Total                 Under                  25.5 (-110) -> 14.5 (-118)  pin O/U None/None  lim None  40 chg
-   Cleveland Browns @ Baltimore Raven Derrick Henry - Rushing Yds    Derrick Henry Over     60.5 (-114) -> 23.5 (None)  pin O/U None/None  lim None  40 chg
-   Cleveland Browns @ Baltimore Raven Derrick Henry - Rushing Yds    Derrick Henry Under    60.5 (-114) -> 23.5 (None)  pin O/U None/None  lim None  40 chg
-   Carolina Panthers @ Pittsburgh Ste Germie Bernard - Total Recepti Germie Bernard Over    3.5 (114) -> 3.5 (None)  pin O/U None/None  lim None  40 chg
+## MOVING (132)
+   San Francisco 49ers @ Kansas City  Spread                         San Francisco 49ers    -2.5 (-116) -> 13.5 (100)  pin O/U None/None  lim None  46 chg
+   San Francisco 49ers @ Kansas City  Spread                         Kansas City Chiefs     2.5 (-104) -> -13.5 (-132)  pin O/U None/None  lim None  46 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Spread             Kansas City Chiefs     1.5 (-152) -> -6.5 (-128)  pin O/U None/None  lim None  46 chg
+   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing TDs         Cam Ward Over          1.5 (-125) -> 0.5 (360)  pin O/U 1.5/1.5  lim 500  45 chg
+   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing TDs         Cam Ward Under         1.5 (-106) -> 0.5 (-580)  pin O/U 1.5/1.5  lim 500  44 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Spread             San Francisco 49ers    -1.5 (126) -> 6.5 (-104)  pin O/U None/None  lim None  43 chg
+   Tennessee Titans @ Las Vegas Raide Total Points                   Under                  51.5 (-115) -> 26.5 (-192)  pin O/U None/None  lim None  41 chg
+   Tennessee Titans @ Las Vegas Raide 4th Quarter Spread             Tennessee Titans       1.5 (-150) -> -6.5 (-182)  pin O/U None/None  lim None  41 chg
+   Tennessee Titans @ Las Vegas Raide 4th Quarter Spread             Las Vegas Raiders      -1.5 (124) -> 6.5 (136)  pin O/U None/None  lim None  41 chg
+   Tennessee Titans @ Las Vegas Raide Total Points                   Over                   51.5 (-105) -> 26.5 (142)  pin O/U None/None  lim None  40 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Total              Under                  13.5 (-114) -> 16.5 (-120)  pin O/U None/None  lim None  40 chg
+   San Francisco 49ers @ Kansas City  Brock Purdy - Passing TDs      Brock Purdy Over       1.5 (-140) -> 0.5 (210)  pin O/U 1.5/1.5  lim 1000  40 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Over  1.5 (-154) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  40 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Las Vegas Raiders      -1.5 (110) -> 6.5 (210)  pin O/U None/None  lim None  39 chg
+   San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Over                   10.5 (-111) -> 10.5 (-104)  pin O/U None/None  lim None  39 chg
+   San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Under                  10.5 (-115) -> 10.5 (-128)  pin O/U None/None  lim None  39 chg
+   San Francisco 49ers @ Kansas City  2nd Half Spread                San Francisco 49ers    -1.5 (105) -> 8.5 (-166)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (116) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  38 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Total              Over                   13.5 (-108) -> 16.5 (-110)  pin O/U None/None  lim None  37 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Tennessee Titans       1.5 (-130) -> -6.5 (-300)  pin O/U None/None  lim None  36 chg
+   San Francisco 49ers @ Kansas City  2nd Half Spread                Kansas City Chiefs     1.5 (-125) -> -8.5 (122)  pin O/U None/None  lim None  36 chg
+   San Francisco 49ers @ Kansas City  Brock Purdy - Passing TDs      Brock Purdy Under      1.5 (106) -> 0.5 (-300)  pin O/U 1.5/1.5  lim 1000  36 chg
+   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Over          225.5 (-114) -> 225.5 (None)  pin O/U 239.5/239.5  lim 500  35 chg
+   Tennessee Titans @ Las Vegas Raide Cam Ward - Passing Yds         Cam Ward Under         225.5 (-114) -> 225.5 (None)  pin O/U 239.5/239.5  lim 500  35 chg
+   San Francisco 49ers @ Kansas City  2nd Half Total                 Over                   23.5 (-110) -> 19.5 (-130)  pin O/U None/None  lim None  32 chg
+   San Francisco 49ers @ Kansas City  2nd Half Total                 Under                  23.5 (-110) -> 19.5 (-104)  pin O/U None/None  lim None  32 chg
+   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Receiving Yds    Gunnar Helm Over       35.5 (-114) -> 7.5 (140)  pin O/U None/None  lim None  32 chg
+   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Receiving Yds    Gunnar Helm Under      35.5 (-114) -> 7.5 (-188)  pin O/U None/None  lim None  32 chg
+   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Over     4.5 (126) -> 2.5 (-152)  pin O/U None/None  lim None  31 chg
+   San Francisco 49ers @ Kansas City  George Kittle - Total Receptio George Kittle Under    4.5 (-168) -> 2.5 (114)  pin O/U None/None  lim None  31 chg
+   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Total Receptions Gunnar Helm Over       4.5 (100) -> 1.5 (134)  pin O/U None/None  lim None  31 chg
+   Tennessee Titans @ Las Vegas Raide Gunnar Helm - Total Receptions Gunnar Helm Under      4.5 (-132) -> 1.5 (-180)  pin O/U None/None  lim None  31 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Over        28.5 (-114) -> 8.5 (164)  pin O/U None/None  lim None  29 chg
+   Tennessee Titans @ Las Vegas Raide Elic Ayomanor - Total Receptio Elic Ayomanor Over     4.5 (106) -> 3.5 (128)  pin O/U 4.5/4.5  lim 500  29 chg
+   Tennessee Titans @ Las Vegas Raide Elic Ayomanor - Total Receptio Elic Ayomanor Under    4.5 (-140) -> 3.5 (-172)  pin O/U 4.5/4.5  lim 500  29 chg
+   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Over     2.5 (144) -> 6.5 (198)  pin O/U None/None  lim None  29 chg
+   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Under    2.5 (-194) -> 6.5 (-280)  pin O/U None/None  lim None  29 chg
+   San Francisco 49ers @ Kansas City  1st Half KC Chiefs Total Point Over                   10.5 (102) -> 6.5 (-112)  pin O/U None/None  lim None  28 chg
+   San Francisco 49ers @ Kansas City  1st Half KC Chiefs Total Point Under                  10.5 (-130) -> 6.5 (-118)  pin O/U None/None  lim None  28 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Over      14.5 (-114) -> 44.5 (118)  pin O/U None/None  lim None  28 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Under     14.5 (-114) -> 44.5 (-158)  pin O/U None/None  lim None  28 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Under       28.5 (-114) -> 8.5 (-225)  pin O/U None/None  lim None  28 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Over        2.5 (106) -> 1.5 (164)  pin O/U 2.5/2.5  lim 500  28 chg
+   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Under       2.5 (-140) -> 1.5 (-225)  pin O/U 2.5/2.5  lim 500  28 chg
+   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Over     25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
+   Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Under    25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Ov 37.5 (-114) -> 15.5 (-118)  pin O/U None/None  lim None  27 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Un 37.5 (-114) -> 15.5 (-112)  pin O/U None/None  lim None  27 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Ov 3.5 (-172) -> 3.5 (-152)  pin O/U 4.5/4.5  lim 1000  27 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Total Re Christian McCaffrey Un 3.5 (128) -> 3.5 (114)  pin O/U 4.5/4.5  lim 1000  27 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Over     3.5 (-122) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
+   Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Under    3.5 (-108) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Over      3.5 (134) -> 5.5 (100)  pin O/U None/None  lim None  27 chg
+   Tennessee Titans @ Las Vegas Raide 1st Half Total Touchdowns      Under                  2.5 (142) -> 1.5 (128)  pin O/U None/None  lim None  26 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 20.5 (154)  pin O/U None/None  lim None  26 chg
+   San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 53.5 (-114) -> 20.5 (-210)  pin O/U None/None  lim None  26 chg
+   Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Under     3.5 (-180) -> 5.5 (-132)  pin O/U None/None  lim None  26 chg
+   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Total Rece DeMarcus Robinson Over 1.5 (-130) -> 4.5 (154)  pin O/U None/None  lim None  26 chg
+   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Total Rece DeMarcus Robinson Unde 1.5 (-102) -> 4.5 (-210)  pin O/U None/None  lim None  26 chg
+   Tennessee Titans @ Las Vegas Raide Jack Bech - Receiving Yds      Jack Bech Over         24.5 (-114) -> 0.5 (194)  pin O/U None/None  lim None  26 chg
 
-## HELD, JUICE DRIFTING (590)
-   Cleveland Browns @ Baltimore Raven 3rd BAL Ravens TD Scorer       Derrick Henry          0 (220) -> 0 (3000)  pin O/U None/None  lim None  62 chg
-   Cleveland Browns @ Baltimore Raven 5th Touchdown Scorer           Derrick Henry          0 (450) -> 0 (3000)  pin O/U None/None  lim None  61 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing TDs     Daniel Jones Under     1.5 (-205) -> 0.5 (-172)  pin O/U None/None  lim None  60 chg
-   Tampa Bay Buccaneers @ Atlanta Fal To Score 2+ Touchdowns         Sean Tucker            0 (470) -> 0 (None)  pin O/U None/None  lim None  60 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing TDs     Daniel Jones Over      1.5 (152) -> 0.5 (128)  pin O/U None/None  lim None  59 chg
-   Cleveland Browns @ Baltimore Raven Most Receiving Yards           Harold Fannin Jr.      0 (380) -> 0 (None)  pin O/U None/None  lim None  58 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Winner                Arizona Cardinals      0 (148) -> 0 (None)  pin O/U None/None  lim None  57 chg
-   Cleveland Browns @ Baltimore Raven Most Passing Yards             Jacoby Brissett        0 (-170) -> 0 (None)  pin O/U None/None  lim None  57 chg
-   Los Angeles Chargers @ Miami Dolph 5th Touchdown Scorer           Ollie Gordon II        0 (650) -> 0 (10000)  pin O/U None/None  lim None  57 chg
-   Arizona Cardinals @ New Orleans Sa 2nd ARI Cardinals TD Scorer    Tyler Allgeier         0 (350) -> 0 (None)  pin O/U None/None  lim None  57 chg
-   Cleveland Browns @ Baltimore Raven 2nd Half Winner                Cleveland Browns       0 (112) -> 0 (None)  pin O/U None/None  lim None  56 chg
-   Carolina Panthers @ Pittsburgh Ste Moneyline                      Pittsburgh Steelers    0 (106) -> 0 (10000)  pin O/U None/None  lim None  55 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Winner                Atlanta Falcons        0 (116) -> 0 (-130)  pin O/U None/None  lim None  55 chg
-   Cleveland Browns @ Baltimore Raven 2nd Half Winner                Baltimore Ravens       0 (-130) -> 0 (None)  pin O/U None/None  lim None  55 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Trey McBride           0 (145) -> 0 (3500)  pin O/U None/None  lim None  55 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 3rd Touchdown Scorer           Brian Robinson Jr.     0 (440) -> 0 (10000)  pin O/U None/None  lim None  55 chg
-   Arizona Cardinals @ New Orleans Sa Most Rushing Yards             Travis Etienne         0 (-210) -> 0 (950)  pin O/U None/None  lim None  55 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Spread             Pittsburgh Steelers    1.5 (-162) -> -1.5 (510)  pin O/U None/None  lim None  54 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Winner             Arizona Cardinals      0 (130) -> 0 (None)  pin O/U None/None  lim None  54 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Winner             New Orleans Saints     0 (-160) -> 0 (-8000)  pin O/U None/None  lim None  54 chg
-   Cleveland Browns @ Baltimore Raven Shedeur Sanders - Passing TDs  Shedeur Sanders Over   1.5 (188) -> 0.5 (-154)  pin O/U None/None  lim None  54 chg
-   Cleveland Browns @ Baltimore Raven Most Passing Yards             Shedeur Sanders        0 (128) -> 0 (None)  pin O/U None/None  lim None  54 chg
-   Los Angeles Chargers @ Miami Dolph Moneyline                      Miami Dolphins         0 (176) -> 0 (-148)  pin O/U None/None  lim None  53 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Winner                Tampa Bay Buccaneers   0 (-136) -> 0 (-102)  pin O/U None/None  lim None  53 chg
-   Cleveland Browns @ Baltimore Raven Shedeur Sanders - Passing TDs  Shedeur Sanders Under  1.5 (-260) -> 0.5 (116)  pin O/U None/None  lim None  53 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Any Time Touchdown Scorer      Brian Robinson Jr.     0 (-145) -> 0 (1000)  pin O/U None/None  lim None  53 chg
-   Los Angeles Chargers @ Miami Dolph Moneyline                      Los Angeles Chargers   0 (-210) -> 0 (116)  pin O/U None/None  lim None  52 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Winner                Carolina Panthers      0 (-120) -> 0 (-1300)  pin O/U None/None  lim None  52 chg
-   Carolina Panthers @ Pittsburgh Ste Any Time Touchdown Scorer      Jaylen Warren          0 (110) -> 0 (6000)  pin O/U None/None  lim None  52 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Winner             Cleveland Browns       0 (100) -> 0 (-4500)  pin O/U None/None  lim None  52 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Reggie Virgil          0 (450) -> 0 (6000)  pin O/U None/None  lim None  52 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 1st ATL Falcons TD Scorer      Brian Robinson Jr.     0 (185) -> 0 (10000)  pin O/U None/None  lim None  52 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 3rd Touchdown Scorer           Sean Tucker            0 (450) -> 0 (10000)  pin O/U None/None  lim None  52 chg
-   Arizona Cardinals @ New Orleans Sa 6th NO Saints TD Scorer        Travis Etienne         0 (310) -> 0 (None)  pin O/U None/None  lim None  52 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Jeremiyah Love         0 (160) -> 0 (4500)  pin O/U None/None  lim None  52 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Winner                Pittsburgh Steelers    0 (102) -> 0 (600)  pin O/U None/None  lim None  51 chg
-   Carolina Panthers @ Pittsburgh Ste To Score 2+ Touchdowns         Chuba Hubbard          0 (350) -> 0 (7000)  pin O/U None/None  lim None  51 chg
-   Los Angeles Chargers @ Miami Dolph 2nd Half Winner                Los Angeles Chargers   0 (-166) -> 0 (1460)  pin O/U None/None  lim None  51 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Winner             Tampa Bay Buccaneers   0 (-128) -> 0 (-480)  pin O/U None/None  lim None  51 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Winner             Baltimore Ravens       0 (-122) -> 0 (1100)  pin O/U None/None  lim None  51 chg
-   Arizona Cardinals @ New Orleans Sa Most Passing Yards             Carson Beck            0 (136) -> 0 (7000)  pin O/U None/None  lim None  51 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Simi Fehoko            0 (440) -> 0 (5000)  pin O/U None/None  lim None  51 chg
-   Arizona Cardinals @ New Orleans Sa 7th Touchdown Scorer           Audric Estime          0 (1100) -> 0 (650)  pin O/U None/None  lim None  51 chg
-   Arizona Cardinals @ New Orleans Sa Game Specials - Receiving      Jordyn Tyson to record 0 (460) -> 0 (600)  pin O/U None/None  lim None  51 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 4th Quarter Winner             Atlanta Falcons        0 (104) -> 0 (320)  pin O/U None/None  lim None  50 chg
-   New England Patriots @ New York Je 4th Quarter Winner             New York Jets          0 (-134) -> 0 (-950)  pin O/U None/None  lim None  50 chg
-   New England Patriots @ New York Je 2nd Half Winner                New England Patriots   0 (120) -> 0 (44000)  pin O/U None/None  lim None  50 chg
-   Arizona Cardinals @ New Orleans Sa Any Time Touchdown Scorer      Harrison Wallace III   0 (310) -> 0 (6000)  pin O/U None/None  lim None  50 chg
-   Arizona Cardinals @ New Orleans Sa 2nd ARI Cardinals TD Scorer    Trey McBride           0 (370) -> 0 (None)  pin O/U None/None  lim None  50 chg
-   Cleveland Browns @ Baltimore Raven Most Receiving Yards           Ja'Kobi Lane           0 (800) -> 0 (None)  pin O/U None/None  lim None  50 chg
-   Cleveland Browns @ Baltimore Raven Any Time Touchdown Scorer      Derrick Henry          0 (-120) -> 0 (4000)  pin O/U None/None  lim None  49 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 3rd TB Buccaneers TD Scorer    Sean Tucker            0 (220) -> 0 (None)  pin O/U None/None  lim None  49 chg
-   Arizona Cardinals @ New Orleans Sa 7th Touchdown Scorer           Jeremiyah Love         0 (950) -> 0 (4500)  pin O/U None/None  lim None  49 chg
-   Arizona Cardinals @ New Orleans Sa 6th NO Saints TD Scorer        Audric Estime          0 (750) -> 0 (10000)  pin O/U None/None  lim None  49 chg
-   Arizona Cardinals @ New Orleans Sa Most Receiving Yards           Chris Olave            0 (160) -> 0 (700)  pin O/U None/None  lim None  49 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Spread             Carolina Panthers      -1.5 (134) -> 1.5 (-1000)  pin O/U None/None  lim None  48 chg
-   Los Angeles Chargers @ Miami Dolph 4th Quarter Winner             Los Angeles Chargers   0 (-144) -> 0 (44000)  pin O/U None/None  lim None  48 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Winner (3-Way)     New Orleans Saints     0 (-125) -> 0 (None)  pin O/U None/None  lim None  48 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Winner (3-Way)     Baltimore Ravens       0 (100) -> 0 (3000)  pin O/U None/None  lim None  48 chg
-   Cleveland Browns @ Baltimore Raven Any Time Touchdown Scorer      Shedeur Sanders        0 (450) -> 0 (1000)  pin O/U None/None  lim None  48 chg
+## HELD, JUICE DRIFTING (307)
+   San Francisco 49ers @ Kansas City  Moneyline                      San Francisco 49ers    0 (-148) -> 0 (8000)  pin O/U None/None  lim None  50 chg
+   San Francisco 49ers @ Kansas City  Moneyline                      Kansas City Chiefs     0 (126) -> 0 (-6000)  pin O/U None/None  lim None  50 chg
+   Tennessee Titans @ Las Vegas Raide To Score 2+ Touchdowns         Ashton Jeanty          0 (310) -> 0 (2700)  pin O/U None/None  lim None  48 chg
+   San Francisco 49ers @ Kansas City  2nd Half Winner                San Francisco 49ers    0 (-130) -> 0 (8500)  pin O/U None/None  lim None  47 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Tennessee Titans       0 (106) -> 0 (None)  pin O/U None/None  lim None  44 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jordan Watkins         0 (1000) -> 0 (3000)  pin O/U None/None  lim None  44 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Jack Bech              0 (550) -> 0 (6000)  pin O/U None/None  lim None  44 chg
+   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Keenan Allen           0 (1600) -> 0 (17500)  pin O/U None/None  lim None  43 chg
+   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Brock Bowers           0 (390) -> 0 (None)  pin O/U None/None  lim None  43 chg
+   Tennessee Titans @ Las Vegas Raide Moneyline                      Tennessee Titans       0 (132) -> 0 (500)  pin O/U None/None  lim None  42 chg
+   Tennessee Titans @ Las Vegas Raide Moneyline                      Las Vegas Raiders      0 (-156) -> 0 (-850)  pin O/U None/None  lim None  42 chg
+   Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Las Vegas Raiders      0 (-124) -> 0 (None)  pin O/U None/None  lim None  42 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Winner             Kansas City Chiefs     0 (102) -> 0 (-1800)  pin O/U None/None  lim None  42 chg
+   San Francisco 49ers @ Kansas City  2nd Half Winner                Kansas City Chiefs     0 (110) -> 0 (-5000)  pin O/U None/None  lim None  42 chg
+   San Francisco 49ers @ Kansas City  1st SF 49ers TD Scorer         George Kittle          0 (430) -> 0 (900)  pin O/U None/None  lim None  42 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Winner             San Francisco 49ers    0 (-124) -> 0 (730)  pin O/U None/None  lim None  41 chg
+   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Christian McCaffrey    0 (330) -> 0 (10000)  pin O/U None/None  lim None  41 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Keenan Allen           0 (185) -> 0 (1100)  pin O/U None/None  lim None  41 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Jalen Nailor           0 (550) -> 0 (6000)  pin O/U None/None  lim None  41 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Winner (3-Way)     Kansas City Chiefs     0 (120) -> 0 (-350)  pin O/U None/None  lim None  40 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Kaelon Black           0 (320) -> 0 (4500)  pin O/U None/None  lim None  40 chg
+   San Francisco 49ers @ Kansas City  Most Passing Yards             Patrick Mahomes        0 (118) -> 0 (1060)  pin O/U None/None  lim None  40 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      DeMarcus Robinson      0 (1400) -> 0 (2200)  pin O/U None/None  lim None  39 chg
+   San Francisco 49ers @ Kansas City  1st SF 49ers TD Scorer         Christian McCaffrey    0 (190) -> 0 (850)  pin O/U None/None  lim None  39 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Gunnar Helm            0 (180) -> 0 (1600)  pin O/U None/None  lim None  39 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Tre Tucker             0 (270) -> 0 (3500)  pin O/U None/None  lim None  39 chg
+   Tennessee Titans @ Las Vegas Raide 2nd TEN Titans TD Scorer       Daniel Bellinger       0 (1700) -> 0 (None)  pin O/U None/None  lim None  39 chg
+   San Francisco 49ers @ Kansas City  4th Quarter Winner (3-Way)     San Francisco 49ers    0 (-105) -> 0 (1200)  pin O/U None/None  lim None  38 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Travis Kelce           0 (185) -> 0 (950)  pin O/U None/None  lim None  38 chg
+   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Under  1.5 (-146) -> 1.5 (-350)  pin O/U 1.5/1.5  lim 1000  38 chg
+   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Kenneth Walker III     0 (440) -> 0 (700)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Xavier Restrepo        0 (190) -> 0 (1800)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide 2nd TEN Titans TD Scorer       Tony Pollard           0 (155) -> 0 (None)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Tony Pollard           0 (430) -> 0 (None)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Gunnar Helm            0 (1400) -> 0 (None)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Elic Ayomanor          0 (1600) -> 0 (None)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Fernando Mendoza       0 (116) -> 0 (None)  pin O/U None/None  lim None  38 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jacob Cowing           0 (4500) -> 0 (7500)  pin O/U None/None  lim None  37 chg
+   San Francisco 49ers @ Kansas City  Most Passing Yards             Brock Purdy            0 (-156) -> 0 (-3500)  pin O/U None/None  lim None  37 chg
+   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Over   1.5 (110) -> 1.5 (240)  pin O/U 1.5/1.5  lim 1000  37 chg
+   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Josh Downs             0 (1700) -> 0 (5000)  pin O/U None/None  lim None  37 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Ashton Jeanty          0 (440) -> 0 (950)  pin O/U None/None  lim None  37 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Tre Tucker             0 (1600) -> 0 (3500)  pin O/U None/None  lim None  37 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Cam Ward               0 (1700) -> 0 (None)  pin O/U None/None  lim None  37 chg
+   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Kenneth Walker III     0 (320) -> 0 (5500)  pin O/U None/None  lim None  36 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Christian McCaffrey    0 (-185) -> 0 (850)  pin O/U None/None  lim None  36 chg
+   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Jalen Nailor           0 (1600) -> 0 (None)  pin O/U None/None  lim None  36 chg
+   Tennessee Titans @ Las Vegas Raide 4th Quarter Winner             Las Vegas Raiders      0 (-124) -> 0 (740)  pin O/U None/None  lim None  35 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      George Kittle          0 (125) -> 0 (900)  pin O/U None/None  lim None  35 chg
+   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Christian McCaffrey    0 (390) -> 0 (1000)  pin O/U None/None  lim None  35 chg
+   San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Kaelon Black           0 (1800) -> 0 (6000)  pin O/U None/None  lim None  35 chg
+   Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Xavier Restrepo        0 (1500) -> 0 (None)  pin O/U None/None  lim None  35 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Brandin Cooks          0 (1400) -> 0 (6000)  pin O/U None/None  lim None  34 chg
+   San Francisco 49ers @ Kansas City  3rd KC Chiefs TD Scorer        Noah Gray              0 (1400) -> 0 (7500)  pin O/U None/None  lim None  34 chg
+   Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Cam Ward               0 (230) -> 0 (3000)  pin O/U None/None  lim None  34 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Over      5.5 (-122) -> 7.5 (118)  pin O/U 6.5/6.5  lim 1000  34 chg
+   Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Under     5.5 (-106) -> 7.5 (-158)  pin O/U 6.5/6.5  lim 1000  34 chg
+   Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Jack Bech              0 (1600) -> 0 (None)  pin O/U None/None  lim None  34 chg
+   Tennessee Titans @ Las Vegas Raide Most Passing Yards             Cam Ward               0 (-150) -> 0 (None)  pin O/U None/None  lim None  34 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Josh Downs             0 (300) -> 0 (4500)  pin O/U None/None  lim None  33 chg
 
-## RETRACED (533)
-   Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       1.5 (-115) -> 2.5 (320)  pin O/U None/None  lim None  74 chg
-   Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -1.5 (-105) -> -2.5 (-490)  pin O/U None/None  lim None  74 chg
-   Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      3.5 (-104) -> 24.5 (700)  pin O/U None/None  lim None  67 chg
-   Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -3.5 (-116) -> -24.5 (-1800)  pin O/U None/None  lim None  67 chg
-   Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -1.5 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  67 chg
-   Carolina Panthers @ Pittsburgh Ste Spread                         Pittsburgh Steelers    1.5 (-110) -> 9.5 (1100)  pin O/U None/None  lim None  66 chg
-   Cleveland Browns @ Baltimore Raven Total Points                   Over                   39.5 (-110) -> 42.5 (-670)  pin O/U None/None  lim None  63 chg
-   Cleveland Browns @ Baltimore Raven Total Points                   Under                  39.5 (-110) -> 42.5 (400)  pin O/U None/None  lim None  63 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Tampa Bay Buccaneers   -2.5 (-116) -> -16.5 (-20000)  pin O/U None/None  lim None  58 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Atlanta Falcons        2.5 (-104) -> 16.5 (1700)  pin O/U None/None  lim None  58 chg
-   Carolina Panthers @ Pittsburgh Ste Total Points                   Over                   43.5 (-105) -> 22.5 (850)  pin O/U None/None  lim None  57 chg
-   Carolina Panthers @ Pittsburgh Ste Total Points                   Under                  43.5 (-115) -> 22.5 (-2500)  pin O/U None/None  lim None  57 chg
+## RETRACED (503)
+   Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
+   Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -5.5 (-115) -> -24.5 (-1800)  pin O/U None/None  lim None  65 chg
+   Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
+   Carolina Panthers @ Pittsburgh Ste Spread                         Pittsburgh Steelers    3 (-110) -> 9.5 (1100)  pin O/U None/None  lim None  64 chg
+   Cleveland Browns @ Baltimore Raven Total Points                   Over                   40.5 (-114) -> 42.5 (-670)  pin O/U None/None  lim None  62 chg
+   Cleveland Browns @ Baltimore Raven Total Points                   Under                  40.5 (-106) -> 42.5 (400)  pin O/U None/None  lim None  62 chg
    Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Over                   12.5 (-126) -> 10.5 (None)  pin O/U None/None  lim None  57 chg
-   Arizona Cardinals @ New Orleans Sa Total Points                   Over                   45.5 (-105) -> 57.5 (158)  pin O/U None/None  lim None  56 chg
-   Arizona Cardinals @ New Orleans Sa Total Points                   Under                  45.5 (-115) -> 57.5 (-215)  pin O/U None/None  lim None  56 chg
-   Green Bay Packers @ Chicago Bears  Total Points                   Over                   47.5 (-110) -> 39.5 (-220)  pin O/U None/None  lim None  54 chg
-   Green Bay Packers @ Chicago Bears  Total Points                   Under                  47.5 (-110) -> 39.5 (162)  pin O/U None/None  lim None  54 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Tampa Bay Buccaneers   -3 (-110) -> -16.5 (-20000)  pin O/U None/None  lim None  56 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Spread                         Atlanta Falcons        3 (-110) -> 16.5 (1700)  pin O/U None/None  lim None  56 chg
+   Carolina Panthers @ Pittsburgh Ste Total Points                   Over                   42.5 (-115) -> 22.5 (850)  pin O/U None/None  lim None  56 chg
+   Carolina Panthers @ Pittsburgh Ste Total Points                   Under                  42.5 (-105) -> 22.5 (-2500)  pin O/U None/None  lim None  56 chg
+   Arizona Cardinals @ New Orleans Sa Total Points                   Over                   44.5 (-110) -> 57.5 (158)  pin O/U None/None  lim None  55 chg
+   Arizona Cardinals @ New Orleans Sa Total Points                   Under                  44.5 (-110) -> 57.5 (-215)  pin O/U None/None  lim None  55 chg
    Arizona Cardinals @ New Orleans Sa 2nd Half Spread                New Orleans Saints     -2.5 (-110) -> -19.5 (-136)  pin O/U None/None  lim None  54 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Over                   11.5 (-110) -> 12.5 (250)  pin O/U None/None  lim None  52 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Under                  11.5 (-110) -> 12.5 (-370)  pin O/U None/None  lim None  52 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Over                   49.5 (-115) -> 39.5 (-220)  pin O/U None/None  lim None  52 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Under                  49.5 (-105) -> 39.5 (162)  pin O/U None/None  lim None  52 chg
    Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Under                  12.5 (104) -> 10.5 (None)  pin O/U None/None  lim None  52 chg
    Arizona Cardinals @ New Orleans Sa 2nd Half Spread                Arizona Cardinals      2.5 (-110) -> 19.5 (102)  pin O/U None/None  lim None  52 chg
-   Los Angeles Chargers @ Miami Dolph Total Points                   Over                   42.5 (-115) -> 44.5 (-158)  pin O/U None/None  lim None  51 chg
-   Los Angeles Chargers @ Miami Dolph Total Points                   Under                  42.5 (-105) -> 44.5 (118)  pin O/U None/None  lim None  51 chg
    Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Tampa Bay Buccaneers   -1.5 (100) -> -2.5 (None)  pin O/U None/None  lim None  50 chg
+   Los Angeles Chargers @ Miami Dolph Total Points                   Over                   41.5 (-105) -> 44.5 (-158)  pin O/U None/None  lim None  49 chg
+   Los Angeles Chargers @ Miami Dolph Total Points                   Under                  41.5 (-115) -> 44.5 (118)  pin O/U None/None  lim None  49 chg
    Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Atlanta Falcons        1.5 (-120) -> 2.5 (None)  pin O/U None/None  lim None  49 chg
    Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Over                   9.5 (-128) -> 6.5 (100)  pin O/U None/None  lim None  49 chg
    Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Under                  9.5 (100) -> 6.5 (-132)  pin O/U None/None  lim None  49 chg
+   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Over                   11.5 (-110) -> 12.5 (250)  pin O/U None/None  lim None  49 chg
+   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Under                  11.5 (-110) -> 12.5 (-370)  pin O/U None/None  lim None  49 chg
    Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 6.5 (-110)  pin O/U None/None  lim None  49 chg
    Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Over   240.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  49 chg
    Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Under  240.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  49 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Pittsburgh Steelers    1.5 (-135) -> 2.5 (510)  pin O/U None/None  lim None  48 chg
    Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 6.5 (-120)  pin O/U None/None  lim None  48 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Carolina Panthers      -1.5 (115) -> -2.5 (-950)  pin O/U None/None  lim None  47 chg
-   Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      4.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  46 chg
-   Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -4.5 (-105) -> -2.5 (-118)  pin O/U None/None  lim None  46 chg
+   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Pittsburgh Steelers    1.5 (-120) -> 2.5 (510)  pin O/U None/None  lim None  47 chg
    New England Patriots @ New York Je Total Points                   Over                   40.5 (-105) -> 34.5 (188)  pin O/U None/None  lim None  46 chg
    New England Patriots @ New York Je Total Points                   Under                  40.5 (-115) -> 34.5 (-260)  pin O/U None/None  lim None  46 chg
+   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Carolina Panthers      -1.5 (100) -> -2.5 (-950)  pin O/U None/None  lim None  46 chg
    Arizona Cardinals @ New Orleans Sa Harrison Wallace III - Receivi Harrison Wallace III O 53.5 (-114) -> 42.5 (188)  pin O/U None/None  lim None  46 chg
    Arizona Cardinals @ New Orleans Sa Harrison Wallace III - Receivi Harrison Wallace III U 53.5 (-114) -> 42.5 (-260)  pin O/U None/None  lim None  46 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-115) -> 7.5 (104)  pin O/U None/None  lim None  45 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-111) -> 7.5 (-138)  pin O/U None/None  lim None  45 chg
+   Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      3.5 (-106) -> 2.5 (-112)  pin O/U None/None  lim None  45 chg
+   Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -3.5 (-114) -> -2.5 (-118)  pin O/U None/None  lim None  45 chg
    Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Over      210.5 (-114) -> 196.5 (174)  pin O/U None/None  lim None  45 chg
    Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Under     210.5 (-114) -> 196.5 (-240)  pin O/U None/None  lim None  45 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Rushing Yds   Jeremiyah Love Over    28.5 (-113) -> 63.5 (-112)  pin O/U None/None  lim None  45 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Rushing Yds   Jeremiyah Love Under   28.5 (-113) -> 63.5 (-118)  pin O/U None/None  lim None  45 chg
-   Green Bay Packers @ Chicago Bears  2nd Half Spread                Green Bay Packers      1.5 (-105) -> 10.5 (None)  pin O/U None/None  lim None  44 chg
-   Green Bay Packers @ Chicago Bears  2nd Half Spread                Chicago Bears          -1.5 (-115) -> -10.5 (None)  pin O/U None/None  lim None  44 chg
-   Houston Texans @ Philadelphia Eagl Woody Marks - Rushing + Receiv Woody Marks Over       50.5 (-115) -> 68.5 (None)  pin O/U None/None  lim None  44 chg
    Cleveland Browns @ Baltimore Raven Jacoby Brissett - Passing Yds  Jacoby Brissett Over   230.5 (-114) -> 198.5 (-114)  pin O/U None/None  lim None  44 chg
    Cleveland Browns @ Baltimore Raven Jacoby Brissett - Passing Yds  Jacoby Brissett Under  230.5 (-114) -> 198.5 (-114)  pin O/U None/None  lim None  44 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   65.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  44 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Total Recepti Jeremiyah Love Over    1.5 (130) -> 3.5 (116)  pin O/U None/None  lim None  44 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Total Recepti Jeremiyah Love Under   1.5 (-174) -> 3.5 (-154)  pin O/U None/None  lim None  44 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Cincinnati Bengals     -7 (-115) -> -17.5 (-130)  pin O/U None/None  lim None  43 chg
-   Cincinnati Bengals @ Indianapolis  Spread                         Indianapolis Colts     7 (-105) -> 17.5 (-102)  pin O/U None/None  lim None  43 chg
-   Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Over       248.5 (-114) -> 269.5 (-125)  pin O/U None/None  lim None  43 chg
-   Green Bay Packers @ Chicago Bears  Jordan Love - Passing Yds      Jordan Love Under      248.5 (-114) -> 269.5 (-106)  pin O/U None/None  lim None  43 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-111) -> 7.5 (104)  pin O/U None/None  lim None  43 chg
+   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-115) -> 7.5 (-138)  pin O/U None/None  lim None  43 chg
    New England Patriots @ New York Je 4th Quarter Total              Under                  10.5 (-114) -> 3.5 (-250)  pin O/U None/None  lim None  43 chg
    Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  65.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  43 chg
+   Los Angeles Chargers @ Miami Dolph 2nd Half MIA Dolphins Total Po Over                   9.5 (-104) -> 8.5 (-114)  pin O/U None/None  lim None  42 chg
+   Los Angeles Chargers @ Miami Dolph 2nd Half MIA Dolphins Total Po Under                  9.5 (-122) -> 8.5 (-114)  pin O/U None/None  lim None  42 chg
+   Tennessee Titans @ Las Vegas Raide Spread                         Tennessee Titans       2.5 (100) -> 6.5 (-470)  pin O/U None/None  lim None  42 chg
+   Tennessee Titans @ Las Vegas Raide Spread                         Las Vegas Raiders      -2.5 (-120) -> -6.5 (310)  pin O/U None/None  lim None  42 chg
+   Arizona Cardinals @ New Orleans Sa Simi Fehoko - Receiving Yds    Simi Fehoko Over       18.5 (-114) -> 11.5 (168)  pin O/U None/None  lim None  42 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Kyle Pitts - Receiving Yds     Kyle Pitts Over        43.5 (-114) -> 36.5 (182)  pin O/U None/None  lim None  42 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Kyle Pitts - Receiving Yds     Kyle Pitts Under       43.5 (-114) -> 36.5 (-250)  pin O/U None/None  lim None  42 chg
+   Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Over    4.5 (-102) -> 42.5 (146)  pin O/U None/None  lim None  42 chg
+   Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Under   4.5 (-125) -> 42.5 (-198)  pin O/U None/None  lim None  42 chg
 
 ```
