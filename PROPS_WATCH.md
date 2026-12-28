@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T07:57Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T12:34Z by `props.py` in GitHub Actions. No Claude session.
 
-10732 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
+10766 FanDuel prop/period markets tracked this week; 0 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,51 +20,39 @@ Generated 2026-12-28T07:57Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (28)
-   Baltimore Ravens @ Cincinnati Beng Spread                         Baltimore Ravens       7 (-120) -> 7.5 (-105)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng Spread                         Cincinnati Bengals     -7 (100) -> -7.5 (-115)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     46.5 (-114) -> 53.5 (-113)  pin O/U 52.5/52.5  lim 250  6 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    46.5 (-114) -> 53.5 (-113)  pin O/U 52.5/52.5  lim 250  6 chg
-   Baltimore Ravens @ Cincinnati Beng Total Points                   Over                   51.5 (-105) -> 51.5 (-115)  pin O/U None/None  lim None  6 chg
-   Baltimore Ravens @ Cincinnati Beng Total Points                   Under                  51.5 (-115) -> 51.5 (-105)  pin O/U None/None  lim None  6 chg
-   Washington Commanders @ Jacksonvil Spread                         Washington Commanders  7.5 (-105) -> 7 (-110)  pin O/U None/None  lim None  6 chg
-   Washington Commanders @ Jacksonvil Spread                         Jacksonville Jaguars   -7.5 (-115) -> -7 (-110)  pin O/U None/None  lim None  6 chg
-   Kansas City Chiefs @ Los Angeles C Total Points                   Over                   46.5 (-105) -> 44.5 (-105)  pin O/U None/None  lim None  6 chg
-   Kansas City Chiefs @ Los Angeles C Total Points                   Under                  46.5 (-115) -> 44.5 (-115)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   Total Points                   Over                   51.5 (-105) -> 53.5 (-108)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   Total Points                   Under                  51.5 (-115) -> 53.5 (-112)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   Spread                         New York Giants        2.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Dallas Cowboys   Spread                         Dallas Cowboys         -2.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  5 chg
-   Denver Broncos @ New England Patri Spread                         Denver Broncos         -3.5 (-110) -> -3 (-110)  pin O/U None/None  lim None  3 chg
-   Denver Broncos @ New England Patri Spread                         New England Patriots   3.5 (-110) -> 3 (-110)  pin O/U None/None  lim None  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Total Points                   Over                   39.5 (-105) -> 38.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Total Points                   Under                  39.5 (-115) -> 38.5 (-106)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half CIN Bengals Total Poi Over                   15.5 (-115) -> 16.5 (-122)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half CIN Bengals Total Poi Under                  15.5 (-111) -> 16.5 (-104)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns      Over                   2.5 (-176) -> 3.5 (150)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns      Under                  2.5 (138) -> 3.5 (-192)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Spread                Baltimore Ravens       4.5 (-110) -> 5.5 (100)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Spread                Cincinnati Bengals     -4.5 (-110) -> -5.5 (-120)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 2nd Half CIN Bengals Total Poi Over                   13.5 (-136) -> 14.5 (108)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 2nd Half CIN Bengals Total Poi Under                  13.5 (106) -> 14.5 (-138)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 58.5 (-110)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 58.5 (-118)  pin O/U None/None  lim None  2 chg
+## MOVING (16)
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  36.5 (-114) -> 34.5 (-111)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   36.5 (-114) -> 34.5 (-115)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-115) -> 61.5 (-111)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-113) -> 61.5 (-115)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Dallas Cowboys   Spread                         New York Giants        2.5 (-110) -> 2.5 (-115)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Dallas Cowboys   Spread                         Dallas Cowboys         -2.5 (-110) -> -2.5 (-105)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 260.5 (-113)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 260.5 (-113)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Over      49.5 (-114) -> 46.5 (-113)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Under     49.5 (-114) -> 46.5 (-113)  pin O/U None/None  lim None  3 chg
+   Philadelphia Eagles @ San Francisc Spread                         Philadelphia Eagles    17.5 (-115) -> 17.5 (-112)  pin O/U None/None  lim None  3 chg
+   Philadelphia Eagles @ San Francisc Spread                         San Francisco 49ers    -17.5 (-105) -> -17.5 (-108)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ New England Patri Total Points                   Over                   39.5 (100) -> 38.5 (-115)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Total Points                   Under                  39.5 (-120) -> 38.5 (-105)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (14)
-   Baltimore Ravens @ Cincinnati Beng Moneyline                      Baltimore Ravens       0 (250) -> 0 (350)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Cincinnati Beng Moneyline                      Cincinnati Bengals     0 (-310) -> 0 (-450)  pin O/U None/None  lim None  8 chg
-   Washington Commanders @ Jacksonvil Moneyline                      Washington Commanders  0 (360) -> 0 (295)  pin O/U None/None  lim None  6 chg
-   Washington Commanders @ Jacksonvil Moneyline                      Jacksonville Jaguars   0 (-460) -> 0 (-370)  pin O/U None/None  lim None  6 chg
-   Washington Commanders @ Jacksonvil Total Points                   Over                   46.5 (-110) -> 46.5 (-105)  pin O/U None/None  lim None  5 chg
-   Washington Commanders @ Jacksonvil Total Points                   Under                  46.5 (-110) -> 46.5 (-115)  pin O/U None/None  lim None  5 chg
-   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing TDs       Joe Burrow Over        2.5 (134) -> 2.5 (110)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing TDs       Joe Burrow Under       2.5 (-180) -> 2.5 (-146)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns - CI Over                   1.5 (-166) -> 1.5 (-200)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns - CI Under                  1.5 (130) -> 1.5 (156)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total                 Over                   26.5 (-110) -> 26.5 (-125)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total                 Under                  26.5 (-110) -> 26.5 (105)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 2nd Half Spread                Baltimore Ravens       3.5 (-115) -> 3.5 (100)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng 2nd Half Spread                Cincinnati Bengals     -3.5 (-105) -> -3.5 (-120)  pin O/U None/None  lim None  2 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Sam LaPorta            0 (105) -> 0 (135)  pin O/U None/None  lim None  9 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Jameson Williams       0 (105) -> 0 (140)  pin O/U None/None  lim None  9 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tay Martin             0 (1100) -> 0 (2200)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      DeAndre Carter         0 (1100) -> 0 (2200)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Sam LaPorta            0 (420) -> 0 (550)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Jameson Williams       0 (420) -> 0 (550)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Isaac TeSlaa           0 (210) -> 0 (340)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Jameson Williams       0 (800) -> 0 (1000)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Sam LaPorta            0 (800) -> 0 (950)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    1st DET Lions TD Scorer        Isaac TeSlaa           0 (750) -> 0 (1200)  pin O/U None/None  lim None  4 chg
+   New York Giants @ Detroit Lions    1st Touchdown Scorer           Jameson Williams       0 (700) -> 0 (900)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (-130) -> 0 (-115)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Over     4.5 (-102) -> 4.5 (-148)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Total Receptio Isaiah Likely Under    4.5 (-130) -> 4.5 (112)  pin O/U None/None  lim None  3 chg
 
 ## RETRACED (519)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
