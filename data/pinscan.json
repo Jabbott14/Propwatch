@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 00:03 UTC",
+ "generated": "2026-12-28 00:13 UTC",
  "hits": [
   {
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
@@ -11,7 +11,7 @@
    "pin_limit": 30000,
    "pin_changes": 14,
    "last_change": "2026-12-28T0002Z",
-   "hours_since": 0.0,
+   "hours_since": 0.2,
    "move": 1.5,
    "live": true,
    "fresh": true,
@@ -31,7 +31,7 @@
    "pin_limit": 100000,
    "pin_changes": 10,
    "last_change": "2026-12-27T2346Z",
-   "hours_since": 0.3,
+   "hours_since": 0.5,
    "move": 0.033,
    "live": false,
    "fresh": true,
