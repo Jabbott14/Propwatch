@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T05:56Z
+Generated 2026-12-28T10:57Z
 
 ```
 
@@ -30,58 +30,43 @@ Generated 2026-12-28T05:56Z
   LEAN                             277-270  +2.62u  ROI +0.5%  hit 50.6%  n=547
 
 #### NFL
--- NFL — distinct plays (first entry per game/market/side; 134 re-quotes folded) --
-  total                            23-25  -4.21u  ROI -8.8%  hit 47.9%  n=48
-  spread                           21-19-2  +0.03u  ROI +0.1%  hit 52.5%  n=40
-  moneyline                        22-28  +1.71u  ROI +3.4%  hit 44.0%  n=50
+-- NFL — distinct plays (first entry per game/market/side; 142 re-quotes folded) --
+  total                            23-26  -5.21u  ROI -10.6%  hit 46.9%  n=49
+  spread                           21-20-2  -0.97u  ROI -2.4%  hit 51.2%  n=41
+  moneyline                        23-29  +1.25u  ROI +2.4%  hit 44.2%  n=52
   half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29
-  player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17
-  td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23
+  player prop                      7-12  -5.73u  ROI -30.2%  hit 36.8%  n=19
+  td scorer                        9-15  -3.60u  ROI -15.0%  hit 37.5%  n=24
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             60-82-2  -9.72u  ROI -6.8%  hit 42.3%  n=142
-  PIN-GAP                          21-20  -3.06u  ROI -7.5%  hit 51.2%  n=41
-  PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
-  PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
+  LEAN                             61-87-2  -13.83u  ROI -9.3%  hit 41.2%  n=148
+  PIN-GAP                          21-21  -4.06u  ROI -9.7%  hit 50.0%  n=42
+  PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
+  PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
 
 == NFL — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            49-41  +3.21u  ROI +3.6%  hit 54.4%  n=90  (break-even ~52.4%)
-  spread                           37-35-5  -1.15u  ROI -1.6%  hit 51.4%  n=72  (break-even ~52.4%)
-  moneyline                        43-64  -0.17u  ROI -0.2%  hit 40.2%  n=107  (break-even ~varies by price)
+  total                            49-47  -2.79u  ROI -2.9%  hit 51.0%  n=96  (break-even ~52.4%)
+  spread                           37-36-5  -2.15u  ROI -2.9%  hit 50.7%  n=73  (break-even ~52.4%)
+  moneyline                        44-68  -3.64u  ROI -3.3%  hit 39.3%  n=112  (break-even ~varies by price)
   half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29  (break-even ~52.4%)
-  player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17  (break-even ~52.4%)
-  td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23  (break-even ~varies by price)
+  player prop                      7-12  -5.73u  ROI -30.2%  hit 36.8%  n=19  (break-even ~52.4%)
+  td scorer                        9-15  -3.60u  ROI -15.0%  hit 37.5%  n=24  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             89-126-5  -11.41u  ROI -5.3%  hit 41.4%  n=215
-  PIN-GAP                          32-27  -0.68u  ROI -1.2%  hit 54.2%  n=59
-  PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
-  PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
+  LEAN                             90-135-5  -19.53u  ROI -8.7%  hit 40.0%  n=225
+  PIN-GAP                          32-29  -2.68u  ROI -4.4%  hit 52.5%  n=61
+  PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
+  PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 36
-  2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
-  2026-12-28T01:20  PIN-GAP    2026-12-24-nfl-JAX@DAL-total-over              Over 54.5 (-115)
-  2026-12-28T01:20  PUBLIC     2026-12-27-nfl-JAX@DAL-moneyline-away          Jacksonville Jaguars ML -188
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home          Dallas Cowboys ML +162
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home-lean-158 Dallas Cowboys ML +158
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home-lean-162 Dallas Cowboys ML +162
+open: 21
   2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-prop_anytime_td-yes-george-pickens George Pickens Anytime TD (+125)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-prop_anytime_td-yes-parker-washington Parker Washington Anytime TD (-105)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-prop_pass_yds-over-dak-prescott Dak Prescott Over 261.5 Passing Yds (-113)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-spread-home             Dallas Cowboys +3.5 (-120)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-total-over              Over 55.5 (-112)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-total-over-lean-56.5_-112 Over 56.5 (-112)
-  2026-12-28T01:20  PIN-MOVE   2026-12-27-nfl-JAX@DAL-total-over-pin-move-55.5_-112 Over 55.5 (-112)
-  2026-12-28T01:20  PUBLIC     2026-12-27-nfl-JAX@DAL-total-over-public-55.5_-112 Over 55.5 (-112)
-  2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-moneyline-home          Dallas Cowboys ML +152
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_anytime_td-yes-brenton-strange Brenton Strange Anytime TD (+340)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_anytime_td-yes-jakobi-meyers Jakobi Meyers Anytime TD (+160)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_anytime_td-yes-trevor-lawrence Trevor Lawrence Anytime TD (+370)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens George Pickens Over 72.5 Receiving Yds (-113)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott Dak Prescott Over 12.5 Rushing Yds (-113)
-  2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-javonte-williams Javonte Williams Over 53.5 Rushing Yds (-113)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens TD parlay: Parker Washington + George Pickens (+321)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+brenton-strange TD parlay: Parker Washington + George Pickens + Brenton Strange (+1751)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+javonte-williams TD parlay: Parker Washington + George Pickens + Javonte Williams (+521)
