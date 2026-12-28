@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 08:44 UTC",
+ "generated": "2026-12-28 08:55 UTC",
  "hits": [
   {
    "game": "New York Giants @ Detroit Lions",
@@ -11,7 +11,7 @@
    "pin_limit": 50000,
    "pin_changes": 4,
    "last_change": "2026-12-28T0524Z",
-   "hours_since": 3.3,
+   "hours_since": 3.5,
    "move": 1.0,
    "live": true,
    "fresh": false,
@@ -31,7 +31,7 @@
    "pin_limit": 30000,
    "pin_changes": 5,
    "last_change": "2026-12-28T0524Z",
-   "hours_since": 3.3,
+   "hours_since": 3.5,
    "move": 0.02,
    "live": false,
    "fresh": false,
