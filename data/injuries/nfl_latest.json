@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T01:39:24.816430+00:00",
+ "fetched": "2026-12-28T01:45:35.954184+00:00",
  "n": 800,
  "rows": [
   {
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Romeo Doubs",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.",
+   "date": "2026-12-28T01:29Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Hunter Henry",
    "pos": "TE",
    "status": "Active",
@@ -4385,14 +4393,6 @@
    "status": "Active",
    "detail": "Borregales made all three field-goal attempts and both PATs in Monday night's 23-20 win over Kansas City.",
    "date": "2026-12-23T01:05Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Romeo Doubs",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Doubs caught all three of his targets for 27 yards in Monday night's 23-20 win over the Chiefs.",
-   "date": "2026-12-23T00:10Z"
   },
   {
    "team": "New England Patriots",
@@ -5204,6 +5204,14 @@
   },
   {
    "team": "Pittsburgh Steelers",
+   "player": "Darnell Washington",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Washington caught three passes for 29 yards on three targets in Sunday's 16-6 loss to the Panthers.",
+   "date": "2026-12-28T01:23Z"
+  },
+  {
+   "team": "Pittsburgh Steelers",
    "player": "Michael Pittman Jr.",
    "pos": "WR",
    "status": "Active",
@@ -5324,14 +5332,6 @@
   },
   {
    "team": "Pittsburgh Steelers",
-   "player": "Darnell Washington",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Washington will be the Steelers' top tight end against the Panthers on Sunday due to the absence of Pat Freiermuth (knee/hamstring), Chris Halicke of DKPittsburghSports.com reports.",
-   "date": "2026-12-26T17:48Z"
-  },
-  {
-   "team": "Pittsburgh Steelers",
    "player": "Chris Boswell",
    "pos": "PK",
    "status": "Active",
@@ -5401,6 +5401,22 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:41Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Demarcus Robinson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Robinson caught five of nine targets for 74 yards in Sunday's 20-9 loss to the Chiefs.",
+   "date": "2026-12-28T01:24Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "George Kittle",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Kittle caught two of four targets for 27 yards in Sunday's 20-9 loss to the Chiefs.",
+   "date": "2026-12-28T01:22Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5489,14 +5505,6 @@
    "status": "Out",
    "detail": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City.",
    "date": "2026-12-26T23:40Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Demarcus Robinson",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Robinson could see a bump in offensive snaps against the Chiefs on Sunday due to the absences of both Mike Evans (Achilles) and Deebo Samuel (shoulder), Nick Wagoner of ESPN.com reports.",
-   "date": "2026-12-25T22:30Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5593,14 +5601,6 @@
    "status": "Active",
    "detail": "Warner posted three solo tackles and a pass defense during the 49ers' 31-21 win over the Chargers on Sunday.",
    "date": "2026-12-19T03:05Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Jordan James",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.",
-   "date": "2026-12-19T02:04Z"
   },
   {
    "team": "Seattle Seahawks",
