@@ -689,6 +689,12 @@
   "div": "D1",
   "name": "East Texas A&M Lions"
  },
+ "1588": {
+  "abbr": "FIT",
+  "conf": null,
+  "div": "D2",
+  "name": "Florida Tech Panthers"
+ },
  "1600": {
   "abbr": "MRMK",
   "conf": "MAAC",
@@ -736,6 +742,12 @@
   "conf": "NORTHEAST",
   "div": "D1",
   "name": "Mercyhurst Lakers"
+ },
+ "1693": {
+  "abbr": "DUC",
+  "conf": null,
+  "div": "D2",
+  "name": "Dominican (CA) Penguins"
  },
  "1695": {
   "abbr": "CBU",
@@ -844,6 +856,12 @@
   "conf": null,
   "div": "D3",
   "name": "Puget Sound Loggers"
+ },
+ "1901": {
+  "abbr": "ULYN",
+  "conf": null,
+  "div": "D3",
+  "name": "Lynchburg College Hornets"
  },
  "1902": {
   "abbr": "RAND",
