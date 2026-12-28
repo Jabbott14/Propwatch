@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:58Z",
+ "generated": "2026-12-28T21:35Z",
  "graded_games": 131,
  "methods": [
   {
@@ -6908,7 +6908,9 @@
     "total:with_public_50_59",
     "total:pin_holding",
     "total:auto_follow_move+money_level",
+    "total:auto_pin_move+money_level+full_limit",
     "total:auto_pin_move+money_level+pin_hold",
+    "total:pin_holding+good_number",
     "total:money_level"
    ],
    "best_status": "COOLING"
@@ -6916,28 +6918,9 @@
   {
    "kickoff": "2026-12-29T01:15:00.000Z",
    "game": "New York Giants @ Detroit Lions",
-   "market": "spread",
-   "side": "home",
-   "pick": "Detroit Lions -6.5 (-115)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:with_public_65_74",
-    "spread:public_65",
-    "spread:pin_value",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-29T01:15:00.000Z",
-   "game": "New York Giants @ Detroit Lions",
    "market": "moneyline",
    "side": "home",
-   "pick": "Detroit Lions ML -335",
+   "pick": "Detroit Lions ML -350",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -6958,8 +6941,7 @@
    "pick": "Under 50.5 (-115)",
    "methods": [
     "total:money_delta",
-    "total:fade_public_50_59",
-    "total:pin_value"
+    "total:fade_public_50_59"
    ],
    "best_status": "LEAD"
   },
@@ -6968,10 +6950,12 @@
    "game": "New York Giants @ Detroit Lions",
    "market": "spread",
    "side": "away",
-   "pick": "New York Giants +6.5 (-105)",
+   "pick": "New York Giants +7 (-112)",
    "methods": [
     "spread:fade_public_65",
-    "spread:fade_public_65_74"
+    "spread:fade_public_65_74",
+    "spread:money_delta",
+    "spread:money_moving"
    ],
    "best_status": "TRIAL"
   },
@@ -6980,12 +6964,30 @@
    "game": "New York Giants @ Detroit Lions",
    "market": "moneyline",
    "side": "away",
-   "pick": "New York Giants ML +270",
+   "pick": "New York Giants ML +280",
    "methods": [
     "moneyline:pin_value",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-29T01:15:00.000Z",
+   "game": "New York Giants @ Detroit Lions",
+   "market": "spread",
+   "side": "home",
+   "pick": "Detroit Lions -7 (-108)",
+   "methods": [
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:with_public_65_74",
+    "spread:public_65",
+    "spread:pin_value",
+    "spread:follow_move",
+    "spread:money_level",
+    "spread:pin_move"
    ],
    "best_status": "TRIAL"
   }
