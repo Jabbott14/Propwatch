@@ -74113,5 +74113,3906 @@
     "took_default": true
    }
   }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -144,
+     "away": 118
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -162,
+     "away": 134
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -162,
+     "away": 134
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -162,
+     "away": 134
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -1.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 110,
+     "away": -134
+    },
+    "odds": {
+     "home": 110,
+     "away": -134
+    },
+    "open": -105,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 215
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": -105,
+     "away": -115
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -105,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -134,
+    "odds": -134,
+    "res": "P",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -148,
+     "under": 114
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 120,
+     "under": -154
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0,
+    "pin": 9.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 120,
+     "under": -154
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 120,
+     "under": -154
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 114,
+    "res": "W",
+    "units": 1.14,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 122,
+     "away": -148
+    },
+    "odds": {
+     "home": 122,
+     "away": -148
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -124
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 20,
+    "pin": 128,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": 102,
+     "away": -124
+    },
+    "odds": {
+     "home": 102,
+     "away": -124
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -124
+    },
+    "calls": {},
+    "pin": 107,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -148,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 100,
+     "under": -128
+    },
+    "calls": {},
+    "pin": 10.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -135,
+     "away": 115
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_value": "home"
+    },
+    "pin": 0.5,
+    "pin_lim": 20000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -135,
+     "away": 115
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -135,
+     "away": 115
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -135,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 21.5,
+     "under": 21.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "under"
+    },
+    "move": -1.0,
+    "pin": 21.0,
+    "pin_lim": 5000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "over": 22.5,
+     "under": 22.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 21.0,
+    "pin_lim": 1000,
+    "pin_gap": 1.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 21.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -135,
+     "away": 115
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -135,
+     "away": 115
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -135,
+     "away": 115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -138,
+     "under": 108
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -138,
+     "under": 108
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -138,
+     "under": 108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Carolina Panthers @ Pittsburgh Steelers",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 126,
+     "away": -148
+    },
+    "odds": {
+     "home": 126,
+     "away": -148
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 24
+   },
+   "early": {
+    "t": "2026-12-21T1426Z",
+    "line": {
+     "home": 102,
+     "away": -120
+    },
+    "odds": {
+     "home": 102,
+     "away": -120
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -148,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -114
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -114,
+     "under": -108
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -114,
+     "under": -108
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -114,
+     "under": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 10.5,
+    "pin_lim": 2000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 1000,
+    "edge_pct": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 10.5,
+    "odds": 102,
+    "res": "W",
+    "units": 1.02,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 11.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 20.5,
+    "pin_lim": 5000
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 110,
+     "under": -130
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 110,
+     "under": -130
+    },
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 20.5,
+    "pin_lim": 1000,
+    "edge_pct": 3.58
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0,
+    "pin": 9.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 8.5,
+    "open_odds": {
+     "over": -120,
+     "under": -106
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -125
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": 3.0,
+    "pin_lim": 20000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": 2.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": 3.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": -2.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 152,
+     "away": -186
+    },
+    "odds": {
+     "home": 152,
+     "away": -186
+    },
+    "open": 148,
+    "open_odds": {
+     "home": 148,
+     "away": -182
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4,
+    "pin": 150,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "home": 148,
+     "away": -182
+    },
+    "odds": {
+     "home": 148,
+     "away": -182
+    },
+    "open": 148,
+    "open_odds": {
+     "home": 148,
+     "away": -182
+    },
+    "calls": {},
+    "pin": 154,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -186,
+    "odds": -186,
+    "res": "W",
+    "units": 0.538,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 11.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Los Angeles Chargers @ Miami Dolphins",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -105
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": 100,
+     "under": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 20.5,
+    "odds": -115,
+    "res": "W",
+    "units": 0.87,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -116
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -114,
+     "under": -108
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 11.5,
+     "under": 11.5
+    },
+    "odds": {
+     "over": -114,
+     "under": -108
+    },
+    "open": 11.5,
+    "open_odds": {
+     "over": -114,
+     "under": -108
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -116,
+    "res": "W",
+    "units": 0.862,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 110,
+     "away": -134
+    },
+    "odds": {
+     "home": 110,
+     "away": -134
+    },
+    "open": 104,
+    "open_odds": {
+     "home": 104,
+     "away": -128
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 6
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "home": 104,
+     "away": -128
+    },
+    "odds": {
+     "home": 104,
+     "away": -128
+    },
+    "open": 104,
+    "open_odds": {
+     "home": 104,
+     "away": -128
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -134,
+    "odds": -134,
+    "res": "W",
+    "units": 0.746,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {},
+    "pin": 9.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -111,
+    "res": "W",
+    "units": 0.901,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 0.5,
+    "pin_lim": 20000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 0.5,
+    "pin_lim": 1000,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -105,
+     "under": -115
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 20.5,
+    "pin_lim": 5000
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -105,
+     "under": -115
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -105,
+     "under": -115
+    },
+    "calls": {},
+    "pin": 20.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 20.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": 120,
+     "away": -142
+    },
+    "odds": {
+     "home": 120,
+     "away": -142
+    },
+    "open": 116,
+    "open_odds": {
+     "home": 116,
+     "away": -136
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 4
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "home": 116,
+     "away": -136
+    },
+    "odds": {
+     "home": 116,
+     "away": -136
+    },
+    "open": 116,
+    "open_odds": {
+     "home": 116,
+     "away": -136
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -142,
+    "odds": -142,
+    "res": "W",
+    "units": 0.704,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1949Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 20.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 19.5,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -188,
+     "away": 152
+    },
+    "odds": {
+     "home": -188,
+     "away": 152
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 130
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -28
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -160,
+     "away": 130
+    },
+    "odds": {
+     "home": -160,
+     "away": 130
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -188,
+    "odds": -188,
+    "res": "W",
+    "units": 0.532,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -116,
+     "under": -106
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -126,
+     "under": 104
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -126,
+     "under": 104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -126,
+     "under": 104
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -114,
+     "away": -108
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 104,
+     "away": -126
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 104,
+     "away": -126
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 104,
+     "away": -126
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -1.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": -4.0,
+    "pin_lim": 20000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -115,
+     "away": -105
+    },
+    "open": -3.5,
+    "open_odds": {
+     "home": -115,
+     "away": -105
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -3.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -4.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 22.5,
+     "under": 22.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 23.0,
+    "pin_lim": 5000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 22.5,
+     "under": 22.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 22.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 23.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 22.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 22.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 7.5,
+     "under": 7.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -2.0,
+    "pin": 9.5,
+    "pin_lim": 2000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -115,
+     "under": -111
+    },
+    "calls": {},
+    "pin": 9.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 8.5,
+     "under": 8.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -128,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 8.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -3.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Arizona Cardinals @ New Orleans Saints",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -125,
+     "under": -102
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -125,
+     "under": -102
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -125,
+     "under": -102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 13.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 132,
+     "away": -162
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -146
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 120,
+     "away": -146
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 120,
+     "away": -146
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -162,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -115,
+     "away": -105
+    },
+    "odds": {
+     "home": -115,
+     "away": -105
+    },
+    "open": -134,
+    "open_odds": {
+     "home": -134,
+     "away": 110
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 19
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -134,
+     "away": 110
+    },
+    "odds": {
+     "home": -134,
+     "away": 110
+    },
+    "open": -134,
+    "open_odds": {
+     "home": -134,
+     "away": 110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -105,
+    "odds": -105,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -128,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -125
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "fd_juice": "away",
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 20000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 110,
+     "under": -130
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_price": "over"
+    },
+    "move": 1.0,
+    "pin": 20.5,
+    "pin_lim": 5000,
+    "edge_pct": 0.06
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -125,
+     "under": 105
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -125,
+     "under": 105
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -128,
+     "away": 106
+    },
+    "odds": {
+     "home": -128,
+     "away": 106
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 130
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 32,
+    "pin": -135,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -160,
+     "away": 130
+    },
+    "odds": {
+     "home": -160,
+     "away": 130
+    },
+    "open": -160,
+    "open_odds": {
+     "home": -160,
+     "away": 130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 106,
+    "odds": 106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 115,
+     "away": -135
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {
+     "fd_juice": "away"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 100,
+     "away": -120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -135,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -111,
+     "under": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -132,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -150,
+     "under": 118
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 114,
+     "under": -146
+    },
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 114,
+     "under": -146
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 114,
+     "under": -146
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New England Patriots @ New York Jets",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -116,
+     "away": 100
+    },
+    "odds": {
+     "home": -116,
+     "away": 100
+    },
+    "open": -140,
+    "open_odds": {
+     "home": -140,
+     "away": 120
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 24
+   },
+   "early": {
+    "t": "2026-12-21T1959Z",
+    "line": {
+     "home": -140,
+     "away": 120
+    },
+    "odds": {
+     "home": -140,
+     "away": 120
+    },
+    "open": -140,
+    "open_odds": {
+     "home": -140,
+     "away": 120
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 100,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cleveland Browns @ Baltimore Ravens",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -124,
+     "away": 102
+    },
+    "odds": {
+     "home": -124,
+     "away": 102
+    },
+    "open": -122,
+    "open_odds": {
+     "home": -122,
+     "away": 100
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -2
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -122,
+     "away": 100
+    },
+    "odds": {
+     "home": -122,
+     "away": 100
+    },
+    "open": -122,
+    "open_odds": {
+     "home": -122,
+     "away": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -124,
+    "odds": -124,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Cleveland Browns @ Baltimore Ravens",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "over": 20.5,
+     "under": 20.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -130,
+     "under": 110
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 20.0,
+    "pin_lim": 5000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 19.5,
+     "under": 19.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 110
+    },
+    "open": 19.5,
+    "open_odds": {
+     "over": -130,
+     "under": 110
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 20.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 20.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 20.5,
+    "odds": null,
+    "res": "W",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Cleveland Browns @ Baltimore Ravens",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T18:00:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T1759Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": null,
+     "away": null
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 20000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 105,
+     "away": -125
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 105,
+     "away": -125
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 1000,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -125,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "home": -118,
+     "away": -104
+    },
+    "odds": {
+     "home": -118,
+     "away": -104
+    },
+    "open": -120,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 2
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -120,
+     "away": -102
+    },
+    "odds": {
+     "home": -120,
+     "away": -102
+    },
+    "open": -120,
+    "open_odds": {
+     "home": -120,
+     "away": -102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -104,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -132,
+     "under": 104
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -132,
+     "under": 104
+    },
+    "calls": {},
+    "pin": 13.5,
+    "pin_lim": 1000
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "home": -142,
+     "away": 118
+    },
+    "odds": {
+     "home": -142,
+     "away": 118
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 124
+    },
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 8,
+    "pin": -135,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -150,
+     "away": 124
+    },
+    "odds": {
+     "home": -150,
+     "away": 124
+    },
+    "open": -150,
+    "open_odds": {
+     "home": -150,
+     "away": 124
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -130,
+    "pin_lim": 1000,
+    "edge_pct": 1.12
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 124,
+    "odds": 124,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 1.2
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 118,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 20000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": -110,
+     "away": -110
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -0.5,
+    "pin_lim": 1000,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 1.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -122,
+     "under": -104
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 2000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -122,
+     "under": -104
+    },
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 1000,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Tennessee Titans @ Las Vegas Raiders",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-27T21:05:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2104Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": null,
+     "under": null
+    },
+    "open": 25.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 25.5,
+     "under": 25.5
+    },
+    "odds": {
+     "over": -110,
+     "under": -110
+    },
+    "open": 25.5,
+    "open_odds": {
+     "over": -110,
+     "under": -110
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": null,
+    "res": "L",
+    "units": 0.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "home": -106,
+     "away": -114
+    },
+    "odds": {
+     "home": -106,
+     "away": -114
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -124
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -208
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": 102,
+     "away": -124
+    },
+    "odds": {
+     "home": 102,
+     "away": -124
+    },
+    "open": 102,
+    "open_odds": {
+     "home": 102,
+     "away": -124
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -106,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "home": -102,
+     "away": -120
+    },
+    "odds": {
+     "home": -102,
+     "away": -120
+    },
+    "open": 114,
+    "open_odds": {
+     "home": 114,
+     "away": -140
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -216,
+    "pin": -104,
+    "pin_lim": 10000
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": 114,
+     "away": -140
+    },
+    "odds": {
+     "home": 114,
+     "away": -140
+    },
+    "open": 114,
+    "open_odds": {
+     "home": 114,
+     "away": -140
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -102,
+    "odds": -102,
+    "res": "P",
+    "units": 0.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {
+     "fd_juice": "under",
+     "pin_value": "over"
+    },
+    "pin": 13.5,
+    "pin_lim": 2000,
+    "pin_gap": -1.0
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 12.5,
+     "under": 12.5
+    },
+    "odds": {
+     "over": -130,
+     "under": 102
+    },
+    "open": 12.5,
+    "open_odds": {
+     "over": -130,
+     "under": 102
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 12.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 12.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -135,
+     "away": 115
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {
+     "fd_juice": "home"
+    },
+    "pin": 1.5,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -120,
+     "away": 100
+    },
+    "open": 1.5,
+    "open_odds": {
+     "home": -120,
+     "away": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": 1.5,
+    "odds": -135,
+    "res": "W",
+    "units": 0.741,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 10.5,
+    "pin_lim": 2000
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 102,
+     "under": -130
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": 102,
+     "under": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "San Francisco 49ers @ Kansas City Chiefs",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-27T21:25:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-27T2124Z",
+    "line": {
+     "home": 100,
+     "away": -116
+    },
+    "odds": {
+     "home": 100,
+     "away": -116
+    },
+    "open": 110,
+    "open_odds": {
+     "home": 110,
+     "away": -130
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -10
+   },
+   "early": {
+    "t": "2026-12-21T2029Z",
+    "line": {
+     "home": 110,
+     "away": -130
+    },
+    "odds": {
+     "home": 110,
+     "away": -130
+    },
+    "open": 110,
+    "open_odds": {
+     "home": 110,
+     "away": -130
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": 100,
+    "odds": 100,
+    "res": "W",
+    "units": 1.0,
+    "took_default": false
+   }
+  }
  }
 ]
