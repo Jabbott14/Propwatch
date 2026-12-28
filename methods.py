@@ -85,12 +85,82 @@ for _b, (_lo, _hi) in BANDS.items():
     LABEL["fade_" + _b] = f"{_lo}-{_hi - 1}% of tickets on the other side"
 
 
+# ---- context atoms (2026-12-28). "You need to be cooking up new shit ... there has to be some
+# sort of trends." The archive already held bet counts, limit paths, how a line moved, game size
+# and time slot; nothing was testing them. They qualify a side and never pick one.
+CONTEXT = {"busy": "heavily bet game", "quiet": "lightly bet game", "big_move": "line moved 1.5+ points",
+           "steady_move": "line moved in one direction", "choppy": "line went back and forth",
+           "limit_cut": "Pinnacle cut its limit", "limit_peak": "Pinnacle at its highest limit",
+           "money_reversed": "money % gave back 10+ points", "short_spread": "spread of 3 or less",
+           "big_spread": "spread of 7+ (NFL) or 10+ (college)", "high_total": "high total for the sport",
+           "low_total": "low total for the sport", "night": "starts 7pm ET or later",
+           "early": "starts before 3pm ET", "conf_game": "conference game", "nonconf": "non-conference game"}
+SIDE_ATOMS = {"home": "home team", "away": "road team", "over": "over", "under": "under",
+              "gap10": "money % 10+ points above ticket %", "gap_neg10": "ticket % 10+ points above money %"}
+BUSY = {}          # sport -> market -> (33rd, 67th percentile of bets), set from the archive by enrich()
+TOTALS = {"nfl": (41.5, 47.5), "cbb": (139.5, 152.5), "ncaaf": (45.5, 55.5)}
+
+
+def enrich(sport, games):
+    """Copy game-level facts onto each snapshot so an atom can see them."""
+    for g in games:
+        mk_ = g["markets"]
+        for mk in MARKETS:
+            m = mk_.get(mk) or {}
+            for s in ([m] if "calls" in m else [x for x in m.values() if isinstance(x, dict)]):
+                def near(o):
+                    n = mk_.get(o) or {}
+                    n = n if "calls" in n else (n.get("close") or n.get("now") or {})
+                    return n.get("line") or {}
+                sp, tot = near("spread").get("home"), near("total").get("over")
+                c = g.get("conf")
+                s["_c"] = {"sport": sport, "mk": mk, "sp": abs(sp) if sp is not None else None, "tot": tot,
+                           "hr": (int(H.kickoff(g)[11:13]) - 5) % 24,
+                           "conf": (len(set(c)) == 1) if isinstance(c, list) and len(c) == 2 else None}
+    if any(g.get("final") for g in games):
+        BUSY[sport] = {}
+        for mk in MARKETS:
+            v = sorted(((g["markets"].get(mk) or {}).get("close") or {}).get("nb") or 0 for g in games)
+            v = [x for x in v if x]
+            if len(v) >= 30:
+                BUSY[sport][mk] = (v[len(v) // 3], v[2 * len(v) // 3])
+
+
+def context(name, s):
+    c, p = s.get("_c") or {}, s.get("path") or {}
+    lo, hi = BUSY.get(c.get("sport"), {}).get(c.get("mk"), (None, None))
+    nb, sp, tot, hr = s.get("nb"), c.get("sp"), c.get("tot"), c.get("hr")
+    big = 7 if c.get("sport") == "nfl" else 10
+    tl, th = TOTALS.get(c.get("sport"), (0, 999))
+    late = hr is not None and (hr >= 19 or hr < 3)
+    return bool({
+        "busy": lambda: hi and nb and nb >= hi, "quiet": lambda: lo and nb and nb <= lo,
+        "big_move": lambda: abs(p.get("line_net") or 0) >= 1.5 and c.get("mk") != "moneyline",
+        "steady_move": lambda: (p.get("line_eff") or 0) >= 0.8,
+        "choppy": lambda: (p.get("line_revs") or 0) >= 2, "limit_cut": lambda: p.get("lim_slashed"),
+        "limit_peak": lambda: p.get("lim_peak") and p.get("lim_last") == p.get("lim_peak"),
+        "money_reversed": lambda: (p.get("mny_gave_back") or 0) >= 10,
+        "short_spread": lambda: sp is not None and sp <= 3, "big_spread": lambda: sp is not None and sp >= big,
+        "high_total": lambda: tot and tot >= th, "low_total": lambda: tot and tot <= tl,
+        "night": lambda: late, "early": lambda: hr is not None and 3 <= hr < 15,
+        "conf_game": lambda: c.get("conf") is True, "nonconf": lambda: c.get("conf") is False}[name]())
+
+
 def atom(name, sport, mk, s, sd):
     """Does this condition hold for side sd? Missing data is always False."""
     if name in SIGNALS:
         return H.calls(s).get(name) == sd
     t, m = s.get("tix") or {}, s.get("mny") or {}
     o = H.other(mk, sd)
+    if name in CONTEXT:
+        return context(name, s)
+    if name in ("home", "away", "over", "under"):
+        return sd == name
+    if name in ("gap10", "gap_neg10"):
+        if not t.get(sd) or not m.get(sd):
+            return False
+        d = m[sd] - t[sd]
+        return d >= 10 if name == "gap10" else d <= -10
     if name[5:] in BANDS:
         lo, hi = BANDS[name[5:]]
         x = t.get(sd if name.startswith("with_") else o) or 0
@@ -130,6 +200,10 @@ def atom(name, sport, mk, s, sd):
     raise ValueError(f"unknown atom {name}")
 
 
+LABEL.update(CONTEXT)
+LABEL.update(SIDE_ATOMS)
+
+
 def play(meth, sport, s):
     hit = [sd for sd in H.sides(meth["market"])
            if all(atom(a, sport, meth["market"], s, sd) for a in meth["atoms"])]
@@ -161,6 +235,22 @@ def base():
         out += [(f"{w}_public_{b}", mk, [f"{w}_{b}"], BANDS_BORN, "public")
                 for b in BANDS for w in ("with", "fade")]
     return [dict(name=n, market=mk, atoms=a, frozen=f, kind=k) for n, mk, a, f, k in out]
+
+
+# Mined 2026-12-28 from ~19,000 combinations, discovered on the first 60% of games and still
+# profitable on the last 40%. The same mining showed why that is not proof: of the top 40 finds
+# per market, 37 of 40 held on NFL totals (all Pinnacle-move variants), but only 1 of 40 on NFL
+# spreads and about half -- a coin flip -- in every CBB market. So these start at 0-0.
+SEEDS = [dict(sport=sp, name=n, market=mk, atoms=a, frozen="2026-12-28T22:00", kind="evolved", why=w)
+         for sp, n, mk, a, w in (
+    ("cbb", "mined_quiet_side_full_limit", "total", ["full_limit", "fade_50_59"],
+     "71-39 then 27-15"),
+    ("cbb", "mined_sharp_steady_low_total", "spread", ["sharp_gap", "steady_move", "low_total"],
+     "47-27 then 37-23"),
+    ("cbb", "mined_swing_quiet_game", "total", ["money_delta", "fd_ok", "quiet"],
+     "49-23 then 23-16"),
+    ("ncaaf", "mined_bigger_bets_other_side", "total", ["gap_neg10", "limit_peak"],
+     "17-6 then 9-7, 39 games"))]
 
 
 def key(m):
@@ -218,12 +308,14 @@ def evolve(sport, games, reg, now):
     active = [m for m in mine if not m.get("retired")]
     week = (now - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M")
     room = min(MAX_TRIALS - len(active),
-               MAX_NEW_PER_WEEK - sum(m["frozen"] >= week for m in mine))
+               MAX_NEW_PER_WEEK - sum(m["frozen"] >= week and not m["name"].startswith("mined_")
+                                      for m in mine))
     if room <= 0:
         return [], 0
     pool = list(SIGNALS) + (["fade60", "fade_tix65", "public65", "pin_hold", "full_limit", "fd_ok", "dog", "fav"]
-                            + [f"{w}_{b}" for b in BANDS for w in ("with", "fade")])
-    passive = {"pin_hold", "full_limit", "fd_ok", "dog", "fav"}        # these qualify a side, never pick one
+                            + [f"{w}_{b}" for b in BANDS for w in ("with", "fade")]
+                            + list(SIDE_ATOMS) + list(CONTEXT))
+    passive = {"pin_hold", "full_limit", "fd_ok", "dog", "fav"} | set(CONTEXT)        # these qualify a side, never pick one
     sets = [(g, mk, (g["markets"].get(mk) or {}).get("close")) for g in games for mk in MARKETS]
     # which (game, side) each atom covers, once, so the search is set intersection
     cover, res = {mk: collections.defaultdict(set) for mk in MARKETS}, {mk: {} for mk in MARKETS}
@@ -259,7 +351,8 @@ def evolve(sport, games, reg, now):
                 c = blank()
                 for h in sorted(hit):
                     put(c, *res[mk][h])
-                found.append((stats(c)["score"], -k, mk, combo, frozenset(hit), stats(c)))
+                worst = min(sum(x) / (len(x) + PRIOR_N / 2) for x in (us[:half], us[half:]))
+                found.append((min(stats(c)["score"], 100 * worst), -k, mk, combo, frozenset(hit), stats(c)))
     found.sort(key=lambda x: (x[0], x[1]), reverse=True)
     # reject a near-copy of something already tracked: >70% of the same bets
     taken = []
@@ -302,9 +395,13 @@ def load(p, d):
 def run(sport, reg, log, now):
     games = [g for g in load(P(sport, "graded", "games.json"), []) if g.get("final") is not None]
     games.sort(key=H.kickoff)
+    enrich(sport, games)
     nows = now.strftime("%Y-%m-%dT%H:%M")
     live = [r for r in load(P(sport, "graded", "live.json"), []) if H.kickoff(r) > nows]
 
+    enrich(sport, live)
+    keys = {(m["sport"], key(m)) for m in reg}
+    reg += [dict(m) for m in SEEDS if m["sport"] == sport and (sport, key(m)) not in keys]
     new, tested = evolve(sport, games, reg, now)
     reg += new
     meths = base() + [m for m in reg if m["sport"] == sport]
