@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-12-28T01:17:13Z",
- "cycle": 8,
+ "run_utc": "2026-12-28T01:20:23Z",
+ "cycle": 9,
  "heavy": false,
- "games": 18,
- "rows": 750,
- "props_gz": 8359,
+ "games": 16,
+ "rows": 762,
+ "props_gz": 8505,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 22.3,
+ "elapsed_min": 25.5,
  "next_kickoff_h": 0.0,
  "cadence_min": 3,
  "closing_window": true,
@@ -15,8 +15,8 @@
  "attempts": [
   {
    "name": "actionnet",
-   "bytes": 582369,
-   "gz": 41284
+   "bytes": 582378,
+   "gz": 41295
   },
   {
    "name": "actionnet_pm",
@@ -35,8 +35,8 @@
   },
   {
    "name": "sbr",
-   "bytes": 296495,
-   "gz": 38344
+   "bytes": 296471,
+   "gz": 38339
   }
  ]
 }
