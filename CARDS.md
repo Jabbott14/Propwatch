@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T21:37Z
+Generated 2026-12-28T21:39Z
 
 ```
 
@@ -35,10 +35,10 @@ Generated 2026-12-28T21:37Z
   spread                           21-20-2  -0.97u  ROI -2.4%  hit 51.2%  n=41
   moneyline                        23-29  +1.25u  ROI +2.4%  hit 44.2%  n=52
   half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29
-  player prop                      7-12  -5.73u  ROI -30.2%  hit 36.8%  n=19
+  player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21
   td scorer                        11-17  -2.75u  ROI -9.8%  hit 39.3%  n=28
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             63-92-2  -15.98u  ROI -10.3%  hit 40.6%  n=155
+  LEAN                             64-93-2  -16.10u  ROI -10.3%  hit 40.8%  n=157
   PIN-GAP                          21-21  -4.06u  ROI -9.7%  hit 50.0%  n=42
   PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
   PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
@@ -48,11 +48,11 @@ Generated 2026-12-28T21:37Z
   spread                           37-36-5  -2.15u  ROI -2.9%  hit 50.7%  n=73  (break-even ~52.4%)
   moneyline                        44-68  -3.64u  ROI -3.3%  hit 39.3%  n=112  (break-even ~varies by price)
   half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29  (break-even ~52.4%)
-  player prop                      7-12  -5.73u  ROI -30.2%  hit 36.8%  n=19  (break-even ~52.4%)
+  player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21  (break-even ~52.4%)
   td scorer                        11-17  -2.75u  ROI -9.8%  hit 39.3%  n=28  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             92-140-5  -21.68u  ROI -9.3%  hit 39.7%  n=232
+  LEAN                             93-141-5  -21.80u  ROI -9.3%  hit 39.7%  n=234
   PIN-GAP                          32-29  -2.68u  ROI -4.4%  hit 52.5%  n=61
   PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
   PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
@@ -60,19 +60,20 @@ Generated 2026-12-28T21:37Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 36
-  !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens kicked off 2026-12-28T01:20 and is still open
-  !! STUCK: 2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott kicked off 2026-12-28T01:20 and is still open
-  2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_recv_yds-over-george-pickens George Pickens Over 72.5 Receiving Yds (-113)
-  2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_rush_yds-over-dak-prescott Dak Prescott Over 12.5 Rushing Yds (-113)
+open: 43
+  2026-12-28T22:00  LEAN       2026-12-28-cbb-CHS@-moneyline-away             Charleston Southern Buccaneers ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-moneyline-away         CHSO ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
+  2026-12-28T22:00  LEAN       2026-12-28-ncaaf-DUK@-spread-home              Arizona Wildcats -12.5 (-110)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-JKST@MISS-total-under           Under 140.5 (-105)
   2026-12-29T00:00  LEAN       2026-12-28-cbb-WEBB@UK-total-under             Under 147.5 (-110)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-CAMP@MSST-total-under           Under 153.5 (-105)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-MVSU@TTU-total-under            Under 134.5 (-114)
+  2026-12-29T00:30  LEAN       2026-12-28-cbb-STE@-spread-away                Stetson Hatters +13.5 (-106)
+  2026-12-29T00:30  LEAN       2026-12-28-cbb-STE@-total-under                Under 156.5 (-105)
   2026-12-29T00:30  LEAN       2026-12-28-cbb-STET@CARK-total-under           Under 156.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-ULM@OKLA-total-under            Under 142.5 (-105)
+  2026-12-29T01:00  LEAN       2026-12-28-cbb-UWF@-total-under                Under 139.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-UWF@TARL-total-under            Under 139.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-WSU@LSU-total-under             Under 152.5 (-110)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
@@ -87,6 +88,10 @@ open: 36
   2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-home             Detroit Lions -5.5 (-120)
   2026-12-29T01:15  PIN-MOVE   2026-12-27-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105 Over 50.5 (-105)
+  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-prop_anytime_td-yes-isaiah-likely Isaiah Likely Anytime TD (+150)
+  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-prop_anytime_td-yes-malik-nabers Malik Nabers Anytime TD (+155)
+  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-spread-away             New York Giants +7 (-115)
+  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T02:00  LEAN       2026-12-28-cbb-IW@ARIZ-total-over              Over 151.5 (-110)
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
