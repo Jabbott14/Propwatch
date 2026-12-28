@@ -19156,9 +19156,11 @@
   "driver": "follow_move, periods board rebuilt 20:47Z; periods fwd 311-257-17 +4.8%",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "1h 20-17",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-27-nfl-JAX@DAL-2h_total-over",
@@ -19177,9 +19179,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. follow_move only (periods fwd CLOSE 311-257-17, +4.8%); correlated with full-game over",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 10-7",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-JAX@DAL-moneyline-away",
@@ -19676,6 +19680,26 @@
   "price": -115,
   "group": "PIN-GAP",
   "driver": "pin_gap: Pinnacle 49 -> 50 (limit $3,000, 3 changes, last 1.5h ago); FanDuel 49.5 (-115), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
+  "id": "2026-12-28-nfl-NYG@DET-spread-home",
+  "given": "2026-12-28T05:55Z",
+  "sport": "nfl",
+  "game": "New York Giants @ Detroit Lions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Detroit Lions",
+  "pick": "Detroit Lions -6.5 (-112)",
+  "line": -6.5,
+  "price": -112,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -6 -> -7 (limit $50,000, 4 changes, last 0.5h ago); FanDuel -6.5 (-112), gap +0.5",
   "condition": null,
   "units": 0.5,
   "result": null,

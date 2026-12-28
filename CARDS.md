@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T03:19Z
+Generated 2026-12-28T05:56Z
 
 ```
 
@@ -34,11 +34,11 @@ Generated 2026-12-28T03:19Z
   total                            23-25  -4.21u  ROI -8.8%  hit 47.9%  n=48
   spread                           21-19-2  +0.03u  ROI +0.1%  hit 52.5%  n=40
   moneyline                        22-28  +1.71u  ROI +3.4%  hit 44.0%  n=50
-  half/quarter/team total          13-14-1  -1.03u  ROI -3.8%  hit 48.1%  n=27
+  half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29
   player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17
   td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             59-81-2  -9.55u  ROI -6.8%  hit 42.1%  n=140
+  LEAN                             60-82-2  -9.72u  ROI -6.8%  hit 42.3%  n=142
   PIN-GAP                          21-20  -3.06u  ROI -7.5%  hit 51.2%  n=41
   PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
   PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
@@ -47,12 +47,12 @@ Generated 2026-12-28T03:19Z
   total                            49-41  +3.21u  ROI +3.6%  hit 54.4%  n=90  (break-even ~52.4%)
   spread                           37-35-5  -1.15u  ROI -1.6%  hit 51.4%  n=72  (break-even ~52.4%)
   moneyline                        43-64  -0.17u  ROI -0.2%  hit 40.2%  n=107  (break-even ~varies by price)
-  half/quarter/team total          13-14-1  -1.03u  ROI -3.8%  hit 48.1%  n=27  (break-even ~52.4%)
+  half/quarter/team total          14-15-1  -1.20u  ROI -4.1%  hit 48.3%  n=29  (break-even ~52.4%)
   player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17  (break-even ~52.4%)
   td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             88-125-5  -11.25u  ROI -5.3%  hit 41.3%  n=213
+  LEAN                             89-126-5  -11.41u  ROI -5.3%  hit 41.4%  n=215
   PIN-GAP                          32-27  -0.68u  ROI -1.2%  hit 54.2%  n=59
   PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
   PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
@@ -60,11 +60,9 @@ Generated 2026-12-28T03:19Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 37
+open: 36
   2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
   2026-12-28T01:20  PIN-GAP    2026-12-24-nfl-JAX@DAL-total-over              Over 54.5 (-115)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-1h_total-over           1H Over 27.5 (-120)
-  2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-2h_total-over           2H Over 27.5 (-110)
   2026-12-28T01:20  PUBLIC     2026-12-27-nfl-JAX@DAL-moneyline-away          Jacksonville Jaguars ML -188
   2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home          Dallas Cowboys ML +162
   2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-moneyline-home-lean-158 Dallas Cowboys ML +158
@@ -88,6 +86,7 @@ open: 37
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+brenton-strange TD parlay: Parker Washington + George Pickens + Brenton Strange (+1751)
   2026-12-28T01:20  LEAN       2026-12-28-nfl-JAX@DAL-prop_td_parlay-yes-parker-washington+george-pickens+javonte-williams TD parlay: Parker Washington + George Pickens + Javonte Williams (+521)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
+  2026-12-29T01:15  PIN-GAP    2026-12-28-nfl-NYG@DET-spread-home             Detroit Lions -6.5 (-112)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
   2026-12-29T01:15  LEAN       2026-12-23-nfl-NYG@DET-moneyline-away          New York Giants ML +225
