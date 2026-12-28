@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-28T00:56Z by `props.py` in GitHub Actions. No Claude session.
 
 10390 FanDuel prop/period markets tracked this week; 160 joined to a Pinnacle number.
 
@@ -17,11 +17,13 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
+## PIN LEADING (4)
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Over   22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
    Jacksonville Jaguars @ Dallas Cowb Brenton Strange - Receiving Yd Brenton Strange Under  22.5 (-114) -> 29.5 (-113)  pin O/U 29.5/29.5  lim 1000  5 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 250  3 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 69.5 (-114)  pin O/U 69.5/69.5  lim 250  3 chg
 
-## MOVING (132)
+## MOVING (116)
    San Francisco 49ers @ Kansas City  Spread                         San Francisco 49ers    -2.5 (-116) -> 13.5 (100)  pin O/U None/None  lim None  46 chg
    San Francisco 49ers @ Kansas City  Spread                         Kansas City Chiefs     2.5 (-104) -> -13.5 (-132)  pin O/U None/None  lim None  46 chg
    San Francisco 49ers @ Kansas City  4th Quarter Spread             Kansas City Chiefs     1.5 (-152) -> -6.5 (-128)  pin O/U None/None  lim None  46 chg
@@ -34,12 +36,10 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Total Points                   Over                   51.5 (-105) -> 26.5 (142)  pin O/U None/None  lim None  40 chg
    San Francisco 49ers @ Kansas City  4th Quarter Total              Under                  13.5 (-114) -> 16.5 (-120)  pin O/U None/None  lim None  40 chg
    San Francisco 49ers @ Kansas City  Brock Purdy - Passing TDs      Brock Purdy Over       1.5 (-140) -> 0.5 (210)  pin O/U 1.5/1.5  lim 1000  40 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Over  1.5 (-154) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  40 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Las Vegas Raiders      -1.5 (110) -> 6.5 (210)  pin O/U None/None  lim None  39 chg
    San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Over                   10.5 (-111) -> 10.5 (-104)  pin O/U None/None  lim None  39 chg
    San Francisco 49ers @ Kansas City  2nd Half KC Chiefs Total Point Under                  10.5 (-115) -> 10.5 (-128)  pin O/U None/None  lim None  39 chg
    San Francisco 49ers @ Kansas City  2nd Half Spread                San Francisco 49ers    -1.5 (105) -> 8.5 (-166)  pin O/U None/None  lim None  38 chg
-   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (116) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  38 chg
    San Francisco 49ers @ Kansas City  4th Quarter Total              Over                   13.5 (-108) -> 16.5 (-110)  pin O/U None/None  lim None  37 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Spread                Tennessee Titans       1.5 (-130) -> -6.5 (-300)  pin O/U None/None  lim None  36 chg
    San Francisco 49ers @ Kansas City  2nd Half Spread                Kansas City Chiefs     1.5 (-125) -> -8.5 (122)  pin O/U None/None  lim None  36 chg
@@ -59,13 +59,9 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Elic Ayomanor - Total Receptio Elic Ayomanor Under    4.5 (-140) -> 3.5 (-172)  pin O/U 4.5/4.5  lim 500  29 chg
    Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Over     2.5 (144) -> 6.5 (198)  pin O/U None/None  lim None  29 chg
    Tennessee Titans @ Las Vegas Raide Calvin Ridley - Total Receptio Calvin Ridley Under    2.5 (-194) -> 6.5 (-280)  pin O/U None/None  lim None  29 chg
-   San Francisco 49ers @ Kansas City  1st Half KC Chiefs Total Point Over                   10.5 (102) -> 6.5 (-112)  pin O/U None/None  lim None  28 chg
-   San Francisco 49ers @ Kansas City  1st Half KC Chiefs Total Point Under                  10.5 (-130) -> 6.5 (-118)  pin O/U None/None  lim None  28 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Over      14.5 (-114) -> 44.5 (118)  pin O/U None/None  lim None  28 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Receiving Yds   Tony Pollard Under     14.5 (-114) -> 44.5 (-158)  pin O/U None/None  lim None  28 chg
    Tennessee Titans @ Las Vegas Raide Tre Tucker - Receiving Yds     Tre Tucker Under       28.5 (-114) -> 8.5 (-225)  pin O/U None/None  lim None  28 chg
-   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Over        2.5 (106) -> 1.5 (164)  pin O/U 2.5/2.5  lim 500  28 chg
-   Tennessee Titans @ Las Vegas Raide Tre Tucker - Total Receptions  Tre Tucker Under       2.5 (-140) -> 1.5 (-225)  pin O/U 2.5/2.5  lim 500  28 chg
    Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Over     25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
    Tennessee Titans @ Las Vegas Raide Calvin Ridley - Receiving Yds  Calvin Ridley Under    25.5 (-114) -> 101.5 (None)  pin O/U None/None  lim None  28 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Receivin Christian McCaffrey Ov 37.5 (-114) -> 15.5 (-118)  pin O/U None/None  lim None  27 chg
@@ -75,15 +71,21 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Over     3.5 (-122) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
    Tennessee Titans @ Las Vegas Raide Ashton Jeanty - Total Receptio Ashton Jeanty Under    3.5 (-108) -> 6.5 (None)  pin O/U None/None  lim None  27 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Over      3.5 (134) -> 5.5 (100)  pin O/U None/None  lim None  27 chg
-   Tennessee Titans @ Las Vegas Raide 1st Half Total Touchdowns      Under                  2.5 (142) -> 1.5 (128)  pin O/U None/None  lim None  26 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Ov 53.5 (-114) -> 20.5 (154)  pin O/U None/None  lim None  26 chg
    San Francisco 49ers @ Kansas City  Christian McCaffrey - Rushing  Christian McCaffrey Un 53.5 (-114) -> 20.5 (-210)  pin O/U None/None  lim None  26 chg
    Tennessee Titans @ Las Vegas Raide Tony Pollard - Total Reception Tony Pollard Under     3.5 (-180) -> 5.5 (-132)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Total Rece DeMarcus Robinson Over 1.5 (-130) -> 4.5 (154)  pin O/U None/None  lim None  26 chg
-   San Francisco 49ers @ Kansas City  DeMarcus Robinson - Total Rece DeMarcus Robinson Unde 1.5 (-102) -> 4.5 (-210)  pin O/U None/None  lim None  26 chg
    Tennessee Titans @ Las Vegas Raide Jack Bech - Receiving Yds      Jack Bech Over         24.5 (-114) -> 0.5 (194)  pin O/U None/None  lim None  26 chg
+   Tennessee Titans @ Las Vegas Raide Jack Bech - Receiving Yds      Jack Bech Under        24.5 (-114) -> 0.5 (-270)  pin O/U None/None  lim None  26 chg
+   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing Yds  Patrick Mahomes Over   242.5 (-114) -> 188.5 (162)  pin O/U None/None  lim None  24 chg
+   San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing Yds  Patrick Mahomes Under  242.5 (-114) -> 188.5 (-220)  pin O/U None/None  lim None  24 chg
+   San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Over         19.5 (-114) -> 0.5 (194)  pin O/U None/None  lim None  23 chg
+   San Francisco 49ers @ Kansas City  Noah Gray - Receiving Yds      Noah Gray Under        19.5 (-114) -> 0.5 (-270)  pin O/U None/None  lim None  23 chg
+   San Francisco 49ers @ Kansas City  Rashee Rice - Total Receptions Rashee Rice Over       3.5 (-114) -> 6.5 (182)  pin O/U None/None  lim None  22 chg
+   San Francisco 49ers @ Kansas City  Rashee Rice - Total Receptions Rashee Rice Under      3.5 (-114) -> 6.5 (-250)  pin O/U None/None  lim None  22 chg
+   Tennessee Titans @ Las Vegas Raide Daniel Bellinger - Receiving Y Daniel Bellinger Over  9.5 (-114) -> 1.5 (162)  pin O/U None/None  lim None  22 chg
+   Tennessee Titans @ Las Vegas Raide Daniel Bellinger - Receiving Y Daniel Bellinger Under 9.5 (-114) -> 1.5 (-220)  pin O/U None/None  lim None  22 chg
 
-## HELD, JUICE DRIFTING (307)
+## HELD, JUICE DRIFTING (277)
    San Francisco 49ers @ Kansas City  Moneyline                      San Francisco 49ers    0 (-148) -> 0 (8000)  pin O/U None/None  lim None  50 chg
    San Francisco 49ers @ Kansas City  Moneyline                      Kansas City Chiefs     0 (126) -> 0 (-6000)  pin O/U None/None  lim None  50 chg
    Tennessee Titans @ Las Vegas Raide To Score 2+ Touchdowns         Ashton Jeanty          0 (310) -> 0 (2700)  pin O/U None/None  lim None  48 chg
@@ -91,10 +93,7 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Tennessee Titans       0 (106) -> 0 (None)  pin O/U None/None  lim None  44 chg
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jordan Watkins         0 (1000) -> 0 (3000)  pin O/U None/None  lim None  44 chg
    Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Jack Bech              0 (550) -> 0 (6000)  pin O/U None/None  lim None  44 chg
-   San Francisco 49ers @ Kansas City  To Score 2+ Touchdowns         Keenan Allen           0 (1600) -> 0 (17500)  pin O/U None/None  lim None  43 chg
    Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Brock Bowers           0 (390) -> 0 (None)  pin O/U None/None  lim None  43 chg
-   Tennessee Titans @ Las Vegas Raide Moneyline                      Tennessee Titans       0 (132) -> 0 (500)  pin O/U None/None  lim None  42 chg
-   Tennessee Titans @ Las Vegas Raide Moneyline                      Las Vegas Raiders      0 (-156) -> 0 (-850)  pin O/U None/None  lim None  42 chg
    Tennessee Titans @ Las Vegas Raide 2nd Half Winner                Las Vegas Raiders      0 (-124) -> 0 (None)  pin O/U None/None  lim None  42 chg
    San Francisco 49ers @ Kansas City  4th Quarter Winner             Kansas City Chiefs     0 (102) -> 0 (-1800)  pin O/U None/None  lim None  42 chg
    San Francisco 49ers @ Kansas City  2nd Half Winner                Kansas City Chiefs     0 (110) -> 0 (-5000)  pin O/U None/None  lim None  42 chg
@@ -106,6 +105,7 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    San Francisco 49ers @ Kansas City  4th Quarter Winner (3-Way)     Kansas City Chiefs     0 (120) -> 0 (-350)  pin O/U None/None  lim None  40 chg
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Kaelon Black           0 (320) -> 0 (4500)  pin O/U None/None  lim None  40 chg
    San Francisco 49ers @ Kansas City  Most Passing Yards             Patrick Mahomes        0 (118) -> 0 (1060)  pin O/U None/None  lim None  40 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Over  1.5 (-154) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  40 chg
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      DeMarcus Robinson      0 (1400) -> 0 (2200)  pin O/U None/None  lim None  39 chg
    San Francisco 49ers @ Kansas City  1st SF 49ers TD Scorer         Christian McCaffrey    0 (190) -> 0 (850)  pin O/U None/None  lim None  39 chg
    Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Gunnar Helm            0 (180) -> 0 (1600)  pin O/U None/None  lim None  39 chg
@@ -115,13 +115,13 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Travis Kelce           0 (185) -> 0 (950)  pin O/U None/None  lim None  38 chg
    San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Under  1.5 (-146) -> 1.5 (-350)  pin O/U 1.5/1.5  lim 1000  38 chg
    San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Kenneth Walker III     0 (440) -> 0 (700)  pin O/U None/None  lim None  38 chg
+   Tennessee Titans @ Las Vegas Raide Fernando Mendoza - Passing TDs Fernando Mendoza Under 1.5 (116) -> 0.5 (None)  pin O/U 1.5/1.5  lim 500  38 chg
    Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Xavier Restrepo        0 (190) -> 0 (1800)  pin O/U None/None  lim None  38 chg
    Tennessee Titans @ Las Vegas Raide 2nd TEN Titans TD Scorer       Tony Pollard           0 (155) -> 0 (None)  pin O/U None/None  lim None  38 chg
    Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Tony Pollard           0 (430) -> 0 (None)  pin O/U None/None  lim None  38 chg
    Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Gunnar Helm            0 (1400) -> 0 (None)  pin O/U None/None  lim None  38 chg
    Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Elic Ayomanor          0 (1600) -> 0 (None)  pin O/U None/None  lim None  38 chg
    Tennessee Titans @ Las Vegas Raide Most Passing Yards             Fernando Mendoza       0 (116) -> 0 (None)  pin O/U None/None  lim None  38 chg
-   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Jacob Cowing           0 (4500) -> 0 (7500)  pin O/U None/None  lim None  37 chg
    San Francisco 49ers @ Kansas City  Most Passing Yards             Brock Purdy            0 (-156) -> 0 (-3500)  pin O/U None/None  lim None  37 chg
    San Francisco 49ers @ Kansas City  Patrick Mahomes - Passing TDs  Patrick Mahomes Over   1.5 (110) -> 1.5 (240)  pin O/U 1.5/1.5  lim 1000  37 chg
    San Francisco 49ers @ Kansas City  3rd Touchdown Scorer           Josh Downs             0 (1700) -> 0 (5000)  pin O/U None/None  lim None  37 chg
@@ -138,12 +138,14 @@ Generated 2026-12-28T00:29Z by `props.py` in GitHub Actions. No Claude session.
    Tennessee Titans @ Las Vegas Raide 3rd Touchdown Scorer           Xavier Restrepo        0 (1500) -> 0 (None)  pin O/U None/None  lim None  35 chg
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Brandin Cooks          0 (1400) -> 0 (6000)  pin O/U None/None  lim None  34 chg
    San Francisco 49ers @ Kansas City  3rd KC Chiefs TD Scorer        Noah Gray              0 (1400) -> 0 (7500)  pin O/U None/None  lim None  34 chg
+   San Francisco 49ers @ Kansas City  3rd KC Chiefs TD Scorer        Emmett Johnson         0 (2000) -> 0 (4000)  pin O/U None/None  lim None  34 chg
    Tennessee Titans @ Las Vegas Raide Any Time Touchdown Scorer      Cam Ward               0 (230) -> 0 (3000)  pin O/U None/None  lim None  34 chg
    Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Over      5.5 (-122) -> 7.5 (118)  pin O/U 6.5/6.5  lim 1000  34 chg
    Tennessee Titans @ Las Vegas Raide Brock Bowers - Total Reception Brock Bowers Under     5.5 (-106) -> 7.5 (-158)  pin O/U 6.5/6.5  lim 1000  34 chg
    Tennessee Titans @ Las Vegas Raide 2nd LV Raiders TD Scorer       Jack Bech              0 (1600) -> 0 (None)  pin O/U None/None  lim None  34 chg
    Tennessee Titans @ Las Vegas Raide Most Passing Yards             Cam Ward               0 (-150) -> 0 (None)  pin O/U None/None  lim None  34 chg
    San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Josh Downs             0 (300) -> 0 (4500)  pin O/U None/None  lim None  33 chg
+   San Francisco 49ers @ Kansas City  Any Time Touchdown Scorer      Luke Farrell           0 (1500) -> 0 (7500)  pin O/U None/None  lim None  33 chg
 
 ## RETRACED (503)
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      5.5 (-105) -> 24.5 (700)  pin O/U None/None  lim None  65 chg
