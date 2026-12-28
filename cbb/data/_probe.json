@@ -4,14 +4,20 @@
   "an_ok": false,
   "fd_lobby": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>",
   "pin_league": 493,
-  "pin_name": "fallback-493",
+  "pin_name": "NCAA",
   "vsin": null
  },
- "pin_leagues": [],
- "run_utc": "2026-12-27T23:32:26Z",
+ "pin_leagues": [
+  {
+   "id": 493,
+   "n": 4,
+   "name": "NCAA"
+  }
+ ],
+ "run_utc": "2026-12-28T04:53:09Z",
  "tried": [
   {
-   "bytes": 369296,
+   "bytes": 369326,
    "kind": "fd_lobby",
    "score": 15,
    "url": "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=ncaab&_ak=<ak>"
