@@ -1,0 +1,28 @@
+{
+ "401919767": {
+  "as": 46,
+  "away": "Manhattanville Valiants",
+  "away_abbr": "MNHV",
+  "date": "2026-12-28T17:00Z",
+  "h1a": 24,
+  "h1h": 46,
+  "home": "Fairleigh Dickinson Knights",
+  "home_abbr": "FDU",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401926823": {
+  "as": 48,
+  "away": "Cairn Highlanders",
+  "away_abbr": "CAIR",
+  "date": "2026-12-28T17:00Z",
+  "h1a": 20,
+  "h1h": 58,
+  "home": "Drexel Dragons",
+  "home_abbr": "DREX",
+  "hs": 121,
+  "neutral": false,
+  "ot": false
+ }
+}
