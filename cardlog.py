@@ -630,7 +630,8 @@ def grade_one(entry, game):
 #   "prop|<pass_yds|recv_yds|rush_yds|receptions|pass_tds>"  side over/under, `player`
 #   "prop|anytime_td"  side "yes", `player`
 PERIOD_Q = {"1h": (0, 2), "2h": (2, 4), "q4": (3, 4)}
-PROP_STATS = ("pass_yds", "recv_yds", "rush_yds", "receptions", "pass_tds", "anytime_td")
+PROP_STATS = ("pass_yds", "recv_yds", "rush_yds", "receptions", "pass_tds", "anytime_td",
+              "td_parlay")   # same-game anytime-TD parlay; `player` = "A+B+C" (2026-12-27)
 
 
 def valid_market(m):
@@ -731,6 +732,14 @@ def grade_prop(e):
         except Exception:
             _PROPS = {}
     stat = e["market"].split("|", 1)[1]
+    if stat == "td_parlay":
+        legs = [grade_prop(dict(e, market="prop|anytime_td", player=p.strip()))
+                for p in (e.get("player") or "").split("+")]
+        if any(x is None for x in legs):        # an unsettled leg leaves the parlay open
+            return None
+        res = "W" if all(x["result"] == "W" for x in legs) else "L"
+        return {"result": res, "final": "; ".join(x["final"] for x in legs),
+                "units_pl": _units(e.get("price"), res)}
     act = _PROPS.get((e["game"], (e.get("player") or "").lower(), stat))
     if act is None and stat == "anytime_td":
         # props.json only holds TD results for markets that carried a signal call; the
@@ -760,6 +769,8 @@ def grade_prop(e):
 def market_family(mk):
     if mk.startswith("prop|anytime_td"):
         return "td scorer"
+    if mk == "prop|td_parlay":
+        return "td parlay"
     if mk.startswith("prop|"):
         return "player prop"
     if "|" in mk:
