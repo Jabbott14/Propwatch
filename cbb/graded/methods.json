@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:09Z",
+ "generated": "2026-12-28T01:39Z",
  "graded_games": 2014,
  "methods": [
   {
@@ -1089,6 +1089,76 @@
    "rank": 16
   },
   {
+   "name": "justin_quiet_money+pin",
+   "market": "moneyline",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "moneyline:justin_quiet_money+pin",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 222,
+    "rec": "82-140",
+    "units": 35.22,
+    "roi": 15.9,
+    "hit": 36.9,
+    "breakeven": 35.1,
+    "recent_units": 4.23,
+    "recent_n": 20,
+    "score": 13.44
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 166,
+    "rec": "58-108",
+    "units": 24.86,
+    "roi": 15.0,
+    "hit": 34.9,
+    "breakeven": 34.9,
+    "recent_units": 4.23,
+    "recent_n": 20,
+    "score": 11.99
+   },
+   "rank": 17
+  },
+  {
    "name": "justin_fade+line+pin+limit",
    "market": "moneyline",
    "atoms": [
@@ -1157,7 +1227,7 @@
     "recent_n": 20,
     "score": 9.35
    },
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "justin_fade+line+pin",
@@ -1226,7 +1296,7 @@
     "recent_n": 20,
     "score": 5.84
    },
-   "rank": 18
+   "rank": 19
   },
   {
    "name": "fade_public_50_59",
@@ -1293,7 +1363,7 @@
     "recent_n": 20,
     "score": 2.85
    },
-   "rank": 19
+   "rank": 20
   },
   {
    "name": "fade_public_75_84",
@@ -1360,7 +1430,77 @@
     "recent_n": 20,
     "score": 6.37
    },
-   "rank": 20
+   "rank": 21
+  },
+  {
+   "name": "justin_quiet_money+pin",
+   "market": "spread",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "spread:justin_quiet_money+pin",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 223,
+    "rec": "123-100",
+    "units": 12.42,
+    "roi": 5.6,
+    "hit": 55.2,
+    "breakeven": 52.2,
+    "recent_units": -0.97,
+    "recent_n": 20,
+    "score": 4.37
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 147,
+    "rec": "84-63",
+    "units": 13.64,
+    "roi": 9.3,
+    "hit": 57.1,
+    "breakeven": 52.2,
+    "recent_units": -0.97,
+    "recent_n": 20,
+    "score": 6.94
+   },
+   "rank": 22
   },
   {
    "name": "with_public_60_64",
@@ -1427,7 +1567,7 @@
     "recent_n": 20,
     "score": 5.35
    },
-   "rank": 21
+   "rank": 23
   },
   {
    "name": "pin_holding+good_number",
@@ -1496,7 +1636,7 @@
     "recent_n": 20,
     "score": 13.08
    },
-   "rank": 22
+   "rank": 24
   },
   {
    "name": "pin_holding",
@@ -1564,7 +1704,7 @@
     "recent_n": 20,
     "score": 3.69
    },
-   "rank": 23
+   "rank": 25
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -1635,7 +1775,7 @@
     "recent_n": 20,
     "score": 2.54
    },
-   "rank": 24
+   "rank": 26
   },
   {
    "name": "fade_public_65_74",
@@ -1702,7 +1842,7 @@
     "recent_n": 20,
     "score": -1.27
    },
-   "rank": 25
+   "rank": 27
   },
   {
    "name": "pin_holding+good_number",
@@ -1771,7 +1911,7 @@
     "recent_n": 20,
     "score": 3.83
    },
-   "rank": 26
+   "rank": 28
   },
   {
    "name": "fade_public_60_64",
@@ -1838,7 +1978,7 @@
     "recent_n": 20,
     "score": -3.63
    },
-   "rank": 27
+   "rank": 29
   },
   {
    "name": "justin_fade+line",
@@ -1906,7 +2046,77 @@
     "recent_n": 20,
     "score": 2.55
    },
-   "rank": 28
+   "rank": 30
+  },
+  {
+   "name": "justin_quiet_money+pin",
+   "market": "total",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "total:justin_quiet_money+pin",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 411,
+    "rec": "218-193",
+    "units": 6.9,
+    "roi": 1.7,
+    "hit": 53.0,
+    "breakeven": 52.1,
+    "recent_units": -0.97,
+    "recent_n": 20,
+    "score": 1.26
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 246,
+    "rec": "134-112",
+    "units": 10.92,
+    "roi": 4.4,
+    "hit": 54.5,
+    "breakeven": 52.1,
+    "recent_units": -0.97,
+    "recent_n": 20,
+    "score": 3.47
+   },
+   "rank": 31
   },
   {
    "name": "with_public_60_64",
@@ -1973,7 +2183,7 @@
     "recent_n": 20,
     "score": 1.0
    },
-   "rank": 29
+   "rank": 32
   },
   {
    "name": "pin_holding",
@@ -2041,7 +2251,7 @@
     "recent_n": 20,
     "score": 0.98
    },
-   "rank": 30
+   "rank": 33
   },
   {
    "name": "fade_public_75_84",
@@ -2108,7 +2318,145 @@
     "recent_n": 20,
     "score": -9.89
    },
-   "rank": 31
+   "rank": 34
+  },
+  {
+   "name": "justin_quiet_money",
+   "market": "spread",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "spread:justin_quiet_money",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 371,
+    "rec": "193-178",
+    "units": -1.77,
+    "roi": -0.5,
+    "hit": 52.0,
+    "breakeven": 52.2,
+    "recent_units": -2.83,
+    "recent_n": 20,
+    "score": -0.78
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 237,
+    "rec": "122-115",
+    "units": -3.35,
+    "roi": -1.4,
+    "hit": 51.5,
+    "breakeven": 52.1,
+    "recent_units": -2.83,
+    "recent_n": 20,
+    "score": -1.76
+   },
+   "rank": 35
+  },
+  {
+   "name": "justin_quiet_money",
+   "market": "total",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "total:justin_quiet_money",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 746,
+    "rec": "386-360",
+    "units": -6.38,
+    "roi": -0.9,
+    "hit": 51.7,
+    "breakeven": 52.1,
+    "recent_units": -4.78,
+    "recent_n": 20,
+    "score": -1.0
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 452,
+    "rec": "236-216",
+    "units": 0.51,
+    "roi": 0.1,
+    "hit": 52.2,
+    "breakeven": 52.1,
+    "recent_units": -4.78,
+    "recent_n": 20,
+    "score": -0.17
+   },
+   "rank": 36
   },
   {
    "name": "fade_public_50_59",
@@ -2175,7 +2523,7 @@
     "recent_n": 20,
     "score": 0.12
    },
-   "rank": 32
+   "rank": 37
   },
   {
    "name": "fade_public_65_74",
@@ -2242,7 +2590,7 @@
     "recent_n": 20,
     "score": -6.32
    },
-   "rank": 33
+   "rank": 38
   },
   {
    "name": "fade_public_75_84",
@@ -2309,7 +2657,7 @@
     "recent_n": 20,
     "score": 4.37
    },
-   "rank": 34
+   "rank": 39
   },
   {
    "name": "with_public_85_100",
@@ -2376,7 +2724,7 @@
     "recent_n": 20,
     "score": -3.52
    },
-   "rank": 35
+   "rank": 40
   },
   {
    "name": "with_public_85_100",
@@ -2443,7 +2791,7 @@
     "recent_n": 20,
     "score": -4.13
    },
-   "rank": 36
+   "rank": 41
   },
   {
    "name": "public_75",
@@ -2510,7 +2858,7 @@
     "recent_n": 20,
     "score": -2.87
    },
-   "rank": 37
+   "rank": 42
   },
   {
    "name": "with_public_50_59",
@@ -2577,7 +2925,7 @@
     "recent_n": 20,
     "score": -0.71
    },
-   "rank": 38
+   "rank": 43
   },
   {
    "name": "public_65",
@@ -2644,7 +2992,7 @@
     "recent_n": 20,
     "score": -3.1
    },
-   "rank": 39
+   "rank": 44
   },
   {
    "name": "rlm",
@@ -2711,7 +3059,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 40
+   "rank": 45
   },
   {
    "name": "rlm",
@@ -2778,7 +3126,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 41
+   "rank": 46
   },
   {
    "name": "rlm",
@@ -2845,7 +3193,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 42
+   "rank": 47
   },
   {
    "name": "public_75",
@@ -2912,7 +3260,7 @@
     "recent_n": 20,
     "score": -7.21
    },
-   "rank": 43
+   "rank": 48
   },
   {
    "name": "with_public_75_84",
@@ -2979,7 +3327,7 @@
     "recent_n": 20,
     "score": 0.95
    },
-   "rank": 44
+   "rank": 49
   },
   {
    "name": "with_public_65_74",
@@ -3046,7 +3394,7 @@
     "recent_n": 20,
     "score": -5.52
    },
-   "rank": 45
+   "rank": 50
   },
   {
    "name": "fade_public_65_74",
@@ -3113,7 +3461,7 @@
     "recent_n": 20,
     "score": -3.94
    },
-   "rank": 46
+   "rank": 51
   },
   {
    "name": "public_65",
@@ -3180,7 +3528,7 @@
     "recent_n": 20,
     "score": -6.36
    },
-   "rank": 47
+   "rank": 52
   },
   {
    "name": "fade_public_50_59",
@@ -3247,7 +3595,7 @@
     "recent_n": 20,
     "score": -8.61
    },
-   "rank": 48
+   "rank": 53
   },
   {
    "name": "fade_public_85_100",
@@ -3314,7 +3662,7 @@
     "recent_n": 20,
     "score": -5.15
    },
-   "rank": 49
+   "rank": 54
   },
   {
    "name": "justin_fade+line+pin",
@@ -3383,7 +3731,7 @@
     "recent_n": 20,
     "score": 0.4
    },
-   "rank": 50
+   "rank": 55
   },
   {
    "name": "with_public_75_84",
@@ -3450,7 +3798,7 @@
     "recent_n": 20,
     "score": -13.31
    },
-   "rank": 51
+   "rank": 56
   },
   {
    "name": "pin_holding+good_number",
@@ -3519,7 +3867,7 @@
     "recent_n": 20,
     "score": -2.63
    },
-   "rank": 52
+   "rank": 57
   },
   {
    "name": "with_public_65_74",
@@ -3586,7 +3934,7 @@
     "recent_n": 20,
     "score": -2.56
    },
-   "rank": 53
+   "rank": 58
   },
   {
    "name": "justin_fade+line",
@@ -3654,7 +4002,7 @@
     "recent_n": 20,
     "score": -2.48
    },
-   "rank": 54
+   "rank": 59
   },
   {
    "name": "pin_holding",
@@ -3722,7 +4070,7 @@
     "recent_n": 20,
     "score": -3.63
    },
-   "rank": 55
+   "rank": 60
   },
   {
    "name": "with_public_50_59",
@@ -3789,7 +4137,7 @@
     "recent_n": 20,
     "score": -8.67
    },
-   "rank": 56
+   "rank": 61
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -3860,7 +4208,76 @@
     "recent_n": 20,
     "score": 1.04
    },
-   "rank": 57
+   "rank": 62
+  },
+  {
+   "name": "justin_quiet_money",
+   "market": "moneyline",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "moneyline:justin_quiet_money",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 493,
+    "rec": "149-344",
+    "units": -41.48,
+    "roi": -8.4,
+    "hit": 30.2,
+    "breakeven": 32.6,
+    "recent_units": -9.27,
+    "recent_n": 20,
+    "score": -8.19
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 367,
+    "rec": "108-259",
+    "units": -40.99,
+    "roi": -11.2,
+    "hit": 29.4,
+    "breakeven": 32.9,
+    "recent_units": -9.27,
+    "recent_n": 20,
+    "score": -10.66
+   },
+   "rank": 63
   },
   {
    "name": "justin_fade+line",
@@ -3928,7 +4345,7 @@
     "recent_n": 20,
     "score": -10.57
    },
-   "rank": 58
+   "rank": 64
   },
   {
    "name": "with_public_65_74",
@@ -3995,7 +4412,7 @@
     "recent_n": 20,
     "score": -6.82
    },
-   "rank": 59
+   "rank": 65
   },
   {
    "name": "public_65",
@@ -4062,7 +4479,7 @@
     "recent_n": 20,
     "score": -10.46
    },
-   "rank": 60
+   "rank": 66
   },
   {
    "name": "fade_public_60_64",
@@ -4129,7 +4546,7 @@
     "recent_n": 20,
     "score": -10.61
    },
-   "rank": 61
+   "rank": 67
   },
   {
    "name": "with_public_60_64",
@@ -4196,7 +4613,7 @@
     "recent_n": 20,
     "score": -5.57
    },
-   "rank": 62
+   "rank": 68
   },
   {
    "name": "fade_public_60_64",
@@ -4263,7 +4680,7 @@
     "recent_n": 20,
     "score": -14.61
    },
-   "rank": 63
+   "rank": 69
   },
   {
    "name": "with_public_75_84",
@@ -4330,7 +4747,7 @@
     "recent_n": 20,
     "score": -15.39
    },
-   "rank": 64
+   "rank": 70
   },
   {
    "name": "with_public_50_59",
@@ -4397,7 +4814,7 @@
     "recent_n": 20,
     "score": -11.94
    },
-   "rank": 65
+   "rank": 71
   },
   {
    "name": "fade_public_85_100",
@@ -4464,7 +4881,7 @@
     "recent_n": 20,
     "score": -19.79
    },
-   "rank": 66
+   "rank": 72
   },
   {
    "name": "public_75",
@@ -4531,7 +4948,7 @@
     "recent_n": 20,
     "score": -19.07
    },
-   "rank": 67
+   "rank": 73
   },
   {
    "name": "with_public_85_100",
@@ -4598,7 +5015,7 @@
     "recent_n": 20,
     "score": -19.9
    },
-   "rank": 68
+   "rank": 74
   },
   {
    "name": "pin_move",
@@ -4665,7 +5082,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 69
+   "rank": 75
   },
   {
    "name": "pin_value",
@@ -4732,7 +5149,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 70
+   "rank": 76
   },
   {
    "name": "money_level",
@@ -4799,7 +5216,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 71
+   "rank": 77
   },
   {
    "name": "follow_move",
@@ -4866,7 +5283,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 72
+   "rank": 78
   },
   {
    "name": "rlm_quiet",
@@ -4933,7 +5350,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 73
+   "rank": 79
   },
   {
    "name": "follow_move",
@@ -5000,7 +5417,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 74
+   "rank": 80
   },
   {
    "name": "pin_move",
@@ -5067,7 +5484,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 75
+   "rank": 81
   },
   {
    "name": "consensus_gap",
@@ -5134,7 +5551,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 76
+   "rank": 82
   },
   {
    "name": "rlm_quiet",
@@ -5201,7 +5618,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 77
+   "rank": 83
   },
   {
    "name": "sharp_gap",
@@ -5268,7 +5685,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 78
+   "rank": 84
   },
   {
    "name": "old_strong",
@@ -5335,7 +5752,7 @@
     "recent_n": 20,
     "score": -3.75
    },
-   "rank": 79
+   "rank": 85
   },
   {
    "name": "money_level",
@@ -5402,7 +5819,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 80
+   "rank": 86
   },
   {
    "name": "money_moving",
@@ -5469,7 +5886,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 81
+   "rank": 87
   },
   {
    "name": "fade_public_65",
@@ -5536,7 +5953,7 @@
     "recent_n": 20,
     "score": -1.55
    },
-   "rank": 82
+   "rank": 88
   },
   {
    "name": "sharp_gap",
@@ -5603,7 +6020,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 83
+   "rank": 89
   },
   {
    "name": "money_moving",
@@ -5670,7 +6087,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 84
+   "rank": 90
   },
   {
    "name": "money_delta",
@@ -5737,7 +6154,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 85
+   "rank": 91
   },
   {
    "name": "money_level",
@@ -5804,7 +6221,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 86
+   "rank": 92
   },
   {
    "name": "rlm_ratio",
@@ -5871,7 +6288,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 87
+   "rank": 93
   },
   {
    "name": "follow_move",
@@ -5938,7 +6355,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 88
+   "rank": 94
   },
   {
    "name": "money_delta",
@@ -6005,7 +6422,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 89
+   "rank": 95
   },
   {
    "name": "pin_rlm",
@@ -6072,7 +6489,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 90
+   "rank": 96
   },
   {
    "name": "rlm_quiet",
@@ -6139,7 +6556,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 91
+   "rank": 97
   },
   {
    "name": "rlm_ratio",
@@ -6206,7 +6623,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 92
+   "rank": 98
   },
   {
    "name": "consensus_gap",
@@ -6273,7 +6690,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 93
+   "rank": 99
   },
   {
    "name": "money_moving",
@@ -6340,7 +6757,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 94
+   "rank": 100
   },
   {
    "name": "sharp_gap",
@@ -6407,7 +6824,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 95
+   "rank": 101
   },
   {
    "name": "fade_public_65",
@@ -6474,7 +6891,7 @@
     "recent_n": 20,
     "score": -13.93
    },
-   "rank": 96
+   "rank": 102
   }
  ],
  "plays": []

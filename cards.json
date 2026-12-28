@@ -17461,9 +17461,11 @@
   "driver": "pin_gap: Pinnacle -148 -> -171 (limit $20,000, 8 changes, last 2.0h ago); FanDuel -162, gap +0.013",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "20-23",
+  "units_pl": 0.617
  },
  {
   "id": "2026-12-26-nfl-NE@NYJ-spread-home",
@@ -17481,9 +17483,11 @@
   "driver": "pin_gap: Pinnacle -2.5 -> -3 (limit $10,000, 15 changes, last 4.1h ago); FanDuel -2.5 (-120), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "0-34 (home +34)",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-27-nfl-ARI@NO-spread-home",
@@ -17501,9 +17505,11 @@
   "driver": "pin_gap: Pinnacle -6.5 -> -7.5 (limit $30,000, 3 changes, last 0.0h ago); FanDuel -7 (-110), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "16-41 (home +25)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-27-nfl-ARI@NO-spread-home-pin-gap--7_-110",
@@ -17522,9 +17528,11 @@
   "driver": "pin_gap: Pinnacle -6.5 -> -7.5 (limit $30,000, 5 changes, last 1.8h ago); FanDuel -7 (-110), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "16-41 (home +25)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-27-nfl-LAC@MIA-total-over",
@@ -17543,9 +17551,11 @@
   "driver": "pin_gap: Pinnacle 41.5 -> 43 (limit $6,000, 4 changes, last 0.1h ago); FanDuel 42.5 (-108), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "22-20 (42)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-nfl-TB@ATL-moneyline-home",
@@ -17563,9 +17573,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 135",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+1.1",
-  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record",
+  "final": "26-9",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-nfl-LAC@MIA-moneyline-home",
@@ -17583,9 +17595,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 192",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "22-20",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-CAR@PIT-moneyline-home",
@@ -17603,9 +17617,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 136",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.7",
-  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record",
+  "final": "16-6",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-CLE@BAL-spread-home",
@@ -17623,9 +17639,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin -2.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "20-23 (home +3)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-24-nfl-LAC@MIA-moneyline-home",
@@ -17643,9 +17661,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 192",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "22-20",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-24-nfl-NE@NYJ-moneyline-home",
@@ -17663,9 +17683,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -144",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "0-34",
+  "units_pl": 0.685
  },
  {
   "id": "2026-12-24-nfl-TB@ATL-moneyline-home",
@@ -17683,9 +17705,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 133",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+1.4",
-  "why_lean": "rule 3 retrace +1.4 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +1.4 (via board); market gate: moneyline has no forward record",
+  "final": "26-9",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-CLE@BAL-moneyline-home",
@@ -17703,9 +17727,11 @@
   "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin -177",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "20-23",
+  "units_pl": 0.633
  },
  {
   "id": "2026-12-26-nfl-CAR@PIT-moneyline-home",
@@ -17723,9 +17749,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 137",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.7",
-  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record",
+  "final": "16-6",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-26-nfl-TB@ATL-moneyline-home",
@@ -17743,9 +17771,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 151",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "26-9",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-26-nfl-TB@ATL-total-under",
@@ -17763,9 +17793,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 41",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-27-nfl-ARI@NO-moneyline-home",
@@ -17784,9 +17816,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "16-41",
+  "units_pl": 0.247
  },
  {
   "id": "2026-12-27-nfl-ARI@NO-total-over",
@@ -17805,9 +17839,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "16-41 (57)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-1h_total-under",
@@ -17849,9 +17885,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "16-6",
+  "units_pl": 0.595
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-moneyline-home",
@@ -17870,9 +17908,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 138",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.5 (via board); market gate: moneyline has no forward record",
+  "final": "16-6",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-prop_anytime_td-yes-darnell-washington",
@@ -17891,9 +17931,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. TD price shortened this week; price-move only, td_steam fwd 27-70 -4.8%; +550 -> +350",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Darnell Washington anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-spread-home",
@@ -17911,9 +17953,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "16-6 (home -10)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-spread-home",
@@ -17932,9 +17976,11 @@
   "driver": "from project doc propwatch-card-2026-12-27-nfl-sunday.md (scheduled run could not push). 3 core; not Pinnacle-confirmed",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "16-6 (home -10)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CAR@PIT-total-over",
@@ -17953,9 +17999,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "16-6 (22)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-prop_anytime_td-yes-derrick-henry",
@@ -17974,9 +18022,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. TD price shortened this week; price-move only, td_steam fwd 27-70 -4.8%; -120 -> -150",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Derrick Henry anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-prop_recv_yds-over-zay-flowers",
@@ -17995,9 +18045,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. PIN LEADING Pin 70.5 lim $1k; pin_lead fwd 75-75 -6.3%",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Zay Flowers recv_yds 59",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-spread-away",
@@ -18016,9 +18068,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "20-23 (away -3)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-spread-home",
@@ -18036,9 +18090,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "20-23 (home +3)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-spread-home-lean--3.0_-105",
@@ -18057,9 +18113,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. 4 core, market gate; faces 83% public CLE",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "20-23 (home +3)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-spread-home-lean--3.0_-108",
@@ -18078,9 +18136,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "20-23 (home +3)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-total-over",
@@ -18099,9 +18159,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. pin_move totals, board 17:25Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "20-23 (43)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-27-nfl-CLE@BAL-total-over-public-42.5_-105",
@@ -18120,9 +18182,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "20-23 (43)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-27-nfl-LAC@MIA-1h_tt_home-over",
@@ -18164,9 +18228,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "22-20",
+  "units_pl": 0.417
  },
  {
   "id": "2026-12-27-nfl-LAC@MIA-total-over-pin-gap-42.5_-112",
@@ -18185,9 +18251,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. Pinnacle 41.5->43, FD 42.5; also follow_move+pin_move over",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "22-20 (42)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-LAC@MIA-total-over-pin-move-42.5_-112",
@@ -18206,9 +18274,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. pin_move totals, board 17:25Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "22-20 (42)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-LAC@MIA-total-over-public-42.5_-112",
@@ -18227,9 +18297,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "22-20 (42)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NE@NYJ-moneyline-home",
@@ -18248,9 +18320,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -139",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "rule 3 retrace +3.2 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +3.2 (via board); market gate: moneyline has no forward record",
+  "final": "0-34",
+  "units_pl": 0.685
  },
  {
   "id": "2026-12-27-nfl-NE@NYJ-spread-away",
@@ -18269,9 +18343,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "0-34 (away -34)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NE@NYJ-total-over",
@@ -18290,9 +18366,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "0-34 (34)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-moneyline-away",
@@ -18311,9 +18389,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9",
+  "units_pl": 0.556
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-q4_total-under",
@@ -18355,9 +18435,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-total-under",
@@ -18375,9 +18457,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 41",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-total-under-conviction-40.5_-105",
@@ -18396,9 +18480,11 @@
   "driver": "from project doc propwatch-card-2026-12-27-nfl-sunday.md (scheduled run could not push). re-quote of board 41.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.952
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-total-under-conviction-40.5_-108",
@@ -18417,9 +18503,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; Pinnacle 42.5->41 held; FD half point through Pin",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.926
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-total-under-conviction-41.5_-114",
@@ -18438,9 +18526,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 41",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.877
  },
  {
   "id": "2026-12-27-nfl-TB@ATL-total-under-pin-move-40.5_-108",
@@ -18459,9 +18549,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. pin_move totals, board 17:25Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "26-9 (35)",
+  "units_pl": 0.926
  },
  {
   "id": "2026-12-22-nfl-TEN@LV-moneyline-away",
@@ -18479,9 +18571,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 129",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.7",
-  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.7 (via board); market gate: moneyline has no forward record",
+  "final": "10-16",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-nfl-TEN@LV-moneyline-away",
@@ -18499,9 +18593,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 130",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "10-16",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-TEN@LV-moneyline-away",
@@ -18519,9 +18615,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 138",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "10-16",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TEN@LV-2h_total-over",
@@ -18563,9 +18661,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-16",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TEN@LV-moneyline-home",
@@ -18584,9 +18684,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-16",
+  "units_pl": 0.649
  },
  {
   "id": "2026-12-27-nfl-TEN@LV-prop_anytime_td-yes-brock-bowers",
@@ -18605,9 +18707,11 @@
   "driver": "session card 2026-12-27 12:30 ET, lobby 17:22Z, board rebuilt locally 17:25Z. TD price shortened this week; price-move only, td_steam fwd 27-70 -4.8%; +100 -> -120",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Brock Bowers anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TEN@LV-spread-away",
@@ -18626,9 +18730,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-16 (away -6)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-TEN@LV-total-over",
@@ -18647,9 +18753,11 @@
   "driver": "sharp_gap total 44-29 +15.1%; no Pinnacle move; board 20:42Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-16 (26)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-nfl-SF@KC-total-under",
@@ -18667,9 +18775,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin ",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20 (29)",
+  "units_pl": 0.87
  },
  {
   "id": "2026-12-23-nfl-SF@KC-total-under",
@@ -18687,9 +18797,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 47",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20 (29)",
+  "units_pl": 0.862
  },
  {
   "id": "2026-12-26-nfl-SF@KC-moneyline-home",
@@ -18707,9 +18819,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 133",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "9-20",
+  "units_pl": 1.34
  },
  {
   "id": "2026-12-26-nfl-SF@KC-spread-home",
@@ -18727,9 +18841,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 3",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "9-20 (home +11)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-1h_ml-home",
@@ -18771,9 +18887,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-moneyline-home",
@@ -18791,9 +18909,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 135",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": "+0.6",
-  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record",
+  "final": "9-20",
+  "units_pl": 1.36
  },
  {
   "id": "2026-12-27-nfl-SF@KC-moneyline-home-lean-110",
@@ -18812,9 +18932,11 @@
   "driver": "session 16:10 ET. re-quote; justin full method; below Pinnacle",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20",
+  "units_pl": 1.1
  },
  {
   "id": "2026-12-27-nfl-SF@KC-moneyline-home-lean-136",
@@ -18833,9 +18955,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 135",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record",
+  "final": "9-20",
+  "units_pl": 1.36
  },
  {
   "id": "2026-12-27-nfl-SF@KC-prop_anytime_td-yes-george-kittle",
@@ -18854,9 +18978,11 @@
   "driver": "session 16:10 ET. TD price move plus usage (scheme/2026-12-27). +130->+125; TD in 3 straight, 17% targets",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "George Kittle anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-prop_anytime_td-yes-kyle-juszczyk",
@@ -18875,9 +19001,11 @@
   "driver": "session 16:10 ET. TD price move plus usage (scheme/2026-12-27). +1200->+700; TD in 2 straight; longshot",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Kyle Juszczyk anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-prop_anytime_td-yes-travis-kelce",
@@ -18896,9 +19024,11 @@
   "driver": "session 16:10 ET. TD price move plus usage (scheme/2026-12-27). +195->+160; 28% of KC targets each of last 2",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Travis Kelce anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-spread-home",
@@ -18917,9 +19047,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20 (home +11)",
+  "units_pl": 1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-total-over",
@@ -18938,9 +19070,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20 (29)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-SF@KC-total-under",
@@ -18959,9 +19093,11 @@
   "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 47",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "9-20 (29)",
+  "units_pl": 0.862
  },
  {
   "id": "2026-12-23-nfl-JAX@DAL-total-over",

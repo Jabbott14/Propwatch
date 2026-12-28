@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:09Z",
- "graded_games": 122,
+ "generated": "2026-12-28T01:39Z",
+ "graded_games": 130,
  "methods": [
   {
    "name": "pin_move",
@@ -13,15 +13,15 @@
    "key": "total:pin_move",
    "status": "COOLING",
    "fwd": {
-    "n": 66,
-    "rec": "46-20",
-    "units": 21.5,
-    "roi": 32.6,
-    "hit": 69.7,
+    "n": 69,
+    "rec": "48-21",
+    "units": 22.33,
+    "roi": 32.4,
+    "hit": 69.6,
     "breakeven": 52.5,
-    "recent_units": -1.22,
+    "recent_units": -1.18,
     "recent_n": 20,
-    "score": 20.99
+    "score": 21.19
    },
    "back": {
     "n": 27,
@@ -35,26 +35,26 @@
     "score": -2.91
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "2-1",
+    "units": 0.88,
+    "roi": 29.3,
+    "hit": 66.7,
+    "breakeven": 52.0,
+    "recent_units": 0.88,
+    "recent_n": 3,
+    "score": -1.43
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "2-1",
+    "units": 0.88,
+    "roi": 29.3,
+    "hit": 66.7,
+    "breakeven": 52.0,
+    "recent_units": 0.88,
+    "recent_n": 3,
+    "score": -1.43
    },
    "since": {
     "n": 0,
@@ -80,15 +80,15 @@
    "key": "total:follow_move",
    "status": "LEAD",
    "fwd": {
-    "n": 58,
-    "rec": "39-19",
-    "units": 16.29,
-    "roi": 28.1,
-    "hit": 67.2,
+    "n": 62,
+    "rec": "42-20",
+    "units": 18.02,
+    "roi": 29.1,
+    "hit": 67.7,
     "breakeven": 52.5,
-    "recent_units": 0.68,
+    "recent_units": 2.59,
     "recent_n": 20,
-    "score": 16.98
+    "score": 18.12
    },
    "back": {
     "n": 19,
@@ -102,26 +102,26 @@
     "score": -2.45
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 4,
+    "rec": "3-1",
+    "units": 1.74,
+    "roi": 43.5,
+    "hit": 75.0,
+    "breakeven": 52.4,
+    "recent_units": 1.74,
+    "recent_n": 4,
+    "score": 1.15
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 4,
+    "rec": "3-1",
+    "units": 1.74,
+    "roi": 43.5,
+    "hit": 75.0,
+    "breakeven": 52.4,
+    "recent_units": 1.74,
+    "recent_n": 4,
+    "score": 1.15
    },
    "since": {
     "n": 0,
@@ -137,58 +137,58 @@
    "rank": 2
   },
   {
-   "name": "sharp_gap",
+   "name": "rlm",
    "market": "total",
    "atoms": [
-    "sharp_gap"
+    "rlm"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "total:sharp_gap",
+   "key": "total:rlm",
    "status": "LEAD",
    "fwd": {
-    "n": 73,
-    "rec": "44-29",
-    "units": 11.05,
-    "roi": 15.1,
-    "hit": 60.3,
-    "breakeven": 52.3,
-    "recent_units": 6.61,
+    "n": 33,
+    "rec": "22-11",
+    "units": 8.8,
+    "roi": 26.7,
+    "hit": 66.7,
+    "breakeven": 52.5,
+    "recent_units": 2.65,
     "recent_n": 20,
-    "score": 9.42
+    "score": 11.83
    },
    "back": {
-    "n": 43,
-    "rec": "21-22",
-    "units": -2.98,
-    "roi": -6.9,
-    "hit": 48.8,
-    "breakeven": 52.5,
-    "recent_units": 0.98,
-    "recent_n": 20,
-    "score": -5.92
+    "n": 9,
+    "rec": "4-5",
+    "units": -1.44,
+    "roi": -16.0,
+    "hit": 44.4,
+    "breakeven": 52.8,
+    "recent_units": -1.44,
+    "recent_n": 9,
+    "score": -7.16
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
    },
    "since": {
     "n": 0,
@@ -204,58 +204,58 @@
    "rank": 3
   },
   {
-   "name": "rlm",
+   "name": "rlm_quiet",
    "market": "total",
    "atoms": [
-    "rlm"
+    "rlm_quiet"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "total:rlm",
+   "key": "total:rlm_quiet",
    "status": "LEAD",
    "fwd": {
-    "n": 31,
-    "rec": "20-11",
-    "units": 6.98,
-    "roi": 22.5,
-    "hit": 64.5,
+    "n": 30,
+    "rec": "20-10",
+    "units": 8.06,
+    "roi": 26.9,
+    "hit": 66.7,
     "breakeven": 52.5,
-    "recent_units": 2.61,
+    "recent_units": 2.69,
     "recent_n": 20,
-    "score": 9.24
+    "score": 11.19
    },
    "back": {
-    "n": 9,
-    "rec": "4-5",
-    "units": -1.44,
-    "roi": -16.0,
-    "hit": 44.4,
-    "breakeven": 52.8,
-    "recent_units": -1.44,
-    "recent_n": 9,
-    "score": -7.16
+    "n": 7,
+    "rec": "3-4",
+    "units": -1.35,
+    "roi": -19.3,
+    "hit": 42.9,
+    "breakeven": 52.9,
+    "recent_units": -1.35,
+    "recent_n": 7,
+    "score": -7.3
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
    },
    "since": {
     "n": 0,
@@ -269,6 +269,73 @@
     "score": -4.5
    },
    "rank": 4
+  },
+  {
+   "name": "sharp_gap",
+   "market": "total",
+   "atoms": [
+    "sharp_gap"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "total:sharp_gap",
+   "status": "LEAD",
+   "fwd": {
+    "n": 80,
+    "rec": "48-32",
+    "units": 11.7,
+    "roi": 14.6,
+    "hit": 60.0,
+    "breakeven": 52.3,
+    "recent_units": 2.76,
+    "recent_n": 20,
+    "score": 9.41
+   },
+   "back": {
+    "n": 43,
+    "rec": "21-22",
+    "units": -2.98,
+    "roi": -6.9,
+    "hit": 48.8,
+    "breakeven": 52.5,
+    "recent_units": 0.98,
+    "recent_n": 20,
+    "score": -5.92
+   },
+   "taken": {
+    "n": 7,
+    "rec": "3-4",
+    "units": -1.17,
+    "roi": -16.7,
+    "hit": 42.9,
+    "breakeven": 52.2,
+    "recent_units": -1.17,
+    "recent_n": 7,
+    "score": -6.81
+   },
+   "late": {
+    "n": 6,
+    "rec": "3-3",
+    "units": -0.17,
+    "roi": -2.8,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.17,
+    "recent_n": 6,
+    "score": -4.22
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 5
   },
   {
    "name": "consensus_gap",
@@ -335,128 +402,61 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 5
-  },
-  {
-   "name": "pin_value",
-   "market": "total",
-   "atoms": [
-    "pin_value"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "total:pin_value",
-   "status": "LEAD",
-   "fwd": {
-    "n": 34,
-    "rec": "20-14",
-    "units": 3.52,
-    "roi": 10.4,
-    "hit": 58.8,
-    "breakeven": 53.3,
-    "recent_units": 2.49,
-    "recent_n": 20,
-    "score": 3.4
-   },
-   "back": {
-    "n": 23,
-    "rec": "12-11",
-    "units": -0.51,
-    "roi": -2.2,
-    "hit": 52.2,
-    "breakeven": 53.4,
-    "recent_units": -3.03,
-    "recent_n": 20,
-    "score": -3.52
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
    "rank": 6
   },
   {
-   "name": "money_level",
+   "name": "money_moving",
    "market": "total",
    "atoms": [
-    "money_level"
+    "money_moving"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "total:money_level",
-   "status": "COOLING",
+   "key": "total:money_moving",
+   "status": "LEAD",
    "fwd": {
-    "n": 79,
-    "rec": "44-35",
-    "units": 4.91,
-    "roi": 6.2,
-    "hit": 55.7,
-    "breakeven": 52.4,
-    "recent_units": -2.89,
+    "n": 83,
+    "rec": "46-37",
+    "units": 4.47,
+    "roi": 5.4,
+    "hit": 55.4,
+    "breakeven": 52.6,
+    "recent_units": 6.48,
     "recent_n": 20,
-    "score": 3.27
+    "score": 2.76
    },
    "back": {
-    "n": 42,
-    "rec": "23-19",
-    "units": 2.16,
-    "roi": 5.1,
-    "hit": 54.8,
-    "breakeven": 52.1,
-    "recent_units": 5.1,
+    "n": 33,
+    "rec": "15-18",
+    "units": -4.32,
+    "roi": -13.1,
+    "hit": 45.5,
+    "breakeven": 52.4,
+    "recent_units": -2.72,
     "recent_n": 20,
-    "score": 1.13
+    "score": -9.0
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": 1.71,
+    "roi": 21.4,
+    "hit": 62.5,
+    "breakeven": 52.0,
+    "recent_units": 1.71,
+    "recent_n": 8,
+    "score": 0.94
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": 1.71,
+    "roi": 21.4,
+    "hit": 62.5,
+    "breakeven": 52.0,
+    "recent_units": 1.71,
+    "recent_n": 8,
+    "score": 0.94
    },
    "since": {
     "n": 0,
@@ -472,58 +472,58 @@
    "rank": 7
   },
   {
-   "name": "money_moving",
-   "market": "total",
+   "name": "sharp_gap",
+   "market": "spread",
    "atoms": [
-    "money_moving"
+    "sharp_gap"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "total:money_moving",
+   "key": "spread:sharp_gap",
    "status": "LEAD",
    "fwd": {
-    "n": 76,
-    "rec": "42-34",
-    "units": 3.78,
+    "n": 75,
+    "rec": "41-34-2",
+    "units": 3.77,
     "roi": 5.0,
-    "hit": 55.3,
-    "breakeven": 52.6,
-    "recent_units": 2.65,
+    "hit": 54.7,
+    "breakeven": 52.1,
+    "recent_units": 1.89,
     "recent_n": 20,
     "score": 2.3
    },
    "back": {
-    "n": 33,
-    "rec": "15-18",
-    "units": -4.32,
-    "roi": -13.1,
-    "hit": 45.5,
-    "breakeven": 52.4,
-    "recent_units": -2.72,
+    "n": 42,
+    "rec": "17-25",
+    "units": -9.91,
+    "roi": -23.6,
+    "hit": 40.5,
+    "breakeven": 52.5,
+    "recent_units": 0.84,
     "recent_n": 20,
-    "score": -9.0
+    "score": -15.63
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 6,
+    "rec": "4-2-1",
+    "units": 1.84,
+    "roi": 30.6,
+    "hit": 66.7,
+    "breakeven": 51.3,
+    "recent_units": 1.84,
+    "recent_n": 7,
+    "score": 1.35
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 6,
+    "rec": "4-2-1",
+    "units": 1.74,
+    "roi": 29.1,
+    "hit": 66.7,
+    "breakeven": 51.3,
+    "recent_units": 1.75,
+    "recent_n": 7,
+    "score": 1.1
    },
    "since": {
     "n": 0,
@@ -539,58 +539,58 @@
    "rank": 8
   },
   {
-   "name": "sharp_gap",
-   "market": "spread",
+   "name": "money_level",
+   "market": "moneyline",
    "atoms": [
-    "sharp_gap"
+    "money_level"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "spread:sharp_gap",
+   "key": "moneyline:money_level",
    "status": "LEAD",
    "fwd": {
-    "n": 69,
-    "rec": "37-32-1",
-    "units": 2.04,
-    "roi": 3.0,
-    "hit": 53.6,
-    "breakeven": 52.2,
-    "recent_units": 0.84,
+    "n": 86,
+    "rec": "59-27-1",
+    "units": 1.99,
+    "roi": 2.3,
+    "hit": 68.6,
+    "breakeven": 68.6,
+    "recent_units": 3.64,
     "recent_n": 20,
-    "score": 0.7
+    "score": 0.55
    },
    "back": {
     "n": 42,
-    "rec": "17-25",
-    "units": -9.91,
-    "roi": -23.6,
-    "hit": 40.5,
-    "breakeven": 52.5,
-    "recent_units": 0.84,
+    "rec": "35-7",
+    "units": 9.37,
+    "roi": 22.3,
+    "hit": 83.3,
+    "breakeven": 68.7,
+    "recent_units": 4.96,
     "recent_n": 20,
-    "score": -15.63
+    "score": 11.13
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": -0.53,
+    "roi": -6.6,
+    "hit": 62.5,
+    "breakeven": 61.2,
+    "recent_units": -0.53,
+    "recent_n": 8,
+    "score": -4.94
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": -0.5,
+    "roi": -6.3,
+    "hit": 62.5,
+    "breakeven": 60.7,
+    "recent_units": -0.5,
+    "recent_n": 8,
+    "score": -4.87
    },
    "since": {
     "n": 0,
@@ -606,116 +606,127 @@
    "rank": 9
   },
   {
-   "name": "money_level",
-   "market": "moneyline",
-   "atoms": [
-    "money_level"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:money_level",
-   "status": "COOLING",
-   "fwd": {
-    "n": 78,
-    "rec": "53-25-1",
-    "units": 0.46,
-    "roi": 0.6,
-    "hit": 67.9,
-    "breakeven": 69.5,
-    "recent_units": -2.14,
-    "recent_n": 20,
-    "score": -0.82
-   },
-   "back": {
-    "n": 42,
-    "rec": "35-7",
-    "units": 9.37,
-    "roi": 22.3,
-    "hit": 83.3,
-    "breakeven": 68.7,
-    "recent_units": 4.96,
-    "recent_n": 20,
-    "score": 11.13
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 10
-  },
-  {
    "name": "fade_public_65",
-   "market": "spread",
+   "market": "total",
    "atoms": [
     "fade_tix65"
    ],
    "frozen": "2026-12-13",
    "kind": "public",
-   "key": "spread:fade_public_65",
-   "status": "TRIAL",
+   "key": "total:fade_public_65",
+   "status": "LEAD",
    "fwd": {
-    "n": 19,
-    "rec": "13-6",
-    "units": 6.08,
-    "roi": 32.0,
-    "hit": 68.4,
-    "breakeven": 52.2,
-    "recent_units": 6.08,
-    "recent_n": 19,
-    "score": 9.66
+    "n": 37,
+    "rec": "20-17",
+    "units": 1.08,
+    "roi": 2.9,
+    "hit": 54.1,
+    "breakeven": 52.4,
+    "recent_units": 4.69,
+    "recent_n": 20,
+    "score": -0.41
    },
    "back": {
-    "n": 44,
-    "rec": "14-30",
-    "units": -16.98,
-    "roi": -38.6,
-    "hit": 31.8,
-    "breakeven": 52.0,
-    "recent_units": -2.36,
+    "n": 61,
+    "rec": "28-33",
+    "units": -7.71,
+    "roi": -12.6,
+    "hit": 45.9,
+    "breakeven": 52.5,
+    "recent_units": -4.82,
     "recent_n": 20,
-    "score": -24.77
+    "score": -9.95
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 7,
+    "rec": "5-2",
+    "units": 2.63,
+    "roi": 37.5,
+    "hit": 71.4,
+    "breakeven": 52.4,
+    "recent_units": 2.63,
+    "recent_n": 7,
+    "score": 3.45
    },
    "late": {
+    "n": 7,
+    "rec": "5-2",
+    "units": 2.63,
+    "roi": 37.5,
+    "hit": 71.4,
+    "breakeven": 52.4,
+    "recent_units": 2.63,
+    "recent_n": 7,
+    "score": 3.45
+   },
+   "since": {
+    "n": 38,
+    "rec": "18-20",
+    "units": -3.67,
+    "roi": -9.7,
+    "hit": 47.4,
+    "breakeven": 52.3,
+    "recent_units": -4.82,
+    "recent_n": 20,
+    "score": -7.38
+   },
+   "rank": 10
+  },
+  {
+   "name": "money_level",
+   "market": "total",
+   "atoms": [
+    "money_level"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "total:money_level",
+   "status": "COOLING",
+   "fwd": {
+    "n": 87,
+    "rec": "46-41",
+    "units": 0.75,
+    "roi": 0.9,
+    "hit": 52.9,
+    "breakeven": 52.4,
+    "recent_units": -4.78,
+    "recent_n": 20,
+    "score": -0.51
+   },
+   "back": {
+    "n": 42,
+    "rec": "23-19",
+    "units": 2.16,
+    "roi": 5.1,
+    "hit": 54.8,
+    "breakeven": 52.1,
+    "recent_units": 5.1,
+    "recent_n": 20,
+    "score": 1.13
+   },
+   "taken": {
+    "n": 8,
+    "rec": "2-6",
+    "units": -4.1,
+    "roi": -51.2,
+    "hit": 25.0,
+    "breakeven": 52.5,
+    "recent_units": -4.1,
+    "recent_n": 8,
+    "score": -14.33
+   },
+   "late": {
+    "n": 8,
+    "rec": "2-6",
+    "units": -4.1,
+    "roi": -51.2,
+    "hit": 25.0,
+    "breakeven": 52.5,
+    "recent_units": -4.1,
+    "recent_n": 8,
+    "score": -14.33
+   },
+   "since": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -725,73 +736,62 @@
     "recent_units": 0,
     "recent_n": 0,
     "score": -4.5
-   },
-   "since": {
-    "n": 21,
-    "rec": "10-11",
-    "units": -1.41,
-    "roi": -6.7,
-    "hit": 47.6,
-    "breakeven": 51.3,
-    "recent_units": -2.36,
-    "recent_n": 20,
-    "score": -5.4
    },
    "rank": 11
   },
   {
-   "name": "rlm_quiet",
+   "name": "money_delta",
    "market": "total",
    "atoms": [
-    "rlm_quiet"
+    "money_delta"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "total:rlm_quiet",
-   "status": "TRIAL",
+   "key": "total:money_delta",
+   "status": "LEAD",
    "fwd": {
-    "n": 28,
-    "rec": "18-10",
-    "units": 6.24,
-    "roi": 22.3,
-    "hit": 64.3,
-    "breakeven": 52.5,
-    "recent_units": 0.78,
+    "n": 34,
+    "rec": "18-16",
+    "units": 0.29,
+    "roi": 0.9,
+    "hit": 52.9,
+    "breakeven": 52.6,
+    "recent_units": 0.89,
     "recent_n": 20,
-    "score": 8.44
+    "score": -1.65
    },
    "back": {
-    "n": 7,
-    "rec": "3-4",
-    "units": -1.35,
-    "roi": -19.3,
-    "hit": 42.9,
-    "breakeven": 52.9,
-    "recent_units": -1.35,
-    "recent_n": 7,
-    "score": -7.3
+    "n": 11,
+    "rec": "4-7",
+    "units": -3.32,
+    "roi": -30.2,
+    "hit": 36.4,
+    "breakeven": 52.7,
+    "recent_units": -3.32,
+    "recent_n": 11,
+    "score": -11.39
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "3-0",
+    "units": 2.81,
+    "roi": 93.8,
+    "hit": 100.0,
+    "breakeven": 51.6,
+    "recent_units": 2.81,
+    "recent_n": 3,
+    "score": 4.44
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "3-0",
+    "units": 2.81,
+    "roi": 93.8,
+    "hit": 100.0,
+    "breakeven": 51.6,
+    "recent_units": 2.81,
+    "recent_n": 3,
+    "score": 4.44
    },
    "since": {
     "n": 0,
@@ -807,6 +807,73 @@
    "rank": 12
   },
   {
+   "name": "fade_public_65",
+   "market": "spread",
+   "atoms": [
+    "fade_tix65"
+   ],
+   "frozen": "2026-12-13",
+   "kind": "public",
+   "key": "spread:fade_public_65",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 20,
+    "rec": "14-6-1",
+    "units": 7.03,
+    "roi": 35.1,
+    "hit": 70.0,
+    "breakeven": 52.1,
+    "recent_units": 6.07,
+    "recent_n": 20,
+    "score": 11.35
+   },
+   "back": {
+    "n": 44,
+    "rec": "14-30",
+    "units": -16.98,
+    "roi": -38.6,
+    "hit": 31.8,
+    "breakeven": 52.0,
+    "recent_units": -2.36,
+    "recent_n": 20,
+    "score": -24.77
+   },
+   "taken": {
+    "n": 1,
+    "rec": "1-0-1",
+    "units": 0.94,
+    "roi": 94.3,
+    "hit": 100.0,
+    "breakeven": 51.2,
+    "recent_units": 0.94,
+    "recent_n": 2,
+    "score": -1.31
+   },
+   "late": {
+    "n": 1,
+    "rec": "1-0-1",
+    "units": 0.94,
+    "roi": 94.3,
+    "hit": 100.0,
+    "breakeven": 51.2,
+    "recent_units": 0.94,
+    "recent_n": 2,
+    "score": -1.31
+   },
+   "since": {
+    "n": 21,
+    "rec": "10-11",
+    "units": -1.41,
+    "roi": -6.7,
+    "hit": 47.6,
+    "breakeven": 51.3,
+    "recent_units": -2.36,
+    "recent_n": 20,
+    "score": -5.4
+   },
+   "rank": 13
+  },
+  {
    "name": "pin_rlm",
    "market": "total",
    "atoms": [
@@ -817,15 +884,15 @@
    "key": "total:pin_rlm",
    "status": "TRIAL",
    "fwd": {
-    "n": 11,
-    "rec": "8-3",
-    "units": 4.06,
-    "roi": 36.9,
-    "hit": 72.7,
+    "n": 12,
+    "rec": "9-3",
+    "units": 4.98,
+    "roi": 41.5,
+    "hit": 75.0,
     "breakeven": 52.8,
-    "recent_units": 4.06,
-    "recent_n": 11,
-    "score": 6.6
+    "recent_units": 4.98,
+    "recent_n": 12,
+    "score": 8.65
    },
    "back": {
     "n": 4,
@@ -839,93 +906,26 @@
     "score": 0.99
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.93,
+    "roi": 92.6,
+    "hit": 100.0,
+    "breakeven": 51.9,
+    "recent_units": 0.93,
+    "recent_n": 1,
+    "score": -1.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 13
-  },
-  {
-   "name": "money_delta",
-   "market": "moneyline",
-   "atoms": [
-    "money_delta"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:money_delta",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 22,
-    "rec": "8-14",
-    "units": 4.09,
-    "roi": 18.6,
-    "hit": 36.4,
-    "breakeven": 33.0,
-    "recent_units": 2.64,
-    "recent_n": 20,
-    "score": 5.27
-   },
-   "back": {
-    "n": 9,
-    "rec": "4-5",
-    "units": 0.6,
-    "roi": 6.7,
-    "hit": 44.4,
-    "breakeven": 35.5,
-    "recent_units": 0.6,
-    "recent_n": 9,
-    "score": -1.92
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.93,
+    "roi": 92.6,
+    "hit": 100.0,
+    "breakeven": 51.9,
+    "recent_units": 0.93,
+    "recent_n": 1,
+    "score": -1.37
    },
    "since": {
     "n": 0,
@@ -941,73 +941,6 @@
    "rank": 14
   },
   {
-   "name": "old_strong",
-   "market": "moneyline",
-   "atoms": [
-    "core3"
-   ],
-   "frozen": "2026-12-03",
-   "kind": "original rule",
-   "key": "moneyline:old_strong",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 22,
-    "rec": "9-13",
-    "units": 4.05,
-    "roi": 18.4,
-    "hit": 40.9,
-    "breakeven": 34.6,
-    "recent_units": 6.05,
-    "recent_n": 20,
-    "score": 5.19
-   },
-   "back": {
-    "n": 29,
-    "rec": "4-25",
-    "units": -19.38,
-    "roi": -66.8,
-    "hit": 13.8,
-    "breakeven": 33.3,
-    "recent_units": -10.38,
-    "recent_n": 20,
-    "score": -35.14
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 10,
-    "rec": "1-9",
-    "units": -7.28,
-    "roi": -72.8,
-    "hit": 10.0,
-    "breakeven": 30.9,
-    "recent_units": -7.28,
-    "recent_n": 10,
-    "score": -21.58
-   },
-   "rank": 15
-  },
-  {
    "name": "rlm_ratio",
    "market": "total",
    "atoms": [
@@ -1018,15 +951,15 @@
    "key": "total:rlm_ratio",
    "status": "TRIAL",
    "fwd": {
-    "n": 12,
-    "rec": "8-4",
-    "units": 3.06,
-    "roi": 25.5,
-    "hit": 66.7,
+    "n": 14,
+    "rec": "10-4",
+    "units": 4.88,
+    "roi": 34.8,
+    "hit": 71.4,
     "breakeven": 52.7,
-    "recent_units": 3.06,
-    "recent_n": 12,
-    "score": 4.06
+    "recent_units": 4.88,
+    "recent_n": 14,
+    "score": 8.01
    },
    "back": {
     "n": 4,
@@ -1040,26 +973,26 @@
     "score": 0.99
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.93,
+    "roi": 92.6,
+    "hit": 100.0,
+    "breakeven": 51.9,
+    "recent_units": 0.93,
+    "recent_n": 1,
+    "score": -1.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.93,
+    "roi": 92.6,
+    "hit": 100.0,
+    "breakeven": 51.9,
+    "recent_units": 0.93,
+    "recent_n": 1,
+    "score": -1.37
    },
    "since": {
     "n": 0,
@@ -1072,7 +1005,344 @@
     "recent_n": 0,
     "score": -4.5
    },
+   "rank": 15
+  },
+  {
+   "name": "old_strong",
+   "market": "moneyline",
+   "atoms": [
+    "core3"
+   ],
+   "frozen": "2026-12-03",
+   "kind": "original rule",
+   "key": "moneyline:old_strong",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 24,
+    "rec": "10-14",
+    "units": 4.07,
+    "roi": 17.0,
+    "hit": 41.7,
+    "breakeven": 35.6,
+    "recent_units": 1.65,
+    "recent_n": 20,
+    "score": 5.04
+   },
+   "back": {
+    "n": 29,
+    "rec": "4-25",
+    "units": -19.38,
+    "roi": -66.8,
+    "hit": 13.8,
+    "breakeven": 33.3,
+    "recent_units": -10.38,
+    "recent_n": 20,
+    "score": -35.14
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 42.9,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.24,
+    "roi": 12.0,
+    "hit": 50.0,
+    "breakeven": 44.4,
+    "recent_units": 0.24,
+    "recent_n": 2,
+    "score": -3.47
+   },
+   "since": {
+    "n": 10,
+    "rec": "1-9",
+    "units": -7.28,
+    "roi": -72.8,
+    "hit": 10.0,
+    "breakeven": 30.9,
+    "recent_units": -7.28,
+    "recent_n": 10,
+    "score": -21.58
+   },
    "rank": 16
+  },
+  {
+   "name": "money_delta",
+   "market": "moneyline",
+   "atoms": [
+    "money_delta"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:money_delta",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 28,
+    "rec": "11-17",
+    "units": 3.55,
+    "roi": 12.7,
+    "hit": 39.3,
+    "breakeven": 35.7,
+    "recent_units": -0.38,
+    "recent_n": 20,
+    "score": 3.8
+   },
+   "back": {
+    "n": 9,
+    "rec": "4-5",
+    "units": 0.6,
+    "roi": 6.7,
+    "hit": 44.4,
+    "breakeven": 35.5,
+    "recent_units": 0.6,
+    "recent_n": 9,
+    "score": -1.92
+   },
+   "taken": {
+    "n": 5,
+    "rec": "3-2",
+    "units": 0.74,
+    "roi": 14.7,
+    "hit": 60.0,
+    "breakeven": 45.1,
+    "recent_units": 0.74,
+    "recent_n": 5,
+    "score": -1.76
+   },
+   "late": {
+    "n": 5,
+    "rec": "3-2",
+    "units": 0.61,
+    "roi": 12.3,
+    "hit": 60.0,
+    "breakeven": 45.6,
+    "recent_units": 0.61,
+    "recent_n": 5,
+    "score": -2.1
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 17
+  },
+  {
+   "name": "pin_holding",
+   "market": "spread",
+   "atoms": [
+    "pin_move",
+    "pin_hold"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "pinnacle",
+   "key": "spread:pin_holding",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.65,
+    "roi": 53.0,
+    "hit": 80.0,
+    "breakeven": 51.8,
+    "recent_units": 2.65,
+    "recent_n": 6,
+    "score": 3.71
+   },
+   "back": {
+    "n": 65,
+    "rec": "26-39",
+    "units": -15.19,
+    "roi": -23.4,
+    "hit": 40.0,
+    "breakeven": 52.1,
+    "recent_units": -4.64,
+    "recent_n": 20,
+    "score": -17.41
+   },
+   "taken": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.76,
+    "roi": 55.3,
+    "hit": 80.0,
+    "breakeven": 51.5,
+    "recent_units": 2.76,
+    "recent_n": 6,
+    "score": 4.04
+   },
+   "late": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.67,
+    "roi": 53.4,
+    "hit": 80.0,
+    "breakeven": 51.9,
+    "recent_units": 2.67,
+    "recent_n": 6,
+    "score": 3.78
+   },
+   "since": {
+    "n": 51,
+    "rec": "19-32",
+    "units": -14.53,
+    "roi": -28.5,
+    "hit": 37.3,
+    "breakeven": 52.1,
+    "recent_units": -4.64,
+    "recent_n": 20,
+    "score": -19.61
+   },
+   "rank": 18
+  },
+  {
+   "name": "pin_holding",
+   "market": "moneyline",
+   "atoms": [
+    "pin_move",
+    "pin_hold"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "pinnacle",
+   "key": "moneyline:pin_holding",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 4,
+    "rec": "4-0",
+    "units": 2.41,
+    "roi": 60.3,
+    "hit": 100.0,
+    "breakeven": 64.2,
+    "recent_units": 2.41,
+    "recent_n": 4,
+    "score": 3.13
+   },
+   "back": {
+    "n": 56,
+    "rec": "27-29",
+    "units": -11.23,
+    "roi": -20.0,
+    "hit": 48.2,
+    "breakeven": 51.0,
+    "recent_units": -4.19,
+    "recent_n": 20,
+    "score": -14.62
+   },
+   "taken": {
+    "n": 4,
+    "rec": "4-0",
+    "units": 2.83,
+    "roi": 70.8,
+    "hit": 100.0,
+    "breakeven": 61.7,
+    "recent_units": 2.83,
+    "recent_n": 4,
+    "score": 4.36
+   },
+   "late": {
+    "n": 3,
+    "rec": "3-0",
+    "units": 2.06,
+    "roi": 68.7,
+    "hit": 100.0,
+    "breakeven": 62.8,
+    "recent_units": 2.06,
+    "recent_n": 3,
+    "score": 2.16
+   },
+   "since": {
+    "n": 38,
+    "rec": "15-23",
+    "units": -12.34,
+    "roi": -32.5,
+    "hit": 39.5,
+    "breakeven": 48.3,
+    "recent_units": -4.19,
+    "recent_n": 20,
+    "score": -20.13
+   },
+   "rank": 19
+  },
+  {
+   "name": "old_strong",
+   "market": "total",
+   "atoms": [
+    "core3"
+   ],
+   "frozen": "2026-12-03",
+   "kind": "original rule",
+   "key": "total:old_strong",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 20,
+    "rec": "12-8",
+    "units": 2.65,
+    "roi": 13.3,
+    "hit": 60.0,
+    "breakeven": 52.7,
+    "recent_units": 2.65,
+    "recent_n": 20,
+    "score": 2.61
+   },
+   "back": {
+    "n": 22,
+    "rec": "14-8",
+    "units": 4.71,
+    "roi": 21.4,
+    "hit": 63.6,
+    "breakeven": 52.5,
+    "recent_units": 6.71,
+    "recent_n": 20,
+    "score": 6.45
+   },
+   "taken": {
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
+   },
+   "late": {
+    "n": 2,
+    "rec": "2-0",
+    "units": 1.79,
+    "roi": 89.4,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 1.79,
+    "recent_n": 2,
+    "score": 1.37
+   },
+   "since": {
+    "n": 13,
+    "rec": "10-3",
+    "units": 6.15,
+    "roi": 47.3,
+    "hit": 76.9,
+    "breakeven": 52.2,
+    "recent_units": 6.15,
+    "recent_n": 13,
+    "score": 11.16
+   },
+   "rank": 20
   },
   {
    "name": "pin_value",
@@ -1107,6 +1377,211 @@
     "score": -17.81
    },
    "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 33.1,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 23.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 21
+  },
+  {
+   "name": "pin_holding+good_number",
+   "market": "spread",
+   "atoms": [
+    "pin_move",
+    "pin_hold",
+    "fd_ok"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "pinnacle",
+   "key": "spread:pin_holding+good_number",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 4,
+    "rec": "3-1-1",
+    "units": 1.75,
+    "roi": 43.9,
+    "hit": 75.0,
+    "breakeven": 51.6,
+    "recent_units": 1.75,
+    "recent_n": 5,
+    "score": 1.19
+   },
+   "back": {
+    "n": 53,
+    "rec": "22-31",
+    "units": -11.0,
+    "roi": -20.7,
+    "hit": 41.5,
+    "breakeven": 52.3,
+    "recent_units": -2.72,
+    "recent_n": 20,
+    "score": -14.87
+   },
+   "taken": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.76,
+    "roi": 55.3,
+    "hit": 80.0,
+    "breakeven": 51.5,
+    "recent_units": 2.76,
+    "recent_n": 6,
+    "score": 4.04
+   },
+   "late": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.67,
+    "roi": 53.4,
+    "hit": 80.0,
+    "breakeven": 51.9,
+    "recent_units": 2.67,
+    "recent_n": 6,
+    "score": 3.78
+   },
+   "since": {
+    "n": 40,
+    "rec": "16-24",
+    "units": -9.33,
+    "roi": -23.3,
+    "hit": 40.0,
+    "breakeven": 52.3,
+    "recent_units": -2.72,
+    "recent_n": 20,
+    "score": -15.26
+   },
+   "rank": 22
+  },
+  {
+   "name": "public_75",
+   "market": "moneyline",
+   "atoms": [
+    "public75"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "moneyline:public_75",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 6,
+    "rec": "5-1",
+    "units": 1.51,
+    "roi": 25.2,
+    "hit": 83.3,
+    "breakeven": 65.1,
+    "recent_units": 1.51,
+    "recent_n": 6,
+    "score": 0.45
+   },
+   "back": {
+    "n": 102,
+    "rec": "76-26-1",
+    "units": 1.74,
+    "roi": 1.7,
+    "hit": 74.5,
+    "breakeven": 73.4,
+    "recent_units": 0.05,
+    "recent_n": 20,
+    "score": 0.29
+   },
+   "taken": {
+    "n": 6,
+    "rec": "5-1",
+    "units": 1.47,
+    "roi": 24.5,
+    "hit": 83.3,
+    "breakeven": 66.6,
+    "recent_units": 1.47,
+    "recent_n": 6,
+    "score": 0.34
+   },
+   "late": {
+    "n": 6,
+    "rec": "5-1",
+    "units": 1.5,
+    "roi": 25.0,
+    "hit": 83.3,
+    "breakeven": 66.0,
+    "recent_units": 1.5,
+    "recent_n": 6,
+    "score": 0.41
+   },
+   "since": {
+    "n": 66,
+    "rec": "46-20-1",
+    "units": -3.75,
+    "roi": -5.7,
+    "hit": 69.7,
+    "breakeven": 74.0,
+    "recent_units": 0.05,
+    "recent_n": 20,
+    "score": -5.31
+   },
+   "rank": 23
+  },
+  {
+   "name": "justin_quiet_money",
+   "market": "moneyline",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "moneyline:justin_quiet_money",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.02,
+    "roi": 102.0,
+    "hit": 100.0,
+    "breakeven": 49.5,
+    "recent_units": 1.02,
+    "recent_n": 1,
+    "score": -1.06
+   },
+   "back": {
+    "n": 28,
+    "rec": "7-21",
+    "units": -9.99,
+    "roi": -35.7,
+    "hit": 25.0,
+    "breakeven": 34.1,
+    "recent_units": -6.23,
+    "recent_n": 20,
+    "score": -19.55
+   },
+   "taken": {
     "n": 0,
     "rec": "0-0",
     "units": 0.0,
@@ -1129,49 +1604,52 @@
     "score": -4.5
    },
    "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 18,
+    "rec": "4-14",
+    "units": -7.13,
+    "roi": -39.6,
+    "hit": 22.2,
+    "breakeven": 33.0,
+    "recent_units": -7.13,
+    "recent_n": 18,
+    "score": -17.67
    },
-   "rank": 17
+   "rank": 24
   },
   {
-   "name": "old_strong",
-   "market": "total",
+   "name": "justin_quiet_money+pin",
+   "market": "moneyline",
    "atoms": [
-    "core3"
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
    ],
-   "frozen": "2026-12-03",
-   "kind": "original rule",
-   "key": "total:old_strong",
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "moneyline:justin_quiet_money+pin",
    "status": "TRIAL",
    "fwd": {
-    "n": 18,
-    "rec": "10-8",
-    "units": 0.84,
-    "roi": 4.6,
-    "hit": 55.6,
-    "breakeven": 52.8,
-    "recent_units": 0.84,
-    "recent_n": 18,
-    "score": -1.07
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.02,
+    "roi": 102.0,
+    "hit": 100.0,
+    "breakeven": 49.5,
+    "recent_units": 1.02,
+    "recent_n": 1,
+    "score": -1.06
    },
    "back": {
     "n": 22,
-    "rec": "14-8",
-    "units": 4.71,
-    "roi": 21.4,
-    "hit": 63.6,
-    "breakeven": 52.5,
-    "recent_units": 6.71,
+    "rec": "5-17",
+    "units": -10.34,
+    "roi": -47.0,
+    "hit": 22.7,
+    "breakeven": 34.9,
+    "recent_units": -8.34,
     "recent_n": 20,
-    "score": 6.45
+    "score": -22.48
    },
    "taken": {
     "n": 0,
@@ -1196,49 +1674,323 @@
     "score": -4.5
    },
    "since": {
-    "n": 13,
-    "rec": "10-3",
-    "units": 6.15,
-    "roi": 47.3,
-    "hit": 76.9,
-    "breakeven": 52.2,
-    "recent_units": 6.15,
-    "recent_n": 13,
-    "score": 11.16
+    "n": 15,
+    "rec": "3-12",
+    "units": -7.58,
+    "roi": -50.5,
+    "hit": 20.0,
+    "breakeven": 33.8,
+    "recent_units": -7.58,
+    "recent_n": 15,
+    "score": -19.84
    },
-   "rank": 18
+   "rank": 25
   },
   {
-   "name": "old_strong",
-   "market": "spread",
+   "name": "fade_public_60_64",
+   "market": "total",
    "atoms": [
-    "core3"
+    "fade_60_64"
    ],
-   "frozen": "2026-12-03",
-   "kind": "original rule",
-   "key": "spread:old_strong",
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "total:fade_public_60_64",
    "status": "TRIAL",
    "fwd": {
-    "n": 16,
-    "rec": "8-8",
-    "units": -0.38,
-    "roi": -2.4,
-    "hit": 50.0,
-    "breakeven": 51.8,
-    "recent_units": -0.38,
-    "recent_n": 16,
-    "score": -3.77
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.95,
+    "roi": 95.2,
+    "hit": 100.0,
+    "breakeven": 51.2,
+    "recent_units": 0.95,
+    "recent_n": 1,
+    "score": -1.28
+   },
+   "back": {
+    "n": 19,
+    "rec": "7-12",
+    "units": -5.65,
+    "roi": -29.7,
+    "hit": 36.8,
+    "breakeven": 52.6,
+    "recent_units": -5.65,
+    "recent_n": 19,
+    "score": -14.28
+   },
+   "taken": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.95,
+    "roi": 95.2,
+    "hit": 100.0,
+    "breakeven": 51.2,
+    "recent_units": 0.95,
+    "recent_n": 1,
+    "score": -1.28
+   },
+   "late": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.95,
+    "roi": 95.2,
+    "hit": 100.0,
+    "breakeven": 51.2,
+    "recent_units": 0.95,
+    "recent_n": 1,
+    "score": -1.28
+   },
+   "since": {
+    "n": 10,
+    "rec": "2-8",
+    "units": -6.17,
+    "roi": -61.7,
+    "hit": 20.0,
+    "breakeven": 52.6,
+    "recent_units": -6.17,
+    "recent_n": 10,
+    "score": -18.8
+   },
+   "rank": 26
+  },
+  {
+   "name": "justin_quiet_money",
+   "market": "total",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "total:justin_quiet_money",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.89,
+    "roi": 89.3,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 0.89,
+    "recent_n": 1,
+    "score": -1.47
+   },
+   "back": {
+    "n": 27,
+    "rec": "17-10",
+    "units": 5.21,
+    "roi": 19.3,
+    "hit": 63.0,
+    "breakeven": 52.6,
+    "recent_units": 6.52,
+    "recent_n": 20,
+    "score": 6.77
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 19,
+    "rec": "13-6",
+    "units": 5.65,
+    "roi": 29.8,
+    "hit": 68.4,
+    "breakeven": 52.5,
+    "recent_units": 5.65,
+    "recent_n": 19,
+    "score": 8.78
+   },
+   "rank": 27
+  },
+  {
+   "name": "justin_fade+line",
+   "market": "total",
+   "atoms": [
+    "fade60",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "justin",
+   "key": "total:justin_fade+line",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.89,
+    "roi": 89.3,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 0.89,
+    "recent_n": 1,
+    "score": -1.47
+   },
+   "back": {
+    "n": 33,
+    "rec": "19-14",
+    "units": 3.19,
+    "roi": 9.7,
+    "hit": 57.6,
+    "breakeven": 52.5,
+    "recent_units": 0.86,
+    "recent_n": 20,
+    "score": 2.92
+   },
+   "taken": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.86,
+    "roi": 86.2,
+    "hit": 100.0,
+    "breakeven": 53.7,
+    "recent_units": 0.86,
+    "recent_n": 1,
+    "score": -1.57
+   },
+   "late": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.86,
+    "roi": 86.2,
+    "hit": 100.0,
+    "breakeven": 53.7,
+    "recent_units": 0.86,
+    "recent_n": 1,
+    "score": -1.57
+   },
+   "since": {
+    "n": 27,
+    "rec": "17-10",
+    "units": 5.41,
+    "roi": 20.0,
+    "hit": 63.0,
+    "breakeven": 52.4,
+    "recent_units": 0.86,
+    "recent_n": 20,
+    "score": 7.13
+   },
+   "rank": 28
+  },
+  {
+   "name": "fade_public_65_74",
+   "market": "total",
+   "atoms": [
+    "fade_65_74"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "total:fade_public_65_74",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.89,
+    "roi": 89.3,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 0.89,
+    "recent_n": 1,
+    "score": -1.47
+   },
+   "back": {
+    "n": 53,
+    "rec": "27-26",
+    "units": -1.65,
+    "roi": -3.1,
+    "hit": 50.9,
+    "breakeven": 52.5,
+    "recent_units": 2.79,
+    "recent_n": 20,
+    "score": -3.61
+   },
+   "taken": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.86,
+    "roi": 86.2,
+    "hit": 100.0,
+    "breakeven": 53.7,
+    "recent_units": 0.86,
+    "recent_n": 1,
+    "score": -1.57
+   },
+   "late": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.86,
+    "roi": 86.2,
+    "hit": 100.0,
+    "breakeven": 53.7,
+    "recent_units": 0.86,
+    "recent_n": 1,
+    "score": -1.57
+   },
+   "since": {
+    "n": 38,
+    "rec": "20-18",
+    "units": 0.08,
+    "roi": 0.2,
+    "hit": 52.6,
+    "breakeven": 52.5,
+    "recent_units": 2.79,
+    "recent_n": 20,
+    "score": -1.87
+   },
+   "rank": 29
+  },
+  {
+   "name": "justin_quiet_money+pin",
+   "market": "spread",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "spread:justin_quiet_money+pin",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.89,
+    "roi": 89.3,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 0.89,
+    "recent_n": 1,
+    "score": -1.47
    },
    "back": {
     "n": 25,
-    "rec": "4-21-1",
-    "units": -17.19,
-    "roi": -68.7,
-    "hit": 16.0,
-    "breakeven": 51.8,
-    "recent_units": -13.06,
+    "rec": "9-16-1",
+    "units": -7.46,
+    "roi": -29.9,
+    "hit": 36.0,
+    "breakeven": 51.6,
+    "recent_units": -3.46,
     "recent_n": 20,
-    "score": -33.7
+    "score": -16.02
    },
    "taken": {
     "n": 0,
@@ -1263,53 +2015,51 @@
     "score": -4.5
    },
    "since": {
-    "n": 13,
-    "rec": "3-10-1",
-    "units": -7.06,
-    "roi": -54.3,
-    "hit": 23.1,
-    "breakeven": 51.3,
-    "recent_units": -7.06,
-    "recent_n": 14,
-    "score": -19.55
+    "n": 19,
+    "rec": "8-11-1",
+    "units": -3.46,
+    "roi": -18.2,
+    "hit": 42.1,
+    "breakeven": 51.6,
+    "recent_units": -3.46,
+    "recent_n": 20,
+    "score": -9.82
    },
-   "rank": 19
+   "rank": 30
   },
   {
-   "name": "auto_pin_move+money_level+pin_hold",
-   "market": "total",
+   "name": "justin_quiet_money",
+   "market": "spread",
    "atoms": [
-    "pin_move",
-    "money_level",
-    "pin_hold"
+    "low_tix",
+    "sharp_gap",
+    "follow_move"
    ],
-   "sport": "nfl",
-   "kind": "evolved",
-   "frozen": "2026-12-27T17:49",
-   "why": "backtest 25-9, +40.4% (in-sample; best of 1036 combinations tested)",
-   "key": "total:auto_pin_move+money_level+pin_hold",
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "spread:justin_quiet_money",
    "status": "TRIAL",
    "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.89,
+    "roi": 89.3,
+    "hit": 100.0,
+    "breakeven": 52.8,
+    "recent_units": 0.89,
+    "recent_n": 1,
+    "score": -1.47
    },
    "back": {
-    "n": 34,
-    "rec": "25-9",
-    "units": 13.72,
-    "roi": 40.4,
-    "hit": 73.5,
-    "breakeven": 52.5,
-    "recent_units": 8.55,
+    "n": 38,
+    "rec": "14-24-1",
+    "units": -10.85,
+    "roi": -28.5,
+    "hit": 36.8,
+    "breakeven": 51.8,
+    "recent_units": -3.42,
     "recent_n": 20,
-    "score": 19.33
+    "score": -17.94
    },
    "taken": {
     "n": 0,
@@ -1335,16 +2085,284 @@
    },
    "since": {
     "n": 23,
-    "rec": "18-5",
-    "units": 11.27,
-    "roi": 49.0,
-    "hit": 78.3,
-    "breakeven": 52.6,
-    "recent_units": 8.55,
+    "rec": "10-13-1",
+    "units": -3.55,
+    "roi": -15.5,
+    "hit": 43.5,
+    "breakeven": 51.6,
+    "recent_units": -3.42,
     "recent_n": 20,
-    "score": 18.73
+    "score": -9.25
    },
-   "rank": 20
+   "rank": 31
+  },
+  {
+   "name": "public_65",
+   "market": "moneyline",
+   "atoms": [
+    "public65"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "moneyline:public_65",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 7,
+    "rec": "5-2",
+    "units": 0.51,
+    "roi": 7.3,
+    "hit": 71.4,
+    "breakeven": 62.5,
+    "recent_units": 0.51,
+    "recent_n": 7,
+    "score": -2.26
+   },
+   "back": {
+    "n": 112,
+    "rec": "82-30-1",
+    "units": 2.29,
+    "roi": 2.0,
+    "hit": 73.2,
+    "breakeven": 72.0,
+    "recent_units": 0.43,
+    "recent_n": 20,
+    "score": 0.66
+   },
+   "taken": {
+    "n": 7,
+    "rec": "5-2",
+    "units": 0.47,
+    "roi": 6.7,
+    "hit": 71.4,
+    "breakeven": 63.8,
+    "recent_units": 0.47,
+    "recent_n": 7,
+    "score": -2.38
+   },
+   "late": {
+    "n": 7,
+    "rec": "5-2",
+    "units": 0.5,
+    "roi": 7.1,
+    "hit": 71.4,
+    "breakeven": 63.3,
+    "recent_units": 0.5,
+    "recent_n": 7,
+    "score": -2.3
+   },
+   "since": {
+    "n": 72,
+    "rec": "50-22-1",
+    "units": -2.86,
+    "roi": -4.0,
+    "hit": 69.4,
+    "breakeven": 72.8,
+    "recent_units": 0.43,
+    "recent_n": 20,
+    "score": -4.12
+   },
+   "rank": 32
+  },
+  {
+   "name": "pin_rlm",
+   "market": "moneyline",
+   "atoms": [
+    "pin_rlm"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:pin_rlm",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 25,
+    "rec": "8-17",
+    "units": 0.05,
+    "roi": 0.2,
+    "hit": 32.0,
+    "breakeven": 32.2,
+    "recent_units": 5.05,
+    "recent_n": 20,
+    "score": -2.37
+   },
+   "back": {
+    "n": 9,
+    "rec": "2-7",
+    "units": -4.76,
+    "roi": -52.9,
+    "hit": 22.2,
+    "breakeven": 36.2,
+    "recent_units": -4.76,
+    "recent_n": 9,
+    "score": -15.67
+   },
+   "taken": {
+    "n": 2,
+    "rec": "2-0",
+    "units": 2.12,
+    "roi": 105.9,
+    "hit": 100.0,
+    "breakeven": 49.6,
+    "recent_units": 2.12,
+    "recent_n": 2,
+    "score": 2.4
+   },
+   "late": {
+    "n": 2,
+    "rec": "2-0",
+    "units": 2.0,
+    "roi": 99.9,
+    "hit": 100.0,
+    "breakeven": 50.8,
+    "recent_units": 2.0,
+    "recent_n": 2,
+    "score": 2.03
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 33
+  },
+  {
+   "name": "old_strong",
+   "market": "spread",
+   "atoms": [
+    "core3"
+   ],
+   "frozen": "2026-12-03",
+   "kind": "original rule",
+   "key": "spread:old_strong",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 16,
+    "rec": "8-8-1",
+    "units": -0.38,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 51.7,
+    "recent_units": -0.38,
+    "recent_n": 17,
+    "score": -3.77
+   },
+   "back": {
+    "n": 25,
+    "rec": "4-21-1",
+    "units": -17.19,
+    "roi": -68.7,
+    "hit": 16.0,
+    "breakeven": 51.8,
+    "recent_units": -13.06,
+    "recent_n": 20,
+    "score": -33.7
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0-1",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0-1",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
+    "score": -4.5
+   },
+   "since": {
+    "n": 13,
+    "rec": "3-10-1",
+    "units": -7.06,
+    "roi": -54.3,
+    "hit": 23.1,
+    "breakeven": 51.3,
+    "recent_units": -7.06,
+    "recent_n": 14,
+    "score": -19.55
+   },
+   "rank": 34
+  },
+  {
+   "name": "fade_public_75_84",
+   "market": "moneyline",
+   "atoms": [
+    "fade_75_84"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "moneyline:fade_public_75_84",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.02,
+    "roi": 1.0,
+    "hit": 50.0,
+    "breakeven": 46.9,
+    "recent_units": 0.02,
+    "recent_n": 2,
+    "score": -4.16
+   },
+   "back": {
+    "n": 25,
+    "rec": "8-17-1",
+    "units": -5.26,
+    "roi": -21.0,
+    "hit": 32.0,
+    "breakeven": 39.8,
+    "recent_units": -3.78,
+    "recent_n": 20,
+    "score": -12.02
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 42.9,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.24,
+    "roi": 12.0,
+    "hit": 50.0,
+    "breakeven": 44.4,
+    "recent_units": 0.24,
+    "recent_n": 2,
+    "score": -3.47
+   },
+   "since": {
+    "n": 17,
+    "rec": "4-13-1",
+    "units": -6.92,
+    "roi": -40.7,
+    "hit": 23.5,
+    "breakeven": 39.3,
+    "recent_units": -6.92,
+    "recent_n": 18,
+    "score": -17.6
+   },
+   "rank": 35
   },
   {
    "name": "pin_holding",
@@ -1358,15 +2376,15 @@
    "key": "total:pin_holding",
    "status": "TRIAL",
    "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.07,
+    "roi": -3.7,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.07,
+    "recent_n": 2,
+    "score": -4.45
    },
    "back": {
     "n": 69,
@@ -1380,26 +2398,26 @@
     "score": 17.42
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.07,
+    "roi": -3.7,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.07,
+    "recent_n": 2,
+    "score": -4.45
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.07,
+    "roi": -3.7,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.07,
+    "recent_n": 2,
+    "score": -4.45
    },
    "since": {
     "n": 47,
@@ -1412,7 +2430,74 @@
     "recent_n": 20,
     "score": 23.69
    },
-   "rank": 21
+   "rank": 36
+  },
+  {
+   "name": "public_75",
+   "market": "total",
+   "atoms": [
+    "public75"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "total:public_75",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.07,
+    "roi": -3.7,
+    "hit": 50.0,
+    "breakeven": 52.7,
+    "recent_units": -0.07,
+    "recent_n": 2,
+    "score": -4.45
+   },
+   "back": {
+    "n": 42,
+    "rec": "23-19",
+    "units": 1.82,
+    "roi": 4.3,
+    "hit": 54.8,
+    "breakeven": 52.4,
+    "recent_units": 0.87,
+    "recent_n": 20,
+    "score": 0.66
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.4,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
+   },
+   "since": {
+    "n": 34,
+    "rec": "18-16",
+    "units": 0.18,
+    "roi": 0.5,
+    "hit": 52.9,
+    "breakeven": 52.5,
+    "recent_units": 0.87,
+    "recent_n": 20,
+    "score": -1.82
+   },
+   "rank": 37
   },
   {
    "name": "auto_follow_move+money_level",
@@ -1428,14 +2513,14 @@
    "key": "total:auto_follow_move+money_level",
    "status": "TRIAL",
    "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.09,
+    "roi": -4.5,
+    "hit": 50.0,
+    "breakeven": 52.6,
+    "recent_units": -0.09,
+    "recent_n": 2,
     "score": -4.5
    },
    "back": {
@@ -1450,26 +2535,26 @@
     "score": 17.04
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.0,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.0,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
    },
    "since": {
     "n": 28,
@@ -1482,143 +2567,7 @@
     "recent_n": 20,
     "score": 15.22
    },
-   "rank": 22
-  },
-  {
-   "name": "pin_holding+good_number",
-   "market": "total",
-   "atoms": [
-    "pin_move",
-    "pin_hold",
-    "fd_ok"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "pinnacle",
-   "key": "total:pin_holding+good_number",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 58,
-    "rec": "39-19",
-    "units": 15.89,
-    "roi": 27.4,
-    "hit": 67.2,
-    "breakeven": 52.9,
-    "recent_units": 6.44,
-    "recent_n": 20,
-    "score": 16.52
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 40,
-    "rec": "30-10",
-    "units": 16.83,
-    "roi": 42.1,
-    "hit": 75.0,
-    "breakeven": 52.8,
-    "recent_units": 6.44,
-    "recent_n": 20,
-    "score": 22.12
-   },
-   "rank": 23
-  },
-  {
-   "name": "public_75",
-   "market": "spread",
-   "atoms": [
-    "public75"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "public",
-   "key": "spread:public_75",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 26,
-    "rec": "19-7",
-    "units": 10.23,
-    "roi": 39.3,
-    "hit": 73.1,
-    "breakeven": 52.5,
-    "recent_units": 6.64,
-    "recent_n": 20,
-    "score": 15.86
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 18,
-    "rec": "12-6",
-    "units": 4.77,
-    "roi": 26.5,
-    "hit": 66.7,
-    "breakeven": 52.9,
-    "recent_units": 4.77,
-    "recent_n": 18,
-    "score": 7.13
-   },
-   "rank": 24
+   "rank": 38
   },
   {
    "name": "auto_pin_move+money_level+full_limit",
@@ -1635,14 +2584,14 @@
    "key": "total:auto_pin_move+money_level+full_limit",
    "status": "TRIAL",
    "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.09,
+    "roi": -4.5,
+    "hit": 50.0,
+    "breakeven": 52.6,
+    "recent_units": -0.09,
+    "recent_n": 2,
     "score": -4.5
    },
    "back": {
@@ -1657,26 +2606,26 @@
     "score": 15.53
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.0,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.05,
+    "roi": -2.4,
+    "hit": 50.0,
+    "breakeven": 52.0,
+    "recent_units": -0.05,
+    "recent_n": 2,
+    "score": -4.37
    },
    "since": {
     "n": 32,
@@ -1689,7 +2638,7 @@
     "recent_n": 20,
     "score": 13.77
    },
-   "rank": 25
+   "rank": 39
   },
   {
    "name": "with_public_75_84",
@@ -1714,12 +2663,12 @@
    },
    "back": {
     "n": 20,
-    "rec": "14-6",
+    "rec": "14-6-1",
     "units": 6.71,
     "roi": 33.5,
     "hit": 70.0,
-    "breakeven": 52.6,
-    "recent_units": 6.71,
+    "breakeven": 52.7,
+    "recent_units": 5.75,
     "recent_n": 20,
     "score": 10.71
    },
@@ -1747,16 +2696,86 @@
    },
    "since": {
     "n": 14,
-    "rec": "9-5",
+    "rec": "9-5-1",
     "units": 3.07,
     "roi": 21.9,
     "hit": 64.3,
-    "breakeven": 53.1,
+    "breakeven": 53.2,
     "recent_units": 3.07,
-    "recent_n": 14,
+    "recent_n": 15,
     "score": 3.9
    },
-   "rank": 26
+   "rank": 40
+  },
+  {
+   "name": "justin_quiet_money+pin",
+   "market": "total",
+   "atoms": [
+    "low_tix",
+    "sharp_gap",
+    "follow_move",
+    "pin_move"
+   ],
+   "frozen": "2026-12-27T21:15",
+   "kind": "justin",
+   "key": "total:justin_quiet_money+pin",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 25,
+    "rec": "16-9",
+    "units": 5.3,
+    "roi": 21.2,
+    "hit": 64.0,
+    "breakeven": 52.6,
+    "recent_units": 4.61,
+    "recent_n": 20,
+    "score": 7.19
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 17,
+    "rec": "12-5",
+    "units": 5.74,
+    "roi": 33.8,
+    "hit": 70.6,
+    "breakeven": 52.5,
+    "recent_units": 5.74,
+    "recent_n": 17,
+    "score": 9.35
+   },
+   "rank": 41
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -1827,84 +2846,17 @@
     "recent_n": 16,
     "score": 7.79
    },
-   "rank": 27
-  },
-  {
-   "name": "with_public_85_100",
-   "market": "spread",
-   "atoms": [
-    "with_85_100"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "spread:with_public_85_100",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 6,
-    "rec": "5-1",
-    "units": 3.52,
-    "roi": 58.7,
-    "hit": 83.3,
-    "breakeven": 52.4,
-    "recent_units": 3.52,
-    "recent_n": 6,
-    "score": 6.04
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 4,
-    "rec": "3-1",
-    "units": 1.7,
-    "roi": 42.6,
-    "hit": 75.0,
-    "breakeven": 52.4,
-    "recent_units": 1.7,
-    "recent_n": 4,
-    "score": 1.04
-   },
-   "rank": 28
+   "rank": 42
   },
   {
    "name": "with_public_60_64",
-   "market": "total",
+   "market": "spread",
    "atoms": [
     "with_60_64"
    ],
    "frozen": "2026-12-27T19:00",
    "kind": "public",
-   "key": "total:with_public_60_64",
+   "key": "spread:with_public_60_64",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
@@ -1918,15 +2870,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 19,
-    "rec": "12-7",
-    "units": 4.09,
-    "roi": 21.5,
-    "hit": 63.2,
-    "breakeven": 52.1,
-    "recent_units": 4.09,
-    "recent_n": 19,
-    "score": 5.59
+    "n": 20,
+    "rec": "13-7-1",
+    "units": 4.42,
+    "roi": 22.1,
+    "hit": 65.0,
+    "breakeven": 53.2,
+    "recent_units": 5.42,
+    "recent_n": 20,
+    "score": 6.14
    },
    "taken": {
     "n": 0,
@@ -1951,17 +2903,17 @@
     "score": -4.5
    },
    "since": {
-    "n": 10,
-    "rec": "8-2",
-    "units": 5.38,
-    "roi": 53.8,
-    "hit": 80.0,
-    "breakeven": 52.1,
-    "recent_units": 5.38,
-    "recent_n": 10,
-    "score": 10.07
+    "n": 15,
+    "rec": "9-6-1",
+    "units": 1.9,
+    "roi": 12.7,
+    "hit": 60.0,
+    "breakeven": 53.3,
+    "recent_units": 1.9,
+    "recent_n": 16,
+    "score": 1.22
    },
-   "rank": 29
+   "rank": 43
   },
   {
    "name": "justin_fade+line+pin",
@@ -2030,7 +2982,7 @@
     "recent_n": 20,
     "score": 10.16
    },
-   "rank": 30
+   "rank": 44
   },
   {
    "name": "fade_public_50_59",
@@ -2097,141 +3049,7 @@
     "recent_n": 1,
     "score": -1.13
    },
-   "rank": 31
-  },
-  {
-   "name": "public_65",
-   "market": "spread",
-   "atoms": [
-    "public65"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "public",
-   "key": "spread:public_65",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 63,
-    "rec": "36-27",
-    "units": 5.66,
-    "roi": 9.0,
-    "hit": 57.1,
-    "breakeven": 52.6,
-    "recent_units": -8.41,
-    "recent_n": 20,
-    "score": 4.63
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 40,
-    "rec": "17-23",
-    "units": -7.69,
-    "roi": -19.2,
-    "hit": 42.5,
-    "breakeven": 52.9,
-    "recent_units": -8.41,
-    "recent_n": 20,
-    "score": -12.91
-   },
-   "rank": 32
-  },
-  {
-   "name": "with_public_60_64",
-   "market": "spread",
-   "atoms": [
-    "with_60_64"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "spread:with_public_60_64",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 19,
-    "rec": "12-7-1",
-    "units": 3.56,
-    "roi": 18.7,
-    "hit": 63.2,
-    "breakeven": 53.1,
-    "recent_units": 3.56,
-    "recent_n": 20,
-    "score": 4.51
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 14,
-    "rec": "8-6-1",
-    "units": 1.04,
-    "roi": 7.4,
-    "hit": 57.1,
-    "breakeven": 53.2,
-    "recent_units": 1.04,
-    "recent_n": 15,
-    "score": -0.71
-   },
-   "rank": 33
+   "rank": 45
   },
   {
    "name": "with_public_85_100",
@@ -2298,7 +3116,7 @@
     "recent_n": 3,
     "score": -1.85
    },
-   "rank": 34
+   "rank": 46
   },
   {
    "name": "fade_public_60_64",
@@ -2365,85 +3183,17 @@
     "recent_n": 2,
     "score": 6.53
    },
-   "rank": 35
+   "rank": 47
   },
   {
-   "name": "justin_fade+line",
-   "market": "total",
-   "atoms": [
-    "fade60",
-    "follow_move"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "justin",
-   "key": "total:justin_fade+line",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 33,
-    "rec": "19-14",
-    "units": 3.19,
-    "roi": 9.7,
-    "hit": 57.6,
-    "breakeven": 52.5,
-    "recent_units": 0.86,
-    "recent_n": 20,
-    "score": 2.92
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 27,
-    "rec": "17-10",
-    "units": 5.41,
-    "roi": 20.0,
-    "hit": 63.0,
-    "breakeven": 52.4,
-    "recent_units": 0.86,
-    "recent_n": 20,
-    "score": 7.13
-   },
-   "rank": 36
-  },
-  {
-   "name": "fade_public_50_59",
+   "name": "with_public_85_100",
    "market": "spread",
    "atoms": [
-    "fade_50_59"
+    "with_85_100"
    ],
    "frozen": "2026-12-27T19:00",
    "kind": "public",
-   "key": "spread:fade_public_50_59",
+   "key": "spread:with_public_85_100",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
@@ -2457,15 +3207,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 36,
-    "rec": "20-16",
-    "units": 1.93,
-    "roi": 5.4,
-    "hit": 55.6,
-    "breakeven": 52.4,
-    "recent_units": 0.86,
-    "recent_n": 20,
-    "score": 0.88
+    "n": 7,
+    "rec": "5-2",
+    "units": 2.52,
+    "roi": 36.0,
+    "hit": 71.4,
+    "breakeven": 52.5,
+    "recent_units": 2.52,
+    "recent_n": 7,
+    "score": 3.17
    },
    "taken": {
     "n": 0,
@@ -2490,94 +3240,27 @@
     "score": -4.5
    },
    "since": {
-    "n": 22,
-    "rec": "12-10",
-    "units": 0.77,
-    "roi": 3.5,
-    "hit": 54.5,
-    "breakeven": 52.5,
-    "recent_units": 0.86,
-    "recent_n": 20,
-    "score": -1.12
+    "n": 5,
+    "rec": "3-2",
+    "units": 0.7,
+    "roi": 14.1,
+    "hit": 60.0,
+    "breakeven": 52.6,
+    "recent_units": 0.7,
+    "recent_n": 5,
+    "score": -1.84
    },
-   "rank": 37
+   "rank": 48
   },
   {
-   "name": "public_75",
-   "market": "total",
-   "atoms": [
-    "public75"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "public",
-   "key": "total:public_75",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 42,
-    "rec": "23-19",
-    "units": 1.82,
-    "roi": 4.3,
-    "hit": 54.8,
-    "breakeven": 52.4,
-    "recent_units": 0.87,
-    "recent_n": 20,
-    "score": 0.66
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 34,
-    "rec": "18-16",
-    "units": 0.18,
-    "roi": 0.5,
-    "hit": 52.9,
-    "breakeven": 52.5,
-    "recent_units": 0.87,
-    "recent_n": 20,
-    "score": -1.82
-   },
-   "rank": 38
-  },
-  {
-   "name": "public_65",
+   "name": "with_public_85_100",
    "market": "moneyline",
    "atoms": [
-    "public65"
+    "with_85_100"
    ],
-   "frozen": "2026-12-27T18:00",
+   "frozen": "2026-12-27T19:00",
    "kind": "public",
-   "key": "moneyline:public_65",
+   "key": "moneyline:with_public_85_100",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
@@ -2591,15 +3274,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 112,
-    "rec": "82-30-1",
-    "units": 2.29,
-    "roi": 2.0,
-    "hit": 73.2,
-    "breakeven": 72.0,
-    "recent_units": 0.43,
+    "n": 81,
+    "rec": "63-18",
+    "units": 2.24,
+    "roi": 2.8,
+    "hit": 77.8,
+    "breakeven": 76.1,
+    "recent_units": -1.03,
     "recent_n": 20,
-    "score": 0.66
+    "score": 0.8
    },
    "taken": {
     "n": 0,
@@ -2624,17 +3307,17 @@
     "score": -4.5
    },
    "since": {
-    "n": 72,
-    "rec": "50-22-1",
-    "units": -2.86,
-    "roi": -4.0,
-    "hit": 69.4,
-    "breakeven": 72.8,
-    "recent_units": 0.43,
+    "n": 53,
+    "rec": "37-16",
+    "units": -4.99,
+    "roi": -9.4,
+    "hit": 69.8,
+    "breakeven": 76.8,
+    "recent_units": -1.03,
     "recent_n": 20,
-    "score": -4.12
+    "score": -7.64
    },
-   "rank": 39
+   "rank": 49
   },
   {
    "name": "fade_public_65_74",
@@ -2701,476 +3384,7 @@
     "recent_n": 20,
     "score": 18.54
    },
-   "rank": 40
-  },
-  {
-   "name": "public_75",
-   "market": "moneyline",
-   "atoms": [
-    "public75"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "public",
-   "key": "moneyline:public_75",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 102,
-    "rec": "76-26-1",
-    "units": 1.74,
-    "roi": 1.7,
-    "hit": 74.5,
-    "breakeven": 73.4,
-    "recent_units": 0.05,
-    "recent_n": 20,
-    "score": 0.29
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 66,
-    "rec": "46-20-1",
-    "units": -3.75,
-    "roi": -5.7,
-    "hit": 69.7,
-    "breakeven": 74.0,
-    "recent_units": 0.05,
-    "recent_n": 20,
-    "score": -5.31
-   },
-   "rank": 41
-  },
-  {
-   "name": "with_public_85_100",
-   "market": "moneyline",
-   "atoms": [
-    "with_85_100"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "moneyline:with_public_85_100",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 79,
-    "rec": "61-18",
-    "units": 1.54,
-    "roi": 1.9,
-    "hit": 77.2,
-    "breakeven": 76.1,
-    "recent_units": -2.68,
-    "recent_n": 20,
-    "score": 0.17
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 51,
-    "rec": "35-16",
-    "units": -5.69,
-    "roi": -11.2,
-    "hit": 68.6,
-    "breakeven": 76.9,
-    "recent_units": -2.68,
-    "recent_n": 20,
-    "score": -8.69
-   },
-   "rank": 42
-  },
-  {
-   "name": "public_65",
-   "market": "total",
-   "atoms": [
-    "public65"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "public",
-   "key": "total:public_65",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 91,
-    "rec": "48-43",
-    "units": 0.63,
-    "roi": 0.7,
-    "hit": 52.7,
-    "breakeven": 52.3,
-    "recent_units": -2.93,
-    "recent_n": 20,
-    "score": -0.59
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 68,
-    "rec": "35-33",
-    "units": -1.33,
-    "roi": -2.0,
-    "hit": 51.5,
-    "breakeven": 52.3,
-    "recent_units": -2.93,
-    "recent_n": 20,
-    "score": -2.74
-   },
-   "rank": 43
-  },
-  {
-   "name": "with_public_65_74",
-   "market": "moneyline",
-   "atoms": [
-    "with_65_74"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "moneyline:with_public_65_74",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 10,
-    "rec": "6-4",
-    "units": 0.56,
-    "roi": 5.6,
-    "hit": 60.0,
-    "breakeven": 58.2,
-    "recent_units": 0.56,
-    "recent_n": 10,
-    "score": -1.99
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 6,
-    "rec": "4-2",
-    "units": 0.89,
-    "roi": 14.9,
-    "hit": 66.7,
-    "breakeven": 59.1,
-    "recent_units": 0.89,
-    "recent_n": 6,
-    "score": -1.27
-   },
-   "rank": 44
-  },
-  {
-   "name": "with_public_75_84",
-   "market": "moneyline",
-   "atoms": [
-    "with_75_84"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "moneyline:with_public_75_84",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 23,
-    "rec": "15-8-1",
-    "units": 0.2,
-    "roi": 0.9,
-    "hit": 65.2,
-    "breakeven": 64.3,
-    "recent_units": -0.34,
-    "recent_n": 20,
-    "score": -2.17
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 15,
-    "rec": "11-4-1",
-    "units": 1.94,
-    "roi": 12.9,
-    "hit": 73.3,
-    "breakeven": 64.9,
-    "recent_units": 1.94,
-    "recent_n": 16,
-    "score": 1.31
-   },
-   "rank": 45
-  },
-  {
-   "name": "with_public_65_74",
-   "market": "total",
-   "atoms": [
-    "with_65_74"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "total:with_public_65_74",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 49,
-    "rec": "25-24",
-    "units": -1.19,
-    "roi": -2.4,
-    "hit": 51.0,
-    "breakeven": 52.2,
-    "recent_units": -0.9,
-    "recent_n": 20,
-    "score": -3.22
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 34,
-    "rec": "17-17",
-    "units": -1.51,
-    "roi": -4.5,
-    "hit": 50.0,
-    "breakeven": 52.2,
-    "recent_units": -0.9,
-    "recent_n": 20,
-    "score": -4.47
-   },
-   "rank": 46
-  },
-  {
-   "name": "with_public_75_84",
-   "market": "total",
-   "atoms": [
-    "with_75_84"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "total:with_public_75_84",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 37,
-    "rec": "19-18",
-    "units": -0.83,
-    "roi": -2.2,
-    "hit": 51.4,
-    "breakeven": 52.4,
-    "recent_units": 0.87,
-    "recent_n": 20,
-    "score": -3.25
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 31,
-    "rec": "16-15",
-    "units": -0.56,
-    "roi": -1.8,
-    "hit": 51.6,
-    "breakeven": 52.4,
-    "recent_units": 0.87,
-    "recent_n": 20,
-    "score": -3.12
-   },
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "fade_public_50_59",
@@ -3194,15 +3408,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 4,
-    "rec": "2-2",
-    "units": -0.11,
-    "roi": -2.8,
-    "hit": 50.0,
-    "breakeven": 49.0,
-    "recent_units": -0.11,
-    "recent_n": 4,
-    "score": -4.3
+    "n": 5,
+    "rec": "3-2",
+    "units": 0.57,
+    "roi": 11.5,
+    "hit": 60.0,
+    "breakeven": 51.1,
+    "recent_units": 0.57,
+    "recent_n": 5,
+    "score": -2.22
    },
    "taken": {
     "n": 0,
@@ -3227,17 +3441,218 @@
     "score": -4.5
    },
    "since": {
-    "n": 3,
-    "rec": "2-1",
-    "units": 0.89,
-    "roi": 29.6,
-    "hit": 66.7,
-    "breakeven": 49.3,
-    "recent_units": 0.89,
-    "recent_n": 3,
-    "score": -1.4
+    "n": 4,
+    "rec": "3-1",
+    "units": 1.57,
+    "roi": 39.4,
+    "hit": 75.0,
+    "breakeven": 51.8,
+    "recent_units": 1.57,
+    "recent_n": 4,
+    "score": 0.66
    },
-   "rank": 48
+   "rank": 51
+  },
+  {
+   "name": "with_public_75_84",
+   "market": "total",
+   "atoms": [
+    "with_75_84"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "total:with_public_75_84",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 39,
+    "rec": "20-19",
+    "units": -0.9,
+    "roi": -2.3,
+    "hit": 51.3,
+    "breakeven": 52.4,
+    "recent_units": -1.08,
+    "recent_n": 20,
+    "score": -3.26
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 33,
+    "rec": "17-16",
+    "units": -0.63,
+    "roi": -1.9,
+    "hit": 51.5,
+    "breakeven": 52.5,
+    "recent_units": -1.08,
+    "recent_n": 20,
+    "score": -3.14
+   },
+   "rank": 52
+  },
+  {
+   "name": "fade_public_65_74",
+   "market": "moneyline",
+   "atoms": [
+    "fade_65_74"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "moneyline:fade_public_65_74",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 11,
+    "rec": "5-6",
+    "units": -0.22,
+    "roi": -2.0,
+    "hit": 45.5,
+    "breakeven": 46.9,
+    "recent_units": -0.22,
+    "recent_n": 11,
+    "score": -3.83
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 7,
+    "rec": "3-4",
+    "units": -0.64,
+    "roi": -9.2,
+    "hit": 42.9,
+    "breakeven": 46.8,
+    "recent_units": -0.64,
+    "recent_n": 7,
+    "score": -5.38
+   },
+   "rank": 53
+  },
+  {
+   "name": "with_public_65_74",
+   "market": "moneyline",
+   "atoms": [
+    "with_65_74"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "moneyline:with_public_65_74",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "back": {
+    "n": 11,
+    "rec": "6-5",
+    "units": -0.44,
+    "roi": -4.0,
+    "hit": 54.5,
+    "breakeven": 57.2,
+    "recent_units": -0.44,
+    "recent_n": 11,
+    "score": -4.38
+   },
+   "taken": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "late": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "since": {
+    "n": 7,
+    "rec": "4-3",
+    "units": -0.11,
+    "roi": -1.5,
+    "hit": 57.1,
+    "breakeven": 57.4,
+    "recent_units": -0.11,
+    "recent_n": 7,
+    "score": -3.93
+   },
+   "rank": 54
   },
   {
    "name": "consensus_gap",
@@ -3304,141 +3719,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 49
-  },
-  {
-   "name": "with_public_50_59",
-   "market": "moneyline",
-   "atoms": [
-    "with_50_59"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "moneyline:with_public_50_59",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 4,
-    "rec": "2-2",
-    "units": -0.53,
-    "roi": -13.3,
-    "hit": 50.0,
-    "breakeven": 55.0,
-    "recent_units": -0.53,
-    "recent_n": 4,
-    "score": -5.53
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 3,
-    "rec": "1-2",
-    "units": -1.32,
-    "roi": -44.1,
-    "hit": 33.3,
-    "breakeven": 54.7,
-    "recent_units": -1.32,
-    "recent_n": 3,
-    "score": -8.1
-   },
-   "rank": 50
-  },
-  {
-   "name": "fade_public_65_74",
-   "market": "moneyline",
-   "atoms": [
-    "fade_65_74"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "moneyline:fade_public_65_74",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 10,
-    "rec": "4-6",
-    "units": -0.98,
-    "roi": -9.8,
-    "hit": 40.0,
-    "breakeven": 45.9,
-    "recent_units": -0.98,
-    "recent_n": 10,
-    "score": -5.82
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 6,
-    "rec": "2-4",
-    "units": -1.4,
-    "roi": -23.3,
-    "hit": 33.3,
-    "breakeven": 45.1,
-    "recent_units": -1.4,
-    "recent_n": 6,
-    "score": -7.64
-   },
-   "rank": 51
+   "rank": 55
   },
   {
    "name": "fade_public_75_84",
@@ -3462,15 +3743,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 37,
-    "rec": "18-19",
-    "units": -2.7,
-    "roi": -7.3,
-    "hit": 48.6,
+    "n": 39,
+    "rec": "19-20",
+    "units": -2.75,
+    "roi": -7.0,
+    "hit": 48.7,
     "breakeven": 52.3,
-    "recent_units": -2.87,
+    "recent_units": -0.91,
     "recent_n": 20,
-    "score": -6.05
+    "score": -5.94
    },
    "taken": {
     "n": 0,
@@ -3495,94 +3776,27 @@
     "score": -4.5
    },
    "since": {
-    "n": 31,
-    "rec": "15-16",
-    "units": -2.39,
-    "roi": -7.7,
-    "hit": 48.4,
+    "n": 33,
+    "rec": "16-17",
+    "units": -2.44,
+    "roi": -7.4,
+    "hit": 48.5,
     "breakeven": 52.3,
-    "recent_units": -2.87,
+    "recent_units": -0.91,
     "recent_n": 20,
-    "score": -6.13
+    "score": -6.01
    },
-   "rank": 52
+   "rank": 56
   },
   {
-   "name": "fade_public_65_74",
-   "market": "total",
-   "atoms": [
-    "fade_65_74"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "total:fade_public_65_74",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 49,
-    "rec": "24-25",
-    "units": -3.46,
-    "roi": -7.1,
-    "hit": 49.0,
-    "breakeven": 52.6,
-    "recent_units": -1.08,
-    "recent_n": 20,
-    "score": -6.09
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 34,
-    "rec": "17-17",
-    "units": -1.73,
-    "roi": -5.1,
-    "hit": 50.0,
-    "breakeven": 52.5,
-    "recent_units": -1.08,
-    "recent_n": 20,
-    "score": -4.82
-   },
-   "rank": 53
-  },
-  {
-   "name": "fade_public_75_84",
+   "name": "with_public_50_59",
    "market": "moneyline",
    "atoms": [
-    "fade_75_84"
+    "with_50_59"
    ],
    "frozen": "2026-12-27T19:00",
    "kind": "public",
-   "key": "moneyline:fade_public_75_84",
+   "key": "moneyline:with_public_50_59",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
@@ -3596,15 +3810,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 23,
-    "rec": "8-15-1",
-    "units": -3.26,
-    "roi": -14.2,
-    "hit": 34.8,
-    "breakeven": 39.8,
-    "recent_units": -1.78,
-    "recent_n": 20,
-    "score": -8.7
+    "n": 5,
+    "rec": "2-3",
+    "units": -1.53,
+    "roi": -30.6,
+    "hit": 40.0,
+    "breakeven": 52.9,
+    "recent_units": -1.53,
+    "recent_n": 5,
+    "score": -8.23
    },
    "taken": {
     "n": 0,
@@ -3629,17 +3843,17 @@
     "score": -4.5
    },
    "since": {
-    "n": 15,
-    "rec": "4-11-1",
-    "units": -4.92,
-    "roi": -32.8,
-    "hit": 26.7,
-    "breakeven": 39.2,
-    "recent_units": -4.92,
-    "recent_n": 16,
-    "score": -13.93
+    "n": 4,
+    "rec": "1-3",
+    "units": -2.32,
+    "roi": -58.1,
+    "hit": 25.0,
+    "breakeven": 52.2,
+    "recent_units": -2.32,
+    "recent_n": 4,
+    "score": -10.81
    },
-   "rank": 54
+   "rank": 57
   },
   {
    "name": "with_public_60_64",
@@ -3706,7 +3920,7 @@
     "recent_n": 2,
     "score": -10.47
    },
-   "rank": 55
+   "rank": 58
   },
   {
    "name": "with_public_65_74",
@@ -3773,17 +3987,17 @@
     "recent_n": 20,
     "score": -26.56
    },
-   "rank": 56
+   "rank": 59
   },
   {
-   "name": "with_public_50_59",
+   "name": "fade_public_85_100",
    "market": "spread",
    "atoms": [
-    "with_50_59"
+    "fade_85_100"
    ],
    "frozen": "2026-12-27T19:00",
    "kind": "public",
-   "key": "spread:with_public_50_59",
+   "key": "spread:fade_public_85_100",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
@@ -3797,15 +4011,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 36,
-    "rec": "16-20",
-    "units": -5.73,
-    "roi": -15.9,
-    "hit": 44.4,
-    "breakeven": 52.4,
-    "recent_units": -2.89,
-    "recent_n": 20,
-    "score": -10.73
+    "n": 7,
+    "rec": "2-5",
+    "units": -3.16,
+    "roi": -45.2,
+    "hit": 28.6,
+    "breakeven": 52.2,
+    "recent_units": -3.16,
+    "recent_n": 7,
+    "score": -12.2
    },
    "taken": {
     "n": 0,
@@ -3830,17 +4044,17 @@
     "score": -4.5
    },
    "since": {
-    "n": 22,
-    "rec": "10-12",
-    "units": -2.93,
-    "roi": -13.3,
-    "hit": 45.5,
-    "breakeven": 52.2,
-    "recent_units": -2.89,
-    "recent_n": 20,
-    "score": -8.24
+    "n": 5,
+    "rec": "2-3",
+    "units": -1.16,
+    "roi": -23.3,
+    "hit": 40.0,
+    "breakeven": 52.1,
+    "recent_units": -1.16,
+    "recent_n": 5,
+    "score": -7.18
    },
-   "rank": 57
+   "rank": 60
   },
   {
    "name": "justin_fade+line+pin",
@@ -3877,26 +4091,26 @@
     "score": -12.33
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.36,
+    "roi": 136.0,
+    "hit": 100.0,
+    "breakeven": 42.4,
+    "recent_units": 1.36,
+    "recent_n": 1,
+    "score": 0.03
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.24,
+    "roi": 124.0,
+    "hit": 100.0,
+    "breakeven": 44.6,
+    "recent_units": 1.24,
+    "recent_n": 1,
+    "score": -0.35
    },
    "since": {
     "n": 24,
@@ -3909,7 +4123,7 @@
     "recent_n": 20,
     "score": -5.17
    },
-   "rank": 58
+   "rank": 61
   },
   {
    "name": "fade_public_85_100",
@@ -3976,7 +4190,7 @@
     "recent_n": 3,
     "score": -7.52
    },
-   "rank": 59
+   "rank": 62
   },
   {
    "name": "with_public_50_59",
@@ -4043,7 +4257,7 @@
     "recent_n": 1,
     "score": -7.58
    },
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "fade_public_60_64",
@@ -4067,15 +4281,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 19,
-    "rec": "7-12-1",
-    "units": -5.42,
-    "roi": -28.5,
-    "hit": 36.8,
-    "breakeven": 51.6,
-    "recent_units": -5.42,
+    "n": 20,
+    "rec": "7-13-1",
+    "units": -6.42,
+    "roi": -32.1,
+    "hit": 35.0,
+    "breakeven": 51.5,
+    "recent_units": -7.29,
     "recent_n": 20,
-    "score": -13.82
+    "score": -15.55
    },
    "taken": {
     "n": 0,
@@ -4100,286 +4314,84 @@
     "score": -4.5
    },
    "since": {
-    "n": 14,
-    "rec": "6-8-1",
-    "units": -2.29,
-    "roi": -16.4,
-    "hit": 42.9,
-    "breakeven": 51.4,
-    "recent_units": -2.29,
-    "recent_n": 15,
-    "score": -8.28
-   },
-   "rank": 61
-  },
-  {
-   "name": "fade_public_60_64",
-   "market": "total",
-   "atoms": [
-    "fade_60_64"
-   ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "total:fade_public_60_64",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 19,
-    "rec": "7-12",
-    "units": -5.65,
-    "roi": -29.7,
-    "hit": 36.8,
-    "breakeven": 52.6,
-    "recent_units": -5.65,
-    "recent_n": 19,
-    "score": -14.28
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 10,
-    "rec": "2-8",
-    "units": -6.17,
-    "roi": -61.7,
-    "hit": 20.0,
-    "breakeven": 52.6,
-    "recent_units": -6.17,
-    "recent_n": 10,
-    "score": -18.8
-   },
-   "rank": 62
-  },
-  {
-   "name": "pin_holding",
-   "market": "moneyline",
-   "atoms": [
-    "pin_move",
-    "pin_hold"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "pinnacle",
-   "key": "moneyline:pin_holding",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 56,
-    "rec": "27-29",
-    "units": -11.23,
-    "roi": -20.0,
-    "hit": 48.2,
-    "breakeven": 51.0,
-    "recent_units": -4.19,
-    "recent_n": 20,
-    "score": -14.62
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 38,
-    "rec": "15-23",
-    "units": -12.34,
-    "roi": -32.5,
-    "hit": 39.5,
-    "breakeven": 48.3,
-    "recent_units": -4.19,
-    "recent_n": 20,
-    "score": -20.13
-   },
-   "rank": 63
-  },
-  {
-   "name": "pin_holding+good_number",
-   "market": "spread",
-   "atoms": [
-    "pin_move",
-    "pin_hold",
-    "fd_ok"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "pinnacle",
-   "key": "spread:pin_holding+good_number",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 53,
-    "rec": "22-31",
-    "units": -11.0,
-    "roi": -20.7,
-    "hit": 41.5,
-    "breakeven": 52.3,
-    "recent_units": -2.72,
-    "recent_n": 20,
-    "score": -14.87
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 40,
-    "rec": "16-24",
-    "units": -9.33,
-    "roi": -23.3,
+    "n": 15,
+    "rec": "6-9-1",
+    "units": -3.29,
+    "roi": -22.0,
     "hit": 40.0,
-    "breakeven": 52.3,
-    "recent_units": -2.72,
-    "recent_n": 20,
-    "score": -15.26
+    "breakeven": 51.4,
+    "recent_units": -3.29,
+    "recent_n": 16,
+    "score": -10.32
    },
    "rank": 64
   },
   {
-   "name": "fade_public_85_100",
+   "name": "justin_fade+line+pin",
    "market": "spread",
    "atoms": [
-    "fade_85_100"
+    "fade60",
+    "follow_move",
+    "pin_move"
    ],
-   "frozen": "2026-12-27T19:00",
-   "kind": "public",
-   "key": "spread:fade_public_85_100",
+   "frozen": "2026-12-27T18:00",
+   "kind": "justin",
+   "key": "spread:justin_fade+line+pin",
    "status": "TRIAL",
    "fwd": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 50.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "back": {
-    "n": 6,
-    "rec": "1-5",
-    "units": -4.11,
-    "roi": -68.5,
-    "hit": 16.7,
-    "breakeven": 52.3,
-    "recent_units": -4.11,
-    "recent_n": 6,
-    "score": -15.16
+    "n": 26,
+    "rec": "9-17",
+    "units": -8.48,
+    "roi": -32.6,
+    "hit": 34.6,
+    "breakeven": 51.8,
+    "recent_units": -2.48,
+    "recent_n": 20,
+    "score": -17.55
    },
    "taken": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "late": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "since": {
-    "n": 4,
-    "rec": "1-3",
-    "units": -2.11,
-    "roi": -52.7,
-    "hit": 25.0,
-    "breakeven": 52.3,
-    "recent_units": -2.11,
-    "recent_n": 4,
-    "score": -10.17
+    "n": 21,
+    "rec": "9-12",
+    "units": -3.48,
+    "roi": -16.6,
+    "hit": 42.9,
+    "breakeven": 51.7,
+    "recent_units": -2.48,
+    "recent_n": 20,
+    "score": -9.47
    },
    "rank": 65
   },
@@ -4405,15 +4417,15 @@
     "score": -4.5
    },
    "back": {
-    "n": 79,
-    "rec": "18-61",
-    "units": -16.58,
-    "roi": -21.0,
-    "hit": 22.8,
+    "n": 81,
+    "rec": "18-63",
+    "units": -18.58,
+    "roi": -22.9,
+    "hit": 22.2,
     "breakeven": 28.0,
-    "recent_units": 4.61,
+    "recent_units": 2.29,
     "recent_n": 20,
-    "score": -16.45
+    "score": -17.95
    },
    "taken": {
     "n": 0,
@@ -4438,154 +4450,17 @@
     "score": -4.5
    },
    "since": {
-    "n": 51,
-    "rec": "16-35",
-    "units": 4.86,
-    "roi": 9.5,
-    "hit": 31.4,
-    "breakeven": 27.1,
-    "recent_units": 4.61,
+    "n": 53,
+    "rec": "16-37",
+    "units": 2.86,
+    "roi": 5.4,
+    "hit": 30.2,
+    "breakeven": 27.2,
+    "recent_units": 2.29,
     "recent_n": 20,
-    "score": 4.33
+    "score": 1.82
    },
    "rank": 66
-  },
-  {
-   "name": "pin_holding",
-   "market": "spread",
-   "atoms": [
-    "pin_move",
-    "pin_hold"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "pinnacle",
-   "key": "spread:pin_holding",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 65,
-    "rec": "26-39",
-    "units": -15.19,
-    "roi": -23.4,
-    "hit": 40.0,
-    "breakeven": 52.1,
-    "recent_units": -4.64,
-    "recent_n": 20,
-    "score": -17.41
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 51,
-    "rec": "19-32",
-    "units": -14.53,
-    "roi": -28.5,
-    "hit": 37.3,
-    "breakeven": 52.1,
-    "recent_units": -4.64,
-    "recent_n": 20,
-    "score": -19.61
-   },
-   "rank": 67
-  },
-  {
-   "name": "justin_fade+line+pin",
-   "market": "spread",
-   "atoms": [
-    "fade60",
-    "follow_move",
-    "pin_move"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "justin",
-   "key": "spread:justin_fade+line+pin",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 26,
-    "rec": "9-17",
-    "units": -8.48,
-    "roi": -32.6,
-    "hit": 34.6,
-    "breakeven": 51.8,
-    "recent_units": -2.48,
-    "recent_n": 20,
-    "score": -17.55
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 21,
-    "rec": "9-12",
-    "units": -3.48,
-    "roi": -16.6,
-    "hit": 42.9,
-    "breakeven": 51.7,
-    "recent_units": -2.48,
-    "recent_n": 20,
-    "score": -9.47
-   },
-   "rank": 68
   },
   {
    "name": "justin_fade+line",
@@ -4600,13 +4475,13 @@
    "status": "TRIAL",
    "fwd": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 50.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "back": {
@@ -4622,24 +4497,24 @@
    },
    "taken": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "late": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "since": {
@@ -4653,75 +4528,7 @@
     "recent_n": 20,
     "score": -8.71
    },
-   "rank": 69
-  },
-  {
-   "name": "justin_fade+line",
-   "market": "moneyline",
-   "atoms": [
-    "fade60",
-    "follow_move"
-   ],
-   "frozen": "2026-12-27T18:00",
-   "kind": "justin",
-   "key": "moneyline:justin_fade+line",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "back": {
-    "n": 47,
-    "rec": "12-35",
-    "units": -13.33,
-    "roi": -28.4,
-    "hit": 25.5,
-    "breakeven": 33.1,
-    "recent_units": 6.05,
-    "recent_n": 20,
-    "score": -19.06
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 30,
-    "rec": "10-20",
-    "units": -1.23,
-    "roi": -4.1,
-    "hit": 33.3,
-    "breakeven": 32.8,
-    "recent_units": 6.05,
-    "recent_n": 20,
-    "score": -4.3
-   },
-   "rank": 70
+   "rank": 67
   },
   {
    "name": "fade_public_75_84",
@@ -4746,12 +4553,12 @@
    },
    "back": {
     "n": 20,
-    "rec": "6-14",
+    "rec": "6-14-1",
     "units": -8.42,
     "roi": -42.1,
     "hit": 30.0,
-    "breakeven": 52.1,
-    "recent_units": -8.42,
+    "breakeven": 52.0,
+    "recent_units": -7.42,
     "recent_n": 20,
     "score": -19.54
    },
@@ -4779,16 +4586,16 @@
    },
    "since": {
     "n": 14,
-    "rec": "5-9",
+    "rec": "5-9-1",
     "units": -4.2,
     "roi": -30.0,
     "hit": 35.7,
-    "breakeven": 51.6,
+    "breakeven": 51.5,
     "recent_units": -4.2,
-    "recent_n": 14,
+    "recent_n": 15,
     "score": -12.62
    },
-   "rank": 71
+   "rank": 68
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -4806,13 +4613,13 @@
    "status": "TRIAL",
    "fwd": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 50.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "back": {
@@ -4828,24 +4635,24 @@
    },
    "taken": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "late": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "since": {
@@ -4859,7 +4666,7 @@
     "recent_n": 16,
     "score": -16.51
    },
-   "rank": 72
+   "rank": 69
   },
   {
    "name": "pin_holding+good_number",
@@ -4896,26 +4703,26 @@
     "score": -23.86
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "3-0",
+    "units": 2.58,
+    "roi": 86.1,
+    "hit": 100.0,
+    "breakeven": 55.5,
+    "recent_units": 2.58,
+    "recent_n": 3,
+    "score": 3.74
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 0.57,
+    "roi": 57.5,
+    "hit": 100.0,
+    "breakeven": 63.5,
+    "recent_units": 0.57,
+    "recent_n": 1,
+    "score": -2.5
    },
    "since": {
     "n": 22,
@@ -4928,7 +4735,7 @@
     "recent_n": 20,
     "score": -26.23
    },
-   "rank": 73
+   "rank": 70
   },
   {
    "name": "justin_fade+line+pin+limit",
@@ -4967,26 +4774,26 @@
     "score": -30.53
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.36,
+    "roi": 136.0,
+    "hit": 100.0,
+    "breakeven": 42.4,
+    "recent_units": 1.36,
+    "recent_n": 1,
+    "score": 0.03
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.24,
+    "roi": 124.0,
+    "hit": 100.0,
+    "breakeven": 44.6,
+    "recent_units": 1.24,
+    "recent_n": 1,
+    "score": -0.35
    },
    "since": {
     "n": 15,
@@ -4999,74 +4806,684 @@
     "recent_n": 15,
     "score": -27.18
    },
-   "rank": 74
+   "rank": 71
   },
   {
-   "name": "pin_rlm",
-   "market": "moneyline",
+   "name": "fade_public_50_59",
+   "market": "spread",
    "atoms": [
-    "pin_rlm"
+    "fade_50_59"
    ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:pin_rlm",
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "spread:fade_public_50_59",
    "status": "TRIAL",
    "fwd": {
-    "n": 23,
-    "rec": "6-17",
-    "units": -1.73,
-    "roi": -7.5,
-    "hit": 26.1,
-    "breakeven": 30.4,
-    "recent_units": 1.27,
-    "recent_n": 20,
-    "score": -5.81
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.11,
+    "roi": -5.4,
+    "hit": 50.0,
+    "breakeven": 51.4,
+    "recent_units": -0.11,
+    "recent_n": 2,
+    "score": -4.55
    },
    "back": {
-    "n": 9,
-    "rec": "2-7",
-    "units": -4.76,
-    "roi": -52.9,
-    "hit": 22.2,
-    "breakeven": 36.2,
-    "recent_units": -4.76,
-    "recent_n": 9,
-    "score": -15.67
+    "n": 39,
+    "rec": "21-18",
+    "units": 0.81,
+    "roi": 2.1,
+    "hit": 53.8,
+    "breakeven": 52.4,
+    "recent_units": -1.08,
+    "recent_n": 20,
+    "score": -0.78
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
+    "n": 2,
+    "rec": "1-1",
     "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "roi": 0.0,
+    "hit": 50.0,
+    "breakeven": 50.0,
+    "recent_units": 0.0,
+    "recent_n": 2,
+    "score": -4.22
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.09,
+    "roi": -4.5,
+    "hit": 50.0,
+    "breakeven": 51.2,
+    "recent_units": -0.09,
+    "recent_n": 2,
     "score": -4.5
    },
    "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 25,
+    "rec": "13-12",
+    "units": -0.35,
+    "roi": -1.4,
+    "hit": 52.0,
+    "breakeven": 52.6,
+    "recent_units": -1.08,
+    "recent_n": 20,
+    "score": -3.1
+   },
+   "rank": 72
+  },
+  {
+   "name": "with_public_50_59",
+   "market": "spread",
+   "atoms": [
+    "with_50_59"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "spread:with_public_50_59",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.17,
+    "roi": -8.3,
+    "hit": 50.0,
+    "breakeven": 53.2,
+    "recent_units": -0.17,
+    "recent_n": 2,
+    "score": -4.74
+   },
+   "back": {
+    "n": 39,
+    "rec": "18-21",
+    "units": -4.84,
+    "roi": -12.4,
+    "hit": 46.2,
+    "breakeven": 52.3,
+    "recent_units": -0.92,
+    "recent_n": 20,
+    "score": -8.97
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.17,
+    "roi": -8.4,
+    "hit": 50.0,
+    "breakeven": 54.5,
+    "recent_units": -0.17,
+    "recent_n": 2,
+    "score": -4.74
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.17,
+    "roi": -8.4,
+    "hit": 50.0,
+    "breakeven": 53.5,
+    "recent_units": -0.17,
+    "recent_n": 2,
+    "score": -4.74
+   },
+   "since": {
+    "n": 25,
+    "rec": "12-13",
+    "units": -2.04,
+    "roi": -8.2,
+    "hit": 48.0,
+    "breakeven": 52.1,
+    "recent_units": -0.92,
+    "recent_n": 20,
+    "score": -6.16
+   },
+   "rank": 73
+  },
+  {
+   "name": "with_public_75_84",
+   "market": "moneyline",
+   "atoms": [
+    "with_75_84"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "moneyline:with_public_75_84",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.32,
+    "roi": -16.2,
+    "hit": 50.0,
+    "breakeven": 57.1,
+    "recent_units": -0.32,
+    "recent_n": 2,
+    "score": -5.23
+   },
+   "back": {
+    "n": 25,
+    "rec": "17-8-1",
+    "units": 1.34,
+    "roi": 5.4,
+    "hit": 68.0,
+    "breakeven": 64.2,
+    "recent_units": 1.08,
+    "recent_n": 20,
+    "score": -0.02
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.35,
+    "roi": -17.5,
+    "hit": 50.0,
+    "breakeven": 61.2,
+    "recent_units": -0.35,
+    "recent_n": 2,
+    "score": -5.32
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": -0.32,
+    "roi": -16.2,
+    "hit": 50.0,
+    "breakeven": 59.5,
+    "recent_units": -0.32,
+    "recent_n": 2,
+    "score": -5.23
+   },
+   "since": {
+    "n": 17,
+    "rec": "13-4-1",
+    "units": 3.08,
+    "roi": 18.1,
+    "hit": 76.5,
+    "breakeven": 64.7,
+    "recent_units": 3.08,
+    "recent_n": 18,
+    "score": 3.67
+   },
+   "rank": 74
+  },
+  {
+   "name": "auto_pin_move+money_level+pin_hold",
+   "market": "total",
+   "atoms": [
+    "pin_move",
+    "money_level",
+    "pin_hold"
+   ],
+   "sport": "nfl",
+   "kind": "evolved",
+   "frozen": "2026-12-27T17:49",
+   "why": "backtest 25-9, +40.4% (in-sample; best of 1036 combinations tested)",
+   "key": "total:auto_pin_move+money_level+pin_hold",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "back": {
+    "n": 34,
+    "rec": "25-9",
+    "units": 13.72,
+    "roi": 40.4,
+    "hit": 73.5,
+    "breakeven": 52.5,
+    "recent_units": 8.55,
+    "recent_n": 20,
+    "score": 19.33
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "since": {
+    "n": 23,
+    "rec": "18-5",
+    "units": 11.27,
+    "roi": 49.0,
+    "hit": 78.3,
+    "breakeven": 52.6,
+    "recent_units": 8.55,
+    "recent_n": 20,
+    "score": 18.73
    },
    "rank": 75
+  },
+  {
+   "name": "pin_holding+good_number",
+   "market": "total",
+   "atoms": [
+    "pin_move",
+    "pin_hold",
+    "fd_ok"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "pinnacle",
+   "key": "total:pin_holding+good_number",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "back": {
+    "n": 58,
+    "rec": "39-19",
+    "units": 15.89,
+    "roi": 27.4,
+    "hit": 67.2,
+    "breakeven": 52.9,
+    "recent_units": 6.44,
+    "recent_n": 20,
+    "score": 16.52
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "since": {
+    "n": 40,
+    "rec": "30-10",
+    "units": 16.83,
+    "roi": 42.1,
+    "hit": 75.0,
+    "breakeven": 52.8,
+    "recent_units": 6.44,
+    "recent_n": 20,
+    "score": 22.12
+   },
+   "rank": 76
+  },
+  {
+   "name": "public_75",
+   "market": "spread",
+   "atoms": [
+    "public75"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "spread:public_75",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.9,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "back": {
+    "n": 26,
+    "rec": "19-7",
+    "units": 10.23,
+    "roi": 39.3,
+    "hit": 73.1,
+    "breakeven": 52.5,
+    "recent_units": 6.64,
+    "recent_n": 20,
+    "score": 15.86
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "since": {
+    "n": 18,
+    "rec": "12-6",
+    "units": 4.77,
+    "roi": 26.5,
+    "hit": 66.7,
+    "breakeven": 52.9,
+    "recent_units": 4.77,
+    "recent_n": 18,
+    "score": 7.13
+   },
+   "rank": 77
+  },
+  {
+   "name": "with_public_60_64",
+   "market": "total",
+   "atoms": [
+    "with_60_64"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "total:with_public_60_64",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "back": {
+    "n": 19,
+    "rec": "12-7",
+    "units": 4.09,
+    "roi": 21.5,
+    "hit": 63.2,
+    "breakeven": 52.1,
+    "recent_units": 4.09,
+    "recent_n": 19,
+    "score": 5.59
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "since": {
+    "n": 10,
+    "rec": "8-2",
+    "units": 5.38,
+    "roi": 53.8,
+    "hit": 80.0,
+    "breakeven": 52.1,
+    "recent_units": 5.38,
+    "recent_n": 10,
+    "score": 10.07
+   },
+   "rank": 78
+  },
+  {
+   "name": "public_65",
+   "market": "spread",
+   "atoms": [
+    "public65"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "spread:public_65",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.9,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "back": {
+    "n": 63,
+    "rec": "36-27",
+    "units": 5.66,
+    "roi": 9.0,
+    "hit": 57.1,
+    "breakeven": 52.6,
+    "recent_units": -8.41,
+    "recent_n": 20,
+    "score": 4.63
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 53.5,
+    "recent_units": -1.0,
+    "recent_n": 2,
+    "score": -7.58
+   },
+   "since": {
+    "n": 40,
+    "rec": "17-23",
+    "units": -7.69,
+    "roi": -19.2,
+    "hit": 42.5,
+    "breakeven": 52.9,
+    "recent_units": -8.41,
+    "recent_n": 20,
+    "score": -12.91
+   },
+   "rank": 79
+  },
+  {
+   "name": "with_public_65_74",
+   "market": "total",
+   "atoms": [
+    "with_65_74"
+   ],
+   "frozen": "2026-12-27T19:00",
+   "kind": "public",
+   "key": "total:with_public_65_74",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 51.9,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "back": {
+    "n": 53,
+    "rec": "26-27",
+    "units": -3.28,
+    "roi": -6.2,
+    "hit": 49.1,
+    "breakeven": 52.2,
+    "recent_units": -4.65,
+    "recent_n": 20,
+    "score": -5.58
+   },
+   "taken": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 51.0,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "late": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 51.0,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "since": {
+    "n": 38,
+    "rec": "18-20",
+    "units": -3.6,
+    "roi": -9.5,
+    "hit": 47.4,
+    "breakeven": 52.3,
+    "recent_units": -4.65,
+    "recent_n": 20,
+    "score": -7.29
+   },
+   "rank": 80
+  },
+  {
+   "name": "justin_fade+line",
+   "market": "moneyline",
+   "atoms": [
+    "fade60",
+    "follow_move"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "justin",
+   "key": "moneyline:justin_fade+line",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 44.2,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
+   },
+   "back": {
+    "n": 47,
+    "rec": "12-35",
+    "units": -13.33,
+    "roi": -28.4,
+    "hit": 25.5,
+    "breakeven": 33.1,
+    "recent_units": 6.05,
+    "recent_n": 20,
+    "score": -19.06
+   },
+   "taken": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 42.9,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
+   },
+   "late": {
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.24,
+    "roi": 12.0,
+    "hit": 50.0,
+    "breakeven": 44.4,
+    "recent_units": 0.24,
+    "recent_n": 2,
+    "score": -3.47
+   },
+   "since": {
+    "n": 30,
+    "rec": "10-20",
+    "units": -1.23,
+    "roi": -4.1,
+    "hit": 33.3,
+    "breakeven": 32.8,
+    "recent_units": 6.05,
+    "recent_n": 20,
+    "score": -4.3
+   },
+   "rank": 81
   },
   {
    "name": "consensus_gap",
@@ -5133,7 +5550,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 76
+   "rank": 82
   },
   {
    "name": "pin_rlm",
@@ -5200,7 +5617,74 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 77
+   "rank": 83
+  },
+  {
+   "name": "public_65",
+   "market": "total",
+   "atoms": [
+    "public65"
+   ],
+   "frozen": "2026-12-27T18:00",
+   "kind": "public",
+   "key": "total:public_65",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 7,
+    "rec": "2-5",
+    "units": -3.16,
+    "roi": -45.2,
+    "hit": 28.6,
+    "breakeven": 52.7,
+    "recent_units": -3.16,
+    "recent_n": 7,
+    "score": -12.2
+   },
+   "back": {
+    "n": 91,
+    "rec": "48-43",
+    "units": 0.63,
+    "roi": 0.7,
+    "hit": 52.7,
+    "breakeven": 52.3,
+    "recent_units": -2.93,
+    "recent_n": 20,
+    "score": -0.59
+   },
+   "taken": {
+    "n": 7,
+    "rec": "2-5",
+    "units": -3.1,
+    "roi": -44.2,
+    "hit": 28.6,
+    "breakeven": 52.3,
+    "recent_units": -3.1,
+    "recent_n": 7,
+    "score": -12.02
+   },
+   "late": {
+    "n": 7,
+    "rec": "2-5",
+    "units": -3.1,
+    "roi": -44.2,
+    "hit": 28.6,
+    "breakeven": 52.3,
+    "recent_units": -3.1,
+    "recent_n": 7,
+    "score": -12.02
+   },
+   "since": {
+    "n": 68,
+    "rec": "35-33",
+    "units": -1.33,
+    "roi": -2.0,
+    "hit": 51.5,
+    "breakeven": 52.3,
+    "recent_units": -2.93,
+    "recent_n": 20,
+    "score": -2.74
+   },
+   "rank": 84
   },
   {
    "name": "rlm_quiet",
@@ -5214,12 +5698,12 @@
    "status": "TRIAL",
    "fwd": {
     "n": 28,
-    "rec": "11-17-1",
+    "rec": "11-17-2",
     "units": -6.44,
     "roi": -23.0,
     "hit": 39.3,
     "breakeven": 51.5,
-    "recent_units": -4.38,
+    "recent_units": -3.38,
     "recent_n": 20,
     "score": -13.43
    },
@@ -5236,24 +5720,24 @@
    },
    "taken": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "late": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "since": {
@@ -5267,7 +5751,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 78
+   "rank": 85
   },
   {
    "name": "rlm",
@@ -5281,12 +5765,12 @@
    "status": "TRIAL",
    "fwd": {
     "n": 28,
-    "rec": "11-17-1",
+    "rec": "11-17-2",
     "units": -6.44,
     "roi": -23.0,
     "hit": 39.3,
-    "breakeven": 51.6,
-    "recent_units": -4.38,
+    "breakeven": 51.5,
+    "recent_units": -3.38,
     "recent_n": 20,
     "score": -13.43
    },
@@ -5303,24 +5787,24 @@
    },
    "taken": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "late": {
     "n": 0,
-    "rec": "0-0",
+    "rec": "0-0-1",
     "units": 0.0,
     "roi": null,
     "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
+    "breakeven": 51.0,
+    "recent_units": 0.0,
+    "recent_n": 1,
     "score": -4.5
    },
    "since": {
@@ -5334,7 +5818,74 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 79
+   "rank": 86
+  },
+  {
+   "name": "rlm_ratio",
+   "market": "moneyline",
+   "atoms": [
+    "rlm_ratio"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:rlm_ratio",
+   "status": "TRIAL",
+   "fwd": {
+    "n": 18,
+    "rec": "5-13",
+    "units": -5.11,
+    "roi": -28.4,
+    "hit": 27.8,
+    "breakeven": 32.6,
+    "recent_units": -5.11,
+    "recent_n": 18,
+    "score": -13.46
+   },
+   "back": {
+    "n": 10,
+    "rec": "3-7",
+    "units": -2.86,
+    "roi": -28.6,
+    "hit": 30.0,
+    "breakeven": 36.0,
+    "recent_units": -2.86,
+    "recent_n": 10,
+    "score": -10.53
+   },
+   "taken": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.36,
+    "roi": 136.0,
+    "hit": 100.0,
+    "breakeven": 42.4,
+    "recent_units": 1.36,
+    "recent_n": 1,
+    "score": 0.03
+   },
+   "late": {
+    "n": 1,
+    "rec": "1-0",
+    "units": 1.24,
+    "roi": 124.0,
+    "hit": 100.0,
+    "breakeven": 44.6,
+    "recent_units": 1.24,
+    "recent_n": 1,
+    "score": -0.35
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 87
   },
   {
    "name": "rlm_ratio",
@@ -5401,74 +5952,7 @@
     "recent_n": 0,
     "score": -4.5
    },
-   "rank": 80
-  },
-  {
-   "name": "rlm_ratio",
-   "market": "moneyline",
-   "atoms": [
-    "rlm_ratio"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:rlm_ratio",
-   "status": "TRIAL",
-   "fwd": {
-    "n": 17,
-    "rec": "4-13",
-    "units": -6.13,
-    "roi": -36.1,
-    "hit": 23.5,
-    "breakeven": 31.6,
-    "recent_units": -6.13,
-    "recent_n": 17,
-    "score": -15.91
-   },
-   "back": {
-    "n": 10,
-    "rec": "3-7",
-    "units": -2.86,
-    "roi": -28.6,
-    "hit": 30.0,
-    "breakeven": 36.0,
-    "recent_units": -2.86,
-    "recent_n": 10,
-    "score": -10.53
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 81
+   "rank": 88
   },
   {
    "name": "money_moving",
@@ -5481,15 +5965,15 @@
    "key": "moneyline:money_moving",
    "status": "BENCH",
    "fwd": {
-    "n": 72,
-    "rec": "33-39-1",
-    "units": -1.7,
-    "roi": -2.4,
-    "hit": 45.8,
-    "breakeven": 49.8,
-    "recent_units": 9.39,
+    "n": 80,
+    "rec": "38-42-1",
+    "units": -1.22,
+    "roi": -1.5,
+    "hit": 47.5,
+    "breakeven": 49.9,
+    "recent_units": 7.86,
     "recent_n": 20,
-    "score": -2.99
+    "score": -2.33
    },
    "back": {
     "n": 33,
@@ -5503,495 +5987,26 @@
     "score": -15.17
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": 0.02,
+    "roi": 0.3,
+    "hit": 62.5,
+    "breakeven": 54.9,
+    "recent_units": 0.02,
+    "recent_n": 8,
+    "score": -3.49
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 82
-  },
-  {
-   "name": "fade_public_65",
-   "market": "moneyline",
-   "atoms": [
-    "fade_tix65"
-   ],
-   "frozen": "2026-12-13",
-   "kind": "public",
-   "key": "moneyline:fade_public_65",
-   "status": "BENCH",
-   "fwd": {
-    "n": 30,
-    "rec": "9-21-1",
-    "units": -0.99,
-    "roi": -3.3,
-    "hit": 30.0,
-    "breakeven": 31.6,
-    "recent_units": 0.91,
-    "recent_n": 20,
-    "score": -3.9
-   },
-   "back": {
-    "n": 82,
-    "rec": "21-61",
-    "units": -19.83,
-    "roi": -24.2,
-    "hit": 25.6,
-    "breakeven": 32.2,
-    "recent_units": 1.58,
-    "recent_n": 20,
-    "score": -18.91
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 42,
-    "rec": "13-29",
-    "units": -0.47,
-    "roi": -1.1,
-    "hit": 31.0,
-    "breakeven": 31.0,
-    "recent_units": 1.58,
-    "recent_n": 20,
-    "score": -2.53
-   },
-   "rank": 83
-  },
-  {
-   "name": "rlm_quiet",
-   "market": "moneyline",
-   "atoms": [
-    "rlm_quiet"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:rlm_quiet",
-   "status": "BENCH",
-   "fwd": {
-    "n": 30,
-    "rec": "10-20",
-    "units": -1.23,
-    "roi": -4.1,
-    "hit": 33.3,
-    "breakeven": 32.8,
-    "recent_units": 6.05,
-    "recent_n": 20,
-    "score": -4.3
-   },
-   "back": {
-    "n": 17,
-    "rec": "2-15",
-    "units": -12.1,
-    "roi": -71.2,
-    "hit": 11.8,
-    "breakeven": 33.7,
-    "recent_units": -12.1,
-    "recent_n": 17,
-    "score": -28.62
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 84
-  },
-  {
-   "name": "money_delta",
-   "market": "spread",
-   "atoms": [
-    "money_delta"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "spread:money_delta",
-   "status": "BENCH",
-   "fwd": {
-    "n": 30,
-    "rec": "15-15",
-    "units": -1.36,
-    "roi": -4.5,
-    "hit": 50.0,
-    "breakeven": 52.2,
-    "recent_units": 0.97,
-    "recent_n": 20,
-    "score": -4.51
-   },
-   "back": {
-    "n": 17,
-    "rec": "3-14",
-    "units": -11.3,
-    "roi": -66.5,
-    "hit": 17.6,
-    "breakeven": 52.2,
-    "recent_units": -11.3,
-    "recent_n": 17,
-    "score": -26.91
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 85
-  },
-  {
-   "name": "fade_public_65",
-   "market": "total",
-   "atoms": [
-    "fade_tix65"
-   ],
-   "frozen": "2026-12-13",
-   "kind": "public",
-   "key": "total:fade_public_65",
-   "status": "BENCH",
-   "fwd": {
-    "n": 30,
-    "rec": "15-15",
-    "units": -1.58,
-    "roi": -5.3,
-    "hit": 50.0,
-    "breakeven": 52.5,
-    "recent_units": 0.82,
-    "recent_n": 20,
-    "score": -4.89
-   },
-   "back": {
-    "n": 61,
-    "rec": "28-33",
-    "units": -7.71,
-    "roi": -12.6,
-    "hit": 45.9,
-    "breakeven": 52.5,
-    "recent_units": -4.82,
-    "recent_n": 20,
-    "score": -9.95
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 38,
-    "rec": "18-20",
-    "units": -3.67,
-    "roi": -9.7,
-    "hit": 47.4,
-    "breakeven": 52.3,
-    "recent_units": -4.82,
-    "recent_n": 20,
-    "score": -7.38
-   },
-   "rank": 86
-  },
-  {
-   "name": "pin_value",
-   "market": "spread",
-   "atoms": [
-    "pin_value"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "spread:pin_value",
-   "status": "BENCH",
-   "fwd": {
-    "n": 36,
-    "rec": "18-18",
-    "units": -2.09,
-    "roi": -5.8,
-    "hit": 50.0,
-    "breakeven": 53.3,
-    "recent_units": -3.06,
-    "recent_n": 20,
-    "score": -5.22
-   },
-   "back": {
-    "n": 19,
-    "rec": "16-3",
-    "units": 10.95,
-    "roi": 57.6,
-    "hit": 84.2,
-    "breakeven": 53.5,
-    "recent_units": 10.95,
-    "recent_n": 19,
-    "score": 19.59
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 87
-  },
-  {
-   "name": "rlm",
-   "market": "moneyline",
-   "atoms": [
-    "rlm"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "moneyline:rlm",
-   "status": "BENCH",
-   "fwd": {
-    "n": 32,
-    "rec": "10-22",
-    "units": -3.23,
-    "roi": -10.1,
-    "hit": 31.2,
-    "breakeven": 33.4,
-    "recent_units": 6.05,
-    "recent_n": 20,
-    "score": -7.39
-   },
-   "back": {
-    "n": 20,
-    "rec": "4-16",
-    "units": -10.2,
-    "roi": -51.0,
-    "hit": 20.0,
-    "breakeven": 34.5,
-    "recent_units": -10.2,
-    "recent_n": 20,
-    "score": -23.1
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "since": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "rank": 88
-  },
-  {
-   "name": "money_delta",
-   "market": "total",
-   "atoms": [
-    "money_delta"
-   ],
-   "frozen": "2026-11-21",
-   "kind": "signal",
-   "key": "total:money_delta",
-   "status": "BENCH",
-   "fwd": {
-    "n": 30,
-    "rec": "14-16",
-    "units": -3.41,
-    "roi": -11.4,
-    "hit": 46.7,
-    "breakeven": 52.7,
-    "recent_units": -1.14,
-    "recent_n": 20,
-    "score": -7.94
-   },
-   "back": {
-    "n": 11,
-    "rec": "4-7",
-    "units": -3.32,
-    "roi": -30.2,
-    "hit": 36.4,
-    "breakeven": 52.7,
-    "recent_units": -3.32,
-    "recent_n": 11,
-    "score": -11.39
-   },
-   "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
-   },
-   "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 8,
+    "rec": "5-3",
+    "units": 0.61,
+    "roi": 7.7,
+    "hit": 62.5,
+    "breakeven": 50.7,
+    "recent_units": 0.61,
+    "recent_n": 8,
+    "score": -1.93
    },
    "since": {
     "n": 0,
@@ -6007,58 +6022,58 @@
    "rank": 89
   },
   {
-   "name": "sharp_gap",
-   "market": "moneyline",
+   "name": "pin_value",
+   "market": "total",
    "atoms": [
-    "sharp_gap"
+    "pin_value"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "moneyline:sharp_gap",
+   "key": "total:pin_value",
    "status": "BENCH",
    "fwd": {
-    "n": 73,
-    "rec": "28-45-1",
-    "units": -8.24,
-    "roi": -11.3,
-    "hit": 38.4,
-    "breakeven": 43.0,
-    "recent_units": 8.07,
-    "recent_n": 20,
-    "score": -9.31
-   },
-   "back": {
     "n": 40,
     "rec": "21-19",
-    "units": -2.79,
-    "roi": -7.0,
+    "units": -0.58,
+    "roi": -1.5,
     "hit": 52.5,
-    "breakeven": 49.8,
-    "recent_units": -2.38,
+    "breakeven": 53.3,
+    "recent_units": -1.22,
     "recent_n": 20,
-    "score": -5.92
+    "score": -2.76
+   },
+   "back": {
+    "n": 23,
+    "rec": "12-11",
+    "units": -0.51,
+    "roi": -2.2,
+    "hit": 52.2,
+    "breakeven": 53.4,
+    "recent_units": -3.03,
+    "recent_n": 20,
+    "score": -3.52
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 6,
+    "rec": "1-5",
+    "units": -4.14,
+    "roi": -69.0,
+    "hit": 16.7,
+    "breakeven": 53.3,
+    "recent_units": -4.14,
+    "recent_n": 6,
+    "score": -15.24
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 6,
+    "rec": "1-5",
+    "units": -4.14,
+    "roi": -69.0,
+    "hit": 16.7,
+    "breakeven": 53.3,
+    "recent_units": -4.14,
+    "recent_n": 6,
+    "score": -15.24
    },
    "since": {
     "n": 0,
@@ -6074,58 +6089,58 @@
    "rank": 90
   },
   {
-   "name": "follow_move",
+   "name": "rlm_quiet",
    "market": "moneyline",
    "atoms": [
-    "follow_move"
+    "rlm_quiet"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "moneyline:follow_move",
+   "key": "moneyline:rlm_quiet",
    "status": "BENCH",
    "fwd": {
-    "n": 75,
-    "rec": "37-38-1",
-    "units": -8.71,
-    "roi": -11.6,
-    "hit": 49.3,
-    "breakeven": 55.7,
-    "recent_units": -2.45,
+    "n": 31,
+    "rec": "10-21",
+    "units": -2.23,
+    "roi": -7.2,
+    "hit": 32.3,
+    "breakeven": 33.1,
+    "recent_units": 6.05,
     "recent_n": 20,
-    "score": -9.58
+    "score": -5.87
    },
    "back": {
-    "n": 35,
-    "rec": "17-18",
-    "units": -7.12,
-    "roi": -20.4,
-    "hit": 48.6,
-    "breakeven": 50.8,
-    "recent_units": 0.75,
-    "recent_n": 20,
-    "score": -13.04
+    "n": 17,
+    "rec": "2-15",
+    "units": -12.1,
+    "roi": -71.2,
+    "hit": 11.8,
+    "breakeven": 33.7,
+    "recent_units": -12.1,
+    "recent_n": 17,
+    "score": -28.62
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 42.9,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.24,
+    "roi": 12.0,
+    "hit": 50.0,
+    "breakeven": 44.4,
+    "recent_units": 0.24,
+    "recent_n": 2,
+    "score": -3.47
    },
    "since": {
     "n": 0,
@@ -6141,58 +6156,58 @@
    "rank": 91
   },
   {
-   "name": "follow_move",
+   "name": "money_delta",
    "market": "spread",
    "atoms": [
-    "follow_move"
+    "money_delta"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "spread:follow_move",
+   "key": "spread:money_delta",
    "status": "BENCH",
    "fwd": {
-    "n": 63,
-    "rec": "28-35-1",
-    "units": -8.97,
-    "roi": -14.2,
-    "hit": 44.4,
-    "breakeven": 52.0,
-    "recent_units": -4.65,
+    "n": 35,
+    "rec": "17-18-1",
+    "units": -2.59,
+    "roi": -7.4,
+    "hit": 48.6,
+    "breakeven": 52.1,
+    "recent_units": -2.14,
     "recent_n": 20,
-    "score": -11.1
+    "score": -6.06
    },
    "back": {
-    "n": 37,
-    "rec": "16-21",
-    "units": -6.32,
-    "roi": -17.1,
-    "hit": 43.2,
-    "breakeven": 52.0,
-    "recent_units": -2.72,
-    "recent_n": 20,
-    "score": -11.45
+    "n": 17,
+    "rec": "3-14",
+    "units": -11.3,
+    "roi": -66.5,
+    "hit": 17.6,
+    "breakeven": 52.2,
+    "recent_units": -11.3,
+    "recent_n": 17,
+    "score": -26.91
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 5,
+    "rec": "2-3-1",
+    "units": -1.12,
+    "roi": -22.5,
+    "hit": 40.0,
+    "breakeven": 51.2,
+    "recent_units": -1.12,
+    "recent_n": 6,
+    "score": -7.07
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 5,
+    "rec": "2-3-1",
+    "units": -1.21,
+    "roi": -24.3,
+    "hit": 40.0,
+    "breakeven": 51.6,
+    "recent_units": -1.21,
+    "recent_n": 6,
+    "score": -7.33
    },
    "since": {
     "n": 0,
@@ -6208,47 +6223,47 @@
    "rank": 92
   },
   {
-   "name": "money_level",
+   "name": "pin_value",
    "market": "spread",
    "atoms": [
-    "money_level"
+    "pin_value"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "spread:money_level",
+   "key": "spread:pin_value",
    "status": "BENCH",
    "fwd": {
-    "n": 77,
-    "rec": "34-43-1",
-    "units": -12.61,
-    "roi": -16.4,
-    "hit": 44.2,
-    "breakeven": 52.8,
-    "recent_units": -8.65,
+    "n": 37,
+    "rec": "18-19",
+    "units": -3.09,
+    "roi": -8.4,
+    "hit": 48.6,
+    "breakeven": 53.2,
+    "recent_units": -4.89,
     "recent_n": 20,
-    "score": -13.05
+    "score": -6.63
    },
    "back": {
-    "n": 42,
-    "rec": "25-17",
-    "units": 5.63,
-    "roi": 13.4,
-    "hit": 59.5,
-    "breakeven": 52.1,
-    "recent_units": 6.6,
-    "recent_n": 20,
-    "score": 5.94
+    "n": 19,
+    "rec": "16-3",
+    "units": 10.95,
+    "roi": 57.6,
+    "hit": 84.2,
+    "breakeven": 53.5,
+    "recent_units": 10.95,
+    "recent_n": 19,
+    "score": 19.59
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 1,
+    "rec": "0-1",
+    "units": -1.0,
+    "roi": -100.0,
+    "hit": 0.0,
+    "breakeven": 52.8,
+    "recent_units": -1.0,
+    "recent_n": 1,
+    "score": -7.58
    },
    "late": {
     "n": 0,
@@ -6275,58 +6290,58 @@
    "rank": 93
   },
   {
-   "name": "pin_move",
+   "name": "follow_move",
    "market": "moneyline",
    "atoms": [
-    "pin_move"
+    "follow_move"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "moneyline:pin_move",
+   "key": "moneyline:follow_move",
    "status": "BENCH",
    "fwd": {
-    "n": 62,
-    "rec": "26-36",
-    "units": -12.9,
-    "roi": -20.8,
-    "hit": 41.9,
-    "breakeven": 50.0,
-    "recent_units": -5.69,
+    "n": 82,
+    "rec": "43-39-1",
+    "units": -6.16,
+    "roi": -7.5,
+    "hit": 52.4,
+    "breakeven": 56.2,
+    "recent_units": -1.69,
     "recent_n": 20,
-    "score": -15.49
+    "score": -6.71
    },
    "back": {
-    "n": 26,
-    "rec": "15-11",
-    "units": -2.08,
-    "roi": -8.0,
-    "hit": 57.7,
-    "breakeven": 55.6,
-    "recent_units": -1.21,
+    "n": 35,
+    "rec": "17-18",
+    "units": -7.12,
+    "roi": -20.4,
+    "hit": 48.6,
+    "breakeven": 50.8,
+    "recent_units": 0.75,
     "recent_n": 20,
-    "score": -6.12
+    "score": -13.04
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 7,
+    "rec": "6-1",
+    "units": 2.8,
+    "roi": 40.0,
+    "hit": 85.7,
+    "breakeven": 60.7,
+    "recent_units": 2.8,
+    "recent_n": 7,
+    "score": 3.92
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 7,
+    "rec": "6-1",
+    "units": 2.68,
+    "roi": 38.3,
+    "hit": 85.7,
+    "breakeven": 61.1,
+    "recent_units": 2.68,
+    "recent_n": 7,
+    "score": 3.59
    },
    "since": {
     "n": 0,
@@ -6342,58 +6357,58 @@
    "rank": 94
   },
   {
-   "name": "pin_move",
-   "market": "spread",
+   "name": "rlm",
+   "market": "moneyline",
    "atoms": [
-    "pin_move"
+    "rlm"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "spread:pin_move",
+   "key": "moneyline:rlm",
    "status": "BENCH",
    "fwd": {
-    "n": 62,
-    "rec": "25-37",
-    "units": -13.9,
-    "roi": -22.4,
-    "hit": 40.3,
-    "breakeven": 52.1,
-    "recent_units": -4.77,
+    "n": 34,
+    "rec": "11-23",
+    "units": -3.21,
+    "roi": -9.4,
+    "hit": 32.4,
+    "breakeven": 34.2,
+    "recent_units": 1.65,
     "recent_n": 20,
-    "score": -16.57
+    "score": -7.13
    },
    "back": {
-    "n": 18,
-    "rec": "8-10",
-    "units": -2.75,
-    "roi": -15.3,
-    "hit": 44.4,
-    "breakeven": 52.2,
-    "recent_units": -2.75,
-    "recent_n": 18,
-    "score": -8.55
+    "n": 20,
+    "rec": "4-16",
+    "units": -10.2,
+    "roi": -51.0,
+    "hit": 20.0,
+    "breakeven": 34.5,
+    "recent_units": -10.2,
+    "recent_n": 20,
+    "score": -23.1
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.36,
+    "roi": 18.0,
+    "hit": 50.0,
+    "breakeven": 42.9,
+    "recent_units": 0.36,
+    "recent_n": 2,
+    "score": -3.09
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 2,
+    "rec": "1-1",
+    "units": 0.24,
+    "roi": 12.0,
+    "hit": 50.0,
+    "breakeven": 44.4,
+    "recent_units": 0.24,
+    "recent_n": 2,
+    "score": -3.47
    },
    "since": {
     "n": 0,
@@ -6409,58 +6424,58 @@
    "rank": 95
   },
   {
-   "name": "money_moving",
+   "name": "follow_move",
    "market": "spread",
    "atoms": [
-    "money_moving"
+    "follow_move"
    ],
    "frozen": "2026-11-21",
    "kind": "signal",
-   "key": "spread:money_moving",
+   "key": "spread:follow_move",
    "status": "BENCH",
    "fwd": {
-    "n": 73,
-    "rec": "29-44-1",
-    "units": -17.41,
-    "roi": -23.8,
-    "hit": 39.7,
-    "breakeven": 52.3,
-    "recent_units": -4.91,
+    "n": 66,
+    "rec": "31-35-2",
+    "units": -6.18,
+    "roi": -9.4,
+    "hit": 47.0,
+    "breakeven": 51.9,
+    "recent_units": -1.68,
     "recent_n": 20,
-    "score": -18.21
+    "score": -7.85
    },
    "back": {
-    "n": 31,
-    "rec": "10-21",
-    "units": -12.09,
-    "roi": -39.0,
-    "hit": 32.3,
-    "breakeven": 52.2,
-    "recent_units": -6.61,
+    "n": 37,
+    "rec": "16-21",
+    "units": -6.32,
+    "roi": -17.1,
+    "hit": 43.2,
+    "breakeven": 52.0,
+    "recent_units": -2.72,
     "recent_n": 20,
-    "score": -22.03
+    "score": -11.45
    },
    "taken": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 4,
+    "rec": "4-0-1",
+    "units": 3.82,
+    "roi": 95.5,
+    "hit": 100.0,
+    "breakeven": 51.1,
+    "recent_units": 3.82,
+    "recent_n": 5,
+    "score": 7.26
    },
    "late": {
-    "n": 0,
-    "rec": "0-0",
-    "units": 0.0,
-    "roi": null,
-    "hit": null,
-    "breakeven": null,
-    "recent_units": 0,
-    "recent_n": 0,
-    "score": -4.5
+    "n": 3,
+    "rec": "3-0-1",
+    "units": 2.8,
+    "roi": 93.4,
+    "hit": 100.0,
+    "breakeven": 51.5,
+    "recent_units": 2.8,
+    "recent_n": 4,
+    "score": 4.4
    },
    "since": {
     "n": 0,
@@ -6474,30 +6489,411 @@
     "score": -4.5
    },
    "rank": 96
+  },
+  {
+   "name": "fade_public_65",
+   "market": "moneyline",
+   "atoms": [
+    "fade_tix65"
+   ],
+   "frozen": "2026-12-13",
+   "kind": "public",
+   "key": "moneyline:fade_public_65",
+   "status": "BENCH",
+   "fwd": {
+    "n": 37,
+    "rec": "11-26-1",
+    "units": -4.21,
+    "roi": -11.4,
+    "hit": 29.7,
+    "breakeven": 33.4,
+    "recent_units": 0.93,
+    "recent_n": 20,
+    "score": -8.3
+   },
+   "back": {
+    "n": 82,
+    "rec": "21-61",
+    "units": -19.83,
+    "roi": -24.2,
+    "hit": 25.6,
+    "breakeven": 32.2,
+    "recent_units": 1.58,
+    "recent_n": 20,
+    "score": -18.91
+   },
+   "taken": {
+    "n": 7,
+    "rec": "2-5",
+    "units": -2.88,
+    "roi": -41.2,
+    "hit": 28.6,
+    "breakeven": 40.2,
+    "recent_units": -2.88,
+    "recent_n": 7,
+    "score": -11.44
+   },
+   "late": {
+    "n": 7,
+    "rec": "2-5",
+    "units": -3.0,
+    "roi": -42.9,
+    "hit": 28.6,
+    "breakeven": 40.7,
+    "recent_units": -3.0,
+    "recent_n": 7,
+    "score": -11.76
+   },
+   "since": {
+    "n": 42,
+    "rec": "13-29",
+    "units": -0.47,
+    "roi": -1.1,
+    "hit": 31.0,
+    "breakeven": 31.0,
+    "recent_units": 1.58,
+    "recent_n": 20,
+    "score": -2.53
+   },
+   "rank": 97
+  },
+  {
+   "name": "pin_move",
+   "market": "moneyline",
+   "atoms": [
+    "pin_move"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:pin_move",
+   "status": "BENCH",
+   "fwd": {
+    "n": 67,
+    "rec": "31-36",
+    "units": -9.73,
+    "roi": -14.5,
+    "hit": 46.3,
+    "breakeven": 51.0,
+    "recent_units": -1.25,
+    "recent_n": 20,
+    "score": -11.43
+   },
+   "back": {
+    "n": 26,
+    "rec": "15-11",
+    "units": -2.08,
+    "roi": -8.0,
+    "hit": 57.7,
+    "breakeven": 55.6,
+    "recent_units": -1.21,
+    "recent_n": 20,
+    "score": -6.12
+   },
+   "taken": {
+    "n": 6,
+    "rec": "6-0",
+    "units": 4.0,
+    "roi": 66.7,
+    "hit": 100.0,
+    "breakeven": 62.1,
+    "recent_units": 4.0,
+    "recent_n": 6,
+    "score": 7.37
+   },
+   "late": {
+    "n": 5,
+    "rec": "5-0",
+    "units": 3.29,
+    "roi": 65.9,
+    "hit": 100.0,
+    "breakeven": 62.5,
+    "recent_units": 3.29,
+    "recent_n": 5,
+    "score": 5.55
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 98
+  },
+  {
+   "name": "sharp_gap",
+   "market": "moneyline",
+   "atoms": [
+    "sharp_gap"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "moneyline:sharp_gap",
+   "status": "BENCH",
+   "fwd": {
+    "n": 80,
+    "rec": "30-50-1",
+    "units": -11.46,
+    "roi": -14.3,
+    "hit": 37.5,
+    "breakeven": 42.9,
+    "recent_units": 2.96,
+    "recent_n": 20,
+    "score": -11.64
+   },
+   "back": {
+    "n": 40,
+    "rec": "21-19",
+    "units": -2.79,
+    "roi": -7.0,
+    "hit": 52.5,
+    "breakeven": 49.8,
+    "recent_units": -2.38,
+    "recent_n": 20,
+    "score": -5.92
+   },
+   "taken": {
+    "n": 8,
+    "rec": "3-5",
+    "units": -2.23,
+    "roi": -27.9,
+    "hit": 37.5,
+    "breakeven": 42.6,
+    "recent_units": -2.23,
+    "recent_n": 8,
+    "score": -9.43
+   },
+   "late": {
+    "n": 8,
+    "rec": "3-5",
+    "units": -2.33,
+    "roi": -29.1,
+    "hit": 37.5,
+    "breakeven": 42.8,
+    "recent_units": -2.33,
+    "recent_n": 8,
+    "score": -9.67
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 99
+  },
+  {
+   "name": "money_level",
+   "market": "spread",
+   "atoms": [
+    "money_level"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "spread:money_level",
+   "status": "BENCH",
+   "fwd": {
+    "n": 84,
+    "rec": "38-46-2",
+    "units": -11.97,
+    "roi": -14.2,
+    "hit": 45.2,
+    "breakeven": 52.8,
+    "recent_units": -1.91,
+    "recent_n": 20,
+    "score": -11.68
+   },
+   "back": {
+    "n": 42,
+    "rec": "25-17",
+    "units": 5.63,
+    "roi": 13.4,
+    "hit": 59.5,
+    "breakeven": 52.1,
+    "recent_units": 6.6,
+    "recent_n": 20,
+    "score": 5.94
+   },
+   "taken": {
+    "n": 7,
+    "rec": "4-3-1",
+    "units": 0.76,
+    "roi": 10.9,
+    "hit": 57.1,
+    "breakeven": 52.2,
+    "recent_units": 0.76,
+    "recent_n": 8,
+    "score": -1.59
+   },
+   "late": {
+    "n": 6,
+    "rec": "4-2-1",
+    "units": 1.67,
+    "roi": 27.9,
+    "hit": 66.7,
+    "breakeven": 52.4,
+    "recent_units": 1.67,
+    "recent_n": 7,
+    "score": 0.89
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 100
+  },
+  {
+   "name": "pin_move",
+   "market": "spread",
+   "atoms": [
+    "pin_move"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "spread:pin_move",
+   "status": "BENCH",
+   "fwd": {
+    "n": 67,
+    "rec": "29-38-1",
+    "units": -11.25,
+    "roi": -16.8,
+    "hit": 43.3,
+    "breakeven": 52.1,
+    "recent_units": -1.94,
+    "recent_n": 20,
+    "score": -12.99
+   },
+   "back": {
+    "n": 18,
+    "rec": "8-10",
+    "units": -2.75,
+    "roi": -15.3,
+    "hit": 44.4,
+    "breakeven": 52.2,
+    "recent_units": -2.75,
+    "recent_n": 18,
+    "score": -8.55
+   },
+   "taken": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.76,
+    "roi": 55.3,
+    "hit": 80.0,
+    "breakeven": 51.5,
+    "recent_units": 2.76,
+    "recent_n": 6,
+    "score": 4.04
+   },
+   "late": {
+    "n": 5,
+    "rec": "4-1-1",
+    "units": 2.67,
+    "roi": 53.4,
+    "hit": 80.0,
+    "breakeven": 51.9,
+    "recent_units": 2.67,
+    "recent_n": 6,
+    "score": 3.78
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 101
+  },
+  {
+   "name": "money_moving",
+   "market": "spread",
+   "atoms": [
+    "money_moving"
+   ],
+   "frozen": "2026-11-21",
+   "kind": "signal",
+   "key": "spread:money_moving",
+   "status": "BENCH",
+   "fwd": {
+    "n": 80,
+    "rec": "33-47-2",
+    "units": -16.69,
+    "roi": -20.9,
+    "hit": 41.2,
+    "breakeven": 52.2,
+    "recent_units": -1.9,
+    "recent_n": 20,
+    "score": -16.4
+   },
+   "back": {
+    "n": 31,
+    "rec": "10-21",
+    "units": -12.09,
+    "roi": -39.0,
+    "hit": 32.3,
+    "breakeven": 52.2,
+    "recent_units": -6.61,
+    "recent_n": 20,
+    "score": -22.03
+   },
+   "taken": {
+    "n": 7,
+    "rec": "4-3-1",
+    "units": 0.82,
+    "roi": 11.7,
+    "hit": 57.1,
+    "breakeven": 51.5,
+    "recent_units": 0.82,
+    "recent_n": 8,
+    "score": -1.43
+   },
+   "late": {
+    "n": 7,
+    "rec": "4-3-1",
+    "units": 0.73,
+    "roi": 10.4,
+    "hit": 57.1,
+    "breakeven": 51.4,
+    "recent_units": 0.73,
+    "recent_n": 8,
+    "score": -1.68
+   },
+   "since": {
+    "n": 0,
+    "rec": "0-0",
+    "units": 0.0,
+    "roi": null,
+    "hit": null,
+    "breakeven": null,
+    "recent_units": 0,
+    "recent_n": 0,
+    "score": -4.5
+   },
+   "rank": 102
   }
  ],
  "plays": [
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 56.5 (-112)",
-   "methods": [
-    "total:pin_move",
-    "total:follow_move",
-    "total:sharp_gap",
-    "total:money_level",
-    "total:auto_pin_move+money_level+pin_hold",
-    "total:pin_holding",
-    "total:auto_follow_move+money_level",
-    "total:pin_holding+good_number",
-    "total:auto_pin_move+money_level+full_limit",
-    "total:public_65",
-    "total:with_public_65_74"
-   ],
-   "best_status": "COOLING"
-  },
   {
    "kickoff": "2026-12-29T01:15:00.000Z",
    "game": "New York Giants @ Detroit Lions",
@@ -6508,131 +6904,14 @@
     "total:pin_move",
     "total:follow_move",
     "total:sharp_gap",
-    "total:money_level",
     "total:money_moving",
-    "total:auto_pin_move+money_level+pin_hold",
+    "total:money_level",
     "total:pin_holding",
     "total:auto_follow_move+money_level",
-    "total:public_65",
-    "total:with_public_65_74"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 47.5 (-116)",
-   "methods": [
-    "total:follow_move",
-    "total:rlm",
-    "total:pin_value",
-    "total:rlm_quiet",
-    "total:old_strong",
-    "total:justin_fade+line",
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 51.5 (-115)",
-   "methods": [
-    "total:sharp_gap",
-    "total:money_level",
+    "total:auto_pin_move+money_level+pin_hold",
     "total:with_public_60_64"
    ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-29T01:15:00.000Z",
-   "game": "New York Giants @ Detroit Lions",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 50.5 (-115)",
-   "methods": [
-    "total:pin_value",
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 47.5 (-104)",
-   "methods": [
-    "total:money_level",
-    "total:money_moving",
-    "total:public_65",
-    "total:with_public_65_74"
-   ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 51.5 (-105)",
-   "methods": [
-    "total:money_moving",
-    "total:fade_public_60_64"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "spread",
-   "side": "away",
-   "pick": "Tennessee Titans +2.5 (+100)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:fade_public_50_59",
-    "spread:money_delta",
-    "spread:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "spread",
-   "side": "home",
-   "pick": "Kansas City Chiefs +2.5 (-110)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:fade_public_50_59",
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:money_delta",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "spread",
-   "side": "home",
-   "pick": "Dallas Cowboys +3.5 (-120)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:fade_public_50_59",
-    "spread:money_level"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-29T01:15:00.000Z",
@@ -6650,51 +6929,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Las Vegas Raiders ML -148",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:with_public_75_84",
-    "moneyline:sharp_gap",
-    "moneyline:pin_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "San Francisco 49ers ML -146",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:with_public_75_84"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Jacksonville Jaguars ML -180",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:with_public_85_100",
-    "moneyline:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-29T01:15:00.000Z",
    "game": "New York Giants @ Detroit Lions",
    "market": "moneyline",
@@ -6702,80 +6936,12 @@
    "pick": "Detroit Lions ML -295",
    "methods": [
     "moneyline:money_level",
-    "moneyline:public_65",
     "moneyline:public_75",
+    "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:money_moving"
    ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Kansas City Chiefs ML +124",
-   "methods": [
-    "moneyline:money_delta",
-    "moneyline:old_strong",
-    "moneyline:fade_public_75_84",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:pin_holding",
-    "moneyline:justin_fade+line",
-    "moneyline:justin_fade+line+pin+limit",
-    "moneyline:pin_rlm",
-    "moneyline:rlm_ratio",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:sharp_gap",
-    "moneyline:follow_move",
-    "moneyline:pin_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Tennessee Titans ML +126",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:fade_public_75_84",
-    "moneyline:justin_fade+line",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:follow_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Dallas Cowboys ML +152",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:pin_holding",
-    "moneyline:fade_public_85_100",
-    "moneyline:justin_fade+line",
-    "moneyline:justin_fade+line+pin+limit",
-    "moneyline:pin_rlm",
-    "moneyline:rlm_ratio",
-    "moneyline:fade_public_65",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:sharp_gap",
-    "moneyline:follow_move",
-    "moneyline:pin_move"
-   ],
-   "best_status": "TRIAL"
+   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-29T01:15:00.000Z",
@@ -6785,15 +6951,27 @@
    "pick": "New York Giants ML +240",
    "methods": [
     "moneyline:old_strong",
-    "moneyline:pin_value",
+    "moneyline:justin_quiet_money",
     "moneyline:fade_public_85_100",
     "moneyline:justin_fade+line",
     "moneyline:rlm_ratio",
-    "moneyline:fade_public_65",
     "moneyline:rlm_quiet",
+    "moneyline:follow_move",
     "moneyline:rlm",
-    "moneyline:sharp_gap",
-    "moneyline:follow_move"
+    "moneyline:fade_public_65",
+    "moneyline:sharp_gap"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-29T01:15:00.000Z",
+   "game": "New York Giants @ Detroit Lions",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 50.5 (-115)",
+   "methods": [
+    "total:fade_public_60_64",
+    "total:pin_value"
    ],
    "best_status": "TRIAL"
   },
@@ -6813,52 +6991,6 @@
     "spread:money_delta",
     "spread:follow_move",
     "spread:pin_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 56.5 (-108)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-27T21:05:00.000Z",
-   "game": "Tennessee Titans @ Las Vegas Raiders",
-   "market": "spread",
-   "side": "home",
-   "pick": "Las Vegas Raiders -2.5 (-120)",
-   "methods": [
-    "spread:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-27T21:25:00.000Z",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "market": "spread",
-   "side": "away",
-   "pick": "San Francisco 49ers -2.5 (-110)",
-   "methods": [
-    "spread:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-28T01:20:00.000Z",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "market": "spread",
-   "side": "away",
-   "pick": "Jacksonville Jaguars -3.5 (+100)",
-   "methods": [
-    "spread:with_public_50_59",
-    "spread:money_moving"
    ],
    "best_status": "TRIAL"
   }

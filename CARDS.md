@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T00:55Z
+Generated 2026-12-28T01:39Z
 
 ```
 
@@ -30,101 +30,37 @@ Generated 2026-12-28T00:55Z
   LEAN                             277-270  +2.62u  ROI +0.5%  hit 50.6%  n=547
 
 #### NFL
--- NFL — distinct plays (first entry per game/market/side; 104 re-quotes folded) --
-  total                            19-19  -1.89u  ROI -5.0%  hit 50.0%  n=38
-  spread                           18-16  +0.29u  ROI +0.8%  hit 52.9%  n=34
-  moneyline                        14-23  +1.61u  ROI +4.3%  hit 37.8%  n=37
+-- NFL — distinct plays (first entry per game/market/side; 134 re-quotes folded) --
+  total                            23-25  -4.21u  ROI -8.8%  hit 47.9%  n=48
+  spread                           21-19-2  +0.03u  ROI +0.1%  hit 52.5%  n=40
+  moneyline                        22-28  +1.71u  ROI +3.4%  hit 44.0%  n=50
   half/quarter/team total          13-14-1  -1.03u  ROI -3.8%  hit 48.1%  n=27
-  player prop                      6-10  -4.62u  ROI -28.9%  hit 37.5%  n=16
-  td scorer                        9-8  +3.40u  ROI +20.0%  hit 52.9%  n=17
-  CONVICTION                       9-9  -0.71u  ROI -3.9%  hit 50.0%  n=18
-  LEAN                             55-67-1  +0.79u  ROI +0.6%  hit 45.1%  n=122
-  PIN-GAP                          18-19  -4.42u  ROI -11.9%  hit 48.6%  n=37
+  player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17
+  td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23
+  CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
+  LEAN                             59-81-2  -9.55u  ROI -6.8%  hit 42.1%  n=140
+  PIN-GAP                          21-20  -3.06u  ROI -7.5%  hit 51.2%  n=41
+  PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
+  PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
 
 == NFL — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            37-32  +1.30u  ROI +1.9%  hit 53.6%  n=69  (break-even ~52.4%)
-  spread                           32-31  -1.80u  ROI -2.9%  hit 50.8%  n=63  (break-even ~52.4%)
-  moneyline                        30-51  +2.58u  ROI +3.2%  hit 37.0%  n=81  (break-even ~varies by price)
+  total                            49-41  +3.21u  ROI +3.6%  hit 54.4%  n=90  (break-even ~52.4%)
+  spread                           37-35-5  -1.15u  ROI -1.6%  hit 51.4%  n=72  (break-even ~52.4%)
+  moneyline                        43-64  -0.17u  ROI -0.2%  hit 40.2%  n=107  (break-even ~varies by price)
   half/quarter/team total          13-14-1  -1.03u  ROI -3.8%  hit 48.1%  n=27  (break-even ~52.4%)
-  player prop                      6-10  -4.62u  ROI -28.9%  hit 37.5%  n=16  (break-even ~52.4%)
-  td scorer                        9-8  +3.40u  ROI +20.0%  hit 52.9%  n=17  (break-even ~varies by price)
+  player prop                      6-11  -5.62u  ROI -33.0%  hit 35.3%  n=17  (break-even ~52.4%)
+  td scorer                        9-14  -2.60u  ROI -11.3%  hit 39.1%  n=23  (break-even ~varies by price)
 -- NFL — by group --
-  CONVICTION                       20-19  -0.81u  ROI -2.1%  hit 51.3%  n=39
-  LEAN                             79-102-1  +2.59u  ROI +1.4%  hit 43.6%  n=181
-  PIN-GAP                          28-25  -1.95u  ROI -3.7%  hit 52.8%  n=53
+  CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
+  LEAN                             88-125-5  -11.25u  ROI -5.3%  hit 41.3%  n=213
+  PIN-GAP                          32-27  -0.68u  ROI -1.2%  hit 54.2%  n=59
+  PIN-MOVE                         2-1  +0.88u  ROI +29.3%  hit 66.7%  n=3
+  PUBLIC                           7-7-1  -2.63u  ROI -18.8%  hit 50.0%  n=14
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 105
-  2026-12-27T18:00  PIN-GAP    2026-12-24-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -162
-  2026-12-27T18:00  PIN-GAP    2026-12-26-nfl-NE@NYJ-spread-home              New York Jets -2.5 (-120)
-  2026-12-27T18:00  PIN-GAP    2026-12-27-nfl-ARI@NO-spread-home              New Orleans Saints -7 (-110)
-  2026-12-27T18:00  PIN-GAP    2026-12-27-nfl-ARI@NO-spread-home-pin-gap--7_-110 New Orleans Saints -7 (-110)
-  2026-12-27T18:00  PIN-GAP    2026-12-27-nfl-LAC@MIA-total-over              Over 42.5 (-108)
-  2026-12-27T18:00  LEAN       2026-12-22-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +136
-  2026-12-27T18:00  LEAN       2026-12-23-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +176
-  2026-12-27T18:00  LEAN       2026-12-24-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +130
-  2026-12-27T18:00  LEAN       2026-12-24-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-110)
-  2026-12-27T18:00  LEAN       2026-12-24-nfl-LAC@MIA-moneyline-home          Miami Dolphins ML +180
-  2026-12-27T18:00  LEAN       2026-12-24-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
-  2026-12-27T18:00  LEAN       2026-12-24-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +130
-  2026-12-27T18:00  LEAN       2026-12-25-nfl-CLE@BAL-moneyline-home          Baltimore Ravens ML -158
-  2026-12-27T18:00  LEAN       2026-12-26-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +132
-  2026-12-27T18:00  LEAN       2026-12-26-nfl-TB@ATL-moneyline-home           Atlanta Falcons ML +138
-  2026-12-27T18:00  CONVICTION 2026-12-26-nfl-TB@ATL-total-under              Under 41.5 (-110)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-ARI@NO-moneyline-home           New Orleans Saints ML -405
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-ARI@NO-total-over               Over 44.5 (-105)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-CAR@PIT-moneyline-away          Carolina Panthers ML -168
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-moneyline-home          Pittsburgh Steelers ML +132
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-prop_anytime_td-yes-darnell-washington Darnell Washington Anytime TD (+350)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-spread-home             Pittsburgh Steelers +2.5 (+100)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CAR@PIT-spread-home             Pittsburgh Steelers +3 (-110)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-CAR@PIT-total-over              Over 42.5 (-116)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-prop_anytime_td-yes-derrick-henry Derrick Henry Anytime TD (-150)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-prop_recv_yds-over-zay-flowers Zay Flowers Over 68.5 Receiving Yds (-113)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-CLE@BAL-spread-away             Cleveland Browns +3 (-116)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home             Baltimore Ravens -3 (-108)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home-lean--3.0_-105 Baltimore Ravens -3 (-105)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-CLE@BAL-spread-home-lean--3.0_-108 Baltimore Ravens -3 (-108)
-  2026-12-27T18:00  PIN-MOVE   2026-12-27-nfl-CLE@BAL-total-over              Over 42.5 (-105)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-CLE@BAL-total-over-public-42.5_-105 Over 42.5 (-105)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-LAC@MIA-moneyline-away          Los Angeles Chargers ML -240
-  2026-12-27T18:00  PIN-GAP    2026-12-27-nfl-LAC@MIA-total-over-pin-gap-42.5_-112 Over 42.5 (-112)
-  2026-12-27T18:00  PIN-MOVE   2026-12-27-nfl-LAC@MIA-total-over-pin-move-42.5_-112 Over 42.5 (-112)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-LAC@MIA-total-over-public-42.5_-112 Over 42.5 (-112)
-  2026-12-27T18:00  LEAN       2026-12-27-nfl-NE@NYJ-moneyline-home           New York Jets ML -146
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-NE@NYJ-spread-away              New England Patriots +2.5 (-115)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-NE@NYJ-total-over               Over 40.5 (-115)
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-TB@ATL-moneyline-away           Tampa Bay Buccaneers ML -180
-  2026-12-27T18:00  PUBLIC     2026-12-27-nfl-TB@ATL-total-over               Over 40.5 (-112)
-  2026-12-27T18:00  CONVICTION 2026-12-27-nfl-TB@ATL-total-under              Under 41.5 (-114)
-  2026-12-27T18:00  CONVICTION 2026-12-27-nfl-TB@ATL-total-under-conviction-40.5_-105 Under 40.5 (-105)
-  2026-12-27T18:00  CONVICTION 2026-12-27-nfl-TB@ATL-total-under-conviction-40.5_-108 Under 40.5 (-108)
-  2026-12-27T18:00  CONVICTION 2026-12-27-nfl-TB@ATL-total-under-conviction-41.5_-114 Under 41.5 (-114)
-  2026-12-27T18:00  PIN-MOVE   2026-12-27-nfl-TB@ATL-total-under-pin-move-40.5_-108 Under 40.5 (-108)
-  2026-12-27T21:05  LEAN       2026-12-22-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +126
-  2026-12-27T21:05  LEAN       2026-12-23-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +128
-  2026-12-27T21:05  LEAN       2026-12-25-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +130
-  2026-12-27T21:05  LEAN       2026-12-27-nfl-TEN@LV-moneyline-away           Tennessee Titans ML +130
-  2026-12-27T21:05  PUBLIC     2026-12-27-nfl-TEN@LV-moneyline-home           Las Vegas Raiders ML -154
-  2026-12-27T21:05  LEAN       2026-12-27-nfl-TEN@LV-prop_anytime_td-yes-brock-bowers Brock Bowers Anytime TD (-120)
-  2026-12-27T21:05  LEAN       2026-12-27-nfl-TEN@LV-spread-away              Tennessee Titans +3 (-112)
-  2026-12-27T21:05  LEAN       2026-12-27-nfl-TEN@LV-total-over               Over 51.5 (-115)
-  2026-12-27T21:25  CONVICTION 2026-12-22-nfl-SF@KC-total-under               Under 47.5 (-115)
-  2026-12-27T21:25  CONVICTION 2026-12-23-nfl-SF@KC-total-under               Under 47.5 (-116)
-  2026-12-27T21:25  LEAN       2026-12-26-nfl-SF@KC-moneyline-home            Kansas City Chiefs ML +134
-  2026-12-27T21:25  LEAN       2026-12-26-nfl-SF@KC-spread-home               Kansas City Chiefs +2.5 (+100)
-  2026-12-27T21:25  PUBLIC     2026-12-27-nfl-SF@KC-moneyline-away            San Francisco 49ers ML -162
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-moneyline-home            Kansas City Chiefs ML +136
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-moneyline-home-lean-110   Kansas City Chiefs ML +110
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-moneyline-home-lean-136   Kansas City Chiefs ML +136
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-prop_anytime_td-yes-george-kittle George Kittle Anytime TD (+125)
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-prop_anytime_td-yes-kyle-juszczyk Kyle Juszczyk Anytime TD (+700)
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-prop_anytime_td-yes-travis-kelce Travis Kelce Anytime TD (+160)
-  2026-12-27T21:25  LEAN       2026-12-27-nfl-SF@KC-spread-home               Kansas City Chiefs +2.5 (+100)
-  2026-12-27T21:25  PUBLIC     2026-12-27-nfl-SF@KC-total-over                Over 47.5 (-104)
-  2026-12-27T21:25  CONVICTION 2026-12-27-nfl-SF@KC-total-under               Under 47.5 (-116)
+open: 37
   2026-12-28T01:20  PIN-GAP    2026-12-23-nfl-JAX@DAL-total-over              Over 54.5 (-110)
   2026-12-28T01:20  PIN-GAP    2026-12-24-nfl-JAX@DAL-total-over              Over 54.5 (-115)
   2026-12-28T01:20  LEAN       2026-12-27-nfl-JAX@DAL-1h_total-over           1H Over 27.5 (-120)

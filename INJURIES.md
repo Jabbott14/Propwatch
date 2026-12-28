@@ -1,18 +1,19 @@
 # NFL injuries
 
-Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-28 01:39 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Kedon Slovis** -- Out (inactive)
 - Arizona Cardinals: **Joey Aguilar** -- Out (inactive)
-- Atlanta Falcons: **Jack Strand** -- Out (Strand (coach's decision) is inactive for Sunday's game against the Browns)
+- Atlanta Falcons: **Jack Strand** -- Out (Strand (coach's decision) is inactive for Sunday's game against the Browns.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.)
 - Carolina Panthers: **Haynes King** -- Out (King (coach's decision) is inactive but will be the emergency third quarterback against the Steelers on Sunday, Darin Gantt of the Panthers' official site reports.)
 - Chicago Bears: **Case Keenum** -- Out (Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.)
 - Cleveland Browns: **Taylen Green** -- Out (Green (coach's decision) is inactive but will serve as the Browns' emergency third quarterback against the Ravens on Sunday.)
 - Denver Broncos: **Sam Ehlinger** -- Out (Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday.)
 - Indianapolis Colts: **Shane Buechele** -- Out (Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals.)
+- Kansas City Chiefs: **Garrett Nussmeier** -- Out (Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.)
 - Los Angeles Chargers: **Jake Browning** -- Out (Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Dolphins on Sunday.)
 - Los Angeles Rams: **Ty Simpson** -- Out (Simpson (coach's decision) is inactive for Friday's game versus the Seahawks, though he is listed as the team's emergency quarterback, Nate Atkins of The Athletic reports.)
 - Miami Dolphins: **Brady Cook** -- Out (Cook (coach's decision) is inactive but will serve as the Dolphins' emergency third quarterback against the Chargers on Sunday.)
@@ -21,9 +22,10 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New England Patriots: **Drake Maye** -- Out (Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action.)
 - New Orleans Saints: **Tyler Shough** -- Out (inactive)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
-- New York Jets: **Geno Smith** -- Questionable (Smith (knee) won't return to Sunday's game against the Patriots.)
+- New York Jets: **Geno Smith** -- Questionable (Jets head coach Aaron Glenn said after Sunday's 34-0 win over the Patriots that Smith (knee) is likely dealing with an MCL injury, but the quarterback will undergo further imaging before an official diagnosis is provided, Zack Rosenblatt of The Athletic reports.)
 - Pittsburgh Steelers: **Cooper Rush** -- Out (Rush (coach's decision) is inactive but will be the emergency third quarterback against the Panthers on Sunday, Teresa Varley of the Steelers' official site reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (inactive)
+- San Francisco 49ers: **Kurtis Rourke** -- Out (inactive)
 - Seattle Seahawks: **Nick Mullens** -- Out (Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday.)
 - Tampa Bay Buccaneers: **Easton Stick** -- Out (Stick (coach's decision) is inactive for Sunday's game against the Saints but is available as the emergency third quarterback, Brianna Dix of the Buccaneers' official site reports.)
 - Washington Commanders: **Athan Kaliakmanis** -- Out (Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Vikings on Saturday.)
@@ -38,16 +40,14 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
 | Arizona Cardinals | Jon Gaines II | G | Questionable | Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints. |
-| Atlanta Falcons | Jack Strand | QB | Out | Strand (coach's decision) is inactive for Sunday's game against the Browns |
+| Atlanta Falcons | Jack Strand | QB | Out | Strand (coach's decision) is inactive for Sunday's game against the Browns. |
 | Atlanta Falcons | Bijan Robinson | RB | Out | inactive |
 | Atlanta Falcons | Drake London | WR | Out | inactive |
 | Atlanta Falcons | Austin Hooper | TE | Out | Hooper (coach's decision) is inactive for Sunday's game against the Buccaneers. |
 | Atlanta Falcons | Cameron Williams | OT | Out | inactive |
 | Baltimore Ravens | Adam Randall | RB | Out | Randall (coach's decision) is inactive for Sunday's game against the Browns. |
-| Baltimore Ravens | Rashod Bateman | WR | Out | Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports. |
 | Baltimore Ravens | Emery Jones Jr. | OT | Out | inactive |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN. |
-| Baltimore Ravens | Devontez Walker | WR | Injured Reserve | Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports. |
 | Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) is questionable to return to Sunday's game against Cleveland. |
 | Buffalo Bills | Skyler Bell | WR | Out | inactive |
 | Buffalo Bills | Keleki Latu | TE | Out | Latu (thumb) has been ruled out for Friday's game against the Broncos. |
@@ -61,7 +61,7 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Sam Hecht | C | Out | inactive |
 | Carolina Panthers | Xavier Legette | WR | Injured Reserve | Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
-| Carolina Panthers | Damien Lewis | G | Questionable | Lewis (knee) has been ruled out for the rest of Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports. |
+| Carolina Panthers | Damien Lewis | G | Questionable | Lewis (knee) is set to undergo an MRI after sustaining an injury in Sunday's win over the Steelers, Mike Kaye of ESPN.com reports. |
 | Chicago Bears | Case Keenum | QB | Out | Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday. |
 | Chicago Bears | Salvon Ahmed | RB | Out | Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay. |
 | Chicago Bears | Kyle Monangai | RB | Doubtful | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. |
@@ -74,10 +74,9 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cleveland Browns | Taylen Green | QB | Out | Green (coach's decision) is inactive but will serve as the Browns' emergency third quarterback against the Ravens on Sunday. |
 | Cleveland Browns | Isaiah Bond | WR | Out | Bond (coach's decision) is inactive for Sunday's game against the Ravens. |
 | Cleveland Browns | Parker Brailsford | C | Out | inactive |
+| Dallas Cowboys | Elijah Klein | G | Out | inactive |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
-| Dallas Cowboys | T.J. Bass | G | Injured Reserve | The Cowboys placed Bass (knee) on injured reserve Monday. |
-| Dallas Cowboys | Tyler Goodson | RB | Questionable | The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports. |
 | Denver Broncos | Sam Ehlinger | QB | Out | Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday. |
 | Denver Broncos | Dallen Bentley | TE | Out | inactive |
 | Denver Broncos | Kage Casey | OT | Out | inactive |
@@ -103,13 +102,18 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Indianapolis Colts | Easton Kilty | G | Out | inactive |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
 | Indianapolis Colts | Bernhard Raimann | OT | Questionable | Raimann (hip) is questionable to return to Saturday's game against the Bengals. |
-| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Out | Allen (shoulder) is listed as out for Sunday's game against Dallas. |
+| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Out | inactive |
+| Jacksonville Jaguars | Travis Hunter | WR | Out | Hunter (thumb) is listed as inactive Sunday in Dallas. |
+| Jacksonville Jaguars | Daniel Faalele | G | Out | Faalele (ankle) is inactive for Sunday night's contest against the Cowboys. |
 | Jacksonville Jaguars | Cole Van Lanen | OT | Injured Reserve | The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday. |
-| Jacksonville Jaguars | Travis Hunter | WR | Questionable | Hunter (thumb) is listed as questionable for Sunday's game in Dallas. |
-| Jacksonville Jaguars | Daniel Faalele | G | Questionable | Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans. |
-| Kansas City Chiefs | Creed Humphrey | C | Questionable | questionable |
+| Kansas City Chiefs | Garrett Nussmeier | QB | Out | Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday. |
+| Kansas City Chiefs | Diego Pounds | OT | Out | inactive |
+| Kansas City Chiefs | Fred Johnson | OT | Out | inactive |
 | Las Vegas Raiders | Dont'e Thornton Jr. | WR | Out | inactive |
 | Las Vegas Raiders | Michael Mayer | TE | Out | inactive |
+| Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
+| Las Vegas Raiders | Ian Thomas | TE | Questionable | Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans. |
+| Las Vegas Raiders | Tyler Linderbaum | C | Questionable | Linderbaum (elbow) has been ruled out for the remainder of Sunday's contest against the Titans, Sam Warren of The Athletic reports. |
 | Los Angeles Chargers | Jake Browning | QB | Out | Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Dolphins on Sunday. |
 | Los Angeles Chargers | Greg Desrosiers Jr. | RB | Out | Desrosiers (coach's decision) is inactive for Sunday's game against Miami. |
 | Los Angeles Chargers | Tre' Harris | WR | Out | inactive |
@@ -125,6 +129,7 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Miami Dolphins | Jalen Reagor | WR | Out | inactive |
 | Miami Dolphins | Alan Herron | OT | Out | inactive |
 | Miami Dolphins | Jonah Savaiinaea | G | Out | inactive |
+| Miami Dolphins | Jarrett Kingston | OT | Questionable | Kingston (knee) did not return to Sunday's 22-20 loss to the Chargers. |
 | Minnesota Vikings | Carson Wentz | QB | Out | Wentz (coach's decision) is inactive and will be Minnesota's emergency third quarterback Saturday against the Commanders. |
 | Minnesota Vikings | Max Brosmer | QB | Out | inactive |
 | Minnesota Vikings | Jeshaun Jones | WR | Out | inactive |
@@ -132,7 +137,6 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Drake Maye | QB | Out | Maye (fibula) is likely to practice next week "in some form pending medical tests," per Ian Rapoport of NFL Network, with Week 18 representing a best-case scenario for the QB's return to action. |
 | New England Patriots | Dametrious Crownover | OT | Out | inactive |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) has been ruled out for Sunday's game against the Jets. |
-| New England Patriots | Caleb Lomu | OT | Injured Reserve | The Patriots placed Lomu (knee) on injured reserve Monday. |
 | New Orleans Saints | Tyler Shough | QB | Out | inactive |
 | New Orleans Saints | Bryce Lance | WR | Out | inactive |
 | New Orleans Saints | Barion Brown | WR | Out | inactive |
@@ -144,9 +148,7 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Jelani Woods | TE | Out | inactive |
 | New York Jets | Dylan Parham | G | Out | Parham (knee) is listed as inactive for Sunday's game versus the Patriots. |
 | New York Jets | Anez Cooper | G | Injured Reserve | Cooper (shoulder) has been ruled out for Sunday's matchup against the Patriots. |
-| New York Jets | Geno Smith | QB | Questionable | Smith (knee) won't return to Sunday's game against the Patriots. |
-| New York Jets | Garrett Wilson | WR | Questionable | questionable |
-| New York Jets | Jordan Meredith | C | Questionable | Meredith (knee) is questionable to return to Sunday's game against the Patriots. |
+| New York Jets | Geno Smith | QB | Questionable | Jets head coach Aaron Glenn said after Sunday's 34-0 win over the Patriots that Smith (knee) is likely dealing with an MCL injury, but the quarterback will undergo further imaging before an official diagnosis is provided, Zack Rosenblatt of The Athletic reports. |
 | Philadelphia Eagles | Will Shipley | RB | Out | inactive |
 | Philadelphia Eagles | Darius Cooper | WR | Out | inactive |
 | Philadelphia Eagles | Grant Calcaterra | TE | Out | inactive |
@@ -157,10 +159,11 @@ Fetched 2026-12-27 20:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Pittsburgh Steelers | Kaden Wetjen | WR | Out | inactive |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Out | Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
+| San Francisco 49ers | Kurtis Rourke | QB | Out | inactive |
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City. |
-| San Francisco 49ers | Deebo Samuel Sr. | WR | Out | Samuel (shoulder) has been ruled out for Sunday's game in Kansas City, Matt Maiocco of NBC Sports Bay Area reports. |
-| San Francisco 49ers | Mike Evans | WR | Out | Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports. |
-| San Francisco 49ers | Dominick Puni | G | Out | Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports. |
+| San Francisco 49ers | Deebo Samuel Sr. | WR | Out | inactive |
+| San Francisco 49ers | Mike Evans | WR | Out | inactive |
+| San Francisco 49ers | Dominick Puni | G | Out | inactive |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports. |
 | Seattle Seahawks | Nick Mullens | QB | Out | Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday. |
 | Seattle Seahawks | Zach Charbonnet | RB | Out | inactive |

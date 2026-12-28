@@ -1,4 +1,15 @@
 {
+ "Arizona Cardinals @ New Orleans Saints": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Alvin Kamara": 1,
+   "Audric Estime": 2,
+   "Chris Olave": 1,
+   "Juwan Johnson": 1,
+   "Tyler Allgeier": 1
+  }
+ },
  "Atlanta Falcons @ Cleveland Browns": {
   "final": true,
   "kickoff": "2026-12-13T18:00Z",
@@ -76,6 +87,15 @@
    "Tetairoa McMillan": 1
   }
  },
+ "Carolina Panthers @ Pittsburgh Steelers": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Chuba Hubbard": 1,
+   "Drew Allar": 1,
+   "Jalen Coker": 1
+  }
+ },
  "Chicago Bears @ Buffalo Bills": {
   "final": true,
   "kickoff": "2026-12-20T01:20Z",
@@ -133,6 +153,16 @@
    "Samaje Perine": 2,
    "Tee Higgins": 1,
    "Tyler Warren": 1
+  }
+ },
+ "Cleveland Browns @ Baltimore Ravens": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Denzel Boston": 1,
+   "Denzel Ward": 1,
+   "Elijah Sarratt": 1,
+   "Justice Hill": 1
   }
  },
  "Cleveland Browns @ New York Giants": {
@@ -313,6 +343,16 @@
    "Troy Dye": 1
   }
  },
+ "Los Angeles Chargers @ Miami Dolphins": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Justin Herbert": 1,
+   "Kaytron Allen": 1,
+   "Ollie Gordon II": 1,
+   "Quentin Johnston": 1
+  }
+ },
  "Los Angeles Chargers @ Tampa Bay Buccaneers": {
   "final": true,
   "kickoff": "2026-12-06T18:00Z",
@@ -375,6 +415,16 @@
    "Eli Raridon": 1,
    "Hunter Henry": 1,
    "Kenneth Walker III": 2
+  }
+ },
+ "New England Patriots @ New York Jets": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Braelon Allen": 1,
+   "Garrett Wilson": 1,
+   "Isaiah Williams": 1,
+   "Omar Cooper Jr.": 1
   }
  },
  "New Orleans Saints @ Carolina Panthers": {
@@ -445,6 +495,14 @@
    "Jakobi Meyers": 1
   }
  },
+ "San Francisco 49ers @ Kansas City Chiefs": {
+  "final": true,
+  "kickoff": "2026-12-27T21:25Z",
+  "scorers": {
+   "Kenneth Walker III": 1,
+   "Rashee Rice": 1
+  }
+ },
  "San Francisco 49ers @ Los Angeles Chargers": {
   "final": true,
   "kickoff": "2026-12-18T01:15Z",
@@ -481,6 +539,14 @@
    "Joe Milton III": 1
   }
  },
+ "Tampa Bay Buccaneers @ Atlanta Falcons": {
+  "final": true,
+  "kickoff": "2026-12-27T18:00Z",
+  "scorers": {
+   "Emeka Egbuka": 1,
+   "Sean Tucker": 1
+  }
+ },
  "Tampa Bay Buccaneers @ Baltimore Ravens": {
   "final": true,
   "kickoff": "2026-12-13T18:00Z",
@@ -503,6 +569,14 @@
    "Jameson Williams": 2,
    "Jared Goff": 1,
    "Tony Pollard": 2
+  }
+ },
+ "Tennessee Titans @ Las Vegas Raiders": {
+  "final": true,
+  "kickoff": "2026-12-27T21:05Z",
+  "scorers": {
+   "Ashton Jeanty": 1,
+   "Tony Pollard": 1
   }
  },
  "Washington Commanders @ Minnesota Vikings": {

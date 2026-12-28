@@ -1,6 +1,6 @@
 # Walk-forward ML
 
-Generated 2026-12-27 20:09 UTC by `ml.py`. Frozen 2026-12-13.
+Generated 2026-12-28 01:40 UTC by `ml.py`. Frozen 2026-12-13.
 
 One regularised logistic regression per sport x market, retrained before every
 game day on finished games only, then used to predict that day. Bets when the
@@ -13,16 +13,16 @@ Only FORWARD rows are evidence. NFL has too few games for this to mean much yet.
 (about -4.5% at -110). A big positive or negative BACKTEST number is first a
 question about leakage, not a discovery.
 
-## NFL -- 122 graded games, 14 signal features
+## NFL -- 130 graded games, 14 signal features
 
 | market | half | bets | W-L | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|---|
 | total | BACKTEST | 41 | 22-19 | 53.7 | 52.2 | +1.22 | +3.0 |
-| total | FORWARD | 31 | 18-13 | 58.1 | 52.6 | +3.11 | +10.0 |
+| total | FORWARD | 38 | 21-17 | 55.3 | 52.6 | +1.87 | +4.9 |
 | spread | BACKTEST | 39 | 21-18 | 53.8 | 52.8 | +0.96 | +2.5 |
-| spread | FORWARD | 32 | 17-15 | 53.1 | 52.2 | +0.59 | +1.8 |
+| spread | FORWARD | 39 | 21-18 | 53.8 | 52.3 | +1.13 | +2.9 |
 | moneyline | BACKTEST | 39 | 24-15 | 61.5 | 65.4 | -2.48 | -6.3 |
-| moneyline | FORWARD | 33 | 17-16 | 51.5 | 58.9 | -5.41 | -16.4 |
+| moneyline | FORWARD | 39 | 22-17 | 56.4 | 59.0 | -3.20 | -8.2 |
 
 ## CBB -- 2014 graded games, 12 signal features
 
