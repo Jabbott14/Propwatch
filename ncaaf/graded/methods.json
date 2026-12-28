@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:39Z",
+ "generated": "2026-12-28T22:40Z",
  "graded_games": 104,
  "methods": [
   {
@@ -6753,44 +6753,17 @@
  ],
  "plays": [
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
+   "kickoff": "2026-12-31T00:30:00.000Z",
+   "game": "MIA@UTAH",
    "market": "spread",
    "side": "home",
-   "pick": "South Carolina Gamecocks -13.5 (-120)",
+   "pick": "Utah Utes +1.5 (-115)",
    "methods": [
     "spread:consensus_gap",
-    "spread:follow_move",
     "spread:money_level",
-    "spread:pin_move",
     "spread:with_public_60_64",
     "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:pin_value"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-29T22:30:00.000Z",
-   "game": "OKST@CLEM",
-   "market": "spread",
-   "side": "home",
-   "pick": "Clemson Tigers -2.5 (-115)",
-   "methods": [
-    "spread:consensus_gap",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:justin_quiet_money+pin",
-    "spread:justin_quiet_money",
-    "spread:fade_public_50_59",
-    "spread:rlm_ratio",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:money_delta",
-    "spread:pin_value"
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -6805,6 +6778,23 @@
     "spread:public_75",
     "spread:with_public_75_84",
     "spread:public_65",
+    "spread:pin_value"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-01T17:00:00.000Z",
+   "game": "IOWA@ND",
+   "market": "spread",
+   "side": "home",
+   "pick": "Notre Dame Fighting Irish -9.5 (-122)",
+   "methods": [
+    "spread:consensus_gap",
+    "spread:money_level",
+    "spread:fade_public_50_59",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:money_delta",
     "spread:pin_value"
    ],
    "best_status": "LEAD"
@@ -6869,28 +6859,11 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Arizona Wildcats ML -520",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:money_level",
-    "moneyline:pin_holding",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:follow_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-29T19:00:00.000Z",
    "game": "ECU@SC",
    "market": "moneyline",
    "side": "home",
-   "pick": "South Carolina Gamecocks ML -610",
+   "pick": "South Carolina Gamecocks ML -630",
    "methods": [
     "moneyline:pin_move",
     "moneyline:money_level",
@@ -6907,7 +6880,7 @@
    "game": "OKST@CLEM",
    "market": "moneyline",
    "side": "home",
-   "pick": "Clemson Tigers ML -142",
+   "pick": "Clemson Tigers ML -140",
    "methods": [
     "moneyline:pin_move",
     "moneyline:money_level",
@@ -6933,8 +6906,7 @@
     "moneyline:pin_move",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -6969,7 +6941,8 @@
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:public_75",
-    "moneyline:follow_move"
+    "moneyline:follow_move",
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -7078,21 +7051,42 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
+   "kickoff": "2026-12-29T19:00:00.000Z",
+   "game": "ECU@SC",
    "market": "spread",
    "side": "home",
-   "pick": "Arizona Wildcats -12.5 (-110)",
+   "pick": "South Carolina Gamecocks -13.5 (-120)",
    "methods": [
     "spread:follow_move",
     "spread:money_level",
     "spread:pin_move",
     "spread:public_65",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
     "spread:with_public_65_74",
     "spread:sharp_gap",
     "spread:money_moving",
+    "spread:pin_value"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2026-12-29T22:30:00.000Z",
+   "game": "OKST@CLEM",
+   "market": "spread",
+   "side": "home",
+   "pick": "Clemson Tigers -2.5 (-115)",
+   "methods": [
+    "spread:follow_move",
+    "spread:money_level",
+    "spread:pin_move",
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:justin_quiet_money+pin",
+    "spread:justin_quiet_money",
+    "spread:fade_public_50_59",
+    "spread:rlm_ratio",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:money_delta",
     "spread:pin_value"
    ],
    "best_status": "LEAD"
@@ -7302,20 +7296,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2026-12-31T00:30:00.000Z",
-   "game": "MIA@UTAH",
-   "market": "spread",
-   "side": "home",
-   "pick": "Utah Utes +1.5 (-115)",
-   "methods": [
-    "spread:money_level",
-    "spread:with_public_60_64",
-    "spread:sharp_gap",
-    "spread:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T17:00:00.000Z",
    "game": "FLA@NEB",
    "market": "spread",
@@ -7327,22 +7307,6 @@
     "spread:with_public_65_74",
     "spread:sharp_gap",
     "spread:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "spread",
-   "side": "home",
-   "pick": "Notre Dame Fighting Irish -9.5 (-122)",
-   "methods": [
-    "spread:money_level",
-    "spread:fade_public_50_59",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:money_delta",
-    "spread:pin_value"
    ],
    "best_status": "COOLING"
   },
@@ -7553,20 +7517,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 50.5 (-112)",
-   "methods": [
-    "total:money_level",
-    "total:with_public_50_59",
-    "total:money_moving",
-    "total:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-29T19:00:00.000Z",
    "game": "ECU@SC",
    "market": "total",
@@ -7611,6 +7561,7 @@
     "total:pin_holding+good_number",
     "total:justin_quiet_money",
     "total:justin_quiet_money+pin",
+    "total:consensus_gap",
     "total:money_moving",
     "total:sharp_gap",
     "total:pin_move",
@@ -7765,15 +7716,11 @@
    "pick": "Under 46.5 (-110)",
    "methods": [
     "total:money_level",
-    "total:fade_public_50_59",
     "total:pin_holding",
-    "total:justin_quiet_money",
-    "total:justin_quiet_money+pin",
     "total:money_moving",
     "total:sharp_gap",
     "total:pin_move",
-    "total:follow_move",
-    "total:money_delta"
+    "total:follow_move"
    ],
    "best_status": "LEAD"
   },
@@ -7843,22 +7790,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Duke Blue Devils ML +385",
-   "methods": [
-    "moneyline:pin_value",
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65",
-    "moneyline:consensus_gap",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-31T17:00:00.000Z",
    "game": "FLA@NEB",
    "market": "moneyline",
@@ -7899,22 +7830,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 50.5 (-108)",
-   "methods": [
-    "total:mined_bigger_bets_other_side",
-    "total:fade_public_50_59",
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:pin_move",
-    "total:pin_value"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-30T02:00:00.000Z",
    "game": "HOU@ORE",
    "market": "total",
@@ -7946,6 +7861,20 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2027-01-01T17:00:00.000Z",
+   "game": "IOWA@ND",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 43.5 (-110)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:fade_public_65_74",
+    "total:fade_public_65",
+    "total:money_delta"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
    "market": "total",
@@ -7953,7 +7882,6 @@
    "pick": "Over 46.5 (-110)",
    "methods": [
     "total:mined_bigger_bets_other_side",
-    "total:with_public_50_59",
     "total:pin_value"
    ],
    "best_status": "TRIAL"
@@ -8015,7 +7943,7 @@
    "game": "OKST@CLEM",
    "market": "moneyline",
    "side": "away",
-   "pick": "Oklahoma State Cowboys ML +118",
+   "pick": "Oklahoma State Cowboys ML +116",
    "methods": [
     "moneyline:fade_public_75_84",
     "moneyline:fade_public_65",
@@ -8078,14 +8006,15 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-28T22:00:00.000Z",
-   "game": "DUKE@ARI",
+   "kickoff": "2026-12-29T19:00:00.000Z",
+   "game": "ECU@SC",
    "market": "spread",
    "side": "away",
-   "pick": "Duke Blue Devils +12.5 (-110)",
+   "pick": "East Carolina Pirates +13.5 (-100)",
    "methods": [
     "spread:fade_public_65_74",
-    "spread:fade_public_65"
+    "spread:fade_public_65",
+    "spread:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -8120,8 +8049,7 @@
    "side": "away",
    "pick": "USC Trojans ML -113",
    "methods": [
-    "moneyline:with_public_50_59",
-    "moneyline:consensus_gap"
+    "moneyline:with_public_50_59"
    ],
    "best_status": "TRIAL"
   },
@@ -8176,7 +8104,8 @@
    "side": "away",
    "pick": "Miami (FL) Hurricanes ML -113",
    "methods": [
-    "moneyline:with_public_60_64"
+    "moneyline:with_public_60_64",
+    "moneyline:consensus_gap"
    ],
    "best_status": "TRIAL"
   },
@@ -8192,18 +8121,6 @@
     "total:rlm_quiet",
     "total:follow_move",
     "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "spread",
-   "side": "away",
-   "pick": "East Carolina Pirates +13.5 (-100)",
-   "methods": [
-    "spread:fade_public_60_64",
-    "spread:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -8293,19 +8210,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 43.5 (-110)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "OHIO@NDSU",
    "market": "total",
@@ -8337,7 +8241,7 @@
    "game": "ECU@SC",
    "market": "moneyline",
    "side": "away",
-   "pick": "East Carolina Pirates ML +440",
+   "pick": "East Carolina Pirates ML +450",
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
@@ -8401,9 +8305,7 @@
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:consensus_gap",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
+    "moneyline:consensus_gap"
    ],
    "best_status": "TRIAL"
   },

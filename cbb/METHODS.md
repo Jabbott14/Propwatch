@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-28 21:39 UTC by `methods.py` from 2014 graded games. No Claude session.
+Generated 2026-12-28 22:40 UTC by `methods.py` from 2014 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -155,7 +155,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| COOLING | 2026-12-28T22:00 | CHSO@ODU | Charleston Southern Buccaneers ML +500 | `old_strong` 52-85 (+25.4%) | pin_move, justin_fade+line+pin, justin_quiet_money+pin, justin_fade+line+pin+limit, pin_holding, justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, money_delta, pin_rlm, rlm_quiet, rlm_ratio, money_moving, sharp_gap, fade_public_65 | yes |
 | COOLING | 2026-12-29T01:00 | UWF@TARL | West Florida Argonauts ML +290 | `old_strong` 52-85 (+25.4%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, pin_rlm, rlm_quiet, rlm_ratio, sharp_gap, fade_public_65 | yes |
 | COOLING | 2026-12-29T01:00 | UWF@TARL | Under 139.5 (-105) | `old_strong` 80-57 (+12.1%) | pin_rlm, money_delta, rlm_ratio, pin_holding+good_number, justin_quiet_money+pin, pin_holding, justin_quiet_money, fade_public_85_100, justin_fade+line+pin, justin_fade+line, pin_move, follow_move, rlm_quiet, sharp_gap, fade_public_65, money_moving | yes |
 | LEAD | 2026-12-29T00:30 | STET@CARK | Under 156.5 (-105) | `pin_rlm` 129-102 (+7.2%) | money_delta, pin_holding+good_number, pin_holding, fade_public_75_84, pin_move, sharp_gap, fade_public_65, money_moving | yes |
@@ -176,7 +175,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2026-12-30T02:00 | SIU@ASU | Under 147.5 (-110) | `consensus_gap` 162-126 (+6.4%) | - |  |
 | LEAD | 2026-12-30T03:00 | SDST@NEV | Over 148.5 (-110) | `consensus_gap` 162-126 (+6.4%) | follow_move |  |
 | LEAD | 2026-12-30T03:00 | SAM@ALA | Under 171.5 (-110) | `consensus_gap` 162-126 (+6.4%) | - | yes |
-| COOLING | 2026-12-28T22:00 | CHSO@ODU | Over 145.5 (-115) | `pin_value` 366-306 (+3.3%) | with_public_85_100, public_75, public_65, follow_move, money_moving, money_level | yes |
 | COOLING | 2026-12-29T00:30 | CAMP@MSST | Over 152.5 (-110) | `pin_value` 366-306 (+3.3%) | public_75, public_65, with_public_75_84, sharp_gap, money_level | yes |
 | COOLING | 2026-12-29T03:00 | COR@WASH | Under 161.5 (-110) | `pin_value` 366-306 (+3.3%) | fade_public_65_74, fade_public_65 | yes |
 | LEAD | 2026-12-29T00:30 | STET@CARK | Stetson Hatters +13.5 (-106) | `fade_public_65` 71-62 (+2.4%) | fade_public_85_100, money_moving, sharp_gap | yes |
@@ -190,14 +188,12 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2026-12-29T17:00 | UVA@CLEM | Under 138.5 (-108) | `rlm_ratio` 196-176 (+1.1%) | justin_quiet_money, fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, sharp_gap, fade_public_65 | yes |
 | COOLING | 2026-12-30T01:00 | NCST@MIA | Under 153.5 (-110) | `rlm_ratio` 196-176 (+1.1%) | justin_quiet_money, fade_public_65_74, justin_fade+line, follow_move, rlm_quiet, sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-29T03:00 | COR@WASH | Cornell Big Red ML +1000 | `auto_consensus_gap+fade60+pin_hold` 0-0 | fade_public_85_100, money_delta, consensus_gap, money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-28T22:00 | CHSO@ODU | Charleston Southern Buccaneers +11.5 (-110) | `justin_quiet_money+pin` 0-0 | justin_quiet_money, fade_public_50_59, pin_holding+good_number, pin_holding, pin_value, money_level, follow_move, pin_move, money_moving, sharp_gap, money_delta | yes |
 | TRIAL | 2026-12-29T00:30 | MVSU@TTU | Over 133.5 (-110) | `pin_holding+good_number` 0-0 | pin_holding, with_public_85_100, public_75, public_65, pin_move, money_level | yes |
 | TRIAL | 2026-12-29T02:00 | IW@ARIZ | Over 153.5 (-110) | `pin_holding+good_number` 0-0 | pin_holding, with_public_85_100, public_75, public_65, pin_move, follow_move, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T03:00 | COR@WASH | Over 161.5 (-110) | `pin_holding` 0-0 | public_65, with_public_65_74, pin_move, follow_move, sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T00:00 | WEBB@UK | Under 145.5 (-105) | `justin_quiet_money` 0-0 | fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-29T01:00 | ULM@OKLA | Under 142.5 (-105) | `justin_quiet_money` 0-0 | fade_public_75_84, justin_fade+line, follow_move, rlm_quiet, sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-29T00:30 | CAMP@MSST | Under 152.5 (-110) | `fade_public_75_84` 0-0 | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-28T22:00 | CHSO@ODU | Old Dominion Monarchs ML -690 | `with_public_85_100` 0-0 | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-29T00:30 | CAMP@MSST | Mississippi State Bulldogs ML -3000 | `with_public_85_100` 0-0 | public_75, public_65, money_level, follow_move, money_moving | yes |
 | TRIAL | 2026-12-29T00:30 | STET@CARK | Central Arkansas Bears ML -1200 | `with_public_85_100` 0-0 | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-29T01:00 | ULM@OKLA | Oklahoma Sooners ML -20000 | `with_public_85_100` 0-0 | public_75, public_65, money_level, money_moving, sharp_gap | yes |
@@ -210,7 +206,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-29T17:00 | UVA@CLEM | Over 138.5 (-112) | `with_public_85_100` 0-0 | public_75, public_65, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T23:00 | SYR@FSU | Over 156.5 (-110) | `with_public_85_100` 0-0 | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-30T03:00 | SDSU@UCLA | Over 148.5 (-114) | `with_public_85_100` 0-0 | public_75, public_65, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-28T22:00 | CHSO@ODU | Old Dominion Monarchs -11.5 (-110) | `with_public_50_59` 0-0 | - | yes |
 | TRIAL | 2026-12-29T00:00 | WEBB@UK | Kentucky Wildcats -30.5 (-110) | `with_public_50_59` 0-0 | money_level, sharp_gap | yes |
 | TRIAL | 2026-12-29T00:00 | JKST@MISS | Ole Miss Rebels -33.5 (-110) | `with_public_50_59` 0-0 | money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-29T00:30 | CAMP@MSST | Mississippi State Bulldogs -18.5 (-106) | `with_public_50_59` 0-0 | money_level, follow_move, sharp_gap | yes |
@@ -234,7 +229,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-29T02:00 | IW@ARIZ | Incarnate Word Cardinals +36.5 (-104) | `fade_public_50_59` 0-0 | follow_move, money_moving, money_delta | yes |
 | TRIAL | 2026-12-29T23:00 | SYR@FSU | Florida State Seminoles +1.5 (-122) | `fade_public_50_59` 0-0 | money_level, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:00 | NCST@MIA | Miami (FL) Hurricanes -10.5 (-104) | `fade_public_50_59` 0-0 | money_level, sharp_gap | yes |
-| TRIAL | 2026-12-28T22:00 | CHSO@ODU | Under 145.5 (-105) | `fade_public_85_100` 0-0 | sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-29T02:00 | IW@ARIZ | Under 153.5 (-110) | `fade_public_85_100` 0-0 | sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-30T03:00 | SDSU@UCLA | Under 148.5 (-106) | `fade_public_85_100` 0-0 | fade_public_65 | yes |
 | TRIAL | 2026-12-29T03:00 | COR@WASH | Washington Huskies -15.5 (-120) | `pin_holding+good_number` 0-0 | pin_holding, pin_value, money_level, follow_move, pin_move, consensus_gap, money_moving, sharp_gap |  |

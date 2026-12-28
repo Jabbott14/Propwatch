@@ -1,7 +1,23 @@
 {
- "fetched": "2026-12-28T21:38:43.746272+00:00",
+ "fetched": "2026-12-28T22:39:42.228077+00:00",
  "n": 800,
  "rows": [
+  {
+   "team": "Arizona Cardinals",
+   "player": "Carson Beck",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Head coach Mike LaFleur confirmed Monday that Beck will be the Cardinals' starting quarterback against the Raiders on Sunday, Dani Sureck of the Cardinals&#39; official site reports.",
+   "date": "2026-12-28T21:39Z"
+  },
+  {
+   "team": "Arizona Cardinals",
+   "player": "Jon Gaines II",
+   "pos": "G",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-28T21:35Z"
+  },
   {
    "team": "Arizona Cardinals",
    "player": "Wydett Williams Jr.",
@@ -76,14 +92,6 @@
   },
   {
    "team": "Arizona Cardinals",
-   "player": "Carson Beck",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Beck completed 15 of 32 passes for 146 yards and three interceptions in Sunday's 41-16 loss to the Saints. He added 22 yards on four carries and lost a fumble.",
-   "date": "2026-12-27T23:36Z"
-  },
-  {
-   "team": "Arizona Cardinals",
    "player": "Harrison Wallace III",
    "pos": "WR",
    "status": "Active",
@@ -121,14 +129,6 @@
    "status": "Questionable",
    "detail": "Harrison-Hunte (hamstring) has been ruled out for the remainder of Sunday's game against the Saints.",
    "date": "2026-12-27T20:04Z"
-  },
-  {
-   "team": "Arizona Cardinals",
-   "player": "Jon Gaines II",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Gaines (ankle) has been ruled out for the remainder of Sunday's game against the Saints.",
-   "date": "2026-12-27T18:31Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -1694,7 +1694,7 @@
    "team": "Dallas Cowboys",
    "player": "Luke Schoonmaker",
    "pos": "TE",
-   "status": "Questionable",
+   "status": "Out",
    "detail": "Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports.",
    "date": "2026-12-28T03:22Z"
   },
@@ -2004,6 +2004,22 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Cedrick Wilson Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "The Lions elevated Wilson from the practice squad to the Active/Inactive list Monday.",
+   "date": "2026-12-28T21:41Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Lucky Jackson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "The Lions elevated Jackson from the practice squad to the Active/Inactive list Monday.",
+   "date": "2026-12-28T21:32Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Payton Turner",
    "pos": "DE",
    "status": "Questionable",
@@ -2185,22 +2201,6 @@
    "status": "Active",
    "detail": "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
    "date": "2026-12-19T02:47Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Keith Abney II",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-14T16:31Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Derrick Moore",
-   "pos": "DE",
-   "status": "Active",
-   "detail": "Moore (ankle) is active for Sunday's game against the Titans.",
-   "date": "2026-12-13T17:29Z"
   },
   {
    "team": "Green Bay Packers",
@@ -3604,6 +3604,22 @@
   },
   {
    "team": "Los Angeles Rams",
+   "player": "David Quessenberry",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-28T21:42Z"
+  },
+  {
+   "team": "Los Angeles Rams",
+   "player": "Colby Parkinson",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-28T21:33Z"
+  },
+  {
+   "team": "Los Angeles Rams",
    "player": "Omar Speights",
    "pos": "LB",
    "status": "Out",
@@ -3708,14 +3724,6 @@
   },
   {
    "team": "Los Angeles Rams",
-   "player": "Colby Parkinson",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Parkinson brought in four of five targets for 30 yards during the Rams' 20-13 loss to the Seahawks on Friday.",
-   "date": "2026-12-26T15:34Z"
-  },
-  {
-   "team": "Los Angeles Rams",
    "player": "Konata Mumpfield",
    "pos": "WR",
    "status": "Active",
@@ -3795,12 +3803,20 @@
    "date": "2026-12-17T01:58Z"
   },
   {
-   "team": "Los Angeles Rams",
-   "player": "Puka Nacua",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",
-   "date": "2026-12-14T22:39Z"
+   "team": "Miami Dolphins",
+   "player": "Kyle McCord",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "McCord is expected to be the Dolphins' starting quarterback for the last two games of the 2026 campaign in the absence of Malik Willis (groin), Barry Jackson of the Miami Herald reports.",
+   "date": "2026-12-28T22:21Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Malik Willis",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-28T22:05Z"
   },
   {
    "team": "Miami Dolphins",
@@ -3857,14 +3873,6 @@
    "status": "Active",
    "detail": "The Dolphins signed Watson off the practice squad to the active roster Monday, Marcel Louis-Jacques of ESPN.com reports.",
    "date": "2026-12-28T18:09Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Malik Willis",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis -- who previously dealt with a groin injury -- is \"sore,\" adding that there will be discussions about \"whether to shut him down\" for the rest of the season, according to C. Isaiah Smalls II of the Miami Herald.",
-   "date": "2026-12-28T17:50Z"
   },
   {
    "team": "Miami Dolphins",
@@ -3993,14 +4001,6 @@
    "status": "Active",
    "detail": "Tolbert was held without a catch (one target) in Sunday's 28-7 loss to the Packers.",
    "date": "2026-12-23T01:47Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Christian Haynes",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-21T17:33Z"
   },
   {
    "team": "Minnesota Vikings",
@@ -5207,8 +5207,8 @@
    "player": "Mason Rudolph",
    "pos": "QB",
    "status": "Out",
-   "detail": "out",
-   "date": "2026-12-28T18:41Z"
+   "detail": "Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",
+   "date": "2026-12-28T21:58Z"
   },
   {
    "team": "Pittsburgh Steelers",
