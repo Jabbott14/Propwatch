@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-12-28T23:37:14Z",
- "cycle": 22,
+ "run_utc": "2026-12-28T23:40:24Z",
+ "cycle": 23,
  "heavy": false,
  "games": 17,
  "rows": 2101,
- "props_gz": 20880,
+ "props_gz": 20877,
  "pulls_ok": 112,
  "pulls_fail": 0,
- "elapsed_min": 159.3,
+ "elapsed_min": 162.4,
  "next_kickoff_h": 1.6,
  "cadence_min": 3,
  "closing_window": true,
@@ -25,8 +25,8 @@
   },
   {
    "name": "pin_prices",
-   "bytes": 510075,
-   "gz": 19267
+   "bytes": 510196,
+   "gz": 19386
   },
   {
    "name": "pin_matchups",
