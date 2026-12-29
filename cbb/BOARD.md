@@ -1,6 +1,6 @@
 # CBB board
 
-Generated 2026-12-29 23:41 UTC. Upcoming games with a FanDuel line. Every game is listed;
+Generated 2026-12-29 23:57 UTC. Upcoming games with a FanDuel line. Every game is listed;
 nothing is cut.
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
