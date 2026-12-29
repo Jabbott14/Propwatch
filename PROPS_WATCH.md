@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-29T15:22Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-29T20:22Z by `props.py` in GitHub Actions. No Claude session.
 
-12552 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
+12827 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,62 +20,89 @@ Generated 2026-12-29T15:22Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (44)
-   Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Over                   6.5 (-113) -> 5.5 (-140)  pin O/U None/None  lim None  8 chg
-   Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Under                  6.5 (-113) -> 5.5 (110)  pin O/U None/None  lim None  8 chg
-   Detroit Lions @ Chicago Bears      Spread                         Detroit Lions          3.5 (-110) -> 3.5 (-105)  pin O/U None/None  lim None  7 chg
-   Detroit Lions @ Chicago Bears      Spread                         Chicago Bears          -3.5 (-110) -> -3.5 (-115)  pin O/U None/None  lim None  7 chg
-   Detroit Lions @ Chicago Bears      2nd Half Spread                Detroit Lions          2.5 (-105) -> 1.5 (-105)  pin O/U None/None  lim None  7 chg
-   Detroit Lions @ Chicago Bears      2nd Half Spread                Chicago Bears          -2.5 (-115) -> -1.5 (-115)  pin O/U None/None  lim None  7 chg
-   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Over                   11.5 (-116) -> 11.5 (-108)  pin O/U None/None  lim None  6 chg
-   Detroit Lions @ Chicago Bears      2nd Half Total                 Over                   24.5 (-110) -> 24.5 (-115)  pin O/U None/None  lim None  6 chg
-   Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 24.5 (-105)  pin O/U None/None  lim None  6 chg
-   Philadelphia Eagles @ San Francisc 1st Half Total                 Over                   22.5 (-120) -> 21.5 (-110)  pin O/U None/None  lim None  6 chg
-   Philadelphia Eagles @ San Francisc 1st Half Total                 Under                  22.5 (100) -> 21.5 (-110)  pin O/U None/None  lim None  6 chg
-   Detroit Lions @ Chicago Bears      Total Points                   Over                   51.5 (-115) -> 50.5 (-115)  pin O/U None/None  lim None  5 chg
-   Detroit Lions @ Chicago Bears      Total Points                   Under                  51.5 (-105) -> 50.5 (-105)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers Total Points                   Over                   45.5 (-105) -> 42.5 (-105)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers Total Points                   Under                  45.5 (-115) -> 42.5 (-115)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 4th Quarter Total              Under                  11.5 (-106) -> 11.5 (-112)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Over                   7.5 (-115) -> 8.5 (-111)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Under                  7.5 (-111) -> 8.5 (-115)  pin O/U None/None  lim None  5 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Over                   10.5 (122) -> 10.5 (124)  pin O/U None/None  lim None  5 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Under                  10.5 (-156) -> 10.5 (-160)  pin O/U None/None  lim None  5 chg
-   Los Angeles Rams @ Tampa Bay Bucca 1st Half Spread                Los Angeles Rams       -1.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  5 chg
-   Los Angeles Rams @ Tampa Bay Bucca 1st Half Spread                Tampa Bay Buccaneers   1.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers 1st Half GB Packers Total Poin Over                   12.5 (-111) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers 1st Half GB Packers Total Poin Under                  12.5 (-115) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Over   83.5 (-113) -> 79.5 (-115)  pin O/U None/None  lim None  4 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Under  83.5 (-115) -> 79.5 (-113)  pin O/U None/None  lim None  4 chg
-   Seattle Seahawks @ Carolina Panthe Jonathon Brooks - Rushing Yds  Jonathon Brooks Over   15.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Jonathon Brooks - Rushing Yds  Jonathon Brooks Under  15.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Green Bay Packers Woody Marks - Rushing Yds      Woody Marks Over       43.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Green Bay Packers Woody Marks - Rushing Yds      Woody Marks Under      43.5 (-114) -> 39.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing Yds Matthew Stafford Over  218.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing Yds Matthew Stafford Under 218.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Passing Yds       Jared Goff Over        260.5 (-114) -> 252.5 (-114)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Passing Yds       Jared Goff Under       260.5 (-114) -> 252.5 (-114)  pin O/U None/None  lim None  3 chg
-   Minnesota Vikings @ New York Jets  1st Half Spread                Minnesota Vikings      -2.5 (-125) -> -3.5 (105)  pin O/U None/None  lim None  2 chg
-   Minnesota Vikings @ New York Jets  1st Half Spread                New York Jets          2.5 (105) -> 3.5 (-125)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Green Bay Packers 1st Half Total                 Over                   21.5 (-110) -> 20.5 (-110)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Green Bay Packers 1st Half Total                 Under                  21.5 (-110) -> 20.5 (-110)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Rushing Yds       Jared Goff Over        2.5 (-104) -> 1.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Rushing Yds       Jared Goff Under       2.5 (-125) -> 1.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      131.5 (-115) -> 130.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     131.5 (-113) -> 130.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Over  40.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Under 40.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (60)
+   New York Giants @ Dallas Cowboys   Spread                         New York Giants        2.5 (-110) -> 3.5 (-115)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Dallas Cowboys   Spread                         Dallas Cowboys         -2.5 (-110) -> -3.5 (-105)  pin O/U None/None  lim None  11 chg
+   Detroit Lions @ Chicago Bears      Spread                         Detroit Lions          3.5 (-110) -> 4.5 (-115)  pin O/U None/None  lim None  9 chg
+   Detroit Lions @ Chicago Bears      Spread                         Chicago Bears          -3.5 (-110) -> -4.5 (-105)  pin O/U None/None  lim None  9 chg
+   Detroit Lions @ Chicago Bears      4th Quarter Total              Under                  14.5 (-128) -> 13.5 (-106)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Over                   10.5 (-115) -> 10.5 (-113)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Under                  10.5 (-111) -> 10.5 (-113)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      Total Points                   Over                   51.5 (-115) -> 49.5 (-110)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Chicago Bears      Total Points                   Under                  51.5 (-105) -> 49.5 (-110)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Dallas Cowboys   1st Half DAL Cowboys Total Poi Over                   13.5 (-138) -> 14.5 (112)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Dallas Cowboys   1st Half DAL Cowboys Total Poi Under                  13.5 (108) -> 14.5 (-142)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Chicago Bears      4th Quarter Total              Over                   14.5 (104) -> 13.5 (-116)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Chicago Bears      1st Half Total                 Over                   26.5 (-110) -> 24.5 (100)  pin O/U None/None  lim None  6 chg
+   Detroit Lions @ Chicago Bears      1st Half Total                 Under                  26.5 (-110) -> 24.5 (-120)  pin O/U None/None  lim None  6 chg
+   Kansas City Chiefs @ Los Angeles C Omarion Hampton - Rushing + Re Omarion Hampton Over   72.5 (-113) -> 72.5 (-113)  pin O/U None/None  lim None  5 chg
+   Kansas City Chiefs @ Los Angeles C Omarion Hampton - Rushing + Re Omarion Hampton Under  72.5 (-115) -> 72.5 (-115)  pin O/U None/None  lim None  5 chg
+   Denver Broncos @ New England Patri 1st Half Spread                Denver Broncos         -1.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  5 chg
+   Denver Broncos @ New England Patri 1st Half Spread                New England Patriots   1.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Dallas Cowboys   1st Half Spread                New York Giants        1.5 (-120) -> 2.5 (-105)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Dallas Cowboys   1st Half Spread                Dallas Cowboys         -1.5 (100) -> -2.5 (-115)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Rushing + Rece D'Andre Swift Over     96.5 (-114) -> 96.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing + Rece Chuba Hubbard Over     96.5 (-113) -> 92.5 (-114)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing + Rece Chuba Hubbard Under    96.5 (-115) -> 92.5 (-114)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half CLE Browns Total Poin Over                   10.5 (-104) -> 12.5 (-111)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half CLE Browns Total Poin Under                  10.5 (-122) -> 12.5 (-115)  pin O/U None/None  lim None  4 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 94.5 (-114) -> 89.5 (-115)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      131.5 (-115) -> 129.5 (-114)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     131.5 (-113) -> 129.5 (-114)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Rushing + Rece D'Andre Swift Under    96.5 (-114) -> 96.5 (-115)  pin O/U None/None  lim None  4 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Over       88.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  4 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Under      88.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  4 chg
+   Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Over       63.5 (-114) -> 67.5 (-114)  pin O/U 65.5/65.5  lim 250  3 chg
+   Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Under      63.5 (-114) -> 67.5 (-114)  pin O/U 65.5/65.5  lim 250  3 chg
+   Indianapolis Colts @ Cleveland Bro 2nd Half IND Colts Total Point Over                   7.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Cleveland Bro 2nd Half IND Colts Total Point Under                  7.5 (-113) -> 8.5 (-113)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 94.5 (-114) -> 89.5 (-114)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Over       5.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Under      5.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  3 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Over      40.5 (-114) -> 43.5 (-114)  pin O/U 41.5/41.5  lim 250  2 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Under     40.5 (-114) -> 43.5 (-114)  pin O/U 41.5/41.5  lim 250  2 chg
+   Kansas City Chiefs @ Los Angeles C Ladd McConkey - Receiving Yds  Ladd McConkey Over     54.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Los Angeles C Ladd McConkey - Receiving Yds  Ladd McConkey Under    54.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing Yds    Chuba Hubbard Over     71.5 (-114) -> 70.5 (-114)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing Yds    Chuba Hubbard Under    71.5 (-114) -> 70.5 (-114)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Over                   7.5 (-111) -> 8.5 (-115)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Under                  7.5 (-115) -> 8.5 (-111)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half Total                 Over                   19.5 (-130) -> 20.5 (100)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half Total                 Under                  19.5 (110) -> 20.5 (-120)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Parker Washington - Receiving  Parker Washington Over 72.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Parker Washington - Receiving  Parker Washington Unde 72.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Receivin Rhamondre Stevenson Ov 22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Receivin Rhamondre Stevenson Un 22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Over      13.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Under     13.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      95.5 (-114) -> 93.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     95.5 (-114) -> 93.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Blake Corum - Rushing Yds      Blake Corum Over       83.5 (-114) -> 81.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Blake Corum - Rushing Yds      Blake Corum Under      83.5 (-114) -> 81.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing Yds      Sean Tucker Over       78.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing Yds      Sean Tucker Under      78.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (7)
-   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Jalen McMillan         0 (650) -> 0 (850)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing TDs Matthew Stafford Over  1.5 (120) -> 1.5 (122)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing TDs Matthew Stafford Under 1.5 (-160) -> 1.5 (-162)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Chris Godwin           0 (850) -> 0 (500)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Blake Corum            0 (-140) -> 0 (-160)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Total Recep Colston Loveland Over  4.5 (130) -> 4.5 (102)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Total Recep Colston Loveland Under 4.5 (-174) -> 4.5 (-136)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (18)
+   Detroit Lions @ Chicago Bears      1st Half Total Touchdowns      Over                   3.5 (148) -> 2.5 (-152)  pin O/U None/None  lim None  8 chg
+   Detroit Lions @ Chicago Bears      1st Half Total Touchdowns      Under                  3.5 (-190) -> 2.5 (120)  pin O/U None/None  lim None  8 chg
+   Detroit Lions @ Chicago Bears      2nd Half Total                 Over                   24.5 (-110) -> 24.5 (100)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 24.5 (-120)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      2nd Half CHI Bears Total Point Over                   13.5 (-136) -> 13.5 (-113)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      2nd Half CHI Bears Total Point Under                  13.5 (106) -> 13.5 (-113)  pin O/U None/None  lim None  7 chg
+   Detroit Lions @ Chicago Bears      Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (100) -> 0 (125)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half Total Touchdowns      Under                  2.5 (-215) -> 2.5 (-182)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Chicago Bears      Jared Goff - Passing TDs       Jared Goff Over        1.5 (-136) -> 1.5 (102)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Chicago Bears      Jared Goff - Passing TDs       Jared Goff Under       1.5 (102) -> 1.5 (-136)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Over       0.5 (-260) -> 1.5 (154)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Under      0.5 (188) -> 1.5 (-210)  pin O/U None/None  lim None  3 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Total Reception Ja'Kobi Lane Over      3.5 (-114) -> 3.5 (-138)  pin O/U 3.5/3.5  lim 250  2 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Total Reception Ja'Kobi Lane Under     3.5 (-114) -> 3.5 (104)  pin O/U 3.5/3.5  lim 250  2 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Receiving Yds  Chuba Hubbard Over     19.5 (-114) -> 19.5 (108)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Receiving Yds  Chuba Hubbard Under    19.5 (-114) -> 19.5 (-140)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Total Receptio D'Andre Swift Over     2.5 (-130) -> 2.5 (-148)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Total Receptio D'Andre Swift Under    2.5 (-102) -> 2.5 (112)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (529)
+## RETRACED (539)
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -6.5 (-105) -> -24.5 (-1800)  pin O/U None/None  lim None  64 chg
