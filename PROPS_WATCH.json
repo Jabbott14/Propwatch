@@ -1,46 +1,16 @@
 {
- "generated": "2026-12-29T02:39Z",
+ "generated": "2026-12-29T05:00Z",
  "markets_tracked": 11773,
- "pinnacle_joined": 30,
+ "pinnacle_joined": 0,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 90,
-  "HELD, JUICE DRIFTING": 124,
+  "MOVING": 78,
+  "HELD, JUICE DRIFTING": 114,
   "RETRACED": 513
  },
  "buckets": {
   "PIN LEADING": [],
   "MOVING": [
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Tyrone Tracy Jr - Rushing + Receiving Yds",
-    "runner": "Tyrone Tracy Jr Under",
-    "open": 36.5,
-    "open_odds": -114,
-    "now": 37.5,
-    "now_odds": null,
-    "changes": 36,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0115Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Tyrone Tracy Jr - Rushing + Receiving Yds",
-    "runner": "Tyrone Tracy Jr Over",
-    "open": 36.5,
-    "open_odds": -114,
-    "now": 37.5,
-    "now_odds": null,
-    "changes": 35,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0115Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
    {
     "game": "New York Giants @ Detroit Lions",
     "market": "J.J McCarthy - Passing TDs",
@@ -52,9 +22,9 @@
     "changes": 20,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 1.5,
-    "pin_under": 1.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -67,9 +37,9 @@
     "changes": 19,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 1.5,
-    "pin_under": 1.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -95,36 +65,6 @@
     "now": 9.5,
     "now_odds": -110,
     "changes": 14,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "2nd Half Spread",
-    "runner": "New York Giants",
-    "open": 2.5,
-    "open_odds": -110,
-    "now": 3.5,
-    "now_odds": -110,
-    "changes": 12,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "2nd Half Spread",
-    "runner": "Detroit Lions",
-    "open": -2.5,
-    "open_odds": -110,
-    "now": -3.5,
-    "now_odds": -120,
-    "changes": 12,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
@@ -202,9 +142,9 @@
     "changes": 10,
     "first": "2026-12-23T2009Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 6.5,
-    "pin_under": 6.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -217,9 +157,9 @@
     "changes": 10,
     "first": "2026-12-23T2009Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 6.5,
-    "pin_under": 6.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -262,9 +202,9 @@
     "changes": 10,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -277,9 +217,9 @@
     "changes": 10,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -472,9 +412,9 @@
     "changes": 8,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 40.5,
-    "pin_under": 40.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -487,9 +427,9 @@
     "changes": 8,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 40.5,
-    "pin_under": 40.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -502,9 +442,9 @@
     "changes": 7,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 5.5,
-    "pin_under": 5.5,
-    "pin_limit": 3000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -517,9 +457,9 @@
     "changes": 7,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 5.5,
-    "pin_under": 5.5,
-    "pin_limit": 3000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -547,9 +487,9 @@
     "changes": 6,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 2.5,
-    "pin_under": 2.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -562,9 +502,9 @@
     "changes": 6,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 2.5,
-    "pin_under": 2.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -622,9 +562,9 @@
     "changes": 6,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 103.5,
-    "pin_under": 103.5,
-    "pin_limit": 3000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -637,9 +577,9 @@
     "changes": 6,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 103.5,
-    "pin_under": 103.5,
-    "pin_limit": 3000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -682,9 +622,9 @@
     "changes": 6,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -697,9 +637,9 @@
     "changes": 6,
     "first": "2026-12-28T0956Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 4.5,
-    "pin_under": 4.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Philadelphia Eagles @ San Francisco 49ers",
@@ -772,9 +712,9 @@
     "changes": 5,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 257.5,
-    "pin_under": 257.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -787,9 +727,9 @@
     "changes": 5,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 257.5,
-    "pin_under": 257.5,
-    "pin_limit": 2000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -892,9 +832,9 @@
     "changes": 5,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 22.5,
-    "pin_under": 22.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "New York Giants @ Detroit Lions",
@@ -907,42 +847,72 @@
     "changes": 5,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
-    "pin_over": 22.5,
-    "pin_under": 22.5,
-    "pin_limit": 1000
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jalin Hyatt - Receiving Yds",
+    "runner": "Jalin Hyatt Over",
+    "open": 3.5,
+    "open_odds": -113,
+    "now": 0.5,
+    "now_odds": 102,
+    "changes": 5,
+    "first": "2026-12-28T1549Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Jalin Hyatt - Receiving Yds",
+    "runner": "Jalin Hyatt Under",
+    "open": 3.5,
+    "open_odds": -113,
+    "now": 0.5,
+    "now_odds": -136,
+    "changes": 5,
+    "first": "2026-12-28T1549Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Total Points",
+    "runner": "Over",
+    "open": 49.5,
+    "open_odds": -115,
+    "now": 40.5,
+    "now_odds": 102,
+    "changes": 4,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Total Points",
+    "runner": "Under",
+    "open": 49.5,
+    "open_odds": -105,
+    "now": 40.5,
+    "now_odds": -136,
+    "changes": 4,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    }
   ],
   "HELD, JUICE DRIFTING": [
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Cam Skattebo - Rushing + Receiving Yds",
-    "runner": "Cam Skattebo Under",
-    "open": 64.5,
-    "open_odds": -114,
-    "now": 56.5,
-    "now_odds": null,
-    "changes": 28,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0115Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Cam Skattebo - Rushing + Receiving Yds",
-    "runner": "Cam Skattebo Over",
-    "open": 64.5,
-    "open_odds": -114,
-    "now": 56.5,
-    "now_odds": null,
-    "changes": 26,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0115Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
    {
     "game": "New York Giants @ Detroit Lions",
     "market": "Any Time Touchdown Scorer",
@@ -983,21 +953,6 @@
     "now_odds": 1300,
     "changes": 23,
     "first": "2026-12-28T1739Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Game Specials - Touchdowns",
-    "runner": "Cam Skattebo, Jahmyr Gibbs, and Jameson Williams to Combine for 4+ TDs",
-    "open": 0,
-    "open_odds": 360,
-    "now": 0,
-    "now_odds": 440,
-    "changes": 22,
-    "first": "2026-12-28T1749Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
     "pin_under": null,
@@ -1086,21 +1041,6 @@
     "open_odds": -240,
     "now": 0,
     "now_odds": -3000,
-    "changes": 19,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "2nd Half Winner",
-    "runner": "New York Giants",
-    "open": 0,
-    "open_odds": 138,
-    "now": 0,
-    "now_odds": 184,
     "changes": 19,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
@@ -1320,6 +1260,21 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
+    "market": "4th Quarter Winner",
+    "runner": "Detroit Lions",
+    "open": 0,
+    "open_odds": -152,
+    "now": 0,
+    "now_odds": -152,
+    "changes": 16,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
     "market": "To Score 2+ Touchdowns",
     "runner": "Sam LaPorta",
     "open": 0,
@@ -1341,36 +1296,6 @@
     "open_odds": 850,
     "now": 0,
     "now_odds": 2500,
-    "changes": 16,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "2nd Half DET Lions Total Points",
-    "runner": "Over",
-    "open": 13.5,
-    "open_odds": -120,
-    "now": 13.5,
-    "now_odds": -152,
-    "changes": 16,
-    "first": "2026-12-23T0006Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "2nd Half DET Lions Total Points",
-    "runner": "Under",
-    "open": 13.5,
-    "open_odds": -106,
-    "now": 13.5,
-    "now_odds": 114,
     "changes": 16,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
@@ -1410,21 +1335,6 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
-    "market": "Game Specials - Receiving",
-    "runner": "Jameson Williams and Malik Nabers to Combine for 250+ Receiving Yards",
-    "open": 0,
-    "open_odds": 850,
-    "now": 0,
-    "now_odds": 1100,
-    "changes": 16,
-    "first": "2026-12-28T1739Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
     "market": "4th Quarter Winner",
     "runner": "New York Giants",
     "open": 0,
@@ -1446,6 +1356,21 @@
     "open_odds": 330,
     "now": 0,
     "now_odds": 500,
+    "changes": 15,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "2nd Touchdown Scorer",
+    "runner": "Cam Skattebo",
+    "open": 0,
+    "open_odds": 850,
+    "now": 0,
+    "now_odds": 950,
     "changes": 15,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
@@ -1486,11 +1411,11 @@
    {
     "game": "New York Giants @ Detroit Lions",
     "market": "Any Time Touchdown Scorer",
-    "runner": "Tyler Conklin",
+    "runner": "Jared Goff",
     "open": 0,
     "open_odds": 1000,
     "now": 0,
-    "now_odds": 2200,
+    "now_odds": 1400,
     "changes": 15,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
@@ -1530,6 +1455,21 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
+    "market": "4th Quarter Winner (3-Way)",
+    "runner": "New York Giants",
+    "open": 0,
+    "open_odds": 145,
+    "now": 0,
+    "now_odds": 145,
+    "changes": 14,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
     "market": "Any Time Touchdown Scorer",
     "runner": "Sione Vaki",
     "open": 0,
@@ -1553,6 +1493,21 @@
     "now_odds": 3300,
     "changes": 14,
     "first": "2026-12-28T1739Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "4th Quarter Spread",
+    "runner": "New York Giants",
+    "open": 1.5,
+    "open_odds": -126,
+    "now": 1.5,
+    "now_odds": -130,
+    "changes": 13,
+    "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
     "pin_under": null,
@@ -1606,11 +1561,11 @@
    {
     "game": "New York Giants @ Detroit Lions",
     "market": "Any Time Touchdown Scorer",
-    "runner": "J.J McCarthy",
+    "runner": "Brock Wright",
     "open": 0,
-    "open_odds": 950,
+    "open_odds": 650,
     "now": 0,
-    "now_odds": 950,
+    "now_odds": 1100,
     "changes": 12,
     "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
@@ -1620,14 +1575,29 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
-    "market": "Game Specials - Rushing",
-    "runner": "Cam Skattebo to record 50+ Rushing Yards in Each Half",
+    "market": "Any Time Touchdown Scorer",
+    "runner": "Tay Martin",
     "open": 0,
-    "open_odds": 2200,
+    "open_odds": 1300,
     "now": 0,
-    "now_odds": 10000,
+    "now_odds": 1600,
     "changes": 12,
-    "first": "2026-12-28T1749Z",
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "2nd Half Spread",
+    "runner": "Detroit Lions",
+    "open": -2.5,
+    "open_odds": -110,
+    "now": -3.5,
+    "now_odds": -120,
+    "changes": 12,
+    "first": "2026-12-23T0006Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
     "pin_under": null,
@@ -1641,21 +1611,6 @@
     "open_odds": 1400,
     "now": 0,
     "now_odds": 4000,
-    "changes": 12,
-    "first": "2026-12-28T1749Z",
-    "last": "2026-12-29T0215Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "New York Giants @ Detroit Lions",
-    "market": "Game Specials - Touchdowns",
-    "runner": "Cam Skattebo, Isaiah Likely, and Malachi Fields to Combine for 4+ TDs",
-    "open": 0,
-    "open_odds": 3000,
-    "now": 0,
-    "now_odds": 17500,
     "changes": 12,
     "first": "2026-12-28T1749Z",
     "last": "2026-12-29T0215Z",
@@ -1770,14 +1725,14 @@
    },
    {
     "game": "New York Giants @ Detroit Lions",
-    "market": "Any Time Touchdown Scorer",
-    "runner": "Cedrick Wilson Jr.",
+    "market": "Game Specials - Touchdowns",
+    "runner": "Amon-Ra St. Brown, Jahmyr Gibbs, and Malik Nabers to Combine for 4+ TDs",
     "open": 0,
-    "open_odds": 700,
+    "open_odds": 330,
     "now": 0,
-    "now_odds": 1000,
+    "now_odds": 380,
     "changes": 10,
-    "first": "2026-12-28T2349Z",
+    "first": "2026-12-29T0015Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
     "pin_under": null,
@@ -1808,6 +1763,51 @@
     "now_odds": 2200,
     "changes": 9,
     "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Any Time Touchdown Scorer",
+    "runner": "NY Giants Defense",
+    "open": 0,
+    "open_odds": 700,
+    "now": 0,
+    "now_odds": 1200,
+    "changes": 9,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "1st Half Winner (3-Way)",
+    "runner": "New York Giants",
+    "open": 0,
+    "open_odds": 210,
+    "now": 0,
+    "now_odds": 1300,
+    "changes": 9,
+    "first": "2026-12-23T0006Z",
+    "last": "2026-12-29T0215Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Detroit Lions",
+    "market": "Most Receiving Yards",
+    "runner": "Isaiah Likely",
+    "open": 0,
+    "open_odds": 600,
+    "now": 0,
+    "now_odds": 2200,
+    "changes": 9,
+    "first": "2026-12-28T1549Z",
     "last": "2026-12-29T0215Z",
     "pin_over": null,
     "pin_under": null,
