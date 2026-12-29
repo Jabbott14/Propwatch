@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T07:45Z
+Generated 2026-12-29T08:11Z
 
 ```
 
@@ -40,10 +40,10 @@ Generated 2026-12-29T07:45Z
   spread                           22-21-2  -1.14u  ROI -2.6%  hit 51.2%  n=43
   moneyline                        24-30  +0.58u  ROI +1.1%  hit 44.4%  n=54
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30
-  player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21
+  player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             66-99-2  -19.77u  ROI -12.0%  hit 40.0%  n=165
+  LEAN                             67-99-2  -18.88u  ROI -11.4%  hit 40.4%  n=166
   PIN-GAP                          22-22  -4.17u  ROI -9.5%  hit 50.0%  n=44
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
@@ -53,11 +53,11 @@ Generated 2026-12-29T07:45Z
   spread                           39-39-6  -3.42u  ROI -4.4%  hit 50.0%  n=78  (break-even ~52.4%)
   moneyline                        45-71  -6.30u  ROI -5.4%  hit 38.8%  n=116  (break-even ~varies by price)
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30  (break-even ~52.4%)
-  player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21  (break-even ~52.4%)
+  player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22  (break-even ~52.4%)
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             95-151-6  -29.46u  ROI -12.0%  hit 38.6%  n=246
+  LEAN                             96-151-6  -28.58u  ROI -11.6%  hit 38.9%  n=247
   PIN-GAP                          33-30  -2.79u  ROI -4.4%  hit 52.4%  n=63
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
@@ -65,8 +65,7 @@ Generated 2026-12-29T07:45Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 42
-  2026-12-29T01:15  LEAN       2026-12-29-nfl-NYG@DET-prop_recv_yds-over-jameson-williams Jameson Williams Over 64.5 Receiving Yds (-113)
+open: 43
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
@@ -86,8 +85,10 @@ open: 42
   2026-12-30T00:00  LEAN       2026-12-29-cbb-MRST@MSM-moneyline-away         MRST ML -122
   2026-12-30T00:00  LEAN       2026-12-29-cbb-MRST@MSM-total-under            Under 125.5 (-110)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-MVSU@BAY-total-over             Over 145.5 (-110)
+  2026-12-30T00:00  LEAN       2026-12-29-cbb-NORF@TENN-total-under           Under 143.5 (-105)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-QUIN@RID-moneyline-away         QUIN ML -235
   2026-12-30T00:00  LEAN       2026-12-29-cbb-SEA@ILL-total-over              Over 167.5 (-115)
+  2026-12-30T00:00  LEAN       2026-12-29-cbb-SIE@FAIR-moneyline-home         FAIR ML +125
   2026-12-30T00:00  LEAN       2026-12-29-cbb-UNI@BEL-total-over              Over 144.5 (-115)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NCST@MIA-total-under            Under 155.5 (-114)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NEOM@KSU-total-over             Over 149.5 (-115)
