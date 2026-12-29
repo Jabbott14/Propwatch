@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T18:20:39.989101+00:00",
+ "fetched": "2026-12-29T18:25:06.606443+00:00",
  "n": 800,
  "rows": [
   {
@@ -4604,6 +4604,22 @@
   },
   {
    "team": "New York Giants",
+   "player": "Malachi Fields",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions.",
+   "date": "2026-12-29T18:11Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Devin Singletary",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Singletary rushed two times for 10 yards in Monday night's 17-10 loss to the Lions.",
+   "date": "2026-12-29T18:08Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Jameis Winston",
    "pos": "QB",
    "status": "Active",
@@ -4756,27 +4772,11 @@
   },
   {
    "team": "New York Giants",
-   "player": "Devin Singletary",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Singletary returned one kick for 24 yards during the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-23T02:18Z"
-  },
-  {
-   "team": "New York Giants",
    "player": "Jalin Hyatt",
    "pos": "WR",
    "status": "Active",
    "detail": "Hyatt played 27 snaps (24 on offense, three on special teams) and failed to haul in his lone target during the Giants' 21-13 win over the Browns on Sunday.",
    "date": "2026-12-23T02:13Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Malachi Fields",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.",
-   "date": "2026-12-22T02:50Z"
   },
   {
    "team": "New York Giants",
