@@ -28,5 +28,35 @@
    0,
    6
   ]
+ },
+ "401915453": {
+  "as": 14,
+  "away": "Duke Blue Devils",
+  "away_abbr": "DUKE",
+  "away_grp": null,
+  "date": "2026-12-28T22:00Z",
+  "h1a": 0,
+  "h1h": 3,
+  "h2a": 14,
+  "h2h": 21,
+  "home": "Arizona Wildcats",
+  "home_abbr": "ARIZ",
+  "home_grp": null,
+  "hs": 24,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   0,
+   0,
+   7,
+   7
+  ],
+  "qh": [
+   0,
+   3,
+   14,
+   7
+  ]
  }
 }
