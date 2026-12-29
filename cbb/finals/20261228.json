@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917590": {
+  "as": 78,
+  "away": "Evergreen State Geoducks",
+  "away_abbr": "ESC",
+  "date": "2026-12-28T22:00Z",
+  "h1a": 39,
+  "h1h": 55,
+  "home": "Portland Pilots",
+  "home_abbr": "PORT",
+  "hs": 119,
+  "neutral": false,
+  "ot": false
+ },
  "401919767": {
   "as": 46,
   "away": "Manhattanville Valiants",
@@ -35,6 +48,19 @@
   "home": "Jacksonville Dolphins",
   "home_abbr": "JAX",
   "hs": 102,
+  "neutral": false,
+  "ot": false
+ },
+ "401922053": {
+  "as": 49,
+  "away": "Lynchburg Hornets",
+  "away_abbr": "LYBG",
+  "date": "2026-12-28T22:00Z",
+  "h1a": 28,
+  "h1h": 64,
+  "home": "Longwood Lancers",
+  "home_abbr": "LONG",
+  "hs": 109,
   "neutral": false,
   "ot": false
  },
@@ -87,6 +113,19 @@
   "home": "Drexel Dragons",
   "home_abbr": "DREX",
   "hs": 121,
+  "neutral": false,
+  "ot": false
+ },
+ "401926866": {
+  "as": 54,
+  "away": "Columbia (SC) Fighting Koalas",
+  "away_abbr": "CCSC",
+  "date": "2026-12-28T22:00Z",
+  "h1a": 32,
+  "h1h": 53,
+  "home": "UNC Wilmington Seahawks",
+  "home_abbr": "UNCW",
+  "hs": 101,
   "neutral": false,
   "ot": false
  },
