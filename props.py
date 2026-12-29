@@ -289,12 +289,19 @@ def classify(seq, pin_over, pin_under, now):
     # forward cell (47-36, +7.2%), and the only read that is ahead of the market.
     fd_win = _in_window(seq, now, LEAD_WINDOW_H)
     fd_flat_recent = len(fd_win) < 2 or fd_win[0][1] == fd_win[-1][1]
+    # 2026-12-29 (weekly review): "FanDuel flat" is not "FanDuel behind". A FanDuel number
+    # that was ALREADY at Pinnacle's new number (or past it) is flat too, and was flagged
+    # PIN LEADING with nothing left to take -- 52 such props on 2026-12-25. Pinnacle must
+    # have moved p0 -> p1 and FanDuel's current number must still sit on the p0 side of p1.
+    fd_now = seq[-1][1] if seq else None
     for ps in (pin_over, pin_under):
         pw = _in_window(ps or [], now, LEAD_WINDOW_H)
         if len(pw) >= 2:
             pts = [x[1] for x in pw if x[1] is not None]
             if len(set(pts)) > 1 and fd_flat_recent:
-                return "PIN LEADING"
+                p0, p1 = pts[0], pts[-1]
+                if fd_now is not None and p1 != p0 and (p1 - p0) * (p1 - fd_now) > 0:
+                    return "PIN LEADING"
 
     hs = [x[1] for x in seq if x[1] is not None]
     if len(hs) >= 2:
