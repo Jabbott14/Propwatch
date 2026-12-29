@@ -1,4 +1,17 @@
 {
+ "401911068": {
+  "as": 75,
+  "away": "Michigan Dearborn Wolves",
+  "away_abbr": "UMDB",
+  "date": "2026-12-29T20:30Z",
+  "h1a": 41,
+  "h1h": 40,
+  "home": "Central Michigan Chippewas",
+  "home_abbr": "CMU",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
  "401918095": {
   "as": 74,
   "away": "Virginia Cavaliers",
