@@ -1,6 +1,6 @@
 # CBB scorecard
 
-Generated 2026-12-29 07:43 UTC. 2025 graded games (4 finished games had no final score matched and are not graded).
+Generated 2026-12-29 08:10 UTC. 2025 graded games (4 finished games had no final score matched and are not graded).
 
 ## Read this first: fit vs forward
 
