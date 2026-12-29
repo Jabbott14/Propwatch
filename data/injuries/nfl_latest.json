@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T18:25:06.606443+00:00",
+ "fetched": "2026-12-29T21:11:51.670524+00:00",
  "n": 800,
  "rows": [
   {
@@ -204,15 +204,15 @@
   },
   {
    "team": "Atlanta Falcons",
-   "player": "C.J. Henderson",
+   "player": "Billy Bowman Jr.",
    "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-29T21:07Z"
   },
   {
    "team": "Atlanta Falcons",
-   "player": "Billy Bowman Jr.",
+   "player": "C.J. Henderson",
    "pos": "CB",
    "status": "Questionable",
    "detail": "questionable",
@@ -404,6 +404,14 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Jaylinn Hawkins",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-29T20:34Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Nate Wiggins",
    "pos": "CB",
    "status": "Questionable",
@@ -473,14 +481,6 @@
    "status": "Active",
    "detail": "Kone (quadriceps) was activated from injured reserve by the Ravens on Monday.",
    "date": "2026-12-29T00:29Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Jaylinn Hawkins",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Hawkins (back) was listed as a DNP for Monday's walkthrough practice.",
-   "date": "2026-12-29T00:28Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -1404,6 +1404,22 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Krys Barnes",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "The Browns signed Barnes off their practice squad Tuesday.",
+   "date": "2026-12-29T19:23Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Maliek Collins",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "detail": "The Browns placed Collins (Achilles) on injured reserve Tuesday.",
+   "date": "2026-12-29T19:21Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Tyson Campbell",
    "pos": "CB",
    "status": "Questionable",
@@ -1465,14 +1481,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-28T18:27Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Maliek Collins",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "Collins tore his Achilles during Sunday's overtime loss to Baltimore and will miss the remainder of the campaign, Adam Schefter of ESPN reports.",
-   "date": "2026-12-28T15:40Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1590,14 +1598,6 @@
    "team": "Cleveland Browns",
    "player": "Sam Williams",
    "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T19:55Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Emmanuel McNeil-Warren",
-   "pos": "S",
    "status": "Active",
    "detail": null,
    "date": "2026-12-25T19:55Z"
@@ -2004,11 +2004,51 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Chris Hubbard",
+   "pos": "G",
+   "status": "Out",
+   "detail": "Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",
+   "date": "2026-12-29T20:20Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Blake Miller",
    "pos": "OT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-29T15:29Z"
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T20:11Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Brian Branch",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Branch avoided a serious back injury Monday night against the Giants but remains in concussion protocol Tuesday, Jeremy Fowler of ESPN.com reports.",
+   "date": "2026-12-29T18:40Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Jacob Saylors",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Saylors rushed one time for three yards in Monday night's 17-10 win over the Giants.",
+   "date": "2026-12-29T18:33Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Jake Bates",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Bates went 1-for-2 on field-goal attempts and made both PATs in Monday night's 17-10 win over the Giants.",
+   "date": "2026-12-29T18:19Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Vaki rushed three times for 10 yards and caught three of four targets for 17 yards in Monday night's 17-10 win over the Giants.",
+   "date": "2026-12-29T18:14Z"
   },
   {
    "team": "Detroit Lions",
@@ -2036,27 +2076,11 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Chris Hubbard",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports.",
-   "date": "2026-12-29T05:41Z"
-  },
-  {
-   "team": "Detroit Lions",
    "player": "Sam LaPorta",
    "pos": "TE",
    "status": "Active",
    "detail": "LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.",
    "date": "2026-12-29T05:35Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Brian Branch",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Branch is in concussion protocol, and doctors are \"running studies\" on his torso and back injuries after he was unable to return to Monday's 17-10 win over the Giants, Jeremy Reisman of PrideOfDetroit.com reports.",
-   "date": "2026-12-29T05:30Z"
   },
   {
    "team": "Detroit Lions",
@@ -2177,30 +2201,6 @@
    "status": "Injured Reserve",
    "detail": "Harper (ankle) has been ruled out for Monday's game against the Giants.",
    "date": "2026-12-27T01:38Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Cade Mays",
-   "pos": "C",
-   "status": "Injured Reserve",
-   "detail": "Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",
-   "date": "2026-12-24T00:50Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Sione Vaki",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports.",
-   "date": "2026-12-22T15:50Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jacob Saylors",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Saylors turned two carries into three yards during the Lions' 27-24 win over the Vikings on Sunday.",
-   "date": "2026-12-22T02:54Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2407,8 +2407,8 @@
    "player": "Tommy Togiai",
    "pos": "DT",
    "status": "Out",
-   "detail": "out",
-   "date": "2026-12-29T17:33Z"
+   "detail": "Coach DeMeco Ryans said Tuesday that Togiai (hip) will not play Monday night against the Packers, Aaron Wilson of KPRC 2 Houston reports.",
+   "date": "2026-12-29T18:45Z"
   },
   {
    "team": "Houston Texans",
@@ -3804,6 +3804,22 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Jaylin Simpson",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "detail": "The Dolphins placed Simpson (knee) on injured reserve Tuesday.",
+   "date": "2026-12-29T20:46Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Malik Willis",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "detail": "The Dolphins placed Willis (core) on injured reserve Tuesday.",
+   "date": "2026-12-29T20:22Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Jalen Reagor",
    "pos": "WR",
    "status": "Questionable",
@@ -3857,14 +3873,6 @@
    "status": "Active",
    "detail": "McCord is expected to be the Dolphins' starting quarterback for the last two games of the 2026 campaign in the absence of Malik Willis (groin), Barry Jackson of the Miami Herald reports.",
    "date": "2026-12-28T22:21Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Malik Willis",
-   "pos": "QB",
-   "status": "Out",
-   "detail": "Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-28T22:05Z"
   },
   {
    "team": "Miami Dolphins",
@@ -3945,14 +3953,6 @@
    "status": "Questionable",
    "detail": "Kingston (knee) did not return to Sunday's 22-20 loss to the Chargers.",
    "date": "2026-12-27T21:14Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jaylin Simpson",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Simpson (knee) is questionable to return to Sunday's game against the Chargers.",
-   "date": "2026-12-27T20:24Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4604,6 +4604,30 @@
   },
   {
    "team": "New York Giants",
+   "player": "Jaxson Dart",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "detail": "Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is \"on schedule\" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.",
+   "date": "2026-12-29T21:02Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports.",
+   "date": "2026-12-29T20:42Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Jalin Hyatt",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Hyatt caught both targets for 45 yards in Monday night's 17-10 loss to the Lions.",
+   "date": "2026-12-29T18:25Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Malachi Fields",
    "pos": "WR",
    "status": "Active",
@@ -4625,14 +4649,6 @@
    "status": "Active",
    "detail": "Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports.",
    "date": "2026-12-29T16:38Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "J.J. McCarthy",
-   "pos": "QB",
-   "status": "Doubtful",
-   "detail": "McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports.",
-   "date": "2026-12-29T16:29Z"
   },
   {
    "team": "New York Giants",
@@ -4761,22 +4777,6 @@
    "status": "Active",
    "detail": "The Giants activated Black (groin) from injured reserve Wednesday, Dan Salomone and Matt Citak of the Giants' official site report.",
    "date": "2026-12-24T01:16Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Jaxson Dart",
-   "pos": "QB",
-   "status": "Injured Reserve",
-   "detail": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.",
-   "date": "2026-12-23T20:41Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Jalin Hyatt",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Hyatt played 27 snaps (24 on offense, three on special teams) and failed to haul in his lone target during the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-23T02:13Z"
   },
   {
    "team": "New York Giants",
@@ -5039,7 +5039,7 @@
    "player": "Cole Payton",
    "pos": "QB",
    "status": "Active",
-   "detail": "Eagles head coach Nick Sirianni said Monday that the offense could run special packages designed for Payton despite his role as QB No. 2, Olivia Reiner of The Philadelphia Inquirer reports.",
+   "detail": "Eagles head coach Nick Sirianni said Monday that the offense could run special packages for Payton over the final two games of the season, Olivia Reiner of The Philadelphia Inquirer reports.",
    "date": "2026-12-28T20:23Z"
   },
   {
@@ -5215,7 +5215,7 @@
    "player": "Mason Rudolph",
    "pos": "QB",
    "status": "Out",
-   "detail": "Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",
+   "detail": "Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",
    "date": "2026-12-28T21:58Z"
   },
   {
@@ -6204,6 +6204,14 @@
   },
   {
    "team": "Washington Commanders",
+   "player": "Deatrich Wise Jr.",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "detail": "The Commanders placed Wise (shoulder) on injured reserve Tuesday.",
+   "date": "2026-12-29T18:50Z"
+  },
+  {
+   "team": "Washington Commanders",
    "player": "Treylon Burks",
    "pos": "WR",
    "status": "Questionable",
@@ -6217,14 +6225,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-29T17:03Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Deatrich Wise Jr.",
-   "pos": "DE",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-29T16:51Z"
   },
   {
    "team": "Washington Commanders",

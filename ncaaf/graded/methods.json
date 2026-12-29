@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:25Z",
+ "generated": "2026-12-29T21:12Z",
  "graded_games": 106,
  "methods": [
   {
@@ -6830,23 +6830,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "South Carolina Gamecocks ML -630",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:money_level",
-    "moneyline:pin_holding",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:follow_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-29T22:30:00.000Z",
    "game": "OKST@CLEM",
    "market": "moneyline",
@@ -7052,21 +7035,6 @@
     "moneyline:follow_move"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "spread",
-   "side": "home",
-   "pick": "South Carolina Gamecocks -13.5 (-120)",
-   "methods": [
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:with_public_60_64",
-    "spread:pin_value"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-29T22:30:00.000Z",
@@ -7511,23 +7479,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 47.5 (-105)",
-   "methods": [
-    "total:money_level",
-    "total:with_public_60_64",
-    "total:pin_holding",
-    "total:pin_move",
-    "total:money_moving",
-    "total:sharp_gap",
-    "total:follow_move"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-29T22:30:00.000Z",
    "game": "OKST@CLEM",
    "market": "total",
@@ -7813,20 +7764,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 47.5 (-115)",
-   "methods": [
-    "total:mined_bigger_bets_other_side",
-    "total:fade_public_60_64",
-    "total:pin_value",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T22:30:00.000Z",
    "game": "OKST@CLEM",
    "market": "total",
@@ -8075,18 +8012,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "spread",
-   "side": "away",
-   "pick": "East Carolina Pirates +13.5 (-100)",
-   "methods": [
-    "spread:fade_public_60_64",
-    "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-30T02:00:00.000Z",
    "game": "HOU@ORE",
    "market": "spread",
@@ -8237,21 +8162,6 @@
    "methods": [
     "spread:fade_public_50_59",
     "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "East Carolina Pirates ML +450",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65",
-    "moneyline:money_delta",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
    ],
    "best_status": "TRIAL"
   },

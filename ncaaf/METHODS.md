@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2026-12-29 18:25 UTC by `methods.py` from 106 graded games. No Claude session.
+Generated 2026-12-29 21:12 UTC by `methods.py` from 106 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -153,7 +153,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2027-01-01T00:30 | BAY@MIZ | Missouri Tigers -2.5 (-120) | `consensus_gap` 22-13 (+17.4%) | money_level, public_75, with_public_75_84, public_65, pin_value | yes |
 | LEAD | 2027-01-01T17:00 | IOWA@ND | Notre Dame Fighting Irish -9.5 (-124) | `consensus_gap` 22-13 (+17.4%) | money_level, fade_public_50_59, sharp_gap, money_moving, money_delta, pin_value | yes |
 | LEAD | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-120) | `consensus_gap` 22-13 (+17.4%) | fade_public_60_64 | yes |
-| COOLING | 2026-12-29T19:00 | ECU@SC | South Carolina Gamecocks ML -630 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, with_public_85_100, public_65, public_75, follow_move | yes |
 | COOLING | 2026-12-29T22:30 | OKST@CLEM | Clemson Tigers ML -156 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, public_65, public_75, with_public_75_84, follow_move, consensus_gap | yes |
 | COOLING | 2026-12-30T02:00 | HOU@ORE | Oregon Ducks ML -194 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, with_public_85_100, public_65, public_75, pin_holding+good_number, follow_move, sharp_gap, money_moving | yes |
 | COOLING | 2026-12-30T16:30 | LOU@AUB | Auburn Tigers ML -550 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, with_public_85_100, public_65, public_75, follow_move | yes |
@@ -164,7 +163,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons ML +136 | `pin_move` 38-22 (+11.5%) | pin_holding, rlm_quiet, justin_fade+line+pin+limit, justin_fade+line+pin, fade_public_75_84, justin_quiet_money+pin, justin_quiet_money, justin_fade+line, old_strong, fade_public_65, follow_move, sharp_gap, money_moving | yes |
 | COOLING | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers ML +116 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, rlm_ratio, justin_quiet_money+pin, justin_quiet_money, pin_rlm, fade_public_85_100, old_strong, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | COOLING | 2027-01-02T20:30 | MEM@LT | Memphis Tigers ML -400 | `pin_move` 38-22 (+11.5%) | money_level, pin_holding, with_public_85_100, public_65, public_75, pin_holding+good_number, follow_move | yes |
-| LEAD | 2026-12-29T19:00 | ECU@SC | South Carolina Gamecocks -13.5 (-120) | `follow_move` 48-38 (+6.3%) | money_level, pin_move, with_public_60_64, pin_value | yes |
 | LEAD | 2026-12-29T22:30 | OKST@CLEM | Clemson Tigers -3.5 (-100) | `follow_move` 48-38 (+6.3%) | money_level, pin_move, pin_holding, justin_quiet_money+pin, justin_quiet_money, fade_public_50_59, sharp_gap, money_moving, money_delta | yes |
 | LEAD | 2026-12-30T20:00 | PSU@UK | Kentucky Wildcats -5.5 (-110) | `follow_move` 48-38 (+6.3%) | money_level, pin_move, pin_holding, pin_holding+good_number, public_65, with_public_65_74, sharp_gap, money_moving, pin_value | yes |
 | LEAD | 2026-12-31T19:00 | SMU@UCLA | UCLA Bruins -7.5 (-114) | `follow_move` 48-38 (+6.3%) | money_level, with_public_60_64, sharp_gap, money_moving | yes |
@@ -192,7 +190,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2027-01-02T01:00 | TEX@WF | Texas Longhorns ML -164 | `money_level` 76-28 (+4.3%) | public_65, public_75, with_public_75_84, consensus_gap | yes |
 | COOLING | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats ML +290 | `money_level` 76-28 (+4.3%) | rlm_ratio, justin_quiet_money, fade_public_85_100, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | COOLING | 2027-01-03T00:30 | ISU@LSU | LSU Tigers ML -250 | `money_level` 76-28 (+4.3%) | with_public_85_100, public_65, public_75, follow_move, consensus_gap | yes |
-| LEAD | 2026-12-29T19:00 | ECU@SC | Over 47.5 (-105) | `money_level` 56-50 (+1.0%) | with_public_60_64, pin_holding, pin_move, money_moving, sharp_gap, follow_move | yes |
 | LEAD | 2026-12-29T22:30 | OKST@CLEM | Under 49.5 (-106) | `money_level` 56-50 (+1.0%) | fade_public_50_59, money_moving, sharp_gap, money_delta | yes |
 | LEAD | 2026-12-30T02:00 | HOU@ORE | Over 60.5 (-110) | `money_level` 56-50 (+1.0%) | fade_public_50_59, pin_holding, justin_quiet_money, justin_quiet_money+pin, pin_move, money_moving, sharp_gap, follow_move | yes |
 | LEAD | 2026-12-30T16:30 | LOU@AUB | Over 49.5 (-110) | `money_level` 56-50 (+1.0%) | with_public_60_64, money_moving, sharp_gap, pin_value | yes |
@@ -211,7 +208,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2027-01-03T00:30 | ISU@LSU | Over 52.5 (-114) | `money_level` 56-50 (+1.0%) | fade_public_50_59, justin_quiet_money, money_moving, sharp_gap, follow_move | yes |
 | TRIAL | 2026-12-30T16:30 | LOU@AUB | Louisville Cardinals ML +400 | `pin_value` 3-12 (+10.3%) | fade_public_85_100, fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-31T20:45 | USC@MISS | Under 66.5 (-115) | `with_public_60_64` 1-0 (+95.2%) | - | yes |
-| TRIAL | 2026-12-29T19:00 | ECU@SC | Under 47.5 (-115) | `mined_bigger_bets_other_side` 1-0 (+92.6%) | fade_public_60_64, pin_value, money_delta | yes |
 | TRIAL | 2026-12-29T22:30 | OKST@CLEM | Over 49.5 (-114) | `mined_bigger_bets_other_side` 1-0 (+92.6%) | with_public_50_59, consensus_gap, pin_move, pin_value | yes |
 | TRIAL | 2026-12-30T02:00 | HOU@ORE | Under 60.5 (-110) | `mined_bigger_bets_other_side` 1-0 (+92.6%) | with_public_50_59, pin_value | yes |
 | TRIAL | 2027-01-02T01:00 | TEX@WF | Over 44.5 (-110) | `mined_bigger_bets_other_side` 1-0 (+92.6%) | fade_public_50_59 | yes |
@@ -229,7 +225,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-29T22:30 | OKST@CLEM | Oklahoma State Cowboys ML +130 | `fade_public_75_84` 0-0 | fade_public_65, money_delta, sharp_gap, money_moving | yes |
 | TRIAL | 2027-01-01T00:30 | BAY@MIZ | Under 42.5 (-110) | `justin_fade+line+pin` 0-0 | justin_fade+line, fade_public_75_84, rlm_quiet, old_strong, fade_public_65, pin_move, follow_move | yes |
 | TRIAL | 2026-12-31T19:00 | SMU@UCLA | Under 48.5 (-110) | `justin_fade+line` 0-0 | rlm_quiet, fade_public_60_64, follow_move, money_delta | yes |
-| TRIAL | 2026-12-29T19:00 | ECU@SC | East Carolina Pirates +13.5 (-100) | `fade_public_60_64` 0-0 | money_delta | yes |
 | TRIAL | 2026-12-30T02:00 | HOU@ORE | Houston Cougars +4.5 (-115) | `fade_public_60_64` 0-0 | sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-30T16:30 | LOU@AUB | Louisville Cardinals +13.5 (-105) | `fade_public_60_64` 0-0 | - | yes |
 | TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs +7.5 (-106) | `fade_public_60_64` 0-0 | money_delta | yes |
@@ -243,7 +238,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-31T00:30 | MIA@UTAH | Under 61.5 (-115) | `with_public_50_59` 0-1 (-100.0%) | - | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Under 52.5 (-106) | `with_public_50_59` 0-1 (-100.0%) | - | yes |
 | TRIAL | 2026-12-31T00:30 | MIA@UTAH | Miami (FL) Hurricanes -1.5 (-100) | `fade_public_50_59` 0-1 (-100.0%) | money_delta | yes |
-| TRIAL | 2026-12-29T19:00 | ECU@SC | East Carolina Pirates ML +450 | `fade_public_85_100` 0-1 (-100.0%) | fade_public_65, money_delta, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-30T02:00 | HOU@ORE | Houston Cougars ML +160 | `fade_public_85_100` 0-1 (-100.0%) | fade_public_65, consensus_gap | yes |
 | TRIAL | 2026-12-30T20:00 | PSU@UK | Penn State Nittany Lions ML +168 | `fade_public_85_100` 0-1 (-100.0%) | fade_public_65, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs ML +250 | `fade_public_85_100` 0-1 (-100.0%) | fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
