@@ -1,6 +1,6 @@
 # NCAAF scorecard
 
-Generated 2026-12-29 07:03 UTC. 106 graded games (6 finished games had no final score matched and are not graded).
+Generated 2026-12-29 07:20 UTC. 106 graded games (6 finished games had no final score matched and are not graded).
 
 ## Read this first: fit vs forward
 
