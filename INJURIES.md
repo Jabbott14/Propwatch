@@ -1,30 +1,29 @@
 # NFL injuries
 
-Fetched 2026-12-28 23:48 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Kedon Slovis** -- Out (out)
 - Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports.)
-- Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.)
+- Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.)
 - Miami Dolphins: **Malik Willis** -- Out (Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports.)
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
-- New York Jets: **Geno Smith** -- Questionable (According to head coach Aaron Glenn, Smith (knee) will remain the Jets' starting quarterback if he's available for Week 17 against the Vikings, Rich Cimini of ESPN.com reports.)
+- New York Jets: **Geno Smith** -- Questionable (Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
 | team | player | pos | status | detail |
 |---|---|---|---|---|
 | Arizona Cardinals | Kedon Slovis | QB | Out | out |
-| Arizona Cardinals | Jon Gaines II | G | Out | out |
-| Arizona Cardinals | Teagan Quitoriano | TE | Injured Reserve | The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday. |
+| Arizona Cardinals | Jon Gaines II | G | Out | Gaines (ankle) is expected to be placed on injured reserve by the Cardinals, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Out | Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a "better update" is expected Wednesday, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Drake London | WR | Out | Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports. |
-| Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN. |
+| Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
 | Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) is questionable to return to Sunday's game against Cleveland. |
 | Buffalo Bills | Keleki Latu | TE | Out | out |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
@@ -38,19 +37,19 @@ Fetched 2026-12-28 23:48 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Kyle Monangai | RB | Doubtful | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. |
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (back) is questionable to return to Friday's game against the Packers. |
-| Cincinnati Bengals | Chase Brown | RB | Out | Head coach Zac Taylor said Monday that the Bengals are going to take it day-to-day with Brown (ankle) ahead of Thursday night's game against the Ravens, Kelsey Conway of The Cincinnati Enquirer reports. |
-| Cincinnati Bengals | Colbie Young | WR | Out | out |
+| Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine was limited at Monday's walkthrough due to a knee injury. |
+| Cincinnati Bengals | Dalton Risner | G | Questionable | questionable |
 | Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports. |
+| Detroit Lions | Isiah Pacheco | RB | Out | Pacheco (ankle) is inactive for Monday's game against the Giants. |
+| Detroit Lions | Isaac TeSlaa | WR | Out | TeSlaa (coach's decision) is inactive for Monday's game against the Giants. |
+| Detroit Lions | Devin Cochran | OT | Out | Cochran (knee) is inactive for Monday's game against the Giants. |
+| Detroit Lions | Blake Miller | OT | Out | inactive |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
-| Detroit Lions | Blake Miller | OT | Out | Coach Dan Campbell said Monday that the Lions are evaluating whether Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
 | Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
-| Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) is listed as questionable for Monday's game against the Giants. |
-| Detroit Lions | Amon-Ra St. Brown | WR | Questionable | According to Tom Pelissero of Netflix, St. Brown (ribs) has a "good chance" to play Monday night against the Giants. |
-| Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Tank Dell | WR | Out | out |
 | Houston Texans | Marlin Klein | TE | Out | out |
@@ -72,7 +71,7 @@ Fetched 2026-12-28 23:48 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's "less likely than likely" Adams (hamstring) will be able to play against the Buccaneers on Sunday. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Los Angeles Rams | Colby Parkinson | TE | Questionable | Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports. |
-| Los Angeles Rams | David Quessenberry | OT | Questionable | questionable |
+| Los Angeles Rams | David Quessenberry | OT | Questionable | Quessenberry suffered a shin contusion during Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports. |
 | Miami Dolphins | Malik Willis | QB | Out | Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports. |
 | Miami Dolphins | Jalen Reagor | WR | Out | out |
 | Miami Dolphins | Jonah Savaiinaea | G | Out | out |
@@ -82,23 +81,25 @@ Fetched 2026-12-28 23:48 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel  noted Monday that there's a chance Henderson (illness) could practice this week, Doug Kyed of the Boston Herald reports. |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Out | out |
-| New York Giants | Darnell Mooney | WR | Out | Mooney (knee) has been ruled out for Monday night's game against the Lions,  Dan Salomone of the Giants' official site reports. |
-| New York Giants | Jon Runyan | G | Out | Runyan (knee) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports. |
+| New York Giants | Darnell Mooney | WR | Out | inactive |
+| New York Giants | Thomas Fidone II | TE | Out | inactive |
+| New York Giants | J.C. Davis | OT | Out | inactive |
+| New York Giants | Jon Runyan | G | Out | inactive |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports. |
 | New York Jets | Dylan Parham | G | Out | out |
-| New York Jets | Jordan Meredith | C | Injured Reserve | ir |
-| New York Jets | Geno Smith | QB | Questionable | According to head coach Aaron Glenn, Smith (knee) will remain the Jets' starting quarterback if he's available for Week 17 against the Vikings, Rich Cimini of ESPN.com reports. |
-| New York Jets | Anez Cooper | G | Questionable | questionable |
+| New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
+| New York Jets | Geno Smith | QB | Questionable | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. |
+| New York Jets | Anez Cooper | G | Questionable | Cooper (shoulder) was activated from injured reserve by the Jets on Monday. |
 | Philadelphia Eagles | Will Shipley | RB | Out | out |
 | Philadelphia Eagles | Darius Cooper | WR | Out | out |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Out | Freiermuth said Monday that he aggravated his knee and hamstring injuries during the Steelers' Week 15 tie with Baltimore, Brooke Pryor of ESPN.com reports. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City. |
-| San Francisco 49ers | Deebo Samuel Sr. | WR | Out | out |
-| San Francisco 49ers | Mike Evans | WR | Out | out |
+| San Francisco 49ers | Deebo Samuel Sr. | WR | Out | Head coach Kyle Shanahan said Monday that he won't rule out Samuel (shoulder) or Mike Evans (Achilles) for the 49ers' Week 17 contest against the Eagles, Nick Wagoner of ESPN.com reports. |
+| San Francisco 49ers | Mike Evans | WR | Out | Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | San Francisco 49ers | Dominick Puni | G | Out | out |
-| San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports. |
+| San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan told reporters Monday that the hope is that Stribling (ankle) is cleared to participate in Wednesday's practice, Harrison Rich of the San Francisco Chronicle reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Out | Seahawks head coach Mike Macdonald said Monday that he is "optimistic" Charbonnet (concussion) can play Sunday against the Panthers, Gregg Bell of The Tacoma News Tribune reports. |
 | Seattle Seahawks | Irv Charles | WR | Out | out |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports. |
