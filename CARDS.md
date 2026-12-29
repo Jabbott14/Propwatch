@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T13:23Z
+Generated 2026-12-29T15:01Z
 
 ```
 
@@ -37,30 +37,35 @@ Generated 2026-12-29T13:23Z
 #### NFL
 -- NFL — distinct plays (first entry per game/market/side; 151 re-quotes folded) --
   total                            23-27  -6.21u  ROI -12.4%  hit 46.0%  n=50
-  spread                           22-21-2  -1.14u  ROI -2.6%  hit 51.2%  n=43
-  moneyline                        24-30  +0.58u  ROI +1.1%  hit 44.4%  n=54
+  spread                           21-20-2  -1.03u  ROI -2.5%  hit 51.2%  n=41
+  moneyline                        24-29  +1.58u  ROI +3.0%  hit 45.3%  n=53
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30
   player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             67-99-2  -18.88u  ROI -11.4%  hit 40.4%  n=166
+  LEAN                             66-97-2  -17.77u  ROI -10.9%  hit 40.5%  n=163
   PIN-GAP                          22-22  -4.17u  ROI -9.5%  hit 50.0%  n=44
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
 
 == NFL — every logged entry, re-quotes counted each time (never pooled) ==
   total                            49-51  -6.79u  ROI -6.8%  hit 49.0%  n=100  (break-even ~52.4%)
-  spread                           39-39-6  -3.42u  ROI -4.4%  hit 50.0%  n=78  (break-even ~52.4%)
-  moneyline                        45-71  -6.30u  ROI -5.4%  hit 38.8%  n=116  (break-even ~varies by price)
+  spread                           38-38-6  -3.31u  ROI -4.4%  hit 50.0%  n=76  (break-even ~52.4%)
+  moneyline                        45-70  -5.30u  ROI -4.6%  hit 39.1%  n=115  (break-even ~varies by price)
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30  (break-even ~52.4%)
   player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22  (break-even ~52.4%)
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             96-151-6  -28.58u  ROI -11.6%  hit 38.9%  n=247
+  LEAN                             95-149-6  -27.47u  ROI -11.3%  hit 38.9%  n=244
   PIN-GAP                          33-30  -2.79u  ROI -4.4%  hit 52.4%  n=63
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
+
+-- void, excluded from every line above: 3 --
+  2026-12-18-nfl-SF@LAC-moneyline-home  Los Angeles Chargers ML +410  L  (logged 2026-12-18T02:44Z at/after the real kickoff; kickoff )
+  2026-12-18-nfl-SF@LAC-spread-home  Los Angeles Chargers +9.5 (-110)  L  (logged 2026-12-18T02:44Z at/after the real kickoff; kickoff )
+  2026-12-25-nfl-HOU@PHI-spread-home  Philadelphia Eagles +6.5 (-112)  W  (logged 2026-12-25T01:15Z at/after the real kickoff; kickoff )
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
