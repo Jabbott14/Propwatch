@@ -90,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921041": {
+  "as": 49,
+  "away": "Jackson State Tigers",
+  "away_abbr": "JKST",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 21,
+  "h1h": 42,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401922053": {
   "as": 49,
   "away": "Lynchburg Hornets",
@@ -191,6 +204,19 @@
   "home": "North Carolina Central Eagles",
   "home_abbr": "NCCU",
   "hs": 98,
+  "neutral": false,
+  "ot": false
+ },
+ "401928350": {
+  "as": 53,
+  "away": "Columbia International Rams",
+  "away_abbr": "CIU",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 27,
+  "h1h": 38,
+  "home": "Presbyterian Blue Hose",
+  "home_abbr": "PRES",
+  "hs": 84,
   "neutral": false,
   "ot": false
  },
