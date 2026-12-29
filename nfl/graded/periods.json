@@ -78611,5 +78611,842 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "q4|spread",
+  "period": "q4",
+  "kind": "spread",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -108,
+     "away": -114
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 106,
+     "away": -128
+    },
+    "calls": {
+     "fd_juice": "home"
+    }
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": 106,
+     "away": -128
+    },
+    "open": -1.5,
+    "open_odds": {
+     "home": 106,
+     "away": -128
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "home",
+    "line": -1.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "q4|total",
+  "period": "q4",
+  "kind": "total",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -102
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -122,
+     "under": 100
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -122,
+     "under": 100
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -122,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 13.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "q4|ml",
+  "period": "q4",
+  "kind": "ml",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -172,
+     "away": 140
+    },
+    "odds": {
+     "home": -172,
+     "away": 140
+    },
+    "open": -154,
+    "open_odds": {
+     "home": -154,
+     "away": 126
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -18
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -154,
+     "away": 126
+    },
+    "odds": {
+     "home": -154,
+     "away": 126
+    },
+    "open": -154,
+    "open_odds": {
+     "home": -154,
+     "away": 126
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -172,
+    "odds": -172,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "1h|tt|home",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {
+     "fd_juice": "over",
+     "pin_value": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 3000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 14.5,
+     "under": 14.5
+    },
+    "odds": {
+     "over": 108,
+     "under": -138
+    },
+    "open": 14.5,
+    "open_odds": {
+     "over": 108,
+     "under": -138
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 13.5,
+    "pin_lim": 500,
+    "pin_gap": 1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -138,
+    "res": "W",
+    "units": 0.725,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "1h|tt|away",
+  "period": "1h",
+  "kind": "tt",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -150,
+     "under": 118
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -136,
+     "under": 106
+    },
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 3000
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 9.5,
+     "under": 9.5
+    },
+    "odds": {
+     "over": -136,
+     "under": 106
+    },
+    "open": 9.5,
+    "open_odds": {
+     "over": -136,
+     "under": 106
+    },
+    "calls": {},
+    "pin": 9.5,
+    "pin_lim": 500
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -150,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 26.5,
+     "under": 26.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 2.0,
+    "pin": 24.5,
+    "pin_lim": 10000,
+    "pin_gap": 2.0
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 105,
+     "under": -125
+    },
+    "open": 24.5,
+    "open_odds": {
+     "over": 105,
+     "under": -125
+    },
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 24.0,
+    "pin_lim": 500,
+    "pin_gap": 0.5
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 24.5,
+    "odds": -125,
+    "res": "W",
+    "units": 0.8,
+    "took_default": false,
+    "clv": -2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 26.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 26.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -300,
+     "away": 230
+    },
+    "odds": {
+     "home": -300,
+     "away": 230
+    },
+    "open": -280,
+    "open_odds": {
+     "home": -280,
+     "away": 215
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -20,
+    "pin": -259,
+    "pin_lim": 20000
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -280,
+     "away": 215
+    },
+    "odds": {
+     "home": -280,
+     "away": 215
+    },
+    "open": -280,
+    "open_odds": {
+     "home": -280,
+     "away": 215
+    },
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -220,
+    "pin_lim": 500,
+    "edge_pct": 5.22
+   }
+  },
+  "early_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 215,
+    "odds": 215,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.4
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -300,
+    "odds": -300,
+    "res": "W",
+    "units": 0.333,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -5.5,
+     "away": 5.5
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": -3.5,
+    "pin_lim": 30000,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -4.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -3.5,
+    "pin_lim": 500,
+    "pin_gap": -1.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -5.5,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 5.5,
+    "odds": -110,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "2h|ml",
+  "period": "2h",
+  "kind": "ml",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -194,
+     "away": 164
+    },
+    "odds": {
+     "home": -194,
+     "away": 164
+    },
+    "open": -162,
+    "open_odds": {
+     "home": -162,
+     "away": 138
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -32
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -162,
+     "away": 138
+    },
+    "odds": {
+     "home": -162,
+     "away": 138
+    },
+    "open": -162,
+    "open_odds": {
+     "home": -162,
+     "away": 138
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -194,
+    "odds": -194,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": 100,
+     "away": -120
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -105,
+     "away": -115
+    },
+    "open": -2.5,
+    "open_odds": {
+     "home": -105,
+     "away": -115
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -3.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "2h|tt|away",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -128
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {
+     "fd_juice": "under"
+    }
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 10.5,
+     "under": 10.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 10.5,
+    "open_odds": {
+     "over": -108,
+     "under": -118
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "2h|tt|home",
+  "period": "2h",
+  "kind": "tt",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -136,
+     "under": 106
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 13.5,
+     "under": 13.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "open_odds": {
+     "over": -113,
+     "under": -113
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 13.5,
+    "odds": -136,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "market": "2h|total",
+  "period": "2h",
+  "kind": "total",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": {
+     "over": 24.5,
+     "under": 24.5
+    },
+    "odds": {
+     "over": 100,
+     "under": -120
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T0218Z",
+    "line": {
+     "over": 23.5,
+     "under": 23.5
+    },
+    "odds": {
+     "over": -120,
+     "under": 100
+    },
+    "open": 23.5,
+    "open_odds": {
+     "over": -120,
+     "under": 100
+    },
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 24.5,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
  }
 ]
