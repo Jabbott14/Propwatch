@@ -1,10 +1,10 @@
 # Propwatch watch
 
-Generated 2026-12-29T01:09Z by `watch.py`.
+Generated 2026-12-29T20:22Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2026-12-29T01:09Z
+PROPWATCH WATCH   2026-12-29T20:22Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (0)
@@ -12,16 +12,24 @@ PROPWATCH WATCH   2026-12-29T01:09Z
 
    none
 
-## LOADED — one-way money, number still on its opener  (0)
+## LOADED — one-way money, number still on its opener  (10)
    nothing has happened yet. Where to look, not what to bet.
 
-   none
+   LV@ARI     total   under  public  80%/ 73% (entry 78%/74%)  46.5 (-112) -> 46.5 (-112) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin 46.5 $3,000  books 46.5  1,580 bets  2027-01-03 21:05Z
+   KC@LAC     spread  KC     public  78%/ 82%  -7 (-112) -> -7.5 (-105) [held 3/5s, line 3/5s]  =  -0.2pp (line +1.4 price -1.6)  Pin -7 $20,000  books -7.5  5,174 bets  2027-01-03 01:00Z
+   DET@CHI    spread  DET    public  76%/ 79% (entry 75%/85%)  3.5 (-104) -> 4.5 (-115) [held 3/5s, line 3/5s]  =  -0.2pp (line -2.8 price +2.5)  Pin 4.5 $20,000  books 4.5  3,039 bets  2027-01-03 21:25Z
+   BUF@MIA    spread  BUF    public  71%/ 80% (entry 72%/82%)  -17.5 (+100) -> -17.5 (+100) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin -17 $10,000  books -17/-16.5/-15.5  2,600 bets  2027-01-03 18:00Z
+   DEN@NE     total   under  public  71%/ 77% (entry 72%/75%)  38.5 (-105) -> 38.5 (-105) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin 38.5 $3,000  books 38.5  5,472 bets  2027-01-04 01:20Z
+   LA@TB      spread  LA     public  69%/ 74% (entry 71%/75%)  -3.5 (-115) -> -3.5 (-115) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin -3.5 $20,000  books -4.5/-4/-3.5  1,736 bets  2027-01-03 18:00Z
+   IND@CLE    spread  CLE    public  68%/ 70% (entry 69%/70%)  -4.5 (-116) -> -4.5 (-116) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin -4.5 $20,000  books -5.5/-4.5  3,675 bets  2027-01-03 18:00Z
+   PHI@SF     total   under  public  66%/ 68% (entry 67%/69%)  39.5 (-105) -> 39.5 (-105) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41 $3,000  books 40.5  1,979 bets  2027-01-03 21:25Z   <-- FanDuel alone at its number
+   HOU@GB     total   under  public  66%/ 73% (entry 67%/70%)  42.5 (-115) -> 42.5 (-115) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin 41.5 $3,000  books 41.5  2,009 bets  2027-01-05 01:15Z   <-- FanDuel alone at its number
+   BAL@CIN    spread  CIN    public  65%/ 71%  -8.5 (-105) -> -8.5 (-105) [held 5/5s, line 5/5s]  =  +0.0pp (line +0.0 price +0.0)  Pin -10 $20,000  books -8.5/-8  7,260 bets  2027-01-01 01:15Z
 
-## FOLLOWED — the number moved WITH the public  (2)
+## FOLLOWED — the number moved WITH the public  (1)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   NYG@DET    spread  DET    public  68%/ 69% (entry 65%/71%)  -5.5 (-115) -> -7 (-110) [held 2/335s, line 85/335s]  =  +3.0pp (line +4.1 price -1.1)  Pin -7.5 $100,000  books -7.5/-7  143,898 bets  2026-12-29 01:15Z
-   NYG@DET    total   over   public  56%/ 67% (entry 68%/73%)  49.5 (-115) -> 50.5 (-112) [held 40/335s, line 252/335s]  =  +2.1pp (line +2.8 price -0.7)  Pin 50.5 $30,000  books 50.5  143,898 bets  2026-12-29 01:15Z
+   LV@ARI     spread  LV     public  73%/ 78% (entry 74%/80%)  -5.5 (-110) -> -5.5 (-120) [held 3/5s, line 5/5s]  =  +2.2pp (line +0.0 price +2.2)  Pin -5.5 $10,000  books -6.5/-6/-5.5  1,580 bets  2027-01-03 21:05Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
