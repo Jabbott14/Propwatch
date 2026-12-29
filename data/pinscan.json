@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 00:40 UTC",
+ "generated": "2026-12-29 00:50 UTC",
  "hits": [
   {
    "game": "New York Giants @ Detroit Lions",
@@ -11,7 +11,7 @@
    "pin_limit": 80000,
    "pin_changes": 10,
    "last_change": "2026-12-28T2239Z",
-   "hours_since": 2.0,
+   "hours_since": 2.2,
    "move": 1.5,
    "live": true,
    "fresh": true,
@@ -31,7 +31,7 @@
    "pin_limit": 30000,
    "pin_changes": 11,
    "last_change": "2026-12-29T0012Z",
-   "hours_since": 0.5,
+   "hours_since": 0.6,
    "move": 0.5,
    "live": true,
    "fresh": true,
@@ -51,14 +51,14 @@
    "pin_limit": 75000,
    "pin_changes": 14,
    "last_change": "2026-12-29T0012Z",
-   "hours_since": 0.5,
+   "hours_since": 0.6,
    "move": 0.032,
    "live": true,
    "fresh": true,
-   "gap": -0.013,
-   "fd_now": "-335",
+   "gap": -0.02,
+   "fd_now": "-350",
    "fd_val": null,
-   "fd_odds": -335,
+   "fd_odds": -350,
    "fd_src": "lobby"
   }
  ]
