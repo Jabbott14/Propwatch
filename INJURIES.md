@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 23:42 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 23:47 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -112,8 +112,8 @@ Fetched 2026-12-29 23:42 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | questionable |
+| Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) did not practice Tuesday. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was listed as a non-participant on Tuesday's injury report. |
-| Washington Commanders | Treylon Burks | WR | Questionable | Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
 | Washington Commanders | Brandon Coleman | G | Questionable | questionable |
 | Washington Commanders | Sam Cosmi | G | Questionable | questionable |

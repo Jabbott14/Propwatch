@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T23:42:00.885671+00:00",
+ "fetched": "2026-12-29T23:47:02.915589+00:00",
  "n": 800,
  "rows": [
   {
@@ -6207,8 +6207,16 @@
    "player": "Amik Robertson",
    "pos": "CB",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T23:29Z"
+   "detail": "Robertson (ankle) was limited in Tuesday's practice.",
+   "date": "2026-12-29T23:38Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Treylon Burks",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Burks (quadriceps) did not practice Tuesday.",
+   "date": "2026-12-29T23:33Z"
   },
   {
    "team": "Washington Commanders",
@@ -6273,14 +6281,6 @@
    "status": "Injured Reserve",
    "detail": "The Commanders placed Wise (shoulder) on injured reserve Tuesday.",
    "date": "2026-12-29T18:50Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Treylon Burks",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports.",
-   "date": "2026-12-29T17:04Z"
   },
   {
    "team": "Washington Commanders",
