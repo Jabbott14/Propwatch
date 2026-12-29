@@ -12,6 +12,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911388": {
+  "as": 83,
+  "away": "Charleston Southern Buccaneers",
+  "away_abbr": "CHSO",
+  "date": "2026-12-28T22:00Z",
+  "h1a": 42,
+  "h1h": 38,
+  "home": "Old Dominion Monarchs",
+  "home_abbr": "ODU",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401917590": {
   "as": 78,
   "away": "Evergreen State Geoducks",
@@ -113,6 +126,19 @@
   "home": "Drexel Dragons",
   "home_abbr": "DREX",
   "hs": 121,
+  "neutral": false,
+  "ot": false
+ },
+ "401926861": {
+  "as": 68,
+  "away": "Johns Hopkins Blue Jays",
+  "away_abbr": "JHU",
+  "date": "2026-12-28T23:00Z",
+  "h1a": 36,
+  "h1h": 27,
+  "home": "Towson Tigers",
+  "home_abbr": "TOW",
+  "hs": 72,
   "neutral": false,
   "ot": false
  },
