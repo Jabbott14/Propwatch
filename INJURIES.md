@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 17:35 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 18:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -63,6 +63,7 @@ Fetched 2026-12-29 17:35 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Brian Thomas Jr. | WR | Questionable | Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars. |
 | Jacksonville Jaguars | Josh Cameron | WR | Questionable | Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys. |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
+| Kansas City Chiefs | Xavier Worthy | WR | Questionable | Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Out | Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
 | Las Vegas Raiders | Michael Mayer | TE | Questionable | questionable |
@@ -86,9 +87,9 @@ Fetched 2026-12-29 17:35 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports. |
 | New York Giants | Darnell Mooney | WR | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | questionable |
-| New York Jets | Dylan Parham | G | Doubtful | doubtful |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
 | New York Jets | Geno Smith | QB | Questionable | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. |
+| New York Jets | Dylan Parham | G | Questionable | questionable |
 | New York Jets | Anez Cooper | G | Questionable | Cooper (shoulder) was activated from injured reserve by the Jets on Monday. |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | questionable |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | questionable |

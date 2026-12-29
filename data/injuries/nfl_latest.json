@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T17:35:54.539886+00:00",
+ "fetched": "2026-12-29T18:20:39.989101+00:00",
  "n": 800,
  "rows": [
   {
@@ -2404,16 +2404,16 @@
   },
   {
    "team": "Houston Texans",
-   "player": "Henry To'oTo'o",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
+   "player": "Tommy Togiai",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-29T17:33Z"
   },
   {
    "team": "Houston Texans",
-   "player": "Tommy Togiai",
-   "pos": "DT",
+   "player": "Henry To'oTo'o",
+   "pos": "LB",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-29T12:07Z"
@@ -3004,18 +3004,26 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Felix Anudike-Uzomah",
+   "pos": "DE",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T18:00Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
+   "player": "Xavier Worthy",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports.",
+   "date": "2026-12-29T17:59Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Omarr Norman-Lott",
    "pos": "DT",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Felix Anudike-Uzomah",
-   "pos": "DE",
-   "status": "Doubtful",
-   "detail": "doubtful",
    "date": "2026-12-29T12:07Z"
   },
   {
@@ -3081,14 +3089,6 @@
    "status": "Active",
    "detail": "Downs secured two of three targets for 42 yards and returned three punts for 25 yards during Sunday's 20-9 win over the 49ers.",
    "date": "2026-12-28T01:46Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Xavier Worthy",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Worthy failed to catch either of his two targets in Sunday's 20-9 win over the 49ers. He added two rushing yards on one carry.",
-   "date": "2026-12-28T01:39Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -4806,9 +4806,9 @@
    "team": "New York Jets",
    "player": "Dylan Parham",
    "pos": "G",
-   "status": "Doubtful",
-   "detail": "doubtful",
-   "date": "2026-12-29T12:07Z"
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T17:31Z"
   },
   {
    "team": "New York Jets",
@@ -5815,7 +5815,7 @@
    "player": "Josiah Trotter",
    "pos": "LB",
    "status": "Out",
-   "detail": "Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports.",
+   "detail": "Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports.",
    "date": "2026-12-29T01:21Z"
   },
   {

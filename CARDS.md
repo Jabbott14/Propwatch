@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T17:36Z
+Generated 2026-12-29T18:21Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-29T17:36Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 67
+open: 69
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
@@ -102,6 +102,7 @@ open: 67
   2026-12-30T00:00  LEAN       2026-12-29-cbb-QUIN@RID-total-over             Over 141.5 (-110)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-SEA@ILL-total-over              Over 167.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-SIE@FAIR-moneyline-home         FAIR ML +125
+  2026-12-30T00:00  LEAN       2026-12-29-cbb-UNF@UGA-spread-home             UGA -25.5 (-108)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-UNF@UGA-total-over              Over 167.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-UNI@BEL-total-over              Over 144.5 (-115)
   2026-12-30T00:30  LEAN       2026-12-29-cbb-NWST@SFA-moneyline-home         SFA ML -335
@@ -123,6 +124,7 @@ open: 67
   2026-12-30T01:00  LEAN       2026-12-29-cbb-PV@TXAM-total-over              Over 161.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-UIC@MURR-total-under            Under 149.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-UTSA@MINN-total-over            Over 146.5 (-115)
+  2026-12-30T01:30  LEAN       2026-12-29-cbb-MORG@AUB-spread-home            AUB -39.5 (-105)
   2026-12-30T01:30  LEAN       2026-12-29-cbb-SDAK@IOWA-total-over            Over 135.5 (-115)
   2026-12-30T02:00  LEAN       2026-12-28-cbb-SIU@ASU-total-under             Under 147.5 (-110)
   2026-12-30T02:00  LEAN       2026-12-29-cbb-FRES@UCI-total-under            Under 149.5 (-110)
