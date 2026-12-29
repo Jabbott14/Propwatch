@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-29T10:21Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-29T14:01Z by `props.py` in GitHub Actions. No Claude session.
 
-12051 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
+12283 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,32 +20,20 @@ Generated 2026-12-29T10:21Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (20)
-   Baltimore Ravens @ Cincinnati Beng Spread                         Baltimore Ravens       7 (-120) -> 8.5 (-115)  pin O/U None/None  lim None  10 chg
-   Baltimore Ravens @ Cincinnati Beng Spread                         Cincinnati Bengals     -7 (100) -> -8.5 (-105)  pin O/U None/None  lim None  10 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 41.5 (-108)  pin O/U None/None  lim None  9 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 41.5 (-112)  pin O/U None/None  lim None  9 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Over                   10.5 (122) -> 9.5 (-162)  pin O/U None/None  lim None  4 chg
-   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Under                  10.5 (-156) -> 9.5 (126)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca 1st Half Spread                Los Angeles Rams       -1.5 (-110) -> -2.5 (-110)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca 1st Half Spread                Tampa Bay Buccaneers   1.5 (-110) -> 2.5 (-110)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca 2nd Half Total                 Over                   19.5 (-115) -> 19.5 (-125)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca 2nd Half Total                 Under                  19.5 (-105) -> 19.5 (105)  pin O/U None/None  lim None  4 chg
-   Detroit Lions @ Chicago Bears      2nd Half Total                 Over                   24.5 (-110) -> 24.5 (-115)  pin O/U None/None  lim None  4 chg
-   Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 24.5 (-105)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Dallas Cowboys   1st Half Spread                New York Giants        1.5 (-120) -> 2.5 (-110)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Dallas Cowboys   1st Half Spread                Dallas Cowboys         -1.5 (100) -> -2.5 (-110)  pin O/U None/None  lim None  3 chg
-   Houston Texans @ Green Bay Packers Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Ov 36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Green Bay Packers Marvin Harrison Jr. - Receivin Marvin Harrison Jr. Un 36.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Baker Mayfield - Passing Yds   Baker Mayfield Over    198.5 (-114) -> 196.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Baker Mayfield - Passing Yds   Baker Mayfield Under   198.5 (-114) -> 196.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing Yds Matthew Stafford Over  218.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing Yds Matthew Stafford Under 218.5 (-114) -> 223.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (10)
+   Detroit Lions @ Chicago Bears      2nd Half Total                 Over                   24.5 (-110) -> 25.5 (-105)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 25.5 (-115)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Over                   10.5 (-115) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Detroit Lions @ Chicago Bears      2nd Half DET Lions Total Point Under                  10.5 (-111) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Carolina Panthe Jonathon Brooks - Rushing Yds  Jonathon Brooks Over   15.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe Jonathon Brooks - Rushing Yds  Jonathon Brooks Under  15.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Bo Nix - Passing Yds           Bo Nix Over            234.5 (-114) -> 233.5 (-114)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Bo Nix - Passing Yds           Bo Nix Under           234.5 (-114) -> 233.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Green Bay Packers Woody Marks - Rushing Yds      Woody Marks Over       43.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  2 chg
+   Houston Texans @ Green Bay Packers Woody Marks - Rushing Yds      Woody Marks Under      43.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (3)
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing TDs Matthew Stafford Over  1.5 (120) -> 1.5 (106)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Matthew Stafford - Passing TDs Matthew Stafford Under 1.5 (-160) -> 1.5 (-140)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Sean Tucker            0 (-120) -> 0 (100)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
 ## RETRACED (529)
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
