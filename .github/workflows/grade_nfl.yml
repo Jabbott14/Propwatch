@@ -1126,6 +1126,13 @@ jobs:
                       if not cl: continue
                       ea = read(gid, mkt, e_t, ser, prow, topen.get(mkt), bks) if e_t < kots else None
                       out = {"close": cl}
+                      # Defect 11 (open since 2026-11-17): how old the "close" is. Week 11-12
+                      # closes were T-60..T-162 and nothing recorded it. Recorded only; no
+                      # record, CLV or label reads it yet.
+                      try:
+                          out["close_age_min"] = round((ko - parse_ts(cl["t"])).total_seconds() / 60, 1)
+                      except (KeyError, TypeError, ValueError):
+                          out["close_age_min"] = None
                       if ea: out["early"] = ea
                       for cp, r in (("early", ea), ("close", cl)):
                           if not r: continue
@@ -1799,6 +1806,13 @@ jobs:
                     f"{100*br['ml_fav_rate']:.1f}% ML favs (n={br['ml_n']}), "
                     f"{100*br['tt_over_rate']:.1f}% TT overs (n={br['tt_n']})")
               print(f"holdout {HOLDOUT_FROM}: {nfit} fit games, {len(graded)-nfit} forward games")
+              _ages = [m.get("close_age_min") for g in graded for m in g["markets"].values()]
+              _stale = sorted({g["game"] + " " + g["kickoff"][:10] for g in graded
+                               for m in g["markets"].values() if (m.get("close_age_min") or 0) > 10})
+              print(f"close age: {sum(a is not None for a in _ages)} market closes timed, "
+                    f"{len(_stale)} games with a close older than T-10 (defect 11)")
+              for (s_) in _stale[-10:]:
+                  print(f"  stale close: {s_}")
               for per in ("fwd", "fit"):
                   rows = [r for r in summary
                           if r["slice"] == "all" and r["market"] == "both" and r["period"] == per
