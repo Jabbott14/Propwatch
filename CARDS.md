@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T23:22Z
+Generated 2026-12-29T23:25Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-29T23:22Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 82
+open: 86
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
@@ -141,6 +141,7 @@ open: 82
   2026-12-30T03:00  LEAN       2026-12-29-cbb-SAM@ALA-total-over              Over 167.5 (-110)
   2026-12-30T03:00  LEAN       2026-12-29-cbb-YALE@SF-total-under             Under 134.5 (-110)
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
+  2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-moneyline-away          Indianapolis Colts ML +205
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-total-over              Over 40.5 (-116)
@@ -148,7 +149,10 @@ open: 82
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-NYG@DAL-moneyline-home          Dallas Cowboys ML -178
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-PIT@TEN-spread-home             Tennessee Titans +1.5 (-110)
   2027-01-03T18:00  LEAN       2026-12-29-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +168
+  2027-01-03T18:00  LEAN       2026-12-29-nfl-NYG@DAL-spread-home             Dallas Cowboys -3.5 (-105)
   2027-01-03T18:00  CONVICTION 2026-12-29-nfl-NYG@DAL-total-over              Over 53.5 (-110)
+  2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
+  2027-01-03T21:25  LEAN       2026-12-29-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1040
   2027-01-04T01:20  PIN-GAP    2026-12-29-nfl-DEN@NE-moneyline-home           New England Patriots ML +142
   2027-01-04T01:20  LEAN       2026-12-29-nfl-DEN@NE-spread-home              New England Patriots +3 (-105)
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-moneyline-away           Houston Texans ML +166

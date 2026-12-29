@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T23:07:35.714810+00:00",
+ "fetched": "2026-12-29T23:25:34.167882+00:00",
  "n": 800,
  "rows": [
   {
@@ -4604,6 +4604,14 @@
   },
   {
    "team": "New York Giants",
+   "player": "Ben Sauls",
+   "pos": "PK",
+   "status": "Active",
+   "detail": "Sauls reverted to the Giants' practice squad Tuesday, per the NFL's transaction log.",
+   "date": "2026-12-29T22:52Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Jameis Winston",
    "pos": "QB",
    "status": "Active",
@@ -4737,14 +4745,6 @@
    "status": "Active",
    "detail": "Zvada (coach's decision) is inactive for Monday's game against the Lions, Dan Salomone of the Giants' official site reports.",
    "date": "2026-12-29T00:03Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Ben Sauls",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "The Giants elevated Sauls from the practice squad to the active roster ahead of Monday night's game against the Lions, Dan Salomone of the Giants' official site reports.",
-   "date": "2026-12-28T22:37Z"
   },
   {
    "team": "New York Giants",
