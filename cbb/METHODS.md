@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-29 12:25 UTC by `methods.py` from 2025 graded games. No Claude session.
+Generated 2026-12-29 13:00 UTC by `methods.py` from 2025 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -158,259 +158,275 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2026-12-30T00:00 | DRKE@INST | Indiana State Sycamores ML +142 | `old_strong` 52-88 (+22.8%) | pin_move, justin_quiet_money+pin, justin_quiet_money, pin_holding, justin_fade+line+pin, justin_fade+line+pin+limit, justin_fade+line, fade_public_85_100, follow_move, pin_rlm, rlm_quiet, rlm_ratio, money_moving, sharp_gap, fade_public_65 | yes |
 | COOLING | 2026-12-30T00:00 | SIE@FAIR | Fairfield Stags ML +125 | `old_strong` 52-88 (+22.8%) | pin_move, pin_holding, justin_fade+line+pin, justin_fade+line+pin+limit, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | COOLING | 2026-12-30T03:00 | SDSU@UCLA | San Diego State Aztecs ML +350 | `old_strong` 52-88 (+22.8%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, pin_rlm, rlm_quiet, rlm_ratio, sharp_gap, fade_public_65 | yes |
-| COOLING | 2026-12-29T23:00 | SYR@FSU | Under 154.5 (-110) | `old_strong` 81-58 (+11.9%) | pin_rlm, money_delta, rlm_ratio, justin_fade+line+pin, justin_quiet_money, justin_fade+line, justin_quiet_money+pin, pin_holding+good_number, pin_holding, fade_public_85_100, pin_move, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-29T23:00 | SYR@FSU | Under 154.5 (-110) | `old_strong` 81-58 (+11.9%) | pin_rlm, pin_value, money_delta, rlm_ratio, justin_fade+line+pin, justin_quiet_money, justin_fade+line, justin_quiet_money+pin, pin_holding+good_number, pin_holding, fade_public_85_100, pin_move, follow_move, rlm_quiet, fade_public_65, sharp_gap | yes |
 | COOLING | 2026-12-30T00:00 | MRST@MSM | Under 125.5 (-110) | `old_strong` 81-58 (+11.9%) | pin_rlm, rlm_ratio, justin_fade+line+pin, justin_quiet_money, justin_fade+line, justin_quiet_money+pin, pin_holding, fade_public_85_100, pin_move, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| COOLING | 2026-12-30T00:00 | SIE@FAIR | Over 167.5 (-110) | `old_strong` 81-58 (+11.9%) | pin_rlm, money_delta, rlm_ratio, fade_public_75_84, justin_quiet_money, justin_quiet_money+pin, pin_holding+good_number, pin_holding, mined_swing_quiet_game, pin_move, follow_move, fade_public_65, sharp_gap, money_moving, money_level | yes |
-| COOLING | 2026-12-29T23:00 | SYR@FSU | Syracuse Orange ML -137 | `pin_move` 242-260 (+5.5%) | pin_holding+good_number, with_public_50_59, pin_holding, follow_move | yes |
-| COOLING | 2026-12-30T00:00 | QUIN@RID | Quinnipiac Bobcats ML -235 | `pin_move` 242-260 (+5.5%) | with_public_85_100, public_75, public_65, pin_holding+good_number, pin_holding, money_level, follow_move, money_moving, sharp_gap | yes |
-| COOLING | 2026-12-30T00:00 | MRST@MSM | Marist Red Foxes ML -122 | `pin_move` 242-260 (+5.5%) | pin_value, public_65, pin_holding+good_number, with_public_65_74, pin_holding, money_level, follow_move, consensus_gap | yes |
-| COOLING | 2026-12-30T02:00 | VALP@BRAD | Valparaiso Beacons ML -210 | `pin_move` 242-260 (+5.5%) | with_public_85_100, public_75, public_65, pin_holding+good_number, pin_holding, money_level, follow_move | yes |
+| COOLING | 2026-12-30T00:00 | SIE@FAIR | Over 167.5 (-110) | `old_strong` 81-58 (+11.9%) | pin_rlm, consensus_gap, money_delta, rlm_ratio, fade_public_75_84, justin_quiet_money, justin_quiet_money+pin, pin_holding+good_number, pin_holding, mined_swing_quiet_game, pin_move, follow_move, fade_public_65, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2026-12-30T01:00 | DEN@COLO | Denver Pioneers +15.5 (-110) | `pin_rlm` 51-38 (+9.2%) | fade_public_65, pin_holding, justin_quiet_money+pin, justin_quiet_money, pin_holding+good_number, fade_public_85_100, money_level, follow_move, pin_move, old_strong, money_moving, sharp_gap, rlm_ratio, money_delta | yes |
+| COOLING | 2026-12-29T23:00 | SYR@FSU | Syracuse Orange ML -137 | `pin_move` 242-260 (+5.5%) | with_public_60_64, pin_holding+good_number, pin_holding, money_level, follow_move, sharp_gap | yes |
+| COOLING | 2026-12-30T00:00 | QUIN@RID | Quinnipiac Bobcats ML -235 | `pin_move` 242-260 (+5.5%) | with_public_85_100, public_75, public_65, pin_holding+good_number, pin_holding, money_level, follow_move, money_moving, consensus_gap, sharp_gap | yes |
+| COOLING | 2026-12-30T00:00 | MRST@MSM | Marist Red Foxes ML -130 | `pin_move` 242-260 (+5.5%) | with_public_60_64, pin_holding+good_number, pin_holding, money_level, follow_move | yes |
 | COOLING | 2026-12-30T03:00 | PEPP@LMU | Pepperdine Waves ML -132 | `pin_move` 242-260 (+5.5%) | public_65, pin_holding+good_number, with_public_65_74, pin_holding, money_level, follow_move, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-30T00:00 | NORF@TENN | Under 143.5 (-105) | `consensus_gap` 164-130 (+5.5%) | fade_public_85_100, fade_public_65, sharp_gap, money_moving | yes |
-| LEAD | 2026-12-30T01:00 | ALCN@VAN | Over 165.5 (-115) | `consensus_gap` 164-130 (+5.5%) | - |  |
-| LEAD | 2026-12-30T01:00 | PV@TXAM | Over 161.5 (-110) | `consensus_gap` 164-130 (+5.5%) | - |  |
-| LEAD | 2026-12-30T02:00 | PAC@USU | Under 153.5 (-110) | `consensus_gap` 164-130 (+5.5%) | pin_value | yes |
-| LEAD | 2026-12-30T02:00 | LAM@BSU | Over 169.5 (-115) | `consensus_gap` 164-130 (+5.5%) | - | yes |
-| LEAD | 2026-12-30T03:00 | SAM@ALA | Over 167.5 (-110) | `consensus_gap` 164-130 (+5.5%) | pin_value | yes |
-| LEAD | 2026-12-30T00:00 | DRKE@INST | Over 139.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, sharp_gap, money_moving, money_level | yes |
-| LEAD | 2026-12-30T00:00 | UNI@BEL | Over 144.5 (-115) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, sharp_gap, money_moving, money_level | yes |
+| LEAD | 2026-12-30T01:00 | NCST@MIA | Over 152.5 (-115) | `consensus_gap` 164-130 (+5.5%) | public_65, with_public_65_74, money_moving, money_level | yes |
+| LEAD | 2026-12-29T17:00 | UVA@CLEM | Over 140.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, pin_holding+good_number, pin_holding, public_75, public_65, pin_move, money_moving, money_level | yes |
+| LEAD | 2026-12-30T00:00 | DRKE@INST | Over 139.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
+| LEAD | 2026-12-30T00:00 | UNI@BEL | Over 144.5 (-115) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
 | LEAD | 2026-12-30T00:00 | IONA@MRMK | Over 127.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
-| LEAD | 2026-12-30T00:00 | QUIN@RID | Over 141.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
+| LEAD | 2026-12-30T00:00 | QUIN@RID | Over 141.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, sharp_gap, money_moving, money_level | yes |
 | LEAD | 2026-12-30T00:00 | MRST@MSM | Over 125.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
-| LEAD | 2026-12-30T01:00 | DEN@COLO | Over 144.5 (-115) | `pin_value` 369-307 (+3.5%) | with_public_60_64, sharp_gap, money_moving, money_level | yes |
-| LEAD | 2026-12-30T01:30 | SDAK@IOWA | Over 135.5 (-115) | `pin_value` 369-307 (+3.5%) | with_public_85_100, pin_holding+good_number, pin_holding, public_75, public_65, pin_move, follow_move, sharp_gap, money_moving, money_level | yes |
-| LEAD | 2026-12-30T02:00 | SIU@ASU | Under 147.5 (-105) | `pin_value` 369-307 (+3.5%) | with_public_60_64, money_level | yes |
+| LEAD | 2026-12-30T01:00 | DEN@COLO | Over 144.5 (-115) | `pin_value` 369-307 (+3.5%) | public_65, with_public_65_74, sharp_gap, money_moving, money_level | yes |
+| LEAD | 2026-12-30T01:30 | SDAK@IOWA | Over 135.5 (-115) | `pin_value` 369-307 (+3.5%) | with_public_85_100, pin_holding+good_number, pin_holding, public_75, public_65, pin_move, follow_move, money_level | yes |
+| LEAD | 2026-12-30T02:00 | SIU@ASU | Under 147.5 (-105) | `pin_value` 369-307 (+3.5%) | with_public_50_59 | yes |
+| LEAD | 2026-12-30T02:00 | PAC@USU | Under 153.5 (-110) | `pin_value` 369-307 (+3.5%) | money_delta, mined_swing_quiet_game, fade_public_50_59 | yes |
 | LEAD | 2026-12-30T02:00 | VALP@BRAD | Over 138.5 (-110) | `pin_value` 369-307 (+3.5%) | with_public_85_100, public_75, public_65, money_level | yes |
-| LEAD | 2026-12-30T03:00 | SDST@NEV | Under 149.5 (-105) | `pin_value` 369-307 (+3.5%) | public_65, with_public_65_74, money_level | yes |
-| LEAD | 2026-12-30T03:00 | AFA@UTAH | Under 162.5 (-110) | `pin_value` 369-307 (+3.5%) | follow_move |  |
-| COOLING | 2026-12-30T02:00 | SIU@ASU | Southern Illinois Salukis ML +1280 | `pin_value` 27-64 (+4.7%) | fade_public_85_100, fade_public_65 | yes |
-| COOLING | 2026-12-30T03:00 | AFA@UTAH | Air Force Falcons ML +640 | `pin_value` 27-64 (+4.7%) | auto_pin_value+fade60+pin_hold, auto_consensus_gap+fade60+fd_ok, auto_consensus_gap+fade60+pin_hold, fade_public_85_100, pin_rlm, money_moving, consensus_gap, sharp_gap, fade_public_65 | yes |
-| LEAD | 2026-12-29T22:00 | COOK@CIN | Cincinnati Bearcats -23.5 (-120) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-29T23:00 | LIU@FLA | Florida Gators -41.5 (-110) | `fade_public_65` 73-63 (+3.0%) | justin_quiet_money, fade_public_75_84, money_level, follow_move, money_moving, sharp_gap, rlm_ratio | yes |
+| LEAD | 2026-12-30T03:00 | SDST@NEV | Under 149.5 (-105) | `pin_value` 369-307 (+3.5%) | with_public_50_59, sharp_gap, money_moving, money_level | yes |
+| LEAD | 2026-12-30T03:00 | AFA@UTAH | Under 162.5 (-110) | `pin_value` 369-307 (+3.5%) | public_75, public_65, with_public_75_84, follow_move, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2026-12-30T02:00 | SIU@ASU | Southern Illinois Salukis ML +1100 | `pin_value` 27-64 (+4.7%) | auto_consensus_gap+fade60+fd_ok, fade_public_85_100, consensus_gap, fade_public_65 | yes |
+| COOLING | 2026-12-30T03:00 | AFA@UTAH | Air Force Falcons ML +610 | `pin_value` 27-64 (+4.7%) | auto_pin_value+fade60+pin_hold, fade_public_85_100, pin_rlm, money_moving, sharp_gap, fade_public_65 | yes |
+| LEAD | 2026-12-29T22:00 | COOK@CIN | Cincinnati Bearcats -23.5 (-120) | `fade_public_65` 73-63 (+3.0%) | fade_public_65_74, money_level, money_moving, sharp_gap, money_delta | yes |
+| LEAD | 2026-12-29T23:00 | LIU@FLA | Florida Gators -41.5 (-110) | `fade_public_65` 73-63 (+3.0%) | justin_quiet_money, fade_public_65_74, money_level, follow_move, money_moving, sharp_gap, rlm_ratio | yes |
 | LEAD | 2026-12-29T23:00 | DSU@RUTG | Rutgers Scarlet Knights -27.5 (-120) | `fade_public_65` 73-63 (+3.0%) | fade_public_85_100, money_level, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-30T00:00 | UNF@UGA | Georgia Bulldogs -25.5 (-115) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-30T00:00 | NORF@TENN | Tennessee Volunteers -31.5 (-110) | `fade_public_65` 73-63 (+3.0%) | justin_quiet_money, fade_public_65_74, money_level, follow_move, money_moving, sharp_gap, rlm_ratio | yes |
+| LEAD | 2026-12-30T00:00 | NORF@TENN | Tennessee Volunteers -30.5 (-110) | `fade_public_65` 73-63 (+3.0%) | fade_public_65_74, money_level, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-30T00:00 | MVSU@BAY | Baylor Bears -37.5 (-120) | `fade_public_65` 73-63 (+3.0%) | fade_public_85_100, money_level, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-30T00:00 | FDU@VILL | Villanova Wildcats -25.5 (-118) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-30T01:00 | ETAM@TEX | Texas Longhorns -37.5 (-106) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
+| LEAD | 2026-12-30T00:00 | FDU@VILL | Villanova Wildcats -25.5 (-118) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap, money_delta | yes |
+| LEAD | 2026-12-30T01:00 | ORU@TCU | Oral Roberts Golden Eagles +23.5 (-102) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_moving, sharp_gap | yes |
+| LEAD | 2026-12-30T01:00 | PENN@MSU | Pennsylvania Quakers +24.5 (-110) | `fade_public_65` 73-63 (+3.0%) | fade_public_65_74 | yes |
+| LEAD | 2026-12-30T01:00 | ETAM@TEX | Texas Longhorns -36.5 (-114) | `fade_public_65` 73-63 (+3.0%) | fade_public_65_74, money_level, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-30T01:00 | PV@TXAM | Texas A&M Aggies -36.5 (-105) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
+| LEAD | 2026-12-30T01:00 | UNH@ISU | Iowa State Cyclones -36.5 (-110) | `fade_public_65` 73-63 (+3.0%) | fade_public_85_100 | yes |
 | LEAD | 2026-12-30T01:00 | LSUNO@KU | Kansas Jayhawks -38.5 (-110) | `fade_public_65` 73-63 (+3.0%) | justin_quiet_money, fade_public_75_84, follow_move, rlm_quiet, money_moving, sharp_gap, rlm_ratio | yes |
-| LEAD | 2026-12-30T03:00 | SDSU@UCLA | San Diego State Aztecs +9.5 (-110) | `fade_public_65` 73-63 (+3.0%) | fade_public_75_84, money_level, money_moving, sharp_gap | yes |
+| LEAD | 2026-12-30T01:30 | MORG@AUB | Auburn Tigers -39.5 (-112) | `fade_public_65` 73-63 (+3.0%) | fade_public_85_100, money_moving, sharp_gap, money_delta | yes |
+| LEAD | 2026-12-30T03:00 | SDSU@UCLA | San Diego State Aztecs +9.5 (-110) | `fade_public_65` 73-63 (+3.0%) | fade_public_65_74, money_level, money_moving, sharp_gap | yes |
+| COOLING | 2026-12-29T22:00 | COOK@CIN | Under 147.5 (-105) | `money_delta` 247-222 (+1.0%) | fade_public_75_84, fade_public_65 | yes |
+| COOLING | 2026-12-30T00:00 | UNI@BEL | Under 144.5 (-105) | `money_delta` 247-222 (+1.0%) | fade_public_85_100, fade_public_65, sharp_gap, money_moving | yes |
 | COOLING | 2026-12-30T00:00 | IONA@MRMK | Under 127.5 (-110) | `money_delta` 247-222 (+1.0%) | rlm_ratio, justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T00:00 | UNF@UGA | Over 167.5 (-115) | `money_delta` 247-222 (+1.0%) | fade_public_60_64, sharp_gap, money_moving, money_level | yes |
 | COOLING | 2026-12-30T00:00 | FDU@VILL | Under 144.5 (-105) | `money_delta` 247-222 (+1.0%) | fade_public_85_100, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T01:00 | NEOM@KSU | Under 148.5 (-105) | `money_delta` 247-222 (+1.0%) | rlm_ratio, fade_public_75_84, justin_quiet_money, justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T01:00 | PENN@MSU | Under 151.5 (-110) | `money_delta` 247-222 (+1.0%) | fade_public_65_74, mined_swing_quiet_game, fade_public_65 | yes |
+| COOLING | 2026-12-30T01:30 | SDAK@IOWA | Under 135.5 (-105) | `money_delta` 247-222 (+1.0%) | fade_public_85_100, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T02:00 | SIU@ASU | Over 147.5 (-115) | `money_delta` 247-222 (+1.0%) | fade_public_50_59, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2026-12-30T02:00 | FRES@UCI | Under 149.5 (-110) | `money_delta` 247-222 (+1.0%) | fade_public_65_74, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T03:00 | YALE@SF | Under 134.5 (-110) | `money_delta` 247-222 (+1.0%) | mined_swing_quiet_game, fade_public_85_100, fade_public_65, sharp_gap, money_moving | yes |
 | COOLING | 2026-12-29T19:00 | HARV@BRY | Under 131.5 (-110) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Virginia Cavaliers -10.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, with_public_60_64, money_level, pin_move, sharp_gap | yes |
+| COOLING | 2026-12-30T00:00 | NORF@TENN | Under 140.5 (-105) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, fade_public_85_100, follow_move, fade_public_65, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2026-12-30T00:30 | NWST@SFA | Under 138.5 (-110) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T01:00 | UIC@MURR | Under 149.5 (-110) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, fade_public_50_59, follow_move, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2026-12-30T01:00 | ILST@EVAN | Under 146.5 (-110) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T01:00 | ALCN@VAN | Over 166.5 (-115) | `rlm_ratio` 198-179 (+0.8%) | fade_public_65_74, justin_quiet_money, justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-30T01:00 | CHS@NW | Under 134.5 (-105) | `rlm_ratio` 198-179 (+0.8%) | justin_quiet_money, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Virginia Cavaliers -10.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, with_public_50_59, money_level, pin_move, sharp_gap | yes |
 | TRIAL | 2026-12-29T23:00 | SYR@FSU | Syracuse Orange -2.5 (-106) | `pin_holding` 4-0 (+89.4%) | with_public_50_59, follow_move, pin_move, money_moving | yes |
 | TRIAL | 2026-12-30T00:00 | DRKE@INST | Indiana State Sycamores +4.5 (-120) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move |  |
-| TRIAL | 2026-12-30T00:00 | MRST@MSM | Marist Red Foxes -1.5 (-114) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, pin_value, pin_move |  |
-| TRIAL | 2026-12-30T00:00 | SIE@FAIR | Fairfield Stags +3.5 (-120) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, pin_move, consensus_gap |  |
-| TRIAL | 2026-12-30T01:00 | DEN@COLO | Denver Pioneers +15.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move |  |
-| TRIAL | 2026-12-30T01:00 | PENN@MSU | Michigan State Spartans -24.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move |  |
+| TRIAL | 2026-12-30T00:00 | MRST@MSM | Marist Red Foxes -1.5 (-118) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, pin_value, pin_move |  |
+| TRIAL | 2026-12-30T00:00 | SIE@FAIR | Fairfield Stags +3.5 (-120) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, pin_move |  |
+| TRIAL | 2026-12-30T01:00 | PENN@MSU | Michigan State Spartans -24.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, with_public_65_74, public_65, money_level, follow_move, pin_move, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:30 | SDAK@IOWA | Iowa Hawkeyes -22.5 (-120) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, pin_value, pin_move |  |
 | TRIAL | 2026-12-30T03:00 | SDST@NEV | Nevada Wolf Pack -19.5 (-110) | `pin_holding` 4-0 (+89.4%) | follow_move, pin_move | yes |
-| TRIAL | 2026-12-30T03:00 | AFA@UTAH | Utah Utes -12.5 (-114) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move |  |
+| TRIAL | 2026-12-30T03:00 | AFA@UTAH | Utah Utes -12.5 (-110) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move |  |
 | TRIAL | 2026-12-30T03:00 | PEPP@LMU | Pepperdine Waves -2.5 (-102) | `pin_holding` 4-0 (+89.4%) | pin_holding+good_number, follow_move, pin_move | yes |
-| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Over 140.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | pin_holding+good_number, pin_holding, public_75, public_65, pin_move, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T19:00 | HARV@BRY | Over 131.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-29T19:00 | STNH@DART | Over 140.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, money_level | yes |
 | TRIAL | 2026-12-29T19:00 | AMCC@HOU | Over 138.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, money_level | yes |
-| TRIAL | 2026-12-29T22:00 | COOK@CIN | Over 147.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-29T23:00 | SYR@FSU | Over 154.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
+| TRIAL | 2026-12-29T23:00 | SYR@FSU | Over 154.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T23:00 | SCST@SCAR | Over 140.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T23:00 | ME@BRWN | Over 134.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-29T23:00 | COPP@UMBC | Over 136.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, money_level | yes |
 | TRIAL | 2026-12-29T23:30 | RAD@MD | Over 144.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
-| TRIAL | 2026-12-30T00:00 | NORF@TENN | Over 143.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
+| TRIAL | 2026-12-30T00:00 | NORF@TENN | Over 140.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | FDU@VILL | Over 144.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
-| TRIAL | 2026-12-30T00:30 | NWST@SFA | Over 138.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T00:30 | NWST@SFA | Over 138.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | ILST@EVAN | Over 146.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, pin_move, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | CHS@NW | Over 134.5 (-115) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | UNH@ISU | Over 135.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, follow_move, sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-30T03:00 | SDSU@UCLA | Over 148.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | public_75, public_65, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-30T01:00 | NEOM@KSU | Under 148.5 (-105) | `fade_public_75_84` 5-3 (+20.9%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T03:00 | YALE@SF | Under 134.5 (-110) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65 | yes |
-| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Clemson Tigers +10.5 (-110) | `fade_public_60_64` 1-0 (+96.2%) | money_moving, money_delta | yes |
-| TRIAL | 2026-12-29T19:00 | HCU@OKST | Oklahoma State Cowboys -23.5 (-110) | `fade_public_60_64` 1-0 (+96.2%) | money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-29T19:00 | AMCC@HOU | Houston Cougars -34.5 (-120) | `fade_public_60_64` 1-0 (+96.2%) | money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T00:00 | SEA@ILL | Seattle Redhawks +28.5 (-110) | `fade_public_60_64` 1-0 (+96.2%) | - | yes |
+| TRIAL | 2026-12-30T03:00 | YALE@SF | Over 134.5 (-110) | `with_public_85_100` 2-0 (+88.9%) | pin_holding+good_number, pin_holding, public_75, public_65, pin_move, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | UTRGV@ARK | Under 144.5 (-110) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | PV@TXAM | Over 161.5 (-110) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-30T02:00 | LAM@BSU | Over 169.5 (-115) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | AFA@UTAH | Over 162.5 (-110) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | SAM@ALA | Over 168.5 (-110) | `fade_public_75_84` 5-3 (+20.9%) | fade_public_65 | yes |
+| TRIAL | 2026-12-29T19:00 | HCU@OKST | Oklahoma State Cowboys -23.5 (-110) | `fade_public_60_64` 1-0 (+96.2%) | - | yes |
+| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina Gamecocks -24.5 (-120) | `fade_public_60_64` 1-0 (+96.2%) | money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-29T19:00 | HCU@OKST | Under 157.5 (-110) | `fade_public_65_74` 1-0 (+90.9%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | Under 152.5 (-105) | `fade_public_65_74` 1-0 (+90.9%) | justin_quiet_money, justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap | yes |
-| TRIAL | 2026-12-30T01:00 | UTSA@MINN | Under 146.5 (-105) | `fade_public_65_74` 1-0 (+90.9%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | PENN@MSU | Under 151.5 (-110) | `fade_public_65_74` 1-0 (+90.9%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T03:00 | SDST@NEV | Over 149.5 (-115) | `fade_public_65_74` 1-0 (+90.9%) | justin_quiet_money, justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Over 153.5 (-110) | `fade_public_65_74` 1-0 (+90.9%) | fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Under 147.5 (-114) | `fade_public_65_74` 1-0 (+90.9%) | justin_quiet_money, justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-30T00:00 | SEA@ILL | Over 167.5 (-115) | `fade_public_65_74` 1-0 (+90.9%) | fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-30T01:00 | NCST@MIA | Under 152.5 (-105) | `fade_public_65_74` 1-0 (+90.9%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | UTSA@MINN | Under 146.5 (-105) | `fade_public_65_74` 1-0 (+90.9%) | fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-30T01:00 | DEN@COLO | Under 144.5 (-105) | `fade_public_65_74` 1-0 (+90.9%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | PEPP@LMU | Under 145.5 (-110) | `fade_public_65_74` 1-0 (+90.9%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-29T17:00 | UVA@CLEM | Virginia Cavaliers ML -580 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving | yes |
-| TRIAL | 2026-12-29T19:00 | STNH@DART | Dartmouth Big Green ML -320 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap, sharp_gap | yes |
-| TRIAL | 2026-12-29T19:00 | HCU@OKST | Oklahoma State Cowboys ML -8000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
+| TRIAL | 2026-12-29T19:00 | STNH@DART | Dartmouth Big Green ML -275 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
+| TRIAL | 2026-12-29T19:00 | HCU@OKST | Oklahoma State Cowboys ML -8000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-29T22:00 | COOK@CIN | Cincinnati Bearcats ML -10000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina Gamecocks ML -20000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-29T23:00 | ME@BRWN | Brown Bears ML -520 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
-| TRIAL | 2026-12-29T23:00 | COPP@UMBC | UMBC Retrievers ML -220 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-29T23:30 | RAD@MD | Maryland Terrapins ML -7000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
-| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Columbia Lions ML -295 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T00:00 | DRKE@INST | Drake Bulldogs ML -172 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
-| TRIAL | 2026-12-30T00:00 | UNI@BEL | Belmont Bruins ML -250 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T00:00 | IONA@MRMK | Merrimack Warriors ML -170 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, consensus_gap | yes |
+| TRIAL | 2026-12-29T23:00 | COPP@UMBC | UMBC Retrievers ML -225 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
+| TRIAL | 2026-12-29T23:30 | RAD@MD | Maryland Terrapins ML -7000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Columbia Lions ML -300 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, follow_move | yes |
+| TRIAL | 2026-12-30T00:00 | DRKE@INST | Drake Bulldogs ML -172 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, consensus_gap | yes |
+| TRIAL | 2026-12-30T00:00 | UNI@BEL | Belmont Bruins ML -250 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap, sharp_gap | yes |
+| TRIAL | 2026-12-30T00:00 | IONA@MRMK | Merrimack Warriors ML -166 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-30T00:00 | SIE@FAIR | Siena Saints ML -150 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T00:00 | UNF@UGA | Georgia Bulldogs ML -20000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T00:30 | NWST@SFA | Stephen F. Austin Lumberjacks ML -275 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | Miami (FL) Hurricanes ML -430 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving | yes |
+| TRIAL | 2026-12-30T00:00 | FDU@VILL | Villanova Wildcats ML -20000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T00:30 | NWST@SFA | Stephen F. Austin Lumberjacks ML -285 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T01:00 | NCST@MIA | Miami (FL) Hurricanes ML -410 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap | yes |
 | TRIAL | 2026-12-30T01:00 | NEOM@KSU | Kansas State Wildcats ML -3000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:00 | ORU@TCU | TCU Horned Frogs ML -10000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | UTSA@MINN | Minnesota Golden Gophers ML -7000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:00 | DEN@COLO | Colorado Buffaloes ML -1800 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:00 | UIC@MURR | Murray State Racers ML -710 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap, sharp_gap | yes |
-| TRIAL | 2026-12-30T01:00 | ILST@EVAN | Illinois State Redbirds ML -295 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T01:00 | ILST@EVAN | Illinois State Redbirds ML -265 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-30T01:00 | PENN@MSU | Michigan State Spartans ML -10000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-30T01:00 | CHS@NW | Northwestern Wildcats ML -2000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T01:00 | UTRGV@ARK | Arkansas Razorbacks ML -8000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T01:30 | SDAK@IOWA | Iowa Hawkeyes ML -8000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T02:00 | SIU@ASU | Arizona State Sun Devils ML -3000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T02:00 | SIU@ASU | Arizona State Sun Devils ML -2500 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T02:00 | PAC@USU | Utah State Aggies ML -8000 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
+| TRIAL | 2026-12-30T02:00 | VALP@BRAD | Valparaiso Beacons ML -210 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-30T02:00 | FRES@UCI | UC Irvine Anteaters ML -720 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, consensus_gap | yes |
 | TRIAL | 2026-12-30T02:00 | LAM@BSU | Boise State Broncos ML -3500 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-30T03:00 | SDSU@UCLA | UCLA Bruins ML -450 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap | yes |
-| TRIAL | 2026-12-30T03:00 | SDST@NEV | Nevada Wolf Pack ML -3500 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
-| TRIAL | 2026-12-30T03:00 | AFA@UTAH | Utah Utes ML -950 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
+| TRIAL | 2026-12-30T03:00 | SDST@NEV | Nevada Wolf Pack ML -3500 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T03:00 | AFA@UTAH | Utah Utes ML -900 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, follow_move | yes |
 | TRIAL | 2026-12-30T03:00 | PRIN@SMC | Saint Mary's Gaels ML -1450 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T03:00 | YALE@SF | San Francisco Dons ML -245 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, money_moving, consensus_gap, sharp_gap | yes |
-| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina State Bulldogs +24.5 (-102) | `with_public_50_59` 4-3 (+7.4%) | - | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | North Carolina State Wolfpack +8.5 (-102) | `with_public_50_59` 4-3 (+7.4%) | follow_move, money_moving | yes |
-| TRIAL | 2026-12-29T23:30 | RAD@MD | Under 144.5 (-110) | `justin_quiet_money` 3-3 (-2.4%) | justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-30T01:00 | ILST@EVAN | Under 146.5 (-110) | `justin_quiet_money` 3-3 (-2.4%) | justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-30T03:00 | YALE@SF | San Francisco Dons ML -245 | `with_public_85_100` 7-0 (+10.0%) | public_75, public_65, money_level, consensus_gap | yes |
+| TRIAL | 2026-12-29T19:00 | STNH@DART | Dartmouth Big Green -6.5 (-114) | `with_public_50_59` 4-3 (+7.4%) | money_level, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-29T19:00 | AMCC@HOU | Texas A&M-CC Islanders +34.5 (-110) | `with_public_50_59` 4-3 (+7.4%) | money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T00:00 | SEA@ILL | Illinois Fighting Illini -28.5 (-110) | `with_public_50_59` 4-3 (+7.4%) | money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-29T23:00 | LIU@FLA | Under 147.5 (-105) | `justin_quiet_money` 3-3 (-2.4%) | fade_public_60_64, follow_move, rlm_quiet, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-29T23:00 | ME@BRWN | Under 134.5 (-105) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:30 | RAD@MD | Under 144.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | DRKE@INST | Under 139.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | QUIN@RID | Under 141.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T00:30 | NWST@SFA | Under 138.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | DEN@COLO | Under 144.5 (-105) | `justin_fade+line` 2-2 (-2.4%) | fade_public_60_64, follow_move, rlm_quiet | yes |
-| TRIAL | 2026-12-30T01:00 | CHS@NW | Under 134.5 (-105) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T02:00 | VALP@BRAD | Under 138.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T03:00 | PEPP@LMU | Under 145.5 (-110) | `justin_fade+line` 2-2 (-2.4%) | fade_public_60_64, follow_move, rlm_quiet | yes |
-| TRIAL | 2026-12-30T03:00 | YALE@SF | Over 134.5 (-110) | `pin_holding+good_number` 3-3 (-3.8%) | pin_holding, public_75, public_65, with_public_75_84, pin_move, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-29T23:00 | LIU@FLA | Under 147.5 (-105) | `fade_public_50_59` 0-0 | follow_move, rlm_quiet | yes |
-| TRIAL | 2026-12-29T23:00 | DSU@RUTG | Under 148.5 (-105) | `fade_public_50_59` 0-0 | - | yes |
+| TRIAL | 2026-12-29T23:00 | DSU@RUTG | Over 148.5 (-115) | `fade_public_50_59` 0-0 | follow_move, rlm_quiet | yes |
 | TRIAL | 2026-12-30T00:00 | MVSU@BAY | Under 145.5 (-110) | `fade_public_50_59` 0-0 | sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-30T01:00 | ORU@TCU | Over 152.5 (-115) | `fade_public_50_59` 0-0 | - | yes |
-| TRIAL | 2026-12-30T01:00 | UIC@MURR | Over 149.5 (-110) | `fade_public_50_59` 0-0 | - | yes |
-| TRIAL | 2026-12-29T19:00 | HARV@BRY | Harvard Crimson ML -130 | `with_public_60_64` 0-0 | money_level | yes |
-| TRIAL | 2026-12-30T00:00 | MRST@MSM | Mount St. Mary's Mountaineers ML +104 | `fade_public_65_74` 0-0 | money_moving, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | SDST@NEV | Over 149.5 (-115) | `fade_public_50_59` 0-0 | follow_move, rlm_quiet | yes |
+| TRIAL | 2026-12-29T19:00 | HARV@BRY | Harvard Crimson ML -128 | `with_public_60_64` 0-0 | money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T03:00 | PEPP@LMU | Loyola Marymount Lions ML +110 | `fade_public_65_74` 0-0 | fade_public_65 | yes |
-| TRIAL | 2026-12-30T00:00 | SEA@ILL | Over 167.5 (-115) | `fade_public_60_64` 0-0 | sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-30T02:00 | SIU@ASU | Over 147.5 (-115) | `fade_public_60_64` 0-0 | sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-29T23:00 | SYR@FSU | Florida State Seminoles ML +114 | `fade_public_50_59` 0-0 | money_level, money_delta, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T00:00 | NORF@TENN | Norfolk State Spartans +31.5 (-110) | `with_public_65_74` 1-1 (-4.5%) | public_65 | yes |
-| TRIAL | 2026-12-30T00:00 | SEA@ILL | Under 167.5 (-105) | `with_public_60_64` 0-0 | follow_move, money_level | yes |
-| TRIAL | 2026-12-30T03:00 | PEPP@LMU | Over 145.5 (-110) | `with_public_60_64` 0-0 | sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-29T19:00 | HARV@BRY | Bryant Bulldogs ML +108 | `fade_public_60_64` 0-0 | justin_quiet_money, follow_move, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-29T22:00 | COOK@CIN | Bethune-Cookman Wildcats +23.5 (-102) | `with_public_75_84` 0-0 | public_65, public_75, follow_move | yes |
-| TRIAL | 2026-12-29T23:00 | LIU@FLA | LIU Sharks +41.5 (-110) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
+| TRIAL | 2026-12-30T01:00 | ETAM@TEX | Under 155.5 (-105) | `fade_public_60_64` 0-0 | - | yes |
+| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Over 153.5 (-110) | `fade_public_60_64` 0-0 | - | yes |
+| TRIAL | 2026-12-29T22:00 | COOK@CIN | Bethune-Cookman Wildcats +23.5 (-102) | `with_public_65_74` 1-1 (-4.5%) | public_65, follow_move | yes |
+| TRIAL | 2026-12-29T23:00 | LIU@FLA | LIU Sharks +41.5 (-110) | `with_public_65_74` 1-1 (-4.5%) | public_65 | yes |
+| TRIAL | 2026-12-30T00:00 | NORF@TENN | Norfolk State Spartans +30.5 (-110) | `with_public_65_74` 1-1 (-4.5%) | public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | ETAM@TEX | East Texas A&M Lions +36.5 (-106) | `with_public_65_74` 1-1 (-4.5%) | public_65, follow_move | yes |
+| TRIAL | 2026-12-30T03:00 | SDSU@UCLA | UCLA Bruins -9.5 (-110) | `with_public_65_74` 1-1 (-4.5%) | public_65 | yes |
+| TRIAL | 2026-12-29T23:00 | LIU@FLA | Over 147.5 (-115) | `with_public_60_64` 0-0 | money_level | yes |
+| TRIAL | 2026-12-30T00:00 | UNF@UGA | Under 167.5 (-105) | `with_public_60_64` 0-0 | follow_move | yes |
+| TRIAL | 2026-12-30T01:00 | ETAM@TEX | Over 155.5 (-115) | `with_public_60_64` 0-0 | follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Under 153.5 (-110) | `with_public_60_64` 0-0 | sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-29T19:00 | HARV@BRY | Bryant Bulldogs ML +106 | `fade_public_60_64` 0-0 | justin_fade+line, follow_move, rlm_quiet | yes |
+| TRIAL | 2026-12-29T23:00 | SYR@FSU | Florida State Seminoles ML +114 | `fade_public_60_64` 0-0 | money_moving | yes |
+| TRIAL | 2026-12-30T00:00 | MRST@MSM | Mount St. Mary's Mountaineers ML +108 | `fade_public_60_64` 0-0 | money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T00:00 | UNF@UGA | North Florida Ospreys +25.5 (-105) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
 | TRIAL | 2026-12-30T00:00 | FDU@VILL | Fairleigh Dickinson Knights +25.5 (-104) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
-| TRIAL | 2026-12-30T01:00 | ETAM@TEX | East Texas A&M Lions +37.5 (-114) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
+| TRIAL | 2026-12-30T01:00 | ORU@TCU | TCU Horned Frogs -23.5 (-120) | `with_public_75_84` 0-0 | public_65, public_75, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | PV@TXAM | Prairie View A&M Panthers +36.5 (-115) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
 | TRIAL | 2026-12-30T01:00 | LSUNO@KU | New Orleans Privateers +38.5 (-110) | `with_public_75_84` 0-0 | public_65, public_75, money_level | yes |
-| TRIAL | 2026-12-30T03:00 | SDSU@UCLA | UCLA Bruins -9.5 (-110) | `with_public_75_84` 0-0 | public_65, public_75 | yes |
-| TRIAL | 2026-12-29T23:00 | LIU@FLA | Over 147.5 (-115) | `with_public_50_59` 0-0 | sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-29T23:00 | DSU@RUTG | Over 148.5 (-115) | `with_public_50_59` 0-0 | follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-29T23:00 | DSU@RUTG | Under 148.5 (-105) | `with_public_50_59` 0-0 | sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-30T00:00 | MVSU@BAY | Over 145.5 (-110) | `with_public_50_59` 0-0 | money_level | yes |
-| TRIAL | 2026-12-30T01:00 | ORU@TCU | Under 152.5 (-105) | `with_public_50_59` 0-0 | sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-30T01:00 | UIC@MURR | Under 149.5 (-110) | `with_public_50_59` 0-0 | follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | UIC@MURR | Over 149.5 (-110) | `with_public_50_59` 0-0 | - | yes |
+| TRIAL | 2026-12-30T02:00 | PAC@USU | Over 153.5 (-110) | `with_public_50_59` 0-0 | follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-29T22:00 | COOK@CIN | Over 147.5 (-115) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, follow_move, money_level | yes |
 | TRIAL | 2026-12-30T00:00 | SIE@FAIR | Under 167.5 (-110) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84 | yes |
-| TRIAL | 2026-12-30T01:00 | NEOM@KSU | Over 148.5 (-115) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | NEOM@KSU | Over 148.5 (-115) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | UTRGV@ARK | Over 144.5 (-110) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | PV@TXAM | Under 161.5 (-110) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, money_level | yes |
+| TRIAL | 2026-12-30T02:00 | LAM@BSU | Under 169.5 (-105) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-30T03:00 | SAM@ALA | Under 168.5 (-110) | `public_75` 5-5 (-5.3%) | public_65, with_public_75_84, follow_move, sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-29T19:00 | HCU@OKST | Over 157.5 (-110) | `public_65` 5-6 (-13.9%) | with_public_65_74, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | Over 152.5 (-115) | `public_65` 5-6 (-13.9%) | with_public_65_74, money_moving, money_level | yes |
-| TRIAL | 2026-12-30T01:00 | UTSA@MINN | Over 146.5 (-115) | `public_65` 5-6 (-13.9%) | with_public_65_74, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Over 147.5 (-106) | `public_65` 5-6 (-13.9%) | with_public_65_74, money_level | yes |
+| TRIAL | 2026-12-30T00:00 | SEA@ILL | Under 167.5 (-105) | `public_65` 5-6 (-13.9%) | with_public_65_74, follow_move, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | UTSA@MINN | Over 146.5 (-115) | `public_65` 5-6 (-13.9%) | with_public_65_74, money_level | yes |
 | TRIAL | 2026-12-30T01:00 | PENN@MSU | Over 151.5 (-110) | `public_65` 5-6 (-13.9%) | with_public_65_74, follow_move, sharp_gap, money_moving, money_level | yes |
-| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Under 153.5 (-110) | `public_65` 5-6 (-13.9%) | with_public_65_74, money_level | yes |
+| TRIAL | 2026-12-30T01:00 | ALCN@VAN | Under 166.5 (-105) | `public_65` 5-6 (-13.9%) | with_public_65_74, money_level | yes |
+| TRIAL | 2026-12-30T02:00 | FRES@UCI | Over 149.5 (-110) | `public_65` 5-6 (-13.9%) | with_public_65_74, follow_move, money_level | yes |
+| TRIAL | 2026-12-30T03:00 | PEPP@LMU | Over 145.5 (-110) | `public_65` 5-6 (-13.9%) | with_public_65_74, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Clemson Tigers +10.5 (-110) | `fade_public_50_59` 3-4 (-18.2%) | money_moving, money_delta | yes |
+| TRIAL | 2026-12-29T19:00 | STNH@DART | Stonehill Skyhawks +6.5 (-106) | `fade_public_50_59` 3-4 (-18.2%) | follow_move | yes |
+| TRIAL | 2026-12-29T19:00 | AMCC@HOU | Houston Cougars -34.5 (-110) | `fade_public_50_59` 3-4 (-18.2%) | - | yes |
 | TRIAL | 2026-12-29T23:00 | SYR@FSU | Florida State Seminoles +2.5 (-114) | `fade_public_50_59` 3-4 (-18.2%) | pin_value, money_level, sharp_gap | yes |
-| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina Gamecocks -24.5 (-120) | `fade_public_50_59` 3-4 (-18.2%) | money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | Miami (FL) Hurricanes -8.5 (-120) | `fade_public_50_59` 3-4 (-18.2%) | money_level, sharp_gap | yes |
+| TRIAL | 2026-12-30T00:00 | SEA@ILL | Seattle Redhawks +28.5 (-110) | `fade_public_50_59` 3-4 (-18.2%) | money_delta | yes |
 | TRIAL | 2026-12-29T23:00 | DSU@RUTG | Delaware State Hornets +27.5 (-102) | `public_65` 1-2 (-36.4%) | public_75, with_public_85_100 | yes |
 | TRIAL | 2026-12-30T00:00 | MVSU@BAY | Mississippi Valley State Delta Devils +37.5 (-102) | `public_65` 1-2 (-36.4%) | public_75, with_public_85_100 | yes |
-| TRIAL | 2026-12-29T19:00 | HCU@OKST | Houston Christian Huskies +23.5 (-110) | `with_public_60_64` 0-1 (-100.0%) | money_level | yes |
-| TRIAL | 2026-12-29T19:00 | AMCC@HOU | Texas A&M-CC Islanders +34.5 (-102) | `with_public_60_64` 0-1 (-100.0%) | follow_move | yes |
-| TRIAL | 2026-12-30T00:00 | SEA@ILL | Illinois Fighting Illini -28.5 (-110) | `with_public_60_64` 0-1 (-100.0%) | money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T01:00 | DEN@COLO | Colorado Buffaloes -15.5 (-110) | `public_65` 1-2 (-36.4%) | public_75, with_public_85_100 | yes |
+| TRIAL | 2026-12-30T01:00 | UNH@ISU | New Hampshire Wildcats +36.5 (-110) | `public_65` 1-2 (-36.4%) | public_75, with_public_85_100, money_level, follow_move, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-30T01:30 | MORG@AUB | Morgan State Bears +39.5 (-108) | `public_65` 1-2 (-36.4%) | public_75, with_public_85_100, money_level | yes |
+| TRIAL | 2026-12-29T19:00 | HCU@OKST | Houston Christian Huskies +23.5 (-110) | `with_public_60_64` 0-1 (-100.0%) | money_level, money_moving, sharp_gap | yes |
+| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina State Bulldogs +24.5 (-102) | `with_public_60_64` 0-1 (-100.0%) | - | yes |
 | TRIAL | 2026-12-29T17:00 | UVA@CLEM | Under 140.5 (-110) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65, sharp_gap | yes |
 | TRIAL | 2026-12-29T19:00 | STNH@DART | Under 140.5 (-110) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65, sharp_gap, money_moving | yes |
 | TRIAL | 2026-12-29T19:00 | AMCC@HOU | Under 138.5 (-105) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65, sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-29T22:00 | COOK@CIN | Under 147.5 (-105) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-29T23:00 | SCST@SCAR | Under 140.5 (-110) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-29T23:00 | COPP@UMBC | Under 136.5 (-105) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65, sharp_gap, money_moving | yes |
-| TRIAL | 2026-12-30T00:00 | UNI@BEL | Under 144.5 (-105) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:00 | UNH@ISU | Under 135.5 (-110) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:30 | SDAK@IOWA | Under 135.5 (-105) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T03:00 | SDSU@UCLA | Under 148.5 (-110) | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Clemson Tigers ML +440 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, rlm_ratio, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-29T23:00 | ME@BRWN | Maine Black Bears ML +420 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, money_delta, rlm_quiet, rlm_ratio, money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | NCST@MIA | North Carolina State Wolfpack ML +330 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, rlm_ratio, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T19:00 | STNH@DART | Stonehill Skyhawks ML +220 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, money_delta, rlm_quiet, rlm_ratio, money_moving, consensus_gap, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:00 | ME@BRWN | Maine Black Bears ML +420 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, money_delta, rlm_quiet, rlm_ratio, money_moving, consensus_gap, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | NCST@MIA | North Carolina State Wolfpack ML +320 | `justin_quiet_money` 0-2 (-100.0%) | justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, rlm_ratio, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T17:00 | UVA@CLEM | Clemson Tigers ML +430 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-29T22:00 | COOK@CIN | Bethune-Cookman Wildcats ML +2200 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-29T23:00 | COPP@UMBC | Coppin State Eagles ML +184 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | UNI@BEL | Northern Iowa Panthers ML +205 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-30T00:00 | IONA@MRMK | Iona Gaels ML +140 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
+| TRIAL | 2026-12-30T00:00 | IONA@MRMK | Iona Gaels ML +138 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:00 | UTSA@MINN | UTSA Roadrunners ML +2000 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:00 | DEN@COLO | Denver Pioneers ML +920 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:00 | UIC@MURR | UIC Flames ML +520 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
 | TRIAL | 2026-12-30T02:00 | FRES@UCI | Fresno State Bulldogs ML +520 | `justin_fade+line` 0-4 (-100.0%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
-| TRIAL | 2026-12-29T19:00 | STNH@DART | Stonehill Skyhawks ML +255 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-29T19:00 | HCU@OKST | Houston Christian Huskies ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | money_delta, money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina State Bulldogs ML +2400 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-29T23:30 | RAD@MD | Radford Highlanders ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Albany Great Danes ML +240 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T19:00 | HCU@OKST | Houston Christian Huskies ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:00 | SCST@SCAR | South Carolina State Bulldogs ML +2400 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:00 | COPP@UMBC | Coppin State Eagles ML +188 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:30 | RAD@MD | Radford Highlanders ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-29T23:30 | CLMB@ALBY | Albany Great Danes ML +240 | `fade_public_85_100` 0-7 (-100.0%) | money_level, money_delta, money_moving, sharp_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | QUIN@RID | Rider Broncs ML +190 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T00:00 | UNF@UGA | North Florida Ospreys ML +2500 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T00:30 | NWST@SFA | Northwestern State Demons ML +220 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | NEOM@KSU | Omaha Mavericks ML +1280 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T00:00 | FDU@VILL | Fairleigh Dickinson Knights ML +2500 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T00:30 | NWST@SFA | Northwestern State Demons ML +230 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | NEOM@KSU | Omaha Mavericks ML +1280 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:00 | ORU@TCU | Oral Roberts Golden Eagles ML +2200 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | ILST@EVAN | Evansville Purple Aces ML +240 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | PENN@MSU | Pennsylvania Quakers ML +2200 | `fade_public_85_100` 0-7 (-100.0%) | money_delta, money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T01:00 | CHS@NW | Chicago State Cougars ML +1060 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | ILST@EVAN | Evansville Purple Aces ML +215 | `fade_public_85_100` 0-7 (-100.0%) | money_delta, pin_rlm, money_moving, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | PENN@MSU | Pennsylvania Quakers ML +2200 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | CHS@NW | Chicago State Cougars ML +1060 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T01:00 | UTRGV@ARK | Texas Rio Grande Valley Vaqueros ML +2200 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T01:30 | SDAK@IOWA | South Dakota Coyotes ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T02:00 | PAC@USU | Pacific Tigers ML +2000 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T02:00 | VALP@BRAD | Bradley Braves ML +172 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T02:00 | LAM@BSU | Lamar Cardinals ML +1280 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T03:00 | SDST@NEV | South Dakota State Jackrabbits ML +1400 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, sharp_gap, fade_public_65 | yes |
-| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Princeton Tigers ML +890 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2026-12-30T02:00 | VALP@BRAD | Bradley Braves ML +172 | `fade_public_85_100` 0-7 (-100.0%) | money_delta, money_moving, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T02:00 | LAM@BSU | Lamar Cardinals ML +1280 | `fade_public_85_100` 0-7 (-100.0%) | money_moving, consensus_gap, sharp_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | SDST@NEV | South Dakota State Jackrabbits ML +1400 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
+| TRIAL | 2026-12-30T03:00 | PRIN@SMC | Princeton Tigers ML +890 | `fade_public_85_100` 0-7 (-100.0%) | consensus_gap, fade_public_65 | yes |
 | TRIAL | 2026-12-30T03:00 | YALE@SF | Yale Bulldogs ML +202 | `fade_public_85_100` 0-7 (-100.0%) | fade_public_65 | yes |
-| BENCH | 2026-12-30T00:00 | UNI@BEL | Belmont Bruins -5.5 (-122) | `pin_value` 314-277 (-0.7%) | - | yes |
+| BENCH | 2026-12-30T00:00 | UNI@BEL | Belmont Bruins -5.5 (-122) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
 | BENCH | 2026-12-30T00:00 | IONA@MRMK | Merrimack Warriors -3.5 (-115) | `pin_value` 314-277 (-0.7%) | - | yes |
-| BENCH | 2026-12-30T01:00 | ILST@EVAN | Evansville Purple Aces +7.5 (-120) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
-| BENCH | 2026-12-30T02:00 | SIU@ASU | Southern Illinois Salukis +17.5 (-110) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
+| BENCH | 2026-12-30T01:00 | ILST@EVAN | Illinois State Redbirds -6.5 (-110) | `pin_value` 314-277 (-0.7%) | - |  |
+| BENCH | 2026-12-30T02:00 | SIU@ASU | Arizona State Sun Devils -16.5 (-112) | `pin_value` 314-277 (-0.7%) | pin_move |  |
 | BENCH | 2026-12-30T02:00 | VALP@BRAD | Bradley Braves +5.5 (-120) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
-| BENCH | 2026-12-30T03:00 | SDST@NEV | South Dakota State Jackrabbits +19.5 (-110) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
+| BENCH | 2026-12-30T03:00 | SDST@NEV | South Dakota State Jackrabbits +19.5 (-110) | `pin_value` 314-277 (-0.7%) | - | yes |
 | BENCH | 2026-12-30T03:00 | YALE@SF | San Francisco Dons -5.5 (-120) | `pin_value` 314-277 (-0.7%) | consensus_gap | yes |
+| BENCH | 2026-12-30T01:00 | NCST@MIA | Miami (FL) Hurricanes -8.5 (-120) | `money_level` 614-568 (-1.2%) | sharp_gap | yes |
 | BENCH | 2026-12-29T23:00 | ME@BRWN | Maine Black Bears +9.5 (-102) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-29T23:30 | RAD@MD | Maryland Terrapins -21.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-29T23:30 | CLMB@ALBY | Columbia Lions -7.5 (-104) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-30T00:00 | UNI@BEL | Northern Iowa Panthers +5.5 (-100) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T00:00 | IONA@MRMK | Iona Gaels +3.5 (-105) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T00:00 | QUIN@RID | Quinnipiac Bobcats -5.5 (-114) | `follow_move` 471-451 (-2.0%) | - |  |
-| BENCH | 2026-12-30T00:30 | NWST@SFA | Stephen F. Austin Lumberjacks -6.5 (-112) | `follow_move` 471-451 (-2.0%) | - |  |
-| BENCH | 2026-12-30T01:00 | UTSA@MINN | UTSA Roadrunners +21.5 (-102) | `follow_move` 471-451 (-2.0%) | - |  |
+| BENCH | 2026-12-30T00:30 | NWST@SFA | Stephen F. Austin Lumberjacks -6.5 (-118) | `follow_move` 471-451 (-2.0%) | - |  |
+| BENCH | 2026-12-30T01:00 | NCST@MIA | North Carolina State Wolfpack +8.5 (-102) | `follow_move` 471-451 (-2.0%) | money_moving | yes |
+| BENCH | 2026-12-30T01:00 | UTSA@MINN | UTSA Roadrunners +21.5 (-105) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-30T01:00 | UIC@MURR | UIC Flames +11.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
-| BENCH | 2026-12-30T01:00 | ILST@EVAN | Illinois State Redbirds -7.5 (-102) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T01:00 | ALCN@VAN | Alcorn State Braves +48.5 (-110) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T01:00 | CHS@NW | Northwestern Wildcats -15.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-30T01:00 | UTRGV@ARK | Texas Rio Grande Valley Vaqueros +23.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
-| BENCH | 2026-12-30T01:00 | UNH@ISU | New Hampshire Wildcats +36.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
-| BENCH | 2026-12-30T01:30 | MORG@AUB | Morgan State Bears +38.5 (-104) | `follow_move` 471-451 (-2.0%) | - | yes |
-| BENCH | 2026-12-30T02:00 | SIU@ASU | Arizona State Sun Devils -17.5 (-110) | `follow_move` 471-451 (-2.0%) | pin_move | yes |
-| BENCH | 2026-12-30T02:00 | PAC@USU | Utah State Aggies -22.5 (-110) | `follow_move` 471-451 (-2.0%) | - | yes |
+| BENCH | 2026-12-30T02:00 | PAC@USU | Utah State Aggies -22.5 (-110) | `follow_move` 471-451 (-2.0%) | - |  |
 | BENCH | 2026-12-30T02:00 | VALP@BRAD | Valparaiso Beacons -5.5 (-102) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T03:00 | SAM@ALA | Samford Bulldogs +25.5 (-104) | `follow_move` 471-451 (-2.0%) | - | yes |
 | BENCH | 2026-12-30T03:00 | YALE@SF | Yale Bulldogs +5.5 (-102) | `follow_move` 471-451 (-2.0%) | - | yes |
-| BENCH | 2026-12-30T00:00 | UNF@UGA | Under 167.5 (-105) | `follow_move` 577-550 (-2.1%) | - |  |
-| BENCH | 2026-12-30T01:00 | ETAM@TEX | Over 155.5 (-115) | `follow_move` 577-550 (-2.1%) | - |  |
-| BENCH | 2026-12-30T02:00 | PAC@USU | Over 153.5 (-110) | `follow_move` 577-550 (-2.1%) | - | yes |
-| BENCH | 2026-12-30T02:00 | FRES@UCI | Over 149.5 (-110) | `follow_move` 577-550 (-2.1%) | - |  |
-| BENCH | 2026-12-30T02:00 | LAM@BSU | Under 169.5 (-105) | `follow_move` 577-550 (-2.1%) | - | yes |
-| BENCH | 2026-12-30T03:00 | SAM@ALA | Under 167.5 (-110) | `follow_move` 577-550 (-2.1%) | - | yes |
 | BENCH | 2026-12-29T19:00 | HARV@BRY | Bryant Bulldogs +2.5 (-120) | `consensus_gap` 110-102 (-3.4%) | - |  |
 | BENCH | 2026-12-30T01:00 | ALCN@VAN | Vanderbilt Commodores -48.5 (-110) | `consensus_gap` 110-102 (-3.4%) | - | yes |
-| BENCH | 2026-12-30T01:30 | MORG@AUB | Auburn Tigers -38.5 (-118) | `consensus_gap` 110-102 (-3.4%) | - | yes |
-| BENCH | 2026-12-30T02:00 | PAC@USU | Pacific Tigers +22.5 (-110) | `consensus_gap` 110-102 (-3.4%) | - | yes |
 | BENCH | 2026-12-30T03:00 | SAM@ALA | Alabama Crimson Tide -25.5 (-118) | `consensus_gap` 110-102 (-3.4%) | - | yes |
 | BENCH | 2026-12-30T03:00 | PEPP@LMU | Loyola Marymount Lions +2.5 (-120) | `consensus_gap` 110-102 (-3.4%) | - | yes |
+| BENCH | 2026-12-30T01:00 | ORU@TCU | Under 152.5 (-105) | `sharp_gap` 621-630 (-5.1%) | money_moving, money_level |  |
 | BENCH | 2026-12-30T03:00 | SAM@ALA | Alabama Crimson Tide ML -20000 | `follow_move` 550-559 (-7.9%) | - | yes |
-| BENCH | 2026-12-30T00:00 | FDU@VILL | Fairleigh Dickinson Knights ML +2500 | `consensus_gap` 324-267 (-12.1%) | - |  |
 | BENCH | 2026-12-30T03:00 | SAM@ALA | Samford Bulldogs ML +2500 | `consensus_gap` 324-267 (-12.1%) | - | yes |
 
 ## What the search added this run

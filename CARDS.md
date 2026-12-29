@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T12:25Z
+Generated 2026-12-29T13:00Z
 
 ```
 
@@ -65,7 +65,7 @@ Generated 2026-12-29T12:25Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 43
+open: 53
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
@@ -74,6 +74,7 @@ open: 43
   2026-12-29T23:00  LEAN       2026-12-29-cbb-DSU@RUTG-total-over             Over 148.5 (-115)
   2026-12-29T23:00  LEAN       2026-12-29-cbb-LIU@FLA-total-over              Over 147.5 (-115)
   2026-12-29T23:00  LEAN       2026-12-29-cbb-SCST@SCAR-total-over            Over 140.5 (-110)
+  2026-12-29T23:00  LEAN       2026-12-29-cbb-SYR@FSU-moneyline-away          SYR ML -137
   2026-12-29T23:00  LEAN       2026-12-29-cbb-SYR@FSU-total-under             Under 156.5 (-110)
   2026-12-29T23:30  LEAN       2026-12-29-cbb-CLMB@ALBY-total-over            Over 149.5 (-110)
   2026-12-29T23:30  LEAN       2026-12-29-cbb-RAD@MD-total-under              Under 144.5 (-110)
@@ -87,20 +88,28 @@ open: 43
   2026-12-30T00:00  LEAN       2026-12-29-cbb-MVSU@BAY-total-over             Over 145.5 (-110)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-NORF@TENN-total-under           Under 143.5 (-105)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-QUIN@RID-moneyline-away         QUIN ML -235
+  2026-12-30T00:00  LEAN       2026-12-29-cbb-QUIN@RID-total-over             Over 141.5 (-110)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-SEA@ILL-total-over              Over 167.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-SIE@FAIR-moneyline-home         FAIR ML +125
+  2026-12-30T00:00  LEAN       2026-12-29-cbb-UNF@UGA-total-over              Over 167.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-29-cbb-UNI@BEL-total-over              Over 144.5 (-115)
+  2026-12-30T00:30  LEAN       2026-12-29-cbb-NWST@SFA-total-under            Under 138.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NCST@MIA-total-under            Under 155.5 (-114)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NEOM@KSU-total-over             Over 149.5 (-115)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-ORU@TCU-total-over              Over 152.5 (-115)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-UIC@MURR-total-under            Under 152.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-ALCN@VAN-total-over             Over 165.5 (-115)
+  2026-12-30T01:00  LEAN       2026-12-29-cbb-CHS@NW-total-under              Under 134.5 (-105)
+  2026-12-30T01:00  LEAN       2026-12-29-cbb-DEN@COLO-spread-away            DEN +15.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-DEN@COLO-total-over             Over 144.5 (-115)
+  2026-12-30T01:00  LEAN       2026-12-29-cbb-ILST@EVAN-total-under           Under 146.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-NEOM@KSU-total-over             Over 148.5 (-115)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-PV@TXAM-total-over              Over 161.5 (-110)
+  2026-12-30T01:00  LEAN       2026-12-29-cbb-UIC@MURR-total-under            Under 149.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-29-cbb-UTSA@MINN-total-over            Over 146.5 (-115)
   2026-12-30T01:30  LEAN       2026-12-29-cbb-SDAK@IOWA-total-over            Over 135.5 (-115)
   2026-12-30T02:00  LEAN       2026-12-28-cbb-SIU@ASU-total-under             Under 147.5 (-110)
+  2026-12-30T02:00  LEAN       2026-12-29-cbb-FRES@UCI-total-under            Under 149.5 (-110)
   2026-12-30T02:00  LEAN       2026-12-29-cbb-PAC@USU-total-under             Under 153.5 (-110)
   2026-12-30T02:00  LEAN       2026-12-29-cbb-SIU@ASU-total-under             Under 147.5 (-105)
   2026-12-30T02:00  LEAN       2026-12-29-cbb-VALP@BRAD-moneyline-away        VALP ML -210
@@ -109,6 +118,7 @@ open: 43
   2026-12-30T03:00  LEAN       2026-12-29-cbb-AFA@UTAH-total-under            Under 162.5 (-110)
   2026-12-30T03:00  LEAN       2026-12-29-cbb-PEPP@LMU-moneyline-away         PEPP ML -132
   2026-12-30T03:00  LEAN       2026-12-29-cbb-SAM@ALA-total-over              Over 167.5 (-110)
+  2026-12-30T03:00  LEAN       2026-12-29-cbb-YALE@SF-total-under             Under 134.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
