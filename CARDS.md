@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-28T23:49Z
+Generated 2026-12-29T02:24Z
 
 ```
 
@@ -60,7 +60,7 @@ Generated 2026-12-28T23:49Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 45
+open: 52
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHS@-moneyline-away             Charleston Southern Buccaneers ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-moneyline-away         CHSO ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
@@ -76,6 +76,8 @@ open: 45
   2026-12-29T01:00  LEAN       2026-12-28-cbb-UWF@-total-under                Under 139.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-UWF@TARL-total-under            Under 139.5 (-105)
   2026-12-29T01:00  LEAN       2026-12-28-cbb-WSU@LSU-total-under             Under 152.5 (-110)
+  2026-12-29T01:00  LEAN       2026-12-29-cbb-UWF@-moneyline-away             West Florida Argonauts ML +265
+  2026-12-29T01:00  LEAN       2026-12-29-cbb-UWF@-total-under                Under 138.5 (-110)
   2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
   2026-12-29T01:15  PIN-GAP    2026-12-28-nfl-NYG@DET-spread-home             Detroit Lions -6.5 (-112)
   2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
@@ -92,11 +94,16 @@ open: 45
   2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-prop_anytime_td-yes-malik-nabers Malik Nabers Anytime TD (+155)
   2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-spread-away             New York Giants +7 (-115)
   2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-total-over              Over 50.5 (-105)
+  2026-12-29T01:15  LEAN       2026-12-29-nfl-NYG@DET-2h_total-over           2H Over 24.5 (+100)
+  2026-12-29T01:15  LEAN       2026-12-29-nfl-NYG@DET-prop_anytime_td-yes-jameson-williams Jameson Williams Anytime TD (+135)
+  2026-12-29T01:15  LEAN       2026-12-29-nfl-NYG@DET-prop_recv_yds-over-jameson-williams Jameson Williams Over 64.5 Receiving Yds (-113)
   2026-12-29T02:00  LEAN       2026-12-28-cbb-IW@ARIZ-total-over              Over 151.5 (-110)
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
+  2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
   2026-12-29T23:00  LEAN       2026-12-28-cbb-SYR@FSU-total-under             Under 156.5 (-115)
+  2026-12-29T23:00  LEAN       2026-12-29-cbb-SYR@FSU-total-under             Under 156.5 (-110)
   2026-12-30T00:00  LEAN       2026-12-28-cbb-DRKE@INST-total-over            Over 140.5 (-115)
   2026-12-30T00:00  LEAN       2026-12-28-cbb-SIE@FAIR-total-under            Under 165.5 (-110)
   2026-12-30T01:00  LEAN       2026-12-28-cbb-NCST@MIA-total-under            Under 155.5 (-114)
