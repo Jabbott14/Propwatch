@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T18:21Z
+Generated 2026-12-29T18:22Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-29T18:21Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 69
+open: 76
   2026-12-29T17:00  LEAN       2026-12-28-cbb-UVA@CLEM-total-under            Under 139.5 (-114)
   2026-12-29T17:00  LEAN       2026-12-29-cbb-UVA@CLEM-total-under            Under 138.5 (-108)
   2026-12-29T19:00  LEAN       2026-12-28-cbb-HARV@BRY-total-under            Under 132.5 (-110)
@@ -140,6 +140,13 @@ open: 69
   2026-12-30T03:00  LEAN       2026-12-29-cbb-PRIN@SMC-total-over             Over 153.5 (-110)
   2026-12-30T03:00  LEAN       2026-12-29-cbb-SAM@ALA-total-over              Over 167.5 (-110)
   2026-12-30T03:00  LEAN       2026-12-29-cbb-YALE@SF-total-under             Under 134.5 (-110)
+  2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
+  2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-moneyline-away          Indianapolis Colts ML +205
+  2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-MIN@NYJ-moneyline-away          Minnesota Vikings ML -215
+  2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-PIT@TEN-spread-home             Tennessee Titans +1.5 (-110)
+  2027-01-04T01:20  PIN-GAP    2026-12-29-nfl-DEN@NE-moneyline-home           New England Patriots ML +142
+  2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-moneyline-away           Houston Texans ML +166
+  2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-total-under              Under 42.5 (-115)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
