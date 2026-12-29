@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-29T01:09Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-29T02:39Z by `props.py` in GitHub Actions. No Claude session.
 
-11714 FanDuel prop/period markets tracked this week; 48 joined to a Pinnacle number.
+11773 FanDuel prop/period markets tracked this week; 30 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,70 +17,134 @@ Generated 2026-12-29T01:09Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 257.5 (-113)  pin O/U 257.5/257.5  lim 2000  4 chg
-   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 257.5 (-113)  pin O/U 257.5/257.5  lim 2000  4 chg
+## PIN LEADING (0)
+   none
 
-## MOVING (44)
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  36.5 (-114) -> 37.5 (-113)  pin O/U None/None  lim None  35 chg
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   36.5 (-114) -> 37.5 (-113)  pin O/U None/None  lim None  34 chg
-   New York Giants @ Detroit Lions    2nd Half Total                 Over                   24.5 (-105) -> 24.5 (-105)  pin O/U None/None  lim None  9 chg
-   New York Giants @ Detroit Lions    2nd Half Total                 Under                  24.5 (-115) -> 24.5 (-115)  pin O/U None/None  lim None  9 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Over  4.5 (116) -> 3.5 (-158)  pin O/U 4.5/4.5  lim 1000  9 chg
-   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Under 4.5 (-154) -> 3.5 (118)  pin O/U 4.5/4.5  lim 1000  9 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     50.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 2000  7 chg
-   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    50.5 (-114) -> 53.5 (-113)  pin O/U 53.5/53.5  lim 2000  7 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 75.5 (-113)  pin O/U 74.5/74.5  lim 1000  7 chg
-   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 75.5 (-113)  pin O/U 74.5/74.5  lim 1000  7 chg
-   New York Giants @ Detroit Lions    1st Half Spread                New York Giants        4.5 (-120) -> 5.5 (-110)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    1st Half Spread                Detroit Lions          -4.5 (100) -> -5.5 (-110)  pin O/U None/None  lim None  7 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 42.5 (-105)  pin O/U None/None  lim None  7 chg
-   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 42.5 (-115)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Over       42.5 (-113) -> 40.5 (-113)  pin O/U 40.5/40.5  lim 2000  7 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Under      42.5 (-113) -> 40.5 (-113)  pin O/U 40.5/40.5  lim 2000  7 chg
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Under  7.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    1st Half Total                 Over                   24.5 (-110) -> 26.5 (100)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    1st Half Total                 Under                  24.5 (-110) -> 26.5 (-120)  pin O/U None/None  lim None  5 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Over       4.5 (-102) -> 3.5 (-148)  pin O/U 4.5/4.5  lim 2000  5 chg
-   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Under      4.5 (-130) -> 3.5 (112)  pin O/U 4.5/4.5  lim 2000  5 chg
-   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Over      223.5 (-114) -> 226.5 (-113)  pin O/U 224.5/224.5  lim 3000  4 chg
-   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Under     223.5 (-114) -> 226.5 (-113)  pin O/U 224.5/224.5  lim 3000  4 chg
-   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Over   7.5 (-114) -> 10.5 (-113)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Over      36.5 (-114) -> 33.5 (-113)  pin O/U 33.5/33.5  lim 2000  4 chg
-   New York Giants @ Detroit Lions    Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Under     36.5 (-114) -> 33.5 (-113)  pin O/U 33.5/33.5  lim 2000  4 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Receiving Yds Rashid Shaheed Over    18.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  2 chg
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Receiving Yds Rashid Shaheed Under   18.5 (-114) -> 17.5 (-114)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Dallas Cowboys   1st Half NY Giants Total Point Over                   13.5 (106) -> 12.5 (-130)  pin O/U None/None  lim None  2 chg
-   New York Giants @ Dallas Cowboys   1st Half NY Giants Total Point Under                  13.5 (-136) -> 12.5 (102)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil J.K. Dobbins - Rushing Yds     J.K. Dobbins Over      35.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil J.K. Dobbins - Rushing Yds     J.K. Dobbins Under     35.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Over    52.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing Yds   Bhayshul Tuten Under   52.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Over 33.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Unde 33.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Over      43.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Under     43.5 (-114) -> 42.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Over  47.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Under 47.5 (-114) -> 49.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 53.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 53.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (90)
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  36.5 (-114) -> 37.5 (None)  pin O/U None/None  lim None  36 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   36.5 (-114) -> 37.5 (None)  pin O/U None/None  lim None  35 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing TDs     J.J McCarthy Under     1.5 (-188) -> 0.5 (162)  pin O/U 1.5/1.5  lim 500  20 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing TDs     J.J McCarthy Over      1.5 (140) -> 0.5 (-220)  pin O/U 1.5/1.5  lim 500  19 chg
+   New York Giants @ Detroit Lions    2nd Half NY Giants Total Point Over                   10.5 (-113) -> 9.5 (-120)  pin O/U None/None  lim None  14 chg
+   New York Giants @ Detroit Lions    2nd Half NY Giants Total Point Under                  10.5 (-113) -> 9.5 (-110)  pin O/U None/None  lim None  14 chg
+   New York Giants @ Detroit Lions    2nd Half Spread                New York Giants        2.5 (-110) -> 3.5 (-110)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    2nd Half Spread                Detroit Lions          -2.5 (-110) -> -3.5 (-120)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Spread                         New York Giants        5.5 (-105) -> 10.5 (-114)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    Spread                         Detroit Lions          -5.5 (-115) -> -10.5 (-114)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    2nd Half Total                 Over                   24.5 (-105) -> 23.5 (-126)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    2nd Half Total                 Under                  24.5 (-115) -> 23.5 (-108)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Total Rece Amon-Ra St. Brown Over 6.5 (-120) -> 5.5 (-146)  pin O/U 6.5/6.5  lim 1000  10 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Total Rece Amon-Ra St. Brown Unde 6.5 (-110) -> 5.5 (110)  pin O/U 6.5/6.5  lim 1000  10 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Over 74.5 (-114) -> 82.5 (-118)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Amon-Ra St. Brown - Receiving  Amon-Ra St. Brown Unde 74.5 (-114) -> 82.5 (-112)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Over  4.5 (116) -> 5.5 (100)  pin O/U 4.5/4.5  lim 1000  10 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Total Recep Jameson Williams Under 4.5 (-154) -> 5.5 (-132)  pin O/U 4.5/4.5  lim 1000  10 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Over     50.5 (-114) -> 38.5 (-118)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Isaiah Likely - Receiving Yds  Isaiah Likely Under    50.5 (-114) -> 38.5 (-112)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Over    37.5 (-114) -> 23.5 (-118)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Receiving Yds Malachi Fields Under   37.5 (-114) -> 23.5 (-112)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Over      64.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Receiving Yds   Malik Nabers Under     64.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jared Goff - Rushing Yds       Jared Goff Over        2.5 (-120) -> 0.5 (118)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jared Goff - Rushing Yds       Jared Goff Under       2.5 (-108) -> 0.5 (-158)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    1st Half Spread                New York Giants        4.5 (-120) -> 7.5 (-166)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    1st Half Spread                Detroit Lions          -4.5 (100) -> -7.5 (122)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Over  64.5 (-113) -> 92.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Jameson Williams - Receiving Y Jameson Williams Under 64.5 (-113) -> 92.5 (-114)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Over       42.5 (-113) -> 36.5 (-112)  pin O/U 40.5/40.5  lim 2000  8 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Receiving Yds    Sam LaPorta Under      42.5 (-113) -> 36.5 (-118)  pin O/U 40.5/40.5  lim 2000  8 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Over      5.5 (-104) -> 4.5 (-148)  pin O/U 5.5/5.5  lim 3000  7 chg
+   New York Giants @ Detroit Lions    Malik Nabers - Total Reception Malik Nabers Under     5.5 (-128) -> 4.5 (112)  pin O/U 5.5/5.5  lim 3000  7 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Under  7.5 (-114) -> 20.5 (-110)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Total Recepti Malachi Fields Over    2.5 (-125) -> 1.5 (-152)  pin O/U 2.5/2.5  lim 500  6 chg
+   New York Giants @ Detroit Lions    Malachi Fields - Total Recepti Malachi Fields Under   2.5 (-106) -> 1.5 (114)  pin O/U 2.5/2.5  lim 500  6 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Over   1.5 (140) -> 3.5 (154)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Total Recept Tyrone Tracy Jr Under  1.5 (-188) -> 3.5 (-210)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Over      9.5 (-114) -> 6.5 (-108)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      109.5 (-114) -> 90.5 (-114)  pin O/U 103.5/103.5  lim 3000  6 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     109.5 (-114) -> 90.5 (-114)  pin O/U 103.5/103.5  lim 3000  6 chg
+   New York Giants @ Detroit Lions    1st Half Total                 Over                   24.5 (-110) -> 14.5 (108)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    1st Half Total                 Under                  24.5 (-110) -> 14.5 (-136)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Over       4.5 (-102) -> 4.5 (126)  pin O/U 4.5/4.5  lim 2000  6 chg
+   New York Giants @ Detroit Lions    Sam LaPorta - Total Receptions Sam LaPorta Under      4.5 (-130) -> 4.5 (-168)  pin O/U 4.5/4.5  lim 2000  6 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Total              Over                   10.5 (110) -> 9.5 (-142)  pin O/U None/None  lim None  6 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Total              Under                  10.5 (-134) -> 9.5 (118)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Over      223.5 (-114) -> 184.5 (-114)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    J.J McCarthy - Passing Yds     J.J McCarthy Under     223.5 (-114) -> 184.5 (-114)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Over        257.5 (-114) -> 273.5 (-114)  pin O/U 257.5/257.5  lim 2000  5 chg
+   New York Giants @ Detroit Lions    Jared Goff - Passing Yds       Jared Goff Under       257.5 (-114) -> 273.5 (-114)  pin O/U 257.5/257.5  lim 2000  5 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Receiving Yd Tyrone Tracy Jr Over   7.5 (-114) -> 20.5 (-120)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Over      36.5 (-114) -> 19.5 (-112)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Jahmyr Gibbs - Receiving Yds   Jahmyr Gibbs Under     36.5 (-114) -> 19.5 (-118)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Receiving Yds   Cam Skattebo Under     9.5 (-114) -> 6.5 (-122)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Over      49.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing Yds     Cam Skattebo Under     49.5 (-114) -> 33.5 (-114)  pin O/U None/None  lim None  5 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing Yds  Tyrone Tracy Jr Over   24.5 (-114) -> 21.5 (-120)  pin O/U 22.5/22.5  lim 1000  5 chg
+   New York Giants @ Detroit Lions    Tyrone Tracy Jr - Rushing Yds  Tyrone Tracy Jr Under  24.5 (-114) -> 21.5 (-110)  pin O/U 22.5/22.5  lim 1000  5 chg
 
-## HELD, JUICE DRIFTING (11)
-   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (350) -> 0 (360)  pin O/U None/None  lim None  17 chg
-   New York Giants @ Detroit Lions    Most Receiving Yards           Sam LaPorta            0 (900) -> 0 (1000)  pin O/U None/None  lim None  16 chg
-   New York Giants @ Detroit Lions    Most Receiving Yards           Jameson Williams       0 (260) -> 0 (270)  pin O/U None/None  lim None  15 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tyler Conklin          0 (1000) -> 0 (1500)  pin O/U None/None  lim None  13 chg
-   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tay Martin             0 (1300) -> 0 (750)  pin O/U None/None  lim None  11 chg
-   New York Giants @ Detroit Lions    Tay Martin - Receiving Yds     Tay Martin Over        4.5 (-113) -> 4.5 (154)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Tay Martin - Receiving Yds     Tay Martin Under       4.5 (-113) -> 4.5 (-200)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Tay Martin - Total Receptions  Tay Martin Over        0.5 (-130) -> 0.5 (120)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Detroit Lions    Tay Martin - Total Receptions  Tay Martin Under       0.5 (-102) -> 0.5 (-160)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Total Recep Antonio Williams Over  4.5 (112) -> 4.5 (-102)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Total Recep Antonio Williams Under 4.5 (-148) -> 4.5 (-130)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (124)
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Under     64.5 (-114) -> 56.5 (None)  pin O/U None/None  lim None  28 chg
+   New York Giants @ Detroit Lions    Cam Skattebo - Rushing + Recei Cam Skattebo Over      64.5 (-114) -> 56.5 (None)  pin O/U None/None  lim None  26 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tyrone Tracy Jr        0 (370) -> 0 (550)  pin O/U None/None  lim None  24 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Jahmyr Gibbs           0 (160) -> 0 (-160)  pin O/U None/None  lim None  23 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Malachi Fields to reco 0 (450) -> 0 (1300)  pin O/U None/None  lim None  23 chg
+   New York Giants @ Detroit Lions    Game Specials - Touchdowns     Cam Skattebo, Jahmyr G 0 (360) -> 0 (440)  pin O/U None/None  lim None  22 chg
+   New York Giants @ Detroit Lions    Moneyline                      New York Giants        0 (225) -> 0 (520)  pin O/U None/None  lim None  20 chg
+   New York Giants @ Detroit Lions    Moneyline                      Detroit Lions          0 (-275) -> 0 (-900)  pin O/U None/None  lim None  20 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (350) -> 0 (600)  pin O/U None/None  lim None  20 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Isaiah Likely          0 (155) -> 0 (230)  pin O/U None/None  lim None  19 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Malik Nabers           0 (160) -> 0 (250)  pin O/U None/None  lim None  19 chg
+   New York Giants @ Detroit Lions    1st Half Winner                Detroit Lions          0 (-240) -> 0 (-3000)  pin O/U None/None  lim None  19 chg
+   New York Giants @ Detroit Lions    2nd Half Winner                New York Giants        0 (138) -> 0 (184)  pin O/U None/None  lim None  19 chg
+   New York Giants @ Detroit Lions    Most Passing Yards             Jared Goff             0 (-210) -> 0 (-1100)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Most Rushing Yards             Cam Skattebo           0 (480) -> 0 (1000)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Amon-Ra St. Brown      0 (500) -> 0 (1400)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Sam LaPorta            0 (-105) -> 0 (270)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Jameson Williams       0 (-105) -> 0 (230)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Cam Skattebo           0 (130) -> 0 (280)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Malachi Fields         0 (360) -> 0 (550)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    1st Half Winner                New York Giants        0 (192) -> 0 (870)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    2nd Half Winner                Detroit Lions          0 (-162) -> 0 (-260)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Game Specials - Passing        J.J McCarthy and Jared 0 (1900) -> 0 (7000)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Jameson Williams       0 (260) -> 0 (-105)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Sam LaPorta            0 (900) -> 0 (2500)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Isaiah Likely and Mali 0 (500) -> 0 (2000)  pin O/U None/None  lim None  18 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Jameson Williams       0 (700) -> 0 (2000)  pin O/U None/None  lim None  17 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Sam LaPorta            0 (700) -> 0 (2500)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Cam Skattebo           0 (850) -> 0 (2500)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    2nd Half DET Lions Total Point Over                   13.5 (-120) -> 13.5 (-152)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    2nd Half DET Lions Total Point Under                  13.5 (-106) -> 13.5 (114)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Malik Nabers           0 (200) -> 0 (650)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Jahmyr Gibbs           0 (1800) -> 0 (8000)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Jameson Williams and M 0 (850) -> 0 (1100)  pin O/U None/None  lim None  16 chg
+   New York Giants @ Detroit Lions    4th Quarter Winner             New York Giants        0 (124) -> 0 (114)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    1st NY Giants TD Scorer        Cam Skattebo           0 (330) -> 0 (500)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Amon-Ra St. Brown      0 (-135) -> 0 (175)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Jameis Winston         0 (250) -> 0 (440)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Tyler Conklin          0 (1000) -> 0 (2200)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Most Receiving Yards           Amon-Ra St. Brown      0 (300) -> 0 (165)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Jahmyr Gibbs and Malik 0 (850) -> 0 (5000)  pin O/U None/None  lim None  15 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Sione Vaki             0 (700) -> 0 (1000)  pin O/U None/None  lim None  14 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Sam LaPorta to record  0 (1200) -> 0 (3300)  pin O/U None/None  lim None  14 chg
+   New York Giants @ Detroit Lions    Most Passing Yards             J.J McCarthy           0 (158) -> 0 (600)  pin O/U None/None  lim None  13 chg
+   New York Giants @ Detroit Lions    Game Specials - Passing        J.J McCarthy and Jared 0 (420) -> 0 (1000)  pin O/U None/None  lim None  13 chg
+   New York Giants @ Detroit Lions    To Score 3+ Touchdowns         Jahmyr Gibbs           0 (700) -> 0 (420)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      J.J McCarthy           0 (950) -> 0 (950)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Game Specials - Rushing        Cam Skattebo to record 0 (2200) -> 0 (10000)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Game Specials - Touchdowns     Isaiah Likely, Jameson 0 (1400) -> 0 (4000)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    Game Specials - Touchdowns     Cam Skattebo, Isaiah L 0 (3000) -> 0 (17500)  pin O/U None/None  lim None  12 chg
+   New York Giants @ Detroit Lions    1st Half Winner (3-Way)        Detroit Lions          0 (-190) -> 0 (-800)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Amon-Ra St. Brown to r 0 (800) -> 0 (490)  pin O/U None/None  lim None  11 chg
+   New York Giants @ Detroit Lions    Game Specials - Passing        Jared Goff to record 2 0 (-135) -> 0 (-230)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Game Specials - Passing        J.J McCarthy and Jared 0 (100) -> 0 (170)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Game Specials - Passing        J.J McCarthy or Jared  0 (1400) -> 0 (2700)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Game Specials - Receiving      Isaiah Likely to recor 0 (1700) -> 0 (7500)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Game Specials - Rushing        Cam Skattebo and Jahmy 0 (1200) -> 0 (7500)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Any Time Touchdown Scorer      Cedrick Wilson Jr.     0 (700) -> 0 (1000)  pin O/U None/None  lim None  10 chg
+   New York Giants @ Detroit Lions    Most Rushing Yards             Jahmyr Gibbs           0 (-600) -> 0 (-1250)  pin O/U None/None  lim None  9 chg
+   New York Giants @ Detroit Lions    To Score 2+ Touchdowns         Malik Nabers           0 (1200) -> 0 (2200)  pin O/U None/None  lim None  9 chg
 
-## RETRACED (517)
+## RETRACED (513)
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -6.5 (-105) -> -24.5 (-1800)  pin O/U None/None  lim None  64 chg
