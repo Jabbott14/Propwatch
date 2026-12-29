@@ -184497,5 +184497,1642 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jj mccarthy",
+  "stat": "pass_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 182.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 226.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 223.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 224.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5314,
+    "pin_gap": 2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 223.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 223.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 226.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 226.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jj mccarthy",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 142,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4028,
+    "juice_c": [
+     -6,
+     12
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 1.5,
+    "odds": {
+     "over": 148,
+     "under": -200
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 142,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jared goff",
+  "stat": "pass_tds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": 142,
+     "under": -188
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.3586,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 1.5,
+    "odds": {
+     "over": -220,
+     "under": 162
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 142,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jameis winston",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 280,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2752,
+    "edge_pct": 4.56,
+    "td_open_odds": 260,
+    "td_move_pp": -1.5
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 260,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 260,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 280,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "malachi fields",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 400,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2094,
+    "edge_pct": 4.7,
+    "td_open_odds": 360,
+    "td_move_pp": -1.7
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 380,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 360,
+    "td_move_pp": -0.9
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 400,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "tyrone tracy jr",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 380,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2146,
+    "edge_pct": 3.0,
+    "td_open_odds": 390,
+    "td_move_pp": 0.4
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 390,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 390,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 380,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "darnell mooney",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 750,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1183,
+    "edge_pct": 0.56,
+    "td_open_odds": 800,
+    "td_move_pp": 0.7
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 800,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 800,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 750,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jj mccarthy",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 700,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.1404,
+    "edge_pct": 12.32,
+    "td_open_odds": 1000,
+    "td_move_pp": 3.4
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1000,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 700,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jared goff",
+  "stat": "anytime_td",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 900,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.104,
+    "edge_pct": 4.0,
+    "td_open_odds": 1000,
+    "td_move_pp": 0.9
+   },
+   "early": {
+    "t": "2026-12-22T1304Z",
+    "line": 0.5,
+    "odds": {
+     "over": 1000,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 1000,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 900,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "isaiah likely",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 96.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 53.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 46.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 53.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5105,
+    "move_pts": 7.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 46.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 46.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 53.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "isaiah likely",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -162,
+     "under": 122
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5755,
+    "juice_c": [
+     -60,
+     252
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -162,
+    "res": "W",
+    "units": 0.617
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "malachi fields",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 9.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 37.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 37.5,
+    "calls": {
+     "pin_lead": "over"
+    },
+    "pin": 37.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 37.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 37.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "cam skattebo",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4686,
+    "juice_c": [
+     242,
+     -46
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 1.5,
+    "odds": {
+     "over": -130,
+     "under": -102
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "tyrone tracy jr",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 10.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 7.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 500,
+    "fair_over": 0.5452,
+    "pin_gap": 3.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 7.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 7.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 10.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 10.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "malik nabers",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 75.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 64.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 74.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5127,
+    "pin_gap": 1.0,
+    "move_pts": 11.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 64.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 64.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 75.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 75.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "malik nabers",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 5.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 5.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5795,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 5.5,
+    "odds": {
+     "over": -104,
+     "under": -128
+    },
+    "open": 5.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -154,
+    "res": "W",
+    "units": 0.649
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 6.5,
+    "odds": 116,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "tyrone tracy jr",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4916,
+    "juice_c": [
+     -266,
+     86
+    ]
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 1.5,
+    "odds": {
+     "over": 144,
+     "under": -194
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 1.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jahmyr gibbs",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 10.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 33.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 33.5,
+    "calls": {
+     "pin_lead": "under"
+    },
+    "pin": 33.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4937
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 33.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 33.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_lead": {
+    "side": "under",
+    "line": 33.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "cam skattebo",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 9.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4665,
+    "pin_gap": -2.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "cam skattebo",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 16.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 44.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 49.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 46.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4758,
+    "pin_gap": -2.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 49.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 49.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 44.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 44.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jj mccarthy",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 14.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 12.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 12.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5424,
+    "pin_gap": 2.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 12.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 12.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 14.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 14.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "tyrone tracy jr",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 34.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 22.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 24.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 22.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 24.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 24.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 22.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jared goff",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5314,
+    "edge_pct": 0.17
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 2.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jahmyr gibbs",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 94.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 104.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 110.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 103.5,
+    "pin_lim": 3000,
+    "fair_over": 0.5084,
+    "pin_gap": 1.0,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-12-22T1404Z",
+    "line": 110.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 110.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 104.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 104.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "amonra st brown",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4183,
+    "juice_c": [
+     226,
+     -30
+    ]
+   },
+   "early": {
+    "t": "2026-12-23T2109Z",
+    "line": 6.5,
+    "odds": {
+     "over": -120,
+     "under": -110
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -140,
+    "res": "W",
+    "units": 0.714
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "amonra st brown",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 104.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 70.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 74.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 67.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5,
+    "pin_gap": 3.0,
+    "move_pts": -4.0
+   },
+   "early": {
+    "t": "2026-12-23T2109Z",
+    "line": 74.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 74.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 70.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 70.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jameson williams",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 94.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 65.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 64.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 64.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5293,
+    "pin_gap": 1.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-28T1056Z",
+    "line": 64.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 64.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 65.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 65.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "sam laporta",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 4.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4172,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-28T1056Z",
+    "line": 4.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -148,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 3.5,
+    "odds": 112,
+    "res": "W",
+    "units": 1.12
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jameson williams",
+  "stat": "receptions",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": -158,
+     "under": 118
+    },
+    "open": 4.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.4064,
+    "pin_gap": -1.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-28T1056Z",
+    "line": 4.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 3.5,
+    "odds": -158,
+    "res": "W",
+    "units": 0.633
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 3.5,
+    "odds": 118,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "sam laporta",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 40.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 40.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5063,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-28T1056Z",
+    "line": 42.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 40.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "jalin hyatt",
+  "stat": "recv_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 45.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-28T1649Z",
+    "line": 4.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 1.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "clv": 0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "New York Giants @ Detroit Lions",
+  "player": "sione vaki",
+  "stat": "rush_yds",
+  "kickoff": "2026-12-29T01:15:00.000Z",
+  "week": 16,
+  "actual": 10.0,
+  "markets": {
+   "close": {
+    "t": "2026-12-29T0114Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-29T0105Z",
+    "line": 15.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 13.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "move_pts": 2.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "clv": 0.0,
+    "clv_pct": 0.0
+   }
+  },
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 15.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
