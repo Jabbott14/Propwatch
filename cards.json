@@ -19790,9 +19790,11 @@
   "driver": "session card 2026-12-28 16:45 ET. follow_move 47-37; Pinnacle -13.5; price as of 20:51Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "14-24 (home +10)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-cbb-JKST@MISS-total-under",
@@ -20314,9 +20316,11 @@
   "driver": "session card 2026-12-28 16:45 ET. 26-33% targets 3 straight; +155->+150",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Isaiah Likely anytime_td 1",
+  "units_pl": 1.5
  },
  {
   "id": "2026-12-28-nfl-NYG@DET-prop_anytime_td-yes-malik-nabers",
@@ -20335,9 +20339,11 @@
   "driver": "session card 2026-12-28 16:45 ET. 42% targets last game; +165->+155",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Malik Nabers anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-NYG@DET-spread-away",
@@ -20398,9 +20404,11 @@
   "driver": "session card 2026-12-28 19:10 ET. periods follow_move",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "2h 10-3",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-29-nfl-NYG@DET-prop_anytime_td-yes-jameson-williams",
@@ -20419,9 +20427,11 @@
   "driver": "session card 2026-12-28 19:10 ET. 28.6% and 29.6% targets last two; NYG CBs out",
   "condition": null,
   "units": 0.1,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "Jameson Williams anytime_td 0",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-29-nfl-NYG@DET-prop_recv_yds-over-jameson-williams",

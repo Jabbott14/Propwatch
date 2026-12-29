@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T02:27Z",
+ "generated": "2026-12-29T07:05Z",
  "graded_games": 2014,
  "methods": [
   {
@@ -7108,23 +7108,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Washington Huskies ML -2000",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:pin_holding",
-    "moneyline:with_public_85_100",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:follow_move"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-29T19:00:00.000Z",
    "game": "HCU@OKST",
    "market": "total",
@@ -7156,26 +7139,6 @@
     "total:consensus_gap"
    ],
    "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 161.5 (-110)",
-   "methods": [
-    "total:pin_value",
-    "total:pin_holding+good_number",
-    "total:pin_holding",
-    "total:public_65",
-    "total:with_public_65_74",
-    "total:pin_move",
-    "total:follow_move",
-    "total:sharp_gap",
-    "total:money_moving",
-    "total:money_level"
-   ],
-   "best_status": "COOLING"
   },
   {
    "kickoff": "2026-12-29T17:00:00.000Z",
@@ -7306,18 +7269,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 161.5 (-110)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T17:00:00.000Z",
    "game": "UVA@CLEM",
    "market": "moneyline",
@@ -7419,25 +7370,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "spread",
-   "side": "home",
-   "pick": "Washington Huskies -15.5 (-120)",
-   "methods": [
-    "spread:with_public_50_59",
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:pin_value",
-    "spread:money_level",
-    "spread:follow_move",
-    "spread:pin_move",
-    "spread:money_moving",
-    "spread:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T23:00:00.000Z",
    "game": "SYR@FSU",
    "market": "spread",
@@ -7500,18 +7432,6 @@
     "total:with_public_65_74",
     "total:money_moving",
     "total:money_level"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "spread",
-   "side": "away",
-   "pick": "Cornell Big Red +15.5 (-102)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -7631,21 +7551,6 @@
     "total:sharp_gap",
     "total:money_moving",
     "total:money_level"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T03:00:00.000Z",
-   "game": "COR@WASH",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Cornell Big Red ML +1000",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:money_delta",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
-    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },

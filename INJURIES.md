@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 07:04 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -11,6 +11,7 @@ Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
+- New York Giants: **J.J. McCarthy** -- Questionable (Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports.)
 - New York Jets: **Geno Smith** -- Questionable (Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
@@ -24,11 +25,10 @@ Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Drake London | WR | Out | Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
-| Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) is questionable to return to Sunday's game against Cleveland. |
 | Buffalo Bills | Keleki Latu | TE | Out | out |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
 | Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports. |
-| Buffalo Bills | Dalton Kincaid | TE | Questionable | Coach Joe Brady said Monday that the Bills got good news back in terms of the injury evaluations of both Kincaid (hip) and WR DJ Moore (knee), Jay Skurski of The Buffalo News reports. |
+| Buffalo Bills | Dalton Kincaid | TE | Questionable | Coach Joe Brady said Monday that the Bills got good news in terms of the injury evaluations of both Kincaid (hip) and WR DJ Moore (knee), Jay Skurski of The Buffalo News reports. |
 | Carolina Panthers | Darren Waller | TE | Out | out |
 | Carolina Panthers | Ikem Ekwonu | OT | Out | out |
 | Carolina Panthers | Damien Lewis | G | Doubtful | Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports. |
@@ -44,12 +44,14 @@ Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports. |
 | Detroit Lions | Isiah Pacheco | RB | Out | Pacheco (ankle) is inactive for Monday's game against the Giants. |
-| Detroit Lions | Isaac TeSlaa | WR | Out | TeSlaa (coach's decision) is inactive for Monday's game against the Giants. |
+| Detroit Lions | Isaac TeSlaa | WR | Out | TeSlaa was a healthy scratch for Monday's win over the Giants because he broke a team rule, Jeremy Reisman of PrideOfDetroit.com reports. |
 | Detroit Lions | Devin Cochran | OT | Out | Cochran (knee) is inactive for Monday's game against the Giants. |
 | Detroit Lions | Blake Miller | OT | Out | inactive |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
 | Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
+| Detroit Lions | Jahmyr Gibbs | RB | Questionable | Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with "a little bit of a hip contusion," Jeremy Reisman of PrideOfDetroit.com reports. |
+| Detroit Lions | Chris Hubbard | G | Questionable | Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Tank Dell | WR | Out | out |
 | Houston Texans | Marlin Klein | TE | Out | out |
@@ -86,6 +88,7 @@ Fetched 2026-12-29 02:26 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | J.C. Davis | OT | Out | inactive |
 | New York Giants | Jon Runyan | G | Out | inactive |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports. |
+| New York Giants | J.J. McCarthy | QB | Questionable | Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports. |
 | New York Jets | Dylan Parham | G | Out | out |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
 | New York Jets | Geno Smith | QB | Questionable | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. |

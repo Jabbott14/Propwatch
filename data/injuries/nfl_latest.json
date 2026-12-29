@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T02:26:40.695276+00:00",
+ "fetched": "2026-12-29T07:04:44.044553+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,6 +404,30 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Trenton Simpson",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Simpson recorded eight total tackles (three solo) during Sunday's 23-20 overtime win against the Browns.",
+   "date": "2026-12-29T03:55Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Roquan Smith",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Smith recorded 11 total tackles (five solo) during Sunday's 23-20 overtime win against the Browns.",
+   "date": "2026-12-29T03:47Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Calais Campbell",
+   "pos": "DE",
+   "status": "Active",
+   "detail": "Campbell recorded four solo tackles, including 3.0 sacks, while also adding a pass defensed and a forced fumble during Sunday's 23-20 overtime win against Cleveland.",
+   "date": "2026-12-29T03:31Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Matt Hibner",
    "pos": "TE",
    "status": "Active",
@@ -579,30 +603,6 @@
    "date": "2026-12-27T23:24Z"
   },
   {
-   "team": "Baltimore Ravens",
-   "player": "Derrick Henry",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Henry rushed 17 times for 24 yards and lost a fumble that was returned for a touchdown in the Ravens' 23-20 overtime win over the Browns on Sunday.",
-   "date": "2026-12-27T23:03Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Zay Flowers",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Flowers brought in five of 10 targets for 59 yards in the Ravens' 23-20 overtime win over the Browns on Sunday.",
-   "date": "2026-12-27T22:00Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Ronnie Stanley",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "Stanley (ankle) is questionable to return to Sunday's game against Cleveland.",
-   "date": "2026-12-27T19:54Z"
-  },
-  {
    "team": "Buffalo Bills",
    "player": "Zach Davidson",
    "pos": "TE",
@@ -615,7 +615,7 @@
    "player": "Dalton Kincaid",
    "pos": "TE",
    "status": "Questionable",
-   "detail": "Coach Joe Brady said Monday that the Bills got good news back in terms of the injury evaluations of both Kincaid (hip) and WR DJ Moore (knee), Jay Skurski of The Buffalo News reports.",
+   "detail": "Coach Joe Brady said Monday that the Bills got good news in terms of the injury evaluations of both Kincaid (hip) and WR DJ Moore (knee), Jay Skurski of The Buffalo News reports.",
    "date": "2026-12-28T18:40Z"
   },
   {
@@ -1004,6 +1004,22 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Jahdae Walker",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Walker caught one pass for 12 yards on one target in Friday's 21-19 win over the Packers.",
+   "date": "2026-12-29T02:23Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Zavion Thomas",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Thomas wasn't targeted in Friday's 21-19 win over the Packers.",
+   "date": "2026-12-29T02:13Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Clark Phillips III",
    "pos": "CB",
    "status": "Out",
@@ -1187,20 +1203,60 @@
    "date": "2026-12-23T21:39Z"
   },
   {
-   "team": "Chicago Bears",
-   "player": "Austin Booker",
-   "pos": "DE",
+   "team": "Cincinnati Bengals",
+   "player": "Barrett Carter",
+   "pos": "LB",
    "status": "Active",
-   "detail": "Booker (oblique) was listed as a full participant in Wednesday's practice.",
-   "date": "2026-12-23T21:30Z"
+   "detail": "Carter recorded seven tackles (three solo) Saturday in the Bengals' 41-23 victory over Indianapolis.",
+   "date": "2026-12-29T05:55Z"
   },
   {
-   "team": "Chicago Bears",
-   "player": "Zavion Thomas",
+   "team": "Cincinnati Bengals",
+   "player": "Jordan Battle",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Battle registered two tackles and four defensed passes, including two interceptions, in Saturday's 41-23 victory over the Colts.",
+   "date": "2026-12-29T05:48Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Bryan Cook",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Cook posted 10 tackles (nine solo), returned an interception for 18 yards and forced a fumble in Saturday's 47-23 win over Indianapolis.",
+   "date": "2026-12-29T04:56Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Jack Endries",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Endries caught both of his targets for 12 yards during Saturday's 41-23 victory over the Colts.",
+   "date": "2026-12-29T03:00Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Drew Sample",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Sample caught both of his targets for 20 yards during Saturday's 41-23 win over Indianapolis.",
+   "date": "2026-12-29T02:52Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Dohnte Meyers",
    "pos": "WR",
    "status": "Active",
-   "detail": "Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.",
-   "date": "2026-12-23T02:20Z"
+   "detail": "Meyers caught his only target for two yards and rushed once for three yards while also adding 76 yards as a kick returner and 17 yards as a punt returner during Saturday's 41-23 win over the Colts.",
+   "date": "2026-12-29T02:44Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Tahj Brooks",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Brooks rushed four times for 19 yards and caught his only target for six yards during Saturday's 41-23 win over the Colts.",
+   "date": "2026-12-29T02:28Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1345,62 +1401,6 @@
    "status": "Active",
    "detail": "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.",
    "date": "2026-12-27T06:46Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Ja'Marr Chase",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Chase caught all five of his targets for 30 yards and a touchdown in Saturday's 41-23 win over the Colts.",
-   "date": "2026-12-27T06:35Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Burrow completed 17 of 23 passes for 117 yards and four touchdowns in Saturday's 41-23 win over the Colts. He added eight yards on his only carry.",
-   "date": "2026-12-27T06:31Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Oren Burks",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Burks (groin) is active for Saturday's game against Indianapolis.",
-   "date": "2026-12-26T20:23Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Jonathan Allen",
-   "pos": "DT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-26T20:06Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Kyle Dugger",
-   "pos": "S",
-   "status": "Injured Reserve",
-   "detail": "The Bengals placed Dugger (ankle) on injured reserve Friday.",
-   "date": "2026-12-26T05:11Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Boye Mafe",
-   "pos": "DE",
-   "status": "Active",
-   "detail": "Mafe (heel) does not have an injury designation for Saturday's game against Indianapolis.",
-   "date": "2026-12-24T20:28Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "PJ Jules",
-   "pos": "S",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-23T22:57Z"
   },
   {
    "team": "Cleveland Browns",
@@ -2004,6 +2004,70 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Chris Hubbard",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports.",
+   "date": "2026-12-29T05:41Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Sam LaPorta",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.",
+   "date": "2026-12-29T05:35Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Brian Branch",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Branch is in concussion protocol, and doctors are \"running studies\" on his torso and back injuries, Jeremy Reisman of PrideOfDetroit.com reports.",
+   "date": "2026-12-29T05:30Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Isaac TeSlaa",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "TeSlaa was a healthy scratch for Monday's win over the Giants because he broke a team rule, Jeremy Reisman of PrideOfDetroit.com reports.",
+   "date": "2026-12-29T05:22Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with \"a little bit of a hip contusion,\" Jeremy Reisman of PrideOfDetroit.com reports.",
+   "date": "2026-12-29T05:15Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Jared Goff",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",
+   "date": "2026-12-29T05:13Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Jameson Williams",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.",
+   "date": "2026-12-29T05:08Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.",
+   "date": "2026-12-29T05:03Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Tyler Lacy",
    "pos": "DT",
    "status": "Questionable",
@@ -2025,14 +2089,6 @@
    "status": "Active",
    "detail": "Izien (quadriceps) is active for Monday's game against the Giants.",
    "date": "2026-12-29T00:10Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Isaac TeSlaa",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "TeSlaa (coach's decision) is inactive for Monday's game against the Giants.",
-   "date": "2026-12-28T23:59Z"
   },
   {
    "team": "Detroit Lions",
@@ -2081,14 +2137,6 @@
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-28T23:52Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "St. Brown (ribs) is listed as active Monday against the Giants, Eric Woodyard of ESPN.com reports.",
-   "date": "2026-12-28T23:48Z"
   },
   {
    "team": "Detroit Lions",
@@ -2153,54 +2201,6 @@
    "status": "Active",
    "detail": "Saylors turned two carries into three yards during the Lions' 27-24 win over the Vikings on Sunday.",
    "date": "2026-12-22T02:54Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jake Bates",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Bates went 2-for-2 on field-goal attempts and made all three of his PATs during Sunday night's 27-24 win over the Vikings.",
-   "date": "2026-12-22T02:24Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Chuck Clark",
-   "pos": "S",
-   "status": "Active",
-   "detail": "The NFL lifted Clark's one-game suspension Monday, Aaron Wilson of KPRC 2 Houston reports.",
-   "date": "2026-12-22T01:30Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Sam LaPorta",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "LaPorta caught five of eight targets for 13 yards in Sunday's 27-24 win over the Vikings.",
-   "date": "2026-12-21T04:45Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jared Goff",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Goff completed 19 of 26 passes for 167 yards, no touchdowns and no interceptions in Sunday's 27-24 win over the Vikings. He also rushed once for minus-1 yard.",
-   "date": "2026-12-21T04:44Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jameson Williams",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Williams caught six of eight targets for 78 yards in Sunday's 27-24 win over the Vikings.",
-   "date": "2026-12-21T04:43Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jahmyr Gibbs",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Gibbs (ankle) rushed 26 times for 133 yards and two touchdowns in Sunday's 27-24 win over the Vikings. He added three catches for 19 yards on four targets.",
-   "date": "2026-12-21T04:27Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2604,6 +2604,30 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Deion Burks",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Burks caught his lone target for 10 yards in Saturday's 41-23 loss to the Bengals.",
+   "date": "2026-12-29T02:52Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "Ashton Dulin",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Dulin caught two of five targets for 23 yards and rushed one time for seven yards in Saturday's 41-23 loss to the Bengals.",
+   "date": "2026-12-29T02:47Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "DJ Giddens",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Giddens didn't play in Saturday's 41-23 loss to the Bengals.",
+   "date": "2026-12-29T02:34Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Justin Walley",
    "pos": "CB",
    "status": "Out",
@@ -2745,30 +2769,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-23T20:52Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "DJ Giddens",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Giddens didn't touch the ball in Sunday's 20-14 loss to the Titans.",
-   "date": "2026-12-23T01:46Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Ashton Dulin",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Dulin caught one pass for seven yards on three targets in Sunday's 20-14 loss to the Titans.",
-   "date": "2026-12-23T01:44Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Deion Burks",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Burks caught his lone target for five yards in Sunday's 20-14 loss to the Titans.",
-   "date": "2026-12-23T01:41Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3007,7 +3007,7 @@
    "player": "Cyrus Allen",
    "pos": "WR",
    "status": "Active",
-   "detail": "Allen caught one of two targets for seven yards and he rushed once for 13 yards during Sunday's 20-9 win over the 49ers.",
+   "detail": "Allen caught one of two targets for seven yards and rushed once for 13 yards during Sunday's 20-9 win over the 49ers.",
    "date": "2026-12-29T01:01Z"
   },
   {
@@ -3407,7 +3407,7 @@
    "player": "David Njoku",
    "pos": "TE",
    "status": "Active",
-   "detail": "Njoku finished Sunday's 22-20 win over the Dolphins with two catches on five targets for 21 yards.",
+   "detail": "Njoku finished Sunday's 22-20 win over the Dolphins with two catches (on five targets) for 21 yards.",
    "date": "2026-12-29T01:10Z"
   },
   {
@@ -4004,6 +4004,46 @@
   },
   {
    "team": "Minnesota Vikings",
+   "player": "Ben Yurosek",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Yurosek wasn't targeted in Saturday's 17-10 loss to the Commanders.",
+   "date": "2026-12-29T03:25Z"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "player": "Cody White",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "White caught both of his targets for 23 yards during Saturday's 17-10 loss to the Commanders.",
+   "date": "2026-12-29T03:23Z"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "player": "Tai Felton",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Felton caught his lone target for two yards in Saturday's 17-10 loss to the Commanders.",
+   "date": "2026-12-29T03:23Z"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "player": "DeeJay Dallas",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Dallas caught one pass for nine yards on one target in Saturday's 17-10 loss to the Commanders.",
+   "date": "2026-12-29T03:20Z"
+  },
+  {
+   "team": "Minnesota Vikings",
+   "player": "Kyler Murray",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Murray was active but did not appear in Saturday's 17-10 loss to the Commanders.",
+   "date": "2026-12-29T03:16Z"
+  },
+  {
+   "team": "Minnesota Vikings",
    "player": "Kyle Van Noy",
    "pos": "LB",
    "status": "Out",
@@ -4148,30 +4188,6 @@
   },
   {
    "team": "Minnesota Vikings",
-   "player": "Ben Yurosek",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Yurosek hauled in his only target for 20 yards during Minnesota's loss to the Lions on Sunday.",
-   "date": "2026-12-23T02:58Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "Cody White",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "White caught both of two targets for 16 yards during Sunday's 27-24 loss versus Detroit.",
-   "date": "2026-12-23T02:57Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "Tai Felton",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Felton caught his only target for six yards during Sunday's 27-24 loss versus Detroit.",
-   "date": "2026-12-23T02:52Z"
-  },
-  {
-   "team": "Minnesota Vikings",
    "player": "Jakobe Thomas",
    "pos": "S",
    "status": "Active",
@@ -4185,22 +4201,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:33Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "Isaiah Rodgers",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Rodgers (thigh) was a full participant at the Vikings' practice Wednesday.",
-   "date": "2026-12-17T01:30Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "Devin Culp",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "The Vikings signed Culp off their practice squad Wednesday.",
-   "date": "2026-12-17T00:21Z"
   },
   {
    "team": "New England Patriots",
@@ -4604,6 +4604,54 @@
   },
   {
    "team": "New York Giants",
+   "player": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.",
+   "date": "2026-12-29T05:31Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Cam Skattebo",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night.",
+   "date": "2026-12-29T05:27Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Malik Nabers",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.",
+   "date": "2026-12-29T05:22Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Jameis Winston",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit.",
+   "date": "2026-12-29T05:21Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Isaiah Likely",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss to the Lions on Monday night.",
+   "date": "2026-12-29T05:16Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports.",
+   "date": "2026-12-29T05:04Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Dominic Zvada",
    "pos": "PK",
    "status": "Out",
@@ -4740,46 +4788,6 @@
   },
   {
    "team": "New York Giants",
-   "player": "Isaiah Likely",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.",
-   "date": "2026-12-21T04:23Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Tracy rushed 12 times for 52 yards and a touchdown and brought in his only target for nine yards in the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-21T02:25Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "J.J. McCarthy",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "McCarthy completed 11 of 18 passes for 133 yards with one touchdown and no interceptions and rushed seven times for minus-8 yards in the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-21T01:35Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Malik Nabers",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-20T23:26Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Cam Skattebo",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday.",
-   "date": "2026-12-20T23:13Z"
-  },
-  {
-   "team": "New York Giants",
    "player": "Jevon Holland",
    "pos": "S",
    "status": "Active",
@@ -4793,14 +4801,6 @@
    "status": "Active",
    "detail": "Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",
    "date": "2026-12-20T16:52Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Xavier Gipson",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Gipson (knee) does not have an injury designation for Sunday's game against the Browns.",
-   "date": "2026-12-19T01:27Z"
   },
   {
    "team": "New York Jets",
@@ -5604,6 +5604,14 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Tory Horton",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Horton did not garner a target during Friday night's 20-13 win over the Rams.",
+   "date": "2026-12-29T02:17Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Josh Jobe",
    "pos": "CB",
    "status": "Out",
@@ -5745,14 +5753,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-24T21:54Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Tory Horton",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Horton caught one pass for nine yards on one target in Saturday's 25-17 win over the Eagles.",
-   "date": "2026-12-23T01:51Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -6204,6 +6204,30 @@
   },
   {
    "team": "Washington Commanders",
+   "player": "John Bates",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Bates wasn't targeted in Saturday's 17-10 win over the Vikings.",
+   "date": "2026-12-29T03:12Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Ben Sinnott",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Sinnott caught two of three targets for 30 yards in Saturday's 17-10 win over the Vikings.",
+   "date": "2026-12-29T03:06Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Van Jefferson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Jefferson wasn't targeted in Saturday's 17-10 win over the Vikings.",
+   "date": "2026-12-29T02:58Z"
+  },
+  {
+   "team": "Washington Commanders",
    "player": "Quan Martin",
    "pos": "S",
    "status": "Out",
@@ -6377,30 +6401,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-24T22:02Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Jaden Bradley",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Bradley caught one of three passes for eight yards during the Commanders' 22-21 loss to the Falcons on Sunday.",
-   "date": "2026-12-23T02:42Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Van Jefferson",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Jefferson failed to bring in his lone target during the Commanders' 22-21 loss to the Falcons on Sunday.",
-   "date": "2026-12-23T02:31Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Drew Stevens",
-   "pos": "PK",
-   "status": "Injured Reserve",
-   "detail": "The Commanders placed Stevens (hamstring) on injured reserve Monday.",
-   "date": "2026-12-21T22:03Z"
   }
  ]
 }
