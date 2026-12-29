@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401909749": {
+  "as": 61,
+  "away": "Incarnate Word Cardinals",
+  "away_abbr": "UIW",
+  "date": "2026-12-29T02:00Z",
+  "h1a": 24,
+  "h1h": 55,
+  "home": "Arizona Wildcats",
+  "home_abbr": "ARIZ",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401911269": {
   "as": 41,
   "away": "Roberts Wesleyan Redhawks",
@@ -61,6 +74,19 @@
   "home": "Kentucky Wildcats",
   "home_abbr": "UK",
   "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
+ "401911530": {
+  "as": 49,
+  "away": "Pacific Union Pioneers",
+  "away_abbr": "PUC",
+  "date": "2026-12-29T02:00Z",
+  "h1a": 20,
+  "h1h": 53,
+  "home": "UC Davis Aggies",
+  "home_abbr": "UCD",
+  "hs": 103,
   "neutral": false,
   "ot": false
  },
@@ -178,6 +204,19 @@
   "home": "LSU Tigers",
   "home_abbr": "LSU",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401922027": {
+  "as": 65,
+  "away": "Northwest Indian RedHawks",
+  "away_abbr": "NWIC",
+  "date": "2026-12-29T02:00Z",
+  "h1a": 31,
+  "h1h": 61,
+  "home": "Idaho State Bengals",
+  "home_abbr": "IDST",
+  "hs": 116,
   "neutral": false,
   "ot": false
  },
