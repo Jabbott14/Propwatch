@@ -880,7 +880,7 @@ def summary(ledger):
     rate for a mixed card is not a number."""
     lines = []
     graded = [e for e in ledger if e.get("result") in ("W", "L", "P")
-              and not e.get("condition")]
+              and not e.get("condition") and not e.get("void")]
 
     def rec(rows, label, be=None):
         w = sum(1 for e in rows if e["result"] == "W")
@@ -937,10 +937,44 @@ def summary(ledger):
             # one bet, one result: the distinct record leads (Justin, 2026-12-27)
             lines[start:] = [f"\n#### {sport.upper()}"] + lines[cut:] + lines[start:cut]
 
-    cond = [e for e in ledger if e.get("condition") and e.get("result")]
+    void = [e for e in ledger if e.get("void")]
+    if void:
+        # VOID: not a bettable pre-game play (e.g. logged after kickoff). Kept, never counted.
+        lines.append(f"\n-- void, excluded from every line above: {len(void)} --")
+        for e in void:
+            lines.append(f"  {e['id']}  {e.get('pick')}  {e.get('result')}  ({e['void'][:60]})")
+
+    cond = [e for e in ledger if e.get("condition") and e.get("result") and not e.get("void")]
     if cond:
         lines.append("\n-- conditional, reported separately, not in the headline --")
         rec(cond, "  conditional")
+
+    # Weekly review 2026-12-29: three NFL entries were logged AT or AFTER kickoff with a
+    # kickoff stamped a week late (SF@LAC spread/ML 12-18 02:44Z, 89 min into the game;
+    # HOU@PHI spread 12-25 01:15Z). The late stamp hid them from the `kick <= now` filter
+    # and split them from the real play in the distinct count. kickoff_utc was fixed
+    # 2026-12-28; this check makes any recurrence visible against the graded kickoff.
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), GAMES)) as fh:
+            _ko = {}
+            for g in json.load(fh):
+                _ko.setdefault(g["game"], []).append(g["kickoff"][:16])
+    except (OSError, json.JSONDecodeError, KeyError):
+        _ko = {}
+    for e in ledger:
+        if e.get("void") or e.get("sport") != "nfl" or "|" in (e.get("market") or "") or not _ko.get(e.get("game")):
+            continue
+        try:
+            mine = dt.datetime.fromisoformat((e.get("kickoff") or "")[:16] + "+00:00")
+            real = min((dt.datetime.fromisoformat(k + "+00:00") for k in _ko[e["game"]]),
+                       key=lambda k: abs((k - mine).total_seconds()))
+            given = dt.datetime.fromisoformat((e.get("given") or "")[:16].replace("Z", "") + "+00:00")
+        except ValueError:
+            continue
+        if abs((real - mine).total_seconds()) > 3 * 3600 and abs((real - mine).days) < 9:
+            lines.append(f"  !! KICKOFF MISMATCH: {e['id']} logged {e['kickoff'][:16]}, graded game {real:%Y-%m-%dT%H:%M}")
+        if given >= real and abs((real - mine).days) < 9:
+            lines.append(f"  !! LOGGED AFTER KICKOFF: {e['id']} given {e['given']}, kickoff {real:%Y-%m-%dT%H:%M}")
 
     openn = [e for e in ledger if e.get("result") is None]
     lines.append(f"\nopen: {len(openn)}")

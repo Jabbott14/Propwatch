@@ -16185,7 +16185,8 @@
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record",
   "final": "31-21",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "void": "logged 2026-12-18T02:44Z at/after the real kickoff; kickoff stamped a week late by the pre-2026-12-28 kickoff_utc (weekly review 2026-12-29). Kept for the record, excluded from every record line."
  },
  {
   "id": "2026-12-18-nfl-SF@LAC-spread-home",
@@ -16207,7 +16208,8 @@
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "final": "31-21 (home -10)",
-  "units_pl": -1.0
+  "units_pl": -1.0,
+  "void": "logged 2026-12-18T02:44Z at/after the real kickoff; kickoff stamped a week late by the pre-2026-12-28 kickoff_utc (weekly review 2026-12-29). Kept for the record, excluded from every record line."
  },
  {
   "id": "2026-12-22-nfl-HOU@PHI-moneyline-home",
@@ -21732,6 +21734,7 @@
   "retrace": null,
   "why_lean": "market gate: spread has no forward record",
   "final": "17-13 (home -4)",
-  "units_pl": 0.893
+  "units_pl": 0.893,
+  "void": "logged 2026-12-25T01:15Z at/after the real kickoff; kickoff stamped a week late by the pre-2026-12-28 kickoff_utc (weekly review 2026-12-29). Kept for the record, excluded from every record line."
  }
 ]
