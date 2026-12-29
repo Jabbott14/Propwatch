@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T23:25:34.167882+00:00",
+ "fetched": "2026-12-29T23:42:00.885671+00:00",
  "n": 800,
  "rows": [
   {
@@ -2004,19 +2004,27 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Chris Hubbard",
-   "pos": "G",
-   "status": "Out",
-   "detail": "Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",
-   "date": "2026-12-29T20:20Z"
+   "player": "Cedrick Wilson Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Wilson reverted to the Lions' practice squad Tuesday, per the NFL's official transaction log.",
+   "date": "2026-12-29T23:15Z"
   },
   {
    "team": "Detroit Lions",
    "player": "Blake Miller",
    "pos": "OT",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T20:11Z"
+   "detail": "Coach Dan Campbell said Tuesday that Miller (knee) has an \"outside shot\" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports.",
+   "date": "2026-12-29T23:12Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Chris Hubbard",
+   "pos": "G",
+   "status": "Out",
+   "detail": "Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",
+   "date": "2026-12-29T20:20Z"
   },
   {
    "team": "Detroit Lions",
@@ -2164,22 +2172,6 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Cedrick Wilson Jr.",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "The Lions elevated Wilson from the practice squad for Monday's game against the Giants.",
-   "date": "2026-12-28T21:41Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Lucky Jackson",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "The Lions elevated Jackson from the practice squad to the active roster Monday.",
-   "date": "2026-12-28T21:32Z"
-  },
-  {
-   "team": "Detroit Lions",
    "player": "Penei Sewell",
    "pos": "OT",
    "status": "Injured Reserve",
@@ -2201,6 +2193,14 @@
    "status": "Injured Reserve",
    "detail": "Harper (ankle) has been ruled out for Monday's game against the Giants.",
    "date": "2026-12-27T01:38Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Cade Mays",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "detail": "Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",
+   "date": "2026-12-24T00:50Z"
   },
   {
    "team": "Green Bay Packers",
@@ -6204,6 +6204,70 @@
   },
   {
    "team": "Washington Commanders",
+   "player": "Amik Robertson",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:29Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Tim Settle",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:28Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Lucas Patrick",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:28Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Austin Keys",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:27Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "K'Lavon Chaisson",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:27Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Brandon Coleman",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:27Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Sam Cosmi",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T23:27Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Stefon Diggs",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Diggs (illness) was listed as a non-participant on Tuesday's injury report.",
+   "date": "2026-12-29T23:18Z"
+  },
+  {
+   "team": "Washington Commanders",
    "player": "Deatrich Wise Jr.",
    "pos": "DE",
    "status": "Injured Reserve",
@@ -6324,14 +6388,6 @@
   },
   {
    "team": "Washington Commanders",
-   "player": "Stefon Diggs",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Diggs brought in his only target for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.",
-   "date": "2026-12-27T05:25Z"
-  },
-  {
-   "team": "Washington Commanders",
    "player": "Antonio Williams",
    "pos": "WR",
    "status": "Active",
@@ -6345,62 +6401,6 @@
    "status": "Active",
    "detail": "Daniels completed 13 of 19 passes for 218 yards with one touchdown and no interceptions and rushed four times for seven yards in the Commanders' 17-10 win over the Vikings on Saturday.",
    "date": "2026-12-27T04:43Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Jacory Croskey-Merritt",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Croskey-Merritt rushed 23 times for 128 yards and a touchdown and brought in his only target for a 14-yard gain in the Commanders' 17-10 win over the Vikings on Saturday.",
-   "date": "2026-12-27T04:28Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Percy Butler",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Butler (hamstring) is questionable to return to Saturday's game against Minnesota.",
-   "date": "2026-12-27T03:33Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Frankie Luvu",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Luvu (ankle) is active for Saturday's game versus the Vikings.",
-   "date": "2026-12-27T00:01Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Amik Robertson",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-24T22:03Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Jordan Magee",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-24T22:02Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Sam Cosmi",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-24T22:02Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "K'Lavon Chaisson",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-24T22:02Z"
   }
  ]
 }

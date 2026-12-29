@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 23:25 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 23:42 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -46,9 +46,10 @@ Fetched 2026-12-29 23:25 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
+| Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
 | Detroit Lions | Jahmyr Gibbs | RB | Questionable | Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with "a little bit of a hip contusion," Jeremy Reisman of PrideOfDetroit.com reports. |
 | Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) is inactive for Monday's game against the Giants. |
-| Detroit Lions | Blake Miller | OT | Questionable | questionable |
+| Detroit Lions | Blake Miller | OT | Questionable | Coach Dan Campbell said Tuesday that Miller (knee) has an "outside shot" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports. |
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) is inactive for Monday's game against the Giants. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Tank Dell | WR | Questionable | questionable |
@@ -111,4 +112,8 @@ Fetched 2026-12-29 23:25 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | questionable |
+| Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was listed as a non-participant on Tuesday's injury report. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports. |
+| Washington Commanders | Lucas Patrick | G | Questionable | questionable |
+| Washington Commanders | Brandon Coleman | G | Questionable | questionable |
+| Washington Commanders | Sam Cosmi | G | Questionable | questionable |
