@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-29 08:11 UTC by `methods.py` from 132 graded games. No Claude session.
+Generated 2026-12-29 08:13 UTC by `methods.py` from 132 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -162,27 +162,27 @@ No search this run (trial slots or weekly quota full).
 
 | signal | when | record | ROI |
 |---|---|---|---|
-| fd_move | early | 72-54 | +9.4% |
+| fd_move | early | 71-53 | +9.6% |
 | pin_value | early | 3-1 | +41.2% |
 | fd_juice | early | 38-29 | +2.4% |
-| fd_juice | close | 438-341 | +0.2% |
-| fd_move | close | 792-750 | -2.0% |
-| pin_lead | close | 90-83 | -2.2% |
+| fd_juice | close | 435-339 | +0.2% |
+| fd_move | close | 783-741 | -1.9% |
+| pin_lead | close | 89-82 | -2.2% |
 | td_steam | early | 0-1 | -100.0% |
 | td_steam | close | 30-82 | -10.3% |
 | pin_price | early | 1-3 | -50.5% |
-| pin_value | close | 344-371 | -10.3% |
-| pin_price | close | 94-254 | -23.7% |
+| pin_value | close | 338-365 | -10.3% |
+| pin_price | close | 94-247 | -22.2% |
 
 ## Halves, quarters, team totals (forward, from their own grader)
 
 | signal | when | record | ROI |
 |---|---|---|---|
 | follow_move | early | 26-15 | +15.1% |
-| follow_move | close | 334-280 | +3.7% |
-| fd_juice | close | 118-116 | -7.0% |
-| pin_value | early | 67-67 | -7.9% |
-| pin_price | early | 16-26 | -10.7% |
+| follow_move | close | 332-275 | +4.4% |
+| fd_juice | close | 116-112 | -6.2% |
+| pin_price | early | 16-25 | -8.5% |
+| pin_value | early | 65-66 | -8.4% |
 | fd_juice | early | 8-10 | -16.2% |
-| pin_value | close | 89-107 | -15.8% |
 | pin_price | close | 19-35 | -19.8% |
+| pin_value | close | 87-106 | -16.4% |
