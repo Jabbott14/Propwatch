@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2026-12-29 23:47 UTC by `methods.py` from 107 graded games. No Claude session.
+Generated 2026-12-29 23:58 UTC by `methods.py` from 107 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
