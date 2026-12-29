@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:23Z",
+ "generated": "2026-12-29T12:25Z",
  "graded_games": 106,
  "methods": [
   {
@@ -6763,31 +6763,8 @@
     "spread:follow_move",
     "spread:money_level",
     "spread:pin_move",
-    "spread:with_public_60_64",
-    "spread:pin_value"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-29T22:30:00.000Z",
-   "game": "OKST@CLEM",
-   "market": "spread",
-   "side": "home",
-   "pick": "Clemson Tigers -2.5 (-122)",
-   "methods": [
-    "spread:consensus_gap",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:justin_quiet_money+pin",
-    "spread:justin_quiet_money",
-    "spread:fade_public_50_59",
-    "spread:rlm_ratio",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:money_delta",
+    "spread:public_65",
+    "spread:with_public_65_74",
     "spread:pin_value"
    ],
    "best_status": "LEAD"
@@ -6817,7 +6794,7 @@
    "game": "MIA@UTAH",
    "market": "spread",
    "side": "home",
-   "pick": "Utah Utes +1.5 (-115)",
+   "pick": "Utah Utes +1.5 (-120)",
    "methods": [
     "spread:consensus_gap",
     "spread:money_level",
@@ -6875,25 +6852,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-02T01:00:00.000Z",
-   "game": "TEX@WF",
-   "market": "spread",
-   "side": "home",
-   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
-   "methods": [
-    "spread:consensus_gap",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:public_75",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:with_public_85_100",
-    "spread:public_65",
-    "spread:pin_value"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "OU@WIS",
    "market": "spread",
@@ -6915,7 +6873,7 @@
    "pick": "Ohio Bobcats +10.5 (-114)",
    "methods": [
     "spread:consensus_gap",
-    "spread:fade_public_60_64"
+    "spread:fade_public_50_59"
    ],
    "best_status": "LEAD"
   },
@@ -6941,7 +6899,7 @@
    "game": "ECU@SC",
    "market": "moneyline",
    "side": "home",
-   "pick": "South Carolina Gamecocks ML -630",
+   "pick": "South Carolina Gamecocks ML -650",
    "methods": [
     "moneyline:pin_move",
     "moneyline:money_level",
@@ -6967,9 +6925,7 @@
     "moneyline:public_75",
     "moneyline:with_public_75_84",
     "moneyline:follow_move",
-    "moneyline:consensus_gap",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -7003,7 +6959,8 @@
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:public_75",
-    "moneyline:follow_move"
+    "moneyline:follow_move",
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -7016,12 +6973,18 @@
    "methods": [
     "moneyline:pin_move",
     "moneyline:rlm_quiet",
+    "moneyline:rlm_ratio",
     "moneyline:justin_fade+line+pin",
+    "moneyline:justin_quiet_money+pin",
+    "moneyline:justin_quiet_money",
     "moneyline:justin_fade+line",
+    "moneyline:pin_rlm",
     "moneyline:fade_public_85_100",
     "moneyline:old_strong",
     "moneyline:fade_public_65",
-    "moneyline:follow_move"
+    "moneyline:follow_move",
+    "moneyline:sharp_gap",
+    "moneyline:money_moving"
    ],
    "best_status": "COOLING"
   },
@@ -7121,11 +7084,34 @@
    "best_status": "COOLING"
   },
   {
+   "kickoff": "2026-12-29T22:30:00.000Z",
+   "game": "OKST@CLEM",
+   "market": "spread",
+   "side": "home",
+   "pick": "Clemson Tigers -2.5 (-122)",
+   "methods": [
+    "spread:follow_move",
+    "spread:money_level",
+    "spread:pin_move",
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:justin_quiet_money+pin",
+    "spread:justin_quiet_money",
+    "spread:fade_public_50_59",
+    "spread:rlm_ratio",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:money_delta",
+    "spread:pin_value"
+   ],
+   "best_status": "LEAD"
+  },
+  {
    "kickoff": "2026-12-30T02:00:00.000Z",
    "game": "HOU@ORE",
    "market": "spread",
    "side": "away",
-   "pick": "Houston Cougars +3.5 (-106)",
+   "pick": "Houston Cougars +3.5 (-100)",
    "methods": [
     "spread:follow_move",
     "spread:pin_move",
@@ -7174,7 +7160,7 @@
    "game": "USC@MISS",
    "market": "spread",
    "side": "home",
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "methods": [
     "spread:follow_move",
     "spread:money_level",
@@ -7230,10 +7216,7 @@
     "spread:fade_public_65_74",
     "spread:fade_public_65",
     "spread:rlm_quiet",
-    "spread:justin_fade+line",
-    "spread:justin_quiet_money",
-    "spread:sharp_gap",
-    "spread:money_moving"
+    "spread:justin_fade+line"
    ],
    "best_status": "LEAD"
   },
@@ -7298,12 +7281,10 @@
    "game": "HOU@ORE",
    "market": "spread",
    "side": "home",
-   "pick": "Oregon Ducks -3.5 (-114)",
+   "pick": "Oregon Ducks -3.5 (-120)",
    "methods": [
     "spread:money_level",
-    "spread:with_public_50_59",
-    "spread:sharp_gap",
-    "spread:money_moving"
+    "spread:with_public_50_59"
    ],
    "best_status": "COOLING"
   },
@@ -7323,6 +7304,24 @@
    "best_status": "COOLING"
   },
   {
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "game": "TEX@WF",
+   "market": "spread",
+   "side": "home",
+   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
+   "methods": [
+    "spread:money_level",
+    "spread:pin_move",
+    "spread:public_75",
+    "spread:with_public_75_84",
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:public_65",
+    "spread:pin_value"
+   ],
+   "best_status": "COOLING"
+  },
+  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "OHIO@NDSU",
    "market": "spread",
@@ -7331,9 +7330,9 @@
    "methods": [
     "spread:money_level",
     "spread:pin_move",
+    "spread:with_public_50_59",
     "spread:pin_holding",
     "spread:pin_holding+good_number",
-    "spread:with_public_60_64",
     "spread:sharp_gap",
     "spread:money_moving"
    ],
@@ -7344,15 +7343,13 @@
    "game": "HOU@ORE",
    "market": "moneyline",
    "side": "home",
-   "pick": "Oregon Ducks ML -182",
+   "pick": "Oregon Ducks ML -194",
    "methods": [
     "moneyline:money_level",
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:public_75",
-    "moneyline:follow_move",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
+    "moneyline:follow_move"
    ],
    "best_status": "COOLING"
   },
@@ -7361,7 +7358,7 @@
    "game": "MIA@UTAH",
    "market": "moneyline",
    "side": "home",
-   "pick": "Utah Utes ML -108",
+   "pick": "Utah Utes ML -110",
    "methods": [
     "moneyline:money_level",
     "moneyline:rlm_ratio",
@@ -7408,9 +7405,10 @@
    "game": "USC@MISS",
    "market": "moneyline",
    "side": "home",
-   "pick": "Ole Miss Rebels ML -126",
+   "pick": "Ole Miss Rebels ML -130",
    "methods": [
     "moneyline:money_level",
+    "moneyline:with_public_50_59",
     "moneyline:follow_move",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
@@ -7515,11 +7513,11 @@
    "game": "ECU@SC",
    "market": "total",
    "side": "over",
-   "pick": "Over 47.5 (-110)",
+   "pick": "Over 47.5 (-105)",
    "methods": [
     "total:money_level",
-    "total:with_public_60_64",
     "total:pin_holding",
+    "total:with_public_50_59",
     "total:pin_move",
     "total:money_moving",
     "total:sharp_gap",
@@ -7531,16 +7529,14 @@
    "kickoff": "2026-12-29T22:30:00.000Z",
    "game": "OKST@CLEM",
    "market": "total",
-   "side": "over",
-   "pick": "Over 49.5 (-114)",
+   "side": "under",
+   "pick": "Under 49.5 (-106)",
    "methods": [
     "total:money_level",
-    "total:with_public_50_59",
-    "total:consensus_gap",
-    "total:pin_move",
+    "total:fade_public_50_59",
     "total:money_moving",
     "total:sharp_gap",
-    "total:pin_value"
+    "total:money_delta"
    ],
    "best_status": "LEAD"
   },
@@ -7729,8 +7725,8 @@
    "methods": [
     "total:money_level",
     "total:public_65",
+    "total:with_public_75_84",
     "total:public_75",
-    "total:with_public_85_100",
     "total:money_moving",
     "total:sharp_gap",
     "total:follow_move"
@@ -7778,6 +7774,8 @@
    "pick": "Over 52.5 (-104)",
    "methods": [
     "total:money_level",
+    "total:fade_public_50_59",
+    "total:justin_quiet_money",
     "total:money_moving",
     "total:sharp_gap",
     "total:follow_move"
@@ -7794,7 +7792,23 @@
     "moneyline:pin_value",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:consensus_gap"
+    "moneyline:consensus_gap",
+    "moneyline:sharp_gap",
+    "moneyline:money_moving"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-29T22:30:00.000Z",
+   "game": "OKST@CLEM",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 49.5 (-114)",
+   "methods": [
+    "total:mined_bigger_bets_other_side",
+    "total:with_public_50_59",
+    "total:pin_move",
+    "total:pin_value"
    ],
    "best_status": "TRIAL"
   },
@@ -7809,25 +7823,6 @@
     "total:with_public_50_59",
     "total:consensus_gap",
     "total:pin_value"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-30T16:30:00.000Z",
-   "game": "LOU@AUB",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 49.5 (-110)",
-   "methods": [
-    "total:mined_bigger_bets_other_side",
-    "total:pin_holding",
-    "total:justin_fade+line+pin",
-    "total:justin_fade+line",
-    "total:rlm_quiet",
-    "total:fade_public_60_64",
-    "total:old_strong",
-    "total:pin_move",
-    "total:follow_move"
    ],
    "best_status": "TRIAL"
   },
@@ -7873,13 +7868,15 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T22:30:00.000Z",
-   "game": "OKST@CLEM",
+   "kickoff": "2026-12-29T19:00:00.000Z",
+   "game": "ECU@SC",
    "market": "total",
    "side": "under",
-   "pick": "Under 49.5 (-106)",
+   "pick": "Under 47.5 (-115)",
    "methods": [
     "total:fade_public_50_59",
+    "total:consensus_gap",
+    "total:pin_value",
     "total:money_delta"
    ],
    "best_status": "TRIAL"
@@ -7903,6 +7900,21 @@
    "pick": "Oklahoma State Cowboys +2.5 (+102)",
    "methods": [
     "spread:with_public_50_59"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-29T19:00:00.000Z",
+   "game": "ECU@SC",
+   "market": "spread",
+   "side": "away",
+   "pick": "East Carolina Pirates +13.5 (-100)",
+   "methods": [
+    "spread:fade_public_65_74",
+    "spread:fade_public_65",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -7938,7 +7950,7 @@
    "pick": "Texas Longhorns -3.5 (-105)",
    "methods": [
     "spread:fade_public_65",
-    "spread:fade_public_85_100",
+    "spread:fade_public_75_84",
     "spread:sharp_gap",
     "spread:money_moving",
     "spread:money_delta"
@@ -7950,7 +7962,7 @@
    "game": "MIA@UTAH",
    "market": "moneyline",
    "side": "away",
-   "pick": "Miami (FL) Hurricanes ML -111",
+   "pick": "Miami (FL) Hurricanes ML -110",
    "methods": [
     "moneyline:with_public_50_59",
     "moneyline:consensus_gap"
@@ -7981,10 +7993,13 @@
     "moneyline:rlm_ratio",
     "moneyline:justin_quiet_money",
     "moneyline:justin_fade+line",
+    "moneyline:pin_rlm",
     "moneyline:fade_public_85_100",
+    "moneyline:old_strong",
     "moneyline:fade_public_65",
     "moneyline:follow_move",
     "moneyline:money_delta",
+    "moneyline:consensus_gap",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
    ],
@@ -8007,6 +8022,24 @@
     "moneyline:consensus_gap",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-30T16:30:00.000Z",
+   "game": "LOU@AUB",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 49.5 (-110)",
+   "methods": [
+    "total:pin_holding",
+    "total:justin_fade+line+pin",
+    "total:justin_fade+line",
+    "total:rlm_quiet",
+    "total:fade_public_60_64",
+    "total:old_strong",
+    "total:pin_move",
+    "total:follow_move"
    ],
    "best_status": "TRIAL"
   },
@@ -8048,18 +8081,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-02T17:00:00.000Z",
-   "game": "OU@WIS",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 37.5 (-110)",
-   "methods": [
-    "total:fade_public_85_100",
-    "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T00:30:00.000Z",
    "game": "BAY@MIZ",
    "market": "total",
@@ -8093,20 +8114,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
-   "market": "spread",
-   "side": "away",
-   "pick": "East Carolina Pirates +13.5 (-100)",
-   "methods": [
-    "spread:fade_public_60_64",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-30T16:30:00.000Z",
    "game": "LOU@AUB",
    "market": "spread",
@@ -8134,9 +8141,21 @@
    "game": "USC@MISS",
    "market": "spread",
    "side": "away",
-   "pick": "USC Trojans +1.5 (-110)",
+   "pick": "USC Trojans +1.5 (-105)",
    "methods": [
     "spread:fade_public_60_64"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-02T17:00:00.000Z",
+   "game": "OU@WIS",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 37.5 (-110)",
+   "methods": [
+    "total:fade_public_75_84",
+    "total:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8149,6 +8168,18 @@
    "methods": [
     "total:fade_public_75_84",
     "total:fade_public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-31T20:45:00.000Z",
+   "game": "USC@MISS",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "USC Trojans ML +108",
+   "methods": [
+    "moneyline:fade_public_50_59",
+    "moneyline:consensus_gap"
    ],
    "best_status": "TRIAL"
   },
@@ -8175,15 +8206,13 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T19:00:00.000Z",
-   "game": "ECU@SC",
+   "kickoff": "2027-01-03T00:30:00.000Z",
+   "game": "ISU@LSU",
    "market": "total",
    "side": "under",
-   "pick": "Under 47.5 (-110)",
+   "pick": "Under 52.5 (-116)",
    "methods": [
-    "total:fade_public_60_64",
-    "total:pin_value",
-    "total:money_delta"
+    "total:with_public_50_59"
    ],
    "best_status": "TRIAL"
   },
@@ -8205,7 +8234,7 @@
    "game": "MIA@UTAH",
    "market": "spread",
    "side": "away",
-   "pick": "Miami (FL) Hurricanes -1.5 (-105)",
+   "pick": "Miami (FL) Hurricanes -1.5 (-100)",
    "methods": [
     "spread:fade_public_50_59",
     "spread:money_delta"
@@ -8229,7 +8258,7 @@
    "game": "ECU@SC",
    "market": "moneyline",
    "side": "away",
-   "pick": "East Carolina Pirates ML +450",
+   "pick": "East Carolina Pirates ML +460",
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
@@ -8245,11 +8274,10 @@
    "game": "HOU@ORE",
    "market": "moneyline",
    "side": "away",
-   "pick": "Houston Cougars ML +150",
+   "pick": "Houston Cougars ML +160",
    "methods": [
     "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65",
-    "moneyline:consensus_gap"
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8262,7 +8290,6 @@
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:consensus_gap",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
    ],
@@ -8292,7 +8319,9 @@
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:consensus_gap"
+    "moneyline:consensus_gap",
+    "moneyline:sharp_gap",
+    "moneyline:money_moving"
    ],
    "best_status": "TRIAL"
   },
@@ -8311,17 +8340,6 @@
     "moneyline:money_moving"
    ],
    "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "USC Trojans ML +105",
-   "methods": [
-    "moneyline:consensus_gap"
-   ],
-   "best_status": "BENCH"
   }
  ]
 }

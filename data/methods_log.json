@@ -16380,7 +16380,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -13.5,
    "price": -120,
    "pick": "South Carolina Gamecocks -13.5 (-120)",
@@ -16400,14 +16400,7 @@
   "price": -115,
   "pick": "Clemson Tigers -2.5 (-115)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -2.5,
-   "price": -122,
-   "pick": "Clemson Tigers -2.5 (-122)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -16424,7 +16417,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -16446,7 +16439,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 17.5,
    "price": -114,
    "pick": "BYU Cougars +17.5 (-114)",
@@ -16468,7 +16461,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -124,
    "pick": "Oklahoma Sooners -2.5 (-124)",
@@ -16490,7 +16483,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 10.5,
    "price": -114,
    "pick": "Ohio Bobcats +10.5 (-114)",
@@ -16512,7 +16505,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -16558,10 +16551,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -16580,7 +16573,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -16617,7 +16610,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -16639,7 +16632,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -16661,7 +16654,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -16683,7 +16676,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -16705,7 +16698,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -16727,7 +16720,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -16749,7 +16742,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -16795,7 +16788,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -13.5,
    "price": -120,
    "pick": "South Carolina Gamecocks -13.5 (-120)",
@@ -16817,7 +16810,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -16839,10 +16832,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
-   "price": -106,
-   "pick": "Houston Cougars +3.5 (-106)",
+   "price": -100,
+   "pick": "Houston Cougars +3.5 (-100)",
    "res": null
   }
  },
@@ -16861,7 +16854,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -16883,7 +16876,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -16905,7 +16898,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -7.5,
    "price": -105,
    "pick": "UCLA Bruins -7.5 (-105)",
@@ -16927,10 +16920,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1.5,
-   "price": -110,
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "price": -115,
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "res": null
   }
  },
@@ -16949,7 +16942,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -16971,7 +16964,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 9.5,
    "price": 106,
    "pick": "Iowa Hawkeyes +9.5 (+106)",
@@ -16993,7 +16986,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -17.5,
    "price": -106,
    "pick": "Georgia Bulldogs -17.5 (-106)",
@@ -17015,7 +17008,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -17037,7 +17030,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -17059,7 +17052,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -17105,7 +17098,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -13.5,
    "price": -120,
    "pick": "South Carolina Gamecocks -13.5 (-120)",
@@ -17127,7 +17120,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -17149,10 +17142,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
-   "price": -114,
-   "pick": "Oregon Ducks -3.5 (-114)",
+   "price": -120,
+   "pick": "Oregon Ducks -3.5 (-120)",
    "res": null
   }
  },
@@ -17171,7 +17164,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -17193,7 +17186,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -17215,10 +17208,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": 1.5,
-   "price": -115,
-   "pick": "Utah Utes +1.5 (-115)",
+   "price": -120,
+   "pick": "Utah Utes +1.5 (-120)",
    "res": null
   }
  },
@@ -17237,7 +17230,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -114,
    "pick": "Florida Gators -2.5 (-114)",
@@ -17259,7 +17252,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -7.5,
    "price": -105,
    "pick": "UCLA Bruins -7.5 (-105)",
@@ -17281,10 +17274,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1.5,
-   "price": -110,
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "price": -115,
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "res": null
   }
  },
@@ -17303,7 +17296,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -17325,7 +17318,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -17347,7 +17340,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 17.5,
    "price": -114,
    "pick": "BYU Cougars +17.5 (-114)",
@@ -17369,7 +17362,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -17391,7 +17384,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -17413,7 +17406,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -17435,7 +17428,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -17457,7 +17450,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -17503,10 +17496,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -17525,7 +17518,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -17547,10 +17540,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
+   "at": "2026-12-29T1203Z",
+   "line": -194,
+   "price": -194,
+   "pick": "Oregon Ducks ML -194",
    "res": null
   }
  },
@@ -17569,7 +17562,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -17591,7 +17584,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -17613,10 +17606,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -17635,7 +17628,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -144,
    "price": -144,
    "pick": "Florida Gators ML -144",
@@ -17657,7 +17650,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -295,
    "price": -295,
    "pick": "UCLA Bruins ML -295",
@@ -17679,10 +17672,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -126,
-   "price": -126,
-   "pick": "Ole Miss Rebels ML -126",
+   "at": "2026-12-29T1203Z",
+   "line": -130,
+   "price": -130,
+   "pick": "Ole Miss Rebels ML -130",
    "res": null
   }
  },
@@ -17701,7 +17694,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -146,
    "price": -146,
    "pick": "Missouri Tigers ML -146",
@@ -17723,7 +17716,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": -480,
    "price": -480,
    "pick": "Notre Dame Fighting Irish ML -480",
@@ -17745,7 +17738,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1050,
    "price": -1050,
    "pick": "Georgia Bulldogs ML -1050",
@@ -17767,7 +17760,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -172,
    "price": -172,
    "pick": "Texas Longhorns ML -172",
@@ -17789,7 +17782,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -17811,7 +17804,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -17833,7 +17826,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -17855,7 +17848,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -280,
    "price": -280,
    "pick": "LSU Tigers ML -280",
@@ -17901,7 +17894,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -13.5,
    "price": -120,
    "pick": "South Carolina Gamecocks -13.5 (-120)",
@@ -17923,7 +17916,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -17945,10 +17938,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
-   "price": -106,
-   "pick": "Houston Cougars +3.5 (-106)",
+   "price": -100,
+   "pick": "Houston Cougars +3.5 (-100)",
    "res": null
   }
  },
@@ -17967,7 +17960,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -17989,7 +17982,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -18011,7 +18004,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -18033,7 +18026,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 9.5,
    "price": 106,
    "pick": "Iowa Hawkeyes +9.5 (+106)",
@@ -18055,7 +18048,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -18077,7 +18070,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -18099,7 +18092,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -18121,7 +18114,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -18167,10 +18160,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -18188,11 +18181,11 @@
   "pick": "Over 51.5 (-100)",
   "res": null,
   "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
+   "side": "under",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
-   "price": -114,
-   "pick": "Over 49.5 (-114)",
+   "price": -106,
+   "pick": "Under 49.5 (-106)",
    "res": null
   }
  },
@@ -18211,7 +18204,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -18233,7 +18226,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Over 49.5 (-110)",
@@ -18255,7 +18248,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -18277,7 +18270,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -18299,7 +18292,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -105,
    "pick": "Over 47.5 (-105)",
@@ -18321,7 +18314,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -120,
    "pick": "Over 48.5 (-120)",
@@ -18343,7 +18336,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -18365,7 +18358,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -18387,7 +18380,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -18409,7 +18402,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -120,
    "pick": "Over 49.5 (-120)",
@@ -18431,7 +18424,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -18453,7 +18446,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -18475,7 +18468,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -18497,7 +18490,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -18519,7 +18512,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 52.5,
    "price": -104,
    "pick": "Over 52.5 (-104)",
@@ -18565,7 +18558,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -18602,10 +18595,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
-   "price": -106,
-   "pick": "Houston Cougars +3.5 (-106)",
+   "price": -100,
+   "pick": "Houston Cougars +3.5 (-100)",
    "res": null
   }
  },
@@ -18624,7 +18617,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -18646,7 +18639,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -18668,7 +18661,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -18690,7 +18683,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -18712,10 +18705,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
-   "price": -106,
-   "pick": "Houston Cougars +3.5 (-106)",
+   "price": -100,
+   "pick": "Houston Cougars +3.5 (-100)",
    "res": null
   }
  },
@@ -18734,7 +18727,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -17.5,
    "price": -106,
    "pick": "Georgia Bulldogs -17.5 (-106)",
@@ -18756,7 +18749,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -18778,7 +18771,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -18800,7 +18793,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -18822,7 +18815,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -18844,10 +18837,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -18866,7 +18859,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -18886,7 +18879,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -18903,7 +18903,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -18925,7 +18925,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -18947,7 +18947,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -18969,7 +18969,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -18991,7 +18991,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -19013,7 +19013,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -19035,7 +19035,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -19057,7 +19057,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -19109,7 +19109,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -19131,7 +19131,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -19153,7 +19153,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -19175,7 +19175,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -19197,7 +19197,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -19219,7 +19219,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -19239,7 +19239,14 @@
   "price": -115,
   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 3.5,
+   "price": -115,
+   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -19256,7 +19263,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -19278,7 +19285,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -19300,7 +19307,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -19322,7 +19329,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -19344,7 +19351,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -19366,7 +19373,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -19388,7 +19395,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -19410,7 +19417,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -19456,10 +19463,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -19478,7 +19485,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -19500,7 +19507,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -19522,7 +19529,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -19544,7 +19551,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -19566,7 +19573,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -19588,7 +19595,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -19634,10 +19641,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -19656,10 +19663,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
+   "at": "2026-12-29T1203Z",
+   "line": -194,
+   "price": -194,
+   "pick": "Oregon Ducks ML -194",
    "res": null
   }
  },
@@ -19678,7 +19685,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -19700,7 +19707,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -19722,7 +19729,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -144,
    "price": -144,
    "pick": "Florida Gators ML -144",
@@ -19744,7 +19751,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -295,
    "price": -295,
    "pick": "UCLA Bruins ML -295",
@@ -19766,7 +19773,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -146,
    "price": -146,
    "pick": "Missouri Tigers ML -146",
@@ -19788,7 +19795,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": -480,
    "price": -480,
    "pick": "Notre Dame Fighting Irish ML -480",
@@ -19810,7 +19817,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1050,
    "price": -1050,
    "pick": "Georgia Bulldogs ML -1050",
@@ -19832,7 +19839,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -156,
    "price": -156,
    "pick": "Oklahoma Sooners ML -156",
@@ -19854,7 +19861,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -19876,7 +19883,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -19898,7 +19905,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -280,
    "price": -280,
    "pick": "LSU Tigers ML -280",
@@ -19944,10 +19951,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -19966,7 +19973,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -19988,10 +19995,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
+   "at": "2026-12-29T1203Z",
+   "line": -194,
+   "price": -194,
+   "pick": "Oregon Ducks ML -194",
    "res": null
   }
  },
@@ -20010,7 +20017,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -20032,7 +20039,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -20054,7 +20061,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -144,
    "price": -144,
    "pick": "Florida Gators ML -144",
@@ -20076,7 +20083,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -295,
    "price": -295,
    "pick": "UCLA Bruins ML -295",
@@ -20098,7 +20105,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -146,
    "price": -146,
    "pick": "Missouri Tigers ML -146",
@@ -20120,7 +20127,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": -480,
    "price": -480,
    "pick": "Notre Dame Fighting Irish ML -480",
@@ -20142,7 +20149,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1050,
    "price": -1050,
    "pick": "Georgia Bulldogs ML -1050",
@@ -20164,7 +20171,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -172,
    "price": -172,
    "pick": "Texas Longhorns ML -172",
@@ -20186,7 +20193,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -156,
    "price": -156,
    "pick": "Oklahoma Sooners ML -156",
@@ -20208,7 +20215,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -20230,7 +20237,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -20252,7 +20259,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -280,
    "price": -280,
    "pick": "LSU Tigers ML -280",
@@ -20298,7 +20305,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -20320,7 +20327,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -114,
    "pick": "Florida Gators -2.5 (-114)",
@@ -20342,7 +20349,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -20364,7 +20371,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 17.5,
    "price": -114,
    "pick": "BYU Cougars +17.5 (-114)",
@@ -20386,7 +20393,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -20408,7 +20415,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -124,
    "pick": "Oklahoma Sooners -2.5 (-124)",
@@ -20430,7 +20437,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -20452,7 +20459,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 102,
    "pick": "Oklahoma State Cowboys +2.5 (+102)",
@@ -20474,10 +20481,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
-   "price": -114,
-   "pick": "Oregon Ducks -3.5 (-114)",
+   "price": -120,
+   "pick": "Oregon Ducks -3.5 (-120)",
    "res": null
   }
  },
@@ -20496,7 +20503,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 9.5,
    "price": 106,
    "pick": "Iowa Hawkeyes +9.5 (+106)",
@@ -20542,10 +20549,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -20564,7 +20571,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -20586,10 +20593,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
+   "at": "2026-12-29T1203Z",
+   "line": -194,
+   "price": -194,
+   "pick": "Oregon Ducks ML -194",
    "res": null
   }
  },
@@ -20608,7 +20615,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -20630,7 +20637,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -20652,7 +20659,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -144,
    "price": -144,
    "pick": "Florida Gators ML -144",
@@ -20674,7 +20681,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -295,
    "price": -295,
    "pick": "UCLA Bruins ML -295",
@@ -20696,7 +20703,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -146,
    "price": -146,
    "pick": "Missouri Tigers ML -146",
@@ -20718,7 +20725,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": -480,
    "price": -480,
    "pick": "Notre Dame Fighting Irish ML -480",
@@ -20740,7 +20747,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1050,
    "price": -1050,
    "pick": "Georgia Bulldogs ML -1050",
@@ -20762,7 +20769,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -172,
    "price": -172,
    "pick": "Texas Longhorns ML -172",
@@ -20784,7 +20791,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -156,
    "price": -156,
    "pick": "Oklahoma Sooners ML -156",
@@ -20806,7 +20813,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -20828,7 +20835,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -20850,7 +20857,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -280,
    "price": -280,
    "pick": "LSU Tigers ML -280",
@@ -20870,14 +20877,7 @@
   "price": -110,
   "pick": "Over 47.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
-   "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -20894,7 +20894,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Over 49.5 (-110)",
@@ -20916,7 +20916,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -105,
    "pick": "Over 47.5 (-105)",
@@ -20938,7 +20938,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -120,
    "pick": "Over 48.5 (-120)",
@@ -20984,7 +20984,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -21006,7 +21006,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -21028,7 +21028,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -21050,7 +21050,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -21072,7 +21072,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -21094,7 +21094,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -21116,7 +21116,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -21138,7 +21138,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -21184,7 +21184,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -21206,7 +21206,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -21228,7 +21228,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -21250,7 +21250,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -21272,7 +21272,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -21294,7 +21294,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 126,
    "price": 126,
    "pick": "Oklahoma State Cowboys ML +126",
@@ -21316,7 +21316,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -21351,14 +21351,7 @@
   "price": -120,
   "pick": "South Carolina Gamecocks -13.5 (-120)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -13.5,
-   "price": -120,
-   "pick": "South Carolina Gamecocks -13.5 (-120)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -21375,7 +21368,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -21412,7 +21405,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -7.5,
    "price": -105,
    "pick": "UCLA Bruins -7.5 (-105)",
@@ -21434,10 +21427,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1.5,
-   "price": -110,
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "price": -115,
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "res": null
   }
  },
@@ -21469,14 +21462,7 @@
   "price": -106,
   "pick": "North Dakota State Bison -10.5 (-106)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -10.5,
-   "price": -106,
-   "pick": "North Dakota State Bison -10.5 (-106)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -21491,14 +21477,7 @@
   "price": -110,
   "pick": "Under 37.5 (-110)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2026-12-29T0642Z",
-   "line": 37.5,
-   "price": -110,
-   "pick": "Under 37.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -21515,7 +21494,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -21537,7 +21516,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -21559,7 +21538,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -21579,7 +21558,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -21596,7 +21582,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -21642,7 +21628,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 4.5,
    "price": -105,
    "pick": "Penn State Nittany Lions +4.5 (-105)",
@@ -21664,7 +21650,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -106,
    "pick": "Nebraska Cornhuskers +2.5 (-106)",
@@ -21686,7 +21672,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -17.5,
    "price": -106,
    "pick": "Georgia Bulldogs -17.5 (-106)",
@@ -21708,7 +21694,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -21728,7 +21714,14 @@
   "price": -113,
   "pick": "USC Trojans ML -113",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": -130,
+   "price": -130,
+   "pick": "Ole Miss Rebels ML -130",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -21743,7 +21736,14 @@
   "price": -106,
   "pick": "Ole Miss Rebels ML -106",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 108,
+   "price": 108,
+   "pick": "USC Trojans ML +108",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -21784,7 +21784,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -114,
    "pick": "Under 61.5 (-114)",
@@ -21806,7 +21806,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -112,
    "pick": "Under 60.5 (-112)",
@@ -21828,7 +21828,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -115,
    "pick": "Under 66.5 (-115)",
@@ -21850,7 +21850,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -120,
    "pick": "Over 49.5 (-120)",
@@ -21872,7 +21872,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -21894,7 +21894,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -114,
    "pick": "Under 55.5 (-114)",
@@ -21914,7 +21914,14 @@
   "price": -104,
   "pick": "Over 52.5 (-104)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2026-12-29T1203Z",
+   "line": 52.5,
+   "price": -116,
+   "pick": "Under 52.5 (-116)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -21955,7 +21962,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -21977,7 +21984,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -21999,7 +22006,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -22021,7 +22028,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -100,
    "pick": "Under 49.5 (-100)",
@@ -22043,7 +22050,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -104,
    "pick": "Over 45.5 (-104)",
@@ -22065,7 +22072,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -22085,7 +22092,14 @@
   "price": -116,
   "pick": "Under 52.5 (-116)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "over",
+   "at": "2026-12-29T1203Z",
+   "line": 52.5,
+   "price": -104,
+   "pick": "Over 52.5 (-104)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -22102,10 +22116,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -22124,7 +22138,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -22159,7 +22173,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -22176,7 +22197,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -22198,7 +22219,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -22220,7 +22241,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -22266,7 +22287,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -22288,7 +22309,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -114,
    "pick": "Florida Gators -2.5 (-114)",
@@ -22310,7 +22331,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 17.5,
    "price": -114,
    "pick": "BYU Cougars +17.5 (-114)",
@@ -22332,7 +22353,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -124,
    "pick": "Oklahoma Sooners -2.5 (-124)",
@@ -22354,7 +22375,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -22376,7 +22397,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -22398,7 +22419,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -22418,14 +22439,7 @@
   "price": -110,
   "pick": "Over 37.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
-   "line": 37.5,
-   "price": -110,
-   "pick": "Over 37.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -22442,7 +22456,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -22464,7 +22478,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -172,
    "price": -172,
    "pick": "Texas Longhorns ML -172",
@@ -22501,7 +22515,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -22523,7 +22537,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -22545,7 +22559,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -100,
    "pick": "Under 48.5 (-100)",
@@ -22567,7 +22581,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -22587,14 +22601,7 @@
   "price": -100,
   "pick": "East Carolina Pirates +13.5 (-100)",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 13.5,
-   "price": -100,
-   "pick": "East Carolina Pirates +13.5 (-100)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -22611,7 +22618,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 10.5,
    "price": -105,
    "pick": "Louisville Cardinals +10.5 (-105)",
@@ -22648,7 +22655,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 7.5,
    "price": -115,
    "pick": "SMU Mustangs +7.5 (-115)",
@@ -22670,10 +22677,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 1.5,
-   "price": -110,
-   "pick": "USC Trojans +1.5 (-110)",
+   "price": -105,
+   "pick": "USC Trojans +1.5 (-105)",
    "res": null
   }
  },
@@ -22705,14 +22712,7 @@
   "price": -114,
   "pick": "Ohio Bobcats +10.5 (-114)",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 10.5,
-   "price": -114,
-   "pick": "Ohio Bobcats +10.5 (-114)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -22753,10 +22753,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -22775,7 +22775,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -22797,7 +22797,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -22819,7 +22819,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -22841,7 +22841,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -22863,7 +22863,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -22885,7 +22885,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -114,
    "pick": "Under 55.5 (-114)",
@@ -22907,7 +22907,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -17.5,
    "price": -106,
    "pick": "Georgia Bulldogs -17.5 (-106)",
@@ -22929,7 +22929,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -22951,7 +22951,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -22973,7 +22973,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -22995,7 +22995,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -23015,14 +23015,7 @@
   "price": -110,
   "pick": "Under 47.5 (-110)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2026-12-29T0642Z",
-   "line": 47.5,
-   "price": -110,
-   "pick": "Under 47.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -23039,7 +23032,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -23061,7 +23054,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -115,
    "pick": "Under 47.5 (-115)",
@@ -23083,7 +23076,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -100,
    "pick": "Under 48.5 (-100)",
@@ -23144,7 +23137,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -23166,7 +23159,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -23188,7 +23181,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -23210,7 +23203,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -23232,7 +23225,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -23254,10 +23247,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
-   "price": -106,
-   "pick": "Houston Cougars +3.5 (-106)",
+   "price": -100,
+   "pick": "Houston Cougars +3.5 (-100)",
    "res": null
   }
  },
@@ -23276,7 +23269,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -23298,7 +23291,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -23320,7 +23313,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -23342,7 +23335,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -23364,7 +23357,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Under 44.5 (-110)",
@@ -23386,7 +23379,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -23406,7 +23399,14 @@
   "price": -105,
   "pick": "Texas Longhorns -3.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": -3.5,
+   "price": -105,
+   "pick": "Texas Longhorns -3.5 (-105)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -23423,7 +23423,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -23445,7 +23445,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -23467,7 +23467,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -23489,7 +23489,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -23550,10 +23550,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -23572,10 +23572,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Houston Cougars ML +150",
+   "at": "2026-12-29T1203Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Houston Cougars ML +160",
    "res": null
   }
  },
@@ -23594,7 +23594,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 340,
    "price": 340,
    "pick": "Louisville Cardinals ML +340",
@@ -23616,7 +23616,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 168,
    "price": 168,
    "pick": "Penn State Nittany Lions ML +168",
@@ -23638,7 +23638,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -23660,7 +23660,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 235,
    "price": 235,
    "pick": "SMU Mustangs ML +235",
@@ -23682,7 +23682,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -23704,7 +23704,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -23726,7 +23726,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -23748,7 +23748,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -23770,7 +23770,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 315,
    "price": 315,
    "pick": "Louisiana Tech Bulldogs ML +315",
@@ -23792,7 +23792,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -23814,7 +23814,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -23836,7 +23836,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -23858,7 +23858,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -23919,7 +23919,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 4.5,
    "price": -105,
    "pick": "Penn State Nittany Lions +4.5 (-105)",
@@ -23941,7 +23941,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -106,
    "pick": "Nebraska Cornhuskers +2.5 (-106)",
@@ -23963,7 +23963,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -23985,7 +23985,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -17.5,
    "price": -106,
    "pick": "Georgia Bulldogs -17.5 (-106)",
@@ -24007,7 +24007,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
    "price": -105,
    "pick": "Texas Longhorns -3.5 (-105)",
@@ -24029,7 +24029,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -24051,7 +24051,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -24073,7 +24073,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -24095,7 +24095,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -24117,7 +24117,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -100,
    "pick": "Under 48.5 (-100)",
@@ -24139,7 +24139,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -24159,7 +24159,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -24176,7 +24183,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -24198,7 +24205,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -24218,14 +24225,7 @@
   "price": -120,
   "pick": "Under 51.5 (-120)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
-   "line": 49.5,
-   "price": -114,
-   "pick": "Over 49.5 (-114)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -24257,7 +24257,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -24279,7 +24279,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -24301,7 +24301,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -24323,7 +24323,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -24345,7 +24345,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -24367,7 +24367,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -24389,7 +24389,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -24411,7 +24411,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -24457,10 +24457,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -24479,7 +24479,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 126,
    "price": 126,
    "pick": "Oklahoma State Cowboys ML +126",
@@ -24501,10 +24501,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Houston Cougars ML +150",
+   "at": "2026-12-29T1203Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Houston Cougars ML +160",
    "res": null
   }
  },
@@ -24523,7 +24523,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 340,
    "price": 340,
    "pick": "Louisville Cardinals ML +340",
@@ -24545,7 +24545,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 168,
    "price": 168,
    "pick": "Penn State Nittany Lions ML +168",
@@ -24567,7 +24567,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -24589,7 +24589,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 235,
    "price": 235,
    "pick": "SMU Mustangs ML +235",
@@ -24611,7 +24611,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -24633,7 +24633,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -24655,7 +24655,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -24677,7 +24677,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -24699,7 +24699,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -24721,7 +24721,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 315,
    "price": 315,
    "pick": "Louisiana Tech Bulldogs ML +315",
@@ -24743,7 +24743,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -24765,7 +24765,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -24787,7 +24787,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -24809,7 +24809,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -24831,7 +24831,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -24853,7 +24853,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Under 37.5 (-110)",
@@ -24875,7 +24875,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Under 44.5 (-110)",
@@ -24897,7 +24897,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -24943,7 +24943,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 13.5,
    "price": -100,
    "pick": "East Carolina Pirates +13.5 (-100)",
@@ -24965,7 +24965,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -24985,14 +24985,7 @@
   "price": -114,
   "pick": "Oregon Ducks -3.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -3.5,
-   "price": -114,
-   "pick": "Oregon Ducks -3.5 (-114)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -25009,7 +25002,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -25031,7 +25024,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -25053,10 +25046,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": 1.5,
-   "price": -115,
-   "pick": "Utah Utes +1.5 (-115)",
+   "price": -120,
+   "pick": "Utah Utes +1.5 (-120)",
    "res": null
   }
  },
@@ -25075,7 +25068,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -114,
    "pick": "Florida Gators -2.5 (-114)",
@@ -25097,7 +25090,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -7.5,
    "price": -105,
    "pick": "UCLA Bruins -7.5 (-105)",
@@ -25119,10 +25112,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1.5,
-   "price": -110,
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "price": -115,
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "res": null
   }
  },
@@ -25141,7 +25134,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -25163,7 +25156,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -25183,14 +25176,7 @@
   "price": -114,
   "pick": "BYU Cougars +17.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -17.5,
-   "price": -106,
-   "pick": "Georgia Bulldogs -17.5 (-106)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -25207,7 +25193,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
    "price": -105,
    "pick": "Texas Longhorns -3.5 (-105)",
@@ -25229,7 +25215,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -25251,7 +25237,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -25273,7 +25259,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -25295,7 +25281,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -25341,7 +25327,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 13.5,
    "price": -100,
    "pick": "East Carolina Pirates +13.5 (-100)",
@@ -25363,7 +25349,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -25383,14 +25369,7 @@
   "price": -114,
   "pick": "Oregon Ducks -3.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -3.5,
-   "price": -114,
-   "pick": "Oregon Ducks -3.5 (-114)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -25407,7 +25386,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -25429,7 +25408,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -4.5,
    "price": -115,
    "pick": "Kentucky Wildcats -4.5 (-115)",
@@ -25451,10 +25430,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": 1.5,
-   "price": -115,
-   "pick": "Utah Utes +1.5 (-115)",
+   "price": -120,
+   "pick": "Utah Utes +1.5 (-120)",
    "res": null
   }
  },
@@ -25473,7 +25452,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -114,
    "pick": "Florida Gators -2.5 (-114)",
@@ -25495,7 +25474,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -7.5,
    "price": -105,
    "pick": "UCLA Bruins -7.5 (-105)",
@@ -25517,10 +25496,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -1.5,
-   "price": -110,
-   "pick": "Ole Miss Rebels -1.5 (-110)",
+   "price": -115,
+   "pick": "Ole Miss Rebels -1.5 (-115)",
    "res": null
   }
  },
@@ -25539,7 +25518,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -25561,7 +25540,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -25581,14 +25560,7 @@
   "price": -114,
   "pick": "BYU Cougars +17.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -17.5,
-   "price": -106,
-   "pick": "Georgia Bulldogs -17.5 (-106)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -25605,7 +25577,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
    "price": -105,
    "pick": "Texas Longhorns -3.5 (-105)",
@@ -25627,7 +25599,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": 104,
    "pick": "Wisconsin Badgers +2.5 (+104)",
@@ -25649,7 +25621,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -25671,7 +25643,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -106,
    "pick": "North Dakota State Bison -10.5 (-106)",
@@ -25693,7 +25665,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -6.5,
    "price": -124,
    "pick": "LSU Tigers -6.5 (-124)",
@@ -25715,7 +25687,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 13.5,
    "price": -100,
    "pick": "East Carolina Pirates +13.5 (-100)",
@@ -25737,7 +25709,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -25759,10 +25731,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": -1.5,
-   "price": -105,
-   "pick": "Miami (FL) Hurricanes -1.5 (-105)",
+   "price": -100,
+   "pick": "Miami (FL) Hurricanes -1.5 (-100)",
    "res": null
   }
  },
@@ -25781,7 +25753,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 2.5,
    "price": -100,
    "pick": "Baylor Bears +2.5 (-100)",
@@ -25803,7 +25775,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -25825,7 +25797,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -3.5,
    "price": -105,
    "pick": "Texas Longhorns -3.5 (-105)",
@@ -25847,7 +25819,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 6.5,
    "price": 104,
    "pick": "Iowa State Cyclones +6.5 (+104)",
@@ -25893,7 +25865,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -13.5,
    "price": -120,
    "pick": "South Carolina Gamecocks -13.5 (-120)",
@@ -25915,7 +25887,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -122,
    "pick": "Clemson Tigers -2.5 (-122)",
@@ -25937,7 +25909,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -25959,7 +25931,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -120,
    "pick": "Missouri Tigers -2.5 (-120)",
@@ -25981,7 +25953,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -26003,7 +25975,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 3.5,
    "price": -115,
    "pick": "Wake Forest Demon Deacons +3.5 (-115)",
@@ -26025,7 +25997,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -2.5,
    "price": -124,
    "pick": "Oklahoma Sooners -2.5 (-124)",
@@ -26047,7 +26019,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 10.5,
    "price": -116,
    "pick": "Louisiana Tech Bulldogs +10.5 (-116)",
@@ -26093,10 +26065,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -630,
-   "price": -630,
-   "pick": "South Carolina Gamecocks ML -630",
+   "at": "2026-12-29T1203Z",
+   "line": -650,
+   "price": -650,
+   "pick": "South Carolina Gamecocks ML -650",
    "res": null
   }
  },
@@ -26115,7 +26087,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -26137,10 +26109,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
+   "at": "2026-12-29T1203Z",
+   "line": -194,
+   "price": -194,
+   "pick": "Oregon Ducks ML -194",
    "res": null
   }
  },
@@ -26159,7 +26131,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -450,
    "price": -450,
    "pick": "Auburn Tigers ML -450",
@@ -26181,7 +26153,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -205,
    "price": -205,
    "pick": "Kentucky Wildcats ML -205",
@@ -26203,10 +26175,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -26225,7 +26197,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -26247,7 +26219,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -295,
    "price": -295,
    "pick": "UCLA Bruins ML -295",
@@ -26269,10 +26241,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -126,
-   "price": -126,
-   "pick": "Ole Miss Rebels ML -126",
+   "at": "2026-12-29T1203Z",
+   "line": -130,
+   "price": -130,
+   "pick": "Ole Miss Rebels ML -130",
    "res": null
   }
  },
@@ -26291,7 +26263,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 122,
    "price": 122,
    "pick": "Baylor Bears ML +122",
@@ -26313,7 +26285,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": -480,
    "price": -480,
    "pick": "Notre Dame Fighting Irish ML -480",
@@ -26335,7 +26307,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -26357,7 +26329,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -172,
    "price": -172,
    "pick": "Texas Longhorns ML -172",
@@ -26379,7 +26351,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -26401,7 +26373,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -410,
    "price": -410,
    "pick": "Memphis Tigers ML -410",
@@ -26423,7 +26395,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -26445,7 +26417,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -280,
    "price": -280,
    "pick": "LSU Tigers ML -280",
@@ -26467,10 +26439,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -26489,7 +26461,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 126,
    "price": 126,
    "pick": "Oklahoma State Cowboys ML +126",
@@ -26526,10 +26498,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -26548,7 +26520,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -26570,7 +26542,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -26592,7 +26564,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -26638,10 +26610,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -26659,11 +26631,11 @@
   "pick": "Over 51.5 (-100)",
   "res": null,
   "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
+   "side": "under",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
-   "price": -114,
-   "pick": "Over 49.5 (-114)",
+   "price": -106,
+   "pick": "Under 49.5 (-106)",
    "res": null
   }
  },
@@ -26682,7 +26654,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -26704,7 +26676,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Over 49.5 (-110)",
@@ -26726,7 +26698,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -26748,7 +26720,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -26785,7 +26757,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -120,
    "pick": "Over 48.5 (-120)",
@@ -26807,7 +26779,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -26829,7 +26801,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -26851,7 +26823,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -26873,7 +26845,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -120,
    "pick": "Over 49.5 (-120)",
@@ -26895,7 +26867,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -26917,7 +26889,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -26939,7 +26911,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -26961,7 +26933,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -26983,7 +26955,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 52.5,
    "price": -104,
    "pick": "Over 52.5 (-104)",
@@ -27029,10 +27001,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -27050,11 +27022,11 @@
   "pick": "Over 51.5 (-100)",
   "res": null,
   "late": {
-   "side": "over",
-   "at": "2026-12-29T0642Z",
+   "side": "under",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
-   "price": -114,
-   "pick": "Over 49.5 (-114)",
+   "price": -106,
+   "pick": "Under 49.5 (-106)",
    "res": null
   }
  },
@@ -27073,7 +27045,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -27095,7 +27067,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Over 49.5 (-110)",
@@ -27117,7 +27089,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -27139,7 +27111,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -27176,7 +27148,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -120,
    "pick": "Over 48.5 (-120)",
@@ -27198,7 +27170,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -27220,7 +27192,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Over 42.5 (-110)",
@@ -27242,7 +27214,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -27264,7 +27236,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -120,
    "pick": "Over 49.5 (-120)",
@@ -27286,7 +27258,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -27308,7 +27280,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -27330,7 +27302,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -27352,7 +27324,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -27374,7 +27346,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 52.5,
    "price": -104,
    "pick": "Over 52.5 (-104)",
@@ -27420,10 +27392,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -27442,7 +27414,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -114,
    "pick": "Over 49.5 (-114)",
@@ -27464,7 +27436,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -27486,7 +27458,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -27508,7 +27480,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -27530,7 +27502,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -27552,7 +27524,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -27574,7 +27546,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -27596,7 +27568,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -114,
    "pick": "Under 55.5 (-114)",
@@ -27642,7 +27614,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -152,
    "price": -152,
    "pick": "Clemson Tigers ML -152",
@@ -27664,7 +27636,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 340,
    "price": 340,
    "pick": "Louisville Cardinals ML +340",
@@ -27686,7 +27658,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 235,
    "price": 235,
    "pick": "SMU Mustangs ML +235",
@@ -27708,10 +27680,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 105,
-   "price": 105,
-   "pick": "USC Trojans ML +105",
+   "at": "2026-12-29T1203Z",
+   "line": 108,
+   "price": 108,
+   "pick": "USC Trojans ML +108",
    "res": null
   }
  },
@@ -27730,7 +27702,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -146,
    "price": -146,
    "pick": "Missouri Tigers ML -146",
@@ -27752,7 +27724,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -27774,7 +27746,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -27796,7 +27768,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -27818,7 +27790,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -27840,7 +27812,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 315,
    "price": 315,
    "pick": "Louisiana Tech Bulldogs ML +315",
@@ -27862,7 +27834,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -27908,10 +27880,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Under 47.5 (-110)",
+   "price": -115,
+   "pick": "Under 47.5 (-115)",
    "res": null
   }
  },
@@ -27930,7 +27902,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -114,
    "pick": "Over 49.5 (-114)",
@@ -27952,7 +27924,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -114,
    "pick": "Under 61.5 (-114)",
@@ -27974,7 +27946,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Over 49.5 (-110)",
@@ -27996,7 +27968,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -28018,7 +27990,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -115,
    "pick": "Under 47.5 (-115)",
@@ -28040,7 +28012,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -28077,7 +28049,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -28099,10 +28071,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Over 47.5 (-110)",
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
    "res": null
   }
  },
@@ -28136,7 +28108,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -106,
    "pick": "Over 61.5 (-106)",
@@ -28158,7 +28130,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -110,
    "pick": "Under 49.5 (-110)",
@@ -28180,7 +28152,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -28202,7 +28174,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -105,
    "pick": "Over 47.5 (-105)",
@@ -28224,7 +28196,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -100,
    "pick": "Under 48.5 (-100)",
@@ -28246,7 +28218,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 66.5,
    "price": -105,
    "pick": "Over 66.5 (-105)",
@@ -28268,7 +28240,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 42.5,
    "price": -110,
    "pick": "Under 42.5 (-110)",
@@ -28290,7 +28262,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -120,
    "pick": "Over 49.5 (-120)",
@@ -28312,7 +28284,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -28334,7 +28306,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 37.5,
    "price": -110,
    "pick": "Over 37.5 (-110)",
@@ -28356,7 +28328,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -114,
    "pick": "Under 55.5 (-114)",
@@ -28378,7 +28350,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -110,
    "pick": "Over 44.5 (-110)",
@@ -28400,7 +28372,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 52.5,
    "price": -104,
    "pick": "Over 52.5 (-104)",
@@ -28446,10 +28418,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -28466,14 +28438,7 @@
   "price": -142,
   "pick": "Clemson Tigers ML -142",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -152,
-   "price": -152,
-   "pick": "Clemson Tigers ML -152",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -28488,14 +28453,7 @@
   "price": 150,
   "pick": "Houston Cougars ML +150",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -28510,7 +28468,14 @@
   "price": 310,
   "pick": "Louisville Cardinals ML +310",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 340,
+   "price": 340,
+   "pick": "Louisville Cardinals ML +340",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -28527,7 +28492,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 168,
    "price": 168,
    "pick": "Penn State Nittany Lions ML +168",
@@ -28549,10 +28514,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -28571,7 +28536,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -28593,7 +28558,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 235,
    "price": 235,
    "pick": "SMU Mustangs ML +235",
@@ -28615,10 +28580,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -126,
-   "price": -126,
-   "pick": "Ole Miss Rebels ML -126",
+   "at": "2026-12-29T1203Z",
+   "line": -130,
+   "price": -130,
+   "pick": "Ole Miss Rebels ML -130",
    "res": null
   }
  },
@@ -28635,7 +28600,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -28652,7 +28624,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -28674,7 +28646,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -28696,7 +28668,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -28718,7 +28690,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -28738,7 +28710,14 @@
   "price": 315,
   "pick": "Louisiana Tech Bulldogs ML +315",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 315,
+   "price": 315,
+   "pick": "Louisiana Tech Bulldogs ML +315",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -28755,7 +28734,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -28777,7 +28756,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -28799,10 +28778,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
-   "price": -110,
-   "pick": "Under 47.5 (-110)",
+   "price": -115,
+   "pick": "Under 47.5 (-115)",
    "res": null
   }
  },
@@ -28821,7 +28800,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -28843,7 +28822,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 47.5,
    "price": -115,
    "pick": "Under 47.5 (-115)",
@@ -28865,7 +28844,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 48.5,
    "price": -100,
    "pick": "Under 48.5 (-100)",
@@ -28887,7 +28866,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -28924,7 +28903,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -106,
    "pick": "Over 55.5 (-106)",
@@ -28970,10 +28949,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -28990,14 +28969,7 @@
   "price": -142,
   "pick": "Clemson Tigers ML -142",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -152,
-   "price": -152,
-   "pick": "Clemson Tigers ML -152",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -29012,14 +28984,7 @@
   "price": 150,
   "pick": "Houston Cougars ML +150",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -182,
-   "price": -182,
-   "pick": "Oregon Ducks ML -182",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -29034,7 +28999,14 @@
   "price": 310,
   "pick": "Louisville Cardinals ML +310",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 340,
+   "price": 340,
+   "pick": "Louisville Cardinals ML +340",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -29051,7 +29023,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 168,
    "price": 168,
    "pick": "Penn State Nittany Lions ML +168",
@@ -29073,10 +29045,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -29095,7 +29067,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 120,
    "price": 120,
    "pick": "Nebraska Cornhuskers ML +120",
@@ -29117,7 +29089,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 235,
    "price": 235,
    "pick": "SMU Mustangs ML +235",
@@ -29139,10 +29111,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -126,
-   "price": -126,
-   "pick": "Ole Miss Rebels ML -126",
+   "at": "2026-12-29T1203Z",
+   "line": -130,
+   "price": -130,
+   "pick": "Ole Miss Rebels ML -130",
    "res": null
   }
  },
@@ -29159,7 +29131,14 @@
   "price": 122,
   "pick": "Baylor Bears ML +122",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 122,
+   "price": 122,
+   "pick": "Baylor Bears ML +122",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -29176,7 +29155,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 360,
    "price": 360,
    "pick": "Iowa Hawkeyes ML +360",
@@ -29198,7 +29177,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 640,
    "price": 640,
    "pick": "BYU Cougars ML +640",
@@ -29220,7 +29199,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 142,
    "price": 142,
    "pick": "Wake Forest Demon Deacons ML +142",
@@ -29242,7 +29221,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 130,
    "price": 130,
    "pick": "Wisconsin Badgers ML +130",
@@ -29262,7 +29241,14 @@
   "price": 315,
   "pick": "Louisiana Tech Bulldogs ML +315",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 315,
+   "price": 315,
+   "pick": "Louisiana Tech Bulldogs ML +315",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -29279,7 +29265,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 310,
    "price": 310,
    "pick": "Ohio Bobcats ML +310",
@@ -29301,7 +29287,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -32787,7 +32773,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -114,
    "pick": "Under 61.5 (-114)",
@@ -32807,14 +32793,7 @@
   "price": -110,
   "pick": "Under 49.5 (-110)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2026-12-29T0642Z",
-   "line": 49.5,
-   "price": -110,
-   "pick": "Under 49.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -32831,7 +32810,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -104,
    "pick": "Over 45.5 (-104)",
@@ -32853,7 +32832,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 55.5,
    "price": -114,
    "pick": "Under 55.5 (-114)",
@@ -32875,10 +32854,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": 1.5,
-   "price": -115,
-   "pick": "Utah Utes +1.5 (-115)",
+   "price": -120,
+   "pick": "Utah Utes +1.5 (-120)",
    "res": null
   }
  },
@@ -32897,7 +32876,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -9.5,
    "price": -130,
    "pick": "Notre Dame Fighting Irish -9.5 (-130)",
@@ -32919,7 +32898,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1203Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -32939,7 +32918,14 @@
   "price": -120,
   "pick": "South Carolina Gamecocks -13.5 (-120)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": -13.5,
+   "price": -120,
+   "pick": "South Carolina Gamecocks -13.5 (-120)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -32954,7 +32940,14 @@
   "price": -100,
   "pick": "East Carolina Pirates +13.5 (-100)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 13.5,
+   "price": -100,
+   "pick": "East Carolina Pirates +13.5 (-100)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -32969,7 +32962,14 @@
   "price": -120,
   "pick": "South Carolina Gamecocks -13.5 (-120)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": -13.5,
+   "price": -120,
+   "pick": "South Carolina Gamecocks -13.5 (-120)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -32984,7 +32984,14 @@
   "price": -100,
   "pick": "East Carolina Pirates +13.5 (-100)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 13.5,
+   "price": -100,
+   "pick": "East Carolina Pirates +13.5 (-100)",
+   "res": null
+  }
  },
  {
   "sport": "ncaaf",
@@ -33001,7 +33008,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 61.5,
    "price": -114,
    "pick": "Under 61.5 (-114)",
@@ -33021,14 +33028,7 @@
   "price": 150,
   "pick": "Houston Cougars ML +150",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Houston Cougars ML +150",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -33044,11 +33044,11 @@
   "pick": "Kentucky Wildcats ML -194",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 168,
-   "price": 168,
-   "pick": "Penn State Nittany Lions ML +168",
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": -205,
+   "price": -205,
+   "pick": "Kentucky Wildcats ML -205",
    "res": null
   }
  },
@@ -33067,10 +33067,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
-   "line": -111,
-   "price": -111,
-   "pick": "Miami (FL) Hurricanes ML -111",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Miami (FL) Hurricanes ML -110",
    "res": null
   }
  },
@@ -34408,7 +34408,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -115,
    "pick": "Auburn Tigers -10.5 (-115)",
@@ -34428,14 +34428,7 @@
   "price": -115,
   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": 3.5,
-   "price": -115,
-   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -34452,7 +34445,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -34474,7 +34467,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 340,
    "price": 340,
    "pick": "Louisville Cardinals ML +340",
@@ -34496,7 +34489,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -106,
    "pick": "Under 49.5 (-106)",
@@ -34518,10 +34511,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": 1.5,
-   "price": -115,
-   "pick": "Utah Utes +1.5 (-115)",
+   "price": -120,
+   "pick": "Utah Utes +1.5 (-120)",
    "res": null
   }
  },
@@ -34540,7 +34533,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -10.5,
    "price": -104,
    "pick": "Memphis Tigers -10.5 (-104)",
@@ -34562,10 +34555,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
-   "line": -111,
-   "price": -111,
-   "pick": "Miami (FL) Hurricanes ML -111",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Miami (FL) Hurricanes ML -110",
    "res": null
   }
  },
@@ -34584,7 +34577,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -34606,7 +34599,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 45.5,
    "price": -116,
    "pick": "Under 45.5 (-116)",
@@ -34628,7 +34621,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": -400,
    "price": -400,
    "pick": "North Dakota State Bison ML -400",
@@ -34648,14 +34641,7 @@
   "price": -115,
   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": 3.5,
-   "price": -115,
-   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -34670,14 +34656,7 @@
   "price": -105,
   "pick": "Texas Longhorns -3.5 (-105)",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": -3.5,
-   "price": -105,
-   "pick": "Texas Longhorns -3.5 (-105)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -34692,14 +34671,7 @@
   "price": -106,
   "pick": "Georgia Bulldogs -17.5 (-106)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2026-12-29T0642Z",
-   "line": -17.5,
-   "price": -106,
-   "pick": "Georgia Bulldogs -17.5 (-106)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -34716,10 +34688,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0652Z",
-   "line": -108,
-   "price": -108,
-   "pick": "Utah Utes ML -108",
+   "at": "2026-12-29T1203Z",
+   "line": -110,
+   "price": -110,
+   "pick": "Utah Utes ML -110",
    "res": null
   }
  },
@@ -34738,7 +34710,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -114,
    "pick": "Over 49.5 (-114)",
@@ -34760,10 +34732,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0652Z",
+   "at": "2026-12-29T1213Z",
    "line": -1.5,
-   "price": -105,
-   "pick": "Miami (FL) Hurricanes -1.5 (-105)",
+   "price": -100,
+   "pick": "Miami (FL) Hurricanes -1.5 (-100)",
    "res": null
   }
  },
@@ -34782,7 +34754,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 10.5,
    "price": -116,
    "pick": "Louisiana Tech Bulldogs +10.5 (-116)",
@@ -34804,7 +34776,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -34826,7 +34798,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 7.5,
    "price": -115,
    "pick": "SMU Mustangs +7.5 (-115)",
@@ -34848,7 +34820,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 225,
    "price": 225,
    "pick": "Iowa State Cyclones ML +225",
@@ -34870,10 +34842,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2026-12-29T0642Z",
-   "line": 450,
-   "price": 450,
-   "pick": "East Carolina Pirates ML +450",
+   "at": "2026-12-29T1203Z",
+   "line": 460,
+   "price": 460,
+   "pick": "East Carolina Pirates ML +460",
    "res": null
   }
  },
@@ -34892,7 +34864,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1213Z",
    "line": 60.5,
    "price": -108,
    "pick": "Over 60.5 (-108)",
@@ -34914,7 +34886,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2026-12-29T0642Z",
+   "at": "2026-12-29T1203Z",
    "line": 49.5,
    "price": -106,
    "pick": "Under 49.5 (-106)",
@@ -55092,6 +55064,270 @@
    "line": 110,
    "price": 110,
    "pick": "Loyola Marymount Lions ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:mined_bigger_bets_other_side",
+  "gid": "310327",
+  "game": "OKST@CLEM",
+  "kickoff": "2026-12-29T22:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2026-12-29T1203Z",
+  "line": 49.5,
+  "price": -114,
+  "pick": "Over 49.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2026-12-29T1203Z",
+   "line": 49.5,
+   "price": -114,
+   "pick": "Over 49.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:fade_public_50_59",
+  "gid": "310355",
+  "game": "ECU@SC",
+  "kickoff": "2026-12-29T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2026-12-29T1203Z",
+  "line": 47.5,
+  "price": -115,
+  "pick": "Under 47.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2026-12-29T1203Z",
+   "line": 47.5,
+   "price": -115,
+   "pick": "Under 47.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "spread:with_public_50_59",
+  "gid": "310360",
+  "game": "OHIO@NDSU",
+  "kickoff": "2027-01-02T21:30:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2026-12-29T1203Z",
+  "line": -10.5,
+  "price": -106,
+  "pick": "North Dakota State Bison -10.5 (-106)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": -10.5,
+   "price": -106,
+   "pick": "North Dakota State Bison -10.5 (-106)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:with_public_75_84",
+  "gid": "310329",
+  "game": "OU@WIS",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2026-12-29T1203Z",
+  "line": 37.5,
+  "price": -110,
+  "pick": "Over 37.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2026-12-29T1203Z",
+   "line": 37.5,
+   "price": -110,
+   "pick": "Over 37.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:fade_public_75_84",
+  "gid": "310329",
+  "game": "OU@WIS",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2026-12-29T1203Z",
+  "line": 37.5,
+  "price": -110,
+  "pick": "Under 37.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2026-12-29T1203Z",
+   "line": 37.5,
+   "price": -110,
+   "pick": "Under 37.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "moneyline:pin_rlm",
+  "gid": "310339",
+  "game": "FLA@NEB",
+  "kickoff": "2026-12-31T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2026-12-29T1203Z",
+  "line": 120,
+  "price": 120,
+  "pick": "Nebraska Cornhuskers ML +120",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 120,
+   "price": 120,
+   "pick": "Nebraska Cornhuskers ML +120",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:with_public_50_59",
+  "gid": "310355",
+  "game": "ECU@SC",
+  "kickoff": "2026-12-29T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2026-12-29T1203Z",
+  "line": 47.5,
+  "price": -105,
+  "pick": "Over 47.5 (-105)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2026-12-29T1203Z",
+   "line": 47.5,
+   "price": -105,
+   "pick": "Over 47.5 (-105)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "spread:fade_public_50_59",
+  "gid": "310360",
+  "game": "OHIO@NDSU",
+  "kickoff": "2027-01-02T21:30:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2026-12-29T1203Z",
+  "line": 10.5,
+  "price": -114,
+  "pick": "Ohio Bobcats +10.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2026-12-29T1203Z",
+   "line": 10.5,
+   "price": -114,
+   "pick": "Ohio Bobcats +10.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:justin_quiet_money",
+  "gid": "310340",
+  "game": "ISU@LSU",
+  "kickoff": "2027-01-03T00:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2026-12-29T1203Z",
+  "line": 52.5,
+  "price": -104,
+  "pick": "Over 52.5 (-104)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2026-12-29T1203Z",
+   "line": 52.5,
+   "price": -104,
+   "pick": "Over 52.5 (-104)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "moneyline:old_strong",
+  "gid": "310339",
+  "game": "FLA@NEB",
+  "kickoff": "2026-12-31T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2026-12-29T1203Z",
+  "line": 120,
+  "price": 120,
+  "pick": "Nebraska Cornhuskers ML +120",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 120,
+   "price": 120,
+   "pick": "Nebraska Cornhuskers ML +120",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "total:consensus_gap",
+  "gid": "310355",
+  "game": "ECU@SC",
+  "kickoff": "2026-12-29T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2026-12-29T1203Z",
+  "line": 47.5,
+  "price": -115,
+  "pick": "Under 47.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2026-12-29T1203Z",
+   "line": 47.5,
+   "price": -115,
+   "pick": "Under 47.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "ncaaf",
+  "method": "moneyline:consensus_gap",
+  "gid": "310339",
+  "game": "FLA@NEB",
+  "kickoff": "2026-12-31T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2026-12-29T1203Z",
+  "line": 120,
+  "price": 120,
+  "pick": "Nebraska Cornhuskers ML +120",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2026-12-29T1203Z",
+   "line": 120,
+   "price": 120,
+   "pick": "Nebraska Cornhuskers ML +120",
    "res": null
   }
  }
