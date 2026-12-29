@@ -1,38 +1,38 @@
 {
- "probed": "2026-12-28T21:41Z",
- "game_id": 291053,
- "event_id": 291053,
+ "probed": "2026-12-29T19:09Z",
+ "game_id": 291069,
+ "event_id": 291069,
  "results": [
   {
-   "url": "https://api.actionnetwork.com/web/v2/markets/event/291053/history",
+   "url": "https://api.actionnetwork.com/web/v2/markets/event/291069/history",
    "status": 200,
-   "bytes": 427763,
-   "timestamps": 4364,
-   "sample": "{\"15\":{\"event\":{\"moneyline\":[{\"outcome_id\":\"2670614790\",\"market_id\":\"21805588\",\"event_type\":\"game\",\"event_id\":291053,\"book_id\":15,\"type\":\"moneyline\",\"side\":\"home\",\"period\":\"event\",\"team_id\":142,\"odds\":245,\"value\":0,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":\"normal\",\"bet_info\":{\"money\":{\"value\":0,\"percent\":34},\"tickets\":{\"value\":0,\"percent\":23}},\"odds_coefficient_score\":null,\"odds_display\":\"am",
+   "bytes": 223888,
+   "timestamps": 2053,
+   "sample": "{\"15\":{\"event\":{\"core_bet_type_6_team_score\":[{\"outcome_id\":\"3370172102\",\"market_id\":\"30619561\",\"event_type\":\"game\",\"event_id\":291069,\"league_id\":1,\"book_id\":15,\"book_parent_id\":18,\"type\":\"core_bet_type_6_team_score\",\"option_type_id\":2,\"side\":\"under\",\"period\":\"event\",\"team_id\":131,\"odds\":-105,\"decimal_odds\":1.9524,\"percentage_odds\":51.22,\"value\":20.5,\"is_live\":false,\"deeplink_id\":\"\",\"line_status\":",
    "looks_like_history": true
   },
   {
-   "url": "https://api.actionnetwork.com/web/v1/games/291053/line_movement",
+   "url": "https://api.actionnetwork.com/web/v1/games/291069/line_movement",
    "status": null,
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "url": "https://api.actionnetwork.com/web/v2/games/291053/line_movement",
+   "url": "https://api.actionnetwork.com/web/v2/games/291069/line_movement",
    "status": null,
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "url": "https://api.actionnetwork.com/web/v2/games/291053/history",
+   "url": "https://api.actionnetwork.com/web/v2/games/291069/history",
    "status": null,
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "url": "https://api.actionnetwork.com/web/v2/odds/history?event_id=291053",
+   "url": "https://api.actionnetwork.com/web/v2/odds/history?event_id=291069",
    "status": null,
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&event_id=291053&include=line_history",
+   "url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&event_id=291069&include=line_history",
    "status": null,
    "error": "HTTPError: HTTP Error 400: Bad Request"
   }
