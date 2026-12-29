@@ -1,0 +1,32 @@
+{
+ "401874424": {
+  "as": 27,
+  "away": "East Carolina Pirates",
+  "away_abbr": "ECU",
+  "away_grp": null,
+  "date": "2026-12-29T19:00Z",
+  "h1a": 24,
+  "h1h": 21,
+  "h2a": 3,
+  "h2h": 14,
+  "home": "South Carolina Gamecocks",
+  "home_abbr": "SC",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   21,
+   3,
+   3,
+   0
+  ],
+  "qh": [
+   7,
+   14,
+   0,
+   14
+  ]
+ }
+}
