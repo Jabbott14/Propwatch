@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911400": {
+  "as": 60,
+  "away": "Gardner-Webb Runnin' Bulldogs",
+  "away_abbr": "GWEB",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 29,
+  "h1h": 39,
+  "home": "Kentucky Wildcats",
+  "home_abbr": "UK",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
  "401917590": {
   "as": 78,
   "away": "Evergreen State Geoducks",
@@ -48,6 +61,19 @@
   "home": "Fairleigh Dickinson Knights",
   "home_abbr": "FDU",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401920421": {
+  "as": 58,
+  "away": "Pfeiffer Falcons",
+  "away_abbr": "PFEI",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 31,
+  "h1h": 62,
+  "home": "High Point Panthers",
+  "home_abbr": "HPU",
+  "hs": 121,
   "neutral": false,
   "ot": false
  },
@@ -191,6 +217,32 @@
   "home": "Grambling Tigers",
   "home_abbr": "GRAM",
   "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401929454": {
+  "as": 47,
+  "away": "Notre Dame (MD) Gators",
+  "away_abbr": "NDMD",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 16,
+  "h1h": 63,
+  "home": "James Madison Dukes",
+  "home_abbr": "JMU",
+  "hs": 111,
+  "neutral": false,
+  "ot": false
+ },
+ "401930569": {
+  "as": 51,
+  "away": "Mobile Rams",
+  "away_abbr": "MOBL",
+  "date": "2026-12-29T00:00Z",
+  "h1a": 30,
+  "h1h": 47,
+  "home": "South Alabama Jaguars",
+  "home_abbr": "USA",
+  "hs": 100,
   "neutral": false,
   "ot": false
  }
