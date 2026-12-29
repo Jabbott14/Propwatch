@@ -79,6 +79,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -1.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -189,6 +190,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 46.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -272,6 +274,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 56.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pre_move": {
       "side": "home",
@@ -358,6 +361,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -420,6 +424,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -506,6 +511,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -7.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -584,6 +590,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 54.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -668,6 +675,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 77.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pre_move": {
       "side": "away",
@@ -762,6 +770,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -821,6 +830,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 17.0,
     "close_graded": {}
    }
   },
@@ -905,6 +915,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -1004,6 +1015,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 43.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pre_move": {
       "side": "under",
@@ -1100,6 +1112,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 56.3
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "home",
@@ -1178,6 +1191,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "over",
@@ -1240,6 +1254,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "over",
@@ -1326,6 +1341,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -3.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "away",
@@ -1404,6 +1420,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 38.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -1492,6 +1509,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 67.1
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "away",
@@ -1583,6 +1601,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 17.0,
     "close_graded": {}
    },
    "tt_away": {
@@ -1633,6 +1652,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 17.0,
     "close_graded": {}
    }
   },
@@ -1712,6 +1732,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -10.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -1798,6 +1819,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 45.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "under",
@@ -1883,6 +1905,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 82.3
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pre_move": {
       "side": "away",
@@ -1974,6 +1997,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 17.0,
     "close_graded": {}
    },
    "tt_away": {
@@ -2027,6 +2051,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "over",
@@ -2113,6 +2138,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -3.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "away",
@@ -2199,6 +2225,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 55.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -2283,6 +2310,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 63.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pre_move": {
       "side": "away",
@@ -2377,6 +2405,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -2439,6 +2468,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -2525,6 +2555,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -3.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -2605,6 +2636,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 46.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -2693,6 +2725,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 64.4
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "home",
@@ -2768,6 +2801,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 17.0,
     "close_graded": {}
    },
    "tt_away": {
@@ -2821,6 +2855,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -2909,6 +2944,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -14.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -2997,6 +3033,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 46.0
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "money_level": {
       "side": "over",
@@ -3090,6 +3127,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 90.1
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "follow_move": {
       "side": "home",
@@ -3184,6 +3222,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "under",
@@ -3246,6 +3285,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 17.0,
     "close_graded": {
      "pin_value": {
       "side": "over",
@@ -3339,6 +3379,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -6.5
     },
+    "close_age_min": 202.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 49305,
@@ -3566,6 +3607,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 46.0
     },
+    "close_age_min": 202.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 49305,
@@ -3735,6 +3777,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 75.1
     },
+    "close_age_min": 202.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 49305,
@@ -3899,6 +3942,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 202.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 49305,
@@ -4000,6 +4044,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 202.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 49305,
@@ -4168,6 +4213,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 6.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 54773,
@@ -4391,6 +4437,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 41.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 54773,
@@ -4601,6 +4648,7 @@
      "pin_mv_from": 302,
      "pin_mv_to": 291
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 54773,
@@ -4818,6 +4866,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 54773,
@@ -4959,6 +5008,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 54773,
@@ -5126,6 +5176,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 1.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 58650,
@@ -5330,6 +5381,7 @@
      "pin_mv_from": 41.5,
      "pin_mv_to": 42.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 58650,
@@ -5532,6 +5584,7 @@
      "pin_mv_from": -105,
      "pin_mv_to": -110
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 58650,
@@ -5738,6 +5791,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 58650,
@@ -5854,6 +5908,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 58650,
@@ -6000,6 +6055,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -6.0
     },
+    "close_age_min": 19.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 38365,
@@ -6224,6 +6280,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 40.5
     },
+    "close_age_min": 19.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 38365,
@@ -6417,6 +6474,7 @@
      "pin_rlm_tix": 18,
      "pin_rlm_ratio": 4.0
     },
+    "close_age_min": 19.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 38365,
@@ -6662,6 +6720,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 19.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 38365,
@@ -6803,6 +6862,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 19.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 38365,
@@ -6982,6 +7042,7 @@
      "pin_mv_from": -3.0,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 50.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 20058,
@@ -7193,6 +7254,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 46.5
     },
+    "close_age_min": 50.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 20058,
@@ -7388,6 +7450,7 @@
      "pin_mv_from": -167,
      "pin_mv_to": -173
     },
+    "close_age_min": 50.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 20058,
@@ -7598,6 +7661,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 50.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 20058,
@@ -7714,6 +7778,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 50.0,
     "early": {
      "t": "2026-11-01T1743Z",
      "nb": 20058,
@@ -7862,6 +7927,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": 10.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 5806,
@@ -8149,6 +8215,7 @@
      "pin_rlm_tix": 19,
      "pin_rlm_ratio": 1.37
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 5806,
@@ -8446,6 +8513,7 @@
      "pin_rlm_tix": 13,
      "pin_rlm_ratio": 2.46
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 5806,
@@ -8763,6 +8831,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 5806,
@@ -8919,6 +8988,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 5806,
@@ -9099,6 +9169,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 3.0
     },
+    "close_age_min": 90.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3412,
@@ -9340,6 +9411,7 @@
      "pin_mv_from": 51.0,
      "pin_mv_to": 53.0
     },
+    "close_age_min": 90.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3412,
@@ -9615,6 +9687,7 @@
      "pin_mv_from": -175,
      "pin_mv_to": -179
     },
+    "close_age_min": 90.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3412,
@@ -9868,6 +9941,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 90.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3412,
@@ -10029,6 +10103,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 90.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3412,
@@ -10218,6 +10293,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 3.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1873,
@@ -10494,6 +10570,7 @@
      "pin_rlm_tix": 22,
      "pin_rlm_ratio": 2.05
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1873,
@@ -10762,6 +10839,7 @@
      "pin_rlm_tix": 20,
      "pin_rlm_ratio": 1.45
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1873,
@@ -11045,6 +11123,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1873,
@@ -11201,6 +11280,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1873,
@@ -11382,6 +11462,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": 2.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3831,
@@ -11625,6 +11706,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 44.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3831,
@@ -11857,6 +11939,7 @@
      "pin_mv_from": -158,
      "pin_mv_to": -161
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3831,
@@ -12091,6 +12174,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3831,
@@ -12225,6 +12309,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3831,
@@ -12400,6 +12485,7 @@
      "pin_mv_from": 7.5,
      "pin_mv_to": 6.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3579,
@@ -12668,6 +12754,7 @@
      "pin_mv_from": 49.5,
      "pin_mv_to": 51.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3579,
@@ -12915,6 +13002,7 @@
      "pin_mv_from": 259,
      "pin_mv_to": 254
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3579,
@@ -13165,6 +13253,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3579,
@@ -13324,6 +13413,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3579,
@@ -13510,6 +13600,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -10.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3463,
@@ -13761,6 +13852,7 @@
      "pin_mv_from": 46.0,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3463,
@@ -14004,6 +14096,7 @@
      "pin_mv_from": 350,
      "pin_mv_to": 351
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3463,
@@ -14270,6 +14363,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3463,
@@ -14431,6 +14525,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 3463,
@@ -14631,6 +14726,7 @@
      "pin_rlm_tix": 39,
      "pin_rlm_ratio": 1.72
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2302,
@@ -14907,6 +15003,7 @@
      "pin_mv_from": 43.0,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2302,
@@ -15146,6 +15243,7 @@
      "pin_mv_from": -149,
      "pin_mv_to": -248
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2302,
@@ -15411,6 +15509,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2302,
@@ -15580,6 +15679,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2302,
@@ -15774,6 +15874,7 @@
      "pin_mv_from": 6.0,
      "pin_mv_to": 4.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1297,
@@ -16065,6 +16166,7 @@
      "pin_mv_from": 47.0,
      "pin_mv_to": 48.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1297,
@@ -16316,6 +16418,7 @@
      "pin_mv_from": 216,
      "pin_mv_to": 195
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1297,
@@ -16571,6 +16674,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1297,
@@ -16722,6 +16826,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1297,
@@ -16903,6 +17008,7 @@
      "pin_rlm_tix": 31,
      "pin_rlm_ratio": 1.77
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1908,
@@ -17172,6 +17278,7 @@
      "pin_mv_from": 52.0,
      "pin_mv_to": 51.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1908,
@@ -17413,6 +17520,7 @@
      "pin_mv_from": 201,
      "pin_mv_to": 171
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1908,
@@ -17669,6 +17777,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1908,
@@ -17808,6 +17917,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 29.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1908,
@@ -17996,6 +18106,7 @@
      "pin_mv_from": -4.5,
      "pin_mv_to": -5.5
     },
+    "close_age_min": 15.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1731,
@@ -18227,6 +18338,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 40.5
     },
+    "close_age_min": 15.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1731,
@@ -18455,6 +18567,7 @@
      "pin_mv_from": -221,
      "pin_mv_to": -228
     },
+    "close_age_min": 15.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1731,
@@ -18698,6 +18811,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 15.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1731,
@@ -18852,6 +18966,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 15.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1731,
@@ -19040,6 +19155,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -10.0
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1953,
@@ -19310,6 +19426,7 @@
      "pin_mv_from": 51.5,
      "pin_mv_to": 52.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1953,
@@ -19536,6 +19653,7 @@
      "pin_mv_from": -440,
      "pin_mv_to": -466
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1953,
@@ -19790,6 +19908,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1953,
@@ -19946,6 +20065,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1953,
@@ -20123,6 +20243,7 @@
      "pin_mv_from": 11.0,
      "pin_mv_to": 8.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1236,
@@ -20395,6 +20516,7 @@
      "pin_rlm_tix": 22,
      "pin_rlm_ratio": 1.23
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1236,
@@ -20673,6 +20795,7 @@
      "pin_rlm_tix": 5,
      "pin_rlm_ratio": 2.8
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1236,
@@ -20990,6 +21113,7 @@
      "pin_mv_from": 27.5,
      "pin_mv_to": 23.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1236,
@@ -21159,6 +21283,7 @@
      "pin_mv_from": 16.5,
      "pin_mv_to": 14.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1236,
@@ -21356,6 +21481,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -3.0
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2241,
@@ -21619,6 +21745,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 44.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2241,
@@ -21877,6 +22004,7 @@
      "pin_mv_from": -146,
      "pin_mv_to": -178
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2241,
@@ -22132,6 +22260,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2241,
@@ -22288,6 +22417,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 35.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2241,
@@ -22478,6 +22608,7 @@
      "pin_mv_from": 6.5,
      "pin_mv_to": 6.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1635,
@@ -22745,6 +22876,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1635,
@@ -22978,6 +23110,7 @@
      "pin_rlm_tix": 7,
      "pin_rlm_ratio": 4.43
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1635,
@@ -23278,6 +23411,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1635,
@@ -23432,6 +23566,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 1635,
@@ -23621,6 +23756,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 3.0
     },
+    "close_age_min": 127.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2443,
@@ -23881,6 +24017,7 @@
      "pin_rlm_tix": 35,
      "pin_rlm_ratio": 1.23
     },
+    "close_age_min": 127.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2443,
@@ -24155,6 +24292,7 @@
      "pin_mv_from": -157,
      "pin_mv_to": -185
     },
+    "close_age_min": 127.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2443,
@@ -24400,6 +24538,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 127.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2443,
@@ -24551,6 +24690,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 127.0,
     "early": {
      "t": "2026-11-03T1243Z",
      "nb": 2443,
@@ -24717,6 +24857,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 43.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 4215,
@@ -24951,6 +25092,7 @@
      "pin_mv_from": 43.0,
      "pin_mv_to": 40.5
     },
+    "close_age_min": 43.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 4215,
@@ -25181,6 +25323,7 @@
      "pin_rlm_tix": 24,
      "pin_rlm_ratio": 2.08
     },
+    "close_age_min": 43.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 4215,
@@ -25464,6 +25607,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 43.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 4215,
@@ -25602,6 +25746,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 43.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 4215,
@@ -25763,6 +25908,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 3362,
@@ -26005,6 +26151,7 @@
      "pin_mv_from": 50.5,
      "pin_mv_to": 51.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 3362,
@@ -26239,6 +26386,7 @@
      "pin_mv_from": 128,
      "pin_mv_to": 129
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 3362,
@@ -26479,6 +26627,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 3362,
@@ -26598,6 +26747,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 3362,
@@ -26768,6 +26918,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 4.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2433,
@@ -27020,6 +27171,7 @@
      "pin_mv_from": 39.5,
      "pin_mv_to": 41.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2433,
@@ -27251,6 +27403,7 @@
      "pin_mv_from": 184,
      "pin_mv_to": 163
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2433,
@@ -27486,6 +27639,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2433,
@@ -27632,6 +27786,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2433,
@@ -27785,6 +27940,7 @@
      "pin_mv_from": -9.5,
      "pin_mv_to": -10.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2584,
@@ -28022,6 +28178,7 @@
      "pin_mv_from": 45.5,
      "pin_mv_to": 45.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2584,
@@ -28254,6 +28411,7 @@
      "pin_mv_from": -454,
      "pin_mv_to": -520
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2584,
@@ -28490,6 +28648,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2584,
@@ -28626,6 +28785,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2584,
@@ -28808,6 +28968,7 @@
      "pin_mv_from": 5.5,
      "pin_mv_to": 3.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2075,
@@ -29030,6 +29191,7 @@
      "pin_mv_from": 40.0,
      "pin_mv_to": 42.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2075,
@@ -29267,6 +29429,7 @@
      "pin_rlm_tix": 19,
      "pin_rlm_ratio": 1.84
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2075,
@@ -29501,6 +29664,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2075,
@@ -29611,6 +29775,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2075,
@@ -29773,6 +29938,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -4.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1767,
@@ -30005,6 +30171,7 @@
      "pin_mv_from": 42.5,
      "pin_mv_to": 38.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1767,
@@ -30251,6 +30418,7 @@
      "pin_mv_from": -134,
      "pin_mv_to": -207
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1767,
@@ -30490,6 +30658,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1767,
@@ -30628,6 +30797,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1767,
@@ -30818,6 +30988,7 @@
      "pin_mv_from": -7.5,
      "pin_mv_to": -8.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2160,
@@ -31077,6 +31248,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 51.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2160,
@@ -31260,6 +31432,7 @@
      "pin_mv_from": -429,
      "pin_mv_to": -460
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2160,
@@ -31446,6 +31619,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2160,
@@ -31551,6 +31725,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2160,
@@ -31699,6 +31874,7 @@
      "pin_mv_from": 1.0,
      "pin_mv_to": -1.0
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2221,
@@ -31988,6 +32164,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 48.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2221,
@@ -32212,6 +32389,7 @@
      "pin_mv_from": 111,
      "pin_mv_to": -104
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2221,
@@ -32437,6 +32615,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2221,
@@ -32580,6 +32759,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2221,
@@ -32743,6 +32923,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 3.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2640,
@@ -32957,6 +33138,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2640,
@@ -33196,6 +33378,7 @@
      "pin_rlm_tix": 4,
      "pin_rlm_ratio": 2.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2640,
@@ -33487,6 +33670,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2640,
@@ -33623,6 +33807,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 25.5
     },
+    "close_age_min": 60.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2640,
@@ -33798,6 +33983,7 @@
      "pin_mv_from": -7.5,
      "pin_mv_to": -10.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2781,
@@ -34062,6 +34248,7 @@
      "pin_mv_from": 45.0,
      "pin_mv_to": 38.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2781,
@@ -34319,6 +34506,7 @@
      "pin_mv_from": -371,
      "pin_mv_to": -464
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2781,
@@ -34538,6 +34726,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2781,
@@ -34687,6 +34876,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2781,
@@ -34864,6 +35054,7 @@
      "pin_mv_from": -3.5,
      "pin_mv_to": -6.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2382,
@@ -35093,6 +35284,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 40.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2382,
@@ -35327,6 +35519,7 @@
      "pin_mv_from": -175,
      "pin_mv_to": -282
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2382,
@@ -35554,6 +35747,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2382,
@@ -35700,6 +35894,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2382,
@@ -35851,6 +36046,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 4.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2852,
@@ -36081,6 +36277,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 56.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2852,
@@ -36310,6 +36507,7 @@
      "pin_rlm_tix": 7,
      "pin_rlm_ratio": 1.71
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2852,
@@ -36576,6 +36774,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2852,
@@ -36692,6 +36891,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2852,
@@ -36837,6 +37037,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -3.5
     },
+    "close_age_min": 162.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2473,
@@ -37045,6 +37246,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 50.0
     },
+    "close_age_min": 162.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2473,
@@ -37270,6 +37472,7 @@
      "pin_mv_from": 166,
      "pin_mv_to": 165
     },
+    "close_age_min": 162.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2473,
@@ -37488,6 +37691,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 162.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2473,
@@ -37607,6 +37811,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 162.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 2473,
@@ -37783,6 +37988,7 @@
      "pin_mv_from": -3.5,
      "pin_mv_to": -4.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1736,
@@ -38072,6 +38278,7 @@
      "pin_mv_from": 38.5,
      "pin_mv_to": 39.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1736,
@@ -38302,6 +38509,7 @@
      "pin_mv_from": -198,
      "pin_mv_to": -214
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1736,
@@ -38565,6 +38773,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1736,
@@ -38711,6 +38920,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-10T1040Z",
      "nb": 1736,
@@ -38869,6 +39079,7 @@
      "pin_mv_from": -10.5,
      "pin_mv_to": -13.0
     },
+    "close_age_min": 4.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 3094,
@@ -39115,6 +39326,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 44.0
     },
+    "close_age_min": 4.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 3094,
@@ -39334,6 +39546,7 @@
      "pin_mv_from": -547,
      "pin_mv_to": -688
     },
+    "close_age_min": 4.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 3094,
@@ -39577,6 +39790,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 4.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 3094,
@@ -39711,6 +39925,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 4.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 3094,
@@ -39870,6 +40085,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -8.0
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2670,
@@ -40121,6 +40337,7 @@
      "pin_mv_from": 53.5,
      "pin_mv_to": 54.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2670,
@@ -40347,6 +40564,7 @@
      "pin_mv_from": -378,
      "pin_mv_to": -380
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2670,
@@ -40592,6 +40810,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 31.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2670,
@@ -40709,6 +40928,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2670,
@@ -40888,6 +41108,7 @@
      "pin_rlm_tix": 20,
      "pin_rlm_ratio": 1.2
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2489,
@@ -41147,6 +41368,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 48.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2489,
@@ -41355,6 +41577,7 @@
      "pin_mv_from": 213,
      "pin_mv_to": 177
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2489,
@@ -41611,6 +41834,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2489,
@@ -41728,6 +41952,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2489,
@@ -41894,6 +42119,7 @@
      "pin_mv_from": 16.0,
      "pin_mv_to": 14.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1580,
@@ -42140,6 +42366,7 @@
      "pin_mv_from": 41.0,
      "pin_mv_to": 40.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1580,
@@ -42396,6 +42623,7 @@
      "pin_rlm_tix": 2,
      "pin_rlm_ratio": 17.0
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1580,
@@ -42643,6 +42871,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1580,
@@ -42772,6 +43001,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 12.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1580,
@@ -42920,6 +43150,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -17.0
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1888,
@@ -43198,6 +43429,7 @@
      "pin_mv_from": 47.0,
      "pin_mv_to": 44.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1888,
@@ -43450,6 +43682,7 @@
      "pin_mv_from": -1438,
      "pin_mv_to": -1520
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1888,
@@ -43686,6 +43919,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 31.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1888,
@@ -43827,6 +44061,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 14.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1888,
@@ -43984,6 +44219,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1317,
@@ -44186,6 +44422,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 44.0
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1317,
@@ -44394,6 +44631,7 @@
      "pin_rlm_tix": 18,
      "pin_rlm_ratio": 1.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1317,
@@ -44617,6 +44855,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1317,
@@ -44735,6 +44974,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1317,
@@ -44873,6 +45113,7 @@
      "pin_mv_from": -10.0,
      "pin_mv_to": -11.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2519,
@@ -45111,6 +45352,7 @@
      "pin_mv_from": 48.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2519,
@@ -45315,6 +45557,7 @@
      "pin_mv_from": -500,
      "pin_mv_to": -651
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2519,
@@ -45551,6 +45794,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 29.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2519,
@@ -45690,6 +45934,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2519,
@@ -45876,6 +46121,7 @@
      "pin_mv_from": 4.5,
      "pin_mv_to": 3.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1711,
@@ -46096,6 +46342,7 @@
      "pin_mv_from": 38.5,
      "pin_mv_to": 37.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1711,
@@ -46328,6 +46575,7 @@
      "pin_mv_from": 190,
      "pin_mv_to": 179
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1711,
@@ -46536,6 +46784,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1711,
@@ -46653,6 +46902,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 66.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1711,
@@ -46815,6 +47065,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1252,
@@ -47017,6 +47268,7 @@
      "pin_mv_from": 40.0,
      "pin_mv_to": 43.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1252,
@@ -47228,6 +47480,7 @@
      "pin_mv_from": -158,
      "pin_mv_to": -166
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1252,
@@ -47445,6 +47698,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1252,
@@ -47566,6 +47820,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1252,
@@ -47714,6 +47969,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 6.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2251,
@@ -47989,6 +48245,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 44.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2251,
@@ -48218,6 +48475,7 @@
      "pin_mv_from": -263,
      "pin_mv_to": -265
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2251,
@@ -48435,6 +48693,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2251,
@@ -48569,6 +48828,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2251,
@@ -48717,6 +48977,7 @@
      "pin_mv_from": -9.0,
      "pin_mv_to": -11.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1898,
@@ -48946,6 +49207,7 @@
      "pin_mv_from": 40.0,
      "pin_mv_to": 41.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1898,
@@ -49177,6 +49439,7 @@
      "pin_mv_from": -468,
      "pin_mv_to": -551
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1898,
@@ -49420,6 +49683,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1898,
@@ -49562,6 +49826,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 14.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1898,
@@ -49717,6 +49982,7 @@
      "pin_mv_from": -3.0,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 8.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2539,
@@ -49964,6 +50230,7 @@
      "pin_mv_from": 45.5,
      "pin_mv_to": 45.0
     },
+    "close_age_min": 8.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2539,
@@ -50199,6 +50466,7 @@
      "pin_mv_from": -165,
      "pin_mv_to": -216
     },
+    "close_age_min": 8.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2539,
@@ -50429,6 +50697,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 8.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2539,
@@ -50546,6 +50815,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 8.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 2539,
@@ -50715,6 +50985,7 @@
      "pin_mv_from": -5.5,
      "pin_mv_to": -6.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1903,
@@ -50968,6 +51239,7 @@
      "pin_mv_from": 53.0,
      "pin_mv_to": 54.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1903,
@@ -51199,6 +51471,7 @@
      "pin_mv_from": -244,
      "pin_mv_to": -281
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1903,
@@ -51425,6 +51698,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1903,
@@ -51540,6 +51814,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 29.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-17T0845Z",
      "nb": 1903,
@@ -51709,6 +51984,7 @@
      "pin_mv_from": 3.0,
      "pin_mv_to": 2.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 7724,
@@ -51933,6 +52209,7 @@
      "pin_mv_from": 45.5,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 7724,
@@ -52156,6 +52433,7 @@
      "pin_rlm_tix": 35,
      "pin_rlm_ratio": 1.4
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 7724,
@@ -52419,6 +52697,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 7724,
@@ -52564,6 +52843,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 7724,
@@ -52735,6 +53015,7 @@
      "pin_mv_from": 2.5,
      "pin_mv_to": 1.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8088,
@@ -52956,6 +53237,7 @@
      "pin_mv_from": 55.5,
      "pin_mv_to": 56.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8088,
@@ -53168,6 +53450,7 @@
      "pin_mv_from": 119,
      "pin_mv_to": -101
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8088,
@@ -53381,6 +53664,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8088,
@@ -53515,6 +53799,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8088,
@@ -53655,6 +53940,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -8.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 5159,
@@ -53867,6 +54153,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 49.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 5159,
@@ -54070,6 +54357,7 @@
      "pin_mv_from": -416,
      "pin_mv_to": -424
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 5159,
@@ -54292,6 +54580,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 5159,
@@ -54426,6 +54715,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 5159,
@@ -54574,6 +54864,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8734,
@@ -54806,6 +55097,7 @@
      "pin_mv_from": 50.0,
      "pin_mv_to": 46.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8734,
@@ -55040,6 +55332,7 @@
      "pin_mv_from": -145,
      "pin_mv_to": -159
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8734,
@@ -55263,6 +55556,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8734,
@@ -55410,6 +55704,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 8734,
@@ -55578,6 +55873,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -4.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 4806,
@@ -55802,6 +56098,7 @@
      "pin_mv_from": 38.0,
      "pin_mv_to": 37.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 4806,
@@ -56051,6 +56348,7 @@
      "pin_mv_from": -142,
      "pin_mv_to": -233
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 4806,
@@ -56303,6 +56601,7 @@
      "pin_mv_from": 18.5,
      "pin_mv_to": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 4806,
@@ -56456,6 +56755,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 4806,
@@ -56641,6 +56941,7 @@
      "pin_rlm_tix": 13,
      "pin_rlm_ratio": 1.31
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1196,
@@ -56906,6 +57207,7 @@
      "pin_mv_from": 50.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1196,
@@ -57120,6 +57422,7 @@
      "pin_mv_from": 421,
      "pin_mv_to": 348
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1196,
@@ -57343,6 +57646,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1196,
@@ -57466,6 +57770,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1196,
@@ -57621,6 +57926,7 @@
      "pin_mv_from": -3.5,
      "pin_mv_to": -6.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1252,
@@ -57845,6 +58151,7 @@
      "pin_mv_from": 41.0,
      "pin_mv_to": 40.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1252,
@@ -58080,6 +58387,7 @@
      "pin_mv_from": -197,
      "pin_mv_to": -286
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1252,
@@ -58287,6 +58595,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1252,
@@ -58429,6 +58738,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1252,
@@ -58568,6 +58878,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -6.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1671,
@@ -58748,6 +59059,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 48.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1671,
@@ -58965,6 +59277,7 @@
      "pin_rlm_tix": 8,
      "pin_rlm_ratio": 1.25
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1671,
@@ -59218,6 +59531,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1671,
@@ -59357,6 +59671,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1671,
@@ -59528,6 +59843,7 @@
      "pin_mv_from": 7.0,
      "pin_mv_to": 6.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1898,
@@ -59785,6 +60101,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 41.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1898,
@@ -59996,6 +60313,7 @@
      "pin_mv_from": 261,
      "pin_mv_to": 259
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1898,
@@ -60199,6 +60517,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1898,
@@ -60331,6 +60650,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1898,
@@ -60516,6 +60836,7 @@
      "pin_rlm_tix": 26,
      "pin_rlm_ratio": 1.35
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1645,
@@ -60794,6 +61115,7 @@
      "pin_mv_from": 42.0,
      "pin_mv_to": 41.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1645,
@@ -61049,6 +61371,7 @@
      "pin_mv_from": 253,
      "pin_mv_to": 175
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1645,
@@ -61277,6 +61600,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1645,
@@ -61411,6 +61735,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1645,
@@ -61583,6 +61908,7 @@
      "pin_mv_from": 14.5,
      "pin_mv_to": 13.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1423,
@@ -61791,6 +62117,7 @@
      "pin_bounce": 2.5,
      "pin_extreme": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1423,
@@ -61983,6 +62310,7 @@
      "pin_rlm_tix": 3,
      "pin_rlm_ratio": 1.33
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1423,
@@ -62206,6 +62534,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 31.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1423,
@@ -62319,6 +62648,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 15.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1423,
@@ -62466,6 +62796,7 @@
      "pin_mv_from": 1.0,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1570,
@@ -62664,6 +62995,7 @@
      "pin_mv_from": 35.5,
      "pin_mv_to": 36.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1570,
@@ -62855,6 +63187,7 @@
      "pin_mv_from": -104,
      "pin_mv_to": -179
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1570,
@@ -63060,6 +63393,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1570,
@@ -63183,6 +63517,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1570,
@@ -63345,6 +63680,7 @@
      "pin_mv_from": 7.5,
      "pin_mv_to": 6.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 757,
@@ -63511,6 +63847,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 41.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 757,
@@ -63710,6 +64047,7 @@
      "pin_rlm_tix": 4,
      "pin_rlm_ratio": 1.25
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 757,
@@ -63957,6 +64295,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 757,
@@ -64075,6 +64414,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 757,
@@ -64224,6 +64564,7 @@
      "pin_mv_from": 3.0,
      "pin_mv_to": -1.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2191,
@@ -64478,6 +64819,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 40.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2191,
@@ -64721,6 +65063,7 @@
      "pin_rlm_tix": 34,
      "pin_rlm_ratio": 1.44
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2191,
@@ -64964,6 +65307,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2191,
@@ -65098,6 +65442,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2191,
@@ -65270,6 +65615,7 @@
      "pin_mv_from": -4.5,
      "pin_mv_to": -6.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1555,
@@ -65488,6 +65834,7 @@
      "pin_rlm_tix": 22,
      "pin_rlm_ratio": 1.23
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1555,
@@ -65748,6 +66095,7 @@
      "pin_mv_from": -226,
      "pin_mv_to": -293
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1555,
@@ -65979,6 +66327,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1555,
@@ -66113,6 +66462,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 1555,
@@ -66283,6 +66633,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2019,
@@ -66533,6 +66884,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 43.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2019,
@@ -66741,6 +67093,7 @@
      "pin_mv_from": -148,
      "pin_mv_to": -187
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2019,
@@ -66970,6 +67323,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2019,
@@ -67104,6 +67458,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-11-24T0857Z",
      "nb": 2019,
@@ -67261,6 +67616,7 @@
      "pin_mv_from": 1.5,
      "pin_mv_to": -1.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 5492,
@@ -67514,6 +67870,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 43.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 5492,
@@ -67738,6 +68095,7 @@
      "pin_mv_from": 109,
      "pin_mv_to": -115
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 5492,
@@ -67997,6 +68355,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 5492,
@@ -68135,6 +68494,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 5492,
@@ -68321,6 +68681,7 @@
      "pin_rlm_tix": 25,
      "pin_rlm_ratio": 1.44
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1312,
@@ -68586,6 +68947,7 @@
      "pin_mv_from": 40.5,
      "pin_mv_to": 41.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1312,
@@ -68788,6 +69150,7 @@
      "pin_mv_from": 280,
      "pin_mv_to": 228
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1312,
@@ -68998,6 +69361,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1312,
@@ -69108,6 +69472,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1312,
@@ -69282,6 +69647,7 @@
      "pin_rlm_tix": 26,
      "pin_rlm_ratio": 1.38
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1736,
@@ -69563,6 +69929,7 @@
      "pin_rlm_tix": 33,
      "pin_rlm_ratio": 1.39
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1736,
@@ -69805,6 +70172,7 @@
      "pin_rlm_tix": 5,
      "pin_rlm_ratio": 1.4
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1736,
@@ -70083,6 +70451,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1736,
@@ -70221,6 +70590,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1736,
@@ -70401,6 +70771,7 @@
      "pin_rlm_tix": 35,
      "pin_rlm_ratio": 1.2
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 4215,
@@ -70675,6 +71046,7 @@
      "pin_rlm_tix": 40,
      "pin_rlm_ratio": 1.52
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 4215,
@@ -70956,6 +71328,7 @@
      "pin_mv_from": 324,
      "pin_mv_to": 287
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 4215,
@@ -71233,6 +71606,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 4215,
@@ -71384,6 +71758,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 25.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 4215,
@@ -71554,6 +71929,7 @@
      "pin_mv_from": -4.5,
      "pin_mv_to": -6.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2913,
@@ -71817,6 +72193,7 @@
      "pin_mv_from": 51.5,
      "pin_mv_to": 55.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2913,
@@ -72043,6 +72420,7 @@
      "pin_mv_from": -226,
      "pin_mv_to": -288
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2913,
@@ -72262,6 +72640,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2913,
@@ -72400,6 +72779,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2913,
@@ -72570,6 +72950,7 @@
      "pin_mv_from": 4.0,
      "pin_mv_to": 3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2716,
@@ -72826,6 +73207,7 @@
      "pin_rlm_tix": 26,
      "pin_rlm_ratio": 1.31
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2716,
@@ -73127,6 +73509,7 @@
      "pin_rlm_tix": 17,
      "pin_rlm_ratio": 1.35
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2716,
@@ -73410,6 +73793,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2716,
@@ -73561,6 +73945,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2716,
@@ -73737,6 +74122,7 @@
      "pin_mv_from": -6.0,
      "pin_mv_to": -7.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1943,
@@ -73972,6 +74358,7 @@
      "pin_mv_from": 46.0,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1943,
@@ -74191,6 +74578,7 @@
      "pin_mv_from": -270,
      "pin_mv_to": -312
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1943,
@@ -74402,6 +74790,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1943,
@@ -74545,6 +74934,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1943,
@@ -74721,6 +75111,7 @@
      "pin_rlm_tix": 14,
      "pin_rlm_ratio": 1.43
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1767,
@@ -74978,6 +75369,7 @@
      "pin_mv_from": 45.0,
      "pin_mv_to": 45.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1767,
@@ -75222,6 +75614,7 @@
      "pin_mv_from": -291,
      "pin_mv_to": -283
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1767,
@@ -75465,6 +75858,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1767,
@@ -75603,6 +75997,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1767,
@@ -75756,6 +76151,7 @@
      "pin_mv_from": -15.0,
      "pin_mv_to": -17.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1413,
@@ -75988,6 +76384,7 @@
      "pin_mv_from": 38.5,
      "pin_mv_to": 37.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1413,
@@ -76217,6 +76614,7 @@
      "pin_mv_from": -1200,
      "pin_mv_to": -1393
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1413,
@@ -76467,6 +76865,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1413,
@@ -76616,6 +77015,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 10.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1413,
@@ -76792,6 +77192,7 @@
      "pin_mv_from": -3.5,
      "pin_mv_to": -4.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1156,
@@ -77030,6 +77431,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 38.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1156,
@@ -77263,6 +77665,7 @@
      "pin_mv_from": -185,
      "pin_mv_to": -210
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1156,
@@ -77504,6 +77907,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1156,
@@ -77645,6 +78049,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1156,
@@ -77823,6 +78228,7 @@
      "pin_mv_from": 10.5,
      "pin_mv_to": 8.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2413,
@@ -78083,6 +78489,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 43.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2413,
@@ -78313,6 +78720,7 @@
      "pin_mv_from": 401,
      "pin_mv_to": 332
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2413,
@@ -78599,6 +79007,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2413,
@@ -78748,6 +79157,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2413,
@@ -78926,6 +79336,7 @@
      "pin_mv_from": -6.5,
      "pin_mv_to": -7.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1514,
@@ -79148,6 +79559,7 @@
      "pin_mv_from": 43.0,
      "pin_mv_to": 45.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1514,
@@ -79360,6 +79772,7 @@
      "pin_mv_from": -282,
      "pin_mv_to": -289
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1514,
@@ -79569,6 +79982,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1514,
@@ -79696,6 +80110,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1514,
@@ -79857,6 +80272,7 @@
      "pin_mv_from": 3.0,
      "pin_mv_to": 2.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2075,
@@ -80080,6 +80496,7 @@
      "pin_rlm_tix": 28,
      "pin_rlm_ratio": 1.25
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2075,
@@ -80353,6 +80770,7 @@
      "pin_mv_from": 145,
      "pin_mv_to": 108
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2075,
@@ -80596,6 +81014,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2075,
@@ -80734,6 +81153,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 2075,
@@ -80916,6 +81336,7 @@
      "pin_mv_from": 6.5,
      "pin_mv_to": 6.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1762,
@@ -81136,6 +81557,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 51.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1762,
@@ -81335,6 +81757,7 @@
      "pin_rlm_tix": 20,
      "pin_rlm_ratio": 2.9
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1762,
@@ -81617,6 +82040,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 29.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1762,
@@ -81763,6 +82187,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-01T1001Z",
      "nb": 1762,
@@ -81921,6 +82346,7 @@
      "pin_mv_from": 5.0,
      "pin_mv_to": 4.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3266,
@@ -82152,6 +82578,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 38.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3266,
@@ -82354,6 +82781,7 @@
      "pin_rlm_tix": 16,
      "pin_rlm_ratio": 1.56
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3266,
@@ -82580,6 +83008,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3266,
@@ -82696,6 +83125,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3266,
@@ -82864,6 +83294,7 @@
      "pin_rlm_tix": 23,
      "pin_rlm_ratio": 1.22
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3917,
@@ -83179,6 +83610,7 @@
      "pin_mv_from": 41.5,
      "pin_mv_to": 43.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3917,
@@ -83433,6 +83865,7 @@
      "pin_mv_from": 167,
      "pin_mv_to": 152
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3917,
@@ -83652,6 +84085,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3917,
@@ -83803,6 +84237,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3917,
@@ -83969,6 +84404,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 2.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1348,
@@ -84203,6 +84639,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 45.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1348,
@@ -84455,6 +84892,7 @@
      "pin_mv_from": 138,
      "pin_mv_to": 135
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1348,
@@ -84706,6 +85144,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1348,
@@ -84844,6 +85283,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1348,
@@ -85000,6 +85440,7 @@
      "pin_mv_from": -2.0,
      "pin_mv_to": -2.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1443,
@@ -85226,6 +85667,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 43.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1443,
@@ -85410,6 +85852,7 @@
      "pin_mv_from": -128,
      "pin_mv_to": -130
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1443,
@@ -85646,6 +86089,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1443,
@@ -85762,6 +86206,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1443,
@@ -85910,6 +86355,7 @@
      "pin_bounce": 1.5,
      "pin_extreme": -10.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2665,
@@ -86168,6 +86614,7 @@
      "pin_mv_from": 54.5,
      "pin_mv_to": 53.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2665,
@@ -86402,6 +86849,7 @@
      "pin_mv_from": 396,
      "pin_mv_to": 348
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2665,
@@ -86635,6 +87083,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 32.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2665,
@@ -86756,6 +87205,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2665,
@@ -86925,6 +87375,7 @@
      "pin_mv_from": -5.5,
      "pin_mv_to": -6.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1539,
@@ -87161,6 +87612,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 45.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1539,
@@ -87383,6 +87835,7 @@
      "pin_mv_from": -245,
      "pin_mv_to": -274
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1539,
@@ -87606,6 +88059,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1539,
@@ -87744,6 +88198,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1539,
@@ -87916,6 +88371,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": -3.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3079,
@@ -88179,6 +88635,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 41.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3079,
@@ -88432,6 +88889,7 @@
      "pin_rlm_tix": 11,
      "pin_rlm_ratio": 1.27
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3079,
@@ -88715,6 +89173,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3079,
@@ -88864,6 +89323,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3079,
@@ -89042,6 +89502,7 @@
      "pin_mv_from": -16.5,
      "pin_mv_to": -17.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1706,
@@ -89312,6 +89773,7 @@
      "pin_rlm_tix": 24,
      "pin_rlm_ratio": 1.62
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1706,
@@ -89592,6 +90054,7 @@
      "pin_rlm_tix": 2,
      "pin_rlm_ratio": 6.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1706,
@@ -89873,6 +90336,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 12.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1706,
@@ -89994,6 +90458,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1706,
@@ -90183,6 +90648,7 @@
      "pin_mv_from": 4.0,
      "pin_mv_to": 3.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1529,
@@ -90452,6 +90918,7 @@
      "pin_mv_from": 36.5,
      "pin_mv_to": 37.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1529,
@@ -90694,6 +91161,7 @@
      "pin_rlm_tix": 9,
      "pin_rlm_ratio": 2.22
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1529,
@@ -90965,6 +91433,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1529,
@@ -91103,6 +91572,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 15.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1529,
@@ -91273,6 +91743,7 @@
      "pin_mv_from": -1.0,
      "pin_mv_to": -2.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3110,
@@ -91521,6 +91992,7 @@
      "pin_mv_from": 48.0,
      "pin_mv_to": 50.0
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3110,
@@ -91767,6 +92239,7 @@
      "pin_mv_from": 125,
      "pin_mv_to": 109
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3110,
@@ -92030,6 +92503,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3110,
@@ -92166,6 +92640,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 3110,
@@ -92351,6 +92826,7 @@
      "pin_rlm_tix": 28,
      "pin_rlm_ratio": 1.32
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1307,
@@ -92653,6 +93129,7 @@
      "pin_mv_from": 44.0,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1307,
@@ -92920,6 +93397,7 @@
      "pin_rlm_tix": 8,
      "pin_rlm_ratio": 3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1307,
@@ -93182,6 +93660,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1307,
@@ -93301,6 +93780,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1307,
@@ -93476,6 +93956,7 @@
      "pin_mv_from": -4.0,
      "pin_mv_to": -5.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2231,
@@ -93711,6 +94192,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 46.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2231,
@@ -93931,6 +94413,7 @@
      "pin_mv_from": -201,
      "pin_mv_to": -234
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2231,
@@ -94185,6 +94668,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2231,
@@ -94304,6 +94788,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2231,
@@ -94482,6 +94967,7 @@
      "pin_mv_from": -7.0,
      "pin_mv_to": -10.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1135,
@@ -94704,6 +95190,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 39.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1135,
@@ -94933,6 +95420,7 @@
      "pin_mv_from": -342,
      "pin_mv_to": -448
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1135,
@@ -95152,6 +95640,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1135,
@@ -95274,6 +95763,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1135,
@@ -95405,6 +95895,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 2.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2181,
@@ -95589,6 +96080,7 @@
      "pin_mv_from": 49.5,
      "pin_mv_to": 51.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2181,
@@ -95792,6 +96284,7 @@
      "pin_mv_from": -148,
      "pin_mv_to": -151
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2181,
@@ -96030,6 +96523,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2181,
@@ -96149,6 +96643,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 2181,
@@ -96331,6 +96826,7 @@
      "pin_mv_from": 6.5,
      "pin_mv_to": 6.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1676,
@@ -96603,6 +97099,7 @@
      "pin_rlm_tix": 34,
      "pin_rlm_ratio": 1.38
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1676,
@@ -96875,6 +97372,7 @@
      "pin_rlm_tix": 15,
      "pin_rlm_ratio": 2.67
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1676,
@@ -97152,6 +97650,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1676,
@@ -97290,6 +97789,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-08T0932Z",
      "nb": 1676,
@@ -97474,6 +97974,7 @@
      "pin_rlm_tix": 22,
      "pin_rlm_ratio": 1.45
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 4720,
@@ -97774,6 +98275,7 @@
      "pin_mv_from": 47.5,
      "pin_mv_to": 50.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 4720,
@@ -98021,6 +98523,7 @@
      "pin_rlm_tix": 5,
      "pin_rlm_ratio": 3.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 4720,
@@ -98308,6 +98811,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 4720,
@@ -98454,6 +98958,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 4720,
@@ -98605,6 +99110,7 @@
      "pin_mv_from": -9.5,
      "pin_mv_to": -11.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2847,
@@ -98854,6 +99360,7 @@
      "pin_mv_from": 39.5,
      "pin_mv_to": 40.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2847,
@@ -99054,6 +99561,7 @@
      "pin_mv_from": -460,
      "pin_mv_to": -526
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2847,
@@ -99320,6 +99828,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 14.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2847,
@@ -99463,6 +99972,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2847,
@@ -99654,6 +100164,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 3705,
@@ -99890,6 +100401,7 @@
      "pin_mv_from": 54.5,
      "pin_mv_to": 55.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 3705,
@@ -100135,6 +100647,7 @@
      "pin_mv_from": -143,
      "pin_mv_to": -181
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 3705,
@@ -100368,6 +100881,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 3705,
@@ -100509,6 +101023,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 3705,
@@ -100675,6 +101190,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1408,
@@ -100874,6 +101390,7 @@
      "pin_mv_from": 39.0,
      "pin_mv_to": 39.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1408,
@@ -101096,6 +101613,7 @@
      "pin_mv_from": 127,
      "pin_mv_to": 125
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1408,
@@ -101306,6 +101824,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1408,
@@ -101427,6 +101946,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1408,
@@ -101587,6 +102107,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2458,
@@ -101779,6 +102300,7 @@
      "pin_mv_from": 38.0,
      "pin_mv_to": 40.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2458,
@@ -101998,6 +102520,7 @@
      "pin_mv_from": 129,
      "pin_mv_to": 129
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2458,
@@ -102240,6 +102763,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2458,
@@ -102378,6 +102902,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2458,
@@ -102542,6 +103067,7 @@
      "pin_mv_from": -3.0,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2524,
@@ -102752,6 +103278,7 @@
      "pin_mv_from": 52.5,
      "pin_mv_to": 56.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2524,
@@ -102979,6 +103506,7 @@
      "pin_mv_from": -165,
      "pin_mv_to": -204
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2524,
@@ -103202,6 +103730,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2524,
@@ -103343,6 +103872,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2524,
@@ -103515,6 +104045,7 @@
      "pin_mv_from": 6.0,
      "pin_mv_to": 5.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1206,
@@ -103736,6 +104267,7 @@
      "pin_mv_from": 40.5,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1206,
@@ -103957,6 +104489,7 @@
      "pin_mv_from": 229,
      "pin_mv_to": 219
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1206,
@@ -104204,6 +104737,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1206,
@@ -104342,6 +104876,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1206,
@@ -104524,6 +105059,7 @@
      "pin_mv_from": -6.5,
      "pin_mv_to": -7.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1479,
@@ -104739,6 +105275,7 @@
      "pin_mv_from": 44.5,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1479,
@@ -104981,6 +105518,7 @@
      "pin_rlm_tix": 5,
      "pin_rlm_ratio": 1.6
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1479,
@@ -105240,6 +105778,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1479,
@@ -105381,6 +105920,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1479,
@@ -105556,6 +106096,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": -14.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1363,
@@ -105821,6 +106362,7 @@
      "pin_mv_from": 43.5,
      "pin_mv_to": 45.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1363,
@@ -106062,6 +106604,7 @@
      "pin_rlm_tix": 2,
      "pin_rlm_ratio": 3.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1363,
@@ -106293,6 +106836,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1363,
@@ -106444,6 +106988,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 14.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1363,
@@ -106623,6 +107168,7 @@
      "pin_mv_from": 2.5,
      "pin_mv_to": -4.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1792,
@@ -106923,6 +107469,7 @@
      "pin_rlm_tix": 21,
      "pin_rlm_ratio": 1.67
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1792,
@@ -107188,6 +107735,7 @@
      "pin_mv_from": 131,
      "pin_mv_to": -202
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1792,
@@ -107430,6 +107978,7 @@
      "pin_mv_from": 21.5,
      "pin_mv_to": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1792,
@@ -107586,6 +108135,7 @@
      "pin_mv_from": 24.5,
      "pin_mv_to": 17.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1792,
@@ -107771,6 +108321,7 @@
      "pin_mv_from": 2.0,
      "pin_mv_to": 1.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2463,
@@ -108025,6 +108576,7 @@
      "pin_mv_from": 46.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2463,
@@ -108274,6 +108826,7 @@
      "pin_mv_from": -118,
      "pin_mv_to": -132
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2463,
@@ -108520,6 +109073,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2463,
@@ -108661,6 +109215,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2463,
@@ -108841,6 +109396,7 @@
      "pin_mv_from": -3.0,
      "pin_mv_to": -5.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1459,
@@ -109104,6 +109660,7 @@
      "pin_mv_from": 45.5,
      "pin_mv_to": 43.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1459,
@@ -109354,6 +109911,7 @@
      "pin_mv_from": -164,
      "pin_mv_to": -202
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1459,
@@ -109589,6 +110147,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1459,
@@ -109738,6 +110297,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1459,
@@ -109911,6 +110471,7 @@
      "pin_mv_from": 5.5,
      "pin_mv_to": 3.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1797,
@@ -110146,6 +110707,7 @@
      "pin_mv_from": 51.0,
      "pin_mv_to": 51.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1797,
@@ -110363,6 +110925,7 @@
      "pin_mv_from": 214,
      "pin_mv_to": 181
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1797,
@@ -110623,6 +111186,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 28.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1797,
@@ -110764,6 +111328,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1797,
@@ -110939,6 +111504,7 @@
      "pin_mv_from": -5.0,
      "pin_mv_to": -7.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1570,
@@ -111182,6 +111748,7 @@
      "pin_mv_from": 44.0,
      "pin_mv_to": 44.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1570,
@@ -111396,6 +111963,7 @@
      "pin_mv_from": -240,
      "pin_mv_to": -285
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1570,
@@ -111645,6 +112213,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1570,
@@ -111783,6 +112352,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1570,
@@ -111981,6 +112551,7 @@
      "pin_rlm_tix": 24,
      "pin_rlm_ratio": 1.33
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2857,
@@ -112294,6 +112865,7 @@
      "pin_mv_from": 46.0,
      "pin_mv_to": 47.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2857,
@@ -112533,6 +113105,7 @@
      "pin_mv_from": -157,
      "pin_mv_to": -194
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2857,
@@ -112790,6 +113363,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2857,
@@ -112926,6 +113500,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 2857,
@@ -113096,6 +113671,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -10.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1666,
@@ -113336,6 +113912,7 @@
      "pin_rlm_tix": 20,
      "pin_rlm_ratio": 1.55
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1666,
@@ -113609,6 +114186,7 @@
      "pin_rlm_tix": 7,
      "pin_rlm_ratio": 2.43
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1666,
@@ -113843,6 +114421,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1666,
@@ -113964,6 +114543,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 13.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-15T0935Z",
      "nb": 1666,
@@ -114131,6 +114711,7 @@
      "pin_mv_from": 7.5,
      "pin_mv_to": 6.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3766,
@@ -114355,6 +114936,7 @@
      "pin_rlm_tix": 30,
      "pin_rlm_ratio": 1.4
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3766,
@@ -114652,6 +115234,7 @@
      "pin_rlm_tix": 22,
      "pin_rlm_ratio": 1.59
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3766,
@@ -114899,6 +115482,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 13.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3766,
@@ -115020,6 +115604,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3766,
@@ -115183,6 +115768,7 @@
      "pin_mv_from": 4.5,
      "pin_mv_to": 3.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5508,
@@ -115405,6 +115991,7 @@
      "pin_mv_from": 48.5,
      "pin_mv_to": 47.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5508,
@@ -115655,6 +116242,7 @@
      "pin_mv_from": 190,
      "pin_mv_to": 155
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5508,
@@ -115862,6 +116450,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5508,
@@ -116000,6 +116589,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5508,
@@ -116168,6 +116758,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": 3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5876,
@@ -116379,6 +116970,7 @@
      "pin_mv_from": 49.0,
      "pin_mv_to": 52.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5876,
@@ -116609,6 +117201,7 @@
      "pin_mv_from": 164,
      "pin_mv_to": 155
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5876,
@@ -116802,6 +117395,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5876,
@@ -116951,6 +117545,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 26.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 5876,
@@ -117116,6 +117711,7 @@
      "pin_mv_from": 5.0,
      "pin_mv_to": 4.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2973,
@@ -117347,6 +117943,7 @@
      "pin_rlm_tix": 20,
      "pin_rlm_ratio": 1.45
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2973,
@@ -117605,6 +118202,7 @@
      "pin_rlm_tix": 17,
      "pin_rlm_ratio": 2.06
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2973,
@@ -117838,6 +118436,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2973,
@@ -117989,6 +118588,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 17.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2973,
@@ -118168,6 +118768,7 @@
      "pin_mv_from": -7.5,
      "pin_mv_to": -10.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3024,
@@ -118386,6 +118987,7 @@
      "pin_bounce": 1.5,
      "pin_extreme": 52.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3024,
@@ -118609,6 +119211,7 @@
      "pin_mv_from": -351,
      "pin_mv_to": -428
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3024,
@@ -118818,6 +119421,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3024,
@@ -118956,6 +119560,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 30.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3024,
@@ -119121,6 +119726,7 @@
      "pin_mv_from": -7.0,
      "pin_mv_to": -7.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2075,
@@ -119340,6 +119946,7 @@
      "pin_mv_from": 41.5,
      "pin_mv_to": 42.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2075,
@@ -119567,6 +120174,7 @@
      "pin_rlm_tix": 4,
      "pin_rlm_ratio": 1.75
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2075,
@@ -119783,6 +120391,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2075,
@@ -119899,6 +120508,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 16.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2075,
@@ -120036,6 +120646,7 @@
      "pin_bounce": 0.5,
      "pin_extreme": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1065,
@@ -120201,6 +120812,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 41.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1065,
@@ -120388,6 +121000,7 @@
      "pin_rlm_tix": 31,
      "pin_rlm_ratio": 1.55
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1065,
@@ -120587,6 +121200,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1065,
@@ -120701,6 +121315,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1065,
@@ -120842,6 +121457,7 @@
      "pin_mv_from": -2.5,
      "pin_mv_to": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1827,
@@ -121071,6 +121687,7 @@
      "pin_mv_from": 40.5,
      "pin_mv_to": 42.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1827,
@@ -121297,6 +121914,7 @@
      "pin_mv_from": 131,
      "pin_mv_to": 131
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1827,
@@ -121492,6 +122110,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1827,
@@ -121641,6 +122260,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1827,
@@ -121808,6 +122428,7 @@
      "pin_mv_from": -4.0,
      "pin_mv_to": -4.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1024,
@@ -122019,6 +122640,7 @@
      "pin_mv_from": 41.5,
      "pin_mv_to": 43.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1024,
@@ -122226,6 +122848,7 @@
      "pin_mv_from": -212,
      "pin_mv_to": -211
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1024,
@@ -122429,6 +123052,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 18.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1024,
@@ -122565,6 +123189,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 23.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1024,
@@ -122739,6 +123364,7 @@
      "pin_mv_from": -4.5,
      "pin_mv_to": -7.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 908,
@@ -122962,6 +123588,7 @@
      "pin_bounce": 1.0,
      "pin_extreme": 44.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 908,
@@ -123145,6 +123772,7 @@
      "pin_mv_from": -231,
      "pin_mv_to": -353
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 908,
@@ -123366,6 +123994,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 908,
@@ -123517,6 +124146,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 908,
@@ -123678,6 +124308,7 @@
      "pin_mv_from": -3.0,
      "pin_mv_to": -3.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 994,
@@ -123895,6 +124526,7 @@
      "pin_rlm_tix": 30,
      "pin_rlm_ratio": 1.4
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 994,
@@ -124140,6 +124772,7 @@
      "pin_mv_from": -133,
      "pin_mv_to": -173
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 994,
@@ -124363,6 +124996,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 19.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 994,
@@ -124496,6 +125130,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 994,
@@ -124639,6 +125274,7 @@
      "pin_mv_from": -1.0,
      "pin_mv_to": -3.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2438,
@@ -124853,6 +125489,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 43.0
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2438,
@@ -125060,6 +125697,7 @@
      "pin_mv_from": -124,
      "pin_mv_to": -174
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2438,
@@ -125267,6 +125905,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2438,
@@ -125410,6 +126049,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 22.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 2438,
@@ -125563,6 +126203,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": -2.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3115,
@@ -125738,6 +126379,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 51.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3115,
@@ -125933,6 +126575,7 @@
      "pin_mv_from": -135,
      "pin_mv_to": -137
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3115,
@@ -126150,6 +126793,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3115,
@@ -126293,6 +126937,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 1.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 3115,
@@ -126458,6 +127103,7 @@
      "pin_mv_from": 3.0,
      "pin_mv_to": 2.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1610,
@@ -126659,6 +127305,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 47.0
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1610,
@@ -126890,6 +127537,7 @@
      "pin_rlm_tix": 19,
      "pin_rlm_ratio": 2.74
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1610,
@@ -127107,6 +127755,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 21.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1610,
@@ -127232,6 +127881,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 2.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1610,
@@ -127384,6 +128034,7 @@
      "pin_rlm_tix": 39,
      "pin_rlm_ratio": 1.31
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1549,
@@ -127623,6 +128274,7 @@
      "pin_mv_from": 54.0,
      "pin_mv_to": 56.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1549,
@@ -127843,6 +128495,7 @@
      "pin_rlm_tix": 11,
      "pin_rlm_ratio": 2.18
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1549,
@@ -128096,6 +128749,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 24.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1549,
@@ -128234,6 +128888,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 29.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1549,
@@ -128399,6 +129054,7 @@
      "pin_mv_from": -6.5,
      "pin_mv_to": -7.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1247,
@@ -128623,6 +129279,7 @@
      "pin_mv_from": 49.0,
      "pin_mv_to": 50.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1247,
@@ -128836,6 +129493,7 @@
      "pin_mv_from": -265,
      "pin_mv_to": -315
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1247,
@@ -129060,6 +129718,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 27.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1247,
@@ -129196,6 +129855,7 @@
      "pin_bounce": 0.0,
      "pin_extreme": 20.5
     },
+    "close_age_min": 3.0,
     "early": {
      "t": "2026-12-22T1004Z",
      "nb": 1247,
