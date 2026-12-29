@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 21:11 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 23:07 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -34,10 +34,10 @@ Fetched 2026-12-29 21:11 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Darren Waller | TE | Questionable | questionable |
 | Carolina Panthers | Ikem Ekwonu | OT | Questionable | questionable |
-| Chicago Bears | Kyle Monangai | RB | Doubtful | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. |
+| Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (back) is questionable to return to Friday's game against the Packers. |
-| Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine was limited at Monday's walkthrough due to a knee injury. |
+| Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine (knee) was listed as a limited participant in Tuesday's practice. |
 | Cincinnati Bengals | Dalton Risner | G | Questionable | questionable |
 | Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
@@ -108,6 +108,7 @@ Fetched 2026-12-29 21:11 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kameron Johnson | WR | Injured Reserve | The Buccaneers placed Johnson (ankle) on injured reserve Wednesday. |
 | Tampa Bay Buccaneers | Tristan Wirfs | OT | Injured Reserve | The Buccaneers placed Wirfs (knee) on injured reserve Wednesday. |
 | Tennessee Titans | Wan'Dale Robinson | WR | Injured Reserve | Robinson was spotted in the Titans' locker room Wednesday riding "on a scooter for his right ankle which is in a boot," Turron Davenport of ESPN.com reports. |
+| Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | questionable |
 | Washington Commanders | Treylon Burks | WR | Questionable | Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports. |
