@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-29T07:22Z
+Generated 2026-12-29T07:40Z
 
 ```
 
@@ -35,37 +35,37 @@ Generated 2026-12-29T07:22Z
   LEAN                             0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
 
 #### NFL
--- NFL — distinct plays (first entry per game/market/side; 142 re-quotes folded) --
-  total                            23-26  -5.21u  ROI -10.6%  hit 46.9%  n=49
-  spread                           21-20-2  -0.97u  ROI -2.4%  hit 51.2%  n=41
-  moneyline                        23-29  +1.25u  ROI +2.4%  hit 44.2%  n=52
+-- NFL — distinct plays (first entry per game/market/side; 151 re-quotes folded) --
+  total                            23-27  -6.21u  ROI -12.4%  hit 46.0%  n=50
+  spread                           22-21-2  -1.14u  ROI -2.6%  hit 51.2%  n=43
+  moneyline                        24-30  +0.58u  ROI +1.1%  hit 44.4%  n=54
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30
   player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             65-96-2  -17.60u  ROI -10.9%  hit 40.4%  n=161
-  PIN-GAP                          21-21  -4.06u  ROI -9.7%  hit 50.0%  n=42
-  PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
-  PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
+  LEAN                             66-99-2  -19.77u  ROI -12.0%  hit 40.0%  n=165
+  PIN-GAP                          22-22  -4.17u  ROI -9.5%  hit 50.0%  n=44
+  PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
+  PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
 
 == NFL — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            49-47  -2.79u  ROI -2.9%  hit 51.0%  n=96  (break-even ~52.4%)
-  spread                           37-36-5  -2.15u  ROI -2.9%  hit 50.7%  n=73  (break-even ~52.4%)
-  moneyline                        44-68  -3.64u  ROI -3.3%  hit 39.3%  n=112  (break-even ~varies by price)
+  total                            49-51  -6.79u  ROI -6.8%  hit 49.0%  n=100  (break-even ~52.4%)
+  spread                           39-39-6  -3.42u  ROI -4.4%  hit 50.0%  n=78  (break-even ~52.4%)
+  moneyline                        45-71  -6.30u  ROI -5.4%  hit 38.8%  n=116  (break-even ~varies by price)
   half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30  (break-even ~52.4%)
   player prop                      8-13  -5.85u  ROI -27.8%  hit 38.1%  n=21  (break-even ~52.4%)
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             94-144-5  -23.30u  ROI -9.8%  hit 39.5%  n=238
-  PIN-GAP                          32-29  -2.68u  ROI -4.4%  hit 52.5%  n=61
-  PIN-MOVE                         2-2  -0.12u  ROI -3.0%  hit 50.0%  n=4
-  PUBLIC                           8-8-1  -3.10u  ROI -19.4%  hit 50.0%  n=16
+  LEAN                             95-151-6  -29.46u  ROI -12.0%  hit 38.6%  n=246
+  PIN-GAP                          33-30  -2.79u  ROI -4.4%  hit 52.4%  n=63
+  PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
+  PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
 
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 47
+open: 33
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHS@-moneyline-away             Charleston Southern Buccaneers ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-moneyline-away         CHSO ML +500
   2026-12-28T22:00  LEAN       2026-12-28-cbb-CHSO@ODU-total-over             Over 144.5 (-115)
@@ -82,20 +82,6 @@ open: 47
   2026-12-29T01:00  LEAN       2026-12-28-cbb-WSU@LSU-total-under             Under 152.5 (-110)
   2026-12-29T01:00  LEAN       2026-12-29-cbb-UWF@-moneyline-away             West Florida Argonauts ML +265
   2026-12-29T01:00  LEAN       2026-12-29-cbb-UWF@-total-under                Under 138.5 (-110)
-  2026-12-29T01:15  PIN-GAP    2026-12-22-nfl-NYG@DET-total-over              Over 49.5 (-115)
-  2026-12-29T01:15  PIN-GAP    2026-12-28-nfl-NYG@DET-spread-home             Detroit Lions -6.5 (-112)
-  2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-moneyline-away          New York Giants ML +230
-  2026-12-29T01:15  LEAN       2026-12-22-nfl-NYG@DET-spread-away             New York Giants +5.5 (-105)
-  2026-12-29T01:15  LEAN       2026-12-23-nfl-NYG@DET-moneyline-away          New York Giants ML +225
-  2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-moneyline-away          New York Giants ML +240
-  2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-moneyline-home          Detroit Lions ML -295
-  2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-away             New York Giants +5.5 (+100)
-  2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-away-lean-5.5_100 New York Giants +5.5 (+100)
-  2026-12-29T01:15  LEAN       2026-12-27-nfl-NYG@DET-spread-home             Detroit Lions -5.5 (-120)
-  2026-12-29T01:15  PIN-MOVE   2026-12-27-nfl-NYG@DET-total-over              Over 50.5 (-105)
-  2026-12-29T01:15  PUBLIC     2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105 Over 50.5 (-105)
-  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-spread-away             New York Giants +7 (-115)
-  2026-12-29T01:15  LEAN       2026-12-28-nfl-NYG@DET-total-over              Over 50.5 (-105)
   2026-12-29T01:15  LEAN       2026-12-29-nfl-NYG@DET-prop_recv_yds-over-jameson-williams Jameson Williams Over 64.5 Receiving Yds (-113)
   2026-12-29T02:00  LEAN       2026-12-28-cbb-IW@ARIZ-total-over              Over 151.5 (-110)
   2026-12-29T03:00  LEAN       2026-12-28-cbb-COR@WASH-total-under            Under 159.5 (-110)

@@ -20069,9 +20069,11 @@
   "driver": "pin_gap: Pinnacle 49 -> 50 (limit $3,000, 3 changes, last 1.5h ago); FanDuel 49.5 (-115), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "10-17 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-NYG@DET-spread-home",
@@ -20089,9 +20091,11 @@
   "driver": "pin_gap: Pinnacle -6 -> -7 (limit $50,000, 4 changes, last 0.5h ago); FanDuel -6.5 (-112), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "10-17 (home +7)",
+  "units_pl": 0.893
  },
  {
   "id": "2026-12-22-nfl-NYG@DET-moneyline-away",
@@ -20109,9 +20113,11 @@
   "driver": "\u00a78 4 core follow_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 221",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "10-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-22-nfl-NYG@DET-spread-away",
@@ -20129,9 +20135,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 5.5",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: spread has no forward record"
+  "why_lean": "market gate: spread has no forward record",
+  "final": "10-17 (away -7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-23-nfl-NYG@DET-moneyline-away",
@@ -20149,9 +20157,11 @@
   "driver": "\u00a78 5 core follow_move+pin_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 211",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "market gate: moneyline has no forward record"
+  "why_lean": "market gate: moneyline has no forward record",
+  "final": "10-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-moneyline-away",
@@ -20170,9 +20180,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-moneyline-home",
@@ -20191,9 +20203,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=75% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17",
+  "units_pl": 0.339
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-spread-away",
@@ -20211,9 +20225,11 @@
   "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 6",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": "+0.5",
-  "why_lean": "rule 3 retrace 0.5 (via pin_series); market gate: spread has no forward record"
+  "why_lean": "rule 3 retrace 0.5 (via pin_series); market gate: spread has no forward record",
+  "final": "10-17 (away -7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-spread-away-lean-5.5_100",
@@ -20232,9 +20248,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (away -7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-spread-home",
@@ -20253,9 +20271,11 @@
   "driver": "ranked side given in chat 13:24-13:28 ET at the 12:59 ET price; logged 15:49 ET, before kickoff. ",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (home +7)",
+  "units_pl": 0.833
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-total-over",
@@ -20274,9 +20294,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. pin_move totals, board 17:25Z",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-27-nfl-NYG@DET-total-over-public-50.5_-105",
@@ -20295,9 +20317,11 @@
   "driver": "session 2026-12-27 12:36 ET, user asked for all signal plays listed. >=65% tickets",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-28-nfl-NYG@DET-prop_anytime_td-yes-isaiah-likely",
@@ -20362,9 +20386,11 @@
   "driver": "session card 2026-12-28 16:45 ET. fade_public_65 spread 14-6-1 since 12-13; Pinnacle 7.5",
   "condition": null,
   "units": 0.25,
-  "result": null,
+  "result": "P",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (away -7)",
+  "units_pl": 0.0
  },
  {
   "id": "2026-12-28-nfl-NYG@DET-total-over",
@@ -20383,9 +20409,11 @@
   "driver": "session card 2026-12-28 16:45 ET. pin_move 49->50.5, 48-22; re-given Monday",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": null
+  "why_lean": null,
+  "final": "10-17 (27)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-29-nfl-NYG@DET-2h_total-over",
