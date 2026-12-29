@@ -115,5 +115,18 @@
   "hs": 95,
   "neutral": false,
   "ot": false
+ },
+ "401928847": {
+  "as": 63,
+  "away": "Bryant & Stratton (OH) Bobcats",
+  "away_abbr": "B&SO",
+  "date": "2026-12-29T20:00Z",
+  "h1a": 33,
+  "h1h": 51,
+  "home": "Ohio Bobcats",
+  "home_abbr": "OHIO",
+  "hs": 109,
+  "neutral": false,
+  "ot": false
  }
 }
