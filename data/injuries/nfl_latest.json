@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T15:00:58.718364+00:00",
+ "fetched": "2026-12-29T17:23:53.493836+00:00",
  "n": 800,
  "rows": [
   {
@@ -1623,7 +1623,7 @@
    "player": "Luke Schoonmaker",
    "pos": "TE",
    "status": "Out",
-   "detail": "Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports.",
+   "detail": "Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-28T22:55Z"
   },
   {
@@ -2006,9 +2006,9 @@
    "team": "Detroit Lions",
    "player": "Blake Miller",
    "pos": "OT",
-   "status": "Doubtful",
-   "detail": "doubtful",
-   "date": "2026-12-29T12:07Z"
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-29T15:29Z"
   },
   {
    "team": "Detroit Lions",
@@ -2055,7 +2055,7 @@
    "player": "Brian Branch",
    "pos": "S",
    "status": "Questionable",
-   "detail": "Branch is in concussion protocol, and doctors are \"running studies\" on his torso and back injuries, Jeremy Reisman of PrideOfDetroit.com reports.",
+   "detail": "Branch is in concussion protocol, and doctors are \"running studies\" on his torso and back injuries after he was unable to return to Monday's 17-10 win over the Giants, Jeremy Reisman of PrideOfDetroit.com reports.",
    "date": "2026-12-29T05:30Z"
   },
   {
@@ -2143,7 +2143,7 @@
    "player": "Cedrick Wilson Jr.",
    "pos": "WR",
    "status": "Active",
-   "detail": "The Lions elevated Wilson from the practice squad to the Active/Inactive list Monday.",
+   "detail": "The Lions elevated Wilson from the practice squad for Monday's game against the Giants.",
    "date": "2026-12-28T21:41Z"
   },
   {
@@ -4271,7 +4271,7 @@
    "player": "Drake Maye",
    "pos": "QB",
    "status": "Out",
-   "detail": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.",
+   "detail": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",
    "date": "2026-12-28T17:00Z"
   },
   {
@@ -4604,6 +4604,22 @@
   },
   {
    "team": "New York Giants",
+   "player": "Jameis Winston",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports.",
+   "date": "2026-12-29T16:38Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Doubtful",
+   "detail": "McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports.",
+   "date": "2026-12-29T16:29Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Jon Runyan",
    "pos": "G",
    "status": "Questionable",
@@ -4676,27 +4692,11 @@
   },
   {
    "team": "New York Giants",
-   "player": "Jameis Winston",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit.",
-   "date": "2026-12-29T05:21Z"
-  },
-  {
-   "team": "New York Giants",
    "player": "Isaiah Likely",
    "pos": "TE",
    "status": "Active",
    "detail": "Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss to the Lions on Monday night.",
    "date": "2026-12-29T05:16Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "J.J. McCarthy",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports.",
-   "date": "2026-12-29T05:04Z"
   },
   {
    "team": "New York Giants",
@@ -5046,7 +5046,7 @@
    "team": "Philadelphia Eagles",
    "player": "Jeremiah Trotter Jr.",
    "pos": "LB",
-   "status": "Doubtful",
+   "status": "Out",
    "detail": "Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports.",
    "date": "2026-12-28T19:12Z"
   },
@@ -6204,24 +6204,32 @@
   },
   {
    "team": "Washington Commanders",
-   "player": "Charles Omenihu",
-   "pos": "DE",
+   "player": "Treylon Burks",
+   "pos": "WR",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
+   "detail": "Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports.",
+   "date": "2026-12-29T17:04Z"
   },
   {
    "team": "Washington Commanders",
    "player": "Quan Martin",
    "pos": "S",
-   "status": "Doubtful",
-   "detail": "doubtful",
-   "date": "2026-12-29T12:07Z"
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-29T17:03Z"
   },
   {
    "team": "Washington Commanders",
-   "player": "Treylon Burks",
-   "pos": "WR",
+   "player": "Deatrich Wise Jr.",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-29T16:51Z"
+  },
+  {
+   "team": "Washington Commanders",
+   "player": "Charles Omenihu",
+   "pos": "DE",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-29T12:07Z"
@@ -6353,14 +6361,6 @@
    "status": "Questionable",
    "detail": "Butler (hamstring) is questionable to return to Saturday's game against Minnesota.",
    "date": "2026-12-27T03:33Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Deatrich Wise Jr.",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Wise (shoulder) has been ruled out for the rest of Saturday's game against the Vikings.",
-   "date": "2026-12-27T02:41Z"
   },
   {
    "team": "Washington Commanders",

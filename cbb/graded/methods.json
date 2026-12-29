@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:01Z",
+ "generated": "2026-12-29T17:24Z",
  "graded_games": 2025,
  "methods": [
   {
@@ -7366,25 +7366,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 140.5 (-110)",
-   "methods": [
-    "total:pin_value",
-    "total:with_public_85_100",
-    "total:pin_holding+good_number",
-    "total:pin_holding",
-    "total:public_75",
-    "total:public_65",
-    "total:pin_move",
-    "total:money_moving",
-    "total:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-30T00:00:00.000Z",
    "game": "DRKE@INST",
    "market": "total",
@@ -8132,22 +8113,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "spread",
-   "side": "away",
-   "pick": "Virginia Cavaliers -10.5 (-110)",
-   "methods": [
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:with_public_50_59",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T23:00:00.000Z",
    "game": "SYR@FSU",
    "market": "spread",
@@ -8706,21 +8671,6 @@
     "total:follow_move",
     "total:rlm_quiet",
     "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Virginia Cavaliers ML -580",
-   "methods": [
-    "moneyline:with_public_85_100",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:money_moving"
    ],
    "best_status": "TRIAL"
   },
@@ -10003,19 +9953,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "spread",
-   "side": "home",
-   "pick": "Clemson Tigers +10.5 (-110)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:money_moving",
-    "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T19:00:00.000Z",
    "game": "STNH@DART",
    "market": "spread",
@@ -10160,19 +10097,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 140.5 (-110)",
-   "methods": [
-    "total:fade_public_85_100",
-    "total:fade_public_65",
-    "total:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-29T19:00:00.000Z",
    "game": "STNH@DART",
    "market": "total",
@@ -10306,21 +10230,6 @@
     "moneyline:rlm_quiet",
     "moneyline:rlm_ratio",
     "moneyline:sharp_gap",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-29T17:00:00.000Z",
-   "game": "UVA@CLEM",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Clemson Tigers ML +430",
-   "methods": [
-    "moneyline:justin_fade+line",
-    "moneyline:fade_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
     "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"

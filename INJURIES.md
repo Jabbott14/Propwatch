@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 15:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-29 17:23 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -8,10 +8,10 @@ Fetched 2026-12-29 15:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.)
 - Miami Dolphins: **Malik Willis** -- Out (Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports.)
-- New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.)
+- New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
+- New York Giants: **J.J. McCarthy** -- Doubtful (McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.)
-- New York Giants: **J.J. McCarthy** -- Questionable (Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports.)
 - New York Jets: **Geno Smith** -- Questionable (Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
@@ -39,12 +39,12 @@ Fetched 2026-12-29 15:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (back) is questionable to return to Friday's game against the Packers. |
 | Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine was limited at Monday's walkthrough due to a knee injury. |
 | Cincinnati Bengals | Dalton Risner | G | Questionable | questionable |
-| Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports. |
+| Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports. |
+| Detroit Lions | Blake Miller | OT | Out | out |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
-| Detroit Lions | Blake Miller | OT | Doubtful | doubtful |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
 | Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
 | Detroit Lions | Jahmyr Gibbs | RB | Questionable | Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with "a little bit of a hip contusion," Jeremy Reisman of PrideOfDetroit.com reports. |
@@ -78,12 +78,12 @@ Fetched 2026-12-29 15:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Miami Dolphins | Jarrett Kingston | OT | Questionable | Kingston (knee) did not return to Sunday's 22-20 loss to the Chargers. |
 | Miami Dolphins | Jonah Savaiinaea | G | Questionable | questionable |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports. |
-| New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports. |
+| New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel  noted Monday that there's a chance Henderson (illness) could practice this week, Doug Kyed of the Boston Herald reports. |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Doubtful | doubtful |
+| New York Giants | J.J. McCarthy | QB | Doubtful | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports. |
-| New York Giants | J.J. McCarthy | QB | Questionable | Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports. |
 | New York Giants | Darnell Mooney | WR | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | questionable |
 | New York Jets | Dylan Parham | G | Doubtful | doubtful |
@@ -110,4 +110,4 @@ Fetched 2026-12-29 15:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tennessee Titans | Wan'Dale Robinson | WR | Injured Reserve | Robinson was spotted in the Titans' locker room Wednesday riding "on a scooter for his right ankle which is in a boot," Turron Davenport of ESPN.com reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | questionable |
-| Washington Commanders | Treylon Burks | WR | Questionable | questionable |
+| Washington Commanders | Treylon Burks | WR | Questionable | Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports. |
