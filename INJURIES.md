@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-30 17:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 17:21 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -13,7 +13,7 @@ Fetched 2026-12-30 17:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.)
-- New York Jets: **Geno Smith** -- Questionable (Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports.)
+- New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
 | team | player | pos | status | detail |
@@ -22,8 +22,8 @@ Fetched 2026-12-30 17:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Kedon Slovis | QB | Questionable | questionable |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports. |
-| Atlanta Falcons | Bijan Robinson | RB | Questionable | Atlanta head coach Kevin Stefanski said that Robinson (knee) will practice Wednesday and is trending in the right direction for Sunday's game versus the Saints, Marc Raimondi reports. |
-| Atlanta Falcons | Drake London | WR | Questionable | Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is "trending in the right direction," Marc Raimondi of ESPN.com reports. |
+| Atlanta Falcons | Bijan Robinson | RB | Questionable | Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a "better update" is expected Wednesday, Marc Raimondi of ESPN.com reports. |
+| Atlanta Falcons | Drake London | WR | Questionable | Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
 | Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
@@ -92,7 +92,7 @@ Fetched 2026-12-30 17:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Darnell Mooney | WR | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | questionable |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
-| New York Jets | Geno Smith | QB | Questionable | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. |
+| New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | New York Jets | Anez Cooper | G | Questionable | Cooper (shoulder) was activated from injured reserve by the Jets on Monday. |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | questionable |
