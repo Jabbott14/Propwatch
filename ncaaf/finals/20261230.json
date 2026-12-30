@@ -1,0 +1,32 @@
+{
+ "401874427": {
+  "as": 17,
+  "away": "Louisville Cardinals",
+  "away_abbr": "LOU",
+  "away_grp": null,
+  "date": "2026-12-30T16:30Z",
+  "h1a": 17,
+  "h1h": 24,
+  "h2a": 0,
+  "h2h": 37,
+  "home": "Auburn Tigers",
+  "home_abbr": "AUB",
+  "home_grp": null,
+  "hs": 61,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   7,
+   10,
+   0,
+   0
+  ],
+  "qh": [
+   3,
+   21,
+   21,
+   16
+  ]
+ }
+}
