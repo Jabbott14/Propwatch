@@ -90,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921752": {
+  "as": 59,
+  "away": "Bethune-Cookman Wildcats",
+  "away_abbr": "BCU",
+  "date": "2026-12-29T22:00Z",
+  "h1a": 25,
+  "h1h": 44,
+  "home": "Cincinnati Bearcats",
+  "home_abbr": "CIN",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401922295": {
   "as": 48,
   "away": "Spartanburg Methodist Pioneers",
@@ -139,6 +152,19 @@
   "home": "Ohio Bobcats",
   "home_abbr": "OHIO",
   "hs": 109,
+  "neutral": false,
+  "ot": false
+ },
+ "401929416": {
+  "as": 81,
+  "away": "Texas A&M-San Antonio Jaguars",
+  "away_abbr": "TASA",
+  "date": "2026-12-29T22:00Z",
+  "h1a": 43,
+  "h1h": 50,
+  "home": "Texas Southern Tigers",
+  "home_abbr": "TXSO",
+  "hs": 89,
   "neutral": false,
   "ot": false
  }
