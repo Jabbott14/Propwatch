@@ -12,6 +12,45 @@
   "neutral": false,
   "ot": false
  },
+ "401918097": {
+  "as": 49,
+  "away": "Stanford Cardinal",
+  "away_abbr": "STAN",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 21,
+  "h1h": 36,
+  "home": "Notre Dame Fighting Irish",
+  "home_abbr": "ND",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
+ "401921271": {
+  "as": 77,
+  "away": "Boston University Terriers",
+  "away_abbr": "BU",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 35,
+  "h1h": 40,
+  "home": "Loyola Maryland Greyhounds",
+  "home_abbr": "L-MD",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401921291": {
+  "as": 75,
+  "away": "Army Black Knights",
+  "away_abbr": "ARMY",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 40,
+  "h1h": 30,
+  "home": "Holy Cross Crusaders",
+  "home_abbr": "HC",
+  "hs": 56,
+  "neutral": false,
+  "ot": false
+ },
  "401925736": {
   "as": 61,
   "away": "Toledo Rockets",
@@ -35,6 +74,32 @@
   "home": "Nebraska Cornhuskers",
   "home_abbr": "NEB",
   "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
+ "401927750": {
+  "as": 59,
+  "away": "Temple Owls",
+  "away_abbr": "TEM",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 34,
+  "h1h": 32,
+  "home": "Rice Owls",
+  "home_abbr": "RICE",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
+ "401929052": {
+  "as": 76,
+  "away": "Culver Stockton Wildcats",
+  "away_abbr": "CUST",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 32,
+  "h1h": 55,
+  "home": "Western Illinois Leathernecks",
+  "home_abbr": "WIU",
+  "hs": 104,
   "neutral": false,
   "ot": false
  }
