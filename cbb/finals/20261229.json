@@ -1,4 +1,30 @@
 {
+ "401906778": {
+  "as": 48,
+  "away": "Long Island University Sharks",
+  "away_abbr": "LIU",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 17,
+  "h1h": 37,
+  "home": "Florida Gators",
+  "home_abbr": "FLA",
+  "hs": 77,
+  "neutral": false,
+  "ot": false
+ },
+ "401911065": {
+  "as": 57,
+  "away": "Aquinas Saints",
+  "away_abbr": "AQUI",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 31,
+  "h1h": 49,
+  "home": "Bowling Green Falcons",
+  "home_abbr": "BGSU",
+  "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
  "401911068": {
   "as": 75,
   "away": "Michigan Dearborn Wolves",
@@ -9,6 +35,58 @@
   "home": "Central Michigan Chippewas",
   "home_abbr": "CMU",
   "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401911285": {
+  "as": 59,
+  "away": "Marywood Pacers",
+  "away_abbr": "MWD",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 33,
+  "h1h": 39,
+  "home": "Binghamton Bearcats",
+  "home_abbr": "BING",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401911318": {
+  "as": 46,
+  "away": "Maine Black Bears",
+  "away_abbr": "ME",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 21,
+  "h1h": 28,
+  "home": "Brown Bears",
+  "home_abbr": "BRWN",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401916302": {
+  "as": 53,
+  "away": "Radford Highlanders",
+  "away_abbr": "RAD",
+  "date": "2026-12-29T23:30Z",
+  "h1a": 21,
+  "h1h": 35,
+  "home": "Maryland Terrapins",
+  "home_abbr": "MD",
+  "hs": 70,
+  "neutral": false,
+  "ot": false
+ },
+ "401918093": {
+  "as": 53,
+  "away": "Syracuse Orange",
+  "away_abbr": "SYR",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 23,
+  "h1h": 26,
+  "home": "Florida State Seminoles",
+  "home_abbr": "FSU",
+  "hs": 67,
   "neutral": false,
   "ot": false
  },
@@ -35,6 +113,19 @@
   "home": "Oklahoma State Cowboys",
   "home_abbr": "OKST",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401919792": {
+  "as": 51,
+  "away": "SUNY ESF Mighty Oaks",
+  "away_abbr": "ESF",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 22,
+  "h1h": 76,
+  "home": "Le Moyne Dolphins",
+  "home_abbr": "LEM",
+  "hs": 125,
   "neutral": false,
   "ot": false
  },
@@ -90,6 +181,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921092": {
+  "as": 75,
+  "away": "Coppin State Eagles",
+  "away_abbr": "COPP",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 31,
+  "h1h": 32,
+  "home": "UMBC Retrievers",
+  "home_abbr": "UMBC",
+  "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
  "401921752": {
   "as": 59,
   "away": "Bethune-Cookman Wildcats",
@@ -100,6 +204,19 @@
   "home": "Cincinnati Bearcats",
   "home_abbr": "CIN",
   "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
+ "401921824": {
+  "as": 63,
+  "away": "South Carolina State Bulldogs",
+  "away_abbr": "SCST",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 30,
+  "h1h": 48,
+  "home": "South Carolina Gamecocks",
+  "home_abbr": "SC",
+  "hs": 99,
   "neutral": false,
   "ot": false
  },
@@ -116,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401923321": {
+  "as": 80,
+  "away": "Columbia Lions",
+  "away_abbr": "COLU",
+  "date": "2026-12-29T23:30Z",
+  "h1a": 45,
+  "h1h": 40,
+  "home": "UAlbany Great Danes",
+  "home_abbr": "UALB",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
  "401923451": {
   "as": 52,
   "away": "Emerson Lions",
@@ -129,6 +259,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925070": {
+  "as": 81,
+  "away": "College of Biblical Studies Ambassadors",
+  "away_abbr": "CBS",
+  "date": "2026-12-29T23:30Z",
+  "h1a": 40,
+  "h1h": 55,
+  "home": "Nicholls Colonels",
+  "home_abbr": "NICH",
+  "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
  "401925102": {
   "as": 58,
   "away": "Texas A&M-Corpus Christi Islanders",
@@ -139,6 +282,32 @@
   "home": "Houston Cougars",
   "home_abbr": "HOU",
   "hs": 95,
+  "neutral": false,
+  "ot": false
+ },
+ "401926137": {
+  "as": 51,
+  "away": "Delaware State Hornets",
+  "away_abbr": "DSU",
+  "date": "2026-12-29T23:00Z",
+  "h1a": 18,
+  "h1h": 49,
+  "home": "Rutgers Scarlet Knights",
+  "home_abbr": "RUTG",
+  "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
+ "401928844": {
+  "as": 61,
+  "away": "Union Commonwealth (KY) Bulldogs",
+  "away_abbr": "UNKY",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 26,
+  "h1h": 53,
+  "home": "Miami (OH) RedHawks",
+  "home_abbr": "M-OH",
+  "hs": 102,
   "neutral": false,
   "ot": false
  },
