@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-30 15:10 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 15:45 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -63,13 +63,14 @@ Fetched 2026-12-30 15:10 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Josh Cameron | WR | Questionable | Cameron (neck) was estimated as limited on Tuesday's practice report. |
 | Jacksonville Jaguars | Wyatt Milum | G | Questionable | questionable |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
+| Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs head coach Andy Reid said Tuesday that Thornton is "doing good" as he works his way back from left ankle surgery and has "just a little bit to go" in the recovery process, Nate Taylor of ESPN.com reports. |
 | Kansas City Chiefs | Xavier Worthy | WR | Questionable | Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports. |
 | Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
 | Las Vegas Raiders | Ian Thomas | TE | Questionable | Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans. |
 | Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Sunday's matchup against Miami. |
-| Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Slater (ankle) won't return to action before the end of the 2026 season, Noah Furtado of The Athletic reports. |
+| Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports. |
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) was limited in Tuesday's practice. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's "less likely than likely" Adams (hamstring) will be able to play against the Buccaneers on Sunday. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
