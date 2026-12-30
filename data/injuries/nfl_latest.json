@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T17:08:50.779995+00:00",
+ "fetched": "2026-12-30T17:20:02.394574+00:00",
  "n": 800,
  "rows": [
   {
@@ -204,6 +204,30 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Drake London",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is \"trending in the right direction,\" Marc Raimondi of ESPN.com reports.",
+   "date": "2026-12-30T17:16Z"
+  },
+  {
+   "team": "Atlanta Falcons",
+   "player": "Bijan Robinson",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Atlanta head coach Kevin Stefanski said that Robinson (knee) will practice Wednesday and is trending in the right direction for Sunday's game versus the Saints, Marc Raimondi reports.",
+   "date": "2026-12-30T17:08Z"
+  },
+  {
+   "team": "Atlanta Falcons",
+   "player": "Daniel Jones",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "The Falcons signed Jones off their practice squad Wednesday, Tori McElhaney of the team's official site reports.",
+   "date": "2026-12-30T16:58Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Olamide Zaccheaus",
    "pos": "WR",
    "status": "Active",
@@ -249,30 +273,6 @@
    "status": "Active",
    "detail": "Herbert caught two of three passes for 12 yards and returned six kickoffs for 161 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams.",
    "date": "2026-12-29T01:26Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Daniel Jones",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Jones reverted to the Falcons' practice squad Monday, per the NFL's transaction log.",
-   "date": "2026-12-28T23:34Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Drake London",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports.",
-   "date": "2026-12-28T18:26Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports.",
-   "date": "2026-12-28T18:21Z"
   },
   {
    "team": "Atlanta Falcons",

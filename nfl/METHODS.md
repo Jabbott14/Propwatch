@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2026-12-30 17:09 UTC by `methods.py` from 132 graded games. No Claude session.
+Generated 2026-12-30 17:20 UTC by `methods.py` from 132 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -156,8 +156,8 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 |---|---|---|---|---|---|---|
 | COOLING | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Over 51.5 (-115) | `pin_move` 48-23 (+28.6%) | sharp_gap, money_moving, fade_public_65, money_delta, pin_rlm, fade_public_65_74, pin_holding, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level | yes |
 | COOLING | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Under 43.5 (-108) | `pin_move` 48-23 (+28.6%) | follow_move, pin_holding, with_public_65_74, public_65 | yes |
-| COOLING | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Under 43.5 (-110) | `pin_move` 48-23 (+28.6%) | pin_holding, with_public_65_74, public_65 | yes |
-| COOLING | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Over 40.5 (-116) | `pin_move` 48-23 (+28.6%) | follow_move, rlm, sharp_gap, pin_rlm, rlm_ratio, old_strong, fade_public_60_64, justin_quiet_money, justin_quiet_money+pin, pin_holding, auto_follow_move+money_level, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level, pin_value | yes |
+| COOLING | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Under 43.5 (-105) | `pin_move` 48-23 (+28.6%) | pin_holding, with_public_65_74, public_65 | yes |
+| COOLING | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Over 40.5 (-120) | `pin_move` 48-23 (+28.6%) | follow_move, rlm, sharp_gap, pin_rlm, rlm_ratio, old_strong, fade_public_60_64, justin_quiet_money, justin_quiet_money+pin, pin_holding, auto_follow_move+money_level, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level, pin_value | yes |
 | COOLING | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Under 37.5 (-108) | `pin_move` 48-23 (+28.6%) | money_moving, with_public_60_64, pin_holding, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level | yes |
 | COOLING | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Under 43.5 (+100) | `pin_move` 48-23 (+28.6%) | sharp_gap, money_moving, with_public_50_59, pin_holding, auto_pin_move+money_level+pin_hold, money_level | yes |
 | COOLING | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Under 49.5 (-110) | `pin_move` 48-23 (+28.6%) | follow_move, sharp_gap, pin_holding, auto_follow_move+money_level, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level | yes |
@@ -165,91 +165,91 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Under 42.5 (-115) | `pin_move` 48-23 (+28.6%) | sharp_gap, money_moving, with_public_60_64, pin_holding, auto_pin_move+money_level+pin_hold, pin_holding+good_number, money_level, pin_value | yes |
 | COOLING | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Over 53.5 (-110) | `follow_move` 42-22 (+25.0%) | rlm, rlm_quiet, sharp_gap, fade_public_65, rlm_ratio, old_strong, justin_quiet_money, justin_fade+line, fade_public_75_84 | yes |
 | COOLING | 2027-01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | Over 40.5 (-110) | `follow_move` 42-22 (+25.0%) | rlm_quiet, money_delta, fade_public_50_59, pin_value | yes |
-| LEAD | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Over 43.5 (-112) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, money_delta, fade_public_65_74, pin_value | yes |
-| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Over 43.5 (-110) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, money_delta, fade_public_65_74, money_level, pin_value | yes |
+| LEAD | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Over 43.5 (-112) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, money_delta, fade_public_65_74, money_level, pin_value | yes |
+| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Over 43.5 (-115) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, money_delta, fade_public_65_74, money_level, pin_value | yes |
 | LEAD | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Over 37.5 (-112) | `sharp_gap` 48-34 (+11.8%) | fade_public_60_64 | yes |
-| LEAD | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Over 44.5 (-105) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, fade_public_65_74, pin_value | yes |
+| LEAD | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Over 44.5 (-105) | `sharp_gap` 48-34 (+11.8%) | fade_public_65, fade_public_65_74, pin_value | yes |
 | LEAD | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Under 38.5 (-115) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_60_64, money_level | yes |
 | LEAD | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Over 40.5 (-110) | `sharp_gap` 48-34 (+11.8%) | fade_public_65, fade_public_65_74, money_level | yes |
-| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Under 45.5 (-116) | `sharp_gap` 48-34 (+11.8%) | fade_public_60_64, money_level | yes |
-| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Over 46.5 (-108) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, fade_public_75_84 | yes |
+| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Under 45.5 (-112) | `sharp_gap` 48-34 (+11.8%) | fade_public_60_64 | yes |
+| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Over 46.5 (-112) | `sharp_gap` 48-34 (+11.8%) | money_moving, fade_public_65, fade_public_75_84 | yes |
 | LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Under 38.5 (-105) | `sharp_gap` 48-34 (+11.8%) | money_moving, with_public_65_74, public_65, money_level | yes |
 | LEAD | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Washington Commanders ML +245 | `consensus_gap` 26-46-1 (+8.5%) | pin_rlm, fade_public_85_100, money_moving, fade_public_65, pin_move, sharp_gap | yes |
-| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers ML +320 | `consensus_gap` 26-46-1 (+8.5%) | fade_public_85_100, fade_public_65 | yes |
+| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers ML +330 | `consensus_gap` 26-46-1 (+8.5%) | pin_value, fade_public_85_100, fade_public_65 | yes |
 | LEAD | 2027-01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | Philadelphia Eagles ML +1100 | `consensus_gap` 26-46-1 (+8.5%) | pin_value, pin_rlm, fade_public_85_100, fade_public_65, sharp_gap | yes |
-| LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Denver Broncos ML -156 | `consensus_gap` 26-46-1 (+8.5%) | money_level, public_75, public_65, with_public_85_100 | yes |
-| LEAD | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals -10.5 (-112) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, with_public_60_64, pin_holding+good_number, pin_value, follow_move, money_level, pin_move | yes |
+| LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Denver Broncos ML -162 | `consensus_gap` 26-46-1 (+8.5%) | money_level, public_75, public_65, with_public_85_100, money_moving | yes |
+| LEAD | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals -10.5 (-112) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, pin_holding+good_number, with_public_65_74, public_65, pin_value, follow_move, money_level, pin_move | yes |
 | LEAD | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Washington Commanders +6.5 (-110) | `sharp_gap` 41-35-3 (+3.6%) | with_public_50_59, follow_move, money_level | yes |
-| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Kansas City Chiefs -7.5 (-105) | `sharp_gap` 41-35-3 (+3.6%) | with_public_75_84, public_75, public_65, money_level | yes |
-| LEAD | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Cleveland Browns -4.5 (-116) | `sharp_gap` 41-35-3 (+3.6%) | with_public_65_74, public_65, money_level | yes |
-| LEAD | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings -4.5 (-110) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, pin_holding+good_number, with_public_50_59, money_level, pin_move | yes |
-| LEAD | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys -3.5 (-105) | `sharp_gap` 41-35-3 (+3.6%) | justin_fade+line, justin_quiet_money, old_strong, fade_public_60_64, rlm_quiet, rlm, follow_move, money_moving | yes |
+| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers +7.5 (-115) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, justin_fade+line+pin, justin_fade+line, fade_public_75_84, justin_quiet_money+pin, justin_quiet_money, old_strong, rlm_quiet, rlm, pin_value, follow_move, pin_move, money_moving | yes |
+| LEAD | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Cleveland Browns -4.5 (-115) | `sharp_gap` 41-35-3 (+3.6%) | with_public_65_74, public_65, money_level, money_moving | yes |
+| LEAD | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings -4.5 (-105) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, pin_holding+good_number, with_public_50_59, money_level, pin_move | yes |
+| LEAD | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | New York Giants +3 (-110) | `sharp_gap` 41-35-3 (+3.6%) | with_public_60_64, money_level | yes |
 | LEAD | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Atlanta Falcons +3 (-110) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, fade_public_65_74, pin_value | yes |
-| LEAD | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills -17.5 (+100) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, with_public_65_74, public_65, money_level, pin_move | yes |
-| LEAD | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Pittsburgh Steelers -2.5 (-108) | `sharp_gap` 41-35-3 (+3.6%) | with_public_50_59, follow_move, money_level | yes |
+| LEAD | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills -16.5 (-115) | `sharp_gap` 41-35-3 (+3.6%) | pin_holding, pin_holding+good_number, with_public_65_74, public_65, pin_value, money_level, pin_move | yes |
+| LEAD | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Pittsburgh Steelers -2.5 (-104) | `sharp_gap` 41-35-3 (+3.6%) | with_public_50_59, follow_move, money_level | yes |
 | LEAD | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Los Angeles Rams -3.5 (-115) | `sharp_gap` 41-35-3 (+3.6%) | with_public_65_74, public_65, money_level, money_moving | yes |
-| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Seattle Seahawks -3.5 (-105) | `sharp_gap` 41-35-3 (+3.6%) | money_level | yes |
-| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Las Vegas Raiders -5.5 (-120) | `sharp_gap` 41-35-3 (+3.6%) | with_public_75_84, public_75, public_65, money_level | yes |
+| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Seattle Seahawks -3.5 (-105) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_50_59, money_level | yes |
+| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Las Vegas Raiders -5.5 (-112) | `sharp_gap` 41-35-3 (+3.6%) | with_public_75_84, public_75, public_65, money_level, money_moving | yes |
 | LEAD | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Detroit Lions +4.5 (+100) | `sharp_gap` 41-35-3 (+3.6%) | with_public_75_84, public_75, public_65, money_level | yes |
 | LEAD | 2027-01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | Philadelphia Eagles +17.5 (-120) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, fade_public_65_74, consensus_gap, money_moving | yes |
-| LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots +3 (-115) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, pin_holding, pin_holding+good_number, fade_public_65_74, justin_quiet_money+pin, justin_quiet_money, old_strong, consensus_gap, pin_rlm, rlm, rlm_ratio, follow_move, money_level, pin_move, money_moving | yes |
+| LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots +3 (-112) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, pin_holding, pin_holding+good_number, fade_public_65_74, justin_quiet_money+pin, justin_quiet_money, old_strong, consensus_gap, pin_rlm, rlm, rlm_ratio, pin_value, follow_move, pin_move | yes |
 | LEAD | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans +3.5 (-110) | `sharp_gap` 41-35-3 (+3.6%) | fade_public_65, pin_holding, pin_holding+good_number, fade_public_65_74, pin_rlm, money_delta, money_level, pin_move, money_moving | yes |
-| LEAD | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals ML -670 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, follow_move, pin_move | yes |
+| LEAD | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals ML -700 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, follow_move, pin_move | yes |
 | LEAD | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Jacksonville Jaguars ML -300 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100 | yes |
-| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Kansas City Chiefs ML -405 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, follow_move, sharp_gap | yes |
+| LEAD | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Kansas City Chiefs ML -420 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, follow_move, sharp_gap | yes |
 | LEAD | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Cleveland Browns ML -255 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, follow_move | yes |
-| LEAD | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings ML -215 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, pin_move, sharp_gap | yes |
-| LEAD | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys ML -172 | `money_level` 61-27-1 (+3.3%) | pin_holding, public_65, with_public_65_74, pin_holding+good_number, money_moving, follow_move, pin_move | yes |
+| LEAD | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings ML -200 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, pin_move, sharp_gap | yes |
+| LEAD | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys ML -156 | `money_level` 61-27-1 (+3.3%) | public_65, with_public_65_74, money_moving | yes |
 | LEAD | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | New Orleans Saints ML -168 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_75_84, follow_move, pin_move, sharp_gap | yes |
-| LEAD | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills ML -1600 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, pin_holding+good_number, pin_move | yes |
-| LEAD | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Pittsburgh Steelers ML -132 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_75_84, money_moving, follow_move, pin_move, sharp_gap | yes |
+| LEAD | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills ML -2000 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, follow_move, pin_move | yes |
+| LEAD | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Pittsburgh Steelers ML -124 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_75_84, pin_holding+good_number, money_moving, pin_move, sharp_gap | yes |
 | LEAD | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Los Angeles Rams ML -200 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, money_moving, sharp_gap | yes |
-| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Seattle Seahawks ML -186 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, pin_holding+good_number, money_moving, follow_move, pin_move, sharp_gap | yes |
-| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Las Vegas Raiders ML -280 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, money_moving, follow_move, sharp_gap | yes |
+| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Seattle Seahawks ML -188 | `money_level` 61-27-1 (+3.3%) | public_75, pin_holding, public_65, with_public_85_100, pin_holding+good_number, money_moving, follow_move, pin_move, sharp_gap | yes |
+| LEAD | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Las Vegas Raiders ML -275 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, money_moving, sharp_gap | yes |
 | LEAD | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Detroit Lions ML +200 | `money_level` 61-27-1 (+3.3%) | money_delta, fade_public_75_84, money_moving, fade_public_65, sharp_gap | yes |
 | LEAD | 2027-01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | San Francisco 49ers ML -2200 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, money_moving | yes |
-| LEAD | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Green Bay Packers ML -198 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, money_moving, sharp_gap | yes |
-| LEAD | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Under 40.5 (-104) | `money_moving` 46-39 (+2.9%) | with_public_60_64 | yes |
+| LEAD | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Green Bay Packers ML -198 | `money_level` 61-27-1 (+3.3%) | public_75, public_65, with_public_85_100, sharp_gap | yes |
+| LEAD | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Under 40.5 (+100) | `money_moving` 46-39 (+2.9%) | with_public_60_64 | yes |
 | LEAD | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Under 53.5 (-110) | `money_moving` 46-39 (+2.9%) | public_75, with_public_75_84, public_65, money_level | yes |
+| LEAD | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Under 44.5 (-115) | `money_moving` 46-39 (+2.9%) | with_public_65_74, public_65, money_level | yes |
 | LEAD | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Under 40.5 (-110) | `money_moving` 46-39 (+2.9%) | with_public_65_74, public_65 | yes |
-| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Over 45.5 (-104) | `money_moving` 46-39 (+2.9%) | with_public_60_64 | yes |
+| LEAD | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Over 45.5 (-108) | `money_moving` 46-39 (+2.9%) | with_public_60_64 | yes |
 | LEAD | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Over 49.5 (-110) | `money_moving` 46-39 (+2.9%) | - | yes |
 | LEAD | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Over 38.5 (-115) | `fade_public_65` 21-17 (+5.2%) | fade_public_65_74 | yes |
 | LEAD | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Over 43.5 (-120) | `money_delta` 19-16 (+3.5%) | fade_public_50_59, pin_value | yes |
-| TRIAL | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers +7.5 (-115) | `fade_public_65` 14-6-2 (+35.1%) | justin_fade+line+pin, justin_fade+line, fade_public_75_84, old_strong, rlm_quiet, rlm, pin_value, follow_move, pin_move, money_moving | yes |
-| TRIAL | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +4.5 (-104) | `fade_public_65` 14-6-2 (+35.1%) | pin_holding, pin_holding+good_number, fade_public_65_74, pin_move | yes |
-| TRIAL | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Miami Dolphins +17.5 (-120) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_65_74, money_delta, pin_value, money_moving | yes |
+| TRIAL | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens +10.5 (-108) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_65_74, money_moving | yes |
+| TRIAL | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +4.5 (-105) | `fade_public_65` 14-6-2 (+35.1%) | pin_holding, pin_holding+good_number, fade_public_65_74, pin_move | yes |
+| TRIAL | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Miami Dolphins +16.5 (-105) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_65_74, justin_fade+line, old_strong, rlm_quiet, rlm, money_delta, follow_move, money_moving | yes |
 | TRIAL | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Tampa Bay Buccaneers +3.5 (-105) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_65_74 | yes |
-| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Arizona Cardinals +5.5 (+100) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_75_84, money_moving | yes |
+| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Arizona Cardinals +5.5 (-108) | `fade_public_65` 14-6-2 (+35.1%) | fade_public_75_84 | yes |
 | TRIAL | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Chicago Bears -4.5 (-120) | `fade_public_65` 14-6-2 (+35.1%) | pin_holding, pin_holding+good_number, justin_fade+line+pin, justin_fade+line, fade_public_75_84, old_strong, rlm_quiet, rlm, pin_value, follow_move, pin_move, money_moving | yes |
-| TRIAL | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Miami Dolphins ML +900 | `old_strong` 10-15 (+12.3%) | justin_quiet_money, fade_public_85_100, justin_fade+line, rlm_ratio, money_moving, follow_move, rlm_quiet, rlm, fade_public_65, sharp_gap | yes |
+| TRIAL | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | New York Jets ML +168 | `old_strong` 10-15 (+12.3%) | fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65 | yes |
+| TRIAL | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | New York Giants ML +132 | `old_strong` 10-15 (+12.3%) | pin_holding, justin_quiet_money, justin_quiet_money+pin, fade_public_65_74, justin_fade+line+pin, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65, pin_move, sharp_gap | yes |
+| TRIAL | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans ML +106 | `old_strong` 10-15 (+12.3%) | fade_public_75_84, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65 | yes |
 | TRIAL | 2027-01-03T18:00 | Los Angeles Rams @ Tampa Bay Buccaneers | Tampa Bay Buccaneers ML +168 | `old_strong` 10-15 (+12.3%) | fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65 | yes |
-| TRIAL | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots ML +132 | `old_strong` 10-15 (+12.3%) | pin_holding, justin_quiet_money, justin_quiet_money+pin, justin_fade+line+pin, fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65, pin_move, sharp_gap | yes |
+| TRIAL | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots ML +136 | `old_strong` 10-15 (+12.3%) | pin_value, pin_holding, justin_quiet_money, justin_quiet_money+pin, justin_fade+line+pin, pin_holding+good_number, fade_public_85_100, justin_fade+line, follow_move, rlm_quiet, rlm, fade_public_65, pin_move, sharp_gap | yes |
 | TRIAL | 2027-01-03T21:25 | Detroit Lions @ Chicago Bears | Chicago Bears ML -245 | `public_75` 7-1 (+29.9%) | pin_holding, public_65, with_public_75_84, follow_move, pin_move | yes |
-| TRIAL | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens ML +490 | `pin_value` 7-19 (+10.3%) | fade_public_85_100, money_moving, fade_public_65, sharp_gap | yes |
-| TRIAL | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts ML +210 | `pin_value` 7-19 (+10.3%) | pin_holding, pin_rlm, pin_holding+good_number, fade_public_85_100, fade_public_65, pin_move, sharp_gap | yes |
+| TRIAL | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens ML +500 | `pin_value` 7-19 (+10.3%) | fade_public_85_100, money_moving, fade_public_65, sharp_gap | yes |
+| TRIAL | 2027-01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts ML +205 | `pin_value` 7-19 (+10.3%) | pin_holding, pin_rlm, pin_holding+good_number, fade_public_85_100, fade_public_65, pin_move, sharp_gap | yes |
 | TRIAL | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans ML +166 | `pin_holding` 5-1 (+28.5%) | pin_holding+good_number, fade_public_85_100, fade_public_65, pin_move | yes |
-| TRIAL | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans +2.5 (-112) | `pin_holding` 4-2-2 (+27.5%) | pin_holding+good_number, fade_public_50_59, money_delta, pin_value, pin_move, money_moving | yes |
+| TRIAL | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans +2.5 (-116) | `pin_holding` 4-2-2 (+27.5%) | pin_holding+good_number, fade_public_50_59, money_delta, pin_value, pin_move, money_moving | yes |
 | TRIAL | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Over 42.5 (-105) | `fade_public_60_64` 1-0 (+95.2%) | - | yes |
-| TRIAL | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | New York Giants +3.5 (-115) | `with_public_60_64` 1-0 (+87.0%) | pin_value, money_level | yes |
 | TRIAL | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Atlanta Falcons ML +142 | `fade_public_75_84` 1-1 (+1.0%) | money_moving, fade_public_65 | yes |
-| TRIAL | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans ML +112 | `fade_public_75_84` 1-1 (+1.0%) | fade_public_65 | yes |
-| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Under 46.5 (-112) | `public_75` 1-1 (-3.7%) | with_public_75_84, public_65, money_level | yes |
-| TRIAL | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | New York Giants ML +144 | `fade_public_65_74` 0-0 | fade_public_65, sharp_gap | yes |
+| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Under 46.5 (-108) | `public_75` 1-1 (-3.7%) | with_public_75_84, public_65, money_level | yes |
+| TRIAL | 2027-01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Kansas City Chiefs -7.5 (-105) | `with_public_75_84` 0-0 | public_75, public_65, money_level | yes |
 | TRIAL | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | New Orleans Saints -3 (-110) | `with_public_65_74` 0-0 | public_65, money_level, money_moving | yes |
 | TRIAL | 2027-01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | San Francisco 49ers -17.5 (+100) | `with_public_65_74` 0-0 | public_65, follow_move, money_level | yes |
-| TRIAL | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Denver Broncos -3 (-105) | `with_public_65_74` 0-0 | public_65 | yes |
+| TRIAL | 2027-01-04T01:20 | Denver Broncos @ New England Patriots | Denver Broncos -3 (-108) | `with_public_65_74` 0-0 | public_65, money_level, money_moving | yes |
 | TRIAL | 2027-01-05T01:15 | Houston Texans @ Green Bay Packers | Green Bay Packers -3.5 (-110) | `with_public_65_74` 0-0 | public_65 | yes |
 | TRIAL | 2027-01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Jacksonville Jaguars -6.5 (-110) | `fade_public_50_59` 1-1 (-5.4%) | money_delta, pin_value, money_moving | yes |
-| TRIAL | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | New York Jets +4.5 (-110) | `fade_public_50_59` 1-1 (-5.4%) | money_delta, money_moving | yes |
+| TRIAL | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | New York Jets +4.5 (-115) | `fade_public_50_59` 1-1 (-5.4%) | money_delta, money_moving | yes |
+| TRIAL | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Carolina Panthers +3.5 (-115) | `with_public_50_59` 1-1 (-8.3%) | money_moving | yes |
 | TRIAL | 2027-01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Over 38.5 (-105) | `with_public_60_64` 0-1 (-100.0%) | - | yes |
-| TRIAL | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Baltimore Ravens +10.5 (-108) | `fade_public_60_64` 0-1 (-100.0%) | money_moving | yes |
+| TRIAL | 2027-01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys -3 (-110) | `fade_public_60_64` 0-1 (-100.0%) | money_moving | yes |
 | TRIAL | 2027-01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Under 51.5 (-105) | `with_public_65_74` 0-2 (-100.0%) | public_65 | yes |
-| TRIAL | 2027-01-03T18:00 | New Orleans Saints @ Atlanta Falcons | Under 44.5 (-115) | `with_public_65_74` 0-2 (-100.0%) | public_65, money_level | yes |
-| TRIAL | 2027-01-03T18:00 | Minnesota Vikings @ New York Jets | New York Jets ML +180 | `fade_public_85_100` 0-2 (-100.0%) | money_moving, fade_public_65 | yes |
-| TRIAL | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Carolina Panthers ML +156 | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
-| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Arizona Cardinals ML +230 | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
-| BENCH | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Carolina Panthers +3.5 (-115) | `money_moving` 34-47-3 (-19.5%) | - | yes |
+| TRIAL | 2027-01-03T18:00 | Buffalo Bills @ Miami Dolphins | Miami Dolphins ML +1100 | `fade_public_85_100` 0-2 (-100.0%) | money_moving, fade_public_65, sharp_gap | yes |
+| TRIAL | 2027-01-03T18:00 | Seattle Seahawks @ Carolina Panthers | Carolina Panthers ML +158 | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
+| TRIAL | 2027-01-03T21:05 | Las Vegas Raiders @ Arizona Cardinals | Arizona Cardinals ML +225 | `fade_public_85_100` 0-2 (-100.0%) | fade_public_65 | yes |
 
 ## What the search added this run
 
