@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T15:45:17.794880+00:00",
+ "fetched": "2026-12-30T17:08:50.779995+00:00",
  "n": 800,
  "rows": [
   {
@@ -2407,7 +2407,7 @@
    "player": "Tommy Togiai",
    "pos": "DT",
    "status": "Out",
-   "detail": "Coach DeMeco Ryans said Tuesday that Togiai (hip) will not play Monday night against the Packers, Aaron Wilson of KPRC 2 Houston reports.",
+   "detail": "Texans head coach DeMeco Ryans said Tuesday that Togiai (hip) won't play Week 17 versus the Packers, Aaron Wilson of KPRC 2 Houston reports.",
    "date": "2026-12-29T18:45Z"
   },
   {
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Bernhard Raimann",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-30T16:34Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Justin Walley",
    "pos": "CB",
    "status": "Questionable",
@@ -2721,14 +2729,6 @@
    "status": "Active",
    "detail": "Colts head coach Shane Steichen said after Saturday's 41-23 loss to the Bengals that Richardson will start Week 17 against the Browns, Kevin Bowen of 107.5 The Fan reports.",
    "date": "2026-12-27T01:51Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Bernhard Raimann",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "Raimann (hip) is questionable to return to Saturday's game against the Bengals.",
-   "date": "2026-12-27T00:26Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3404,6 +3404,30 @@
   },
   {
    "team": "Los Angeles Chargers",
+   "player": "Alec Ingold",
+   "pos": "FB",
+   "status": "Injured Reserve",
+   "detail": "Ingold (shoulder) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",
+   "date": "2026-12-30T15:57Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Brenen Thompson",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",
+   "date": "2026-12-30T15:46Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
+   "player": "Trey Lance",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "detail": "Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",
+   "date": "2026-12-30T15:40Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
    "player": "KeAndre Lambert-Smith",
    "pos": "WR",
    "status": "Active",
@@ -3577,30 +3601,6 @@
    "status": "Active",
    "detail": "Hampton rushed 23 times for 73 yards while catching both of his targets for 15 yards in Sunday's 22-20 win over the Dolphins.",
    "date": "2026-12-27T22:43Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Isaiah World",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "World (knee) has been ruled out for Sunday's matchup against Miami.",
-   "date": "2026-12-26T04:49Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Donte Jackson",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.",
-   "date": "2026-12-24T00:45Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Isas Waxter",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-21T17:31Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -3804,6 +3804,22 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Malik Willis",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "detail": "According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as \"all encompassing\" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.",
+   "date": "2026-12-30T16:54Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Jacob Rodriguez",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Dolphins head coach Jeff Hafley said that Rodriguez (quadriceps) is \"feeling good\" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports.",
+   "date": "2026-12-30T16:43Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Jalen Tolbert",
    "pos": "WR",
    "status": "Active",
@@ -3825,14 +3841,6 @@
    "status": "Injured Reserve",
    "detail": "The Dolphins placed Simpson (knee) on injured reserve Tuesday.",
    "date": "2026-12-29T20:46Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Malik Willis",
-   "pos": "QB",
-   "status": "Injured Reserve",
-   "detail": "The Dolphins placed Willis (core) on injured reserve Tuesday.",
-   "date": "2026-12-29T20:22Z"
   },
   {
    "team": "Miami Dolphins",
@@ -3985,14 +3993,6 @@
    "status": "Questionable",
    "detail": "Burns (concussion) has been ruled out for the rest of Sunday's game against the Chargers.",
    "date": "2026-12-27T19:41Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jacob Rodriguez",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers.",
-   "date": "2026-12-27T19:19Z"
   },
   {
    "team": "Miami Dolphins",
@@ -5804,6 +5804,22 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Antoine Winfield Jr.",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-30T16:50Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
+   "player": "Josiah Trotter",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2026-12-30T16:50Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Yasir Holmes",
    "pos": "LB",
    "status": "Active",
@@ -5825,22 +5841,6 @@
    "status": "Active",
    "detail": "Williams rushed four times for five yards in Sunday's 26-9 win over the Falcons.",
    "date": "2026-12-30T00:21Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Antoine Winfield Jr.",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Josiah Trotter",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports.",
-   "date": "2026-12-29T01:21Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -6004,6 +6004,14 @@
   },
   {
    "team": "Tennessee Titans",
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports.",
+   "date": "2026-12-30T16:41Z"
+  },
+  {
+   "team": "Tennessee Titans",
    "player": "Daniel Bellinger",
    "pos": "TE",
    "status": "Active",
@@ -6041,14 +6049,6 @@
    "status": "Injured Reserve",
    "detail": "The Titans placed Taylor (concussion) on injured reserve Tuesday.",
    "date": "2026-12-29T21:54Z"
-  },
-  {
-   "team": "Tennessee Titans",
-   "player": "Carnell Tate",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
   },
   {
    "team": "Tennessee Titans",

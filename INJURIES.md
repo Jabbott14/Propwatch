@@ -1,13 +1,14 @@
 # NFL injuries
 
-Fetched 2026-12-30 15:45 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 17:08 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
 - Arizona Cardinals: **Kedon Slovis** -- Questionable (questionable)
 - Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.)
-- Miami Dolphins: **Malik Willis** -- Injured Reserve (The Dolphins placed Willis (core) on injured reserve Tuesday.)
+- Los Angeles Chargers: **Trey Lance** -- Injured Reserve (Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.)
+- Miami Dolphins: **Malik Willis** -- Injured Reserve (According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as "all encompassing" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.)
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
@@ -54,8 +55,8 @@ Fetched 2026-12-30 15:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Tank Dell | WR | Questionable | questionable |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
+| Indianapolis Colts | Bernhard Raimann | OT | Out | out |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
-| Indianapolis Colts | Bernhard Raimann | OT | Questionable | Raimann (hip) is questionable to return to Saturday's game against the Bengals. |
 | Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) was listed as a limited participant at the Jaguars' walkthrough practice Tuesday. |
 | Jacksonville Jaguars | Chris Rodriguez Jr. | RB | Questionable | Rodriguez (neck) was estimated as a limited participant on Tuesday's practice report. |
 | Jacksonville Jaguars | Travis Hunter | WR | Questionable | Hunter (thumb) was estimated as limited on Tuesday's practice report. |
@@ -69,14 +70,15 @@ Fetched 2026-12-30 15:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
 | Las Vegas Raiders | Ian Thomas | TE | Questionable | Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans. |
-| Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Sunday's matchup against Miami. |
+| Los Angeles Chargers | Trey Lance | QB | Injured Reserve | Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
+| Los Angeles Chargers | Brenen Thompson | WR | Injured Reserve | Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports. |
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) was limited in Tuesday's practice. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's "less likely than likely" Adams (hamstring) will be able to play against the Buccaneers on Sunday. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Los Angeles Rams | Colby Parkinson | TE | Questionable | Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports. |
 | Los Angeles Rams | David Quessenberry | OT | Questionable | Quessenberry suffered a shin contusion during Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports. |
-| Miami Dolphins | Malik Willis | QB | Injured Reserve | The Dolphins placed Willis (core) on injured reserve Tuesday. |
+| Miami Dolphins | Malik Willis | QB | Injured Reserve | According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as "all encompassing" between the core and the groin, Travis Wingfield of the Dolphins' official site reports. |
 | Miami Dolphins | Jalen Reagor | WR | Questionable | questionable |
 | Miami Dolphins | Jarrett Kingston | OT | Questionable | Kingston (knee) did not return to Sunday's 22-20 loss to the Chargers. |
 | Miami Dolphins | Jonah Savaiinaea | G | Questionable | questionable |
@@ -113,7 +115,7 @@ Fetched 2026-12-30 15:45 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tennessee Titans | Wan'Dale Robinson | WR | Injured Reserve | Robinson was spotted in the Titans' locker room Wednesday riding "on a scooter for his right ankle which is in a boot," Turron Davenport of ESPN.com reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | questionable |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) did not practice Tuesday. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was listed as a non-participant on Tuesday's injury report. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |

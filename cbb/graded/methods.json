@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:45Z",
+ "generated": "2026-12-30T17:09Z",
  "graded_games": 2080,
  "methods": [
   {
@@ -7404,27 +7404,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "spread",
-   "side": "home",
-   "pick": "Michigan Wolverines -24.5 (-110)",
-   "methods": [
-    "spread:pin_holding",
-    "spread:justin_quiet_money+pin",
-    "spread:justin_quiet_money",
-    "spread:pin_holding+good_number",
-    "spread:fade_public_50_59",
-    "spread:money_level",
-    "spread:follow_move",
-    "spread:pin_move",
-    "spread:rlm_ratio",
-    "spread:money_moving",
-    "spread:sharp_gap"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-30T21:00:00.000Z",
    "game": "CAL@UNC",
    "market": "spread",
@@ -8064,26 +8043,6 @@
     "total:public_75"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 166.5 (-115)",
-   "methods": [
-    "total:pin_value",
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:with_public_65_74",
-    "total:pin_move",
-    "total:follow_move",
-    "total:sharp_gap",
-    "total:money_moving",
-    "total:money_level",
-    "total:public_65"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-30T19:00:00.000Z",
@@ -9230,17 +9189,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "spread",
-   "side": "away",
-   "pick": "Toledo Rockets +24.5 (-110)",
-   "methods": [
-    "spread:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-30T18:00:00.000Z",
    "game": "CHAT@WCU",
    "market": "spread",
@@ -9419,18 +9367,6 @@
    "methods": [
     "total:with_public_50_59",
     "total:follow_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 166.5 (-105)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -10073,23 +10009,6 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Michigan Wolverines ML -10000",
-   "methods": [
-    "moneyline:with_public_85_100",
-    "moneyline:money_level",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
    "kickoff": "2026-12-30T18:00:00.000Z",
    "game": "CHAT@WCU",
    "market": "moneyline",
@@ -10577,19 +10496,6 @@
    "methods": [
     "moneyline:money_moving",
     "moneyline:sharp_gap",
-    "moneyline:fade_public_65",
-    "moneyline:fade_public_85_100"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2026-12-30T17:00:00.000Z",
-   "game": "TOL@MICH",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Toledo Rockets ML +2200",
-   "methods": [
-    "moneyline:consensus_gap",
     "moneyline:fade_public_65",
     "moneyline:fade_public_85_100"
    ],

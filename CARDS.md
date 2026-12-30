@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-30T15:45Z
+Generated 2026-12-30T17:09Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-30T15:45Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 74
+open: 75
   2026-12-30T17:00  LEAN       2026-12-29-cbb-TOL@MICH-total-over             Over 165.5 (-110)
   2026-12-30T17:00  LEAN       2026-12-30-cbb-TOL@MICH-total-over             Over 165.5 (-115)
   2026-12-30T18:00  LEAN       2026-12-30-cbb-CHAT@WCU-total-over             Over 147.5 (-110)
@@ -130,6 +130,7 @@ open: 74
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-MIN@NYJ-moneyline-away          Minnesota Vikings ML -215
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-NYG@DAL-moneyline-home          Dallas Cowboys ML -178
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-PIT@TEN-spread-home             Tennessee Titans +1.5 (-110)
+  2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-BUF@MIA-spread-away             Buffalo Bills -16.5 (-115)
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-IND@CLE-moneyline-away          Indianapolis Colts ML +215
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-NYG@DAL-moneyline-home          Dallas Cowboys ML -176
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-PIT@TEN-spread-home             Tennessee Titans +2.5 (-112)

@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-30 15:45 UTC by `methods.py` from 2080 graded games. No Claude session.
+Generated 2026-12-30 17:09 UTC by `methods.py` from 2080 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -168,7 +168,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2026-12-31T02:00 | MORE@UTM | Morehead State Eagles ML +385 | `old_strong` 53-92 (+20.2%) | pin_move, pin_holding, justin_fade+line+pin, justin_fade+line+pin+limit, justin_fade+line, follow_move, rlm_quiet, fade_public_65, fade_public_85_100 | yes |
 | LEAD | 2026-12-31T00:00 | RICH@GMU | Under 142.5 (-106) | `old_strong` 90-64 (+12.3%) | pin_rlm, rlm_ratio, pin_holding, justin_fade+line+pin, justin_quiet_money+pin, justin_quiet_money, fade_public_85_100, justin_fade+line, pin_move, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
 | LEAD | 2026-12-31T01:00 | CSU@WIS | Wisconsin Badgers -10.5 (-110) | `pin_rlm` 59-41 (+12.4%) | pin_holding, fade_public_65, old_strong, justin_quiet_money+pin, justin_quiet_money, pin_holding+good_number, fade_public_85_100, justin_fade+line+pin, justin_fade+line+pin+limit, justin_fade+line, follow_move, pin_move, rlm_ratio, rlm_quiet, money_delta, money_moving, sharp_gap | yes |
-| COOLING | 2026-12-30T17:00 | TOL@MICH | Michigan Wolverines -24.5 (-110) | `pin_holding` 20-13 (+15.1%) | justin_quiet_money+pin, justin_quiet_money, pin_holding+good_number, fade_public_50_59, money_level, follow_move, pin_move, rlm_ratio, money_moving, sharp_gap | yes |
 | COOLING | 2026-12-30T21:00 | CAL@UNC | California Bears +4.5 (-102) | `pin_holding` 20-13 (+15.1%) | with_public_60_64, money_level, pin_move | yes |
 | COOLING | 2026-12-30T21:00 | ORE@OSU | Oregon Ducks +8.5 (-104) | `pin_holding` 20-13 (+15.1%) | fade_public_65, old_strong, fade_public_65_74, justin_fade+line+pin, justin_fade+line+pin+limit, justin_fade+line, follow_move, pin_move, rlm_quiet | yes |
 | COOLING | 2026-12-30T21:00 | LAF@NAVY | Navy Midshipmen +1.5 (-120) | `pin_holding` 20-13 (+15.1%) | pin_holding+good_number, pin_value, pin_move, consensus_gap | yes |
@@ -207,7 +206,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2026-12-31T01:00 | VCU@SBON | Under 147.5 (-114) | `consensus_gap` 168-137 (+4.2%) | fade_public_85_100, fade_public_65 | yes |
 | COOLING | 2026-12-31T02:00 | LINW@SIUE | Over 137.5 (-115) | `consensus_gap` 168-137 (+4.2%) | pin_value, with_public_85_100, money_level, public_65, public_75 | yes |
 | COOLING | 2026-12-31T02:00 | MORE@UTM | Over 141.5 (-110) | `consensus_gap` 168-137 (+4.2%) | pin_value, pin_holding, pin_holding+good_number, with_public_85_100, pin_move, sharp_gap, money_moving, money_level, public_65, public_75 | yes |
-| LEAD | 2026-12-30T17:00 | TOL@MICH | Over 166.5 (-115) | `pin_value` 383-319 (+3.5%) | pin_holding, pin_holding+good_number, with_public_65_74, pin_move, follow_move, sharp_gap, money_moving, money_level, public_65 | yes |
 | LEAD | 2026-12-30T19:00 | STAN@ND | Over 141.5 (-110) | `pin_value` 383-319 (+3.5%) | pin_holding, pin_holding+good_number, with_public_85_100, pin_move, sharp_gap, money_moving, money_level, public_65, public_75 | yes |
 | LEAD | 2026-12-30T21:00 | CAL@UNC | Under 156.5 (-110) | `pin_value` 383-319 (+3.5%) | fade_public_65_74, fade_public_65 | yes |
 | LEAD | 2026-12-30T21:00 | ORE@OSU | Over 160.5 (-110) | `pin_value` 383-319 (+3.5%) | pin_holding, pin_holding+good_number, with_public_65_74, pin_move, follow_move, money_level, public_65 | yes |
@@ -283,7 +281,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-31T01:00 | USF@TLSA | Over 156.5 (-110) | `with_public_85_100` 11-11 (-4.9%) | money_level, public_65, public_75 | yes |
 | TRIAL | 2026-12-31T01:00 | STET@UALR | Over 156.5 (-110) | `with_public_85_100` 11-11 (-4.9%) | money_level, public_65, public_75 | yes |
 | TRIAL | 2026-12-30T19:00 | STAN@ND | Notre Dame Fighting Irish -5.5 (-110) | `with_public_60_64` 2-2 (-6.4%) | pin_value, money_level, money_moving, sharp_gap | yes |
-| TRIAL | 2026-12-30T17:00 | TOL@MICH | Toledo Rockets +24.5 (-110) | `with_public_50_59` 14-14 (-5.0%) | - | yes |
 | TRIAL | 2026-12-30T18:00 | CHAT@WCU | Western Carolina Catamounts -2.5 (-115) | `with_public_50_59` 14-14 (-5.0%) | pin_value, consensus_gap | yes |
 | TRIAL | 2026-12-30T19:00 | BU@L-MD | Boston University Terriers -10.5 (-110) | `with_public_50_59` 14-14 (-5.0%) | money_level, money_moving, sharp_gap | yes |
 | TRIAL | 2026-12-30T19:00 | NHC@NEB | Nebraska Cornhuskers -37.5 (-120) | `with_public_50_59` 14-14 (-5.0%) | money_level, money_moving, sharp_gap | yes |
@@ -297,7 +294,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2026-12-31T00:00 | SLU@FOR | Over 153.5 (-115) | `with_public_50_59` 3-4 (-17.6%) | sharp_gap, money_moving, money_level | yes |
 | TRIAL | 2026-12-31T00:00 | MILW@DET | Over 153.5 (-115) | `with_public_50_59` 3-4 (-17.6%) | follow_move, money_level | yes |
 | TRIAL | 2026-12-31T00:00 | IUIN@NKU | Under 159.5 (-105) | `with_public_50_59` 3-4 (-17.6%) | follow_move | yes |
-| TRIAL | 2026-12-30T17:00 | TOL@MICH | Under 166.5 (-105) | `fade_public_65_74` 4-5 (-15.5%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T23:00 | AKR@MASS | Under 151.5 (-105) | `fade_public_65_74` 4-5 (-15.5%) | fade_public_65 | yes |
 | TRIAL | 2026-12-31T02:30 | ECU@MEM | Under 158.5 (-105) | `fade_public_65_74` 4-5 (-15.5%) | fade_public_65 | yes |
 | TRIAL | 2026-12-30T21:00 | LAF@NAVY | Lafayette Leopards ML -111 | `fade_public_50_59` 0-1 (-100.0%) | money_delta, follow_move, rlm_quiet | yes |
@@ -344,7 +340,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | BENCH | 2026-12-31T01:00 | GW@L-IL | George Washington Colonials -4.5 (-102) | `follow_move` 490-474 (-2.5%) | - |  |
 | BENCH | 2026-12-31T01:00 | STET@UALR | Little Rock Trojans -8.5 (-105) | `follow_move` 490-474 (-2.5%) | - |  |
 | BENCH | 2026-12-31T02:00 | LINW@SIUE | Lindenwood Lions +5.5 (-102) | `follow_move` 490-474 (-2.5%) | - | yes |
-| BENCH | 2026-12-30T17:00 | TOL@MICH | Michigan Wolverines ML -10000 | `with_public_85_100` 39-7 (-5.8%) | money_level, public_75, public_65, follow_move, money_moving, sharp_gap | yes |
 | BENCH | 2026-12-30T18:00 | CHAT@WCU | Western Carolina Catamounts ML -150 | `with_public_85_100` 39-7 (-5.8%) | money_level, public_75, public_65, follow_move | yes |
 | BENCH | 2026-12-30T19:00 | STAN@ND | Notre Dame Fighting Irish ML -225 | `with_public_85_100` 39-7 (-5.8%) | money_level, public_75, public_65, follow_move, money_moving, sharp_gap, consensus_gap | yes |
 | BENCH | 2026-12-30T19:00 | BU@L-MD | Boston University Terriers ML -550 | `with_public_85_100` 39-7 (-5.8%) | money_level, public_75, public_65, money_moving, sharp_gap | yes |
@@ -376,7 +371,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | BENCH | 2026-12-30T21:00 | HALL@DEP | Seton Hall Pirates ML +164 | `money_moving` 503-640 (-12.1%) | sharp_gap, fade_public_65, fade_public_85_100 | yes |
 | BENCH | 2026-12-31T00:30 | DUKE@GT | Georgia Tech Yellow Jackets ML +1400 | `money_moving` 503-640 (-12.1%) | sharp_gap, consensus_gap, fade_public_65, fade_public_85_100 | yes |
 | BENCH | 2026-12-31T01:00 | STET@UALR | Stetson Hatters ML +280 | `money_moving` 503-640 (-12.1%) | sharp_gap, fade_public_65, fade_public_85_100 | yes |
-| BENCH | 2026-12-30T17:00 | TOL@MICH | Toledo Rockets ML +2200 | `consensus_gap` 336-279 (-12.8%) | fade_public_65, fade_public_85_100 | yes |
 | BENCH | 2026-12-30T19:00 | STAN@ND | Stanford Cardinal ML +188 | `fade_public_65` 83-308 (-28.8%) | fade_public_85_100 | yes |
 | BENCH | 2026-12-31T00:00 | URI@JOES | Rhode Island Rams ML +215 | `fade_public_65` 83-308 (-28.8%) | fade_public_85_100 | yes |
 | BENCH | 2026-12-31T00:00 | DAV@DUQ | Duquesne Dukes ML +134 | `fade_public_65` 83-308 (-28.8%) | fade_public_85_100 | yes |
