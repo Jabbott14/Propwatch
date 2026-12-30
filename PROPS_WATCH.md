@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-30T09:59Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-30T11:26Z by `props.py` in GitHub Actions. No Claude session.
 
-13134 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
+13421 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -26,7 +26,7 @@ Generated 2026-12-30T09:59Z by `props.py` in GitHub Actions. No Claude session.
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (549)
+## RETRACED (551)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg

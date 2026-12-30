@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T09:59Z",
- "markets_tracked": 13134,
+ "generated": "2026-12-30T11:26Z",
+ "markets_tracked": 13421,
  "pinnacle_joined": 52,
  "counts": {
   "PIN LEADING": 0,
   "MOVING": 0,
   "HELD, JUICE DRIFTING": 0,
-  "RETRACED": 549
+  "RETRACED": 551
  },
  "buckets": {
   "PIN LEADING": [],
