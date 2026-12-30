@@ -28,5 +28,35 @@
    0,
    14
   ]
+ },
+ "401874425": {
+  "as": 44,
+  "away": "Oklahoma State Cowboys",
+  "away_abbr": "OKST",
+  "away_grp": null,
+  "date": "2026-12-29T22:30Z",
+  "h1a": 24,
+  "h1h": 10,
+  "h2a": 20,
+  "h2h": 11,
+  "home": "Clemson Tigers",
+  "home_abbr": "CLEM",
+  "home_grp": null,
+  "hs": 21,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   7,
+   17,
+   10,
+   10
+  ],
+  "qh": [
+   0,
+   10,
+   3,
+   8
+  ]
  }
 }
