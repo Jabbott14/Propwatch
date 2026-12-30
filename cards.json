@@ -23975,6 +23975,26 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-30-nfl-IND@CLE-total-over",
+  "given": "2026-12-30T17:20Z",
+  "sport": "nfl",
+  "game": "Indianapolis Colts @ Cleveland Browns",
+  "kickoff": "2027-01-03T18:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 40.5 (-120)",
+  "line": 40.5,
+  "price": -120,
+  "group": "CONVICTION",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+pin_rlm; dual tier; Pin 41",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-29-nfl-DET@CHI-spread-home",
   "given": "2026-12-29T23:25Z",
   "sport": "nfl",
