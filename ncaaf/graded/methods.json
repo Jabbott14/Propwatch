@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:04Z",
+ "generated": "2026-12-30T06:46Z",
  "graded_games": 108,
  "methods": [
   {
@@ -6753,25 +6753,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2026-12-30T16:30:00.000Z",
-   "game": "LOU@AUB",
-   "market": "spread",
-   "side": "home",
-   "pick": "Auburn Tigers -13.5 (-122)",
-   "methods": [
-    "spread:consensus_gap",
-    "spread:money_level",
-    "spread:follow_move",
-    "spread:with_public_50_59",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:pin_move"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-31T00:30:00.000Z",
    "game": "MIA@UTAH",
    "market": "spread",
@@ -6780,7 +6761,7 @@
    "methods": [
     "spread:consensus_gap",
     "spread:money_level",
-    "spread:with_public_50_59",
+    "spread:fade_public_50_59",
     "spread:sharp_gap",
     "spread:money_moving"
    ],
@@ -6827,7 +6808,9 @@
    "pick": "Ohio Bobcats +10.5 (-114)",
    "methods": [
     "spread:consensus_gap",
-    "spread:fade_public_60_64"
+    "spread:fade_public_60_64",
+    "spread:sharp_gap",
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -6858,18 +6841,15 @@
     "moneyline:pin_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm_ratio",
-    "moneyline:pin_holding+good_number",
     "moneyline:justin_fade+line+pin",
     "moneyline:justin_quiet_money+pin",
     "moneyline:justin_quiet_money",
     "moneyline:justin_fade+line",
-    "moneyline:pin_holding",
     "moneyline:pin_rlm",
     "moneyline:fade_public_85_100",
     "moneyline:old_strong",
     "moneyline:fade_public_65",
     "moneyline:follow_move",
-    "moneyline:consensus_gap",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
    ],
@@ -7011,6 +6991,25 @@
    "best_status": "COOLING"
   },
   {
+   "kickoff": "2026-12-30T16:30:00.000Z",
+   "game": "LOU@AUB",
+   "market": "spread",
+   "side": "home",
+   "pick": "Auburn Tigers -13.5 (-122)",
+   "methods": [
+    "spread:money_level",
+    "spread:follow_move",
+    "spread:with_public_50_59",
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:pin_move",
+    "spread:pin_value"
+   ],
+   "best_status": "COOLING"
+  },
+  {
    "kickoff": "2026-12-30T20:00:00.000Z",
    "game": "PSU@UK",
    "market": "spread",
@@ -7083,6 +7082,22 @@
    "best_status": "COOLING"
   },
   {
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "game": "TEX@WF",
+   "market": "spread",
+   "side": "away",
+   "pick": "Texas Longhorns -3.5 (-104)",
+   "methods": [
+    "spread:money_level",
+    "spread:fade_public_65",
+    "spread:fade_public_75_84",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:money_delta"
+   ],
+   "best_status": "COOLING"
+  },
+  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "OU@WIS",
    "market": "spread",
@@ -7134,8 +7149,6 @@
     "spread:with_public_60_64",
     "spread:pin_holding",
     "spread:pin_holding+good_number",
-    "spread:sharp_gap",
-    "spread:money_moving",
     "spread:pin_move"
    ],
    "best_status": "COOLING"
@@ -7167,13 +7180,13 @@
     "spread:fade_public_65_74",
     "spread:old_strong",
     "spread:fade_public_65",
-    "spread:pin_rlm",
     "spread:rlm_quiet",
+    "spread:justin_fade+line+pin",
+    "spread:justin_fade+line",
     "spread:justin_quiet_money+pin",
     "spread:justin_quiet_money",
     "spread:pin_holding",
     "spread:pin_holding+good_number",
-    "spread:rlm_ratio",
     "spread:sharp_gap",
     "spread:money_moving",
     "spread:pin_move",
@@ -7192,7 +7205,6 @@
     "spread:old_strong",
     "spread:fade_public_65",
     "spread:pin_rlm",
-    "spread:rlm_quiet",
     "spread:justin_quiet_money+pin",
     "spread:justin_quiet_money",
     "spread:fade_public_75_84",
@@ -7298,7 +7310,7 @@
    "game": "SMU@UCLA",
    "market": "moneyline",
    "side": "home",
-   "pick": "UCLA Bruins ML -315",
+   "pick": "UCLA Bruins ML -320",
    "methods": [
     "moneyline:money_level",
     "moneyline:with_public_85_100",
@@ -7709,7 +7721,6 @@
     "moneyline:pin_value",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
-    "moneyline:consensus_gap",
     "moneyline:money_delta",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
@@ -7760,21 +7771,6 @@
    "methods": [
     "spread:fade_public_60_64",
     "spread:pin_value"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-02T01:00:00.000Z",
-   "game": "TEX@WF",
-   "market": "spread",
-   "side": "away",
-   "pick": "Texas Longhorns -3.5 (-104)",
-   "methods": [
-    "spread:fade_public_65",
-    "spread:fade_public_75_84",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -7913,6 +7909,8 @@
     "total:justin_quiet_money+pin",
     "total:old_strong",
     "total:fade_public_65",
+    "total:rlm_ratio",
+    "total:pin_rlm",
     "total:pin_move",
     "total:money_moving",
     "total:sharp_gap",
@@ -7961,6 +7959,17 @@
     "spread:public_75",
     "spread:with_public_75_84",
     "spread:public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2026-12-31T00:30:00.000Z",
+   "game": "MIA@UTAH",
+   "market": "spread",
+   "side": "away",
+   "pick": "Miami (FL) Hurricanes -1.5 (-100)",
+   "methods": [
+    "spread:with_public_50_59"
    ],
    "best_status": "TRIAL"
   },
@@ -8025,18 +8034,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-31T00:30:00.000Z",
-   "game": "MIA@UTAH",
-   "market": "spread",
-   "side": "away",
-   "pick": "Miami (FL) Hurricanes -1.5 (-100)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "OU@WIS",
    "market": "total",
@@ -8065,7 +8062,7 @@
    "game": "SMU@UCLA",
    "market": "moneyline",
    "side": "away",
-   "pick": "SMU Mustangs ML +250",
+   "pick": "SMU Mustangs ML +255",
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",

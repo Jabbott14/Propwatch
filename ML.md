@@ -1,6 +1,6 @@
 # Walk-forward ML
 
-Generated 2026-12-30 05:04 UTC by `ml.py`. Frozen 2026-12-13.
+Generated 2026-12-30 06:46 UTC by `ml.py`. Frozen 2026-12-13.
 
 One regularised logistic regression per sport x market, retrained before every
 game day on finished games only, then used to predict that day. Bets when the
