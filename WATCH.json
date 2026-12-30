@@ -1,9 +1,68 @@
 {
- "generated": "2026-12-29T21:18Z",
+ "generated": "2026-12-30T01:23Z",
  "counts": {
-  "broken": 0,
-  "loaded": 10,
-  "followed": 1
+  "broken": 2,
+  "loaded": 7,
+  "followed": 2
  },
- "broken": []
+ "broken": [
+  {
+   "g": "DET@CHI",
+   "a": "DET",
+   "h": "CHI",
+   "mk": "spread",
+   "side": "DET",
+   "open": 3.5,
+   "now": 4.5,
+   "mv": 1.0,
+   "pp": -3.73,
+   "lpp": -2.75,
+   "ppp": -0.98,
+   "o_odds": -104,
+   "odds": 100,
+   "tix": 78,
+   "mny": 81,
+   "e_ts": "2026-12-29T1621Z",
+   "e_tix": 75,
+   "e_mny": 85,
+   "nb": 3852,
+   "st": "2027-01-03T21:25:00.000Z",
+   "snaps": 10,
+   "held": 5,
+   "lheld": 8,
+   "pin": 4.5,
+   "lim": 20000,
+   "bet_side": "CHI",
+   "pin_verdict": "2 changes over 2026-12-29T1621Z -> 2026-12-29T2122Z; path -4.5 -> -4.5; extreme -4.5; now -4.5; limit $20,000; Pinnacle has NOT moved toward this side"
+  },
+  {
+   "g": "PHI@SF",
+   "a": "PHI",
+   "h": "SF",
+   "mk": "total",
+   "side": "under",
+   "open": 39.5,
+   "now": 40.5,
+   "mv": 1.0,
+   "pp": -1.59,
+   "lpp": -2.75,
+   "ppp": 1.16,
+   "o_odds": -105,
+   "odds": -110,
+   "tix": 63,
+   "mny": 66,
+   "e_ts": "2026-12-29T1621Z",
+   "e_tix": 67,
+   "e_mny": 69,
+   "nb": 2337,
+   "st": "2027-01-03T21:25:00.000Z",
+   "snaps": 10,
+   "held": 4,
+   "lheld": 4,
+   "pin": 41.0,
+   "lim": 3000,
+   "bet_side": "over",
+   "pin_verdict": "17 changes over 2026-12-28T0117Z -> 2026-12-29T1921Z; path ... 42.5 -> 42 -> 42 -> 42 -> 41 -> 41 -> 41 -> 41; extreme 45.5; now 41; limit $3,000; RETRACED 4.5 off the extreme \u2014 a round trip is a finished move"
+  }
+ ]
 }
