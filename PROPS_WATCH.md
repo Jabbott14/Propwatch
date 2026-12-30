@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-30T18:09Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-30T21:28Z by `props.py` in GitHub Actions. No Claude session.
 
-13771 FanDuel prop/period markets tracked this week; 170 joined to a Pinnacle number.
+13939 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,68 +20,67 @@ Generated 2026-12-30T18:09Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (46)
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 62.5 (-115)  pin O/U None/None  lim None  11 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 62.5 (-113)  pin O/U None/None  lim None  11 chg
-   New York Giants @ Dallas Cowboys   1st Half DAL Cowboys Total Poi Over                   13.5 (-138) -> 13.5 (-146)  pin O/U None/None  lim None  8 chg
-   New York Giants @ Dallas Cowboys   1st Half DAL Cowboys Total Poi Under                  13.5 (108) -> 13.5 (114)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Over     49.5 (-114) -> 42.5 (-114)  pin O/U 46.5/46.5  lim 250  7 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing Yds    Derrick Henry Under    49.5 (-114) -> 42.5 (-114)  pin O/U 46.5/46.5  lim 250  7 chg
-   New York Giants @ Dallas Cowboys   1st Half Spread                New York Giants        1.5 (-120) -> 1.5 (-110)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Dallas Cowboys   1st Half Spread                Dallas Cowboys         -1.5 (100) -> -1.5 (-110)  pin O/U None/None  lim None  7 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     131.5 (-113) -> 125.5 (-113)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing + Rece Samaje Perine Over     49.5 (-115) -> 45.5 (-115)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing + Rece Samaje Perine Under    49.5 (-113) -> 45.5 (-113)  pin O/U None/None  lim None  7 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      131.5 (-115) -> 125.5 (-115)  pin O/U None/None  lim None  6 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Over      40.5 (-114) -> 48.5 (-114)  pin O/U 48.5/48.5  lim 250  5 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Under     40.5 (-114) -> 48.5 (-114)  pin O/U 48.5/48.5  lim 250  5 chg
-   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 45.5 (-114)  pin O/U 48.5/48.5  lim 250  5 chg
-   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 50.5 (-114) -> 45.5 (-114)  pin O/U 48.5/48.5  lim 250  5 chg
-   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Over  72.5 (-114) -> 72.5 (-114)  pin O/U None/None  lim None  4 chg
-   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Under 72.5 (-114) -> 72.5 (-115)  pin O/U None/None  lim None  4 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Over     30.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  4 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Under    30.5 (-114) -> 34.5 (-114)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing + Rece Derrick Henry Over     59.5 (-113) -> 55.5 (-113)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing + Rece Derrick Henry Under    59.5 (-115) -> 55.5 (-115)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Over      15.5 (-114) -> 18.5 (-128)  pin O/U 16.5/16.5  lim 250  3 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Under     15.5 (-114) -> 18.5 (-102)  pin O/U 16.5/16.5  lim 250  3 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Over      13.5 (-114) -> 10.5 (-108)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Under     13.5 (-114) -> 10.5 (-120)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Total Reception Isaac TeSlaa Over      1.5 (182) -> 0.5 (-240)  pin O/U None/None  lim None  3 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Total Reception Isaac TeSlaa Under     1.5 (-250) -> 0.5 (174)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Receiving Yds  Samaje Perine Over     10.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Receiving Yds  Samaje Perine Under    10.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Matthew Hibner - Receiving Yds Matthew Hibner Over    13.5 (-114) -> 10.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Matthew Hibner - Receiving Yds Matthew Hibner Under   13.5 (-114) -> 10.5 (-114)  pin O/U None/None  lim None  3 chg
-   Washington Commanders @ Jacksonvil Austin Ekeler - Rushing Yds    Austin Ekeler Over     14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
-   Washington Commanders @ Jacksonvil Austin Ekeler - Rushing Yds    Austin Ekeler Under    14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
-   Denver Broncos @ New England Patri Eli Raridon - Receiving Yds    Eli Raridon Over       19.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ New England Patri Eli Raridon - Receiving Yds    Eli Raridon Under      19.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Sam LaPorta - Receiving Yds    Sam LaPorta Over       36.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Sam LaPorta - Receiving Yds    Sam LaPorta Under      36.5 (-114) -> 35.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Blake Corum - Receiving Yds    Blake Corum Over       7.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Blake Corum - Receiving Yds    Blake Corum Under      7.5 (-114) -> 8.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Drew Allar - Passing Yds       Drew Allar Over        199.5 (-114) -> 191.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Drew Allar - Passing Yds       Drew Allar Under       199.5 (-114) -> 191.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Receiving Yds     DK Metcalf Over        50.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Receiving Yds     DK Metcalf Under       50.5 (-114) -> 48.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Total Receptions  DK Metcalf Over        4.5 (116) -> 3.5 (-172)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Total Receptions  DK Metcalf Under       4.5 (-154) -> 3.5 (128)  pin O/U None/None  lim None  2 chg
+## MOVING (50)
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Rushing + Rece D'Andre Swift Over     96.5 (-114) -> 98.5 (-114)  pin O/U None/None  lim None  9 chg
+   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Over                   7.5 (-115) -> 8.5 (-111)  pin O/U None/None  lim None  8 chg
+   Kansas City Chiefs @ Los Angeles C 2nd Half LA Chargers Total Poi Under                  7.5 (-111) -> 8.5 (-115)  pin O/U None/None  lim None  8 chg
+   Houston Texans @ Green Bay Packers 1st Half GB Packers Total Poin Over                   12.5 (-111) -> 10.5 (-113)  pin O/U None/None  lim None  8 chg
+   Houston Texans @ Green Bay Packers 1st Half GB Packers Total Poin Under                  12.5 (-115) -> 10.5 (-113)  pin O/U None/None  lim None  8 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Rushing + Rece D'Andre Swift Under    96.5 (-114) -> 98.5 (-114)  pin O/U None/None  lim None  8 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Over       88.5 (-114) -> 88.5 (-114)  pin O/U None/None  lim None  8 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Under      88.5 (-114) -> 88.5 (-114)  pin O/U None/None  lim None  8 chg
+   Indianapolis Colts @ Cleveland Bro Spread                         Indianapolis Colts     5.5 (100) -> 5.5 (100)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro Spread                         Cleveland Browns       -5.5 (-120) -> -5.5 (-120)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Over                   7.5 (-111) -> 7.5 (-113)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Under                  7.5 (-115) -> 7.5 (-113)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Over      40.5 (-114) -> 50.5 (-114)  pin O/U 48.5/48.5  lim 250  6 chg
+   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Under     40.5 (-114) -> 50.5 (-114)  pin O/U 48.5/48.5  lim 250  6 chg
+   Indianapolis Colts @ Cleveland Bro 2nd Half IND Colts Total Point Over                   7.5 (-113) -> 7.5 (-115)  pin O/U None/None  lim None  6 chg
+   Indianapolis Colts @ Cleveland Bro 2nd Half IND Colts Total Point Under                  7.5 (-113) -> 7.5 (-111)  pin O/U None/None  lim None  6 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Over       5.5 (-114) -> 7.5 (-120)  pin O/U None/None  lim None  6 chg
+   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Under      5.5 (-114) -> 7.5 (-108)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing TDs   Jayden Daniels Over    1.5 (182) -> 1.5 (200)  pin O/U 0.5/0.5  lim 250  5 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing TDs   Jayden Daniels Under   1.5 (-250) -> 1.5 (-280)  pin O/U 0.5/0.5  lim 250  5 chg
+   Detroit Lions @ Chicago Bears      Jared Goff - Passing Yds       Jared Goff Over        260.5 (-114) -> 244.5 (-114)  pin O/U None/None  lim None  5 chg
+   Detroit Lions @ Chicago Bears      Jared Goff - Passing Yds       Jared Goff Under       260.5 (-114) -> 244.5 (-114)  pin O/U None/None  lim None  5 chg
+   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Rushing + Rece Dylan Sampson Over     54.5 (-113) -> 57.5 (-114)  pin O/U None/None  lim None  4 chg
+   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Rushing + Rece Dylan Sampson Under    54.5 (-115) -> 57.5 (-114)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Over     45.5 (-114) -> 46.5 (-114)  pin O/U 44.5/44.5  lim 250  3 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Under    45.5 (-114) -> 46.5 (-114)  pin O/U 44.5/44.5  lim 250  3 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Total Receptio D'Andre Swift Over     2.5 (-130) -> 3.5 (120)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Total Receptio D'Andre Swift Under    2.5 (-102) -> 3.5 (-160)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Over  40.5 (-114) -> 46.5 (-114)  pin O/U None/None  lim None  3 chg
+   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Under 40.5 (-114) -> 46.5 (-114)  pin O/U None/None  lim None  3 chg
+   Minnesota Vikings @ New York Jets  Aaron Jones - Rushing + Receiv Aaron Jones Over       56.5 (-113) -> 57.5 (-113)  pin O/U None/None  lim None  3 chg
+   Minnesota Vikings @ New York Jets  Aaron Jones - Rushing + Receiv Aaron Jones Under      56.5 (-115) -> 57.5 (-115)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Cleveland Bro Harold Fannin Jr. - Receiving  Harold Fannin Jr. Over 50.5 (-114) -> 50.5 (-114)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Cleveland Bro Harold Fannin Jr. - Receiving  Harold Fannin Jr. Unde 50.5 (-114) -> 50.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Receiving Yds    Cyrus Allen Over       14.5 (-114) -> 18.5 (-114)  pin O/U 18.5/18.5  lim 250  2 chg
+   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Receiving Yds    Cyrus Allen Under      14.5 (-114) -> 18.5 (-114)  pin O/U 18.5/18.5  lim 250  2 chg
+   Detroit Lions @ Chicago Bears      Caleb Williams - Passing Yds   Caleb Williams Over    251.5 (-114) -> 253.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      Caleb Williams - Passing Yds   Caleb Williams Under   251.5 (-114) -> 253.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Receiving Yds  D'Andre Swift Over     19.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Detroit Lions @ Chicago Bears      D'Andre Swift - Receiving Yds  D'Andre Swift Under    19.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Minnesota Vikings @ New York Jets  Aaron Jones - Rushing Yds      Aaron Jones Over       35.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  2 chg
+   Minnesota Vikings @ New York Jets  Aaron Jones - Rushing Yds      Aaron Jones Under      35.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Rushing Yds    Dylan Sampson Over     28.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
+   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Rushing Yds    Dylan Sampson Under    28.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Daniel Jones - Passing Yds     Daniel Jones Over      216.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Daniel Jones - Passing Yds     Daniel Jones Under     216.5 (-114) -> 218.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Rushing + Rece Audric Estime Over     51.5 (-114) -> 50.5 (-110)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Rushing + Rece Audric Estime Under    51.5 (-114) -> 50.5 (-118)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Receiving Yds  Audric Estime Over     8.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Receiving Yds  Audric Estime Under    8.5 (-114) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (11)
-   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Derrick Henry          0 (155) -> 0 (210)  pin O/U None/None  lim None  9 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Total Receptio Samaje Perine Over     1.5 (-172) -> 1.5 (116)  pin O/U 1.5/1.5  lim 250  3 chg
-   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Total Receptio Samaje Perine Under    1.5 (128) -> 1.5 (-154)  pin O/U 1.5/1.5  lim 250  3 chg
-   Baltimore Ravens @ Cincinnati Beng Matthew Hibner - Total Recepti Matthew Hibner Over    1.5 (-148) -> 1.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Matthew Hibner - Total Recepti Matthew Hibner Under   1.5 (112) -> 1.5 (-114)  pin O/U None/None  lim None  3 chg
-   Denver Broncos @ New England Patri Eli Raridon - Total Receptions Eli Raridon Over       1.5 (-162) -> 1.5 (-188)  pin O/U None/None  lim None  2 chg
-   Denver Broncos @ New England Patri Eli Raridon - Total Receptions Eli Raridon Under      1.5 (122) -> 1.5 (140)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Derrick Henry to recor 0 (240) -> 0 (310)  pin O/U None/None  lim None  2 chg
-   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Derrick Henry to recor 0 (270) -> 0 (340)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Most Passing Yards             Cam Ward               0 (-140) -> 0 (-162)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Most Passing Yards             Drew Allar             0 (108) -> 0 (124)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (6)
+   Indianapolis Colts @ Cleveland Bro Moneyline                      Indianapolis Colts     0 (240) -> 0 (240)  pin O/U None/None  lim None  10 chg
+   Kansas City Chiefs @ Los Angeles C Any Time Touchdown Scorer      Andrew Armstrong       0 (4000) -> 0 (850)  pin O/U None/None  lim None  10 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half Winner                Cleveland Browns       0 (-194) -> 0 (-230)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro 1st Half Winner (3-Way)        Cleveland Browns       0 (-155) -> 0 (-180)  pin O/U None/None  lim None  6 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Total Receptio Audric Estime Over     1.5 (-130) -> 1.5 (-108)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Audric Estime - Total Receptio Audric Estime Under    1.5 (-102) -> 1.5 (-122)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (549)
+## RETRACED (559)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
