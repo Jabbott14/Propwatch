@@ -194,6 +194,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911344": {
+  "as": 98,
+  "away": "Air Force Falcons",
+  "away_abbr": "AF",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 36,
+  "h1h": 37,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "hs": 95,
+  "neutral": false,
+  "ot": true
+ },
  "401911355": {
   "as": 84,
   "away": "Justice Lions",
@@ -204,6 +217,19 @@
   "home": "Grand Canyon Lopes",
   "home_abbr": "GCU",
   "hs": 114,
+  "neutral": false,
+  "ot": false
+ },
+ "401911464": {
+  "as": 64,
+  "away": "South Dakota State Jackrabbits",
+  "away_abbr": "SDST",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 31,
+  "h1h": 37,
+  "home": "Nevada Wolf Pack",
+  "home_abbr": "NEV",
+  "hs": 86,
   "neutral": false,
   "ot": false
  },
@@ -295,6 +321,19 @@
   "home": "Santa Clara Broncos",
   "home_abbr": "SCU",
   "hs": 139,
+  "neutral": false,
+  "ot": false
+ },
+ "401917594": {
+  "as": 77,
+  "away": "Pepperdine Waves",
+  "away_abbr": "PEPP",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 35,
+  "h1h": 40,
+  "home": "Loyola Marymount Lions",
+  "home_abbr": "LMU",
+  "hs": 80,
   "neutral": false,
   "ot": false
  },
@@ -516,6 +555,19 @@
   "home": "Arizona State Sun Devils",
   "home_abbr": "ASU",
   "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
+ "401921070": {
+  "as": 61,
+  "away": "Yale Bulldogs",
+  "away_abbr": "YALE",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 28,
+  "h1h": 37,
+  "home": "San Francisco Dons",
+  "home_abbr": "SF",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -828,6 +880,19 @@
   "home": "Rutgers Scarlet Knights",
   "home_abbr": "RUTG",
   "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
+ "401926140": {
+  "as": 84,
+  "away": "San Diego State Aztecs",
+  "away_abbr": "SDSU",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 39,
+  "h1h": 41,
+  "home": "UCLA Bruins",
+  "home_abbr": "UCLA",
+  "hs": 85,
   "neutral": false,
   "ot": false
  },
