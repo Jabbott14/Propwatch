@@ -58,5 +58,35 @@
    3,
    8
   ]
+ },
+ "401874426": {
+  "as": 16,
+  "away": "Houston Cougars",
+  "away_abbr": "HOU",
+  "away_grp": null,
+  "date": "2026-12-30T02:00Z",
+  "h1a": 10,
+  "h1h": 17,
+  "h2a": 6,
+  "h2h": 21,
+  "home": "Oregon Ducks",
+  "home_abbr": "ORE",
+  "home_grp": null,
+  "hs": 38,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   3,
+   7,
+   3,
+   3
+  ],
+  "qh": [
+   10,
+   7,
+   7,
+   14
+  ]
  }
 }
