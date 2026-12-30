@@ -1,31 +1,31 @@
 # Pinnacle scan
 
-Generated 2026-12-30 01:20 UTC by `pinscan.py` from the raw archive -- independent of the board.
+Generated 2026-12-30 01:30 UTC by `pinscan.py` from the raw archive -- independent of the board.
 Every live NFL spread, total and moneyline where Pinnacle has moved. FANDUEL BEHIND = Pinnacle moved and FanDuel's number is still better on that side. Units of gap: points (spread/total), implied-probability points (moneyline).
 
 | status | kickoff (UTC) | game | play at FanDuel | Pinnacle path | limit | gap | last Pin change |
 |---|---|---|---|---|---|---|---|
-| FANDUEL BEHIND | 01-05T01:15 | Houston Texans @ Green Bay Packers | Under 42.5 (-115) | 45 -> 41.5 | $3,000 | +1 | 8.0h ago |
-| FANDUEL BEHIND | 01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans +1.5 (-110) | +2 -> +1 | $5,000 | +0.5 | 27.7h ago |
-| FANDUEL BEHIND | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Over 40.5 (-116) | 40 -> 41 | $3,000 | +0.5 | 7.0h ago |
-| FANDUEL BEHIND | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts ML +215 | +227 -> +191 | $5,000 | +2.6pp | 27.7h ago |
-| FANDUEL BEHIND | 01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys ML -176 | -161 -> -185 | $5,000 | +1.1pp | 7.0h ago |
-| FANDUEL BEHIND | 01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans ML +166 | +191 -> +163 | $5,000 | +0.4pp | 21.9h ago |
-| FD caught up FRESH | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals -10.5 (-105) | -7.5 -> -10 | $20,000 | -0.5 | 3.0h ago |
-| FD caught up FRESH | 01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Under 43.5 (-110) | 45.5 -> 44 | $5,000 | -0.5 | 3.0h ago |
-| FD caught up FRESH | 01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Under 43.5 (-108) | 45.5 -> 44 | $5,000 | -0.5 | 3.0h ago |
-| FD caught up | 01-03T18:00 | Minnesota Vikings @ New York Jets | Under 37.5 (-108) | 39.5 -> 37.5 | $3,000 | +0 | 6.0h ago |
-| FD caught up | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +4.5 (-104) | +6 -> +4.5 | $7,500 | +0 | 27.7h ago |
-| FD caught up | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Over 51.5 (-115) | 50.5 -> 51.5 | $5,000 | +0 | 4.0h ago |
-| FD caught up | 01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings -4.5 (-110) | -3.5 -> -4.5 | $20,000 | +0 | 6.0h ago |
-| FD caught up | 01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans +3.5 (-110) | +4.5 -> +3.5 | $7,500 | +0 | 21.9h ago |
-| FD caught up | 01-03T21:25 | Detroit Lions @ Chicago Bears | Under 49.5 (-110) | 50.5 -> 49.5 | $3,000 | +0 | 4.0h ago |
-| FD caught up | 01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots +3 (-110) | +3.5 -> +3 | $20,000 | +0 | 11.0h ago |
-| FD caught up | 01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots ML +136 | +167 -> +137 | $10,000 | -0.2pp | 11.0h ago |
-| FD caught up | 01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | Under 40.5 (-110) | 45.5 -> 41 | $3,000 | -0.5 | 6.0h ago |
-| FD caught up | 01-03T18:00 | Buffalo Bills @ Miami Dolphins | Under 43.5 (-105) | 46.5 -> 44 | $3,000 | -0.5 | 19.9h ago |
-| FD caught up | 01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills -17.5 (+100) | -15.5 -> -17 | $10,000 | -0.5 | 19.9h ago |
-| SPENT (retraced) | 01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers +7.5 (-115) | +8.5 -> +7 | $20,000 | +0.5 | 6.0h ago |
-| SPENT (retraced) | 01-03T18:00 | New Orleans Saints @ Atlanta Falcons | New Orleans Saints ML -164 | -146 -> -164 | $10,000 | +0.0pp | 3.0h ago |
-| SPENT (retraced) | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals ML -560 | -336 -> -498 | $10,000 | -1.6pp | 3.0h ago |
-| SPENT (retraced) | 01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings ML -215 | -190 -> -211 | $10,000 | -0.4pp | 6.0h ago |
+| FANDUEL BEHIND FRESH | 01-03T18:00 | Pittsburgh Steelers @ Tennessee Titans | Tennessee Titans +2.5 (-112) | +2 -> +1 | $20,000 | +1.5 | 0.1h ago |
+| FANDUEL BEHIND FRESH | 01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans ML +166 | +191 -> +160 | $10,000 | +0.9pp | 0.1h ago |
+| FANDUEL BEHIND | 01-05T01:15 | Houston Texans @ Green Bay Packers | Under 42.5 (-115) | 45 -> 41.5 | $3,000 | +1 | 8.2h ago |
+| FANDUEL BEHIND | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Over 40.5 (-116) | 40 -> 41 | $3,000 | +0.5 | 7.2h ago |
+| FANDUEL BEHIND | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts ML +215 | +227 -> +191 | $5,000 | +2.6pp | 27.9h ago |
+| FANDUEL BEHIND | 01-03T18:00 | New York Giants @ Dallas Cowboys | Dallas Cowboys ML -176 | -161 -> -185 | $5,000 | +1.1pp | 7.2h ago |
+| FD caught up FRESH | 01-05T01:15 | Houston Texans @ Green Bay Packers | Houston Texans +3.5 (-110) | +4.5 -> +3.5 | $20,000 | +0 | 1.1h ago |
+| FD caught up FRESH | 01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots +3 (-115) | +3.5 -> +3 | $20,000 | +0 | 2.1h ago |
+| FD caught up FRESH | 01-04T01:20 | Denver Broncos @ New England Patriots | New England Patriots ML +132 | +167 -> +134 | $10,000 | -0.4pp | 2.1h ago |
+| FD caught up FRESH | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals -10.5 (-105) | -7.5 -> -10 | $20,000 | -0.5 | 2.1h ago |
+| FD caught up FRESH | 01-02T21:30 | Washington Commanders @ Jacksonville Jaguars | Under 43.5 (-108) | 45.5 -> 44 | $5,000 | -0.5 | 2.1h ago |
+| FD caught up | 01-03T18:00 | Minnesota Vikings @ New York Jets | Under 37.5 (-108) | 39.5 -> 37.5 | $3,000 | +0 | 6.2h ago |
+| FD caught up | 01-03T18:00 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +4.5 (-104) | +6 -> +4.5 | $7,500 | +0 | 27.9h ago |
+| FD caught up | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Over 51.5 (-115) | 50.5 -> 51.5 | $5,000 | +0 | 4.1h ago |
+| FD caught up | 01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings -4.5 (-110) | -3.5 -> -4.5 | $20,000 | +0 | 6.2h ago |
+| FD caught up | 01-03T21:25 | Detroit Lions @ Chicago Bears | Under 49.5 (-110) | 50.5 -> 49.5 | $3,000 | +0 | 4.1h ago |
+| FD caught up | 01-03T21:25 | Philadelphia Eagles @ San Francisco 49ers | Under 40.5 (-110) | 45.5 -> 41 | $3,000 | -0.5 | 6.2h ago |
+| FD caught up | 01-03T18:00 | Buffalo Bills @ Miami Dolphins | Under 43.5 (-105) | 46.5 -> 44 | $3,000 | -0.5 | 20.1h ago |
+| FD caught up | 01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Under 43.5 (-110) | 45.5 -> 44 | $5,000 | -0.5 | 3.1h ago |
+| FD caught up | 01-03T18:00 | Buffalo Bills @ Miami Dolphins | Buffalo Bills -17.5 (+100) | -15.5 -> -17 | $10,000 | -0.5 | 20.1h ago |
+| SPENT (retraced) | 01-03T01:00 | Kansas City Chiefs @ Los Angeles Chargers | Los Angeles Chargers +7.5 (-115) | +8.5 -> +7 | $20,000 | +0.5 | 6.2h ago |
+| SPENT (retraced) | 01-01T01:15 | Baltimore Ravens @ Cincinnati Bengals | Cincinnati Bengals ML -560 | -336 -> -486 | $10,000 | -1.9pp | 2.1h ago |
+| SPENT (retraced) | 01-03T18:00 | New Orleans Saints @ Atlanta Falcons | New Orleans Saints ML -164 | -146 -> -164 | $10,000 | +0.0pp | 3.1h ago |
+| SPENT (retraced) | 01-03T18:00 | Minnesota Vikings @ New York Jets | Minnesota Vikings ML -215 | -190 -> -211 | $10,000 | -0.4pp | 6.2h ago |
