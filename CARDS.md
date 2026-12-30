@@ -5,29 +5,29 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-30T07:09Z
+Generated 2026-12-30T07:23Z
 
 ```
 
 #### CBB
--- CBB — distinct plays (first entry per game/market/side; 32 re-quotes folded) --
-  total                            207-178  +8.66u  ROI +2.3%  hit 53.8%  n=385
-  spread                           60-55  -2.02u  ROI -1.8%  hit 52.2%  n=115
-  moneyline                        50-67  +3.49u  ROI +3.0%  hit 42.7%  n=117
+-- CBB — distinct plays (first entry per game/market/side; 37 re-quotes folded) --
+  total                            210-182  +7.39u  ROI +1.9%  hit 53.6%  n=392
+  spread                           60-56  -3.02u  ROI -2.6%  hit 51.7%  n=116
+  moneyline                        51-69  +6.99u  ROI +5.8%  hit 42.5%  n=120
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             314-296  +11.39u  ROI +1.9%  hit 51.5%  n=610
+  LEAN                             318-303  +12.62u  ROI +2.0%  hit 51.2%  n=621
 
 == CBB — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            221-192  +7.28u  ROI +1.8%  hit 53.5%  n=413  (break-even ~52.4%)
-  spread                           62-55  -0.12u  ROI -0.1%  hit 53.0%  n=117  (break-even ~52.4%)
-  moneyline                        50-69  +1.49u  ROI +1.3%  hit 42.0%  n=119  (break-even ~varies by price)
+  total                            226-197  +6.75u  ROI +1.6%  hit 53.4%  n=423  (break-even ~52.4%)
+  spread                           62-56  -1.12u  ROI -0.9%  hit 52.5%  n=118  (break-even ~52.4%)
+  moneyline                        52-72  +8.99u  ROI +7.3%  hit 41.9%  n=124  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             330-312  +9.91u  ROI +1.5%  hit 51.4%  n=642
+  LEAN                             337-321  +15.88u  ROI +2.4%  hit 51.2%  n=658
 
 == NCAAF — every logged entry, re-quotes counted each time (never pooled) ==
   spread                           0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1  (break-even ~52.4%)
@@ -70,23 +70,7 @@ Generated 2026-12-30T07:09Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 63
-  2026-12-30T03:00  LEAN       2026-12-28-cbb-AFA@UTAH-total-under            Under 163.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-28-cbb-SDST@NEV-total-over             Over 148.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-AFA@UTAH-moneyline-away         AFA ML +550
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-AFA@UTAH-total-under            Under 162.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-PEPP@LMU-moneyline-away         PEPP ML -132
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-PEPP@LMU-total-over             Over 146.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-PRIN@SMC-total-over             Over 153.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-SAM@ALA-total-over              Over 167.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-SDST@NEV-spread-away            SDST +17.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-SDST@NEV-total-over             Over 148.5 (-115)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-SDSU@UCLA-total-under           Under 147.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-YALE@SF-moneyline-away          YALE ML +198
-  2026-12-30T03:00  LEAN       2026-12-29-cbb-YALE@SF-total-under             Under 134.5 (-110)
-  2026-12-30T03:00  LEAN       2026-12-30-cbb-AFA@UTAH-moneyline-away         AFA ML +500
-  2026-12-30T03:00  LEAN       2026-12-30-cbb-PEPP@LMU-moneyline-away         PEPP ML -150
-  2026-12-30T03:00  LEAN       2026-12-30-cbb-PEPP@LMU-total-over             Over 147.5 (-115)
+open: 52
   2026-12-30T17:00  LEAN       2026-12-29-cbb-TOL@MICH-total-over             Over 165.5 (-110)
   2026-12-30T17:00  LEAN       2026-12-30-cbb-TOL@MICH-total-over             Over 165.5 (-115)
   2026-12-30T18:00  LEAN       2026-12-30-cbb-CHAT@WCU-total-over             Over 147.5 (-110)
@@ -94,21 +78,26 @@ open: 63
   2026-12-30T19:00  LEAN       2026-12-30-cbb-BU@L-MD-total-over              Over 140.5 (-115)
   2026-12-30T21:00  LEAN       2026-12-29-cbb-LAF@NAVY-total-over             Over 133.5 (-110)
   2026-12-30T21:00  LEAN       2026-12-30-cbb-CAL@UNC-total-over              Over 154.5 (-115)
+  2026-12-30T21:00  LEAN       2026-12-30-cbb-ORE@OSU-total-over              Over 158.5 (-110)
   2026-12-30T21:30  LEAN       2026-12-29-cbb-AMER@LEH-total-over             Over 141.5 (-110)
   2026-12-30T23:00  LEAN       2026-12-29-cbb-FUR@VMI-total-over              Over 152.5 (-115)
   2026-12-30T23:00  LEAN       2026-12-29-cbb-TNTC@WOF-total-under            Under 174.5 (-110)
   2026-12-30T23:00  LEAN       2026-12-30-cbb-ETSU@MER-total-over             Over 153.5 (-110)
+  2026-12-30T23:00  LEAN       2026-12-30-cbb-NIU@YSU-total-over              Over 144.5 (-110)
   2026-12-30T23:00  LEAN       2026-12-30-cbb-SJU@PROV-total-over             Over 152.5 (-115)
   2026-12-31T00:00  LEAN       2026-12-29-cbb-GB@OAK-total-over               Over 149.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-29-cbb-LAS@DAY-total-over              Over 141.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-LAS@DAY-total-over              Over 142.5 (-110)
+  2026-12-31T00:00  LEAN       2026-12-30-cbb-MILW@DET-total-under            Under 152.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-SLU@FOR-total-under             Under 155.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-moneyline-home          WIS ML -580
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-total-over              Over 148.5 (-115)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-STET@UALR-total-under           Under 157.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-USF@TLSA-moneyline-away         USF ML +146
   2026-12-31T01:00  LEAN       2026-12-30-cbb-XAV@GTWN-moneyline-home         GTWN ML +116
+  2026-12-31T01:00  LEAN       2026-12-30-cbb-XAV@GTWN-total-under            Under 158.5 (-110)
   2026-12-31T02:00  LEAN       2026-12-30-cbb-LINW@SIUE-total-under           Under 138.5 (-110)
+  2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-moneyline-away         MORE ML +385
   2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-total-over             Over 141.5 (-115)
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240

@@ -1,6 +1,6 @@
 # CBB hypotheses
 
-Generated 2026-12-30 07:09 UTC from 2073 graded games. Written by `hypotheses.py cbb`.
+Generated 2026-12-30 07:23 UTC from 2080 graded games. Written by `hypotheses.py cbb`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -17,62 +17,63 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 
 | market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|
-| total | base_under | 236-241-0 | 49.5 | 52.0 | -23.63 | -5.0 |
-| total | base_over | 241-236-0 | 50.5 | 52.7 | -20.07 | -4.2 |
+| total | base_under | 239-245-0 | 49.4 | 52.0 | -24.86 | -5.1 |
+| total | base_over | 245-239-0 | 50.6 | 52.7 | -19.51 | -4.0 |
 | total | pin_rlm_under | 43-29-0 | 59.7 | 52.0 | +10.56 | +14.7 |
 | total | pin_rlm_over | 3-2-0 | 60.0 | 52.8 | +0.69 | +13.8 |
-| total | money_delta_under | 67-68-0 | 49.6 | 52.1 | -6.43 | -4.8 |
-| total | money_delta_over | 16-14-0 | 53.3 | 52.8 | +0.31 | +1.0 |
+| total | money_delta_under | 68-69-0 | 49.6 | 52.1 | -6.52 | -4.8 |
+| total | money_delta_over | 17-15-0 | 53.1 | 52.8 | +0.22 | +0.7 |
 | total | consensus_gap_under | 23-6-0 | 79.3 | 52.6 | +14.79 | +51.0 |
 | total | consensus_gap_over | 39-43-0 | 47.6 | 53.2 | -8.61 | -10.5 |
 | total | rlm_ratio_under | 54-52-0 | 50.9 | 52.0 | -2.30 | -2.2 |
 | total | rlm_ratio_over | 7-8-0 | 46.7 | 52.9 | -1.75 | -11.7 |
-| total | fade_public_65 | 194-196-0 | 49.7 | 52.1 | -17.69 | -4.5 |
-| total | fade_public_75 | 163-161-0 | 50.3 | 52.0 | -11.06 | -3.4 |
-| total | sharp_buy_10 | 98-94-0 | 51.0 | 52.3 | -4.60 | -2.4 |
-| total | sharp_buy_15 | 64-62-0 | 50.8 | 52.3 | -3.78 | -3.0 |
-| total | fade65+sharp10 | 63-54-0 | 53.8 | 52.1 | +3.89 | +3.3 |
-| total | fade65+pin | 64-44-0 | 59.3 | 52.1 | +14.74 | +13.7 |
-| total | sharp10+pin | 49-34-0 | 59.0 | 52.4 | +10.56 | +12.7 |
+| total | fade_public_65 | 195-198-0 | 49.6 | 52.1 | -18.78 | -4.8 |
+| total | fade_public_75 | 164-163-0 | 50.2 | 52.0 | -12.15 | -3.7 |
+| total | sharp_buy_10 | 100-97-0 | 50.8 | 52.3 | -5.82 | -3.0 |
+| total | sharp_buy_15 | 66-63-0 | 51.2 | 52.3 | -3.00 | -2.3 |
+| total | fade65+sharp10 | 64-54-0 | 54.2 | 52.1 | +4.80 | +4.1 |
+| total | fade65+pin | 64-45-0 | 58.7 | 52.1 | +13.74 | +12.6 |
+| total | sharp10+pin | 50-35-0 | 58.8 | 52.4 | +10.43 | +12.3 |
 | total | fade65+sharp10+pin | 28-18-0 | 60.9 | 52.1 | +7.74 | +16.8 |
 | total | consensus_3 | 21-15-0 | 58.3 | 52.2 | +4.14 | +11.5 |
 | total | consensus_4 | 2-0-0 | 100.0 | 52.9 | +1.78 | +88.9 |
-| total | pin_gap_0.5 | 75-42-0 | 64.1 | 52.8 | +25.14 | +21.5 |
-| total | pin_gap_1 | 30-13-0 | 69.8 | 52.8 | +13.82 | +32.1 |
-| total | steam_2 | 45-38-0 | 54.2 | 52.3 | +2.96 | +3.6 |
+| total | pin_gap_0.5 | 76-42-0 | 64.4 | 52.8 | +26.01 | +22.0 |
+| total | pin_gap_1 | 31-13-0 | 70.5 | 52.8 | +14.69 | +33.4 |
+| total | steam_2 | 46-38-0 | 54.8 | 52.3 | +3.92 | +4.7 |
 | total | steam_3 | 8-8-0 | 50.0 | 52.2 | -0.72 | -4.5 |
-| total | rlmq_pin | 7-5-0 | 58.3 | 51.7 | +1.61 | +13.5 |
+| total | rlmq_pin | 7-6-0 | 53.8 | 51.7 | +0.61 | +4.7 |
 | total | rlmq_nopin | 7-9-0 | 43.8 | 52.0 | -2.50 | -15.6 |
 | total | rlmr_pin | 6-4-0 | 60.0 | 52.1 | +1.54 | +15.4 |
 | total | rlmr_nopin | 5-5-0 | 50.0 | 52.4 | -0.49 | -4.9 |
-| spread | base_home | 240-237-0 | 50.3 | 52.9 | -24.04 | -5.0 |
-| spread | fade_public_65 | 90-71-0 | 55.9 | 52.2 | +10.99 | +6.8 |
-| spread | fade_public_75 | 36-19-0 | 65.5 | 52.2 | +13.83 | +25.2 |
-| spread | sharp_buy_10 | 123-124-0 | 49.8 | 52.3 | -12.07 | -4.9 |
-| spread | sharp_buy_15 | 86-89-0 | 49.1 | 52.4 | -11.27 | -6.4 |
-| spread | fade65+sharp10 | 29-24-0 | 54.7 | 52.3 | +2.10 | +4.0 |
-| spread | fade65+pin | 34-21-0 | 61.8 | 52.4 | +9.85 | +17.9 |
-| spread | sharp10+pin | 46-42-0 | 52.3 | 52.3 | -0.28 | -0.3 |
-| spread | fade65+sharp10+pin | 14-9-0 | 60.9 | 52.4 | +3.56 | +15.5 |
+| spread | base_home | 243-241-0 | 50.2 | 52.9 | -25.35 | -5.2 |
+| spread | fade_public_65 | 92-73-0 | 55.8 | 52.2 | +10.84 | +6.6 |
+| spread | fade_public_75 | 36-20-0 | 64.3 | 52.2 | +12.83 | +22.9 |
+| spread | sharp_buy_10 | 126-127-0 | 49.8 | 52.3 | -12.27 | -4.8 |
+| spread | sharp_buy_15 | 89-92-0 | 49.2 | 52.4 | -11.46 | -6.3 |
+| spread | fade65+sharp10 | 31-26-0 | 54.4 | 52.3 | +1.95 | +3.4 |
+| spread | fade65+pin | 35-21-0 | 62.5 | 52.3 | +10.79 | +19.3 |
+| spread | sharp10+pin | 47-43-0 | 52.2 | 52.3 | -0.34 | -0.4 |
+| spread | fade65+sharp10+pin | 15-9-0 | 62.5 | 52.4 | +4.51 | +18.8 |
 | spread | consensus_3 | 9-7-0 | 56.2 | 52.5 | +0.93 | +5.8 |
-| spread | pin_gap_0.5 | 50-40-0 | 55.6 | 53.3 | +3.88 | +4.3 |
-| spread | pin_gap_1 | 15-5-0 | 75.0 | 53.6 | +8.08 | +40.4 |
+| spread | pin_gap_0.5 | 52-40-0 | 56.5 | 53.3 | +5.66 | +6.1 |
+| spread | pin_gap_1 | 16-5-0 | 76.2 | 53.6 | +8.92 | +42.5 |
 | spread | rlmq_pin | 1-1-0 | 50.0 | 52.4 | -0.09 | -4.5 |
 | spread | rlmq_nopin | 3-2-0 | 60.0 | 51.2 | +0.81 | +16.3 |
-| spread | rlmr_pin | 8-2-0 | 80.0 | 52.9 | +5.09 | +50.9 |
-| moneyline | base_home | 274-129-0 | 68.0 | 71.9 | -40.01 | -9.9 |
-| moneyline | fade_public_65 | 81-303-0 | 21.1 | 24.4 | -114.04 | -29.7 |
-| moneyline | fade_public_75 | 73-295-0 | 19.8 | 23.3 | -114.95 | -31.2 |
-| moneyline | sharp_buy_10 | 42-72-0 | 36.8 | 38.6 | -5.06 | -4.4 |
-| moneyline | sharp_buy_15 | 28-53-0 | 34.6 | 37.2 | -6.07 | -7.5 |
-| moneyline | fade65+sharp10 | 30-55-0 | 35.3 | 32.1 | +3.20 | +3.8 |
-| moneyline | fade65+pin | 21-60-0 | 25.9 | 32.0 | -3.18 | -3.9 |
-| moneyline | sharp10+pin | 9-18-0 | 33.3 | 42.3 | -5.62 | -20.8 |
-| moneyline | fade65+sharp10+pin | 6-14-0 | 30.0 | 37.1 | -3.82 | -19.1 |
+| spread | rlmr_pin | 9-2-0 | 81.8 | 52.8 | +6.04 | +54.9 |
+| spread | rlmr_nopin | 1-1-0 | 50.0 | 51.4 | -0.09 | -4.5 |
+| moneyline | base_home | 280-130-0 | 68.3 | 72.1 | -38.95 | -9.5 |
+| moneyline | fade_public_65 | 83-308-0 | 21.2 | 24.3 | -112.79 | -28.8 |
+| moneyline | fade_public_75 | 75-300-0 | 20.0 | 23.3 | -113.70 | -30.3 |
+| moneyline | sharp_buy_10 | 43-73-0 | 37.1 | 38.3 | -1.06 | -0.9 |
+| moneyline | sharp_buy_15 | 29-53-0 | 35.4 | 36.9 | -1.07 | -1.3 |
+| moneyline | fade65+sharp10 | 31-56-0 | 35.6 | 31.9 | +7.20 | +8.3 |
+| moneyline | fade65+pin | 22-61-0 | 26.5 | 31.7 | +0.82 | +1.0 |
+| moneyline | sharp10+pin | 10-18-0 | 35.7 | 41.4 | -0.62 | -2.2 |
+| moneyline | fade65+sharp10+pin | 7-14-0 | 33.3 | 36.1 | +1.18 | +5.6 |
 | moneyline | consensus_3 | 5-21-0 | 19.2 | 30.3 | -6.09 | -23.4 |
 | moneyline | consensus_4 | 1-1-0 | 50.0 | 31.7 | -0.12 | -5.8 |
-| moneyline | rlmq_pin | 1-5-0 | 16.7 | 25.5 | -3.54 | -59.0 |
-| moneyline | rlmq_nopin | 2-10-0 | 16.7 | 17.4 | -5.55 | -46.2 |
+| moneyline | rlmq_pin | 1-6-0 | 14.3 | 25.4 | -4.54 | -64.9 |
+| moneyline | rlmq_nopin | 2-11-0 | 15.4 | 17.0 | -6.55 | -50.4 |
 | moneyline | rlmr_pin | 0-3-0 | 0.0 | 27.0 | -3.00 | -100.0 |
 | moneyline | rlmr_nopin | 1-4-0 | 20.0 | 29.1 | -1.75 | -35.0 |
 
@@ -80,26 +81,26 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 
 | market | hypothesis | W-L-P | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|
-| total | base_under | 229-244-0 | 48.4 | 52.0 | -32.31 | -6.8 |
-| total | base_over | 244-229-0 | 51.6 | 52.8 | -10.53 | -2.2 |
+| total | base_under | 230-250-0 | 47.9 | 52.0 | -37.40 | -7.8 |
+| total | base_over | 250-230-0 | 52.1 | 52.8 | -6.11 | -1.3 |
 | total | money_delta_under | 3-2-0 | 60.0 | 51.7 | +0.77 | +15.4 |
-| total | consensus_gap_under | 14-15-0 | 48.3 | 52.5 | -2.32 | -8.0 |
-| total | consensus_gap_over | 37-38-0 | 49.3 | 52.9 | -4.93 | -6.6 |
+| total | consensus_gap_under | 15-16-0 | 48.4 | 52.5 | -2.41 | -7.8 |
+| total | consensus_gap_over | 39-38-0 | 50.6 | 52.9 | -3.11 | -4.0 |
 | total | rlm_ratio_under | 8-4-0 | 66.7 | 52.3 | +3.29 | +27.4 |
 | total | rlm_ratio_over | 1-1-0 | 50.0 | 53.5 | -0.13 | -6.5 |
-| total | fade_public_65 | 27-30-0 | 47.4 | 52.1 | -5.14 | -9.0 |
-| total | fade_public_75 | 20-22-0 | 47.6 | 52.2 | -3.66 | -8.7 |
+| total | fade_public_65 | 27-31-0 | 46.6 | 52.1 | -6.14 | -10.6 |
+| total | fade_public_75 | 20-23-0 | 46.5 | 52.1 | -4.66 | -10.8 |
 | total | sharp_buy_10 | 15-11-0 | 57.7 | 52.4 | +2.63 | +10.1 |
 | total | sharp_buy_15 | 8-5-0 | 61.5 | 52.5 | +2.28 | +17.5 |
 | total | fade65+sharp10 | 9-5-0 | 64.3 | 52.3 | +3.15 | +22.5 |
 | total | sharp10+pin | 0-2-0 | 0.0 | 53.4 | -2.00 | -100.0 |
 | total | pin_gap_0.5 | 1-1-0 | 50.0 | 52.9 | -0.13 | -6.5 |
 | total | pin_gap_1 | 1-0-0 | 100.0 | 53.5 | +0.87 | +87.0 |
-| total | steam_2 | 40-29-0 | 58.0 | 52.5 | +7.14 | +10.3 |
+| total | steam_2 | 40-31-0 | 56.3 | 52.5 | +5.14 | +7.2 |
 | total | steam_3 | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
 | total | rlmq_nopin | 5-4-0 | 55.6 | 52.4 | +0.52 | +5.7 |
 | total | rlmr_nopin | 4-3-0 | 57.1 | 52.8 | +0.56 | +8.1 |
-| spread | base_home | 233-241-0 | 49.2 | 53.1 | -34.37 | -7.3 |
+| spread | base_home | 236-245-0 | 49.1 | 53.1 | -35.87 | -7.5 |
 | spread | fade_public_65 | 1-3-0 | 25.0 | 52.0 | -2.04 | -51.0 |
 | spread | sharp_buy_10 | 9-11-0 | 45.0 | 52.6 | -2.89 | -14.4 |
 | spread | sharp_buy_15 | 6-5-0 | 54.5 | 52.3 | +0.52 | +4.7 |
@@ -108,9 +109,9 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | pin_gap_0.5 | 1-2-0 | 33.3 | 53.3 | -1.02 | -34.0 |
 | spread | pin_gap_1 | 0-1-0 | 0.0 | 54.5 | -1.00 | -100.0 |
 | spread | rlmq_nopin | 1-0-0 | 100.0 | 52.4 | +0.91 | +90.9 |
-| moneyline | base_home | 260-128-0 | 67.0 | 71.0 | -38.58 | -9.9 |
-| moneyline | fade_public_65 | 12-64-0 | 15.8 | 21.4 | -29.34 | -38.6 |
-| moneyline | fade_public_75 | 10-64-0 | 13.5 | 20.7 | -31.66 | -42.8 |
+| moneyline | base_home | 265-129-0 | 67.3 | 71.1 | -37.92 | -9.6 |
+| moneyline | fade_public_65 | 12-65-0 | 15.6 | 21.4 | -30.34 | -39.4 |
+| moneyline | fade_public_75 | 10-65-0 | 13.3 | 20.8 | -32.66 | -43.5 |
 | moneyline | sharp_buy_10 | 8-24-0 | 25.0 | 33.1 | -6.81 | -21.3 |
 | moneyline | sharp_buy_15 | 7-20-0 | 25.9 | 32.2 | -3.57 | -13.2 |
 | moneyline | fade65+sharp10 | 6-20-0 | 23.1 | 28.4 | -4.48 | -17.2 |
@@ -118,8 +119,8 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | moneyline | sharp10+pin | 0-2-0 | 0.0 | 48.1 | -2.00 | -100.0 |
 | moneyline | fade65+sharp10+pin | 0-1-0 | 0.0 | 43.9 | -1.00 | -100.0 |
 | moneyline | consensus_3 | 0-1-0 | 0.0 | 18.9 | -1.00 | -100.0 |
-| moneyline | rlmq_nopin | 0-4-0 | 0.0 | 20.2 | -4.00 | -100.0 |
-| moneyline | rlmr_nopin | 0-5-0 | 0.0 | 25.7 | -5.00 | -100.0 |
+| moneyline | rlmq_nopin | 0-5-0 | 0.0 | 20.7 | -5.00 | -100.0 |
+| moneyline | rlmr_nopin | 0-6-0 | 0.0 | 25.2 | -6.00 | -100.0 |
 
 ## DISCOVERY -- CLOSE
 
