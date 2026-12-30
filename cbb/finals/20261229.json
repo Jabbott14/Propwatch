@@ -246,6 +246,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917592": {
+  "as": 53,
+  "away": "Pacific Tigers",
+  "away_abbr": "PAC",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 16,
+  "h1h": 31,
+  "home": "Utah State Aggies",
+  "home_abbr": "USU",
+  "hs": 81,
+  "neutral": false,
+  "ot": false
+ },
  "401917593": {
   "as": 70,
   "away": "Dominican (CA) Penguins",
@@ -467,6 +480,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920958": {
+  "as": 71,
+  "away": "Southern Illinois Salukis",
+  "away_abbr": "SIU",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 31,
+  "h1h": 50,
+  "home": "Arizona State Sun Devils",
+  "home_abbr": "ASU",
+  "hs": 92,
+  "neutral": false,
+  "ot": false
+ },
  "401921092": {
   "as": 75,
   "away": "Coppin State Eagles",
@@ -610,6 +636,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922525": {
+  "as": 78,
+  "away": "Valparaiso Beacons",
+  "away_abbr": "VAL",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 37,
+  "h1h": 29,
+  "home": "Bradley Braves",
+  "home_abbr": "BRAD",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401923321": {
   "as": 80,
   "away": "Columbia Lions",
@@ -672,6 +711,19 @@
   "home": "UNLV Rebels",
   "home_abbr": "UNLV",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401925019": {
+  "as": 106,
+  "away": "Lamar Cardinals",
+  "away_abbr": "LAM",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 47,
+  "h1h": 53,
+  "home": "Boise State Broncos",
+  "home_abbr": "BOIS",
+  "hs": 118,
   "neutral": false,
   "ot": false
  },
@@ -805,6 +857,19 @@
   "neutral": false,
   "ot": false
  },
+ "401929183": {
+  "as": 48,
+  "away": "Fresno State Bulldogs",
+  "away_abbr": "FRES",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 20,
+  "h1h": 49,
+  "home": "UC Irvine Anteaters",
+  "home_abbr": "UCI",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401929416": {
   "as": 81,
   "away": "Texas A&M-San Antonio Jaguars",
@@ -815,6 +880,32 @@
   "home": "Texas Southern Tigers",
   "home_abbr": "TXSO",
   "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
+ "401929618": {
+  "as": 61,
+  "away": "New Mexico Highlands Cowboys",
+  "away_abbr": "NMHU",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 39,
+  "h1h": 46,
+  "home": "UTEP Miners",
+  "home_abbr": "UTEP",
+  "hs": 107,
+  "neutral": false,
+  "ot": false
+ },
+ "401944365": {
+  "as": 58,
+  "away": "Northern New Mexico Eagles",
+  "away_abbr": "NNMC",
+  "date": "2026-12-30T02:00Z",
+  "h1a": 32,
+  "h1h": 55,
+  "home": "New Mexico Lobos",
+  "home_abbr": "UNM",
+  "hs": 120,
   "neutral": false,
   "ot": false
  }
