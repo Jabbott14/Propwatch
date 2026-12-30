@@ -1,4 +1,17 @@
 {
+ "401906768": {
+  "as": 64,
+  "away": "Samford Bulldogs",
+  "away_abbr": "SAM",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 28,
+  "h1h": 46,
+  "home": "Alabama Crimson Tide",
+  "home_abbr": "ALA",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
  "401906778": {
   "as": 48,
   "away": "Long Island University Sharks",
@@ -243,6 +256,19 @@
   "home": "Minnesota Golden Gophers",
   "home_abbr": "MINN",
   "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401917591": {
+  "as": 87,
+  "away": "Princeton Tigers",
+  "away_abbr": "PRIN",
+  "date": "2026-12-30T03:00Z",
+  "h1a": 33,
+  "h1h": 46,
+  "home": "Saint Mary's Gaels",
+  "home_abbr": "SMC",
+  "hs": 97,
   "neutral": false,
   "ot": false
  },
