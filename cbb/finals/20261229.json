@@ -12,6 +12,45 @@
   "neutral": false,
   "ot": false
  },
+ "401906790": {
+  "as": 61,
+  "away": "North Florida Ospreys",
+  "away_abbr": "UNF",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 36,
+  "h1h": 48,
+  "home": "Georgia Bulldogs",
+  "home_abbr": "UGA",
+  "hs": 106,
+  "neutral": false,
+  "ot": false
+ },
+ "401906859": {
+  "as": 62,
+  "away": "Norfolk State Spartans",
+  "away_abbr": "NORF",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 44,
+  "h1h": 38,
+  "home": "Tennessee Volunteers",
+  "home_abbr": "TENN",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
+ "401909758": {
+  "as": 49,
+  "away": "Mississippi Valley State Delta Devils",
+  "away_abbr": "MVSU",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 18,
+  "h1h": 58,
+  "home": "Baylor Bears",
+  "home_abbr": "BAY",
+  "hs": 112,
+  "neutral": false,
+  "ot": false
+ },
  "401911065": {
   "as": 57,
   "away": "Aquinas Saints",
@@ -22,6 +61,19 @@
   "home": "Bowling Green Falcons",
   "home_abbr": "BGSU",
   "hs": 99,
+  "neutral": false,
+  "ot": false
+ },
+ "401911066": {
+  "as": 43,
+  "away": "East West Phantoms",
+  "away_abbr": "EAWE",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 26,
+  "h1h": 59,
+  "home": "Ball State Cardinals",
+  "home_abbr": "BALL",
+  "hs": 117,
   "neutral": false,
   "ot": false
  },
@@ -61,6 +113,32 @@
   "home": "Brown Bears",
   "home_abbr": "BRWN",
   "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
+ "401911479": {
+  "as": 48,
+  "away": "Lincoln (CA) Oaklanders",
+  "away_abbr": "LNCA",
+  "date": "2026-12-30T00:30Z",
+  "h1a": 22,
+  "h1h": 55,
+  "home": "San Jos\u00e9 State Spartans",
+  "home_abbr": "SJSU",
+  "hs": 108,
+  "neutral": false,
+  "ot": false
+ },
+ "401913534": {
+  "as": 76,
+  "away": "Seattle U Redhawks",
+  "away_abbr": "SEA",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 28,
+  "h1h": 51,
+  "home": "Illinois Fighting Illini",
+  "home_abbr": "ILL",
+  "hs": 99,
   "neutral": false,
   "ot": false
  },
@@ -155,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920700": {
+  "as": 53,
+  "away": "Western New England Golden Bears",
+  "away_abbr": "WNE",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 23,
+  "h1h": 49,
+  "home": "Vermont Catamounts",
+  "home_abbr": "UVM",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401920875": {
   "as": 70,
   "away": "Saint Elizabeth Eagles",
@@ -181,6 +272,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920929": {
+  "as": 66,
+  "away": "Marist Red Foxes",
+  "away_abbr": "MRST",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 39,
+  "h1h": 26,
+  "home": "Mount St. Mary's Mountaineers",
+  "home_abbr": "MSM",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
  "401921092": {
   "as": 75,
   "away": "Coppin State Eagles",
@@ -191,6 +295,19 @@
   "home": "UMBC Retrievers",
   "home_abbr": "UMBC",
   "hs": 63,
+  "neutral": false,
+  "ot": false
+ },
+ "401921196": {
+  "as": 61,
+  "away": "Iona Gaels",
+  "away_abbr": "IONA",
+  "date": "2026-12-30T00:30Z",
+  "h1a": 24,
+  "h1h": 32,
+  "home": "Merrimack Warriors",
+  "home_abbr": "MRMK",
+  "hs": 64,
   "neutral": false,
   "ot": false
  },
@@ -233,6 +350,32 @@
   "neutral": false,
   "ot": false
  },
+ "401922521": {
+  "as": 66,
+  "away": "Drake Bulldogs",
+  "away_abbr": "DRKE",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 26,
+  "h1h": 29,
+  "home": "Indiana State Sycamores",
+  "home_abbr": "INST",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401922524": {
+  "as": 69,
+  "away": "Northern Iowa Panthers",
+  "away_abbr": "UNI",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 34,
+  "h1h": 24,
+  "home": "Belmont Bruins",
+  "home_abbr": "BEL",
+  "hs": 58,
+  "neutral": false,
+  "ot": false
+ },
  "401923321": {
   "as": 80,
   "away": "Columbia Lions",
@@ -256,6 +399,45 @@
   "home": "UMass Lowell River Hawks",
   "home_abbr": "UML",
   "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
+ "401924767": {
+  "as": 79,
+  "away": "Siena Saints",
+  "away_abbr": "SIE",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 41,
+  "h1h": 39,
+  "home": "Fairfield Stags",
+  "home_abbr": "FAIR",
+  "hs": 72,
+  "neutral": false,
+  "ot": false
+ },
+ "401924864": {
+  "as": 70,
+  "away": "Quinnipiac Bobcats",
+  "away_abbr": "QUIN",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 28,
+  "h1h": 29,
+  "home": "Rider Broncs",
+  "home_abbr": "RID",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
+ "401924916": {
+  "as": 62,
+  "away": "Westminster (UT) Griffins",
+  "away_abbr": "WUUT",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 26,
+  "h1h": 39,
+  "home": "UNLV Rebels",
+  "home_abbr": "UNLV",
+  "hs": 88,
   "neutral": false,
   "ot": false
  },
@@ -285,6 +467,19 @@
   "neutral": false,
   "ot": false
  },
+ "401925753": {
+  "as": 54,
+  "away": "Elms Blazers",
+  "away_abbr": "ELMS",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 24,
+  "h1h": 36,
+  "home": "Central Connecticut Blue Devils",
+  "home_abbr": "CCSU",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401926137": {
   "as": 51,
   "away": "Delaware State Hornets",
@@ -295,6 +490,32 @@
   "home": "Rutgers Scarlet Knights",
   "home_abbr": "RUTG",
   "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
+ "401926831": {
+  "as": 46,
+  "away": "Molloy Lions",
+  "away_abbr": "MLLY",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 20,
+  "h1h": 47,
+  "home": "Hofstra Pride",
+  "home_abbr": "HOF",
+  "hs": 103,
+  "neutral": false,
+  "ot": false
+ },
+ "401928839": {
+  "as": 59,
+  "away": "Fairleigh Dickinson Knights",
+  "away_abbr": "FDU",
+  "date": "2026-12-30T00:00Z",
+  "h1a": 28,
+  "h1h": 32,
+  "home": "Villanova Wildcats",
+  "home_abbr": "VILL",
+  "hs": 76,
   "neutral": false,
   "ot": false
  },
