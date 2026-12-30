@@ -246,6 +246,33 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "cbb/graded/periods.json",
+     "old": 4744,
+     "new": 4743,
+     "changed": [
+      {
+       "key": "Morehead State @ Tennessee|None|2026-12-17T01:00:00.000Z|1h|spread|1h|spread|None|None",
+       "game": "Morehead State @ Tennessee",
+       "when": "2026-12-17T01:00:00.000Z",
+       "calls": [
+        "close_graded:pin_value"
+       ]
+      }
+     ],
+     "dropped": [
+      {
+       "key": "Morehead State @ Tennessee|None|2026-12-17T01:00:00.000Z|1h|total|1h|total|None|None",
+       "game": "Morehead State @ Tennessee"
+      }
+     ]
+    }
+   ],
+   "bad": 2,
+   "intended": null
   }
  ]
 }

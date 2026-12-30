@@ -217893,59 +217893,6 @@
  },
  {
   "game": "Morehead State @ Tennessee",
-  "market": "1h|total",
-  "period": "1h",
-  "kind": "total",
-  "tip": "2026-12-17T01:00:00.000Z",
-  "ot": false,
-  "markets": {
-   "close": {
-    "t": "2026-12-17T0059Z",
-    "line": {
-     "over": 67.5,
-     "under": 67.5
-    },
-    "odds": {
-     "over": -113,
-     "under": -113
-    },
-    "open": 67.5,
-    "calls": {
-     "pin_value": "over"
-    },
-    "pin": 68.0,
-    "pin_lim": 750,
-    "pin_gap": -0.5
-   },
-   "early": {
-    "t": "2026-12-16T1303Z",
-    "line": {
-     "over": 67.5,
-     "under": 67.5
-    },
-    "odds": {
-     "over": -120,
-     "under": -106
-    },
-    "open": 67.5,
-    "calls": {}
-   }
-  },
-  "default_res": "L",
-  "early_graded": {},
-  "close_graded": {
-   "pin_value": {
-    "side": "over",
-    "line": 67.5,
-    "odds": -113,
-    "res": "L",
-    "units": -1.0,
-    "took_default": true
-   }
-  }
- },
- {
-  "game": "Morehead State @ Tennessee",
   "market": "2h|tt_away",
   "period": "2h",
   "kind": "tt_away",
@@ -218015,13 +217962,9 @@
     },
     "open": -18.5,
     "calls": {
-     "follow_move": "away",
-     "pin_value": "home"
+     "follow_move": "away"
     },
-    "move": 1.0,
-    "pin": -18.0,
-    "pin_lim": 1000,
-    "pin_gap": 0.5
+    "move": 1.0
    },
    "early": {
     "t": "2026-12-16T1303Z",
@@ -218047,14 +217990,6 @@
     "res": "L",
     "units": -1.0,
     "took_default": false
-   },
-   "pin_value": {
-    "side": "home",
-    "line": -17.5,
-    "odds": -114,
-    "res": "W",
-    "units": 0.877,
-    "took_default": true
    }
   }
  },
