@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:30Z",
+ "generated": "2026-12-30T20:47Z",
  "graded_games": 109,
  "methods": [
   {
@@ -6767,30 +6767,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Penn State Nittany Lions ML +110",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:fade_public_75_84",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm_ratio",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:justin_quiet_money+pin",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_fade+line",
-    "moneyline:pin_rlm",
-    "moneyline:old_strong",
-    "moneyline:fade_public_65",
-    "moneyline:follow_move",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T17:00:00.000Z",
    "game": "FLA@NEB",
    "market": "moneyline",
@@ -6923,18 +6899,6 @@
     "moneyline:public_65",
     "moneyline:public_75",
     "moneyline:follow_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "spread",
-   "side": "home",
-   "pick": "Kentucky Wildcats -2.5 (-108)",
-   "methods": [
-    "spread:money_level",
-    "spread:with_public_60_64"
    ],
    "best_status": "COOLING"
   },
@@ -7200,20 +7164,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Kentucky Wildcats ML -132",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:with_public_75_84"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T00:30:00.000Z",
    "game": "MIA@UTAH",
    "market": "moneyline",
@@ -7364,24 +7314,6 @@
     "moneyline:public_75",
     "moneyline:follow_move",
     "moneyline:consensus_gap"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "spread",
-   "side": "away",
-   "pick": "Penn State Nittany Lions +2.5 (-112)",
-   "methods": [
-    "spread:pin_move",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:fade_public_60_64",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:money_delta",
-    "spread:pin_value"
    ],
    "best_status": "COOLING"
   },
@@ -7599,19 +7531,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 44.5 (-105)",
-   "methods": [
-    "total:mined_bigger_bets_other_side",
-    "total:public_65",
-    "total:with_public_65_74"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T17:00:00.000Z",
    "game": "IOWA@ND",
    "market": "total",
@@ -7819,29 +7738,6 @@
     "total:justin_quiet_money",
     "total:money_moving",
     "total:sharp_gap",
-    "total:follow_move",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-30T20:00:00.000Z",
-   "game": "PSU@UK",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 44.5 (-115)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:justin_quiet_money",
-    "total:justin_quiet_money+pin",
-    "total:old_strong",
-    "total:fade_public_65",
-    "total:rlm_ratio",
-    "total:pin_rlm",
-    "total:pin_move",
-    "total:money_moving",
-    "total:sharp_gap",
-    "total:pin_value",
     "total:follow_move",
     "total:money_delta"
    ],

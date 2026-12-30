@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 20:46 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -24,8 +24,8 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that it's "hard to say" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Questionable | Robinson (knee) said Wednesday that he feels "ready to go" for Sunday's game versus the Saints, Daniel Flick of The Atlanta Journal-Constitution reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is "trending in the right direction," Marc Raimondi of ESPN.com reports. |
+| Baltimore Ravens | Ronnie Stanley | OT | Out | Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
-| Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) will be deemed non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
@@ -38,13 +38,12 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (back) is questionable to return to Friday's game against the Packers. |
-| Cincinnati Bengals | Samaje Perine | RB | Questionable | Perine (knee) was listed as a limited participant in Tuesday's practice. |
-| Cincinnati Bengals | Dalton Risner | G | Questionable | questionable |
-| Dallas Cowboys | Jonathan Mingo | WR | Out | out |
+| Cincinnati Bengals | Dalton Risner | G | Out | out |
+| Dallas Cowboys | Jonathan Mingo | WR | Out | Mingo is expected to have tendon surgery performed on his ankle next week, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Jake Ferguson | TE | Injured Reserve | The Cowboys placed Ferguson (knee) on injured reserve Wednesday. |
-| Dallas Cowboys | CeeDee Lamb | WR | Questionable | Head coach Brian Schottenheimer said Wednesday that Lamb is still in the concussion protocol, Patrik Walker of the Cowboys' official site reports. |
+| Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports. |
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
@@ -58,6 +57,7 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Bernhard Raimann | OT | Out | out |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
+| Indianapolis Colts | Tanor Bortolini | C | Questionable | questionable |
 | Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) was listed as a limited participant at the Jaguars' walkthrough practice Tuesday. |
 | Jacksonville Jaguars | Chris Rodriguez Jr. | RB | Questionable | Rodriguez (neck) was estimated as a limited participant on Tuesday's practice report. |
 | Jacksonville Jaguars | Brian Thomas Jr. | WR | Questionable | Thomas (hamstring) wasn't spotted at practice Wednesday, John Shipley of SI.com reports. |
@@ -66,7 +66,7 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Wyatt Milum | G | Questionable | questionable |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
 | Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs head coach Andy Reid said Tuesday that Thornton is "doing good" as he works his way back from left ankle surgery and has "just a little bit to go" in the recovery process, Nate Taylor of ESPN.com reports. |
-| Kansas City Chiefs | Xavier Worthy | WR | Questionable | Kansas City head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports. |
+| Kansas City Chiefs | Xavier Worthy | WR | Questionable | Worthy (shoulder) wasn't participating in Wednesday's practice, Pete Sweeney of The Kansas City Star reports. |
 | Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
@@ -87,6 +87,7 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Ryan Van Demark | OT | Questionable | questionable |
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports. |
+| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) wasn't present for Wednesday's practice, Evan Lazar of the Patriots' official site reports. |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Doubtful | doubtful |
 | New York Giants | J.J. McCarthy | QB | Out | Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. |
@@ -97,17 +98,17 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | New York Jets | Anez Cooper | G | Questionable | Cooper (shoulder) was activated from injured reserve by the Jets on Monday. |
-| Philadelphia Eagles | Will Shipley | RB | Questionable | questionable |
+| Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (oblique) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | questionable |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth said Monday that he aggravated his knee and hamstring injuries during the Steelers' Week 15 tie with Baltimore, Brooke Pryor of ESPN.com reports. |
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City. |
-| San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan told reporters Monday that the hope is that Stribling (ankle) is cleared to participate in Wednesday's practice, Harrison Rich of the San Francisco Chronicle reports. |
-| San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Head coach Kyle Shanahan said Monday that he won't rule out Samuel (shoulder) or Mike Evans (Achilles) for the 49ers' Week 17 contest against the Eagles, Nick Wagoner of ESPN.com reports. |
-| San Francisco 49ers | Mike Evans | WR | Questionable | Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports. |
+| San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports. |
+| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports. |
+| San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | questionable |
-| Seattle Seahawks | George Holani | RB | Injured Reserve | The Seahawks are expected to open Holani's (knee) 21-day practice window opened this week, Adam Schefter of ESPN reports. |
+| Seattle Seahawks | George Holani | RB | Injured Reserve | The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Seahawks head coach Mike Macdonald said Monday that he is "optimistic" Charbonnet (concussion) can play Sunday against the Panthers, Gregg Bell of The Tacoma News Tribune reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Head coach Todd Bowles said Monday that the Buccaneers are keeping Irving (personal) on the 53-man roster for now and that it's "possible" the running back could return before the end of the season, River Wells of SI.com reports. |
@@ -115,11 +116,11 @@ Fetched 2026-12-30 19:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kameron Johnson | WR | Injured Reserve | The Buccaneers placed Johnson (ankle) on injured reserve Wednesday. |
 | Tampa Bay Buccaneers | Tristan Wirfs | OT | Injured Reserve | The Buccaneers placed Wirfs (knee) on injured reserve Wednesday. |
 | Tennessee Titans | Wan'Dale Robinson | WR | Injured Reserve | Robinson was spotted in the Titans' locker room Wednesday riding "on a scooter for his right ankle which is in a boot," Turron Davenport of ESPN.com reports. |
-| Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. |
+| Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Martin-Robertson was placed on IR on Tuesday because of a fractured thumb, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
+| Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |
-| Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was listed as a non-participant on Tuesday's injury report. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
 | Washington Commanders | Brandon Coleman | G | Questionable | questionable |
 | Washington Commanders | Sam Cosmi | G | Questionable | questionable |
