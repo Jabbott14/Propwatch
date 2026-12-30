@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-29T21:38Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-30T01:23Z by `props.py` in GitHub Actions. No Claude session.
 
-12827 FanDuel prop/period markets tracked this week; 46 joined to a Pinnacle number.
+12967 FanDuel prop/period markets tracked this week; 52 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,79 +20,99 @@ Generated 2026-12-29T21:38Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (16)
-   New York Giants @ Dallas Cowboys   2nd Half NY Giants Total Point Over                   13.5 (-102) -> 13.5 (104)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   2nd Half NY Giants Total Point Under                  13.5 (-125) -> 13.5 (-132)  pin O/U None/None  lim None  6 chg
-   Denver Broncos @ New England Patri 1st Half Spread                Denver Broncos         -1.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  5 chg
-   Denver Broncos @ New England Patri 1st Half Spread                New England Patriots   1.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  5 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Over       88.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  4 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing + Receiv Sean Tucker Under      88.5 (-114) -> 85.5 (-114)  pin O/U None/None  lim None  4 chg
-   Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Over       63.5 (-114) -> 67.5 (-114)  pin O/U 65.5/65.5  lim 250  3 chg
-   Baltimore Ravens @ Cincinnati Beng Tee Higgins - Receiving Yds    Tee Higgins Under      63.5 (-114) -> 67.5 (-114)  pin O/U 65.5/65.5  lim 250  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Over       5.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Receiving Yds    Sean Tucker Under      5.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Over      40.5 (-114) -> 43.5 (-114)  pin O/U 41.5/41.5  lim 250  2 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Receiving Yds   Ja'Kobi Lane Under     40.5 (-114) -> 43.5 (-114)  pin O/U 41.5/41.5  lim 250  2 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Over      13.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
-   Detroit Lions @ Chicago Bears      Isaac TeSlaa - Receiving Yds   Isaac TeSlaa Under     13.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing Yds      Sean Tucker Over       78.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Rushing Yds      Sean Tucker Under      78.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (36)
+   Denver Broncos @ New England Patri 1st Half NE Patriots Total Poi Over                   9.5 (-104) -> 9.5 (-104)  pin O/U None/None  lim None  7 chg
+   Denver Broncos @ New England Patri 1st Half NE Patriots Total Poi Under                  9.5 (-122) -> 9.5 (-122)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Jacksonvil 2nd Half Spread                Washington Commanders  3.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  7 chg
+   Washington Commanders @ Jacksonvil 2nd Half Spread                Jacksonville Jaguars   -3.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  7 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Over                   10.5 (122) -> 9.5 (-158)  pin O/U None/None  lim None  6 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Under                  10.5 (-156) -> 9.5 (124)  pin O/U None/None  lim None  6 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 94.5 (-114) -> 89.5 (-115)  pin O/U None/None  lim None  6 chg
+   Denver Broncos @ New England Patri 1st Half DEN Broncos Total Poi Under                  10.5 (-148) -> 9.5 (126)  pin O/U None/None  lim None  5 chg
+   Las Vegas Raiders @ Arizona Cardin 4th Quarter Total              Over                   12.5 (-122) -> 12.5 (-126)  pin O/U None/None  lim None  5 chg
+   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 94.5 (-114) -> 89.5 (-113)  pin O/U None/None  lim None  5 chg
+   Houston Texans @ Green Bay Packers Woody Marks - Rushing + Receiv Woody Marks Over       55.5 (-114) -> 57.5 (-113)  pin O/U None/None  lim None  5 chg
+   Houston Texans @ Green Bay Packers Woody Marks - Rushing + Receiv Woody Marks Under      55.5 (-114) -> 57.5 (-115)  pin O/U None/None  lim None  5 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Receiving Yds    Chase Brown Over       16.5 (-114) -> 19.5 (-114)  pin O/U 18.5/18.5  lim 250  4 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Receiving Yds    Chase Brown Under      16.5 (-114) -> 19.5 (-114)  pin O/U 18.5/18.5  lim 250  4 chg
+   Seattle Seahawks @ Carolina Panthe 2nd Half SEA Seahawks Total Po Over                   11.5 (-113) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Seattle Seahawks @ Carolina Panthe 2nd Half SEA Seahawks Total Po Under                  11.5 (-113) -> 11.5 (-113)  pin O/U None/None  lim None  4 chg
+   Denver Broncos @ New England Patri 1st Half DEN Broncos Total Poi Over                   10.5 (116) -> 9.5 (-162)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti 2nd Half TEN Titans Total Poin Over                   9.5 (-102) -> 8.5 (-125)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti 2nd Half TEN Titans Total Poin Under                  9.5 (-125) -> 8.5 (-102)  pin O/U None/None  lim None  4 chg
+   Las Vegas Raiders @ Arizona Cardin 4th Quarter Total              Under                  12.5 (100) -> 12.5 (102)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing TDs   Jayden Daniels Over    1.5 (182) -> 0.5 (-280)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing TDs   Jayden Daniels Under   1.5 (-250) -> 0.5 (200)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti Spread                         Pittsburgh Steelers    -1.5 (-108) -> -2.5 (-108)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Spread                         Tennessee Titans       1.5 (-112) -> 2.5 (-112)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Trevor Lawrence - Passing Yds  Trevor Lawrence Over   240.5 (-114) -> 233.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Trevor Lawrence - Passing Yds  Trevor Lawrence Under  240.5 (-114) -> 233.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing Yds   Jayden Daniels Over    212.5 (-114) -> 206.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing Yds   Jayden Daniels Under   212.5 (-114) -> 206.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Over 33.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Chigoziem Okonkwo - Receiving  Chigoziem Okonkwo Unde 33.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Over      43.5 (-114) -> 41.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Under     43.5 (-114) -> 41.5 (-114)  pin O/U None/None  lim None  3 chg
+   Kansas City Chiefs @ Los Angeles C Charlie Kolar - Receiving Yds  Charlie Kolar Over     22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Kansas City Chiefs @ Los Angeles C Charlie Kolar - Receiving Yds  Charlie Kolar Under    22.5 (-114) -> 21.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Over     45.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Under    45.5 (-114) -> 44.5 (-114)  pin O/U None/None  lim None  2 chg
 
 ## HELD, JUICE DRIFTING (4)
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Over       0.5 (-260) -> 1.5 (154)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Under      0.5 (188) -> 1.5 (-210)  pin O/U None/None  lim None  3 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Total Reception Ja'Kobi Lane Over      3.5 (-114) -> 3.5 (-138)  pin O/U 3.5/3.5  lim 250  2 chg
-   Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Total Reception Ja'Kobi Lane Under     3.5 (-114) -> 3.5 (104)  pin O/U 3.5/3.5  lim 250  2 chg
+   Las Vegas Raiders @ Arizona Cardin 1st Half Total Touchdowns      Over                   2.5 (-132) -> 2.5 (-112)  pin O/U None/None  lim None  5 chg
+   Las Vegas Raiders @ Arizona Cardin 1st Half LV Raiders Total Poin Over                   13.5 (-128) -> 13.5 (-113)  pin O/U None/None  lim None  5 chg
+   Las Vegas Raiders @ Arizona Cardin 1st Half LV Raiders Total Poin Under                  13.5 (100) -> 13.5 (-113)  pin O/U None/None  lim None  5 chg
+   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      Nate Boerkircher       0 (550) -> 0 (500)  pin O/U None/None  lim None  5 chg
 
-## RETRACED (539)
+## RETRACED (545)
+   Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
+   Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-110) -> -10.5 (4000)  pin O/U None/None  lim None  65 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
    Arizona Cardinals @ New Orleans Sa Spread                         New Orleans Saints     -6.5 (-105) -> -24.5 (-1800)  pin O/U None/None  lim None  64 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Pittsburgh Steelers    3 (-110) -> 9.5 (1100)  pin O/U None/None  lim None  64 chg
    Cleveland Browns @ Baltimore Raven Total Points                   Over                   41.5 (-105) -> 42.5 (-670)  pin O/U None/None  lim None  61 chg
    Cleveland Browns @ Baltimore Raven Total Points                   Under                  41.5 (-115) -> 42.5 (400)  pin O/U None/None  lim None  61 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Over                   12.5 (-128) -> 10.5 (None)  pin O/U None/None  lim None  56 chg
    Carolina Panthers @ Pittsburgh Ste Total Points                   Over                   42.5 (-115) -> 22.5 (850)  pin O/U None/None  lim None  56 chg
    Carolina Panthers @ Pittsburgh Ste Total Points                   Under                  42.5 (-105) -> 22.5 (-2500)  pin O/U None/None  lim None  56 chg
    Tampa Bay Buccaneers @ Atlanta Fal Spread                         Tampa Bay Buccaneers   -3 (-105) -> -16.5 (-20000)  pin O/U None/None  lim None  55 chg
    Tampa Bay Buccaneers @ Atlanta Fal Spread                         Atlanta Falcons        3 (-115) -> 16.5 (1700)  pin O/U None/None  lim None  55 chg
    Arizona Cardinals @ New Orleans Sa Total Points                   Over                   44.5 (-110) -> 57.5 (158)  pin O/U None/None  lim None  55 chg
    Arizona Cardinals @ New Orleans Sa Total Points                   Under                  44.5 (-110) -> 57.5 (-215)  pin O/U None/None  lim None  55 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Spread                New Orleans Saints     -2.5 (-115) -> -19.5 (-136)  pin O/U None/None  lim None  53 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half Spread                Arizona Cardinals      2.5 (-105) -> 19.5 (102)  pin O/U None/None  lim None  51 chg
-   Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Under                  12.5 (106) -> 10.5 (None)  pin O/U None/None  lim None  50 chg
+   Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Over                   12.5 (-118) -> 10.5 (None)  pin O/U None/None  lim None  53 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half Spread                New Orleans Saints     -2.5 (-120) -> -19.5 (-136)  pin O/U None/None  lim None  52 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half Spread                Arizona Cardinals      2.5 (100) -> 19.5 (102)  pin O/U None/None  lim None  50 chg
    Los Angeles Chargers @ Miami Dolph Total Points                   Over                   41.5 (-105) -> 44.5 (-158)  pin O/U None/None  lim None  49 chg
    Los Angeles Chargers @ Miami Dolph Total Points                   Under                  41.5 (-115) -> 44.5 (118)  pin O/U None/None  lim None  49 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Tampa Bay Buccaneers   -1.5 (105) -> -2.5 (None)  pin O/U None/None  lim None  49 chg
-   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Over   240.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  49 chg
-   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Under  240.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  49 chg
-   Green Bay Packers @ Chicago Bears  Total Points                   Over                   48.5 (-115) -> 39.5 (-220)  pin O/U None/None  lim None  48 chg
-   Green Bay Packers @ Chicago Bears  Total Points                   Under                  48.5 (-105) -> 39.5 (162)  pin O/U None/None  lim None  48 chg
-   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Atlanta Falcons        1.5 (-125) -> 2.5 (None)  pin O/U None/None  lim None  48 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Over                   9.5 (-122) -> 6.5 (100)  pin O/U None/None  lim None  48 chg
-   Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Under                  9.5 (-104) -> 6.5 (-132)  pin O/U None/None  lim None  48 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Over                   11.5 (-112) -> 12.5 (250)  pin O/U None/None  lim None  46 chg
-   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Under                  11.5 (-108) -> 12.5 (-370)  pin O/U None/None  lim None  46 chg
+   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Over   242.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  48 chg
+   Arizona Cardinals @ New Orleans Sa Spencer Rattler - Passing Yds  Spencer Rattler Under  242.5 (-114) -> 293.5 (None)  pin O/U None/None  lim None  48 chg
+   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Tampa Bay Buccaneers   -1.5 (105) -> -2.5 (None)  pin O/U None/None  lim None  47 chg
+   Arizona Cardinals @ New Orleans Sa 4th Quarter Total              Under                  12.5 (-104) -> 10.5 (None)  pin O/U None/None  lim None  47 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Over                   9.5 (-118) -> 6.5 (100)  pin O/U None/None  lim None  47 chg
+   Arizona Cardinals @ New Orleans Sa 2nd Half ARI Cardinals Total P Under                  9.5 (-108) -> 6.5 (-132)  pin O/U None/None  lim None  47 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Over                   48.5 (-105) -> 39.5 (-220)  pin O/U None/None  lim None  46 chg
+   Green Bay Packers @ Chicago Bears  Total Points                   Under                  48.5 (-115) -> 39.5 (162)  pin O/U None/None  lim None  46 chg
+   Tampa Bay Buccaneers @ Atlanta Fal 2nd Half Spread                Atlanta Falcons        1.5 (-125) -> 2.5 (None)  pin O/U None/None  lim None  46 chg
    Arizona Cardinals @ New Orleans Sa Harrison Wallace III - Receivi Harrison Wallace III O 53.5 (-114) -> 42.5 (188)  pin O/U None/None  lim None  46 chg
    Arizona Cardinals @ New Orleans Sa Harrison Wallace III - Receivi Harrison Wallace III U 53.5 (-114) -> 42.5 (-260)  pin O/U None/None  lim None  46 chg
    New England Patriots @ New York Je Total Points                   Over                   40.5 (-115) -> 34.5 (188)  pin O/U None/None  lim None  45 chg
    New England Patriots @ New York Je Total Points                   Under                  40.5 (-105) -> 34.5 (-260)  pin O/U None/None  lim None  45 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  11.5 (-114) -> 6.5 (-110)  pin O/U None/None  lim None  45 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Over      210.5 (-114) -> 196.5 (174)  pin O/U None/None  lim None  45 chg
-   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Under     210.5 (-114) -> 196.5 (-240)  pin O/U None/None  lim None  45 chg
+   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Over                   11.5 (-110) -> 12.5 (250)  pin O/U None/None  lim None  45 chg
+   Carolina Panthers @ Pittsburgh Ste 4th Quarter Total              Under                  11.5 (-110) -> 12.5 (-370)  pin O/U None/None  lim None  45 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Rushing Yds   Jeremiyah Love Over    28.5 (-113) -> 63.5 (-112)  pin O/U None/None  lim None  45 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Rushing Yds   Jeremiyah Love Under   28.5 (-113) -> 63.5 (-118)  pin O/U None/None  lim None  45 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Pittsburgh Steelers    1.5 (-115) -> 2.5 (510)  pin O/U None/None  lim None  44 chg
-   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   11.5 (-108) -> 6.5 (-120)  pin O/U None/None  lim None  44 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Over      205.5 (-114) -> 196.5 (174)  pin O/U None/None  lim None  44 chg
+   Tampa Bay Buccaneers @ Atlanta Fal Daniel Jones - Passing Yds     Daniel Jones Under     205.5 (-114) -> 196.5 (-240)  pin O/U None/None  lim None  44 chg
    Cleveland Browns @ Baltimore Raven Jacoby Brissett - Passing Yds  Jacoby Brissett Over   230.5 (-114) -> 198.5 (-114)  pin O/U None/None  lim None  44 chg
    Cleveland Browns @ Baltimore Raven Jacoby Brissett - Passing Yds  Jacoby Brissett Under  230.5 (-114) -> 198.5 (-114)  pin O/U None/None  lim None  44 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   65.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  44 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Total Recepti Jeremiyah Love Over    1.5 (130) -> 3.5 (116)  pin O/U None/None  lim None  44 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Total Recepti Jeremiyah Love Under   1.5 (-174) -> 3.5 (-154)  pin O/U None/None  lim None  44 chg
    Green Bay Packers @ Chicago Bears  Spread                         Green Bay Packers      3.5 (-115) -> 2.5 (-112)  pin O/U None/None  lim None  43 chg
    Green Bay Packers @ Chicago Bears  Spread                         Chicago Bears          -3.5 (-105) -> -2.5 (-118)  pin O/U None/None  lim None  43 chg
-   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Carolina Panthers      -1.5 (-105) -> -2.5 (-950)  pin O/U None/None  lim None  43 chg
-   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  65.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  43 chg
+   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Pittsburgh Steelers    1.5 (-120) -> 2.5 (510)  pin O/U None/None  lim None  43 chg
+   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Over   68.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  42 chg
+   Carolina Panthers @ Pittsburgh Ste 2nd Half Spread                Carolina Panthers      -1.5 (100) -> -2.5 (-950)  pin O/U None/None  lim None  42 chg
+   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Under                  10.5 (-108) -> 6.5 (-110)  pin O/U None/None  lim None  42 chg
    Tennessee Titans @ Las Vegas Raide Spread                         Tennessee Titans       2.5 (100) -> 6.5 (-470)  pin O/U None/None  lim None  42 chg
    Tennessee Titans @ Las Vegas Raide Spread                         Las Vegas Raiders      -2.5 (-120) -> -6.5 (310)  pin O/U None/None  lim None  42 chg
    Arizona Cardinals @ New Orleans Sa Simi Fehoko - Receiving Yds    Simi Fehoko Over       18.5 (-114) -> 11.5 (168)  pin O/U None/None  lim None  42 chg
@@ -100,10 +120,10 @@ Generated 2026-12-29T21:38Z by `props.py` in GitHub Actions. No Claude session.
    Tampa Bay Buccaneers @ Atlanta Fal Kyle Pitts - Receiving Yds     Kyle Pitts Under       43.5 (-114) -> 36.5 (-250)  pin O/U None/None  lim None  42 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Over    4.5 (-102) -> 42.5 (146)  pin O/U None/None  lim None  42 chg
    Arizona Cardinals @ New Orleans Sa Jeremiyah Love - Receiving Yds Jeremiyah Love Under   4.5 (-125) -> 42.5 (-198)  pin O/U None/None  lim None  42 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Over                   11.5 (-113) -> 7.5 (104)  pin O/U None/None  lim None  41 chg
-   Cincinnati Bengals @ Indianapolis  2nd Half IND Colts Total Point Under                  11.5 (-113) -> 7.5 (-138)  pin O/U None/None  lim None  41 chg
-   Los Angeles Chargers @ Miami Dolph 2nd Half MIA Dolphins Total Po Over                   9.5 (-111) -> 8.5 (-114)  pin O/U None/None  lim None  41 chg
-   Los Angeles Chargers @ Miami Dolph 2nd Half MIA Dolphins Total Po Under                  9.5 (-115) -> 8.5 (-114)  pin O/U None/None  lim None  41 chg
-   Carolina Panthers @ Pittsburgh Ste DK Metcalf - Receiving Yds     DK Metcalf Over        45.5 (-114) -> 47.5 (134)  pin O/U None/None  lim None  41 chg
+   Los Angeles Chargers @ Miami Dolph Omarion Hampton - Rushing Yds  Omarion Hampton Under  68.5 (-114) -> 70.5 (None)  pin O/U None/None  lim None  41 chg
+   Arizona Cardinals @ New Orleans Sa Travis Etienne - Rushing Yds   Travis Etienne Over    52.5 (-114) -> 48.5 (-112)  pin O/U None/None  lim None  41 chg
+   Arizona Cardinals @ New Orleans Sa Travis Etienne - Rushing Yds   Travis Etienne Under   52.5 (-114) -> 48.5 (-118)  pin O/U None/None  lim None  41 chg
+   Cleveland Browns @ Baltimore Raven 4th Quarter Total              Over                   10.5 (-112) -> 6.5 (-120)  pin O/U None/None  lim None  41 chg
+   Arizona Cardinals @ New Orleans Sa Simi Fehoko - Receiving Yds    Simi Fehoko Under      18.5 (-114) -> 11.5 (-230)  pin O/U None/None  lim None  41 chg
 
 ```
