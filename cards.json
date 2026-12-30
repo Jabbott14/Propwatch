@@ -24206,6 +24206,26 @@
   "why_lean": null
  },
  {
+  "id": "2026-12-30-nfl-NO@ATL-moneyline-home",
+  "given": "2026-12-30T19:30Z",
+  "sport": "nfl",
+  "game": "New Orleans Saints @ Atlanta Falcons",
+  "kickoff": "2027-01-03T18:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Atlanta Falcons",
+  "pick": "Atlanta Falcons ML +126",
+  "line": null,
+  "price": 126,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 124",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-29-nfl-DET@CHI-spread-home",
   "given": "2026-12-29T23:25Z",
   "sport": "nfl",
@@ -24244,6 +24264,26 @@
   "result": null,
   "retrace": null,
   "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-30-nfl-DET@CHI-spread-home",
+  "given": "2026-12-30T19:30Z",
+  "sport": "nfl",
+  "game": "Detroit Lions @ Chicago Bears",
+  "kickoff": "2027-01-03T21:25:00Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Chicago Bears",
+  "pick": "Chicago Bears -5.5 (-115)",
+  "line": -5.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin -5.5",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: spread has no forward record"
  },
  {
   "id": "2026-12-29-nfl-DEN@NE-moneyline-home",
