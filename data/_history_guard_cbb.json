@@ -337,6 +337,19 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "cbb/graded/games.json",
+     "old": 2073,
+     "new": 2080,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
   }
  ]
 }
