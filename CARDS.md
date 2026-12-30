@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-30T09:49Z
+Generated 2026-12-30T10:24Z
 
 ```
 
@@ -70,16 +70,19 @@ Generated 2026-12-30T09:49Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 52
+open: 59
   2026-12-30T17:00  LEAN       2026-12-29-cbb-TOL@MICH-total-over             Over 165.5 (-110)
   2026-12-30T17:00  LEAN       2026-12-30-cbb-TOL@MICH-total-over             Over 165.5 (-115)
   2026-12-30T18:00  LEAN       2026-12-30-cbb-CHAT@WCU-total-over             Over 147.5 (-110)
   2026-12-30T19:00  LEAN       2026-12-29-cbb-TEM@RICE-total-over             Over 151.5 (-115)
+  2026-12-30T19:00  LEAN       2026-12-30-cbb-ARMY@HC-total-over              Over 142.5 (-110)
   2026-12-30T19:00  LEAN       2026-12-30-cbb-BU@L-MD-total-over              Over 140.5 (-115)
+  2026-12-30T19:00  LEAN       2026-12-30-cbb-NHC@NEB-total-under             Under 140.5 (-110)
   2026-12-30T21:00  LEAN       2026-12-29-cbb-LAF@NAVY-total-over             Over 133.5 (-110)
   2026-12-30T21:00  LEAN       2026-12-30-cbb-CAL@UNC-total-over              Over 154.5 (-115)
   2026-12-30T21:00  LEAN       2026-12-30-cbb-ORE@OSU-total-over              Over 158.5 (-110)
   2026-12-30T21:30  LEAN       2026-12-29-cbb-AMER@LEH-total-over             Over 141.5 (-110)
+  2026-12-30T21:30  LEAN       2026-12-30-cbb-AMER@LEH-total-over             Over 141.5 (-115)
   2026-12-30T23:00  LEAN       2026-12-29-cbb-FUR@VMI-total-over              Over 152.5 (-115)
   2026-12-30T23:00  LEAN       2026-12-29-cbb-TNTC@WOF-total-under            Under 174.5 (-110)
   2026-12-30T23:00  LEAN       2026-12-30-cbb-ETSU@MER-total-over             Over 153.5 (-110)
@@ -87,11 +90,15 @@ open: 52
   2026-12-30T23:00  LEAN       2026-12-30-cbb-SJU@PROV-total-over             Over 152.5 (-115)
   2026-12-31T00:00  LEAN       2026-12-29-cbb-GB@OAK-total-over               Over 149.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-29-cbb-LAS@DAY-total-over              Over 141.5 (-110)
+  2026-12-31T00:00  LEAN       2026-12-30-cbb-IUIN@NKU-total-under            Under 159.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-LAS@DAY-total-over              Over 142.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-MILW@DET-total-under            Under 152.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-SLU@FOR-total-under             Under 155.5 (-110)
+  2026-12-31T00:00  LEAN       2026-12-30-cbb-WRST@CLEV-moneyline-away        WRST ML -710
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-moneyline-home          WIS ML -580
+  2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-spread-home             WIS -10.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-total-over              Over 148.5 (-115)
+  2026-12-31T01:00  LEAN       2026-12-30-cbb-GW@L-IL-total-over              Over 141.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-STET@UALR-total-under           Under 157.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-USF@TLSA-moneyline-away         USF ML +146
   2026-12-31T01:00  LEAN       2026-12-30-cbb-XAV@GTWN-moneyline-home         GTWN ML +116
