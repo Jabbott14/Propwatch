@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921248": {
+  "as": 67,
+  "away": "Lafayette Leopards",
+  "away_abbr": "LAF",
+  "date": "2026-12-30T21:00Z",
+  "h1a": 30,
+  "h1h": 33,
+  "home": "Navy Midshipmen",
+  "home_abbr": "NAVY",
+  "hs": 69,
+  "neutral": false,
+  "ot": false
+ },
  "401921271": {
   "as": 77,
   "away": "Boston University Terriers",
@@ -48,6 +61,19 @@
   "home": "Holy Cross Crusaders",
   "home_abbr": "HC",
   "hs": 56,
+  "neutral": false,
+  "ot": false
+ },
+ "401921891": {
+  "as": 76,
+  "away": "Oregon Ducks",
+  "away_abbr": "ORE",
+  "date": "2026-12-30T21:00Z",
+  "h1a": 44,
+  "h1h": 49,
+  "home": "Ohio State Buckeyes",
+  "home_abbr": "OSU",
+  "hs": 94,
   "neutral": false,
   "ot": false
  },
