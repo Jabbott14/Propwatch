@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-29 23:59 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 04:25 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -19,12 +19,12 @@ Fetched 2026-12-29 23:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 |---|---|---|---|---|
 | Arizona Cardinals | Jon Gaines II | G | Out | Gaines (ankle) is expected to be placed on injured reserve by the Cardinals, Darren Urban of the team's official site reports. |
 | Arizona Cardinals | Jayden Williams | OT | Injured Reserve | The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports. |
-| Arizona Cardinals | Hjalte Froholdt | C | Injured Reserve | The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports. |
 | Arizona Cardinals | Kedon Slovis | QB | Questionable | questionable |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Penix (shoulder) is not expected to start again this season, Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Bijan Robinson | RB | Questionable | Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a "better update" is expected Wednesday, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
+| Baltimore Ravens | Ronnie Stanley | OT | Questionable | Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports. |
 | Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
@@ -46,7 +46,6 @@ Fetched 2026-12-29 23:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Monday's game against the Giants. |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
 | Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
-| Detroit Lions | Cade Mays | C | Injured Reserve | Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports. |
 | Detroit Lions | Jahmyr Gibbs | RB | Questionable | Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with "a little bit of a hip contusion," Jeremy Reisman of PrideOfDetroit.com reports. |
 | Detroit Lions | Isiah Pacheco | RB | Questionable | Pacheco (ankle) is inactive for Monday's game against the Giants. |
 | Detroit Lions | Blake Miller | OT | Questionable | Coach Dan Campbell said Tuesday that Miller (knee) has an "outside shot" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports. |
@@ -57,19 +56,21 @@ Fetched 2026-12-29 23:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
 | Indianapolis Colts | Bernhard Raimann | OT | Questionable | Raimann (hip) is questionable to return to Saturday's game against the Bengals. |
-| Jacksonville Jaguars | Cole Van Lanen | OT | Injured Reserve | The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday. |
-| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | questionable |
-| Jacksonville Jaguars | Travis Hunter | WR | Questionable | Jaguars head coach Liam Cohen said Sunday that he expects Hunter (thumb) to be back in action before the beginning of the playoffs, Michael DiRocco of ESPN.com reports. |
-| Jacksonville Jaguars | Brian Thomas Jr. | WR | Questionable | Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars. |
-| Jacksonville Jaguars | Josh Cameron | WR | Questionable | Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys. |
+| Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) was listed as a limited participant at the Jaguars' walkthrough practice Tuesday. |
+| Jacksonville Jaguars | Chris Rodriguez Jr. | RB | Questionable | Rodriguez (neck) was estimated as a limited participant on Tuesday's practice report. |
+| Jacksonville Jaguars | Travis Hunter | WR | Questionable | Hunter (thumb) was estimated as limited on Tuesday's practice report. |
+| Jacksonville Jaguars | Brian Thomas Jr. | WR | Questionable | Thomas (hamstring) was deemed a non-participant in Tuesday's practice walkthrough. |
+| Jacksonville Jaguars | Josh Cameron | WR | Questionable | Cameron (neck) was estimated as limited on Tuesday's practice report. |
+| Jacksonville Jaguars | Wyatt Milum | G | Questionable | questionable |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
 | Kansas City Chiefs | Xavier Worthy | WR | Questionable | Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports. |
-| Las Vegas Raiders | Tyler Linderbaum | C | Out | Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday. |
+| Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
+| Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion. |
-| Las Vegas Raiders | Michael Mayer | TE | Questionable | questionable |
 | Las Vegas Raiders | Ian Thomas | TE | Questionable | Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans. |
 | Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Sunday's matchup against Miami. |
-| Los Angeles Chargers | Tre' Harris | WR | Questionable | questionable |
+| Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Slater (ankle) won't return to action before the end of the 2026 season, Noah Furtado of The Athletic reports. |
+| Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) was limited in Tuesday's practice. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's "less likely than likely" Adams (hamstring) will be able to play against the Buccaneers on Sunday. |
 | Los Angeles Rams | Warren McClendon Jr. | OT | Injured Reserve | The Rams placed McClendon (triceps) on injured reserve Wednesday. |
 | Los Angeles Rams | Colby Parkinson | TE | Questionable | Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports. |

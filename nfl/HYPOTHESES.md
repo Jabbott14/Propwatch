@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2026-12-29 23:59 UTC from 132 graded games. Written by `hypotheses.py nfl`.
+Generated 2026-12-30 04:25 UTC from 132 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
@@ -13,7 +13,7 @@ At z>=1.65 chance alone lights up about 1 in 20.
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
 near 50% on spreads. If they do not, the grader is wrong, not the market.
 
-Weather records held: 148 (51 dome, 80 observed, 17 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
+Weather records held: 148 (51 dome, 85 observed, 12 forecast). Graded games use OBSERVED weather, which is slightly better than a bettor had at kickoff.
 
 ## FORWARD -- CLOSE
 
@@ -45,7 +45,7 @@ Weather records held: 148 (51 dome, 80 observed, 17 forecast). Graded games use 
 | total | rlmr_pin | 3-0-0 | 100.0 | 53.3 | +2.63 | +87.6 |
 | total | rlmr_nopin | 1-0-0 | 100.0 | 52.8 | +0.89 | +89.3 |
 | total | wind15_under | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
-| total | precip_under | 2-2-0 | 50.0 | 53.2 | -0.30 | -7.4 |
+| total | precip_under | 3-2-0 | 60.0 | 52.9 | +0.63 | +12.6 |
 | total | dome_over | 9-6-0 | 60.0 | 52.4 | +2.20 | +14.7 |
 | total | wind15+pin_under | 0-1-0 | 0.0 | 51.2 | -1.00 | -100.0 |
 | spread | base_home | 24-20-2 | 54.5 | 52.2 | +1.85 | +4.0 |
@@ -100,7 +100,7 @@ Weather records held: 148 (51 dome, 80 observed, 17 forecast). Graded games use 
 | total | pin_gap_1 | 2-1-0 | 66.7 | 53.0 | +0.79 | +26.2 |
 | total | rlmq_nopin | 0-1-0 | 0.0 | 52.4 | -1.00 | -100.0 |
 | total | wind15_under | 0-1-0 | 0.0 | 53.5 | -1.00 | -100.0 |
-| total | precip_under | 2-2-0 | 50.0 | 52.4 | -0.14 | -3.5 |
+| total | precip_under | 2-3-0 | 40.0 | 52.6 | -1.14 | -22.8 |
 | total | dome_over | 8-7-0 | 53.3 | 51.9 | +0.46 | +3.0 |
 | spread | base_home | 27-19-0 | 58.7 | 52.6 | +5.43 | +11.8 |
 | spread | fade_public_65 | 14-8-0 | 63.6 | 52.5 | +4.78 | +21.7 |
