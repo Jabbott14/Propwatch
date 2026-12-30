@@ -1,6 +1,6 @@
 # Walk-forward ML
 
-Generated 2026-12-30 04:28 UTC by `ml.py`. Frozen 2026-12-13.
+Generated 2026-12-30 05:04 UTC by `ml.py`. Frozen 2026-12-13.
 
 One regularised logistic regression per sport x market, retrained before every
 game day on finished games only, then used to predict that day. Bets when the
@@ -24,14 +24,14 @@ question about leakage, not a discovery.
 | moneyline | BACKTEST | 39 | 24-15 | 61.5 | 65.4 | -2.48 | -6.3 |
 | moneyline | FORWARD | 41 | 24-17 | 58.5 | 59.6 | -2.33 | -5.7 |
 
-## CBB -- 2030 graded games, 12 signal features
+## CBB -- 2073 graded games, 12 signal features
 
 | market | half | bets | W-L | hit % | break-even % | units | ROI % |
 |---|---|---|---|---|---|---|---|
 | total | BACKTEST | 988 | 514-474 | 52.0 | 52.3 | -4.68 | -0.5 |
-| total | FORWARD | 270 | 143-127 | 53.0 | 52.4 | +2.80 | +1.0 |
+| total | FORWARD | 295 | 158-137 | 53.6 | 52.4 | +6.43 | +2.2 |
 | spread | BACKTEST | 810 | 400-410 | 49.4 | 52.2 | -42.89 | -5.3 |
-| spread | FORWARD | 231 | 125-106 | 54.1 | 52.2 | +8.05 | +3.5 |
+| spread | FORWARD | 257 | 141-116 | 54.9 | 52.3 | +12.21 | +4.8 |
 | moneyline | BACKTEST | 700 | 294-406 | 42.0 | 47.7 | -114.92 | -16.4 |
-| moneyline | FORWARD | 152 | 73-79 | 48.0 | 57.0 | -34.84 | -22.9 |
+| moneyline | FORWARD | 163 | 80-83 | 49.1 | 57.2 | -36.17 | -22.2 |
 

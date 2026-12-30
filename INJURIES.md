@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-30 04:28 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-30 05:03 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -10,7 +10,7 @@ Fetched 2026-12-30 04:28 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Miami Dolphins: **Malik Willis** -- Injured Reserve (The Dolphins placed Willis (core) on injured reserve Tuesday.)
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.)
 - New Orleans Saints: **Tyler Shough** -- Out (Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports.)
-- New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
+- New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.)
 - New York Jets: **Geno Smith** -- Questionable (Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
@@ -84,7 +84,7 @@ Fetched 2026-12-30 04:28 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel  noted Monday that there's a chance Henderson (illness) could practice this week, Doug Kyed of the Boston Herald reports. |
 | New Orleans Saints | Tyler Shough | QB | Out | Head coach Kellen Moore said Monday that Shough (shoulder) won't play in Sunday's game in Atlanta, Katherine Terrell of ESPN.com reports. |
 | New Orleans Saints | Barion Brown | WR | Doubtful | doubtful |
-| New York Giants | J.J. McCarthy | QB | Out | Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. |
+| New York Giants | J.J. McCarthy | QB | Out | Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports. |
 | New York Giants | Darnell Mooney | WR | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | questionable |
