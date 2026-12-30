@@ -1,4 +1,17 @@
 {
+ "401911837": {
+  "as": 72,
+  "away": "Chattanooga Mocs",
+  "away_abbr": "UTC",
+  "date": "2026-12-30T18:00Z",
+  "h1a": 36,
+  "h1h": 40,
+  "home": "Western Carolina Catamounts",
+  "home_abbr": "WCU",
+  "hs": 73,
+  "neutral": false,
+  "ot": false
+ },
  "401925736": {
   "as": 61,
   "away": "Toledo Rockets",
@@ -9,6 +22,19 @@
   "home": "Michigan Wolverines",
   "home_abbr": "MICH",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401926066": {
+  "as": 53,
+  "away": "New Haven Chargers",
+  "away_abbr": "NHVN",
+  "date": "2026-12-30T19:00Z",
+  "h1a": 25,
+  "h1h": 57,
+  "home": "Nebraska Cornhuskers",
+  "home_abbr": "NEB",
+  "hs": 93,
   "neutral": false,
   "ot": false
  }
