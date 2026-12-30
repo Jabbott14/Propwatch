@@ -23346,6 +23346,26 @@
   "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
  },
  {
+  "id": "2026-12-30-nfl-BAL@CIN-spread-home",
+  "given": "2026-12-30T14:25Z",
+  "sport": "nfl",
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "team": "Cincinnati Bengals",
+  "pick": "Cincinnati Bengals -10.5 (-112)",
+  "line": -10.5,
+  "price": -112,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle -7.5 -> -11 (limit $20,000, 13 changes, last 1.0h ago); FanDuel -10.5 (-112), gap +0.5",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
   "id": "2026-12-25-nfl-HOU@PHI-spread-home",
   "given": "2026-12-25T01:15Z",
   "sport": "nfl",

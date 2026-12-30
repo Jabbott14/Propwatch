@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-30T10:24Z
+Generated 2026-12-30T14:25Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-30T10:24Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 59
+open: 60
   2026-12-30T17:00  LEAN       2026-12-29-cbb-TOL@MICH-total-over             Over 165.5 (-110)
   2026-12-30T17:00  LEAN       2026-12-30-cbb-TOL@MICH-total-over             Over 165.5 (-115)
   2026-12-30T18:00  LEAN       2026-12-30-cbb-CHAT@WCU-total-over             Over 147.5 (-110)
@@ -107,6 +107,7 @@ open: 59
   2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-moneyline-away         MORE ML +385
   2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-total-over             Over 141.5 (-115)
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
+  2027-01-01T01:15  PIN-GAP    2026-12-30-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-112)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T01:00  LEAN       2026-12-30-nfl-KC@LAC-spread-home              Los Angeles Chargers +7.5 (-115)
