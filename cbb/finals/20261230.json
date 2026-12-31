@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401919216": {
+  "as": 77,
+  "away": "Northern Illinois Huskies",
+  "away_abbr": "NIU",
+  "date": "2026-12-30T23:00Z",
+  "h1a": 35,
+  "h1h": 29,
+  "home": "Youngstown State Penguins",
+  "home_abbr": "YSU",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
  "401920580": {
   "as": 64,
   "away": "Seton Hall Pirates",
