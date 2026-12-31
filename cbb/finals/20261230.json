@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401911563": {
+  "as": 62,
+  "away": "Lindenwood Lions",
+  "away_abbr": "LIN",
+  "date": "2026-12-31T02:00Z",
+  "h1a": 31,
+  "h1h": 42,
+  "home": "SIU Edwardsville Cougars",
+  "home_abbr": "SIUE",
+  "hs": 74,
+  "neutral": false,
+  "ot": false
+ },
+ "401911577": {
+  "as": 67,
+  "away": "Morehead State Eagles",
+  "away_abbr": "MORE",
+  "date": "2026-12-31T02:00Z",
+  "h1a": 32,
+  "h1h": 40,
+  "home": "UT Martin Skyhawks",
+  "home_abbr": "UTM",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
  "401911834": {
   "as": 69,
   "away": "The Citadel Bulldogs",
@@ -272,6 +298,19 @@
   "neutral": false,
   "ot": false
  },
+ "401921017": {
+  "as": 73,
+  "away": "Lincoln (MO) Blue Tigers",
+  "away_abbr": "LNMO",
+  "date": "2026-12-31T01:30Z",
+  "h1a": 33,
+  "h1h": 47,
+  "home": "Kansas City Roos",
+  "home_abbr": "KC",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401921248": {
   "as": 67,
   "away": "Lafayette Leopards",
@@ -336,6 +375,19 @@
   "hs": 81,
   "neutral": false,
   "ot": false
+ },
+ "401922245": {
+  "as": 88,
+  "away": "Stetson Hatters",
+  "away_abbr": "STET",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 32,
+  "h1h": 40,
+  "home": "Little Rock Trojans",
+  "home_abbr": "LR",
+  "hs": 90,
+  "neutral": false,
+  "ot": true
  },
  "401924926": {
   "as": 78,
@@ -428,6 +480,19 @@
   "neutral": false,
   "ot": false
  },
+ "401927335": {
+  "as": 98,
+  "away": "George Washington Revolutionaries",
+  "away_abbr": "GW",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 37,
+  "h1h": 35,
+  "home": "Loyola Chicago Ramblers",
+  "home_abbr": "LUC",
+  "hs": 93,
+  "neutral": false,
+  "ot": true
+ },
  "401927336": {
   "as": 66,
   "away": "La Salle Explorers",
@@ -519,6 +584,19 @@
   "neutral": false,
   "ot": false
  },
+ "401927751": {
+  "as": 88,
+  "away": "South Florida Bulls",
+  "away_abbr": "USF",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 39,
+  "h1h": 48,
+  "home": "Tulsa Golden Hurricane",
+  "home_abbr": "TLSA",
+  "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
  "401929052": {
   "as": 76,
   "away": "Culver Stockton Wildcats",
@@ -529,6 +607,19 @@
   "home": "Western Illinois Leathernecks",
   "home_abbr": "WIU",
   "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
+ "401929414": {
+  "as": 68,
+  "away": "Minnesota Morris Cougars",
+  "away_abbr": "MNMO",
+  "date": "2026-12-31T02:00Z",
+  "h1a": 29,
+  "h1h": 70,
+  "home": "North Dakota Fighting Hawks",
+  "home_abbr": "UND",
+  "hs": 129,
   "neutral": false,
   "ot": false
  },
