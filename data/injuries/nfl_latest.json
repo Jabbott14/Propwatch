@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T23:14:23.115376+00:00",
+ "fetched": "2026-12-31T23:43:43.884619+00:00",
  "n": 800,
  "rows": [
   {
@@ -1604,6 +1604,22 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Michael Trigg",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "The Cowboys signed Trigg from their practice squad to their active roster Thursday, Tommy Yarrish of the Cowboys' official site reports.",
+   "date": "2026-12-31T23:17Z"
+  },
+  {
+   "team": "Dallas Cowboys",
+   "player": "Luke Schoonmaker",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "detail": "The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",
+   "date": "2026-12-31T23:04Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Marist Liufau",
    "pos": "LB",
    "status": "Active",
@@ -1646,14 +1662,6 @@
    "team": "Dallas Cowboys",
    "player": "Shavon Revel Jr.",
    "pos": "CB",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-31T20:19Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Luke Schoonmaker",
-   "pos": "TE",
    "status": "Injured Reserve",
    "detail": "ir",
    "date": "2026-12-31T20:19Z"
@@ -1793,14 +1801,6 @@
    "status": "Questionable",
    "detail": "Hooker (back) is inactive for Sunday night's game against the Jaguars, Todd Archer of ESPN.com reports.",
    "date": "2026-12-28T00:11Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Camden Brown",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-26T19:13Z"
   },
   {
    "team": "Denver Broncos",
@@ -2404,6 +2404,14 @@
   },
   {
    "team": "Houston Texans",
+   "player": "Tank Dell",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Dell (abdomen) didn't practice Thursday.",
+   "date": "2026-12-31T22:57Z"
+  },
+  {
+   "team": "Houston Texans",
    "player": "Logan Hall",
    "pos": "DE",
    "status": "Questionable",
@@ -2462,14 +2470,6 @@
    "team": "Houston Texans",
    "player": "Ed Ingram",
    "pos": "G",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Tank Dell",
-   "pos": "WR",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-29T12:07Z"
@@ -5004,6 +5004,22 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Riq Woolen",
+   "pos": "CB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T23:12Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Tyler Steen",
+   "pos": "G",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T23:11Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Marcus Epps",
    "pos": "S",
    "status": "Injured Reserve",
@@ -5038,7 +5054,7 @@
    "team": "Philadelphia Eagles",
    "player": "Jihaad Campbell",
    "pos": "LB",
-   "status": "Questionable",
+   "status": "Active",
    "detail": "Campbell (neck/hand) was a limited participant in Wednesday's practice.",
    "date": "2026-12-31T00:19Z"
   },
@@ -5062,14 +5078,6 @@
    "team": "Philadelphia Eagles",
    "player": "Nolan Smith Jr.",
    "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T23:20Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Tyler Steen",
-   "pos": "G",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-30T23:20Z"
@@ -5121,14 +5129,6 @@
    "status": "Injured Reserve",
    "detail": "The Eagles placed Trotter (Knee) on injured reserve Tuesday.",
    "date": "2026-12-29T22:37Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5404,11 +5404,19 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Renardo Green",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T23:33Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Christian McCaffrey",
    "pos": "RB",
-   "status": "Questionable",
-   "detail": "McCaffrey didn't practice Thursday due to a listed 'kidney' concern, Matt Maiocco of NBC Sports Bay Area reports.",
-   "date": "2026-12-31T22:42Z"
+   "status": "Doubtful",
+   "detail": "McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-31T23:25Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5593,14 +5601,6 @@
    "status": "Active",
    "detail": "Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.",
    "date": "2026-12-28T01:21Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Brock Purdy",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Purdy completed 20 of 33 passes for 206 yards, no touchdowns and two interceptions in Sunday's 20-9 loss to the Chiefs. He added two rushing attempts for four yards and lost a fumble.",
-   "date": "2026-12-28T01:20Z"
   },
   {
    "team": "Seattle Seahawks",

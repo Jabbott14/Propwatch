@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 23:14 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 23:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -48,8 +48,7 @@ Fetched 2026-12-31 23:14 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
 | Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
-| Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
-| Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | ir |
+| Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee) was deemed a limited participant in for Wednesday's practice walkthrough, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports. |
 | Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
@@ -64,8 +63,8 @@ Fetched 2026-12-31 23:14 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs didn't take part in Thursday's walkthrough due to a quadriceps injury, Rob Demovsky of ESPN.com reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) wasn't seen during the open portion of Thursday's practice, Aaron Wilson of KPRC 2 Houston reports. |
+| Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) didn't practice Thursday. |
 | Houston Texans | Nikko Remigio | WR | Questionable | questionable |
-| Houston Texans | Tank Dell | WR | Questionable | questionable |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
@@ -114,13 +113,12 @@ Fetched 2026-12-31 23:14 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith (calf) didn't practice Thursday, Dave Zangaro of NBC Sports Philadelphia reports. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) didn't practice Wednesday. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
-| Philadelphia Eagles | Tyler Steen | G | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth  (knee/hamstring) was limited at practice Thursday. |
 | Pittsburgh Steelers | Robert Tonyan | TE | Questionable | questionable |
+| San Francisco 49ers | Christian McCaffrey | RB | Doubtful | McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports. |
-| San Francisco 49ers | Christian McCaffrey | RB | Questionable | McCaffrey didn't practice Thursday due to a listed 'kidney' concern, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) remained sidelined at practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | Head coach Kyle Shanahan said Wednesday that he "doubts" Puni will practice ahead of Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
