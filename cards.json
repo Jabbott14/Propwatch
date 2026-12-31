@@ -26214,6 +26214,26 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-31-nfl-LAR@TB-moneyline-home",
+  "given": "2026-12-31T20:33Z",
+  "sport": "nfl",
+  "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+  "kickoff": "2027-01-03T18:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "Tampa Bay Buccaneers",
+  "pick": "Tampa Bay Buccaneers ML +166",
+  "line": null,
+  "price": 166,
+  "group": "LEAN",
+  "driver": "\u00a78 3 core follow_move+rlm+rlm_quiet; Pin 171",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
+ },
+ {
   "id": "2026-12-31-nfl-NO@ATL-moneyline-home",
   "given": "2026-12-31T00:00Z",
   "sport": "nfl",
@@ -26512,5 +26532,25 @@
   "result": null,
   "retrace": "+0.6",
   "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
+ },
+ {
+  "id": "2026-12-31-nfl-HOU@GB-total-under",
+  "given": "2026-12-31T20:33Z",
+  "sport": "nfl",
+  "game": "Houston Texans @ Green Bay Packers",
+  "kickoff": "2027-01-05T01:15:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 41.5 (-110)",
+  "line": 41.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 41.5",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
  }
 ]

@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 20:32 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -14,7 +14,7 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New Orleans Saints: **Tyler Shough** -- Injured Reserve (Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.)
-- New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn.)
+- New York Jets: **Geno Smith** -- Questionable (Smith (knee) was spotted participating in individual drills during Thursday's practice, Zack Rosenblatt of The Athletic reports.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
 | team | player | pos | status | detail |
@@ -30,9 +30,9 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Baltimore Ravens | Ronnie Stanley | OT | Out | Stanley (ankle) has been ruled out for Thursday's game against the Bengals. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
-| Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) will be deemed a non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
+| Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) was not spotted at the open part of Thursday's practice, Joe Buscaglia of The Athletic reports. |
+| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was among the Bills not practicing Thursday, per Matt Parrino of The Syracuse Post-Standard. |
 | Buffalo Bills | Dawson Knox | TE | Questionable | Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports. |
-| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was listed as a limited participant in Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
 | Carolina Panthers | Damien Lewis | G | Doubtful | Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports. |
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
@@ -45,9 +45,9 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
-| Dallas Cowboys | Jonathan Mingo | WR | Out | Mingo is expected to have tendon surgery performed on his ankle next week, Todd Archer of ESPN.com reports. |
-| Dallas Cowboys | Luke Schoonmaker | TE | Out | Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports. |
+| Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | ir |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
+| Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | ir |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee) was deemed a limited participant in for Wednesday's practice walkthrough, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports. |
 | Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
@@ -61,6 +61,7 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) is inactive for Monday's game against the Giants. |
 | Green Bay Packers | Aaron Banks | G | Injured Reserve | Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
+| Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) wasn't seen during the open portion of Thursday's practice, Aaron Wilson of KPRC 2 Houston reports. |
 | Houston Texans | Tank Dell | WR | Questionable | questionable |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
@@ -73,8 +74,8 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Nate Boerkircher | TE | Questionable | questionable |
 | Jacksonville Jaguars | Wyatt Milum | G | Questionable | questionable |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
+| Kansas City Chiefs | Xavier Worthy | WR | Out | out |
 | Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs head coach Andy Reid said Tuesday that Thornton is "doing good" as he works his way back from left ankle surgery and has "just a little bit to go" in the recovery process, Nate Taylor of ESPN.com reports. |
-| Kansas City Chiefs | Xavier Worthy | WR | Questionable | Worthy (shoulder) wasn't participating in Wednesday's practice, Pete Sweeney of The Kansas City Star reports. |
 | Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington is still in concussion protocol and didn't practice Wednesday, Sam Warren of The Athletic reports. |
@@ -96,7 +97,7 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) was listed as a limited participant in Wednesday's practice. |
-| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was officially listed as a limited participant in Wednesday's practice. |
+| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was absent from Thursday's practice, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New Orleans Saints | Audric Estime | RB | Questionable | Estime didn't take part in Wednesday's walkthrough due to an illness. |
@@ -106,12 +107,12 @@ Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports. |
 | New York Giants | Francis Mauigoa | OT | Questionable | questionable |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
-| New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn. |
+| New York Jets | Geno Smith | QB | Questionable | Smith (knee) was spotted participating in individual drills during Thursday's practice, Zack Rosenblatt of The Athletic reports. |
 | New York Jets | Josh Myers | C | Questionable | questionable |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) didn't practice Wednesday. |
+| Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith (calf) didn't practice Thursday, Dave Zangaro of NBC Sports Philadelphia reports. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) didn't practice Wednesday. |
-| Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith didn't practice Wednesday due to a calf injury. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
 | Philadelphia Eagles | Tyler Steen | G | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |

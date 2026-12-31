@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T20:30Z
+Generated 2026-12-31T20:33Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T20:30Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 115
+open: 117
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-moneyline-away        MONM ML +265
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-total-over            Over 135.5 (-115)
   2026-12-31T18:00  LEAN       2026-12-31-cbb-TROY@APP-moneyline-away         TROY ML +320
@@ -171,6 +171,7 @@ open: 115
   2027-01-03T18:00  LEAN       2026-12-30-nfl-BUF@MIA-moneyline-home          Miami Dolphins ML +900
   2027-01-03T18:00  CONVICTION 2026-12-30-nfl-IND@CLE-total-over              Over 40.5 (-120)
   2027-01-03T18:00  LEAN       2026-12-30-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +126
+  2027-01-03T18:00  LEAN       2026-12-31-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +166
   2027-01-03T18:00  LEAN       2026-12-31-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +116
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-DET@CHI-total-under             Under 50.5 (-115)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
@@ -186,6 +187,7 @@ open: 115
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-moneyline-away           Houston Texans ML +166
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-total-under              Under 42.5 (-115)
   2027-01-05T01:15  LEAN       2026-12-31-nfl-HOU@GB-moneyline-away           Houston Texans ML +164
+  2027-01-05T01:15  CONVICTION 2026-12-31-nfl-HOU@GB-total-under              Under 41.5 (-110)
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.

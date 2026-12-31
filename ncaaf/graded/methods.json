@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:29Z",
+ "generated": "2026-12-31T20:33Z",
  "graded_games": 112,
  "methods": [
   {
@@ -6887,21 +6887,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "spread",
-   "side": "home",
-   "pick": "UCLA Bruins -10.5 (-110)",
-   "methods": [
-    "spread:money_level",
-    "spread:follow_move",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:with_public_60_64"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T20:45:00.000Z",
    "game": "USC@MISS",
    "market": "spread",
@@ -7101,21 +7086,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "UCLA Bruins ML -400",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:follow_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T20:45:00.000Z",
    "game": "USC@MISS",
    "market": "moneyline",
@@ -7238,18 +7208,6 @@
     "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 49.5 (-104)",
-   "methods": [
-    "total:money_level",
-    "total:with_public_60_64"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-31T20:45:00.000Z",
@@ -7500,18 +7458,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "spread",
-   "side": "away",
-   "pick": "SMU Mustangs +10.5 (-110)",
-   "methods": [
-    "spread:fade_public_60_64",
-    "spread:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2026-12-31T20:45:00.000Z",
    "game": "USC@MISS",
    "market": "spread",
@@ -7617,22 +7563,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 49.5 (-116)",
-   "methods": [
-    "total:justin_fade+line",
-    "total:rlm_quiet",
-    "total:fade_public_60_64",
-    "total:consensus_gap",
-    "total:follow_move",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T21:00:00.000Z",
    "game": "BYU@UGA",
    "market": "total",
@@ -7641,18 +7571,6 @@
    "methods": [
     "total:fade_public_65_74",
     "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-31T19:00:00.000Z",
-   "game": "SMU@UCLA",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "SMU Mustangs ML +310",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
