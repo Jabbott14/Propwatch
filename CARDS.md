@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T19:00Z
+Generated 2026-12-31T20:30Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T19:00Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 112
+open: 115
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-moneyline-away        MONM ML +265
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-total-over            Over 135.5 (-115)
   2026-12-31T18:00  LEAN       2026-12-31-cbb-TROY@APP-moneyline-away         TROY ML +320
@@ -138,6 +138,9 @@ open: 112
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
   2027-01-01T01:15  PIN-GAP    2026-12-30-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-112)
   2027-01-01T01:15  PIN-GAP    2026-12-31-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-115)
+  2027-01-01T01:15  LEAN       2026-12-31-nfl-BAL@CIN-1h_spread-home          Bengals 1H -6.5 (-130)
+  2027-01-01T01:15  LEAN       2026-12-31-nfl-BAL@CIN-1h_tt_away-under        Ravens 1H team total Under 9.5 (+108)
+  2027-01-01T01:15  METHODS    2026-12-31-nfl-BAL@CIN-total-over              Over 51.5 (-110)
   2027-01-01T01:30  LEAN       2026-12-31-cbb-TNST@USI-moneyline-away         TNST ML -385
   2027-01-01T01:30  LEAN       2026-12-31-cbb-TNST@USI-spread-home            USI +8.5 (-120)
   2027-01-01T02:00  LEAN       2026-12-31-cbb-UCSB@CBU-moneyline-away         UCSB ML -430
