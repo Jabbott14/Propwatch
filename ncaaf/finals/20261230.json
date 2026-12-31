@@ -28,5 +28,35 @@
    21,
    16
   ]
+ },
+ "401874428": {
+  "as": 27,
+  "away": "Penn State Nittany Lions",
+  "away_abbr": "PSU",
+  "away_grp": null,
+  "date": "2026-12-30T20:00Z",
+  "h1a": 14,
+  "h1h": 20,
+  "h2a": 13,
+  "h2h": 0,
+  "home": "Kentucky Wildcats",
+  "home_abbr": "UK",
+  "home_grp": null,
+  "hs": 20,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   7,
+   7,
+   3,
+   10
+  ],
+  "qh": [
+   7,
+   13,
+   0,
+   0
+  ]
  }
 }
