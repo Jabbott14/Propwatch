@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 17:33 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 18:29 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -59,7 +59,7 @@ Fetched 2026-12-31 17:33 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Larry Borom | OT | Questionable | questionable |
 | Detroit Lions | Blake Miller | OT | Questionable | Coach Dan Campbell said Tuesday that Miller (knee) has an "outside shot" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports. |
 | Detroit Lions | Devin Cochran | OT | Questionable | Cochran (knee) is inactive for Monday's game against the Giants. |
-| Green Bay Packers | Aaron Banks | G | Injured Reserve | The Packers placed Banks (undisclosed) on injured reserve Wednesday. |
+| Green Bay Packers | Aaron Banks | G | Injured Reserve | Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Tank Dell | WR | Questionable | questionable |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
@@ -132,8 +132,8 @@ Fetched 2026-12-31 17:33 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. |
+| Washington Commanders | Treylon Burks | WR | Out | Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. |
-| Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
 | Washington Commanders | Brandon Coleman | G | Questionable | questionable |
 | Washington Commanders | Sam Cosmi | G | Questionable | questionable |

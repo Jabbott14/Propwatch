@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T17:33Z
+Generated 2026-12-31T18:29Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T17:33Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 108
+open: 112
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-moneyline-away        MONM ML +265
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-total-over            Over 135.5 (-115)
   2026-12-31T18:00  LEAN       2026-12-31-cbb-TROY@APP-moneyline-away         TROY ML +320
@@ -80,8 +80,10 @@ open: 108
   2026-12-31T18:00  LEAN       2026-12-31-cbb-USM@GAST-total-over             Over 148.5 (-115)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ARST@JMU-moneyline-away         ARST ML +132
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ARST@JMU-total-over             Over 162.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-DREX@WM-moneyline-home          WM ML -520
   2026-12-31T19:00  LEAN       2026-12-31-cbb-DREX@WM-spread-home             WM -9.5 (-120)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-DREX@WM-total-over              Over 153.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-FGCU@CARK-moneyline-home        CARK ML -300
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-moneyline-away        NCAT ML +240
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-spread-away           NCAT +6.5 (-102)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-total-over            Over 146.5 (-110)
@@ -89,6 +91,7 @@ open: 108
   2026-12-31T19:00  LEAN       2026-12-31-cbb-PEAY@QUC-spread-home            QUC -7.5 (-114)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-PEAY@QUC-total-over             Over 163.5 (-115)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ULM@ODU-total-under             Under 140.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-UNA@BELL-moneyline-away         UNA ML +172
   2026-12-31T19:00  LEAN       2026-12-31-cbb-UNA@BELL-total-over             Over 144.5 (-115)
   2026-12-31T20:00  LEAN       2026-12-31-cbb-JAC@UTA-total-under             Under 152.5 (-110)
   2026-12-31T20:00  LEAN       2026-12-31-cbb-LT@CCAR-total-over              Over 135.5 (-115)
@@ -112,6 +115,7 @@ open: 108
   2026-12-31T21:00  LEAN       2026-12-31-cbb-PRST@MTST-total-under           Under 148.5 (-105)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-UNF@AC-spread-home              AC -6.5 (-120)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-UNF@AC-total-over               Over 162.5 (-115)
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-USA@MRSH-moneyline-away         USA ML +275
   2026-12-31T21:30  LEAN       2026-12-31-cbb-SEMO@EIU-total-under            Under 139.5 (-110)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-CP@UCRV-total-under             Under 162.5 (-110)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-EKY@UWF-spread-home             UWF +1.5 (-122)
