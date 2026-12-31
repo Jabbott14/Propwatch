@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T15:51Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T16:52Z by `props.py` in GitHub Actions. No Claude session.
 
-14408 FanDuel prop/period markets tracked this week; 714 joined to a Pinnacle number.
+14417 FanDuel prop/period markets tracked this week; 714 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,31 +17,57 @@ Generated 2026-12-31T15:51Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
-   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing Yds       Joe Burrow Over        277.5 (-114) -> 274.5 (-113)  pin O/U 280.5/280.5  lim 1000  5 chg
-   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing Yds       Joe Burrow Under       277.5 (-114) -> 274.5 (-113)  pin O/U 280.5/280.5  lim 1000  5 chg
+## PIN LEADING (0)
+   none
 
-## MOVING (12)
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 62.5 (-115)  pin O/U None/None  lim None  20 chg
+## MOVING (32)
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Over      57.5 (-113) -> 62.5 (-113)  pin O/U None/None  lim None  21 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Rushing + Recei Justice Hill Under     57.5 (-115) -> 62.5 (-113)  pin O/U None/None  lim None  20 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing + Rece Samaje Perine Over     49.5 (-115) -> 41.5 (-115)  pin O/U None/None  lim None  14 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing + Rece Samaje Perine Under    49.5 (-113) -> 41.5 (-111)  pin O/U None/None  lim None  14 chg
+   Denver Broncos @ New England Patri Spread                         Denver Broncos         -3.5 (-110) -> -2.5 (-115)  pin O/U None/None  lim None  9 chg
+   Denver Broncos @ New England Patri Spread                         New England Patriots   3.5 (-110) -> 2.5 (-105)  pin O/U None/None  lim None  9 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Over                   10.5 (122) -> 9.5 (-158)  pin O/U None/None  lim None  8 chg
+   Seattle Seahawks @ Carolina Panthe 1st Half CAR Panthers Total Po Under                  10.5 (-156) -> 9.5 (124)  pin O/U None/None  lim None  8 chg
+   New York Giants @ Dallas Cowboys   Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  56.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  8 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Over     34.5 (-114) -> 30.5 (-113)  pin O/U 30.5/30.5  lim 500  7 chg
+   Baltimore Ravens @ Cincinnati Beng Samaje Perine - Rushing Yds    Samaje Perine Under    34.5 (-114) -> 30.5 (-113)  pin O/U 30.5/30.5  lim 500  7 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 43.5 (-113)  pin O/U 41.5/41.5  lim 750  7 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 43.5 (-113)  pin O/U 41.5/41.5  lim 750  7 chg
    New York Giants @ Dallas Cowboys   Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Over   56.5 (-114) -> 56.5 (-115)  pin O/U None/None  lim None  7 chg
-   New York Giants @ Dallas Cowboys   Tyrone Tracy Jr - Rushing + Re Tyrone Tracy Jr Under  56.5 (-114) -> 56.5 (-113)  pin O/U None/None  lim None  7 chg
+   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Under 72.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  7 chg
    Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Over  58.5 (-115) -> 58.5 (-114)  pin O/U None/None  lim None  7 chg
    Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Under 58.5 (-113) -> 58.5 (-114)  pin O/U None/None  lim None  7 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Over      15.5 (-114) -> 19.5 (-113)  pin O/U 18.5/18.5  lim 750  6 chg
-   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Under     15.5 (-114) -> 19.5 (-113)  pin O/U 18.5/18.5  lim 750  6 chg
+   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing Yds       Joe Burrow Over        277.5 (-114) -> 279.5 (-113)  pin O/U 280.5/280.5  lim 1000  6 chg
+   Baltimore Ravens @ Cincinnati Beng Joe Burrow - Passing Yds       Joe Burrow Under       277.5 (-114) -> 279.5 (-113)  pin O/U 280.5/280.5  lim 1000  6 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Over      15.5 (-114) -> 19.5 (-113)  pin O/U 19.5/19.5  lim 750  6 chg
+   Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Under     15.5 (-114) -> 19.5 (-113)  pin O/U 19.5/19.5  lim 750  6 chg
+   New Orleans Saints @ Atlanta Falco 1st Half NO Saints Total Point Over                   12.5 (-115) -> 11.5 (-113)  pin O/U None/None  lim None  6 chg
+   New Orleans Saints @ Atlanta Falco 1st Half NO Saints Total Point Under                  12.5 (-111) -> 11.5 (-113)  pin O/U None/None  lim None  6 chg
+   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Over  72.5 (-114) -> 71.5 (-115)  pin O/U None/None  lim None  6 chg
    Indianapolis Colts @ Cleveland Bro Jonathan Taylor - Rushing + Re Jonathan Taylor Over   76.5 (-115) -> 77.5 (-114)  pin O/U None/None  lim None  5 chg
    Indianapolis Colts @ Cleveland Bro Jonathan Taylor - Rushing + Re Jonathan Taylor Under  76.5 (-113) -> 77.5 (-114)  pin O/U None/None  lim None  5 chg
+   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Passing Yds  Jacoby Brissett Over   239.5 (-114) -> 239.5 (-113)  pin O/U 236.5/236.5  lim 1000  4 chg
+   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Passing Yds  Jacoby Brissett Under  239.5 (-114) -> 239.5 (-113)  pin O/U 236.5/236.5  lim 1000  4 chg
+   New Orleans Saints @ Atlanta Falco Bijan Robinson - Rushing + Rec Bijan Robinson Under   100.5 (-114) -> 99.5 (-113)  pin O/U None/None  lim None  4 chg
    Indianapolis Colts @ Cleveland Bro Shedeur Sanders - Passing Yds  Shedeur Sanders Over   211.5 (-114) -> 219.5 (-114)  pin O/U 219.5/219.5  lim 250  3 chg
    Indianapolis Colts @ Cleveland Bro Shedeur Sanders - Passing Yds  Shedeur Sanders Under  211.5 (-114) -> 219.5 (-114)  pin O/U 219.5/219.5  lim 250  3 chg
+   New Orleans Saints @ Atlanta Falco Bijan Robinson - Rushing + Rec Bijan Robinson Over    100.5 (-114) -> 99.5 (-115)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (4)
+## HELD, JUICE DRIFTING (11)
+   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Samaje Perine          0 (430) -> 0 (460)  pin O/U None/None  lim None  30 chg
+   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Chase Brown            0 (220) -> 0 (185)  pin O/U None/None  lim None  23 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (250) -> 0 (240)  pin O/U None/None  lim None  11 chg
    Baltimore Ravens @ Cincinnati Beng Ja'Kobi Lane - Total Reception Ja'Kobi Lane Over      3.5 (-114) -> 3.5 (-122)  pin O/U 3.5/3.5  lim 750  6 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Passing        Jacoby Brissett and Jo 0 (-160) -> 0 (-165)  pin O/U None/None  lim None  6 chg
    New York Giants @ Dallas Cowboys   Any Time Touchdown Scorer      Jalin Hyatt            0 (650) -> 0 (1200)  pin O/U None/None  lim None  4 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Samaje Perine to recor 0 (500) -> 0 (700)  pin O/U None/None  lim None  3 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Total Receptio Derrick Henry Over     1.5 (106) -> 1.5 (124)  pin O/U 1.5/1.5  lim 500  2 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Total Receptio Derrick Henry Under    1.5 (-140) -> 1.5 (-166)  pin O/U 1.5/1.5  lim 500  2 chg
+   New Orleans Saints @ Atlanta Falco Travis Etienne - Total Recepti Travis Etienne Over    1.5 (-225) -> 1.5 (-178)  pin O/U None/None  lim None  2 chg
+   New Orleans Saints @ Atlanta Falco Travis Etienne - Total Recepti Travis Etienne Under   1.5 (164) -> 1.5 (132)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (563)
+## RETRACED (565)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
