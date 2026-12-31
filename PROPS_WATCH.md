@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T02:28Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T07:29Z by `props.py` in GitHub Actions. No Claude session.
 
-14031 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
+14032 FanDuel prop/period markets tracked this week; 0 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,44 +17,16 @@ Generated 2026-12-31T02:28Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
-   Kansas City Chiefs @ Los Angeles C Justin Herbert - Passing Yds   Justin Herbert Over    224.5 (-114) -> 218.5 (-114)  pin O/U 216.5/216.5  lim 250  3 chg
-   Kansas City Chiefs @ Los Angeles C Justin Herbert - Passing Yds   Justin Herbert Under   224.5 (-114) -> 218.5 (-114)  pin O/U 216.5/216.5  lim 250  3 chg
+## PIN LEADING (0)
+   none
 
-## MOVING (26)
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Over   83.5 (-113) -> 84.5 (-114)  pin O/U None/None  lim None  8 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Under  83.5 (-115) -> 84.5 (-114)  pin O/U None/None  lim None  8 chg
-   Houston Texans @ Green Bay Packers Total Points                   Over                   45.5 (-105) -> 41.5 (-110)  pin O/U None/None  lim None  6 chg
-   Houston Texans @ Green Bay Packers Total Points                   Under                  45.5 (-115) -> 41.5 (-110)  pin O/U None/None  lim None  6 chg
-   Houston Texans @ Green Bay Packers 2nd Half Total                 Over                   20.5 (-120) -> 19.5 (-120)  pin O/U None/None  lim None  6 chg
-   Houston Texans @ Green Bay Packers 2nd Half Total                 Under                  20.5 (100) -> 19.5 (100)  pin O/U None/None  lim None  6 chg
-   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing + Rece Jaylen Warren Over     80.5 (-113) -> 75.5 (-115)  pin O/U None/None  lim None  6 chg
-   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing + Rece Jaylen Warren Under    80.5 (-115) -> 75.5 (-113)  pin O/U None/None  lim None  6 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Over     30.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  5 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Under    30.5 (-114) -> 37.5 (-114)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Over       81.5 (-114) -> 82.5 (-114)  pin O/U None/None  lim None  4 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing Yds  Zach Charbonnet Over   67.5 (-114) -> 67.5 (-114)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing Yds  Zach Charbonnet Under  67.5 (-114) -> 67.5 (-114)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Total Receptio Ashton Jeanty Over     3.5 (-136) -> 4.5 (120)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Total Receptio Ashton Jeanty Under    3.5 (102) -> 4.5 (-160)  pin O/U None/None  lim None  3 chg
-   Indianapolis Colts @ Cleveland Bro Anthony Richardson - Passing Y Anthony Richardson Ove 183.5 (-114) -> 175.5 (-114)  pin O/U None/None  lim None  3 chg
-   Indianapolis Colts @ Cleveland Bro Anthony Richardson - Passing Y Anthony Richardson Und 183.5 (-114) -> 175.5 (-114)  pin O/U None/None  lim None  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing Yds    Jaylen Warren Over     61.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing Yds    Jaylen Warren Under    61.5 (-114) -> 56.5 (-114)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Receiving Yd Zach Charbonnet Over   11.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
-   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Receiving Yd Zach Charbonnet Under  11.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  2 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Under      81.5 (-114) -> 82.5 (-114)  pin O/U None/None  lim None  2 chg
-   Las Vegas Raiders @ Arizona Cardin Reggie Virgil - Receiving Yds  Reggie Virgil Over     30.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
-   Las Vegas Raiders @ Arizona Cardin Reggie Virgil - Receiving Yds  Reggie Virgil Under    30.5 (-114) -> 31.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     Josh Allen - Passing Yds       Josh Allen Over        235.5 (-114) -> 234.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     Josh Allen - Passing Yds       Josh Allen Under       235.5 (-114) -> 234.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (0)
+   none
 
-## HELD, JUICE DRIFTING (3)
-   Buffalo Bills @ Miami Dolphins     Last Touchdown Scorer          James Cook             0 (340) -> 0 (460)  pin O/U None/None  lim None  3 chg
-   Buffalo Bills @ Miami Dolphins     Last Touchdown Scorer          Ray Davis              0 (7000) -> 0 (2000)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Ray Davis              0 (1900) -> 0 (700)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
-## RETRACED (551)
+## RETRACED (553)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
