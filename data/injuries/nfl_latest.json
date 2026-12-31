@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T20:32:58.129839+00:00",
+ "fetched": "2026-12-31T20:55:16.410521+00:00",
  "n": 800,
  "rows": [
   {
@@ -1004,9 +1004,33 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Cam Lewis",
+   "player": "Sam Roush",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Roush (kidney) didn't practice Thursday.",
+   "date": "2026-12-31T20:33Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Garrett Bradbury",
+   "pos": "C",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T20:28Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Jaylon Johnson",
    "pos": "CB",
    "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T20:28Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Cam Lewis",
+   "pos": "CB",
+   "status": "Questionable",
    "detail": "Lewis registered six tackles (three solo) and two pass defenses (including an interception) during the Bears' 21-19 win over the Packers on Christmas Day.",
    "date": "2026-12-31T15:39Z"
   },
@@ -1036,14 +1060,6 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Sam Roush",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "Roush was a non-participant in practice Wednesday due to a kidney issue.",
-   "date": "2026-12-30T20:49Z"
-  },
-  {
-   "team": "Chicago Bears",
    "player": "Darnell Wright",
    "pos": "OT",
    "status": "Questionable",
@@ -1057,14 +1073,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-30T20:42Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Jaylon Johnson",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T20:39Z"
   },
   {
    "team": "Chicago Bears",
@@ -1193,14 +1201,6 @@
    "status": "Active",
    "detail": "Williams completed 17 of 28 passes for 120 yards and a touchdown in Friday's 21-19 win over the Packers. He also gained six yards on five carries and lost a fumble.",
    "date": "2026-12-25T22:14Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Swift carried the ball 19 times for 63 yards and two touchdowns in Friday's 21-19 win over the Packers. He also caught both his targets for 17 yards.",
-   "date": "2026-12-25T22:10Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1404,6 +1404,30 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Quincy Williams",
+   "pos": "LB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T20:43Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Mekhi Blackmon",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T20:42Z"
+  },
+  {
+   "team": "Cleveland Browns",
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T20:42Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Denzel Ward",
    "pos": "CB",
    "status": "Active",
@@ -1425,14 +1449,6 @@
    "status": "Questionable",
    "detail": "Verse (knee) posted 10 tackles (five solo), including 1.0 sacks, and one forced fumble during the Browns' 23-20 overtime loss to the Ravens on Sunday.",
    "date": "2026-12-31T03:52Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Quincy Williams",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T20:55Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1587,20 +1603,12 @@
    "date": "2026-12-28T18:27Z"
   },
   {
-   "team": "Cleveland Browns",
-   "player": "Andre Szmyt",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Szmyt made both field-goal attempts and both PATs in Sunday's 23-20 overtime loss to the Ravens.",
-   "date": "2026-12-28T03:40Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Jerry Jeudy",
+   "team": "Dallas Cowboys",
+   "player": "Jonathan Mingo",
    "pos": "WR",
-   "status": "Active",
-   "detail": "Jeudy caught his lone target for 12 yards in Sunday's 23-20 overtime loss to the Ravens.",
-   "date": "2026-12-28T02:33Z"
+   "status": "Injured Reserve",
+   "detail": "The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports.",
+   "date": "2026-12-31T20:38Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -1614,14 +1622,6 @@
    "team": "Dallas Cowboys",
    "player": "Luke Schoonmaker",
    "pos": "TE",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-31T20:19Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Jonathan Mingo",
-   "pos": "WR",
    "status": "Injured Reserve",
    "detail": "ir",
    "date": "2026-12-31T20:19Z"
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Jaylahn Tuimoloau",
+   "pos": "DE",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T20:44Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Bryce Boettcher",
    "pos": "LB",
    "status": "Active",
@@ -2625,14 +2633,6 @@
    "status": "Injured Reserve",
    "detail": "The Colts placed Raimann (hip) on injured reserve Wednesday.",
    "date": "2026-12-31T01:26Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Jaylahn Tuimoloau",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T20:42Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Xavier Worthy",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "Worthy (shoulder) won't play Saturday against the Chargers.",
+   "date": "2026-12-31T20:36Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Jadon Canady",
    "pos": "CB",
    "status": "Out",
@@ -3033,14 +3041,6 @@
    "status": "Out",
    "detail": "out",
    "date": "2026-12-31T20:29Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Xavier Worthy",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-31T20:20Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3404,6 +3404,14 @@
   },
   {
    "team": "Los Angeles Chargers",
+   "player": "Tre' Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Harris (back) is listed as questionable for Saturday's game against the Chiefs.",
+   "date": "2026-12-31T20:24Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
    "player": "Daiyan Henley",
    "pos": "LB",
    "status": "Out",
@@ -3433,14 +3441,6 @@
    "status": "Active",
    "detail": "James totaled seven tackles (five solo), including 2.5 sacks, during the Chargers' win over the Dolphins on Sunday.",
    "date": "2026-12-31T02:12Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Tre' Harris",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Harris (back) was listed as a limited participant in Wednesday's practice.",
-   "date": "2026-12-30T22:38Z"
   },
   {
    "team": "Los Angeles Chargers",

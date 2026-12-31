@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 20:32 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 20:55 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -39,13 +39,15 @@ Fetched 2026-12-31 20:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Darren Waller | TE | Questionable | Waller (knee) was deemed a limited participant in Wednesday's practice walkthrough. |
 | Carolina Panthers | Torricelli Simpkins III | G | Questionable | questionable |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
-| Chicago Bears | Sam Roush | TE | Questionable | Roush was a non-participant in practice Wednesday due to a kidney issue. |
+| Chicago Bears | Sam Roush | TE | Questionable | Roush (kidney) didn't practice Thursday. |
 | Chicago Bears | Darnell Wright | OT | Questionable | questionable |
+| Chicago Bears | Garrett Bradbury | C | Questionable | questionable |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (Back) did not participate in Wednesday's practice. |
 | Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
+| Cleveland Browns | Denzel Boston | WR | Questionable | questionable |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
-| Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | ir |
+| Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
 | Dallas Cowboys | Camden Brown | WR | Injured Reserve | ir |
 | Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | ir |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee) was deemed a limited participant in for Wednesday's practice walkthrough, Tommy Yarrish of the Cowboys' official site reports. |
@@ -74,7 +76,7 @@ Fetched 2026-12-31 20:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Jacksonville Jaguars | Nate Boerkircher | TE | Questionable | questionable |
 | Jacksonville Jaguars | Wyatt Milum | G | Questionable | questionable |
 | Jacksonville Jaguars | Daniel Faalele | G | Questionable | questionable |
-| Kansas City Chiefs | Xavier Worthy | WR | Out | out |
+| Kansas City Chiefs | Xavier Worthy | WR | Out | Worthy (shoulder) won't play Saturday against the Chargers. |
 | Kansas City Chiefs | Tyquan Thornton | WR | Injured Reserve | Chiefs head coach Andy Reid said Tuesday that Thornton is "doing good" as he works his way back from left ankle surgery and has "just a little bit to go" in the recovery process, Nate Taylor of ESPN.com reports. |
 | Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
@@ -83,7 +85,7 @@ Fetched 2026-12-31 20:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Trey Lance | QB | Injured Reserve | Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Brenen Thompson | WR | Injured Reserve | Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports. |
-| Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) was listed as a limited participant in Wednesday's practice. |
+| Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) is listed as questionable for Saturday's game against the Chiefs. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, Adam Grosbard of The Orange County Register reports. |
 | Los Angeles Rams | Colby Parkinson | TE | Questionable | Parkinson (hip) was estimated as a limited participant in Wednesday's walkthrough, Sarah Barshop of ESPN.com reports. |
 | Los Angeles Rams | David Quessenberry | OT | Questionable | Quessenberry suffered a shin contusion during Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports. |

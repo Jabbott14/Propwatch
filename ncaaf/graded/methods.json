@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:33Z",
+ "generated": "2026-12-31T20:55Z",
  "graded_games": 112,
  "methods": [
   {
@@ -6887,21 +6887,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "spread",
-   "side": "home",
-   "pick": "Ole Miss Rebels -6.5 (-108)",
-   "methods": [
-    "spread:money_level",
-    "spread:follow_move",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:with_public_60_64"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-01T00:30:00.000Z",
    "game": "BAY@MIZ",
    "market": "spread",
@@ -7086,24 +7071,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Ole Miss Rebels ML -235",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:with_public_75_84",
-    "moneyline:follow_move",
-    "moneyline:consensus_gap",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-01T00:30:00.000Z",
    "game": "BAY@MIZ",
    "market": "moneyline",
@@ -7208,24 +7175,6 @@
     "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 69.5 (-108)",
-   "methods": [
-    "total:money_level",
-    "total:fade_public_50_59",
-    "total:justin_quiet_money",
-    "total:rlm_ratio",
-    "total:money_moving",
-    "total:sharp_gap",
-    "total:follow_move",
-    "total:money_delta"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2027-01-01T00:30:00.000Z",
@@ -7368,18 +7317,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "USC Trojans ML +190",
-   "methods": [
-    "moneyline:fade_public_75_84",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T17:00:00.000Z",
    "game": "IOWA@ND",
    "market": "total",
@@ -7458,17 +7395,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "spread",
-   "side": "away",
-   "pick": "USC Trojans +6.5 (-112)",
-   "methods": [
-    "spread:fade_public_60_64"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T00:30:00.000Z",
    "game": "ISU@LSU",
    "market": "total",
@@ -7525,17 +7451,6 @@
    "methods": [
     "total:fade_public_75_84",
     "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-31T20:45:00.000Z",
-   "game": "USC@MISS",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 69.5 (-112)",
-   "methods": [
-    "total:with_public_50_59"
    ],
    "best_status": "TRIAL"
   },
