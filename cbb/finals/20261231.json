@@ -1,0 +1,80 @@
+{
+ "401905212": {
+  "as": 54,
+  "away": "Monmouth Hawks",
+  "away_abbr": "MONM",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 24,
+  "h1h": 30,
+  "home": "Stony Brook Seawolves",
+  "home_abbr": "STBK",
+  "hs": 56,
+  "neutral": false,
+  "ot": false
+ },
+ "401911957": {
+  "as": 85,
+  "away": "Troy Trojans",
+  "away_abbr": "TROY",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 46,
+  "h1h": 38,
+  "home": "App State Mountaineers",
+  "home_abbr": "APP",
+  "hs": 75,
+  "neutral": false,
+  "ot": false
+ },
+ "401911960": {
+  "as": 64,
+  "away": "Southern Miss Golden Eagles",
+  "away_abbr": "USM",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 28,
+  "h1h": 51,
+  "home": "Georgia State Panthers",
+  "home_abbr": "GAST",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401924709": {
+  "as": 52,
+  "away": "Sarah Lawrence Gryphons",
+  "away_abbr": "SLC",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 30,
+  "h1h": 54,
+  "home": "Columbia Lions",
+  "home_abbr": "COLU",
+  "hs": 112,
+  "neutral": false,
+  "ot": false
+ },
+ "401926829": {
+  "as": 73,
+  "away": "Regent Regent Royals",
+  "away_abbr": "RGNT",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 36,
+  "h1h": 45,
+  "home": "Hampton Pirates",
+  "home_abbr": "HAMP",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401932056": {
+  "as": 69,
+  "away": "Bowie State Bulldogs",
+  "away_abbr": "BOWE",
+  "date": "2026-12-31T18:00Z",
+  "h1a": 40,
+  "h1h": 53,
+  "home": "Howard Bison",
+  "home_abbr": "HOW",
+  "hs": 100,
+  "neutral": false,
+  "ot": false
+ }
+}
