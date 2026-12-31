@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:43Z",
+ "generated": "2026-12-31T07:12Z",
  "graded_games": 112,
  "methods": [
   {
@@ -6918,6 +6918,19 @@
    "best_status": "LEAD"
   },
   {
+   "kickoff": "2026-12-31T17:00:00.000Z",
+   "game": "FLA@NEB",
+   "market": "spread",
+   "side": "away",
+   "pick": "Florida Gators -2.5 (-112)",
+   "methods": [
+    "spread:money_level",
+    "spread:public_65",
+    "spread:with_public_65_74"
+   ],
+   "best_status": "COOLING"
+  },
+  {
    "kickoff": "2026-12-31T20:45:00.000Z",
    "game": "USC@MISS",
    "market": "spread",
@@ -6978,13 +6991,15 @@
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
    "market": "spread",
-   "side": "home",
-   "pick": "Wake Forest Demon Deacons +3.5 (-116)",
+   "side": "away",
+   "pick": "Texas Longhorns -3.5 (-104)",
    "methods": [
     "spread:money_level",
-    "spread:public_75",
-    "spread:with_public_75_84",
-    "spread:public_65"
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:fade_public_65",
+    "spread:fade_public_75_84",
+    "spread:money_delta"
    ],
    "best_status": "COOLING"
   },
@@ -7123,7 +7138,6 @@
    "pick": "Florida Gators ML -128",
    "methods": [
     "moneyline:money_level",
-    "moneyline:pin_value",
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:public_75",
@@ -7151,7 +7165,7 @@
    "game": "USC@MISS",
    "market": "moneyline",
    "side": "home",
-   "pick": "Ole Miss Rebels ML -176",
+   "pick": "Ole Miss Rebels ML -172",
    "methods": [
     "moneyline:money_level",
     "moneyline:with_public_65_74",
@@ -7270,21 +7284,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-02T01:00:00.000Z",
-   "game": "TEX@WF",
-   "market": "spread",
-   "side": "away",
-   "pick": "Texas Longhorns -3.5 (-104)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:fade_public_65",
-    "spread:fade_public_75_84",
-    "spread:money_delta"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2026-12-31T17:00:00.000Z",
    "game": "FLA@NEB",
    "market": "total",
@@ -7305,7 +7304,9 @@
    "pick": "Over 49.5 (-100)",
    "methods": [
     "total:money_level",
-    "total:with_public_60_64"
+    "total:with_public_60_64",
+    "total:money_moving",
+    "total:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -7405,8 +7406,8 @@
    "methods": [
     "total:money_level",
     "total:public_65",
-    "total:with_public_75_84",
     "total:public_75",
+    "total:with_public_85_100",
     "total:pin_holding",
     "total:pin_holding+good_number",
     "total:money_moving",
@@ -7516,6 +7517,7 @@
    "pick": "Nebraska Cornhuskers ML +106",
    "methods": [
     "moneyline:justin_quiet_money",
+    "moneyline:justin_fade+line",
     "moneyline:rlm_quiet",
     "moneyline:rlm_ratio",
     "moneyline:fade_public_85_100",
@@ -7541,6 +7543,7 @@
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65",
     "moneyline:follow_move",
+    "moneyline:consensus_gap",
     "moneyline:sharp_gap",
     "moneyline:money_moving"
    ],
@@ -7622,11 +7625,37 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "game": "TEX@WF",
+   "market": "spread",
+   "side": "home",
+   "pick": "Wake Forest Demon Deacons +3.5 (-116)",
+   "methods": [
+    "spread:public_75",
+    "spread:with_public_75_84",
+    "spread:public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-02T17:00:00.000Z",
+   "game": "OU@WIS",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 38.5 (-114)",
+   "methods": [
+    "total:fade_public_85_100",
+    "total:fade_public_65",
+    "total:money_delta"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2026-12-31T20:45:00.000Z",
    "game": "USC@MISS",
    "market": "moneyline",
    "side": "away",
-   "pick": "USC Trojans ML +146",
+   "pick": "USC Trojans ML +142",
    "methods": [
     "moneyline:fade_public_65_74",
     "moneyline:fade_public_65"
@@ -7654,19 +7683,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-02T17:00:00.000Z",
-   "game": "OU@WIS",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 38.5 (-114)",
-   "methods": [
-    "total:fade_public_75_84",
-    "total:fade_public_65",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "OHIO@NDSU",
    "market": "total",
@@ -7686,18 +7702,6 @@
    "pick": "Under 68.5 (-110)",
    "methods": [
     "total:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2026-12-31T17:00:00.000Z",
-   "game": "FLA@NEB",
-   "market": "spread",
-   "side": "away",
-   "pick": "Florida Gators -2.5 (-112)",
-   "methods": [
-    "spread:public_65",
-    "spread:with_public_65_74"
    ],
    "best_status": "TRIAL"
   },
@@ -7725,9 +7729,7 @@
    "pick": "Under 47.5 (-110)",
    "methods": [
     "total:fade_public_60_64",
-    "total:money_moving",
     "total:pin_value",
-    "total:sharp_gap",
     "total:money_delta"
    ],
    "best_status": "TRIAL"
