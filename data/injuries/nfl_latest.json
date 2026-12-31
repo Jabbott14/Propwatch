@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T17:19:53.712652+00:00",
+ "fetched": "2026-12-31T17:31:39.626876+00:00",
  "n": 800,
  "rows": [
   {
@@ -204,6 +204,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "James Pearce Jr.",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "out",
+   "date": "2026-12-31T17:23Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Kendal Daniels",
    "pos": "LB",
    "status": "Active",
@@ -393,14 +401,6 @@
    "status": "Active",
    "detail": "Robinson rushed eight times for 29 yards and brought in both targets for three yards in the Falcons' 26-9 loss to the Buccaneers on Sunday.",
    "date": "2026-12-27T22:17Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Cameron Thomas",
-   "pos": "DE",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T21:37Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -6004,6 +6004,14 @@
   },
   {
    "team": "Tennessee Titans",
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports.",
+   "date": "2026-12-31T17:20Z"
+  },
+  {
+   "team": "Tennessee Titans",
    "player": "Jermaine Johnson II",
    "pos": "DE",
    "status": "Active",
@@ -6057,14 +6065,6 @@
    "status": "Injured Reserve",
    "detail": "Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports.",
    "date": "2026-12-30T20:00Z"
-  },
-  {
-   "team": "Tennessee Titans",
-   "player": "Carnell Tate",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports.",
-   "date": "2026-12-30T16:41Z"
   },
   {
    "team": "Tennessee Titans",

@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 17:19 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 17:31 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -131,7 +131,7 @@ Fetched 2026-12-31 17:19 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
