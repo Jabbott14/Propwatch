@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T00:09:05.980535+00:00",
+ "fetched": "2026-12-31T00:30:03.378133+00:00",
  "n": 800,
  "rows": [
   {
@@ -1804,11 +1804,19 @@
   },
   {
    "team": "Denver Broncos",
+   "player": "Jonathon Cooper",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Cooper (ankle) was a limited participant in Wednesday's practice, Aric DiLalla of the Broncos' official site reports.",
+   "date": "2026-12-31T00:11Z"
+  },
+  {
+   "team": "Denver Broncos",
    "player": "Riley Moss",
    "pos": "CB",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-30T22:45Z"
+   "detail": "Moss (migraine) was not listed on Wednesday's injury report.",
+   "date": "2026-12-31T00:09Z"
   },
   {
    "team": "Denver Broncos",
@@ -1825,14 +1833,6 @@
    "status": "Injured Reserve",
    "detail": "Elliss (ankle) can't play again during the regular season because Denver has used all eight of its allowed designations for players to return from IR, Parker Gabriel of The Denver Post reports.",
    "date": "2026-12-30T20:13Z"
-  },
-  {
-   "team": "Denver Broncos",
-   "player": "Jonathon Cooper",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
   },
   {
    "team": "Denver Broncos",
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Brian Branch",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Branch (concussion) did not participate in Wednesday's walkthrough practice.",
+   "date": "2026-12-31T00:05Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Malcolm Rodriguez",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -2161,14 +2169,6 @@
    "status": "Active",
    "detail": "St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.",
    "date": "2026-12-29T05:03Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Brian Branch",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Branch (head/back) is questionable to return to Monday night's game against the Giants.",
-   "date": "2026-12-29T03:08Z"
   },
   {
    "team": "Detroit Lions",
@@ -4004,6 +4004,14 @@
   },
   {
    "team": "Minnesota Vikings",
+   "player": "Josh Oliver",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "detail": "Oliver (biceps, IR) was a full participant in Wednesday's practice.",
+   "date": "2026-12-31T00:19Z"
+  },
+  {
+   "team": "Minnesota Vikings",
    "player": "Tyrion Ingram-Dawkins",
    "pos": "DE",
    "status": "Questionable",
@@ -4193,14 +4201,6 @@
    "status": "Active",
    "detail": "Jones rushed 13 times for 71 yards and brought in all three targets for 24 yards in the Vikings' 17-10 loss to the Commanders on Saturday.",
    "date": "2026-12-27T05:12Z"
-  },
-  {
-   "team": "Minnesota Vikings",
-   "player": "Kirk Cousins",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Cousins completed 27 of 36 passes for 231 yards with no touchdowns and one interception while adding a one-yard touchdown on his one rush attempt in the Vikings' 17-10 loss to the Commanders on Saturday.",
-   "date": "2026-12-27T05:07Z"
   },
   {
    "team": "New England Patriots",
@@ -5404,6 +5404,22 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Siran Neal",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:09Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Nate Hobbs",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:09Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Romello Height",
    "pos": "DE",
    "status": "Injured Reserve",
@@ -5587,20 +5603,20 @@
    "date": "2026-12-27T20:05Z"
   },
   {
-   "team": "San Francisco 49ers",
-   "player": "Isaac Guerendo",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City.",
-   "date": "2026-12-26T23:40Z"
+   "team": "Seattle Seahawks",
+   "player": "Quenton Nelson",
+   "pos": "G",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:02Z"
   },
   {
-   "team": "San Francisco 49ers",
-   "player": "Upton Stout",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T21:58Z"
+   "team": "Seattle Seahawks",
+   "player": "Abraham Lucas",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:02Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5623,8 +5639,8 @@
    "player": "Emanuel Wilson",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T23:54Z"
+   "detail": "Wilson was limited Wednesday due to a shoulder injury, John Boyle of the Seahawks' official site reports.",
+   "date": "2026-12-30T23:57Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5780,27 +5796,11 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Quenton Nelson",
-   "pos": "G",
-   "status": "Active",
-   "detail": "Knee",
-   "date": "2026-12-24T21:54Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Nehemiah Pritchett",
    "pos": "CB",
    "status": "Active",
    "detail": "Pritchett (hamstring) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports.",
    "date": "2026-12-23T01:35Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Tyrice Knight",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Knight (ankle) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-23T01:31Z"
   },
   {
    "team": "Tampa Bay Buccaneers",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:09Z",
+ "generated": "2026-12-31T00:30Z",
  "graded_games": 132,
  "methods": [
   {
@@ -6994,7 +6994,6 @@
    "methods": [
     "total:pin_move",
     "total:sharp_gap",
-    "total:money_moving",
     "total:with_public_50_59",
     "total:pin_holding",
     "total:auto_pin_move+money_level+pin_hold",
@@ -7007,19 +7006,16 @@
    "game": "Detroit Lions @ Chicago Bears",
    "market": "total",
    "side": "under",
-   "pick": "Under 49.5 (-110)",
+   "pick": "Under 50.5 (-115)",
    "methods": [
     "total:pin_move",
-    "total:follow_move",
     "total:sharp_gap",
     "total:fade_public_50_59",
-    "total:justin_quiet_money",
-    "total:justin_quiet_money+pin",
     "total:pin_holding",
-    "total:auto_follow_move+money_level",
     "total:auto_pin_move+money_level+pin_hold",
     "total:pin_holding+good_number",
-    "total:money_level"
+    "total:money_level",
+    "total:pin_value"
    ],
    "best_status": "COOLING"
   },
@@ -7049,7 +7045,7 @@
     "total:pin_move",
     "total:sharp_gap",
     "total:money_moving",
-    "total:with_public_60_64",
+    "total:with_public_50_59",
     "total:pin_holding",
     "total:auto_pin_move+money_level+pin_hold",
     "total:pin_holding+good_number",
@@ -7089,9 +7085,9 @@
     "total:fade_public_65",
     "total:rlm_ratio",
     "total:old_strong",
+    "total:fade_public_65_74",
     "total:justin_quiet_money",
-    "total:justin_fade+line",
-    "total:fade_public_75_84"
+    "total:justin_fade+line"
    ],
    "best_status": "COOLING"
   },
@@ -7178,8 +7174,7 @@
    "pick": "Over 40.5 (-110)",
    "methods": [
     "total:sharp_gap",
-    "total:fade_public_65",
-    "total:fade_public_65_74",
+    "total:fade_public_60_64",
     "total:money_level"
    ],
    "best_status": "LEAD"
@@ -7206,6 +7201,7 @@
     "total:sharp_gap",
     "total:money_moving",
     "total:fade_public_65",
+    "total:money_delta",
     "total:fade_public_75_84"
    ],
    "best_status": "LEAD"
@@ -7370,7 +7366,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "spread",
    "side": "away",
-   "pick": "New York Giants +2.5 (+100)",
+   "pick": "New York Giants +2.5 (+104)",
    "methods": [
     "spread:sharp_gap",
     "spread:with_public_60_64",
@@ -7439,8 +7435,7 @@
     "spread:sharp_gap",
     "spread:with_public_65_74",
     "spread:public_65",
-    "spread:money_level",
-    "spread:money_moving"
+    "spread:money_level"
    ],
    "best_status": "LEAD"
   },
@@ -7543,7 +7538,6 @@
     "spread:fade_public_65_74",
     "spread:pin_rlm",
     "spread:money_delta",
-    "spread:money_level",
     "spread:pin_move",
     "spread:money_moving"
    ],
@@ -7554,7 +7548,7 @@
    "game": "Baltimore Ravens @ Cincinnati Bengals",
    "market": "moneyline",
    "side": "home",
-   "pick": "Cincinnati Bengals ML -720",
+   "pick": "Cincinnati Bengals ML -750",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7608,7 +7602,6 @@
     "moneyline:public_75",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
-    "moneyline:money_moving",
     "moneyline:follow_move"
    ],
    "best_status": "LEAD"
@@ -7624,8 +7617,7 @@
     "moneyline:public_75",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
-    "moneyline:pin_move",
-    "moneyline:sharp_gap"
+    "moneyline:pin_move"
    ],
    "best_status": "LEAD"
   },
@@ -7634,7 +7626,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "moneyline",
    "side": "home",
-   "pick": "Dallas Cowboys ML -152",
+   "pick": "Dallas Cowboys ML -154",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -7683,10 +7675,9 @@
    "pick": "Pittsburgh Steelers ML -138",
    "methods": [
     "moneyline:money_level",
-    "moneyline:public_75",
     "moneyline:pin_holding",
     "moneyline:public_65",
-    "moneyline:with_public_75_84",
+    "moneyline:with_public_65_74",
     "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:pin_move",
@@ -7802,8 +7793,7 @@
     "moneyline:public_75",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:sharp_gap"
+    "moneyline:follow_move"
    ],
    "best_status": "LEAD"
   },
@@ -7827,8 +7817,7 @@
    "pick": "Under 53.5 (-110)",
    "methods": [
     "total:money_moving",
-    "total:public_75",
-    "total:with_public_75_84",
+    "total:with_public_65_74",
     "total:public_65",
     "total:money_level"
    ],
@@ -7856,8 +7845,7 @@
    "pick": "Under 40.5 (-110)",
    "methods": [
     "total:money_moving",
-    "total:with_public_65_74",
-    "total:public_65"
+    "total:with_public_60_64"
    ],
    "best_status": "LEAD"
   },
@@ -7879,7 +7867,7 @@
    "game": "Detroit Lions @ Chicago Bears",
    "market": "total",
    "side": "over",
-   "pick": "Over 49.5 (-110)",
+   "pick": "Over 50.5 (-105)",
    "methods": [
     "total:money_moving",
     "total:with_public_50_59"
@@ -7970,7 +7958,8 @@
    "pick": "Tampa Bay Buccaneers +3.5 (-105)",
    "methods": [
     "spread:fade_public_65",
-    "spread:fade_public_65_74"
+    "spread:fade_public_65_74",
+    "spread:money_moving"
    ],
    "best_status": "TRIAL"
   },
@@ -8016,12 +8005,16 @@
    "pick": "New York Jets ML +168",
    "methods": [
     "moneyline:old_strong",
+    "moneyline:money_delta",
+    "moneyline:justin_quiet_money",
     "moneyline:fade_public_85_100",
     "moneyline:justin_fade+line",
+    "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
-    "moneyline:fade_public_65"
+    "moneyline:fade_public_65",
+    "moneyline:sharp_gap"
    ],
    "best_status": "TRIAL"
   },
@@ -8030,7 +8023,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "moneyline",
    "side": "away",
-   "pick": "New York Giants ML +128",
+   "pick": "New York Giants ML +130",
    "methods": [
     "moneyline:old_strong",
     "moneyline:fade_public_65_74",
@@ -8084,7 +8077,7 @@
    "game": "Baltimore Ravens @ Cincinnati Bengals",
    "market": "moneyline",
    "side": "away",
-   "pick": "Baltimore Ravens ML +520",
+   "pick": "Baltimore Ravens ML +530",
    "methods": [
     "moneyline:pin_value",
     "moneyline:fade_public_85_100",
@@ -8102,21 +8095,8 @@
    "pick": "Indianapolis Colts ML +240",
    "methods": [
     "moneyline:pin_value",
+    "moneyline:pin_rlm",
     "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Buffalo Bills @ Miami Dolphins",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Miami Dolphins ML +1100",
-   "methods": [
-    "moneyline:pin_value",
-    "moneyline:fade_public_85_100",
-    "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
    ],
@@ -8132,6 +8112,7 @@
     "moneyline:pin_holding",
     "moneyline:pin_holding+good_number",
     "moneyline:fade_public_85_100",
+    "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:pin_move"
    ],
@@ -8179,19 +8160,7 @@
    "side": "over",
    "pick": "Over 42.5 (-105)",
    "methods": [
-    "total:fade_public_60_64"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Pittsburgh Steelers @ Tennessee Titans",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Tennessee Titans ML +118",
-   "methods": [
-    "moneyline:fade_public_75_84",
-    "moneyline:fade_public_65"
+    "total:fade_public_50_59"
    ],
    "best_status": "TRIAL"
   },
@@ -8220,6 +8189,18 @@
     "spread:public_75",
     "spread:public_65",
     "spread:money_level"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Pittsburgh Steelers @ Tennessee Titans",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Tennessee Titans ML +118",
+   "methods": [
+    "moneyline:fade_public_65_74",
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8330,7 +8311,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "spread",
    "side": "home",
-   "pick": "Dallas Cowboys -2.5 (-120)",
+   "pick": "Dallas Cowboys -2.5 (-124)",
    "methods": [
     "spread:fade_public_60_64",
     "spread:pin_value",
@@ -8347,6 +8328,20 @@
    "methods": [
     "total:with_public_65_74",
     "total:public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Buffalo Bills @ Miami Dolphins",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Miami Dolphins ML +1040",
+   "methods": [
+    "moneyline:fade_public_85_100",
+    "moneyline:money_moving",
+    "moneyline:fade_public_65",
+    "moneyline:sharp_gap"
    ],
    "best_status": "TRIAL"
   },

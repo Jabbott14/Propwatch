@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 00:09 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 00:30 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -92,6 +92,7 @@ Fetched 2026-12-31 00:09 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Miami Dolphins | Ollie Gordon II | RB | Questionable | Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports. |
 | Miami Dolphins | Jalen Reagor | WR | Questionable | questionable |
 | Miami Dolphins | Jonah Savaiinaea | G | Questionable | questionable |
+| Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps, IR) was a full participant in Wednesday's practice. |
 | Minnesota Vikings | DeeJay Dallas | RB | Questionable | questionable |
 | Minnesota Vikings | Ryan Van Demark | OT | Questionable | questionable |
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
@@ -120,15 +121,16 @@ Fetched 2026-12-31 00:09 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth (knee/hamstring) was a limited participant in Wednesday's walkthrough practice. |
 | Pittsburgh Steelers | Robert Tonyan | TE | Questionable | questionable |
-| San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports. |
 | San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | questionable |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports. |
-| Seattle Seahawks | Emanuel Wilson | RB | Questionable | questionable |
+| Seattle Seahawks | Emanuel Wilson | RB | Questionable | Wilson was limited Wednesday due to a shoulder injury, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
+| Seattle Seahawks | Abraham Lucas | OT | Questionable | questionable |
+| Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Tristan Wirfs | OT | Injured Reserve | The Buccaneers placed Wirfs (knee) on injured reserve Wednesday. |
