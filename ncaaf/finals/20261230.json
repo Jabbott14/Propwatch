@@ -1,4 +1,34 @@
 {
+ "401874299": {
+  "as": 18,
+  "away": "Miami Hurricanes",
+  "away_abbr": "MIA",
+  "away_grp": null,
+  "date": "2026-12-31T00:30Z",
+  "h1a": 10,
+  "h1h": 7,
+  "h2a": 8,
+  "h2h": 28,
+  "home": "Utah Utes",
+  "home_abbr": "UTAH",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   7,
+   3,
+   0,
+   8
+  ],
+  "qh": [
+   0,
+   7,
+   14,
+   14
+  ]
+ },
  "401874427": {
   "as": 17,
   "away": "Louisville Cardinals",
