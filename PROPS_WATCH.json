@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T13:37Z",
+ "generated": "2026-12-31T14:39Z",
  "markets_tracked": 14403,
  "pinnacle_joined": 166,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 6,
-  "HELD, JUICE DRIFTING": 3,
+  "MOVING": 2,
+  "HELD, JUICE DRIFTING": 0,
   "RETRACED": 563
  },
  "buckets": {
@@ -40,115 +40,9 @@
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
-   },
-   {
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "market": "Chase Brown - Rushing Yds",
-    "runner": "Chase Brown Over",
-    "open": 43.5,
-    "open_odds": -114,
-    "now": 41.5,
-    "now_odds": -113,
-    "changes": 6,
-    "first": "2026-12-28T0424Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": 43.5,
-    "pin_under": 43.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "market": "Chase Brown - Rushing Yds",
-    "runner": "Chase Brown Under",
-    "open": 43.5,
-    "open_odds": -114,
-    "now": 41.5,
-    "now_odds": -113,
-    "changes": 6,
-    "first": "2026-12-28T0424Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": 43.5,
-    "pin_under": 43.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Buffalo Bills @ Miami Dolphins",
-    "market": "Ray Davis - Rushing Yds",
-    "runner": "Ray Davis Over",
-    "open": 12.5,
-    "open_odds": -114,
-    "now": 13.5,
-    "now_odds": -114,
-    "changes": 2,
-    "first": "2026-12-31T0027Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Buffalo Bills @ Miami Dolphins",
-    "market": "Ray Davis - Rushing Yds",
-    "runner": "Ray Davis Under",
-    "open": 12.5,
-    "open_odds": -114,
-    "now": 13.5,
-    "now_odds": -114,
-    "changes": 2,
-    "first": "2026-12-31T0027Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
    }
   ],
-  "HELD, JUICE DRIFTING": [
-   {
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "market": "Most Rushing Yards",
-    "runner": "Chase Brown",
-    "open": 0,
-    "open_odds": 220,
-    "now": 0,
-    "now_odds": 220,
-    "changes": 21,
-    "first": "2026-12-28T0424Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "market": "Game Specials - Rushing",
-    "runner": "Chase Brown to record 25+ Rushing Yards in Each Half",
-    "open": 0,
-    "open_odds": 310,
-    "now": 0,
-    "now_odds": 360,
-    "changes": 10,
-    "first": "2026-12-30T1024Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "market": "Game Specials - Rushing",
-    "runner": "Chase Brown to record 5+ Rushing Yards in Each Quarter",
-    "open": 0,
-    "open_odds": 250,
-    "now": 0,
-    "now_odds": 280,
-    "changes": 8,
-    "first": "2026-12-30T1024Z",
-    "last": "2026-12-31T1128Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   }
-  ],
+  "HELD, JUICE DRIFTING": [],
   "RETRACED": [
    {
     "game": "Cleveland Browns @ Baltimore Ravens",

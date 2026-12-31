@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T13:37Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T14:39Z by `props.py` in GitHub Actions. No Claude session.
 
 14403 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
 
@@ -20,18 +20,12 @@ Generated 2026-12-31T13:37Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (6)
+## MOVING (2)
    Washington Commanders @ Jacksonvil 2nd Half Spread                Washington Commanders  3.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  9 chg
    Washington Commanders @ Jacksonvil 2nd Half Spread                Jacksonville Jaguars   -3.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  9 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 41.5 (-113)  pin O/U 43.5/43.5  lim 250  6 chg
-   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 41.5 (-113)  pin O/U 43.5/43.5  lim 250  6 chg
-   Buffalo Bills @ Miami Dolphins     Ray Davis - Rushing Yds        Ray Davis Over         12.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     Ray Davis - Rushing Yds        Ray Davis Under        12.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (3)
-   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Chase Brown            0 (220) -> 0 (220)  pin O/U None/None  lim None  21 chg
-   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (310) -> 0 (360)  pin O/U None/None  lim None  10 chg
-   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (250) -> 0 (280)  pin O/U None/None  lim None  8 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
 ## RETRACED (563)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
