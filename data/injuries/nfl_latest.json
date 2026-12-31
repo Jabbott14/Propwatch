@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T23:49:46.113044+00:00",
+ "fetched": "2026-12-31T23:54:27.338364+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,6 +404,62 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Ronnie Stanley",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Aeneas Peebles",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Keyon Martin",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Kyle Hamilton",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Marlon Humphrey",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Chidobe Awuzie",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Rayshaun Benny",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-31T23:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Gage Larvadain",
    "pos": "WR",
    "status": "Active",
@@ -412,51 +468,11 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Chidobe Awuzie",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Awuzie (neck) has been ruled out ahead of Thursday night's game against the Bengals.",
-   "date": "2026-12-31T00:59Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Keyon Martin",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.",
-   "date": "2026-12-31T00:38Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Ronnie Stanley",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "Stanley (ankle) has been ruled out for Thursday's game against the Bengals.",
-   "date": "2026-12-31T00:35Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Kyle Hamilton",
-   "pos": "S",
-   "status": "Out",
-   "detail": "The Ravens ruled out Hamilton (groin) for Thursday night's matchup versus the Bengals.",
-   "date": "2026-12-30T20:25Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Nate Wiggins",
    "pos": "CB",
    "status": "Active",
    "detail": "Wiggins (concussion) does not have an injury designation for Thursday's Week 17 battle against the Bengals.",
    "date": "2026-12-30T20:23Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Marlon Humphrey",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Humphrey (neck) has been ruled out for Thursday's matchup against Cincinnati.",
-   "date": "2026-12-30T20:18Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -556,14 +572,6 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Aeneas Peebles",
-   "pos": "DT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-28T18:21Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "Emery Jones Jr.",
    "pos": "OT",
    "status": "Active",
@@ -593,14 +601,6 @@
    "status": "Active",
    "detail": "Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.",
    "date": "2026-12-28T02:08Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Ja'Kobi Lane",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Lane caught five of seven targets for 78 yards during Sunday's 23-20 overtime win against the Browns.",
-   "date": "2026-12-28T00:34Z"
   },
   {
    "team": "Buffalo Bills",
@@ -1367,7 +1367,7 @@
    "player": "Brian Parker II",
    "pos": "OT",
    "status": "Active",
-   "detail": null,
+   "detail": "Coach's Decision",
    "date": "2026-12-28T18:26Z"
   },
   {
@@ -1375,7 +1375,7 @@
    "player": "Landon Robinson",
    "pos": "DT",
    "status": "Active",
-   "detail": null,
+   "detail": "Coach's Decision",
    "date": "2026-12-28T18:26Z"
   },
   {
@@ -1604,6 +1604,14 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Shavon Revel Jr.",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "detail": "Dallas moved Revel (ankle) to injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",
+   "date": "2026-12-31T23:40Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Michael Trigg",
    "pos": "TE",
    "status": "Active",
@@ -1657,14 +1665,6 @@
    "status": "Injured Reserve",
    "detail": "The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports.",
    "date": "2026-12-31T20:38Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Shavon Revel Jr.",
-   "pos": "CB",
-   "status": "Injured Reserve",
-   "detail": "ir",
-   "date": "2026-12-31T20:19Z"
   },
   {
    "team": "Dallas Cowboys",

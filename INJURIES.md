@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 23:49 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 23:54 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -27,7 +27,7 @@ Fetched 2026-12-31 23:49 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Atlanta Falcons | Drake London | WR | Questionable | London (concussion) was a full participant at Thursday's practice, Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Kyle Pitts Sr. | TE | Questionable | Pitts (foot) practiced in a limited capacity Thursday, Tori McElhaney of the Falcons' official site reports. |
 | Atlanta Falcons | Corey Levin | G | Questionable | questionable |
-| Baltimore Ravens | Ronnie Stanley | OT | Out | Stanley (ankle) has been ruled out for Thursday's game against the Bengals. |
+| Baltimore Ravens | Ronnie Stanley | OT | Out | inactive |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) remained listed as a non-participant in practice Thursday. |
