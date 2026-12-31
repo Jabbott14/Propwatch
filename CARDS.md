@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T23:49Z
+Generated 2026-12-31T23:54Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T23:49Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 79
+open: 81
   2026-12-31T21:30  LEAN       2026-12-31-cbb-SEMO@EIU-total-under            Under 139.5 (-110)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-CP@UCRV-total-under             Under 162.5 (-110)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-EKY@UWF-spread-home             UWF +1.5 (-122)
@@ -135,7 +135,9 @@ open: 79
   2027-01-03T18:00  LEAN       2026-12-30-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +126
   2027-01-03T18:00  LEAN       2026-12-31-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +166
   2027-01-03T18:00  LEAN       2026-12-31-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +116
+  2027-01-03T21:05  LEAN       2026-12-31-nfl-LV@ARI-moneyline-home           Arizona Cardinals ML +198
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-DET@CHI-total-under             Under 50.5 (-115)
+  2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-PHI@SF-spread-away              Philadelphia Eagles +16.5 (-110)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1040
   2027-01-03T21:25  LEAN       2026-12-30-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-115)
