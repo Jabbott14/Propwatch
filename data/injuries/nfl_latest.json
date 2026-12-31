@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T00:00:13.257785+00:00",
+ "fetched": "2026-12-31T00:09:05.980535+00:00",
  "n": 800,
  "rows": [
   {
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Malcolm Rodriguez",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "detail": "The Lions designated Rodriguez (ankle) to return from injured reserve Wednesday, and he was deemed a full participant in the day's practice walkthrough.",
+   "date": "2026-12-31T00:00Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Sione Vaki",
    "pos": "RB",
    "status": "Questionable",
@@ -2193,14 +2201,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-28T23:52Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Penei Sewell",
-   "pos": "OT",
-   "status": "Injured Reserve",
-   "detail": "Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report.",
-   "date": "2026-12-27T15:09Z"
   },
   {
    "team": "Green Bay Packers",
@@ -5004,6 +5004,14 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Darius Cooper",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Cooper (knee) didn't practice Wednesday.",
+   "date": "2026-12-30T23:50Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Will Shipley",
    "pos": "RB",
    "status": "Questionable",
@@ -5097,14 +5105,6 @@
    "status": "Questionable",
    "detail": "Smith didn't practice Wednesday due to a calf injury.",
    "date": "2026-12-30T22:53Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Darius Cooper",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Cooper (knee) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-   "date": "2026-12-30T20:33Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5604,19 +5604,43 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Chris Stoll",
-   "pos": "LS",
-   "status": "Injured Reserve",
-   "detail": "The Seahawks designated Stoll (neck) to return from injured reserve Wednesday, John Boyle of the Seahawks' official site  reports.",
-   "date": "2026-12-30T21:56Z"
+   "player": "DeMarcus Lawrence",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:01Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Derick Hall",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T00:01Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-30T23:54Z"
   },
   {
    "team": "Seattle Seahawks",
    "player": "Zach Charbonnet",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Seahawks head coach Mike Macdonald said that Charbonnet (concussion) is expected to practice in some capacity Wednesday, Brady Henderson of ESPN.com reports.",
-   "date": "2026-12-30T20:45Z"
+   "detail": "Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports.",
+   "date": "2026-12-30T23:51Z"
+  },
+  {
+   "team": "Seattle Seahawks",
+   "player": "Chris Stoll",
+   "pos": "LS",
+   "status": "Injured Reserve",
+   "detail": "The Seahawks designated Stoll (neck) to return from injured reserve Wednesday, John Boyle of the Seahawks' official site  reports.",
+   "date": "2026-12-30T21:56Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5740,14 +5764,6 @@
   },
   {
    "team": "Seattle Seahawks",
-   "player": "Emanuel Wilson",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday.",
-   "date": "2026-12-26T05:40Z"
-  },
-  {
-   "team": "Seattle Seahawks",
    "player": "Jaxon Smith-Njigba",
    "pos": "WR",
    "status": "Active",
@@ -5767,7 +5783,7 @@
    "player": "Quenton Nelson",
    "pos": "G",
    "status": "Active",
-   "detail": null,
+   "detail": "Knee",
    "date": "2026-12-24T21:54Z"
   },
   {
@@ -5785,22 +5801,6 @@
    "status": "Active",
    "detail": "Knight (ankle) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports.",
    "date": "2026-12-23T01:31Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "DeMarcus Lawrence",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Lawrence (shoulder) was listed as a full participant in Tuesday's practice estimate, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-23T01:17Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Ty Okada",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Okada (knee) was estimated as a full practice participant Tuesday, John Boyle of the Seahawks' official site reports.",
-   "date": "2026-12-23T01:11Z"
   },
   {
    "team": "Tampa Bay Buccaneers",

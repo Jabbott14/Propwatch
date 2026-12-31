@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 00:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 00:09 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -55,7 +55,6 @@ Fetched 2026-12-31 00:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
 | Denver Broncos | Frank Crum | OT | Injured Reserve | ir |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
-| Detroit Lions | Penei Sewell | OT | Injured Reserve | Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report. |
 | Detroit Lions | Sione Vaki | RB | Questionable | Vaki didn't participate in Wednesday's walkthrough practice due to an injury to his ribs. |
 | Detroit Lions | Kelvin Beachum | OT | Questionable | questionable |
 | Detroit Lions | Larry Borom | OT | Questionable | questionable |
@@ -112,8 +111,8 @@ Fetched 2026-12-31 00:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Josh Myers | C | Questionable | questionable |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) didn't practice Wednesday. |
+| Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) didn't practice Wednesday. |
 | Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith didn't practice Wednesday due to a calf injury. |
-| Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
 | Philadelphia Eagles | Tyler Steen | G | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
@@ -127,7 +126,8 @@ Fetched 2026-12-31 00:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | questionable |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports. |
-| Seattle Seahawks | Zach Charbonnet | RB | Questionable | Seahawks head coach Mike Macdonald said that Charbonnet (concussion) is expected to practice in some capacity Wednesday, Brady Henderson of ESPN.com reports. |
+| Seattle Seahawks | Emanuel Wilson | RB | Questionable | questionable |
+| Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
