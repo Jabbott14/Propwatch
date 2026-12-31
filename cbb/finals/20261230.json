@@ -103,6 +103,32 @@
   "neutral": false,
   "ot": false
  },
+ "401918098": {
+  "as": 80,
+  "away": "Duke Blue Devils",
+  "away_abbr": "DUKE",
+  "date": "2026-12-31T00:30Z",
+  "h1a": 40,
+  "h1h": 30,
+  "home": "Georgia Tech Yellow Jackets",
+  "home_abbr": "GT",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
+ "401918099": {
+  "as": 84,
+  "away": "Louisville Cardinals",
+  "away_abbr": "LOU",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 32,
+  "h1h": 39,
+  "home": "Virginia Tech Hokies",
+  "home_abbr": "VT",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401919214": {
   "as": 57,
   "away": "Green Bay Phoenix",
@@ -181,6 +207,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920579": {
+  "as": 83,
+  "away": "Xavier Musketeers",
+  "away_abbr": "XAV",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 31,
+  "h1h": 44,
+  "home": "Georgetown Hoyas",
+  "home_abbr": "GTWN",
+  "hs": 85,
+  "neutral": false,
+  "ot": false
+ },
  "401920580": {
   "as": 64,
   "away": "Seton Hall Pirates",
@@ -217,6 +256,19 @@
   "home": "Bucknell Bison",
   "home_abbr": "BUCK",
   "hs": 45,
+  "neutral": false,
+  "ot": false
+ },
+ "401920899": {
+  "as": 61,
+  "away": "Colorado State Rams",
+  "away_abbr": "CSU",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 26,
+  "h1h": 35,
+  "home": "Wisconsin Badgers",
+  "home_abbr": "WIS",
+  "hs": 69,
   "neutral": false,
   "ot": false
  },
@@ -295,6 +347,19 @@
   "home": "Lehigh Mountain Hawks",
   "home_abbr": "LEH",
   "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401925644": {
+  "as": 78,
+  "away": "William Carey Crusaders",
+  "away_abbr": "WILC",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 37,
+  "h1h": 42,
+  "home": "Alabama A&M Bulldogs",
+  "home_abbr": "AAMU",
+  "hs": 75,
   "neutral": false,
   "ot": false
  },
@@ -399,6 +464,45 @@
   "home": "George Mason Patriots",
   "home_abbr": "GMU",
   "hs": 87,
+  "neutral": false,
+  "ot": false
+ },
+ "401927339": {
+  "as": 82,
+  "away": "Saint Louis Billikens",
+  "away_abbr": "SLU",
+  "date": "2026-12-31T00:00Z",
+  "h1a": 33,
+  "h1h": 47,
+  "home": "Fordham Rams",
+  "home_abbr": "FOR",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
+ "401927340": {
+  "as": 64,
+  "away": "VCU Rams",
+  "away_abbr": "VCU",
+  "date": "2026-12-31T01:00Z",
+  "h1a": 31,
+  "h1h": 42,
+  "home": "St. Bonaventure Bonnies",
+  "home_abbr": "SBU",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
+ "401927748": {
+  "as": 81,
+  "away": "Tulane Green Wave",
+  "away_abbr": "TULN",
+  "date": "2026-12-31T00:30Z",
+  "h1a": 43,
+  "h1h": 42,
+  "home": "UAB Blazers",
+  "home_abbr": "UAB",
+  "hs": 80,
   "neutral": false,
   "ot": false
  },
