@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T22:53Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T23:49Z by `props.py` in GitHub Actions. No Claude session.
 
-14597 FanDuel prop/period markets tracked this week; 714 joined to a Pinnacle number.
+14639 FanDuel prop/period markets tracked this week; 712 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -21,39 +21,35 @@ Generated 2026-12-31T22:53Z by `props.py` in GitHub Actions. No Claude session.
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Over      15.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 750  7 chg
    Baltimore Ravens @ Cincinnati Beng Justice Hill - Receiving Yds   Justice Hill Under     15.5 (-114) -> 18.5 (-113)  pin O/U 19.5/19.5  lim 750  7 chg
 
-## MOVING (78)
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns - CI Over                   1.5 (-166) -> 2.5 (182)  pin O/U None/None  lim None  21 chg
-   Baltimore Ravens @ Cincinnati Beng 1st Half Total Touchdowns - CI Under                  1.5 (130) -> 2.5 (-240)  pin O/U None/None  lim None  20 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing + Rece Derrick Henry Over     59.5 (-113) -> 53.5 (-113)  pin O/U None/None  lim None  19 chg
-   Baltimore Ravens @ Cincinnati Beng Derrick Henry - Rushing + Rece Derrick Henry Under    59.5 (-115) -> 53.5 (-113)  pin O/U None/None  lim None  19 chg
-   Philadelphia Eagles @ San Francisc 4th Quarter Spread             Philadelphia Eagles    3.5 (-122) -> 2.5 (116)  pin O/U None/None  lim None  16 chg
-   Philadelphia Eagles @ San Francisc 1st Half SF 49ers Total Points Over                   16.5 (-111) -> 15.5 (-113)  pin O/U None/None  lim None  16 chg
-   Philadelphia Eagles @ San Francisc 1st Half SF 49ers Total Points Under                  16.5 (-115) -> 15.5 (-113)  pin O/U None/None  lim None  16 chg
-   Philadelphia Eagles @ San Francisc 2nd Half SF 49ers Total Points Over                   13.5 (-120) -> 12.5 (-138)  pin O/U None/None  lim None  15 chg
-   Philadelphia Eagles @ San Francisc 2nd Half SF 49ers Total Points Under                  13.5 (-106) -> 12.5 (108)  pin O/U None/None  lim None  15 chg
-   Philadelphia Eagles @ San Francisc 2nd Half Total                 Over                   19.5 (-125) -> 18.5 (-110)  pin O/U None/None  lim None  15 chg
-   Philadelphia Eagles @ San Francisc 2nd Half Total                 Under                  19.5 (105) -> 18.5 (-110)  pin O/U None/None  lim None  15 chg
-   Philadelphia Eagles @ San Francisc 4th Quarter Spread             San Francisco 49ers    -3.5 (100) -> -2.5 (-142)  pin O/U None/None  lim None  14 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Under     131.5 (-113) -> 123.5 (-114)  pin O/U None/None  lim None  14 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing + Recei Jahmyr Gibbs Over      131.5 (-115) -> 123.5 (-114)  pin O/U None/None  lim None  13 chg
-   Philadelphia Eagles @ San Francisc 1st Half Total                 Over                   22.5 (-120) -> 20.5 (-110)  pin O/U None/None  lim None  12 chg
-   Philadelphia Eagles @ San Francisc 1st Half Total                 Under                  22.5 (100) -> 20.5 (-110)  pin O/U None/None  lim None  12 chg
+## MOVING (80)
+   Philadelphia Eagles @ San Francisc 4th Quarter Spread             Philadelphia Eagles    3.5 (-122) -> 2.5 (118)  pin O/U None/None  lim None  20 chg
+   Philadelphia Eagles @ San Francisc 2nd Half SF 49ers Total Points Over                   13.5 (-120) -> 12.5 (-125)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 2nd Half SF 49ers Total Points Under                  13.5 (-106) -> 12.5 (-102)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 1st Half SF 49ers Total Points Over                   16.5 (-111) -> 14.5 (-106)  pin O/U None/None  lim None  18 chg
+   Philadelphia Eagles @ San Francisc 1st Half SF 49ers Total Points Under                  16.5 (-115) -> 14.5 (-120)  pin O/U None/None  lim None  18 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Spread             San Francisco 49ers    -3.5 (100) -> -2.5 (-144)  pin O/U None/None  lim None  17 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 39.5 (-105)  pin O/U None/None  lim None  16 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 39.5 (-115)  pin O/U None/None  lim None  16 chg
+   Philadelphia Eagles @ San Francisc 2nd Half Total                 Over                   19.5 (-125) -> 17.5 (-110)  pin O/U None/None  lim None  16 chg
+   Philadelphia Eagles @ San Francisc 2nd Half Total                 Under                  19.5 (105) -> 17.5 (-110)  pin O/U None/None  lim None  16 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total                 Over                   22.5 (-120) -> 20.5 (100)  pin O/U None/None  lim None  14 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total                 Under                  22.5 (100) -> 20.5 (-120)  pin O/U None/None  lim None  14 chg
    Indianapolis Colts @ Cleveland Bro 2nd Half Total                 Over                   19.5 (-110) -> 19.5 (-125)  pin O/U None/None  lim None  10 chg
    Indianapolis Colts @ Cleveland Bro 2nd Half Total                 Under                  19.5 (-110) -> 19.5 (105)  pin O/U None/None  lim None  10 chg
    Detroit Lions @ Chicago Bears      2nd Half Total                 Over                   24.5 (-110) -> 23.5 (-120)  pin O/U None/None  lim None  10 chg
    Detroit Lions @ Chicago Bears      2nd Half Total                 Under                  24.5 (-110) -> 23.5 (100)  pin O/U None/None  lim None  10 chg
-   Detroit Lions @ Chicago Bears      Total Points                   Over                   51.5 (-115) -> 49.5 (-105)  pin O/U None/None  lim None  9 chg
-   Detroit Lions @ Chicago Bears      Total Points                   Under                  51.5 (-105) -> 49.5 (-115)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Jacksonvil 2nd Half Spread                Washington Commanders  3.5 (-110) -> 2.5 (105)  pin O/U None/None  lim None  10 chg
+   Washington Commanders @ Jacksonvil 2nd Half Spread                Jacksonville Jaguars   -3.5 (-110) -> -2.5 (-125)  pin O/U None/None  lim None  10 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 43.5 (-113)  pin O/U 43.5/43.5  lim 750  9 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 43.5 (-113)  pin O/U 43.5/43.5  lim 750  9 chg
+   Baltimore Ravens @ Cincinnati Beng 2nd Half Spread                Baltimore Ravens       3.5 (-115) -> 5.5 (-110)  pin O/U None/None  lim None  9 chg
+   Baltimore Ravens @ Cincinnati Beng 2nd Half Spread                Cincinnati Bengals     -3.5 (-105) -> -5.5 (-110)  pin O/U None/None  lim None  9 chg
    Las Vegas Raiders @ Arizona Cardin 4th Quarter Total              Over                   12.5 (-122) -> 12.5 (-128)  pin O/U None/None  lim None  9 chg
-   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Under 72.5 (-114) -> 71.5 (-113)  pin O/U None/None  lim None  9 chg
    Indianapolis Colts @ Cleveland Bro Spread                         Indianapolis Colts     5.5 (100) -> 6.5 (-115)  pin O/U None/None  lim None  8 chg
    Indianapolis Colts @ Cleveland Bro Spread                         Cleveland Browns       -5.5 (-120) -> -6.5 (-105)  pin O/U None/None  lim None  8 chg
    Las Vegas Raiders @ Arizona Cardin 4th Quarter Total              Under                  12.5 (100) -> 12.5 (106)  pin O/U None/None  lim None  8 chg
    Las Vegas Raiders @ Arizona Cardin 2nd Half ARI Cardinals Total P Over                   9.5 (-128) -> 10.5 (114)  pin O/U None/None  lim None  8 chg
    Las Vegas Raiders @ Arizona Cardin 2nd Half ARI Cardinals Total P Under                  9.5 (-102) -> 10.5 (-146)  pin O/U None/None  lim None  8 chg
-   New York Giants @ Dallas Cowboys   Javonte Williams - Rushing + R Javonte Williams Over  72.5 (-114) -> 71.5 (-115)  pin O/U None/None  lim None  8 chg
-   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Rushing Yds  Jacoby Brissett Over   6.5 (-114) -> 9.5 (-113)  pin O/U 9.5/9.5  lim 500  7 chg
-   Baltimore Ravens @ Cincinnati Beng Jacoby Brissett - Rushing Yds  Jacoby Brissett Under  6.5 (-114) -> 9.5 (-113)  pin O/U 9.5/9.5  lim 500  7 chg
    New Orleans Saints @ Atlanta Falco Travis Etienne - Rushing + Rec Travis Etienne Over    57.5 (-113) -> 58.5 (-114)  pin O/U None/None  lim None  7 chg
    Philadelphia Eagles @ San Francisc Spread                         Philadelphia Eagles    17.5 (-115) -> 16.5 (-110)  pin O/U None/None  lim None  6 chg
    Philadelphia Eagles @ San Francisc Spread                         San Francisco 49ers    -17.5 (-105) -> -16.5 (-110)  pin O/U None/None  lim None  6 chg
@@ -61,84 +57,95 @@ Generated 2026-12-31T22:53Z by `props.py` in GitHub Actions. No Claude session.
    Baltimore Ravens @ Cincinnati Beng Mark Andrews - Receiving Yds   Mark Andrews Under     25.5 (-114) -> 25.5 (-113)  pin O/U 27.5/27.5  lim 750  6 chg
    Las Vegas Raiders @ Arizona Cardin 2nd Half Spread                Las Vegas Raiders      -2.5 (-110) -> -1.5 (-110)  pin O/U None/None  lim None  6 chg
    Las Vegas Raiders @ Arizona Cardin 2nd Half Spread                Arizona Cardinals      2.5 (-110) -> 1.5 (-110)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Jacksonvil 1st Half Total                 Over                   23.5 (-105) -> 21.5 (-110)  pin O/U None/None  lim None  6 chg
+   Washington Commanders @ Jacksonvil 1st Half Total                 Under                  23.5 (-115) -> 21.5 (-110)  pin O/U None/None  lim None  6 chg
    Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Over       81.5 (-114) -> 80.5 (-114)  pin O/U None/None  lim None  6 chg
    Baltimore Ravens @ Cincinnati Beng Drew Sample - Receiving Yds    Drew Sample Over       10.5 (-114) -> 7.5 (-106)  pin O/U 8.5/8.5  lim 500  6 chg
-   Kansas City Chiefs @ Los Angeles C Josh Downs - Receiving Yds     Josh Downs Over        39.5 (-114) -> 39.5 (-114)  pin O/U 39.5/39.5  lim 250  5 chg
-   Kansas City Chiefs @ Los Angeles C Josh Downs - Receiving Yds     Josh Downs Under       39.5 (-114) -> 39.5 (-114)  pin O/U 39.5/39.5  lim 250  5 chg
+   Washington Commanders @ Jacksonvil Parker Washington - Receiving  Parker Washington Over 72.5 (-114) -> 71.5 (-114)  pin O/U 72.5/72.5  lim 250  5 chg
+   Washington Commanders @ Jacksonvil Parker Washington - Receiving  Parker Washington Unde 72.5 (-114) -> 71.5 (-114)  pin O/U 72.5/72.5  lim 250  5 chg
+   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Over      43.5 (-114) -> 43.5 (-114)  pin O/U 44.5/44.5  lim 250  5 chg
+   Washington Commanders @ Jacksonvil Stefon Diggs - Receiving Yds   Stefon Diggs Under     43.5 (-114) -> 43.5 (-114)  pin O/U 44.5/44.5  lim 250  5 chg
    Baltimore Ravens @ Cincinnati Beng Drew Sample - Receiving Yds    Drew Sample Under      10.5 (-114) -> 7.5 (-120)  pin O/U 8.5/8.5  lim 500  5 chg
    New Orleans Saints @ Atlanta Falco Travis Etienne - Rushing + Rec Travis Etienne Under   57.5 (-115) -> 58.5 (-114)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C Rashee Rice - Receiving Yds    Rashee Rice Over       42.5 (-114) -> 48.5 (-114)  pin O/U 48.5/48.5  lim 250  4 chg
-   Kansas City Chiefs @ Los Angeles C Rashee Rice - Receiving Yds    Rashee Rice Under      42.5 (-114) -> 48.5 (-114)  pin O/U 48.5/48.5  lim 250  4 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Over      95.5 (-114) -> 88.5 (-114)  pin O/U 90.5/90.5  lim 250  4 chg
-   Detroit Lions @ Chicago Bears      Jahmyr Gibbs - Rushing Yds     Jahmyr Gibbs Under     95.5 (-114) -> 88.5 (-114)  pin O/U 90.5/90.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing Yds   Jayden Daniels Over    212.5 (-114) -> 204.5 (-114)  pin O/U 206.5/206.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Jayden Daniels - Passing Yds   Jayden Daniels Under   212.5 (-114) -> 204.5 (-114)  pin O/U 206.5/206.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Over     45.5 (-114) -> 47.5 (-114)  pin O/U 46.5/46.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Jakobi Meyers - Receiving Yds  Jakobi Meyers Under    45.5 (-114) -> 47.5 (-114)  pin O/U 46.5/46.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Over  47.5 (-114) -> 52.5 (-114)  pin O/U 51.5/51.5  lim 250  4 chg
+   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Under 47.5 (-114) -> 52.5 (-114)  pin O/U 51.5/51.5  lim 250  4 chg
    Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Under      81.5 (-114) -> 80.5 (-114)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Receiving Yds  Derrick Henry Over     8.5 (-114) -> 7.5 (-113)  pin O/U 7.5/7.5  lim 500  4 chg
    Baltimore Ravens @ Cincinnati Beng Derrick Henry - Receiving Yds  Derrick Henry Under    8.5 (-114) -> 7.5 (-113)  pin O/U 7.5/7.5  lim 500  4 chg
-   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Receiving Yds    Cyrus Allen Over       14.5 (-114) -> 21.5 (-114)  pin O/U 21.5/21.5  lim 250  3 chg
-   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Receiving Yds    Cyrus Allen Under      14.5 (-114) -> 21.5 (-114)  pin O/U 21.5/21.5  lim 250  3 chg
    Los Angeles Rams @ Tampa Bay Bucca Colby Parkinson - Receiving Yd Colby Parkinson Over   28.5 (-114) -> 32.5 (-114)  pin O/U 30.5/30.5  lim 250  3 chg
    Los Angeles Rams @ Tampa Bay Bucca Colby Parkinson - Receiving Yd Colby Parkinson Under  28.5 (-114) -> 32.5 (-114)  pin O/U 30.5/30.5  lim 250  3 chg
+   Minnesota Vikings @ New York Jets  Braelon Allen - Rushing Yds    Braelon Allen Over     51.5 (-114) -> 55.5 (-114)  pin O/U 54.5/54.5  lim 250  3 chg
+   Minnesota Vikings @ New York Jets  Braelon Allen - Rushing Yds    Braelon Allen Under    51.5 (-114) -> 55.5 (-114)  pin O/U 54.5/54.5  lim 250  3 chg
    Las Vegas Raiders @ Arizona Cardin Reggie Virgil - Receiving Yds  Reggie Virgil Over     30.5 (-114) -> 33.5 (-114)  pin O/U 31.5/31.5  lim 250  3 chg
    Las Vegas Raiders @ Arizona Cardin Reggie Virgil - Receiving Yds  Reggie Virgil Under    30.5 (-114) -> 33.5 (-114)  pin O/U 31.5/31.5  lim 250  3 chg
-   New Orleans Saints @ Atlanta Falco Travis Etienne - Rushing Yds   Travis Etienne Over    42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
-   New Orleans Saints @ Atlanta Falco Travis Etienne - Rushing Yds   Travis Etienne Under   42.5 (-114) -> 43.5 (-114)  pin O/U None/None  lim None  3 chg
 
-## HELD, JUICE DRIFTING (53)
-   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Derrick Henry          0 (155) -> 0 (220)  pin O/U None/None  lim None  24 chg
-   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Andrei Iosivas         0 (270) -> 0 (480)  pin O/U None/None  lim None  22 chg
-   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Mike Gesicki           0 (280) -> 0 (210)  pin O/U None/None  lim None  18 chg
-   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Devin Duvernay         0 (1000) -> 0 (2500)  pin O/U None/None  lim None  18 chg
-   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Elijah Sarratt         0 (750) -> 0 (1400)  pin O/U None/None  lim None  17 chg
-   Kansas City Chiefs @ Los Angeles C Any Time Touchdown Scorer      Jake Briningstool      0 (2700) -> 0 (1700)  pin O/U None/None  lim None  17 chg
-   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (850) -> 0 (650)  pin O/U None/None  lim None  14 chg
+## HELD, JUICE DRIFTING (67)
+   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Samaje Perine          0 (430) -> 0 (430)  pin O/U None/None  lim None  39 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Both Teams to Scor Yes                    0 (112) -> 0 (132)  pin O/U None/None  lim None  22 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Both Teams to Scor No                     0 (-142) -> 0 (-168)  pin O/U None/None  lim None  21 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Total              Under                  10.5 (-134) -> 9.5 (-112)  pin O/U None/None  lim None  21 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total Touchdowns      Over                   2.5 (102) -> 2.5 (148)  pin O/U None/None  lim None  21 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total Touchdowns      Under                  2.5 (-130) -> 2.5 (-190)  pin O/U None/None  lim None  21 chg
+   Baltimore Ravens @ Cincinnati Beng Any Time Touchdown Scorer      Devin Duvernay         0 (1000) -> 0 (2500)  pin O/U None/None  lim None  20 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total Touchdowns - SF Under                  1.5 (134) -> 1.5 (106)  pin O/U None/None  lim None  20 chg
+   Philadelphia Eagles @ San Francisc 4th Quarter Total              Over                   10.5 (110) -> 9.5 (-108)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Over                   6.5 (-113) -> 5.5 (-122)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 1st Half PHI Eagles Total Poin Under                  6.5 (-113) -> 5.5 (-104)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 1st Half Total Touchdowns - SF Over                   1.5 (-172) -> 1.5 (-134)  pin O/U None/None  lim None  19 chg
+   Philadelphia Eagles @ San Francisc 2nd Half PHI Eagles Total Poin Over                   6.5 (-113) -> 6.5 (112)  pin O/U None/None  lim None  17 chg
+   Philadelphia Eagles @ San Francisc 2nd Half PHI Eagles Total Poin Under                  6.5 (-113) -> 6.5 (-142)  pin O/U None/None  lim None  17 chg
+   Philadelphia Eagles @ San Francisc Brock Purdy - Passing TDs      Brock Purdy Under      1.5 (118) -> 1.5 (102)  pin O/U 1.5/1.5  lim 250  13 chg
    Houston Texans @ Green Bay Packers Any Time Touchdown Scorer      Emari Demercado        0 (370) -> 0 (300)  pin O/U None/None  lim None  12 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Passing TDs       Jared Goff Over        1.5 (-136) -> 1.5 (116)  pin O/U 1.5/1.5  lim 250  12 chg
-   Detroit Lions @ Chicago Bears      Jared Goff - Passing TDs       Jared Goff Under       1.5 (102) -> 1.5 (-154)  pin O/U 1.5/1.5  lim 250  12 chg
+   Philadelphia Eagles @ San Francisc Brock Purdy - Passing TDs      Brock Purdy Over       1.5 (-158) -> 1.5 (-136)  pin O/U 1.5/1.5  lim 250  12 chg
+   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Kaelon Black           0 (220) -> 0 (-185)  pin O/U None/None  lim None  11 chg
+   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Kyle Juszczyk          0 (650) -> 0 (550)  pin O/U None/None  lim None  11 chg
+   Philadelphia Eagles @ San Francisc 1st Touchdown Scorer           Kaelon Black           0 (1700) -> 0 (310)  pin O/U None/None  lim None  10 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Samaje Perine to recor 0 (500) -> 0 (600)  pin O/U None/None  lim None  10 chg
    Houston Texans @ Green Bay Packers Last Touchdown Scorer          Kayshon Boutte         0 (3000) -> 0 (1600)  pin O/U None/None  lim None  9 chg
-   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Kaelon Black           0 (220) -> 0 (-270)  pin O/U None/None  lim None  9 chg
-   Philadelphia Eagles @ San Francisc To Score 2+ Touchdowns         Kaelon Black           0 (1900) -> 0 (210)  pin O/U None/None  lim None  8 chg
-   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Tank Bigsby            0 (270) -> 0 (280)  pin O/U None/None  lim None  8 chg
-   Philadelphia Eagles @ San Francisc 1st Touchdown Scorer           Kaelon Black           0 (1700) -> 0 (220)  pin O/U None/None  lim None  8 chg
-   Philadelphia Eagles @ San Francisc Last Touchdown Scorer          Kaelon Black           0 (750) -> 0 (300)  pin O/U None/None  lim None  7 chg
+   Philadelphia Eagles @ San Francisc To Score 2+ Touchdowns         Kaelon Black           0 (1900) -> 0 (310)  pin O/U None/None  lim None  9 chg
+   Philadelphia Eagles @ San Francisc Last Touchdown Scorer          Kaelon Black           0 (750) -> 0 (310)  pin O/U None/None  lim None  8 chg
+   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      George Kittle          0 (115) -> 0 (125)  pin O/U None/None  lim None  7 chg
+   Philadelphia Eagles @ San Francisc To Score 3+ Touchdowns         Kaelon Black           0 (15000) -> 0 (1500)  pin O/U None/None  lim None  7 chg
+   Philadelphia Eagles @ San Francisc Last Touchdown Scorer          Jordan James           0 (10000) -> 0 (950)  pin O/U None/None  lim None  7 chg
+   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Jordan James           0 (3000) -> 0 (220)  pin O/U None/None  lim None  7 chg
    Pittsburgh Steelers @ Tennessee Ti Any Time Touchdown Scorer      Rico Dowdle            0 (240) -> 0 (270)  pin O/U None/None  lim None  7 chg
+   Pittsburgh Steelers @ Tennessee Ti Any Time Touchdown Scorer      Robert Tonyan          0 (1100) -> 0 (3000)  pin O/U None/None  lim None  7 chg
+   Baltimore Ravens @ Cincinnati Beng Mike Gesicki - Total Reception Mike Gesicki Over      2.5 (116) -> 1.5 (-148)  pin O/U 1.5/1.5  lim 500  6 chg
+   Baltimore Ravens @ Cincinnati Beng Mike Gesicki - Total Reception Mike Gesicki Under     2.5 (-154) -> 1.5 (112)  pin O/U 1.5/1.5  lim 500  6 chg
    Houston Texans @ Green Bay Packers Any Time Touchdown Scorer      Kayshon Boutte         0 (800) -> 0 (480)  pin O/U None/None  lim None  6 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Over       0.5 (-260) -> 1.5 (106)  pin O/U 1.5/1.5  lim 250  6 chg
-   Los Angeles Rams @ Tampa Bay Bucca Sean Tucker - Total Receptions Sean Tucker Under      0.5 (188) -> 1.5 (-140)  pin O/U 1.5/1.5  lim 250  6 chg
+   Philadelphia Eagles @ San Francisc 1st Touchdown Scorer           Jordan James           0 (10000) -> 0 (950)  pin O/U None/None  lim None  6 chg
    Pittsburgh Steelers @ Tennessee Ti Any Time Touchdown Scorer      Darnell Washington     0 (350) -> 0 (550)  pin O/U None/None  lim None  6 chg
-   Philadelphia Eagles @ San Francisc To Score 3+ Touchdowns         Kaelon Black           0 (15000) -> 0 (950)  pin O/U None/None  lim None  5 chg
-   Philadelphia Eagles @ San Francisc Last Touchdown Scorer          Jordan James           0 (10000) -> 0 (950)  pin O/U None/None  lim None  5 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Khalil Shakir          0 (190) -> 0 (130)  pin O/U None/None  lim None  5 chg
    Pittsburgh Steelers @ Tennessee Ti Any Time Touchdown Scorer      Michael Pittman Jr.    0 (750) -> 0 (1400)  pin O/U None/None  lim None  5 chg
-   Pittsburgh Steelers @ Tennessee Ti Any Time Touchdown Scorer      Robert Tonyan          0 (1100) -> 0 (2500)  pin O/U None/None  lim None  5 chg
    New Orleans Saints @ Atlanta Falco Any Time Touchdown Scorer      Chris Blair            0 (800) -> 0 (1200)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Total Receptions Cyrus Allen Over       1.5 (118) -> 1.5 (-130)  pin O/U 1.5/1.5  lim 250  4 chg
-   Kansas City Chiefs @ Los Angeles C Cyrus Allen - Total Receptions Cyrus Allen Under      1.5 (-158) -> 1.5 (-102)  pin O/U 1.5/1.5  lim 250  4 chg
+   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Ty Johnson             0 (600) -> 0 (390)  pin O/U None/None  lim None  5 chg
    Baltimore Ravens @ Cincinnati Beng Drew Sample - Total Receptions Drew Sample Over       1.5 (-138) -> 1.5 (120)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng Drew Sample - Total Receptions Drew Sample Under      1.5 (104) -> 1.5 (-160)  pin O/U None/None  lim None  4 chg
    Baltimore Ravens @ Cincinnati Beng Samaje Perine - Total Receptio Samaje Perine Over     1.5 (-172) -> 1.5 (-102)  pin O/U 1.5/1.5  lim 500  4 chg
    Baltimore Ravens @ Cincinnati Beng Samaje Perine - Total Receptio Samaje Perine Under    1.5 (128) -> 1.5 (-130)  pin O/U 1.5/1.5  lim 500  4 chg
-   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Jordan James           0 (3000) -> 0 (330)  pin O/U None/None  lim None  4 chg
-   Philadelphia Eagles @ San Francisc Any Time Touchdown Scorer      Darius Cooper          0 (550) -> 0 (750)  pin O/U None/None  lim None  4 chg
    New Orleans Saints @ Atlanta Falco Any Time Touchdown Scorer      Zachariah Branch       0 (370) -> 0 (700)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Ty Johnson             0 (600) -> 0 (400)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti 1st PIT Steelers TD Scorer     Robert Tonyan          0 (2200) -> 0 (6000)  pin O/U None/None  lim None  4 chg
+   Buffalo Bills @ Miami Dolphins     1st Touchdown Scorer           Jackson Hawes          0 (2700) -> 0 (1300)  pin O/U None/None  lim None  4 chg
+   Washington Commanders @ Jacksonvil Antonio Williams - Total Recep Antonio Williams Under 4.5 (-148) -> 4.5 (-114)  pin O/U 4.5/4.5  lim 250  3 chg
    Houston Texans @ Green Bay Packers 1st HOU Texans TD Scorer       Kayshon Boutte         0 (1800) -> 0 (1000)  pin O/U None/None  lim None  3 chg
-   Philadelphia Eagles @ San Francisc 1st Touchdown Scorer           Jordan James           0 (10000) -> 0 (1900)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Keleki Latu            0 (1000) -> 0 (700)  pin O/U None/None  lim None  3 chg
    Pittsburgh Steelers @ Tennessee Ti 1st PIT Steelers TD Scorer     Darnell Washington     0 (750) -> 0 (1200)  pin O/U None/None  lim None  3 chg
-   Buffalo Bills @ Miami Dolphins     1st Touchdown Scorer           Jackson Hawes          0 (2700) -> 0 (1400)  pin O/U None/None  lim None  3 chg
    Buffalo Bills @ Miami Dolphins     1st BUF Bills TD Scorer        Jackson Hawes          0 (2200) -> 0 (1100)  pin O/U None/None  lim None  3 chg
    New Orleans Saints @ Atlanta Falco Most Rushing Yards             Bijan Robinson         0 (-210) -> 0 (-165)  pin O/U None/None  lim None  3 chg
+   Philadelphia Eagles @ San Francisc Tanner McKee - Passing TDs     Tanner McKee Over      0.5 (-112) -> 0.5 (102)  pin O/U None/None  lim None  3 chg
+   Philadelphia Eagles @ San Francisc Tanner McKee - Passing TDs     Tanner McKee Under     0.5 (-118) -> 0.5 (-136)  pin O/U None/None  lim None  3 chg
    New Orleans Saints @ Atlanta Falco Any Time Touchdown Scorer      Kyle Pitts             0 (230) -> 0 (290)  pin O/U None/None  lim None  2 chg
    New Orleans Saints @ Atlanta Falco Any Time Touchdown Scorer      Olamide Zaccheaus      0 (1400) -> 0 (3300)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Keon Coleman           0 (290) -> 0 (230)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Dawson Knox            0 (550) -> 0 (360)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Tyrell Shavers         0 (600) -> 0 (330)  pin O/U None/None  lim None  2 chg
    Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Zach Davidson          0 (650) -> 0 (950)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Jackson Hawes          0 (650) -> 0 (320)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     1st BUF Bills TD Scorer        Khalil Shakir          0 (650) -> 0 (500)  pin O/U None/None  lim None  2 chg
-   Buffalo Bills @ Miami Dolphins     1st BUF Bills TD Scorer        Tyrell Shavers         0 (2000) -> 0 (1100)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (569)
+## RETRACED (573)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
