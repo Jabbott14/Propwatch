@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T17:31Z
+Generated 2026-12-31T17:33Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T17:31Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 89
+open: 108
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-moneyline-away        MONM ML +265
   2026-12-31T18:00  LEAN       2026-12-31-cbb-MONM@STON-total-over            Over 135.5 (-115)
   2026-12-31T18:00  LEAN       2026-12-31-cbb-TROY@APP-moneyline-away         TROY ML +320
@@ -80,36 +80,53 @@ open: 89
   2026-12-31T18:00  LEAN       2026-12-31-cbb-USM@GAST-total-over             Over 148.5 (-115)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ARST@JMU-moneyline-away         ARST ML +132
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ARST@JMU-total-over             Over 162.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-DREX@WM-spread-home             WM -9.5 (-120)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-DREX@WM-total-over              Over 153.5 (-110)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-moneyline-away        NCAT ML +240
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-spread-away           NCAT +6.5 (-102)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-NCAT@ELON-total-over            Over 146.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-PEAY@QUC-moneyline-home         QUC ML -330
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-PEAY@QUC-spread-home            QUC -7.5 (-114)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-PEAY@QUC-total-over             Over 163.5 (-115)
   2026-12-31T19:00  LEAN       2026-12-31-cbb-ULM@ODU-total-under             Under 140.5 (-110)
+  2026-12-31T19:00  LEAN       2026-12-31-cbb-UNA@BELL-total-over             Over 144.5 (-115)
   2026-12-31T20:00  LEAN       2026-12-31-cbb-JAC@UTA-total-under             Under 152.5 (-110)
   2026-12-31T20:00  LEAN       2026-12-31-cbb-LT@CCAR-total-over              Over 135.5 (-115)
   2026-12-31T20:00  LEAN       2026-12-31-cbb-UL@GASO-total-under             Under 141.5 (-108)
+  2026-12-31T20:00  LEAN       2026-12-31-cbb-UWG@LIP-moneyline-away          UWG ML +180
   2026-12-31T20:00  LEAN       2026-12-31-cbb-UWG@LIP-total-over              Over 165.5 (-105)
   2026-12-31T20:30  LEAN       2026-12-31-cbb-MOSU@SHSU-total-under           Under 143.5 (-110)
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-CSB@UVU-moneyline-home          UVU ML -250
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-CSB@UVU-spread-away             CSB +6.5 (-114)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-CSB@UVU-total-over              Over 152.5 (-115)
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-CSN@SAC-spread-home             SAC +1.5 (-110)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-CSN@SAC-total-over              Over 167.5 (-115)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-FIU@NMSU-moneyline-away         FIU ML +126
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-FIU@NMSU-total-under            Under 153.5 (-110)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-NAU@WEB-moneyline-away          NAU ML -160
   2026-12-31T21:00  LEAN       2026-12-31-cbb-NAU@WEB-spread-away             NAU -3.5 (-110)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-NAU@WEB-total-under             Under 153.5 (-110)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-NE@COFC-total-over              Over 162.5 (-115)
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-PRST@MTST-moneyline-home        MTST ML -315
   2026-12-31T21:00  LEAN       2026-12-31-cbb-PRST@MTST-spread-home           MTST -6.5 (-120)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-PRST@MTST-total-under           Under 148.5 (-105)
+  2026-12-31T21:00  LEAN       2026-12-31-cbb-UNF@AC-spread-home              AC -6.5 (-120)
   2026-12-31T21:00  LEAN       2026-12-31-cbb-UNF@AC-total-over               Over 162.5 (-115)
+  2026-12-31T21:30  LEAN       2026-12-31-cbb-SEMO@EIU-total-under            Under 139.5 (-110)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-CP@UCRV-total-under             Under 162.5 (-110)
+  2026-12-31T22:00  LEAN       2026-12-31-cbb-EKY@UWF-spread-home             UWF +1.5 (-122)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-EKY@UWF-total-under             Under 148.5 (-110)
+  2026-12-31T22:00  LEAN       2026-12-31-cbb-MARQ@CREI-moneyline-home        CREI ML -137
   2026-12-31T22:00  LEAN       2026-12-31-cbb-MARQ@CREI-total-over            Over 146.5 (-114)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-MTU@JVST-total-over             Over 138.5 (-115)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-SUU@EWU-moneyline-away          SUU ML +202
+  2026-12-31T22:00  LEAN       2026-12-31-cbb-SUU@EWU-spread-away             SUU +5.5 (-110)
+  2026-12-31T22:00  LEAN       2026-12-31-cbb-UCSD@CSF-moneyline-home         CSF ML -255
   2026-12-31T22:00  LEAN       2026-12-31-cbb-UCSD@CSF-spread-home            CSF -5.5 (-114)
   2026-12-31T22:00  LEAN       2026-12-31-cbb-UCSD@CSF-total-under            Under 164.5 (-110)
   2026-12-31T23:00  LEAN       2026-12-31-cbb-UCI@LBSU-total-over             Over 144.5 (-115)
   2026-12-31T23:00  LEAN       2026-12-31-cbb-UNCO@MONT-total-over            Over 143.5 (-115)
+  2026-12-31T23:00  LEAN       2026-12-31-cbb-WKU@KENN-moneyline-away         WKU ML -132
   2026-12-31T23:00  LEAN       2026-12-31-cbb-WKU@KENN-spread-home            KENN +1.5 (-122)
   2027-01-01T00:00  LEAN       2026-12-31-cbb-CONN@BUT-total-under            Under 144.5 (-110)
   2027-01-01T01:00  LEAN       2026-12-31-cbb-COR@GONZ-spread-home            GONZ -32.5 (-110)
@@ -117,7 +134,9 @@ open: 89
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
   2027-01-01T01:15  PIN-GAP    2026-12-30-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-112)
   2027-01-01T01:15  PIN-GAP    2026-12-31-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-115)
+  2027-01-01T01:30  LEAN       2026-12-31-cbb-TNST@USI-moneyline-away         TNST ML -385
   2027-01-01T01:30  LEAN       2026-12-31-cbb-TNST@USI-spread-home            USI +8.5 (-120)
+  2027-01-01T02:00  LEAN       2026-12-31-cbb-UCSB@CBU-moneyline-away         UCSB ML -430
   2027-01-01T02:00  LEAN       2026-12-31-cbb-UCSB@CBU-total-over             Over 139.5 (-115)
   2027-01-01T02:00  LEAN       2026-12-31-cbb-UTU@IDHO-spread-away            UTU +6.5 (-110)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
