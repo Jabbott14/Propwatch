@@ -25081,5 +25081,25 @@
   "result": null,
   "retrace": null,
   "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
+  "id": "2026-12-31-nfl-HOU@GB-moneyline-away",
+  "given": "2026-12-31T05:30Z",
+  "sport": "nfl",
+  "game": "Houston Texans @ Green Bay Packers",
+  "kickoff": "2027-01-05T01:15:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Houston Texans",
+  "pick": "Houston Texans ML +164",
+  "line": null,
+  "price": 164,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 164",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": "+0.6",
+  "why_lean": "rule 3 retrace +0.6 (via board); market gate: moneyline has no forward record"
  }
 ]

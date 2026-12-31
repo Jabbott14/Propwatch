@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 02:27 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 05:30 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -44,7 +44,7 @@ Fetched 2026-12-31 02:27 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Chicago Bears | Sam Roush | TE | Questionable | Roush was a non-participant in practice Wednesday due to a kidney issue. |
 | Chicago Bears | Darnell Wright | OT | Questionable | questionable |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (Back) did not participate in Wednesday's practice. |
-| Cincinnati Bengals | Dalton Risner | G | Out | Risner (knee/illness) has been ruled out for Thursday's game against Baltimore. |
+| Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday to treat an infection in his knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
 | Dallas Cowboys | Jonathan Mingo | WR | Out | Mingo is expected to have tendon surgery performed on his ankle next week, Todd Archer of ESPN.com reports. |
@@ -119,14 +119,13 @@ Fetched 2026-12-31 02:27 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Philadelphia Eagles | Tyler Steen | G | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
-| Pittsburgh Steelers | Mason McCormick | G | Injured Reserve | McCormick (ankle) has been ruled out for Sunday's clash against Carolina. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth (knee/hamstring) was a limited participant in Wednesday's walkthrough practice. |
 | Pittsburgh Steelers | Robert Tonyan | TE | Questionable | questionable |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports. |
 | San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | Head coach Kyle Shanahan said Wednesday that he "doubts" Puni will practice ahead of Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
-| Seattle Seahawks | George Holani | RB | Injured Reserve | The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports. |
+| Seattle Seahawks | George Holani | RB | Injured Reserve | Holani (knee) fully participated in practice Wednesday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Emanuel Wilson | RB | Questionable | Wilson was limited Wednesday due to a shoulder injury, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
@@ -134,9 +133,7 @@ Fetched 2026-12-31 02:27 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
-| Tampa Bay Buccaneers | Tristan Wirfs | OT | Injured Reserve | The Buccaneers placed Wirfs (knee) on injured reserve Wednesday. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Martin-Robertson was placed on IR on Tuesday because of a fractured thumb, Jim Wyatt of the Titans' official site reports. |
-| Tennessee Titans | Jackson Slater | G | Injured Reserve | Slater (foot) will not be activated from injured reserve this season, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |

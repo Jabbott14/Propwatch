@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:27Z",
+ "generated": "2026-12-31T05:30Z",
  "graded_games": 2108,
  "methods": [
   {
@@ -7108,46 +7108,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "East Carolina Pirates ML +1100",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:auto_consensus_gap+fade60+pin_hold",
-    "moneyline:auto_consensus_gap+fade60+fd_ok",
-    "moneyline:auto_pin_value+fade60+pin_hold",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_fade+line",
-    "moneyline:pin_value",
-    "moneyline:follow_move",
-    "moneyline:pin_rlm",
-    "moneyline:rlm_quiet",
-    "moneyline:money_moving",
-    "moneyline:consensus_gap",
-    "moneyline:rlm_ratio",
-    "moneyline:sharp_gap",
-    "moneyline:fade_public_65",
-    "moneyline:fade_public_85_100"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 156.5 (-115)",
-   "methods": [
-    "total:consensus_gap",
-    "total:pin_value",
-    "total:with_public_60_64",
-    "total:money_level"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2026-12-31T18:00:00.000Z",
    "game": "MONM@STON",
    "market": "total",
@@ -7296,39 +7256,6 @@
     "total:consensus_gap"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 156.5 (-105)",
-   "methods": [
-    "total:money_delta",
-    "total:fade_public_60_64",
-    "total:justin_quiet_money",
-    "total:justin_quiet_money+pin",
-    "total:pin_move",
-    "total:follow_move",
-    "total:pin_holding",
-    "total:sharp_gap",
-    "total:money_moving"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Memphis Tigers ML -2500",
-   "methods": [
-    "moneyline:public_75",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:money_level"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2026-12-31T18:00:00.000Z",
@@ -7632,22 +7559,6 @@
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "spread",
-   "side": "home",
-   "pick": "Memphis Tigers -16.5 (-120)",
-   "methods": [
-    "spread:pin_value",
-    "spread:money_level",
-    "spread:fade_public_50_59",
-    "spread:money_delta",
-    "spread:money_moving",
-    "spread:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -8108,19 +8019,6 @@
    "pick": "Under 140.5 (-105)",
    "methods": [
     "total:follow_move"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2026-12-31T02:30:00.000Z",
-   "game": "ECU@MEM",
-   "market": "spread",
-   "side": "away",
-   "pick": "East Carolina Pirates +16.5 (-102)",
-   "methods": [
-    "spread:pin_move",
-    "spread:follow_move",
-    "spread:with_public_50_59"
    ],
    "best_status": "BENCH"
   },

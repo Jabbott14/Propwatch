@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:27Z",
+ "generated": "2026-12-31T05:30Z",
  "graded_games": 132,
  "methods": [
   {
@@ -6951,13 +6951,11 @@
    "methods": [
     "total:pin_move",
     "total:follow_move",
-    "total:rlm",
     "total:sharp_gap",
+    "total:money_moving",
     "total:money_delta",
-    "total:pin_rlm",
     "total:rlm_ratio",
-    "total:old_strong",
-    "total:fade_public_60_64",
+    "total:fade_public_50_59",
     "total:justin_quiet_money",
     "total:justin_quiet_money+pin",
     "total:pin_holding",
@@ -6994,7 +6992,7 @@
    "methods": [
     "total:pin_move",
     "total:sharp_gap",
-    "total:with_public_50_59",
+    "total:fade_public_50_59",
     "total:pin_holding",
     "total:auto_pin_move+money_level+pin_hold",
     "total:money_level"
@@ -7012,9 +7010,7 @@
     "total:sharp_gap",
     "total:fade_public_50_59",
     "total:pin_holding",
-    "total:auto_pin_move+money_level+pin_hold",
     "total:pin_holding+good_number",
-    "total:money_level",
     "total:pin_value"
    ],
    "best_status": "COOLING"
@@ -7028,6 +7024,7 @@
    "methods": [
     "total:pin_move",
     "total:sharp_gap",
+    "total:money_moving",
     "total:with_public_50_59",
     "total:pin_holding",
     "total:auto_pin_move+money_level+pin_hold",
@@ -7040,17 +7037,18 @@
    "game": "Houston Texans @ Green Bay Packers",
    "market": "total",
    "side": "under",
-   "pick": "Under 42.5 (-115)",
+   "pick": "Under 41.5 (-110)",
    "methods": [
     "total:pin_move",
+    "total:follow_move",
     "total:sharp_gap",
     "total:money_moving",
     "total:with_public_50_59",
     "total:pin_holding",
+    "total:auto_follow_move+money_level",
     "total:auto_pin_move+money_level+pin_hold",
     "total:pin_holding+good_number",
-    "total:money_level",
-    "total:pin_value"
+    "total:money_level"
    ],
    "best_status": "COOLING"
   },
@@ -7063,7 +7061,6 @@
    "methods": [
     "total:follow_move",
     "total:sharp_gap",
-    "total:rlm_ratio",
     "total:fade_public_50_59",
     "total:justin_quiet_money",
     "total:auto_follow_move+money_level",
@@ -7080,14 +7077,13 @@
    "methods": [
     "total:follow_move",
     "total:rlm",
-    "total:rlm_quiet",
     "total:sharp_gap",
+    "total:money_moving",
     "total:fade_public_65",
+    "total:money_delta",
     "total:rlm_ratio",
-    "total:old_strong",
     "total:fade_public_65_74",
-    "total:justin_quiet_money",
-    "total:justin_fade+line"
+    "total:justin_quiet_money"
    ],
    "best_status": "COOLING"
   },
@@ -7146,6 +7142,7 @@
    "methods": [
     "total:sharp_gap",
     "total:fade_public_65",
+    "total:money_delta",
     "total:fade_public_65_74",
     "total:pin_value"
    ],
@@ -7202,7 +7199,7 @@
     "total:money_moving",
     "total:fade_public_65",
     "total:money_delta",
-    "total:fade_public_75_84"
+    "total:fade_public_65_74"
    ],
    "best_status": "LEAD"
   },
@@ -7272,7 +7269,7 @@
    "game": "Denver Broncos @ New England Patriots",
    "market": "moneyline",
    "side": "home",
-   "pick": "New England Patriots ML +128",
+   "pick": "New England Patriots ML +126",
    "methods": [
     "moneyline:consensus_gap",
     "moneyline:old_strong",
@@ -7310,7 +7307,8 @@
     "spread:pin_value",
     "spread:follow_move",
     "spread:money_level",
-    "spread:pin_move"
+    "spread:pin_move",
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -7324,6 +7322,21 @@
     "spread:sharp_gap",
     "spread:with_public_50_59",
     "spread:follow_move",
+    "spread:money_level"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-03T01:00:00.000Z",
+   "game": "Kansas City Chiefs @ Los Angeles Chargers",
+   "market": "spread",
+   "side": "away",
+   "pick": "Kansas City Chiefs -7.5 (-105)",
+   "methods": [
+    "spread:sharp_gap",
+    "spread:with_public_75_84",
+    "spread:public_75",
+    "spread:public_65",
     "spread:money_level"
    ],
    "best_status": "LEAD"
@@ -7389,6 +7402,7 @@
     "spread:old_strong",
     "spread:rlm_quiet",
     "spread:rlm",
+    "spread:rlm_ratio",
     "spread:follow_move"
    ],
    "best_status": "LEAD"
@@ -7435,7 +7449,8 @@
     "spread:sharp_gap",
     "spread:with_public_65_74",
     "spread:public_65",
-    "spread:money_level"
+    "spread:money_level",
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -7472,14 +7487,27 @@
    "kickoff": "2027-01-03T21:25:00.000Z",
    "game": "Detroit Lions @ Chicago Bears",
    "market": "spread",
-   "side": "away",
-   "pick": "Detroit Lions +5.5 (-110)",
+   "side": "home",
+   "pick": "Chicago Bears -5.5 (-114)",
    "methods": [
     "spread:sharp_gap",
-    "spread:with_public_75_84",
-    "spread:public_75",
-    "spread:public_65",
-    "spread:money_level"
+    "spread:fade_public_65",
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:justin_fade+line+pin",
+    "spread:justin_fade+line",
+    "spread:fade_public_75_84",
+    "spread:justin_quiet_money+pin",
+    "spread:justin_quiet_money",
+    "spread:old_strong",
+    "spread:pin_rlm",
+    "spread:rlm_quiet",
+    "spread:rlm",
+    "spread:rlm_ratio",
+    "spread:money_delta",
+    "spread:follow_move",
+    "spread:pin_move",
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -7491,10 +7519,9 @@
    "pick": "Philadelphia Eagles +17.5 (-120)",
    "methods": [
     "spread:sharp_gap",
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
+    "spread:fade_public_60_64",
     "spread:consensus_gap",
-    "spread:money_moving"
+    "spread:money_delta"
    ],
    "best_status": "LEAD"
   },
@@ -7714,7 +7741,6 @@
     "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:pin_holding+good_number",
-    "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:pin_move",
     "moneyline:sharp_gap"
@@ -7742,7 +7768,7 @@
    "game": "Detroit Lions @ Chicago Bears",
    "market": "moneyline",
    "side": "away",
-   "pick": "Detroit Lions ML +205",
+   "pick": "Detroit Lions ML +210",
    "methods": [
     "moneyline:money_level",
     "moneyline:money_delta",
@@ -7773,7 +7799,7 @@
    "game": "Denver Broncos @ New England Patriots",
    "market": "moneyline",
    "side": "away",
-   "pick": "Denver Broncos ML -152",
+   "pick": "Denver Broncos ML -148",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7787,39 +7813,12 @@
    "game": "Houston Texans @ Green Bay Packers",
    "market": "moneyline",
    "side": "home",
-   "pick": "Green Bay Packers ML -200",
+   "pick": "Green Bay Packers ML -196",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
     "moneyline:public_65",
-    "moneyline:with_public_85_100",
-    "moneyline:follow_move"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Indianapolis Colts @ Cleveland Browns",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 40.5 (+100)",
-   "methods": [
-    "total:money_moving",
-    "total:with_public_60_64"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "New York Giants @ Dallas Cowboys",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 53.5 (-110)",
-   "methods": [
-    "total:money_moving",
-    "total:with_public_65_74",
-    "total:public_65",
-    "total:money_level"
+    "moneyline:with_public_85_100"
    ],
    "best_status": "LEAD"
   },
@@ -7832,8 +7831,7 @@
    "methods": [
     "total:money_moving",
     "total:with_public_65_74",
-    "total:public_65",
-    "total:money_level"
+    "total:public_65"
    ],
    "best_status": "LEAD"
   },
@@ -7875,19 +7873,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Buffalo Bills @ Miami Dolphins",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 43.5 (-120)",
-   "methods": [
-    "total:money_delta",
-    "total:fade_public_50_59",
-    "total:pin_value"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-04T01:20:00.000Z",
    "game": "Denver Broncos @ New England Patriots",
    "market": "total",
@@ -7896,6 +7881,18 @@
    "methods": [
     "total:money_delta",
     "total:fade_public_60_64"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-05T01:15:00.000Z",
+   "game": "Houston Texans @ Green Bay Packers",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 41.5 (-110)",
+   "methods": [
+    "total:money_delta",
+    "total:fade_public_50_59"
    ],
    "best_status": "LEAD"
   },
@@ -7958,8 +7955,7 @@
    "pick": "Tampa Bay Buccaneers +3.5 (-105)",
    "methods": [
     "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:money_moving"
+    "spread:fade_public_65_74"
    ],
    "best_status": "TRIAL"
   },
@@ -7976,28 +7972,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-03T21:25:00.000Z",
-   "game": "Detroit Lions @ Chicago Bears",
-   "market": "spread",
-   "side": "home",
-   "pick": "Chicago Bears -5.5 (-110)",
-   "methods": [
-    "spread:fade_public_65",
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:justin_fade+line+pin",
-    "spread:justin_fade+line",
-    "spread:fade_public_75_84",
-    "spread:old_strong",
-    "spread:rlm_quiet",
-    "spread:rlm",
-    "spread:follow_move",
-    "spread:pin_move",
-    "spread:money_moving"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Minnesota Vikings @ New York Jets",
    "market": "moneyline",
@@ -8006,15 +7980,13 @@
    "methods": [
     "moneyline:old_strong",
     "moneyline:money_delta",
-    "moneyline:justin_quiet_money",
     "moneyline:fade_public_85_100",
     "moneyline:justin_fade+line",
     "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
-    "moneyline:fade_public_65",
-    "moneyline:sharp_gap"
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8026,12 +7998,19 @@
    "pick": "New York Giants ML +130",
    "methods": [
     "moneyline:old_strong",
+    "moneyline:pin_holding",
+    "moneyline:justin_quiet_money",
+    "moneyline:justin_quiet_money+pin",
     "moneyline:fade_public_65_74",
+    "moneyline:justin_fade+line+pin",
+    "moneyline:pin_holding+good_number",
     "moneyline:justin_fade+line",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
-    "moneyline:fade_public_65"
+    "moneyline:fade_public_65",
+    "moneyline:pin_move",
+    "moneyline:sharp_gap"
    ],
    "best_status": "TRIAL"
   },
@@ -8057,11 +8036,33 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2027-01-05T01:15:00.000Z",
+   "game": "Houston Texans @ Green Bay Packers",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Houston Texans ML +164",
+   "methods": [
+    "moneyline:old_strong",
+    "moneyline:pin_holding",
+    "moneyline:justin_fade+line+pin",
+    "moneyline:pin_holding+good_number",
+    "moneyline:fade_public_85_100",
+    "moneyline:justin_fade+line",
+    "moneyline:money_moving",
+    "moneyline:follow_move",
+    "moneyline:rlm_quiet",
+    "moneyline:rlm",
+    "moneyline:fade_public_65",
+    "moneyline:pin_move"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2027-01-03T21:25:00.000Z",
    "game": "Detroit Lions @ Chicago Bears",
    "market": "moneyline",
    "side": "home",
-   "pick": "Chicago Bears ML -250",
+   "pick": "Chicago Bears ML -255",
    "methods": [
     "moneyline:public_75",
     "moneyline:pin_holding",
@@ -8103,22 +8104,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-05T01:15:00.000Z",
-   "game": "Houston Texans @ Green Bay Packers",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Houston Texans ML +168",
-   "methods": [
-    "moneyline:pin_holding",
-    "moneyline:pin_holding+good_number",
-    "moneyline:fade_public_85_100",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65",
-    "moneyline:pin_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "New Orleans Saints @ Atlanta Falcons",
    "market": "spread",
@@ -8154,36 +8139,24 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-05T01:15:00.000Z",
-   "game": "Houston Texans @ Green Bay Packers",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 42.5 (-105)",
+   "kickoff": "2027-01-03T21:25:00.000Z",
+   "game": "Philadelphia Eagles @ San Francisco 49ers",
+   "market": "spread",
+   "side": "home",
+   "pick": "San Francisco 49ers -17.5 (+100)",
    "methods": [
-    "total:fade_public_50_59"
+    "spread:with_public_60_64",
+    "spread:follow_move",
+    "spread:money_level"
    ],
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-03T21:05:00.000Z",
-   "game": "Las Vegas Raiders @ Arizona Cardinals",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 46.5 (-108)",
-   "methods": [
-    "total:public_75",
-    "total:with_public_75_84",
-    "total:public_65",
-    "total:money_level"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T01:00:00.000Z",
-   "game": "Kansas City Chiefs @ Los Angeles Chargers",
+   "kickoff": "2027-01-03T21:25:00.000Z",
+   "game": "Detroit Lions @ Chicago Bears",
    "market": "spread",
    "side": "away",
-   "pick": "Kansas City Chiefs -7.5 (-105)",
+   "pick": "Detroit Lions +5.5 (-106)",
    "methods": [
     "spread:with_public_75_84",
     "spread:public_75",
@@ -8201,20 +8174,6 @@
    "methods": [
     "moneyline:fade_public_65_74",
     "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T21:25:00.000Z",
-   "game": "Philadelphia Eagles @ San Francisco 49ers",
-   "market": "spread",
-   "side": "home",
-   "pick": "San Francisco 49ers -17.5 (+100)",
-   "methods": [
-    "spread:with_public_65_74",
-    "spread:public_65",
-    "spread:follow_move",
-    "spread:money_level"
    ],
    "best_status": "TRIAL"
   },
@@ -8240,7 +8199,8 @@
    "pick": "Green Bay Packers -3.5 (-110)",
    "methods": [
     "spread:with_public_65_74",
-    "spread:public_65"
+    "spread:public_65",
+    "spread:money_level"
    ],
    "best_status": "TRIAL"
   },
@@ -8295,14 +8255,36 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Indianapolis Colts @ Cleveland Browns",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 40.5 (+100)",
+   "methods": [
+    "total:with_public_50_59"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Buffalo Bills @ Miami Dolphins",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 43.5 (-120)",
+   "methods": [
+    "total:with_public_50_59",
+    "total:pin_value"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2027-01-01T01:15:00.000Z",
    "game": "Baltimore Ravens @ Cincinnati Bengals",
    "market": "spread",
    "side": "away",
    "pick": "Baltimore Ravens +10.5 (-105)",
    "methods": [
-    "spread:fade_public_60_64",
-    "spread:money_moving"
+    "spread:fade_public_60_64"
    ],
    "best_status": "TRIAL"
   },
@@ -8328,6 +8310,32 @@
    "methods": [
     "total:with_public_65_74",
     "total:public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "New York Giants @ Dallas Cowboys",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 53.5 (-110)",
+   "methods": [
+    "total:with_public_65_74",
+    "total:public_65",
+    "total:money_level"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T21:05:00.000Z",
+   "game": "Las Vegas Raiders @ Arizona Cardinals",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 46.5 (-108)",
+   "methods": [
+    "total:with_public_65_74",
+    "total:public_65",
+    "total:money_level"
    ],
    "best_status": "TRIAL"
   },

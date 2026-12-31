@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-31 02:27 UTC by `methods.py` from 2108 graded games. No Claude session.
+Generated 2026-12-31 05:30 UTC by `methods.py` from 2108 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -155,8 +155,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| COOLING | 2026-12-31T02:30 | ECU@MEM | East Carolina Pirates ML +1100 | `old_strong` 55-95 (+19.2%) | auto_consensus_gap+fade60+pin_hold, auto_consensus_gap+fade60+fd_ok, auto_pin_value+fade60+pin_hold, justin_quiet_money, justin_fade+line, pin_value, follow_move, pin_rlm, rlm_quiet, money_moving, consensus_gap, rlm_ratio, sharp_gap, fade_public_65, fade_public_85_100 | yes |
-| COOLING | 2026-12-31T02:30 | ECU@MEM | Over 156.5 (-115) | `consensus_gap` 171-142 (+3.3%) | pin_value, with_public_60_64, money_level | yes |
 | COOLING | 2026-12-31T18:00 | MONM@STON | Over 135.5 (-115) | `consensus_gap` 171-142 (+3.3%) | public_65, sharp_gap, money_moving, money_level, public_75, with_public_85_100 | yes |
 | COOLING | 2026-12-31T19:00 | NCAT@ELON | Over 146.5 (-110) | `consensus_gap` 171-142 (+3.3%) | - |  |
 | COOLING | 2026-12-31T20:00 | UWG@LIP | Over 163.5 (-115) | `consensus_gap` 171-142 (+3.3%) | - | yes |
@@ -170,8 +168,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | COOLING | 2027-01-01T01:00 | COR@GONZ | Over 166.5 (-115) | `consensus_gap` 171-142 (+3.3%) | - | yes |
 | COOLING | 2027-01-01T02:00 | UTU@IDHO | Over 154.5 (-110) | `consensus_gap` 171-142 (+3.3%) | - | yes |
 | COOLING | 2027-01-01T02:00 | UCSB@CBU | Over 140.5 (-115) | `consensus_gap` 171-142 (+3.3%) | - | yes |
-| COOLING | 2026-12-31T02:30 | ECU@MEM | Under 156.5 (-105) | `money_delta` 270-241 (+1.3%) | fade_public_60_64, justin_quiet_money, justin_quiet_money+pin, pin_move, follow_move, pin_holding, sharp_gap, money_moving | yes |
-| LEAD | 2026-12-31T02:30 | ECU@MEM | Memphis Tigers ML -2500 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level | yes |
 | LEAD | 2026-12-31T18:00 | TROY@APP | Appalachian State Mountaineers ML -480 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-31T18:00 | MONM@STON | Stony Brook Seawolves ML -385 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-31T18:00 | USM@GAST | Georgia State Panthers ML -320 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65 | yes |
@@ -192,7 +188,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2026-12-31T23:00 | UCI@LBSU | UC Irvine Anteaters ML -500 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level, follow_move | yes |
 | LEAD | 2027-01-01T00:00 | CONN@BUT | Connecticut Huskies ML -375 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level | yes |
 | LEAD | 2027-01-01T01:00 | UNT@WICH | Wichita State Shockers ML -520 | `public_75` 59-11 (+3.3%) | with_public_85_100, public_65, money_level | yes |
-| LEAD | 2026-12-31T02:30 | ECU@MEM | Memphis Tigers -16.5 (-120) | `pin_value` 333-288 (+0.2%) | money_level, fade_public_50_59, money_delta, money_moving, sharp_gap | yes |
 | LEAD | 2026-12-31T18:00 | TROY@APP | Under 136.5 (-110) | `fade_public_85_100` 16-14 (+2.0%) | fade_public_65, sharp_gap, money_moving, money_level | yes |
 | LEAD | 2026-12-31T18:00 | MONM@STON | Under 135.5 (-105) | `fade_public_85_100` 16-14 (+2.0%) | fade_public_65 | yes |
 | LEAD | 2026-12-31T20:00 | LT@CCAR | Under 135.5 (-112) | `fade_public_85_100` 16-14 (+2.0%) | fade_public_65 | yes |
@@ -228,7 +223,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | BENCH | 2027-01-01T01:00 | COR@GONZ | Under 166.5 (-105) | `follow_move` 619-580 (-1.3%) | - | yes |
 | BENCH | 2027-01-01T02:00 | UTU@IDHO | Under 154.5 (-110) | `follow_move` 619-580 (-1.3%) | - | yes |
 | BENCH | 2027-01-01T02:00 | UCSB@CBU | Under 140.5 (-105) | `follow_move` 619-580 (-1.3%) | - | yes |
-| BENCH | 2026-12-31T02:30 | ECU@MEM | East Carolina Pirates +16.5 (-102) | `pin_move` 407-385 (-1.8%) | follow_move, with_public_50_59 | yes |
 | BENCH | 2026-12-31T19:00 | ULM@ODU | Louisiana-Monroe Warhawks +15.5 (-110) | `consensus_gap` 118-105 (-1.6%) | - |  |
 | BENCH | 2026-12-31T19:00 | DREX@WM | Drexel Dragons +9.5 (-118) | `consensus_gap` 118-105 (-1.6%) | - | yes |
 | BENCH | 2026-12-31T20:00 | UWG@LIP | Lipscomb Bisons -5.5 (-120) | `consensus_gap` 118-105 (-1.6%) | - | yes |

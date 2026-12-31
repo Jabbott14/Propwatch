@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T05:28Z
+Generated 2026-12-31T05:30Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T05:28Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 80
+open: 81
   2026-12-31T00:00  LEAN       2026-12-29-cbb-LAS@DAY-total-over              Over 141.5 (-110)
   2026-12-31T00:00  LEAN       2026-12-30-cbb-LAS@DAY-moneyline-away          LAS ML +450
   2026-12-31T00:00  LEAN       2026-12-30-cbb-LAS@DAY-spread-away             LAS +10.5 (-110)
@@ -151,6 +151,7 @@ open: 80
   2027-01-04T01:20  LEAN       2026-12-31-nfl-DEN@NE-spread-home              New England Patriots +3 (-120)
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-moneyline-away           Houston Texans ML +166
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-total-under              Under 42.5 (-115)
+  2027-01-05T01:15  LEAN       2026-12-31-nfl-HOU@GB-moneyline-away           Houston Texans ML +164
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
