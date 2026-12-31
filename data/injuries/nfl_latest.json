@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T05:30:42.651059+00:00",
+ "fetched": "2026-12-31T06:43:33.401922+00:00",
  "n": 800,
  "rows": [
   {
@@ -55,7 +55,7 @@
    "player": "Trey McBride",
    "pos": "TE",
    "status": "Questionable",
-   "detail": "McBride was limited at Wednesday's practice due to a knee injury, Darren Urban of the Cardinals&#39; official site reports.",
+   "detail": "McBride was limited at Wednesday's practice due to a knee injury, Darren Urban of the Cardinals' official site reports.",
    "date": "2026-12-30T22:31Z"
   },
   {
@@ -260,6 +260,14 @@
   },
   {
    "team": "Atlanta Falcons",
+   "player": "Bijan Robinson",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Robinson (knee) practiced fully Wednesday, Tori McElhaney of the Falcons' official site reports.",
+   "date": "2026-12-30T21:11Z"
+  },
+  {
+   "team": "Atlanta Falcons",
    "player": "Kyle Pitts Sr.",
    "pos": "TE",
    "status": "Questionable",
@@ -281,14 +289,6 @@
    "status": "Questionable",
    "detail": "Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is \"trending in the right direction,\" Marc Raimondi of ESPN.com reports.",
    "date": "2026-12-30T17:16Z"
-  },
-  {
-   "team": "Atlanta Falcons",
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Atlanta head coach Kevin Stefanski said that Robinson (knee) will practice Wednesday and is trending in the right direction for Sunday's game versus the Saints, Marc Raimondi of ESPN.com reports.",
-   "date": "2026-12-30T17:08Z"
   },
   {
    "team": "Atlanta Falcons",
@@ -615,7 +615,7 @@
    "player": "Dalton Kincaid",
    "pos": "TE",
    "status": "Questionable",
-   "detail": "Kincaid (hip) was listed as a limited participant Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports.",
+   "detail": "Kincaid (hip) was listed as a limited participant in Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports.",
    "date": "2026-12-30T21:35Z"
   },
   {

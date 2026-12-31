@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 05:30 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 06:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -21,7 +21,7 @@ Fetched 2026-12-31 05:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 |---|---|---|---|---|
 | Arizona Cardinals | Jon Gaines II | G | Injured Reserve | The Cardinals placed Gaines (ankle) on injured reserve Wednesday. |
 | Arizona Cardinals | Kedon Slovis | QB | Questionable | Slovis (chest) was estimated as a non-participant for Wednesday's walkthrough, Darren Urban of the Cardinals' official site reports. |
-| Arizona Cardinals | Trey McBride | TE | Questionable | McBride was limited at Wednesday's practice due to a knee injury, Darren Urban of the Cardinals&#39; official site reports. |
+| Arizona Cardinals | Trey McBride | TE | Questionable | McBride was limited at Wednesday's practice due to a knee injury, Darren Urban of the Cardinals' official site reports. |
 | Arizona Cardinals | Jedrick Wills Jr. | OT | Questionable | questionable |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that it's "hard to say" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Drake London | WR | Questionable | Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is "trending in the right direction," Marc Raimondi of ESPN.com reports. |
@@ -32,7 +32,7 @@ Fetched 2026-12-31 05:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) will be deemed a non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | Dawson Knox | TE | Questionable | Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports. |
-| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was listed as a limited participant Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports. |
+| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was listed as a limited participant in Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
 | Carolina Panthers | Damien Lewis | G | Doubtful | Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports. |
 | Carolina Panthers | Xavier Legette | WR | Injured Reserve | Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports. |
