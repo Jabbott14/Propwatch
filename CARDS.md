@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-31T00:09Z
+Generated 2026-12-31T00:27Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-31T00:09Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 101
+open: 102
   2026-12-30T21:00  LEAN       2026-12-30-cbb-CAL@UNC-total-over              Over 154.5 (-115)
   2026-12-30T21:30  LEAN       2026-12-29-cbb-AMER@LEH-total-over             Over 141.5 (-110)
   2026-12-30T21:30  LEAN       2026-12-30-cbb-AMER@LEH-moneyline-home         LEH ML +110
@@ -160,6 +160,7 @@ open: 101
   2027-01-03T18:00  CONVICTION 2026-12-30-nfl-IND@CLE-total-over              Over 40.5 (-120)
   2027-01-03T18:00  LEAN       2026-12-30-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +126
   2027-01-03T18:00  LEAN       2026-12-31-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +116
+  2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-DET@CHI-total-under             Under 50.5 (-115)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1040
   2027-01-03T21:25  LEAN       2026-12-30-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-115)

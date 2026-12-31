@@ -24695,6 +24695,26 @@
   "why_lean": "market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-31-nfl-DET@CHI-total-under",
+  "given": "2026-12-31T00:27Z",
+  "sport": "nfl",
+  "game": "Detroit Lions @ Chicago Bears",
+  "kickoff": "2027-01-03T21:25:00.000Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 50.5 (-115)",
+  "line": 50.5,
+  "price": -115,
+  "group": "PIN-GAP",
+  "driver": "pin_gap: Pinnacle 50.5 -> 49.5 (limit $3,000, 4 changes, last 1.0h ago); FanDuel 50.5 (-115), gap +1",
+  "condition": null,
+  "units": 0.5,
+  "result": null,
+  "retrace": null,
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+ },
+ {
   "id": "2026-12-29-nfl-DET@CHI-spread-home",
   "given": "2026-12-29T23:25Z",
   "sport": "nfl",
