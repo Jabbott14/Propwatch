@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 13:08 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 15:32 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -10,7 +10,7 @@ Fetched 2026-12-31 13:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - Los Angeles Chargers: **Trey Lance** -- Injured Reserve (Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.)
 - Miami Dolphins: **Malik Willis** -- Injured Reserve (According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as "all encompassing" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.)
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.)
-- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.)
+- New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) was listed as a limited participant in Wednesday's practice.)
 - New Orleans Saints: **Tyler Shough** -- Injured Reserve (Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.)
@@ -98,7 +98,7 @@ Fetched 2026-12-31 13:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Ryan Van Demark | OT | Questionable | questionable |
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports. |
-| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. |
+| New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) was listed as a limited participant in Wednesday's practice. |
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was officially listed as a limited participant in Wednesday's practice. |
 | New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
@@ -133,7 +133,7 @@ Fetched 2026-12-31 13:08 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
-| Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Martin-Robertson was placed on IR on Tuesday because of a fractured thumb, Jim Wyatt of the Titans' official site reports. |
+| Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |

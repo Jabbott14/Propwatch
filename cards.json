@@ -25234,6 +25234,26 @@
   "why_lean": "rule 3 retrace +1.1 (via board); market gate: moneyline has no forward record"
  },
  {
+  "id": "2026-12-31-nfl-WAS@JAX-total-under",
+  "given": "2026-12-31T15:32Z",
+  "sport": "nfl",
+  "game": "Washington Commanders @ Jacksonville Jaguars",
+  "kickoff": "2027-01-02T21:30:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 43.5 (-105)",
+  "line": 43.5,
+  "price": -105,
+  "group": "CONVICTION",
+  "driver": "\u00a78 3 core follow_move+pin_move+rlm_quiet; Pin 44",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-29-nfl-KC@LAC-spread-home",
   "given": "2026-12-29T18:25Z",
   "sport": "nfl",

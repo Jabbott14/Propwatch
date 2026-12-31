@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T13:08:25.983038+00:00",
+ "fetched": "2026-12-31T15:32:52.919882+00:00",
  "n": 800,
  "rows": [
   {
@@ -604,6 +604,14 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "DeWayne Carter",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-31T13:23Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "Dawson Knox",
    "pos": "TE",
    "status": "Questionable",
@@ -793,14 +801,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:04Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Te'Cory Couch",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "The Bills signed Couch to the active roster Tuesday.",
-   "date": "2026-12-15T20:38Z"
   },
   {
    "team": "Carolina Panthers",
@@ -1204,6 +1204,14 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "A win over the Ravens on Thursday would clinch the AFC North division for the Bengals, and in that scenario, Ian Rapoport of NFL Network believes that Burrow could be rested for Week 18 against the Browns.",
+   "date": "2026-12-31T15:14Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Dalton Risner",
    "pos": "G",
    "status": "Out",
@@ -1393,14 +1401,6 @@
    "status": "Active",
    "detail": "Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.",
    "date": "2026-12-27T06:49Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Tee Higgins",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.",
-   "date": "2026-12-27T06:46Z"
   },
   {
    "team": "Cleveland Browns",
@@ -3404,6 +3404,14 @@
   },
   {
    "team": "Los Angeles Chargers",
+   "player": "RJ Mickens",
+   "pos": "S",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T13:21Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
    "player": "Del'Shawn Phillips",
    "pos": "LB",
    "status": "Active",
@@ -3497,14 +3505,6 @@
    "status": "Injured Reserve",
    "detail": "The Chargers placed Tart (hamstring) on injured reserve Tuesday.",
    "date": "2026-12-29T21:42Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "RJ Mickens",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
   },
   {
    "team": "Los Angeles Chargers",
@@ -3863,7 +3863,7 @@
    "player": "Jacob Rodriguez",
    "pos": "LB",
    "status": "Questionable",
-   "detail": "Dolphins head coach Jeff Hafley said that Rodriguez (quadriceps) is \"feeling good\" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports.",
+   "detail": "Dolphins head coach Jeff Hafley said that Rodriguez (hand/quadriceps) is \"feeling good\" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports.",
    "date": "2026-12-30T16:43Z"
   },
   {
@@ -4215,7 +4215,7 @@
    "player": "Tommy DeVito",
    "pos": "QB",
    "status": "Questionable",
-   "detail": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.",
+   "detail": "DeVito (chest) was listed as a limited participant in Wednesday's practice.",
    "date": "2026-12-30T23:09Z"
   },
   {
@@ -4255,7 +4255,7 @@
    "player": "Christian Elliss",
    "pos": "LB",
    "status": "Questionable",
-   "detail": "Elliss (head) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",
+   "detail": "Elliss (concussion) will not practice Wednesday, Andrew Callahan of the Boston Herald reports.",
    "date": "2026-12-30T19:47Z"
   },
   {
@@ -6055,7 +6055,7 @@
    "player": "David Martin-Robinson",
    "pos": "TE",
    "status": "Injured Reserve",
-   "detail": "Martin-Robertson was placed on IR on Tuesday because of a fractured thumb, Jim Wyatt of the Titans' official site reports.",
+   "detail": "Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports.",
    "date": "2026-12-30T20:00Z"
   },
   {
