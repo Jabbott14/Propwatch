@@ -64,6 +64,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911958": {
+  "as": 86,
+  "away": "Louisiana Tech Bulldogs",
+  "away_abbr": "LT",
+  "date": "2026-12-31T20:00Z",
+  "h1a": 43,
+  "h1h": 23,
+  "home": "Coastal Carolina Chanticleers",
+  "home_abbr": "CCU",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
  "401911960": {
   "as": 64,
   "away": "Southern Miss Golden Eagles",
@@ -103,6 +116,19 @@
   "neutral": false,
   "ot": false
  },
+ "401917911": {
+  "as": 74,
+  "away": "West Georgia Wolves",
+  "away_abbr": "WGA",
+  "date": "2026-12-31T20:00Z",
+  "h1a": 36,
+  "h1h": 41,
+  "home": "Lipscomb Bisons",
+  "home_abbr": "LIP",
+  "hs": 83,
+  "neutral": false,
+  "ot": false
+ },
  "401917947": {
   "as": 67,
   "away": "Florida Gulf Coast Eagles",
@@ -126,6 +152,19 @@
   "home": "Queens University Royals",
   "home_abbr": "QUC",
   "hs": 86,
+  "neutral": false,
+  "ot": false
+ },
+ "401920885": {
+  "as": 76,
+  "away": "Jacksonville Dolphins",
+  "away_abbr": "JAX",
+  "date": "2026-12-31T20:00Z",
+  "h1a": 33,
+  "h1h": 27,
+  "home": "UT Arlington Mavericks",
+  "home_abbr": "UTA",
+  "hs": 65,
   "neutral": false,
   "ot": false
  },
