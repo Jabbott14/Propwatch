@@ -299,6 +299,36 @@
    ],
    "bad": 0,
    "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "cbb/graded/periods.json",
+     "old": 4823,
+     "new": 4823,
+     "changed": [
+      {
+       "key": "Southern Utah @ Washington|None|2026-12-09T03:00:00.000Z|1h|ml|1h|ml|None|None",
+       "game": "Southern Utah @ Washington",
+       "when": "2026-12-09T03:00:00.000Z",
+       "calls": [
+        "close_graded:pin_price"
+       ]
+      },
+      {
+       "key": "Southern Utah @ Washington|None|2026-12-09T03:00:00.000Z|1h|total|1h|total|None|None",
+       "game": "Southern Utah @ Washington",
+       "when": "2026-12-09T03:00:00.000Z",
+       "calls": [
+        "close_graded:pin_value"
+       ]
+      }
+     ],
+     "dropped": []
+    }
+   ],
+   "bad": 2,
+   "intended": null
   }
  ]
 }

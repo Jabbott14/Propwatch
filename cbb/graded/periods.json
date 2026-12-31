@@ -180790,13 +180790,9 @@
     },
     "open": -1600,
     "calls": {
-     "follow_move": "away",
-     "pin_price": "away"
+     "follow_move": "away"
     },
-    "move": null,
-    "pin": -898,
-    "pin_lim": 500,
-    "edge_pct": 18.24
+    "move": null
    },
    "early": {
     "t": "2026-12-08T1419Z",
@@ -180816,14 +180812,6 @@
   "early_graded": {},
   "close_graded": {
    "follow_move": {
-    "side": "away",
-    "line": 730,
-    "odds": 730,
-    "res": "L",
-    "units": -1.0,
-    "took_default": false
-   },
-   "pin_price": {
     "side": "away",
     "line": 730,
     "odds": 730,
@@ -180853,13 +180841,9 @@
     },
     "open": 71.5,
     "calls": {
-     "follow_move": "under",
-     "pin_value": "under"
+     "follow_move": "under"
     },
-    "move": -1.0,
-    "pin": 70.0,
-    "pin_lim": 500,
-    "pin_gap": 0.5
+    "move": -1.0
    },
    "early": {
     "t": "2026-12-08T1419Z",
@@ -180879,14 +180863,6 @@
   "early_graded": {},
   "close_graded": {
    "follow_move": {
-    "side": "under",
-    "line": 70.5,
-    "odds": -113,
-    "res": "W",
-    "units": 0.885,
-    "took_default": false
-   },
-   "pin_value": {
     "side": "under",
     "line": 70.5,
     "odds": -113,
