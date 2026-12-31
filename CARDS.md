@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2026-12-30T23:45Z
+Generated 2026-12-31T00:00Z
 
 ```
 
@@ -70,7 +70,7 @@ Generated 2026-12-30T23:45Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 90
+open: 103
   2026-12-30T19:00  LEAN       2026-12-29-cbb-TEM@RICE-total-over             Over 151.5 (-115)
   2026-12-30T19:00  LEAN       2026-12-30-cbb-ARMY@HC-moneyline-home          HC ML +108
   2026-12-30T19:00  LEAN       2026-12-30-cbb-ARMY@HC-total-over              Over 142.5 (-110)
@@ -116,6 +116,8 @@ open: 90
   2026-12-31T00:00  LEAN       2026-12-30-cbb-WRST@CLEV-total-over            Over 150.5 (-110)
   2026-12-31T00:30  LEAN       2026-12-30-cbb-DUKE@GT-total-under             Under 153.5 (-110)
   2026-12-31T00:30  LEAN       2026-12-30-cbb-TULN@UAB-total-under            Under 150.5 (-105)
+  2026-12-31T00:30  LEAN       2026-12-31-cbb-DUKE@GT-total-under             Under 153.5 (-115)
+  2026-12-31T00:30  LEAN       2026-12-31-cbb-TULN@UAB-total-under            Under 149.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-moneyline-home          WIS ML -580
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-spread-home             WIS -10.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-CSU@WIS-total-over              Over 148.5 (-115)
@@ -126,12 +128,17 @@ open: 90
   2026-12-31T01:00  LEAN       2026-12-30-cbb-USF@TLSA-total-under            Under 156.5 (-110)
   2026-12-31T01:00  LEAN       2026-12-30-cbb-XAV@GTWN-moneyline-home         GTWN ML +116
   2026-12-31T01:00  LEAN       2026-12-30-cbb-XAV@GTWN-total-under            Under 158.5 (-110)
+  2026-12-31T01:00  LEAN       2026-12-31-cbb-USF@TLSA-total-under            Under 157.5 (-110)
+  2026-12-31T01:00  LEAN       2026-12-31-cbb-XAV@GTWN-moneyline-home         GTWN ML +104
   2026-12-31T02:00  LEAN       2026-12-30-cbb-LINW@SIUE-total-under           Under 138.5 (-110)
   2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-moneyline-away         MORE ML +385
   2026-12-31T02:00  LEAN       2026-12-30-cbb-MORE@UTM-total-over             Over 141.5 (-115)
+  2026-12-31T02:00  LEAN       2026-12-31-cbb-LINW@SIUE-total-under           Under 138.5 (-105)
+  2026-12-31T02:00  LEAN       2026-12-31-cbb-MORE@UTM-total-over             Over 141.5 (-110)
   2026-12-31T02:30  LEAN       2026-12-30-cbb-ECU@MEM-total-under             Under 157.5 (-110)
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
   2027-01-01T01:15  PIN-GAP    2026-12-30-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-112)
+  2027-01-01T01:15  PIN-GAP    2026-12-31-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-115)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T01:00  LEAN       2026-12-30-nfl-KC@LAC-spread-home              Los Angeles Chargers +7.5 (-115)
@@ -146,19 +153,25 @@ open: 90
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-NO@ATL-spread-away              New Orleans Saints -2.5 (-120)
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-NYG@DAL-moneyline-home          Dallas Cowboys ML -176
   2027-01-03T18:00  PIN-GAP    2026-12-30-nfl-PIT@TEN-spread-home             Tennessee Titans +2.5 (-112)
+  2027-01-03T18:00  PIN-GAP    2026-12-31-nfl-NO@ATL-spread-away              New Orleans Saints -2.5 (-110)
+  2027-01-03T18:00  PIN-GAP    2026-12-31-nfl-PIT@TEN-spread-home             Tennessee Titans +2.5 (-110)
   2027-01-03T18:00  LEAN       2026-12-29-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +168
   2027-01-03T18:00  LEAN       2026-12-29-nfl-NYG@DAL-spread-home             Dallas Cowboys -3.5 (-105)
   2027-01-03T18:00  CONVICTION 2026-12-29-nfl-NYG@DAL-total-over              Over 53.5 (-110)
   2027-01-03T18:00  LEAN       2026-12-30-nfl-BUF@MIA-moneyline-home          Miami Dolphins ML +900
   2027-01-03T18:00  CONVICTION 2026-12-30-nfl-IND@CLE-total-over              Over 40.5 (-120)
   2027-01-03T18:00  LEAN       2026-12-30-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +126
+  2027-01-03T18:00  LEAN       2026-12-31-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +116
   2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1040
   2027-01-03T21:25  LEAN       2026-12-30-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-115)
+  2027-01-03T21:25  LEAN       2026-12-31-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-110)
   2027-01-04T01:20  PIN-GAP    2026-12-29-nfl-DEN@NE-moneyline-home           New England Patriots ML +142
   2027-01-04T01:20  LEAN       2026-12-29-nfl-DEN@NE-spread-home              New England Patriots +3 (-105)
   2027-01-04T01:20  LEAN       2026-12-30-nfl-DEN@NE-moneyline-home           New England Patriots ML +136
   2027-01-04T01:20  LEAN       2026-12-30-nfl-DEN@NE-spread-home              New England Patriots +3 (-110)
+  2027-01-04T01:20  LEAN       2026-12-31-nfl-DEN@NE-moneyline-home           New England Patriots ML +128
+  2027-01-04T01:20  LEAN       2026-12-31-nfl-DEN@NE-spread-home              New England Patriots +3 (-120)
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-moneyline-away           Houston Texans ML +166
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-total-under              Under 42.5 (-115)
 
