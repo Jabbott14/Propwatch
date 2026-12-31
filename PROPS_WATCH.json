@@ -1,16 +1,107 @@
 {
- "generated": "2026-12-31T15:48Z",
- "markets_tracked": 14403,
- "pinnacle_joined": 166,
+ "generated": "2026-12-31T15:51Z",
+ "markets_tracked": 14408,
+ "pinnacle_joined": 714,
  "counts": {
-  "PIN LEADING": 0,
-  "MOVING": 6,
-  "HELD, JUICE DRIFTING": 0,
-  "RETRACED": 565
+  "PIN LEADING": 2,
+  "MOVING": 12,
+  "HELD, JUICE DRIFTING": 4,
+  "RETRACED": 563
  },
  "buckets": {
-  "PIN LEADING": [],
+  "PIN LEADING": [
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Joe Burrow - Passing Yds",
+    "runner": "Joe Burrow Over",
+    "open": 277.5,
+    "open_odds": -114,
+    "now": 274.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-28T0424Z",
+    "last": "2026-12-31T0127Z",
+    "pin_over": 280.5,
+    "pin_under": 280.5,
+    "pin_limit": 1000
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Joe Burrow - Passing Yds",
+    "runner": "Joe Burrow Under",
+    "open": 277.5,
+    "open_odds": -114,
+    "now": 274.5,
+    "now_odds": -113,
+    "changes": 5,
+    "first": "2026-12-28T0424Z",
+    "last": "2026-12-31T0127Z",
+    "pin_over": 280.5,
+    "pin_under": 280.5,
+    "pin_limit": 1000
+   }
+  ],
   "MOVING": [
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Justice Hill - Rushing + Receiving Yds",
+    "runner": "Justice Hill Over",
+    "open": 57.5,
+    "open_odds": -113,
+    "now": 62.5,
+    "now_odds": -115,
+    "changes": 20,
+    "first": "2026-12-28T0524Z",
+    "last": "2026-12-31T1550Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Justice Hill - Rushing + Receiving Yds",
+    "runner": "Justice Hill Under",
+    "open": 57.5,
+    "open_odds": -115,
+    "now": 62.5,
+    "now_odds": -113,
+    "changes": 20,
+    "first": "2026-12-28T0524Z",
+    "last": "2026-12-31T1550Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Dallas Cowboys",
+    "market": "Tyrone Tracy Jr - Rushing + Receiving Yds",
+    "runner": "Tyrone Tracy Jr Over",
+    "open": 56.5,
+    "open_odds": -114,
+    "now": 56.5,
+    "now_odds": -115,
+    "changes": 7,
+    "first": "2026-12-29T2122Z",
+    "last": "2026-12-31T1539Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "New York Giants @ Dallas Cowboys",
+    "market": "Tyrone Tracy Jr - Rushing + Receiving Yds",
+    "runner": "Tyrone Tracy Jr Under",
+    "open": 56.5,
+    "open_odds": -114,
+    "now": 56.5,
+    "now_odds": -113,
+    "changes": 7,
+    "first": "2026-12-29T2122Z",
+    "last": "2026-12-31T1539Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
    {
     "game": "Indianapolis Colts @ Cleveland Browns",
     "market": "Quinshon Judkins - Rushing + Receiving Yds",
@@ -40,6 +131,36 @@
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Justice Hill - Receiving Yds",
+    "runner": "Justice Hill Over",
+    "open": 15.5,
+    "open_odds": -114,
+    "now": 19.5,
+    "now_odds": -113,
+    "changes": 6,
+    "first": "2026-12-28T0524Z",
+    "last": "2026-12-31T1550Z",
+    "pin_over": 18.5,
+    "pin_under": 18.5,
+    "pin_limit": 750
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Justice Hill - Receiving Yds",
+    "runner": "Justice Hill Under",
+    "open": 15.5,
+    "open_odds": -114,
+    "now": 19.5,
+    "now_odds": -113,
+    "changes": 6,
+    "first": "2026-12-28T0524Z",
+    "last": "2026-12-31T1550Z",
+    "pin_over": 18.5,
+    "pin_under": 18.5,
+    "pin_limit": 750
    },
    {
     "game": "Indianapolis Colts @ Cleveland Browns",
@@ -82,9 +203,9 @@
     "changes": 3,
     "first": "2026-12-30T1024Z",
     "last": "2026-12-31T1458Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
+    "pin_over": 219.5,
+    "pin_under": 219.5,
+    "pin_limit": 250
    },
    {
     "game": "Indianapolis Colts @ Cleveland Browns",
@@ -97,12 +218,73 @@
     "changes": 3,
     "first": "2026-12-30T1024Z",
     "last": "2026-12-31T1458Z",
+    "pin_over": 219.5,
+    "pin_under": 219.5,
+    "pin_limit": 250
+   }
+  ],
+  "HELD, JUICE DRIFTING": [
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Ja'Kobi Lane - Total Receptions",
+    "runner": "Ja'Kobi Lane Over",
+    "open": 3.5,
+    "open_odds": -114,
+    "now": 3.5,
+    "now_odds": -122,
+    "changes": 6,
+    "first": "2026-12-28T0424Z",
+    "last": "2026-12-31T1550Z",
+    "pin_over": 3.5,
+    "pin_under": 3.5,
+    "pin_limit": 750
+   },
+   {
+    "game": "New York Giants @ Dallas Cowboys",
+    "market": "Any Time Touchdown Scorer",
+    "runner": "Jalin Hyatt",
+    "open": 0,
+    "open_odds": 650,
+    "now": 0,
+    "now_odds": 1200,
+    "changes": 4,
+    "first": "2026-12-29T2021Z",
+    "last": "2026-12-31T1539Z",
     "pin_over": null,
     "pin_under": null,
     "pin_limit": null
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Derrick Henry - Total Receptions",
+    "runner": "Derrick Henry Over",
+    "open": 1.5,
+    "open_odds": 106,
+    "now": 1.5,
+    "now_odds": 124,
+    "changes": 2,
+    "first": "2026-12-30T1325Z",
+    "last": "2026-12-31T1529Z",
+    "pin_over": 1.5,
+    "pin_under": 1.5,
+    "pin_limit": 500
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "market": "Derrick Henry - Total Receptions",
+    "runner": "Derrick Henry Under",
+    "open": 1.5,
+    "open_odds": -140,
+    "now": 1.5,
+    "now_odds": -166,
+    "changes": 2,
+    "first": "2026-12-30T1325Z",
+    "last": "2026-12-31T1529Z",
+    "pin_over": 1.5,
+    "pin_under": 1.5,
+    "pin_limit": 500
    }
   ],
-  "HELD, JUICE DRIFTING": [],
   "RETRACED": [
    {
     "game": "Cleveland Browns @ Baltimore Ravens",
