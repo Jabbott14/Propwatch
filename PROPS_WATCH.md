@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T07:30Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T12:30Z by `props.py` in GitHub Actions. No Claude session.
 
-14032 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
+14339 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,30 +20,18 @@ Generated 2026-12-31T07:30Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (18)
-   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 94.5 (-114) -> 86.5 (-114)  pin O/U None/None  lim None  8 chg
-   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 94.5 (-114) -> 86.5 (-114)  pin O/U None/None  lim None  7 chg
-   Las Vegas Raiders @ Arizona Cardin Jeremiyah Love - Rushing + Rec Jeremiyah Love Under   70.5 (-114) -> 74.5 (-115)  pin O/U None/None  lim None  7 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Over     30.5 (-114) -> 38.5 (-114)  pin O/U None/None  lim None  6 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Receiving Yds  Ashton Jeanty Under    30.5 (-114) -> 38.5 (-114)  pin O/U None/None  lim None  6 chg
-   Las Vegas Raiders @ Arizona Cardin Jeremiyah Love - Rushing + Rec Jeremiyah Love Over    70.5 (-114) -> 74.5 (-113)  pin O/U None/None  lim None  6 chg
-   Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Over  58.5 (-115) -> 59.5 (-113)  pin O/U None/None  lim None  6 chg
-   Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Under 58.5 (-113) -> 59.5 (-115)  pin O/U None/None  lim None  6 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Over  40.5 (-114) -> 47.5 (-114)  pin O/U None/None  lim None  4 chg
-   Detroit Lions @ Chicago Bears      Colston Loveland - Receiving Y Colston Loveland Under 40.5 (-114) -> 47.5 (-114)  pin O/U None/None  lim None  4 chg
-   Indianapolis Colts @ Cleveland Bro Anthony Richardson - Passing Y Anthony Richardson Ove 183.5 (-114) -> 173.5 (-114)  pin O/U None/None  lim None  4 chg
-   Indianapolis Colts @ Cleveland Bro Anthony Richardson - Passing Y Anthony Richardson Und 183.5 (-114) -> 173.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Over  47.5 (-114) -> 51.5 (-114)  pin O/U 49.5/49.5  lim 250  3 chg
-   Washington Commanders @ Jacksonvil Antonio Williams - Receiving Y Antonio Williams Under 47.5 (-114) -> 51.5 (-114)  pin O/U 49.5/49.5  lim 250  3 chg
-   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Ov 65.5 (-114) -> 60.5 (-114)  pin O/U None/None  lim None  3 chg
-   Denver Broncos @ New England Patri Rhamondre Stevenson - Rushing  Rhamondre Stevenson Un 65.5 (-114) -> 60.5 (-114)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Jeremiyah Love - Receiving Yds Jeremiyah Love Over    10.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  2 chg
-   Las Vegas Raiders @ Arizona Cardin Jeremiyah Love - Receiving Yds Jeremiyah Love Under   10.5 (-114) -> 11.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (4)
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Over       43.5 (-114) -> 41.5 (-113)  pin O/U 43.5/43.5  lim 250  6 chg
+   Baltimore Ravens @ Cincinnati Beng Chase Brown - Rushing Yds      Chase Brown Under      43.5 (-114) -> 41.5 (-113)  pin O/U 43.5/43.5  lim 250  6 chg
+   Buffalo Bills @ Miami Dolphins     Ray Davis - Rushing Yds        Ray Davis Over         12.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Miami Dolphins     Ray Davis - Rushing Yds        Ray Davis Under        12.5 (-114) -> 13.5 (-114)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (1)
-   New Orleans Saints @ Atlanta Falco Chris Olave - Total Receptions Chris Olave Under      5.5 (-114) -> 5.5 (-130)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (3)
+   Baltimore Ravens @ Cincinnati Beng Most Rushing Yards             Chase Brown            0 (220) -> 0 (220)  pin O/U None/None  lim None  21 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (310) -> 0 (360)  pin O/U None/None  lim None  10 chg
+   Baltimore Ravens @ Cincinnati Beng Game Specials - Rushing        Chase Brown to record  0 (250) -> 0 (280)  pin O/U None/None  lim None  8 chg
 
-## RETRACED (553)
+## RETRACED (563)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
