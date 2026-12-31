@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2026-12-31 10:32 UTC by `methods.py` from 112 graded games. No Claude session.
+Generated 2026-12-31 12:33 UTC by `methods.py` from 112 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -148,70 +148,70 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
+| LEAD | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers ML +108 | `pin_move` 42-23 (+12.0%) | money_level, justin_quiet_money, justin_quiet_money+pin, rlm_ratio, pin_holding, pin_rlm, old_strong, fade_public_85_100, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | LEAD | 2027-01-01T00:30 | BAY@MIZ | Baylor Bears ML +125 | `pin_move` 42-23 (+12.0%) | justin_quiet_money, justin_fade+line+pin, justin_quiet_money+pin, justin_fade+line, rlm_quiet, rlm_ratio, pin_rlm, old_strong, fade_public_85_100, fade_public_65, follow_move, consensus_gap, sharp_gap, money_moving | yes |
-| LEAD | 2027-01-01T17:00 | IOWA@ND | Iowa Hawkeyes ML +330 | `pin_move` 42-23 (+12.0%) | pin_rlm, fade_public_85_100, fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
+| LEAD | 2027-01-01T17:00 | IOWA@ND | Iowa Hawkeyes ML +315 | `pin_move` 42-23 (+12.0%) | justin_quiet_money, justin_fade+line+pin, justin_quiet_money+pin, justin_fade+line, rlm_quiet, rlm_ratio, pin_rlm, old_strong, fade_public_85_100, fade_public_65, follow_move, consensus_gap, sharp_gap, money_moving | yes |
 | LEAD | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons ML +132 | `pin_move` 42-23 (+12.0%) | fade_public_75_84, justin_quiet_money, justin_fade+line+pin, justin_quiet_money+pin, justin_fade+line, rlm_quiet, rlm_ratio, pin_rlm, old_strong, fade_public_65, follow_move, sharp_gap, money_moving | yes |
-| LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers ML +116 | `pin_move` 42-23 (+12.0%) | justin_quiet_money, justin_quiet_money+pin, rlm_ratio, pin_rlm, old_strong, fade_public_85_100, fade_public_65, follow_move, sharp_gap, money_moving | yes |
+| LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers ML +125 | `pin_move` 42-23 (+12.0%) | justin_quiet_money, justin_quiet_money+pin, rlm_ratio, pin_rlm, old_strong, fade_public_85_100, fade_public_65, follow_move, consensus_gap, sharp_gap, money_moving | yes |
 | LEAD | 2027-01-02T20:30 | MEM@LT | Memphis Tigers ML -450 | `pin_move` 42-23 (+12.0%) | money_level, with_public_85_100, pin_holding, public_65, public_75, follow_move | yes |
-| LEAD | 2026-12-31T19:00 | SMU@UCLA | UCLA Bruins -9.5 (-115) | `consensus_gap` 24-15 (+14.8%) | money_level, follow_move, sharp_gap, money_moving, with_public_60_64 | yes |
-| LEAD | 2027-01-01T17:00 | IOWA@ND | Iowa Hawkeyes +10.5 (-116) | `consensus_gap` 24-15 (+14.8%) | pin_move, with_public_50_59, pin_value | yes |
-| LEAD | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-120) | `consensus_gap` 24-15 (+14.8%) | sharp_gap, money_moving, fade_public_50_59 | yes |
+| LEAD | 2026-12-31T19:00 | SMU@UCLA | UCLA Bruins -9.5 (-120) | `consensus_gap` 24-15 (+14.8%) | money_level, follow_move, sharp_gap, money_moving, with_public_50_59 | yes |
+| LEAD | 2027-01-01T17:00 | IOWA@ND | Iowa Hawkeyes +10.5 (-120) | `consensus_gap` 24-15 (+14.8%) | pin_move, with_public_50_59, pin_value | yes |
+| LEAD | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-120) | `consensus_gap` 24-15 (+14.8%) | fade_public_50_59 | yes |
 | LEAD | 2027-01-03T00:30 | ISU@LSU | LSU Tigers -6.5 (-114) | `consensus_gap` 24-15 (+14.8%) | money_level, sharp_gap, money_moving, public_75, with_public_75_84, public_65 | yes |
-| COOLING | 2026-12-31T17:00 | FLA@NEB | Florida Gators -2.5 (-112) | `money_level` 60-48 (+6.0%) | public_65, with_public_65_74 | yes |
-| COOLING | 2026-12-31T20:45 | USC@MISS | Ole Miss Rebels -3.5 (-104) | `money_level` 60-48 (+6.0%) | follow_move, sharp_gap, money_moving, with_public_60_64 | yes |
-| COOLING | 2027-01-01T00:30 | BAY@MIZ | Missouri Tigers -2.5 (-120) | `money_level` 60-48 (+6.0%) | public_75, with_public_75_84, public_65, pin_value | yes |
-| COOLING | 2027-01-01T17:00 | IOWA@ND | Notre Dame Fighting Irish -10.5 (-104) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, fade_public_50_59, money_delta | yes |
-| COOLING | 2027-01-01T21:00 | BYU@UGA | BYU Cougars +17.5 (-112) | `money_level` 60-48 (+6.0%) | with_public_50_59 | yes |
-| COOLING | 2027-01-02T01:00 | TEX@WF | Texas Longhorns -3.5 (-104) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, fade_public_65, fade_public_75_84, money_delta | yes |
-| COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners -2.5 (-112) | `money_level` 60-48 (+6.0%) | public_75, with_public_75_84, public_65 | yes |
+| COOLING | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers +2.5 (-108) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, fade_public_65_74, fade_public_65, money_delta | yes |
+| COOLING | 2026-12-31T20:45 | USC@MISS | Ole Miss Rebels -3.5 (-110) | `money_level` 60-48 (+6.0%) | follow_move, sharp_gap, money_moving, with_public_50_59 | yes |
+| COOLING | 2027-01-01T00:30 | BAY@MIZ | Missouri Tigers -2.5 (-120) | `money_level` 60-48 (+6.0%) | public_65, with_public_65_74, pin_value | yes |
+| COOLING | 2027-01-01T17:00 | IOWA@ND | Notre Dame Fighting Irish -10.5 (-100) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, fade_public_50_59, money_delta | yes |
+| COOLING | 2027-01-01T21:00 | BYU@UGA | BYU Cougars +17.5 (-112) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, with_public_50_59 | yes |
+| COOLING | 2027-01-02T01:00 | TEX@WF | Texas Longhorns -3.5 (-104) | `money_level` 60-48 (+6.0%) | sharp_gap, money_moving, fade_public_65_74, fade_public_65, money_delta | yes |
+| COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners -2.5 (-115) | `money_level` 60-48 (+6.0%) | public_75, with_public_75_84, public_65 | yes |
 | COOLING | 2027-01-02T20:30 | MEM@LT | Memphis Tigers -10.5 (-112) | `money_level` 60-48 (+6.0%) | follow_move, pin_move, sharp_gap, money_moving, with_public_50_59, pin_holding | yes |
-| COOLING | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison -10.5 (-100) | `money_level` 60-48 (+6.0%) | pin_move, with_public_50_59, pin_holding, pin_holding+good_number | yes |
-| LEAD | 2027-01-01T00:30 | BAY@MIZ | Baylor Bears +2.5 (-100) | `follow_move` 50-40 (+5.7%) | pin_move, sharp_gap, money_moving, old_strong, fade_public_65, pin_rlm, rlm_quiet, justin_fade+line+pin, justin_fade+line, justin_quiet_money+pin, justin_quiet_money, fade_public_75_84, rlm_ratio, money_delta | yes |
+| COOLING | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison -10.5 (-100) | `money_level` 60-48 (+6.0%) | pin_move, sharp_gap, money_moving, with_public_50_59, pin_holding, pin_holding+good_number | yes |
+| LEAD | 2027-01-01T00:30 | BAY@MIZ | Baylor Bears +2.5 (-100) | `follow_move` 50-40 (+5.7%) | pin_move, sharp_gap, money_moving, fade_public_65_74, old_strong, fade_public_65, pin_rlm, rlm_quiet, justin_fade+line+pin, justin_fade+line, justin_quiet_money+pin, justin_quiet_money, rlm_ratio, money_delta | yes |
 | LEAD | 2027-01-01T21:00 | BYU@UGA | Georgia Bulldogs -17.5 (-108) | `follow_move` 50-40 (+5.7%) | rlm_quiet, fade_public_50_59, money_delta | yes |
-| LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers +2.5 (-110) | `follow_move` 50-40 (+5.7%) | pin_move, sharp_gap, money_moving, old_strong, fade_public_65, pin_rlm, rlm_quiet, justin_fade+line+pin, justin_fade+line, justin_quiet_money+pin, justin_quiet_money, fade_public_75_84, pin_holding, pin_holding+good_number, rlm_ratio | yes |
+| LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers +2.5 (-105) | `follow_move` 50-40 (+5.7%) | pin_move, sharp_gap, money_moving, old_strong, fade_public_65, pin_rlm, rlm_quiet, justin_fade+line+pin, justin_fade+line, justin_quiet_money+pin, justin_quiet_money, fade_public_75_84, pin_holding, pin_holding+good_number, rlm_ratio | yes |
 | LEAD | 2027-01-03T00:30 | ISU@LSU | Iowa State Cyclones +6.5 (-106) | `follow_move` 50-40 (+5.7%) | fade_public_65, rlm_quiet, justin_fade+line, fade_public_75_84, money_delta | yes |
-| COOLING | 2026-12-31T17:00 | FLA@NEB | Florida Gators ML -128 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75, consensus_gap | yes |
-| COOLING | 2026-12-31T19:00 | SMU@UCLA | UCLA Bruins ML -385 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75, follow_move | yes |
-| COOLING | 2026-12-31T20:45 | USC@MISS | Ole Miss Rebels ML -172 | `money_level` 79-30 (+2.9%) | with_public_65_74, public_65, follow_move, sharp_gap, money_moving | yes |
+| COOLING | 2026-12-31T19:00 | SMU@UCLA | UCLA Bruins ML -430 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75, follow_move | yes |
+| COOLING | 2026-12-31T20:45 | USC@MISS | Ole Miss Rebels ML -184 | `money_level` 79-30 (+2.9%) | with_public_65_74, public_65, follow_move, sharp_gap, money_moving | yes |
 | COOLING | 2027-01-01T00:30 | BAY@MIZ | Missouri Tigers ML -150 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75 | yes |
-| COOLING | 2027-01-01T17:00 | IOWA@ND | Notre Dame Fighting Irish ML -430 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75, follow_move | yes |
+| COOLING | 2027-01-01T17:00 | IOWA@ND | Notre Dame Fighting Irish ML -410 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75 | yes |
 | COOLING | 2027-01-01T21:00 | BYU@UGA | Georgia Bulldogs ML -1050 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75 | yes |
 | COOLING | 2027-01-02T01:00 | TEX@WF | Texas Longhorns ML -160 | `money_level` 79-30 (+2.9%) | public_65, public_75, with_public_75_84, consensus_gap | yes |
+| COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -150 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75 | yes |
 | COOLING | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats ML +290 | `money_level` 79-30 (+2.9%) | justin_quiet_money, rlm_ratio, fade_public_85_100, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | COOLING | 2027-01-03T00:30 | ISU@LSU | LSU Tigers ML -245 | `money_level` 79-30 (+2.9%) | with_public_85_100, public_65, public_75, consensus_gap | yes |
-| LEAD | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers +2.5 (-108) | `sharp_gap` 59-52 (+1.2%) | money_moving, fade_public_65_74, fade_public_65, money_delta | yes |
-| LEAD | 2026-12-31T17:00 | FLA@NEB | Over 47.5 (-110) | `money_level` 59-53 (+0.7%) | with_public_60_64, follow_move | yes |
-| LEAD | 2026-12-31T19:00 | SMU@UCLA | Over 49.5 (-100) | `money_level` 59-53 (+0.7%) | with_public_60_64, money_moving, sharp_gap | yes |
-| LEAD | 2026-12-31T20:45 | USC@MISS | Over 68.5 (-110) | `money_level` 59-53 (+0.7%) | fade_public_50_59, justin_quiet_money, rlm_ratio, money_moving, sharp_gap, follow_move, money_delta | yes |
+| LEAD | 2026-12-31T17:00 | FLA@NEB | Over 47.5 (-110) | `money_level` 59-53 (+0.7%) | public_65, with_public_65_74, follow_move | yes |
+| LEAD | 2026-12-31T19:00 | SMU@UCLA | Over 49.5 (-100) | `money_level` 59-53 (+0.7%) | with_public_60_64 | yes |
+| LEAD | 2026-12-31T20:45 | USC@MISS | Over 68.5 (-114) | `money_level` 59-53 (+0.7%) | fade_public_50_59, justin_quiet_money, rlm_ratio, money_moving, sharp_gap, follow_move, money_delta | yes |
 | LEAD | 2027-01-01T00:30 | BAY@MIZ | Over 43.5 (-100) | `money_level` 59-53 (+0.7%) | public_65, with_public_75_84, public_75, money_moving, sharp_gap | yes |
 | LEAD | 2027-01-01T17:00 | IOWA@ND | Over 44.5 (-104) | `money_level` 59-53 (+0.7%) | public_65, with_public_65_74, money_moving, sharp_gap, pin_move, follow_move | yes |
 | LEAD | 2027-01-01T21:00 | BYU@UGA | Over 49.5 (-116) | `money_level` 59-53 (+0.7%) | with_public_60_64, money_moving, sharp_gap, follow_move | yes |
-| LEAD | 2027-01-02T01:00 | TEX@WF | Under 43.5 (-106) | `money_level` 59-53 (+0.7%) | fade_public_50_59, pin_holding, justin_quiet_money, justin_quiet_money+pin, rlm_ratio, money_moving, sharp_gap, pin_move, follow_move, money_delta | yes |
+| LEAD | 2027-01-02T01:00 | TEX@WF | Under 43.5 (-106) | `money_level` 59-53 (+0.7%) | pin_holding, fade_public_60_64, justin_quiet_money, justin_quiet_money+pin, old_strong, rlm_ratio, pin_rlm, money_moving, sharp_gap, pin_move, follow_move, money_delta | yes |
 | LEAD | 2027-01-02T17:00 | OU@WIS | Over 38.5 (-106) | `money_level` 59-53 (+0.7%) | public_65, public_75, with_public_85_100, pin_holding, pin_holding+good_number, money_moving, sharp_gap, pin_move, follow_move | yes |
 | LEAD | 2027-01-02T20:30 | MEM@LT | Over 55.5 (-114) | `money_level` 59-53 (+0.7%) | fade_public_50_59, money_moving, pin_value, sharp_gap, money_delta | yes |
 | LEAD | 2027-01-02T21:30 | OHIO@NDSU | Over 44.5 (-110) | `money_level` 59-53 (+0.7%) | public_65, with_public_75_84, public_75, money_moving, sharp_gap, follow_move | yes |
 | LEAD | 2027-01-03T00:30 | ISU@LSU | Over 52.5 (-114) | `money_level` 59-53 (+0.7%) | with_public_50_59, money_moving, sharp_gap, follow_move | yes |
 | TRIAL | 2027-01-01T17:00 | IOWA@ND | Under 44.5 (-116) | `mined_bigger_bets_other_side` 4-1 (+53.3%) | fade_public_65_74, consensus_gap, fade_public_65, pin_value, money_delta | yes |
-| TRIAL | 2027-01-02T01:00 | TEX@WF | Over 43.5 (-114) | `mined_bigger_bets_other_side` 4-1 (+53.3%) | with_public_50_59, pin_value | yes |
+| TRIAL | 2027-01-02T01:00 | TEX@WF | Over 43.5 (-114) | `mined_bigger_bets_other_side` 4-1 (+53.3%) | with_public_60_64, pin_value | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Under 55.5 (-106) | `mined_bigger_bets_other_side` 4-1 (+53.3%) | pin_holding, with_public_50_59, pin_move, follow_move | yes |
-| TRIAL | 2026-12-31T17:00 | FLA@NEB | Nebraska Cornhuskers ML +106 | `justin_quiet_money` 2-0 (+106.6%) | justin_fade+line, rlm_quiet, rlm_ratio, fade_public_85_100, fade_public_65, follow_move, money_delta, sharp_gap, money_moving | yes |
 | TRIAL | 2027-01-01T21:00 | BYU@UGA | BYU Cougars ML +660 | `justin_quiet_money` 2-0 (+106.6%) | justin_fade+line, rlm_quiet, rlm_ratio, fade_public_85_100, fade_public_65, follow_move, consensus_gap, sharp_gap, money_moving | yes |
-| TRIAL | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -140 | `with_public_85_100` 4-0 (+22.5%) | public_65, public_75, consensus_gap | yes |
+| TRIAL | 2026-12-31T17:00 | FLA@NEB | Florida Gators ML -130 | `with_public_85_100` 4-0 (+22.5%) | public_65, public_75, consensus_gap | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison ML -375 | `with_public_85_100` 4-0 (+22.5%) | public_65, public_75, consensus_gap | yes |
-| TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs +9.5 (-105) | `fade_public_60_64` 1-0 (+90.9%) | money_delta | yes |
-| TRIAL | 2026-12-31T20:45 | USC@MISS | USC Trojans +3.5 (-116) | `fade_public_60_64` 1-0 (+90.9%) | money_delta | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Under 52.5 (-106) | `fade_public_50_59` 2-1 (+29.0%) | - | yes |
+| TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs +9.5 (-100) | `fade_public_50_59` 3-3 (-3.8%) | money_delta | yes |
+| TRIAL | 2026-12-31T20:45 | USC@MISS | USC Trojans +3.5 (-110) | `fade_public_50_59` 3-3 (-3.8%) | money_delta | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Louisiana Tech Bulldogs +10.5 (-108) | `fade_public_50_59` 3-3 (-3.8%) | pin_value | yes |
-| TRIAL | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons +3.5 (-116) | `public_75` 0-0 | with_public_75_84, public_65 | yes |
-| TRIAL | 2027-01-02T17:00 | OU@WIS | Under 38.5 (-114) | `fade_public_85_100` 0-0 | fade_public_65, money_delta | yes |
-| TRIAL | 2026-12-31T20:45 | USC@MISS | USC Trojans ML +142 | `fade_public_65_74` 0-0 | fade_public_65 | yes |
+| TRIAL | 2027-01-02T17:00 | OU@WIS | Under 38.5 (-114) | `fade_public_85_100` 0-0 | fade_public_65 | yes |
+| TRIAL | 2026-12-31T20:45 | USC@MISS | USC Trojans ML +152 | `fade_public_65_74` 0-0 | fade_public_65 | yes |
 | TRIAL | 2027-01-01T00:30 | BAY@MIZ | Under 43.5 (-120) | `fade_public_75_84` 0-0 | justin_fade+line+pin, justin_fade+line, rlm_quiet, consensus_gap, fade_public_65, old_strong, pin_value, pin_move, follow_move | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | Under 44.5 (-110) | `fade_public_75_84` 0-0 | fade_public_65 | yes |
-| TRIAL | 2026-12-31T20:45 | USC@MISS | Under 68.5 (-110) | `with_public_50_59` 1-2 (-34.6%) | - | yes |
-| TRIAL | 2026-12-31T19:00 | SMU@UCLA | Under 49.5 (-120) | `justin_fade+line` 0-1 (-100.0%) | rlm_quiet, fade_public_60_64, consensus_gap, follow_move, money_delta | yes |
-| TRIAL | 2026-12-31T17:00 | FLA@NEB | Under 47.5 (-110) | `fade_public_60_64` 1-3 (-51.2%) | pin_value, money_delta | yes |
+| TRIAL | 2026-12-31T20:45 | USC@MISS | Under 68.5 (-106) | `with_public_50_59` 1-2 (-34.6%) | - | yes |
+| TRIAL | 2026-12-31T17:00 | FLA@NEB | Florida Gators -2.5 (-112) | `public_65` 0-1 (-100.0%) | with_public_65_74 | yes |
+| TRIAL | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons +3.5 (-116) | `public_65` 0-1 (-100.0%) | with_public_65_74 | yes |
+| TRIAL | 2026-12-31T17:00 | FLA@NEB | Under 47.5 (-110) | `fade_public_65_74` 0-1 (-100.0%) | fade_public_65, money_moving, pin_value, sharp_gap, money_delta | yes |
+| TRIAL | 2026-12-31T19:00 | SMU@UCLA | Under 49.5 (-120) | `fade_public_60_64` 1-3 (-51.2%) | consensus_gap, justin_quiet_money, rlm_ratio, money_moving, sharp_gap, follow_move, money_delta | yes |
 | TRIAL | 2027-01-01T21:00 | BYU@UGA | Under 49.5 (-104) | `fade_public_60_64` 1-3 (-51.2%) | - | yes |
-| TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs ML +300 | `fade_public_85_100` 0-4 (-100.0%) | fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
+| TRIAL | 2026-12-31T19:00 | SMU@UCLA | SMU Mustangs ML +330 | `fade_public_85_100` 0-4 (-100.0%) | fade_public_65, consensus_gap, sharp_gap, money_moving | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Louisiana Tech Bulldogs ML +340 | `fade_public_85_100` 0-4 (-100.0%) | fade_public_65, consensus_gap, money_delta, sharp_gap, money_moving | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Iowa State Cyclones ML +198 | `fade_public_85_100` 0-4 (-100.0%) | fade_public_65, money_delta, sharp_gap, money_moving | yes |
 
