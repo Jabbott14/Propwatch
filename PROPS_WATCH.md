@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2026-12-31T14:39Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2026-12-31T15:48Z by `props.py` in GitHub Actions. No Claude session.
 
 14403 FanDuel prop/period markets tracked this week; 166 joined to a Pinnacle number.
 
@@ -20,14 +20,18 @@ Generated 2026-12-31T14:39Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (2)
-   Washington Commanders @ Jacksonvil 2nd Half Spread                Washington Commanders  3.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  9 chg
-   Washington Commanders @ Jacksonvil 2nd Half Spread                Jacksonville Jaguars   -3.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  9 chg
+## MOVING (6)
+   Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Over  58.5 (-115) -> 58.5 (-114)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro Quinshon Judkins - Rushing + R Quinshon Judkins Under 58.5 (-113) -> 58.5 (-114)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro Jonathan Taylor - Rushing + Re Jonathan Taylor Over   76.5 (-115) -> 77.5 (-114)  pin O/U None/None  lim None  5 chg
+   Indianapolis Colts @ Cleveland Bro Jonathan Taylor - Rushing + Re Jonathan Taylor Under  76.5 (-113) -> 77.5 (-114)  pin O/U None/None  lim None  5 chg
+   Indianapolis Colts @ Cleveland Bro Shedeur Sanders - Passing Yds  Shedeur Sanders Over   211.5 (-114) -> 219.5 (-114)  pin O/U None/None  lim None  3 chg
+   Indianapolis Colts @ Cleveland Bro Shedeur Sanders - Passing Yds  Shedeur Sanders Under  211.5 (-114) -> 219.5 (-114)  pin O/U None/None  lim None  3 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
 
-## RETRACED (563)
+## RETRACED (565)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Arizona Cardinals @ New Orleans Sa Spread                         Arizona Cardinals      6.5 (-115) -> 24.5 (700)  pin O/U None/None  lim None  64 chg
