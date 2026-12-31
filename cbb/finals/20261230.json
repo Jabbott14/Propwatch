@@ -571,6 +571,19 @@
   "neutral": false,
   "ot": false
  },
+ "401927749": {
+  "as": 73,
+  "away": "East Carolina Pirates",
+  "away_abbr": "ECU",
+  "date": "2026-12-31T02:30Z",
+  "h1a": 34,
+  "h1h": 43,
+  "home": "Memphis Tigers",
+  "home_abbr": "MEM",
+  "hs": 89,
+  "neutral": false,
+  "ot": false
+ },
  "401927750": {
   "as": 59,
   "away": "Temple Owls",
@@ -607,6 +620,19 @@
   "home": "Western Illinois Leathernecks",
   "home_abbr": "WIU",
   "hs": 104,
+  "neutral": false,
+  "ot": false
+ },
+ "401929195": {
+  "as": 50,
+  "away": "Western Oregon Wolves",
+  "away_abbr": "WORU",
+  "date": "2026-12-31T03:00Z",
+  "h1a": 26,
+  "h1h": 62,
+  "home": "Oregon State Beavers",
+  "home_abbr": "ORST",
+  "hs": 109,
   "neutral": false,
   "ot": false
  },
