@@ -1,16 +1,46 @@
 {
- "generated": "2026-12-31T12:30Z",
- "markets_tracked": 14339,
+ "generated": "2026-12-31T13:37Z",
+ "markets_tracked": 14403,
  "pinnacle_joined": 166,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 4,
+  "MOVING": 6,
   "HELD, JUICE DRIFTING": 3,
   "RETRACED": 563
  },
  "buckets": {
   "PIN LEADING": [],
   "MOVING": [
+   {
+    "game": "Washington Commanders @ Jacksonville Jaguars",
+    "market": "2nd Half Spread",
+    "runner": "Washington Commanders",
+    "open": 3.5,
+    "open_odds": -110,
+    "now": 3.5,
+    "now_odds": -125,
+    "changes": 9,
+    "first": "2026-12-28T2108Z",
+    "last": "2026-12-31T1229Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Washington Commanders @ Jacksonville Jaguars",
+    "market": "2nd Half Spread",
+    "runner": "Jacksonville Jaguars",
+    "open": -3.5,
+    "open_odds": -110,
+    "now": -3.5,
+    "now_odds": 105,
+    "changes": 9,
+    "first": "2026-12-28T2108Z",
+    "last": "2026-12-31T1229Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
    {
     "game": "Baltimore Ravens @ Cincinnati Bengals",
     "market": "Chase Brown - Rushing Yds",
