@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T15:32:52.919882+00:00",
+ "fetched": "2026-12-31T17:19:53.712652+00:00",
  "n": 800,
  "rows": [
   {
@@ -804,6 +804,30 @@
   },
   {
    "team": "Carolina Panthers",
+   "player": "Tre'von Moehrig",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Moehrig recorded eight tackles (five solo) and two pass defenses (including one interception) in the Panthers' 16-6 win over the Steelers in Week 16.",
+   "date": "2026-12-31T16:12Z"
+  },
+  {
+   "team": "Carolina Panthers",
+   "player": "Mike Jackson",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Jackson recorded three tackles (two solo) and two interceptions during Carolina's 16-6 win over Pittsburgh in Week 16.",
+   "date": "2026-12-31T16:09Z"
+  },
+  {
+   "team": "Carolina Panthers",
+   "player": "Devin Lloyd",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Lloyd tallied 10 tackles (two solo) and three pass defenses (including one interception) during the Panthers' 16-6 win over the Steelers in Week 16.",
+   "date": "2026-12-31T16:04Z"
+  },
+  {
+   "team": "Carolina Panthers",
    "player": "Ikem Ekwonu",
    "pos": "OT",
    "status": "Active",
@@ -964,14 +988,6 @@
   },
   {
    "team": "Carolina Panthers",
-   "player": "Devin Lloyd",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Lloyd (groin) does not carry an injury designation for Sunday's game against the Steelers.",
-   "date": "2026-12-25T23:00Z"
-  },
-  {
-   "team": "Carolina Panthers",
    "player": "Kenny Pickett",
    "pos": "QB",
    "status": "Active",
@@ -987,20 +1003,20 @@
    "date": "2026-12-20T00:55Z"
   },
   {
-   "team": "Carolina Panthers",
-   "player": "Derrick Brown",
-   "pos": "DT",
+   "team": "Chicago Bears",
+   "player": "Cam Lewis",
+   "pos": "CB",
    "status": "Active",
-   "detail": "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.",
-   "date": "2026-12-18T22:17Z"
+   "detail": "Lewis registered six tackles (three solo) and two pass defenses (including an interception) during the Bears' 21-19 win over the Packers on Christmas Day.",
+   "date": "2026-12-31T15:39Z"
   },
   {
-   "team": "Carolina Panthers",
-   "player": "Xavier Legette",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
-   "date": "2026-12-17T17:28Z"
+   "team": "Chicago Bears",
+   "player": "Jeffery Simmons",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Simmons recorded nine tackles (two solo), including 1.0 sacks, during the Bears' 21-19 win over the Packers on Christmas Day.",
+   "date": "2026-12-31T15:35Z"
   },
   {
    "team": "Chicago Bears",
@@ -1187,27 +1203,19 @@
    "date": "2026-12-25T22:10Z"
   },
   {
-   "team": "Chicago Bears",
-   "player": "Logan Jones",
-   "pos": "C",
+   "team": "Cincinnati Bengals",
+   "player": "Joe Flacco",
+   "pos": "QB",
    "status": "Active",
-   "detail": "Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports.",
-   "date": "2026-12-25T18:04Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Zavier Scott",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "Scott (thumb) has been ruled out for Friday's game against the Packers.",
-   "date": "2026-12-24T21:43Z"
+   "detail": "Flacco played the Bengals' final seven offensive snaps of Saturday's 41-23 win over the Colts, completing his lone pass attempt for seven yards while adding four yards on two carries.",
+   "date": "2026-12-31T15:45Z"
   },
   {
    "team": "Cincinnati Bengals",
    "player": "Joe Burrow",
    "pos": "QB",
    "status": "Active",
-   "detail": "A win over the Ravens on Thursday would clinch the AFC North division for the Bengals, and in that scenario, Ian Rapoport of NFL Network believes that Burrow could be rested for Week 18 against the Browns.",
+   "detail": "Burrow could be a candidate to receive rest in Week 18 versus the Browns if the Bengals are able to clinch the AFC North with a win over the Ravens on Thursday, Ian Rapoport of NFL Network opines.",
    "date": "2026-12-31T15:14Z"
   },
   {
@@ -1215,7 +1223,7 @@
    "player": "Dalton Risner",
    "pos": "G",
    "status": "Out",
-   "detail": "Risner was hospitalized Tuesday to treat an infection in his knee, Charlie Clifford of WLWT News 5 Cincinnati reports.",
+   "detail": "Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports.",
    "date": "2026-12-31T03:11Z"
   },
   {
@@ -1393,14 +1401,6 @@
    "status": "Active",
    "detail": "McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.",
    "date": "2026-12-27T18:22Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.",
-   "date": "2026-12-27T06:49Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1804,6 +1804,14 @@
   },
   {
    "team": "Denver Broncos",
+   "player": "Jordan Turner",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Turner recorded 10 tackles (six solo) and one forced fumble during the Broncos' 24-20 loss to the Bills on Christmas.",
+   "date": "2026-12-31T16:28Z"
+  },
+  {
+   "team": "Denver Broncos",
    "player": "Sai'vion Jones",
    "pos": "DE",
    "status": "Injured Reserve",
@@ -1993,14 +2001,6 @@
    "status": "Active",
    "detail": "McGlinchey (ankle) is active for Friday's game against the Bills.",
    "date": "2026-12-25T20:20Z"
-  },
-  {
-   "team": "Denver Broncos",
-   "player": "Malcolm Roach",
-   "pos": "DT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-25T20:15Z"
   },
   {
    "team": "Detroit Lions",
@@ -2204,6 +2204,22 @@
   },
   {
    "team": "Green Bay Packers",
+   "player": "Micah Parsons",
+   "pos": "DE",
+   "status": "Active",
+   "detail": "Parsons recorded six tackles (three solo), including 2.0 sacks, and a forced fumble during Green Bay's 21-19 loss to Chicago on Christmas Day.",
+   "date": "2026-12-31T16:38Z"
+  },
+  {
+   "team": "Green Bay Packers",
+   "player": "Evan Williams",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Williams recorded 11 tackles (six solo), including 1.0 sacks, during the Packers' 21-19 loss to the Bears on Christmas Day.",
+   "date": "2026-12-31T16:34Z"
+  },
+  {
+   "team": "Green Bay Packers",
    "player": "Aaron Banks",
    "pos": "G",
    "status": "Injured Reserve",
@@ -2385,22 +2401,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-21T17:16Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Karl Brooks",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Packers placed Brooks (knee) on injured reserve Saturday.",
-   "date": "2026-12-20T00:50Z"
-  },
-  {
-   "team": "Green Bay Packers",
-   "player": "Micah Parsons",
-   "pos": "DE",
-   "status": "Active",
-   "detail": "Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.",
-   "date": "2026-12-19T01:32Z"
   },
   {
    "team": "Houston Texans",
@@ -2604,6 +2604,22 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Bryce Boettcher",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Boettcher recorded 10 tackles (five solo) during the Colts' 41-23 loss to the Bengals in Week 16.",
+   "date": "2026-12-31T15:29Z"
+  },
+  {
+   "team": "Indianapolis Colts",
+   "player": "West Weeks",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Weeks recorded 11 tackles (four solo) during the Colts' 41-23 loss to the Bengals in Week 16.",
+   "date": "2026-12-31T15:25Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Bernhard Raimann",
    "pos": "OT",
    "status": "Injured Reserve",
@@ -2785,22 +2801,6 @@
    "status": "Injured Reserve",
    "detail": "The Colts placed Allen (hamstring) on injured reserve Tuesday.",
    "date": "2026-12-22T19:32Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Grover Stewart",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Colts placed Stewart (calf) on injured reserve Tuesday.",
-   "date": "2026-12-22T19:24Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Alec Pierce",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "detail": "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",
-   "date": "2026-12-22T16:45Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Justin Fields",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Fields was listed as a full participant at Wednesday's practice after sitting out Tuesday's session due to a personal matter.",
+   "date": "2026-12-31T15:39Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Ashton Gillotte",
    "pos": "DE",
    "status": "Active",
@@ -3193,14 +3201,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-27T20:08Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Bryson Eason",
-   "pos": "DT",
-   "status": "Active",
-   "detail": "Eason (illness) was a full participant in Kansas City's practice Wednesday.",
-   "date": "2026-12-24T01:12Z"
   },
   {
    "team": "Las Vegas Raiders",
@@ -3407,8 +3407,8 @@
    "player": "RJ Mickens",
    "pos": "S",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T13:21Z"
+   "detail": "Mickens (shin) was not listed on Wednesday's injury report.",
+   "date": "2026-12-31T15:19Z"
   },
   {
    "team": "Los Angeles Chargers",
@@ -4204,6 +4204,14 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Kevin Byard",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Byard recorded 15 tackles (eight solo), including 1.0 sacks, and one fumble recovery during the Patriots' 34-0 loss to the Jets in Week 16.",
+   "date": "2026-12-31T16:20Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Cory Durden",
    "pos": "DT",
    "status": "Active",
@@ -4395,12 +4403,28 @@
    "date": "2026-12-27T20:33Z"
   },
   {
-   "team": "New England Patriots",
-   "player": "Christian Gonzalez",
-   "pos": "CB",
+   "team": "New Orleans Saints",
+   "player": "Danny Stutsman",
+   "pos": "LB",
    "status": "Active",
-   "detail": "Gonzalez (illness) is active for Sunday's game against the Jets.",
-   "date": "2026-12-27T17:06Z"
+   "detail": "Stutsman recorded 10 tackles (five solo) and a fumble recovery during the Saints' 41-16 win over the Cardinals in Week 16.",
+   "date": "2026-12-31T15:58Z"
+  },
+  {
+   "team": "New Orleans Saints",
+   "player": "Carl Granderson",
+   "pos": "DE",
+   "status": "Active",
+   "detail": "Granderson recorded seven tackles (five solo), including 1.0 sacks, during the Saints' 41-16 win over the Cardinals in Week 16.",
+   "date": "2026-12-31T15:53Z"
+  },
+  {
+   "team": "New Orleans Saints",
+   "player": "Julian Blackmon",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Blackmon recorded six tackles (five solo) and two interceptions during the Saints' 41-16 win over the Cardinals in Week 16.",
+   "date": "2026-12-31T15:45Z"
   },
   {
    "team": "New Orleans Saints",
@@ -4577,30 +4601,6 @@
    "status": "Active",
    "detail": "Sanker (hamstring) was a full practice participant Thursday.",
    "date": "2026-12-24T20:07Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Kaden Elliss",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Elliss (knee) was a full participant in Thursday's practice.",
-   "date": "2026-12-24T20:05Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Isaiah Stalbird",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-20T16:36Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Kelvin Banks Jr.",
-   "pos": "OT",
-   "status": "Active",
-   "detail": "Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.",
-   "date": "2026-12-19T02:12Z"
   },
   {
    "team": "New York Giants",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Bucky Irving",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports.",
+   "date": "2026-12-31T17:04Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Tykee Smith",
    "pos": "S",
    "status": "Active",
@@ -5833,14 +5841,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-30T21:57Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports.",
-   "date": "2026-12-30T21:34Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -6204,6 +6204,14 @@
   },
   {
    "team": "Washington Commanders",
+   "player": "Stefon Diggs",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports.",
+   "date": "2026-12-31T16:23Z"
+  },
+  {
+   "team": "Washington Commanders",
    "player": "Sonny Styles",
    "pos": "LB",
    "status": "Active",
@@ -6249,14 +6257,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-30T21:41Z"
-  },
-  {
-   "team": "Washington Commanders",
-   "player": "Stefon Diggs",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports.",
-   "date": "2026-12-30T19:25Z"
   },
   {
    "team": "Washington Commanders",

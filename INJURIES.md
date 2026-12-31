@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2026-12-31 15:32 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 17:19 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -35,16 +35,14 @@ Fetched 2026-12-31 15:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was listed as a limited participant in Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
 | Carolina Panthers | Damien Lewis | G | Doubtful | Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports. |
-| Carolina Panthers | Xavier Legette | WR | Injured Reserve | Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Darren Waller | TE | Questionable | Waller (knee) was deemed a limited participant in Wednesday's practice walkthrough. |
 | Carolina Panthers | Torricelli Simpkins III | G | Questionable | questionable |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
-| Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Chicago Bears | Sam Roush | TE | Questionable | Roush was a non-participant in practice Wednesday due to a kidney issue. |
 | Chicago Bears | Darnell Wright | OT | Questionable | questionable |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (Back) did not participate in Wednesday's practice. |
-| Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday to treat an infection in his knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
+| Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
 | Dallas Cowboys | Jonathan Mingo | WR | Out | Mingo is expected to have tendon surgery performed on his ankle next week, Todd Archer of ESPN.com reports. |
@@ -66,7 +64,6 @@ Fetched 2026-12-31 15:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Tank Dell | WR | Questionable | questionable |
 | Houston Texans | Marlin Klein | TE | Questionable | questionable |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
-| Indianapolis Colts | Alec Pierce | WR | Injured Reserve | Colts head coach Shane Steichen said Tuesday that Pierce (heel) is "progressing well" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports. |
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
 | Indianapolis Colts | Tanor Bortolini | C | Questionable | questionable |
 | Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) was listed as a limited participant at the Jaguars' walkthrough practice Tuesday. |
@@ -131,11 +128,11 @@ Fetched 2026-12-31 15:32 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Seattle Seahawks | Abraham Lucas | OT | Questionable | questionable |
 | Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |
-| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (ankle/personal) was absent from Wednesday's walkthrough, Brianna Dix of the Buccaneers' official site reports. |
+| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
 | Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports. |
-| Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports. |
+| Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. |
 | Washington Commanders | Treylon Burks | WR | Questionable | Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
 | Washington Commanders | Brandon Coleman | G | Questionable | questionable |
