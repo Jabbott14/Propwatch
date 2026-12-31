@@ -1,10 +1,10 @@
 # NFL injuries
 
-Fetched 2026-12-30 23:44 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2026-12-31 00:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
-- Arizona Cardinals: **Kedon Slovis** -- Questionable (questionable)
+- Arizona Cardinals: **Kedon Slovis** -- Questionable (Slovis (chest) was estimated as a non-participant for Wednesday's practice walkthrough, Darren Urban of the Cardinals' official site reports.)
 - Atlanta Falcons: **Michael Penix Jr.** -- Injured Reserve (Head coach Kevin Stefanski said Wednesday that it's "hard to say" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports.)
 - Baltimore Ravens: **Lamar Jackson** -- Injured Reserve (Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.)
 - Los Angeles Chargers: **Trey Lance** -- Injured Reserve (Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.)
@@ -20,7 +20,7 @@ Fetched 2026-12-30 23:44 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | team | player | pos | status | detail |
 |---|---|---|---|---|
 | Arizona Cardinals | Jon Gaines II | G | Injured Reserve | The Cardinals placed Gaines (ankle) on injured reserve Wednesday. |
-| Arizona Cardinals | Kedon Slovis | QB | Questionable | questionable |
+| Arizona Cardinals | Kedon Slovis | QB | Questionable | Slovis (chest) was estimated as a non-participant for Wednesday's practice walkthrough, Darren Urban of the Cardinals' official site reports. |
 | Arizona Cardinals | Trey McBride | TE | Questionable | McBride was limited at Wednesday's practice due to a knee injury, Darren Urban of the Cardinals&#39; official site reports. |
 | Arizona Cardinals | Jedrick Wills Jr. | OT | Questionable | questionable |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that it's "hard to say" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports. |
@@ -38,7 +38,7 @@ Fetched 2026-12-30 23:44 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Xavier Legette | WR | Injured Reserve | Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Carolina Panthers | Darren Waller | TE | Questionable | questionable |
-| Carolina Panthers | Ikem Ekwonu | OT | Questionable | questionable |
+| Carolina Panthers | Torricelli Simpkins III | G | Questionable | questionable |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) has been ruled out for Friday's game against the Packers. |
 | Chicago Bears | Sam Roush | TE | Questionable | Roush was a non-participant in practice Wednesday due to a kidney issue. |
@@ -111,7 +111,7 @@ Fetched 2026-12-30 23:44 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn. |
 | New York Jets | Josh Myers | C | Questionable | questionable |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
-| Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports. |
+| Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) didn't practice Wednesday. |
 | Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith didn't practice Wednesday due to a calf injury. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
