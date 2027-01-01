@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 12:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 15:51 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -86,6 +86,7 @@ Fetched 2027-01-01 12:00 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) is listed as questionable for Saturday's game against the Chiefs. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, Adam Grosbard of The Orange County Register reports. |
 | Los Angeles Rams | Colby Parkinson | TE | Questionable | Parkinson (hip) didn't practice Thursday, Greg Beacham of the Associated Press reports. |
+| Miami Dolphins | Jarrett Kingston | OT | Out | out |
 | Miami Dolphins | Malik Willis | QB | Injured Reserve | According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as "all encompassing" between the core and the groin, Travis Wingfield of the Dolphins' official site reports. |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps, IR) was a full participant in Wednesday's practice. |
 | Minnesota Vikings | DeeJay Dallas | RB | Questionable | questionable |

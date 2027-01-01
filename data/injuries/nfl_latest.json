@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T12:00:41.902307+00:00",
+ "fetched": "2027-01-01T15:51:53.859430+00:00",
  "n": 800,
  "rows": [
   {
@@ -1246,9 +1246,9 @@
    "team": "Cincinnati Bengals",
    "player": "Bryan Cook",
    "pos": "S",
-   "status": "Out",
-   "detail": "Cook is being evaluated for a possible concussion and is questionable to return to Thursday's Week 17 battle against Baltimore.",
-   "date": "2027-01-01T02:09Z"
+   "status": "Questionable",
+   "detail": "Cook (concussion) has been ruled out for the remainder of Thursday's matchup against the Ravens.",
+   "date": "2027-01-01T02:31Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -3804,6 +3804,22 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Jarrett Kingston",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "out",
+   "date": "2027-01-01T15:39Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Michael Taaffe",
+   "pos": "S",
+   "status": "Doubtful",
+   "detail": "doubtful",
+   "date": "2027-01-01T15:38Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Jonah Savaiinaea",
    "pos": "G",
    "status": "Active",
@@ -3873,14 +3889,6 @@
    "status": "Active",
    "detail": "Brooks finished Sunday's 22-20 loss to the Chargers with 10 tackles (three solo) and one pass defense.",
    "date": "2026-12-31T03:24Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Michael Taaffe",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T21:38Z"
   },
   {
    "team": "Miami Dolphins",
@@ -3993,14 +4001,6 @@
    "status": "Active",
    "detail": "Allen rushed seven times for 25 yards and a touchdown in Sunday's 22-20 loss to the Chargers.",
    "date": "2026-12-28T00:14Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Chris Bell",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-   "date": "2026-12-28T00:01Z"
   },
   {
    "team": "Minnesota Vikings",
