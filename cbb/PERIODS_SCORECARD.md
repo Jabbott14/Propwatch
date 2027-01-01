@@ -1,6 +1,6 @@
 # CBB period scorecard — halves and half team totals
 
-Generated 2027-01-01 07:25 UTC. 4902 graded period markets (428 had no unique final matched and are not graded).
+Generated 2027-01-01 17:39 UTC. 4902 graded period markets (428 had no unique final matched and are not graded).
 
 ## Read this first: fit vs forward
 
