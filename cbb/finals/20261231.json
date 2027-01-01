@@ -467,6 +467,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924727": {
+  "as": 66,
+  "away": "Cornell Big Red",
+  "away_abbr": "COR",
+  "date": "2027-01-01T01:00Z",
+  "h1a": 44,
+  "h1h": 57,
+  "home": "Gonzaga Bulldogs",
+  "home_abbr": "GONZ",
+  "hs": 112,
+  "neutral": false,
+  "ot": false
+ },
  "401926829": {
   "as": 73,
   "away": "Regent Regent Royals",
@@ -490,6 +503,19 @@
   "home": "Florida Atlantic Owls",
   "home_abbr": "FAU",
   "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401927753": {
+  "as": 78,
+  "away": "North Texas Mean Green",
+  "away_abbr": "UNT",
+  "date": "2027-01-01T01:00Z",
+  "h1a": 38,
+  "h1h": 42,
+  "home": "Wichita State Shockers",
+  "home_abbr": "WICH",
+  "hs": 80,
   "neutral": false,
   "ot": false
  },
