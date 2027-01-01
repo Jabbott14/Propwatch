@@ -4,19 +4,6 @@
    "files": [
     {
      "file": "nfl/graded/periods.json",
-     "old": 1114,
-     "new": 1135,
-     "changed": [],
-     "dropped": []
-    }
-   ],
-   "bad": 0,
-   "intended": null
-  },
-  {
-   "files": [
-    {
-     "file": "nfl/graded/periods.json",
      "old": 1135,
      "new": 1135,
      "changed": [],
@@ -629,6 +616,19 @@
     {
      "file": "nfl/graded/periods.json",
      "old": 1246,
+     "new": 1259,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "nfl/graded/periods.json",
+     "old": 1259,
      "new": 1259,
      "changed": [],
      "dropped": []
