@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T15:51:53.859430+00:00",
+ "fetched": "2027-01-01T17:01:36.219471+00:00",
  "n": 800,
  "rows": [
   {
@@ -1670,7 +1670,7 @@
    "team": "Dallas Cowboys",
    "player": "CeeDee Lamb",
    "pos": "WR",
-   "status": "Questionable",
+   "status": "Doubtful",
    "detail": "Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports.",
    "date": "2026-12-31T21:25Z"
   },
@@ -4807,8 +4807,8 @@
    "player": "Geno Smith",
    "pos": "QB",
    "status": "Questionable",
-   "detail": "Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports.",
-   "date": "2026-12-31T21:25Z"
+   "detail": "Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site.",
+   "date": "2027-01-01T16:25Z"
   },
   {
    "team": "New York Jets",

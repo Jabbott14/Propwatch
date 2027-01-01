@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2027-01-01 15:52 UTC by `methods.py` from 2164 graded games. No Claude session.
+Generated 2027-01-01 17:01 UTC by `methods.py` from 2164 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.

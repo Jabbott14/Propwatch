@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:52Z",
+ "generated": "2027-01-01T17:01Z",
  "graded_games": 116,
  "methods": [
   {
@@ -6753,33 +6753,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Iowa Hawkeyes ML +315",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:rlm_ratio",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_quiet_money+pin",
-    "moneyline:pin_holding",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:justin_fade+line",
-    "moneyline:rlm_quiet",
-    "moneyline:pin_holding+good_number",
-    "moneyline:justin_fade+line+pin+limit",
-    "moneyline:old_strong",
-    "moneyline:fade_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:pin_rlm",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "OU@WIS",
    "market": "moneyline",
@@ -6928,21 +6901,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "spread",
-   "side": "home",
-   "pick": "Notre Dame Fighting Irish -10.5 (-104)",
-   "methods": [
-    "spread:money_level",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:fade_public_50_59",
-    "spread:money_delta"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-01T21:00:00.000Z",
    "game": "BYU@UGA",
    "market": "spread",
@@ -7001,21 +6959,6 @@
     "spread:pin_holding+good_number"
    ],
    "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Notre Dame Fighting Irish ML -410",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:consensus_gap"
-   ],
-   "best_status": "COOLING"
   },
   {
    "kickoff": "2027-01-01T21:00:00.000Z",
@@ -7154,33 +7097,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "spread",
-   "side": "away",
-   "pick": "Iowa Hawkeyes +10.5 (-116)",
-   "methods": [
-    "spread:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 44.5 (-104)",
-   "methods": [
-    "total:public_65",
-    "total:with_public_65_74",
-    "total:pin_holding",
-    "total:money_level",
-    "total:pin_move",
-    "total:follow_move"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T21:00:00.000Z",
    "game": "BYU@UGA",
    "market": "total",
@@ -7281,23 +7197,6 @@
     "total:sharp_gap",
     "total:pin_move",
     "total:follow_move",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T17:00:00.000Z",
-   "game": "IOWA@ND",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 44.5 (-116)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:consensus_gap",
-    "total:fade_public_65",
-    "total:pin_value",
-    "total:money_moving",
-    "total:sharp_gap",
     "total:money_delta"
    ],
    "best_status": "TRIAL"

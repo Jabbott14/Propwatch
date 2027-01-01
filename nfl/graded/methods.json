@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:52Z",
+ "generated": "2027-01-01T17:01Z",
  "graded_games": 133,
  "methods": [
   {
@@ -6903,9 +6903,12 @@
    "methods": [
     "total:pin_move",
     "total:follow_move",
+    "total:rlm",
     "total:rlm_quiet",
     "total:old_strong",
-    "total:fade_public_50_59",
+    "total:fade_public_60_64",
+    "total:justin_fade+line",
+    "total:justin_fade+line+pin",
     "total:pin_holding",
     "total:pin_holding+good_number",
     "total:pin_value"
@@ -6989,10 +6992,7 @@
     "total:follow_move",
     "total:rlm",
     "total:rlm_quiet",
-    "total:sharp_gap",
     "total:old_strong",
-    "total:justin_quiet_money",
-    "total:justin_quiet_money+pin",
     "total:fade_public_60_64",
     "total:justin_fade+line",
     "total:justin_fade+line+pin",
@@ -7080,8 +7080,7 @@
    "pick": "Over 43.5 (-115)",
    "methods": [
     "total:sharp_gap",
-    "total:money_moving",
-    "total:with_public_50_59",
+    "total:with_public_60_64",
     "total:money_level"
    ],
    "best_status": "LEAD"
@@ -7414,25 +7413,16 @@
    "game": "Seattle Seahawks @ Carolina Panthers",
    "market": "spread",
    "side": "away",
-   "pick": "Seattle Seahawks -3.5 (-110)",
+   "pick": "Seattle Seahawks -3.5 (-115)",
    "methods": [
     "spread:sharp_gap",
-    "spread:fade_public_60_64"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-03T21:05:00.000Z",
-   "game": "Las Vegas Raiders @ Arizona Cardinals",
-   "market": "spread",
-   "side": "away",
-   "pick": "Las Vegas Raiders -5.5 (+100)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:with_public_75_84",
-    "spread:public_75",
-    "spread:public_65",
-    "spread:money_level"
+    "spread:pin_holding",
+    "spread:pin_holding+good_number",
+    "spread:fade_public_60_64",
+    "spread:pin_rlm",
+    "spread:pin_value",
+    "spread:money_level",
+    "spread:pin_move"
    ],
    "best_status": "LEAD"
   },
@@ -7469,7 +7459,7 @@
    "game": "Philadelphia Eagles @ San Francisco 49ers",
    "market": "spread",
    "side": "away",
-   "pick": "Philadelphia Eagles +16.5 (-110)",
+   "pick": "Philadelphia Eagles +16.5 (-115)",
    "methods": [
     "spread:sharp_gap",
     "spread:fade_public_65",
@@ -7520,8 +7510,6 @@
     "spread:fade_public_65_74",
     "spread:pin_holding",
     "spread:pin_holding+good_number",
-    "spread:pin_rlm",
-    "spread:money_moving",
     "spread:pin_move"
    ],
    "best_status": "LEAD"
@@ -7569,7 +7557,8 @@
     "moneyline:with_public_85_100",
     "moneyline:money_moving",
     "moneyline:follow_move",
-    "moneyline:pin_move"
+    "moneyline:pin_move",
+    "moneyline:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -7584,7 +7573,8 @@
     "moneyline:public_75",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
-    "moneyline:pin_move"
+    "moneyline:pin_move",
+    "moneyline:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -7593,7 +7583,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "moneyline",
    "side": "home",
-   "pick": "Dallas Cowboys ML -154",
+   "pick": "Dallas Cowboys ML -156",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -7612,8 +7602,7 @@
     "moneyline:money_level",
     "moneyline:public_75",
     "moneyline:public_65",
-    "moneyline:with_public_75_84",
-    "moneyline:sharp_gap"
+    "moneyline:with_public_75_84"
    ],
    "best_status": "LEAD"
   },
@@ -7639,7 +7628,7 @@
    "game": "Pittsburgh Steelers @ Tennessee Titans",
    "market": "moneyline",
    "side": "away",
-   "pick": "Pittsburgh Steelers ML -138",
+   "pick": "Pittsburgh Steelers ML -134",
    "methods": [
     "moneyline:money_level",
     "moneyline:pin_holding",
@@ -7657,7 +7646,7 @@
    "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
    "market": "moneyline",
    "side": "away",
-   "pick": "Los Angeles Rams ML -198",
+   "pick": "Los Angeles Rams ML -210",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7879,19 +7868,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-05T01:15:00.000Z",
-   "game": "Houston Texans @ Green Bay Packers",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 41.5 (-110)",
-   "methods": [
-    "total:money_moving",
-    "total:with_public_60_64",
-    "total:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Seattle Seahawks @ Carolina Panthers",
    "market": "total",
@@ -7924,10 +7900,33 @@
   },
   {
    "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "New Orleans Saints @ Atlanta Falcons",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Atlanta Falcons ML +114",
+   "methods": [
+    "moneyline:money_delta",
+    "moneyline:old_strong",
+    "moneyline:pin_holding",
+    "moneyline:fade_public_75_84",
+    "moneyline:justin_fade+line+pin",
+    "moneyline:pin_holding+good_number",
+    "moneyline:justin_fade+line",
+    "moneyline:money_moving",
+    "moneyline:follow_move",
+    "moneyline:rlm_quiet",
+    "moneyline:rlm",
+    "moneyline:pin_move",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Pittsburgh Steelers @ Tennessee Titans",
    "market": "moneyline",
    "side": "home",
-   "pick": "Tennessee Titans ML +118",
+   "pick": "Tennessee Titans ML +114",
    "methods": [
     "moneyline:money_delta",
     "moneyline:fade_public_65_74",
@@ -7985,7 +7984,7 @@
    "game": "New York Giants @ Dallas Cowboys",
    "market": "moneyline",
    "side": "away",
-   "pick": "New York Giants ML +130",
+   "pick": "New York Giants ML +132",
    "methods": [
     "moneyline:old_strong",
     "moneyline:justin_quiet_money",
@@ -7999,45 +7998,6 @@
     "moneyline:pin_move",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "New Orleans Saints @ Atlanta Falcons",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Atlanta Falcons ML +114",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:pin_holding",
-    "moneyline:fade_public_75_84",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:pin_holding+good_number",
-    "moneyline:justin_fade+line",
-    "moneyline:money_moving",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:pin_move",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Tampa Bay Buccaneers ML +166",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:justin_fade+line",
-    "moneyline:fade_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8096,19 +8056,6 @@
   },
   {
    "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Indianapolis Colts @ Cleveland Browns",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Indianapolis Colts ML +260",
-   "methods": [
-    "moneyline:pin_value",
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "New Orleans Saints @ Atlanta Falcons",
    "market": "spread",
    "side": "away",
@@ -8125,7 +8072,7 @@
    "game": "Seattle Seahawks @ Carolina Panthers",
    "market": "spread",
    "side": "home",
-   "pick": "Carolina Panthers +3.5 (-110)",
+   "pick": "Carolina Panthers +3.5 (-105)",
    "methods": [
     "spread:with_public_60_64",
     "spread:money_moving"
@@ -8137,7 +8084,7 @@
    "game": "Seattle Seahawks @ Carolina Panthers",
    "market": "moneyline",
    "side": "home",
-   "pick": "Carolina Panthers ML +172",
+   "pick": "Carolina Panthers ML +176",
    "methods": [
     "moneyline:fade_public_75_84",
     "moneyline:fade_public_65"
@@ -8150,6 +8097,20 @@
    "market": "spread",
    "side": "away",
    "pick": "Kansas City Chiefs -7.5 (-105)",
+   "methods": [
+    "spread:with_public_75_84",
+    "spread:public_75",
+    "spread:public_65",
+    "spread:money_level"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T21:05:00.000Z",
+   "game": "Las Vegas Raiders @ Arizona Cardinals",
+   "market": "spread",
+   "side": "away",
+   "pick": "Las Vegas Raiders -5.5 (+100)",
    "methods": [
     "spread:with_public_75_84",
     "spread:public_75",
@@ -8250,16 +8211,29 @@
    "best_status": "TRIAL"
   },
   {
+   "kickoff": "2027-01-05T01:15:00.000Z",
+   "game": "Houston Texans @ Green Bay Packers",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 41.5 (-110)",
+   "methods": [
+    "total:with_public_60_64",
+    "total:money_level"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
    "kickoff": "2027-01-03T21:25:00.000Z",
    "game": "Philadelphia Eagles @ San Francisco 49ers",
    "market": "spread",
    "side": "home",
-   "pick": "San Francisco 49ers -16.5 (-110)",
+   "pick": "San Francisco 49ers -16.5 (-105)",
    "methods": [
     "spread:with_public_65_74",
     "spread:public_65",
     "spread:follow_move",
-    "spread:money_level"
+    "spread:money_level",
+    "spread:money_moving"
    ],
    "best_status": "TRIAL"
   },
@@ -8291,6 +8265,18 @@
   },
   {
    "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Indianapolis Colts @ Cleveland Browns",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Indianapolis Colts ML +250",
+   "methods": [
+    "moneyline:fade_public_85_100",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Buffalo Bills @ Miami Dolphins",
    "market": "moneyline",
    "side": "home",
@@ -8300,6 +8286,18 @@
     "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Tampa Bay Buccaneers ML +172",
+   "methods": [
+    "moneyline:fade_public_85_100",
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   }

@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 15:51 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -14,7 +14,7 @@ Fetched 2027-01-01 15:51 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New Orleans Saints: **Tyler Shough** -- Injured Reserve (Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.)
-- New York Jets: **Geno Smith** -- Questionable (Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports.)
+- New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
 | team | player | pos | status | detail |
@@ -48,10 +48,10 @@ Fetched 2027-01-01 15:51 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cleveland Browns | Denzel Boston | WR | Questionable | Boston (hamstring) was listed as a limited participant in practice Thursday, Chris Easterling of the Akron Beacon Journall reports. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
+| Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports. |
 | Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
 | Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee/ankle) didn't practice Thursday due to an illness. |
-| Dallas Cowboys | CeeDee Lamb | WR | Questionable | Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports. |
 | Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
 | Denver Broncos | Nick Gargiulo | G | Out | The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports. |
 | Denver Broncos | Frank Crum | OT | Injured Reserve | The Broncos designated Crum (knee) to return from injured reserve Wednesday, Mike Klis of 9News Denver reports. |
@@ -108,7 +108,7 @@ Fetched 2027-01-01 15:51 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Francis Mauigoa | OT | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | Runyan (knee) was a full participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports. |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
-| New York Jets | Geno Smith | QB | Questionable | Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports. |
+| New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) was a non-participant at Thursday's practice. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) practiced in a limited fashion Thursday. |
