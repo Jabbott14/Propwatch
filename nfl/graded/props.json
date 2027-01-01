@@ -186134,5 +186134,1922 @@
     "units": -1.0
    }
   }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "joe burrow",
+  "stat": "pass_tds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 4.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -120,
+     "under": -108
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5084,
+    "juice_c": [
+     -254,
+     72
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 2.5,
+    "odds": {
+     "over": 110,
+     "under": -146
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "juice_c": [
+     -24,
+     34
+    ]
+   }
+  },
+  "early_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": 110,
+    "res": "W",
+    "units": 1.1,
+    "clv": 0.0,
+    "clv_pct": 6.9
+   }
+  },
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "joe burrow",
+  "stat": "pass_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 410.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 279.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 277.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 280.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5084,
+    "pin_gap": -1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 277.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 277.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 279.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 279.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jacoby brissett",
+  "stat": "pass_tds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 148,
+     "under": -196
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4007,
+    "juice_c": [
+     20,
+     -24
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 1.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -196,
+    "res": "W",
+    "units": 0.51
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jacoby brissett",
+  "stat": "pass_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 328.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 237.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 239.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 236.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5063,
+    "pin_gap": 1.0,
+    "move_pts": -2.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 239.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 239.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 237.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 237.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "mark andrews",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 12.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 25.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 25.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over"
+    },
+    "pin": 27.5,
+    "pin_lim": 750,
+    "fair_over": 0.4728,
+    "pin_gap": -2.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 25.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 25.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 25.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jakobi lane",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 26.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 49.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 40.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 50.5,
+    "pin_lim": 750,
+    "fair_over": 0.4895,
+    "pin_gap": -1.0,
+    "move_pts": 9.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 40.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 40.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 49.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 49.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "mike gesicki",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.5424,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 2.5,
+    "odds": {
+     "over": 116,
+     "under": -154
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 112,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jamarr chase",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 185.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 85.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 84.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 87.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5042,
+    "pin_gap": -2.0,
+    "move_pts": 1.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 84.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 84.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 85.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 85.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "mike gesicki",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 25.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 17.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 23.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "pin": 17.5,
+    "pin_lim": 500,
+    "fair_over": 0.4979,
+    "move_pts": -6.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 23.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 23.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 17.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "tee higgins",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 4.5,
+    "odds": {
+     "over": -122,
+     "under": -108
+    },
+    "open": 4.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 4.5,
+    "pin_lim": 2000,
+    "fair_over": 0.5178,
+    "juice_c": [
+     -14,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 4.5,
+    "odds": {
+     "over": -108,
+     "under": -122
+    },
+    "open": 4.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 4.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "chase brown",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 5.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 3.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "over"
+    },
+    "pin": 3.5,
+    "pin_lim": 750,
+    "fair_over": 0.4529,
+    "edge_pct": 1.44,
+    "juice_c": [
+     -10,
+     14
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 3.5,
+    "odds": {
+     "over": 134,
+     "under": -180
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 124,
+    "res": "W",
+    "units": 1.24
+   },
+   "fd_juice": {
+    "side": "over",
+    "line": 3.5,
+    "odds": 124,
+    "res": "W",
+    "units": 1.24
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "mark andrews",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 3.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 3.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 3.5,
+    "pin_lim": 750,
+    "fair_over": 0.4256,
+    "juice_c": [
+     12,
+     -18
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 3.5,
+    "odds": {
+     "over": 112,
+     "under": -148
+    },
+    "open": 3.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 3.5,
+    "odds": -166,
+    "res": "W",
+    "units": 0.602
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "zay flowers",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 7.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 6.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 6.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_juice": "under"
+    },
+    "pin": 5.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5384,
+    "pin_gap": 1.0,
+    "juice_c": [
+     10,
+     -14
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 6.5,
+    "odds": {
+     "over": 120,
+     "under": -160
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -174,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 6.5,
+    "odds": -174,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "tee higgins",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 106.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 68.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 63.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 70.5,
+    "pin_lim": 2000,
+    "fair_over": 0.481,
+    "pin_gap": -2.0,
+    "move_pts": 5.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 63.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 63.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 68.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 68.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "chase brown",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 30.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 19.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 16.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 21.5,
+    "pin_lim": 750,
+    "fair_over": 0.4686,
+    "pin_gap": -2.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 16.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 16.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 19.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "joe burrow",
+  "stat": "rush_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 8.5,
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 6.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "over"
+    },
+    "pin": 7.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5021,
+    "pin_gap": 1.0,
+    "move_pts": 2.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 6.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 8.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "samaje perine",
+  "stat": "rush_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 22.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 29.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 34.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 30.5,
+    "pin_lim": 500,
+    "fair_over": 0.4576,
+    "pin_gap": -1.0,
+    "move_pts": -5.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 34.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 34.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 29.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 29.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "justice hill",
+  "stat": "rush_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 37.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 38.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 39.5,
+    "calls": {
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 38.5,
+    "pin_lim": 1000,
+    "fair_over": 0.5127,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 37.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 39.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -2.0
+   }
+  },
+  "early_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 37.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": -1.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 38.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 38.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jacoby brissett",
+  "stat": "rush_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 9.5,
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 6.5,
+    "calls": {
+     "fd_move": "over"
+    },
+    "pin": 9.5,
+    "pin_lim": 500,
+    "fair_over": 0.5021,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 6.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 6.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "over",
+    "line": 9.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "derrick henry",
+  "stat": "rush_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 109.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 41.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 49.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "under"
+    },
+    "pin": 42.5,
+    "pin_lim": 1000,
+    "fair_over": 0.4801,
+    "pin_gap": -1.0,
+    "move_pts": -8.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 49.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 49.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 41.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 41.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "jamarr chase",
+  "stat": "anytime_td",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -155,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.585,
+    "td_open_odds": -130,
+    "td_move_pp": 4.3
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 0.5,
+    "odds": {
+     "over": -140,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": -130,
+    "td_move_pp": 1.8
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -155,
+    "res": "W",
+    "units": 0.645
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "tee higgins",
+  "stat": "anytime_td",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": -115,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.5042,
+    "td_open_odds": 120,
+    "td_move_pp": 8.0
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 0.5,
+    "odds": {
+     "over": 110,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 120,
+    "td_move_pp": 2.2
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": -115,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "justice hill",
+  "stat": "anytime_td",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 220,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.3177,
+    "edge_pct": 1.66,
+    "td_open_odds": 185,
+    "td_move_pp": -3.8
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 0.5,
+    "odds": {
+     "over": 185,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 185,
+    "td_move_pp": 0.0
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 220,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "mike gesicki",
+  "stat": "anytime_td",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 210,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2843,
+    "td_open_odds": 280,
+    "td_move_pp": 5.9
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 0.5,
+    "odds": {
+     "over": 270,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 280,
+    "td_move_pp": 0.7
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 210,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "joe burrow",
+  "stat": "anytime_td",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 0.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 0.5,
+    "odds": {
+     "over": 400,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {
+     "pin_price": "over",
+     "td_steam": "over"
+    },
+    "pin": 0.5,
+    "pin_lim": 500,
+    "fair_over": 0.2071,
+    "edge_pct": 3.56,
+    "td_open_odds": 600,
+    "td_move_pp": 5.7
+   },
+   "early": {
+    "t": "2026-12-28T0524Z",
+    "line": 0.5,
+    "odds": {
+     "over": 550,
+     "under": null
+    },
+    "open": 0.5,
+    "calls": {},
+    "td_open_odds": 600,
+    "td_move_pp": 1.1
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 400,
+    "res": "L",
+    "units": -1.0
+   },
+   "td_steam": {
+    "side": "over",
+    "line": 0.5,
+    "odds": 400,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "justice hill",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 53.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 18.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 15.5,
+    "calls": {
+     "pin_value": "over",
+     "fd_move": "over"
+    },
+    "pin": 19.5,
+    "pin_lim": 750,
+    "fair_over": 0.4852,
+    "pin_gap": -1.0,
+    "move_pts": 3.0
+   },
+   "early": {
+    "t": "2026-12-28T0624Z",
+    "line": 15.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 15.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "over",
+    "line": 18.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "justice hill",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 6.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 2.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 2.5,
+    "calls": {
+     "fd_juice": "over"
+    },
+    "pin": 2.5,
+    "pin_lim": 750,
+    "fair_over": 0.5555,
+    "juice_c": [
+     -250,
+     248
+    ]
+   },
+   "early": {
+    "t": "2026-12-28T0624Z",
+    "line": 2.5,
+    "odds": {
+     "over": 102,
+     "under": -136
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 2.5,
+    "odds": -148,
+    "res": "W",
+    "units": 0.676
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "samaje perine",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 13.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 9.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "under",
+     "fd_move": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 500,
+    "fair_over": 0.5364,
+    "pin_gap": 2.0,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-30T0122Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 9.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "drew sample",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 130,
+     "under": -174
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     268,
+     -278
+    ]
+   },
+   "early": {
+    "t": "2026-12-30T0122Z",
+    "line": 1.5,
+    "odds": {
+     "over": -138,
+     "under": 104
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -174,
+    "res": "W",
+    "units": 0.575
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "drew sample",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 14.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 10.5,
+    "calls": {
+     "pin_value": "over",
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 8.5,
+    "pin_lim": 500,
+    "fair_over": 0.481,
+    "pin_gap": -1.0,
+    "move_pts": -3.0
+   },
+   "early": {
+    "t": "2026-12-30T0122Z",
+    "line": 10.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 10.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943
+   },
+   "pin_lead": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "samaje perine",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -102,
+     "under": -130
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4548,
+    "juice_c": [
+     70,
+     -258
+    ]
+   },
+   "early": {
+    "t": "2026-12-30T0122Z",
+    "line": 1.5,
+    "odds": {
+     "over": -172,
+     "under": 128
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -130,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "matthew hibner",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 3.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": -136,
+     "under": 102
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     12,
+     -10
+    ]
+   },
+   "early": {
+    "t": "2026-12-30T0122Z",
+    "line": 1.5,
+    "odds": {
+     "over": -148,
+     "under": 112
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": 102,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "derrick henry",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 8.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_lead": "over",
+     "fd_move": "under"
+    },
+    "pin": 7.5,
+    "pin_lim": 500,
+    "fair_over": 0.4916,
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-30T1425Z",
+    "line": 8.5,
+    "odds": {
+     "over": -114,
+     "under": -114
+    },
+    "open": 8.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 6.5,
+    "pin_lim": 250,
+    "fair_over": 0.5232,
+    "pin_gap": 2.0
+   }
+  },
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 8.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "clv": 1.0,
+    "clv_pct": -0.2
+   }
+  },
+  "close_graded": {
+   "pin_lead": {
+    "side": "over",
+    "line": 7.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885
+   },
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "derrick henry",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 1.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 124,
+     "under": -166
+    },
+    "open": 1.5,
+    "calls": {
+     "pin_price": "over",
+     "fd_juice": "under"
+    },
+    "pin": 1.5,
+    "pin_lim": 500,
+    "fair_over": 0.4502,
+    "edge_pct": 0.84,
+    "juice_c": [
+     18,
+     -26
+    ]
+   },
+   "early": {
+    "t": "2026-12-30T1425Z",
+    "line": 1.5,
+    "odds": {
+     "over": 106,
+     "under": -140
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "pin_price": {
+    "side": "over",
+    "line": 1.5,
+    "odds": 124,
+    "res": "L",
+    "units": -1.0
+   },
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -166,
+    "res": "W",
+    "units": 0.602
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "andrei iosivas",
+  "stat": "receptions",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 2.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 1.5,
+    "odds": {
+     "over": 178,
+     "under": -245
+    },
+    "open": 1.5,
+    "calls": {
+     "fd_juice": "under"
+    },
+    "juice_c": [
+     10,
+     -15
+    ]
+   },
+   "early": {
+    "t": "2026-12-30T1826Z",
+    "line": 1.5,
+    "odds": {
+     "over": 168,
+     "under": -230
+    },
+    "open": 1.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 1.5,
+    "odds": -245,
+    "res": "L",
+    "units": -1.0
+   }
+  }
+ },
+ {
+  "game": "Baltimore Ravens @ Cincinnati Bengals",
+  "player": "josh cuevas",
+  "stat": "recv_yds",
+  "kickoff": "2027-01-01T01:15:00.000Z",
+  "week": 17,
+  "actual": 21.0,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T0114Z",
+    "line": 7.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {
+     "fd_move": "under"
+    },
+    "move_pts": -1.0
+   },
+   "early": {
+    "t": "2026-12-31T1700Z",
+    "line": 8.5,
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 8.5,
+    "calls": {}
+   }
+  },
+  "early_graded": {},
+  "close_graded": {
+   "fd_move": {
+    "side": "under",
+    "line": 7.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0
+   }
+  }
  }
 ]
