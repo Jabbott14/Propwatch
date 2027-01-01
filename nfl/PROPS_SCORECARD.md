@@ -1,6 +1,6 @@
 # NFL prop scorecard
 
-Generated 2027-01-01 17:02 UTC. 3715 graded props (386 had no nflverse result and are not graded).
+Generated 2027-01-01 17:51 UTC. 3715 graded props (386 had no nflverse result and are not graded).
 
 ## Read this first: fit vs forward
 
