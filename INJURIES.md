@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 21:13 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -102,8 +102,8 @@ Fetched 2027-01-01 21:13 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
+| Philadelphia Eagles | DeVonta Smith | WR | Out | out |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) was a non-participant at Thursday's practice. |
-| Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith wasn't spotted during the media-access portion of Friday's practice, Martin Frank of The Delaware News Journal reports. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) practiced in a limited fashion Thursday. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
@@ -111,8 +111,8 @@ Fetched 2027-01-01 21:13 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) practiced in full Thursday. |
 | San Francisco 49ers | Christian McCaffrey | RB | Doubtful | McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Stribling (ankle) practiced in a limited capacity Thursday. |
-| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) worked on the side during the portion of Friday's practice open to the media, Nick Wagoner of ESPN.com reports. |
+| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | Head coach Kyle Shanahan said Wednesday that he "doubts" Puni will practice ahead of Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Holani (knee) fully participated in practice Wednesday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports. |

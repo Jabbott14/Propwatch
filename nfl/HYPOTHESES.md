@@ -1,6 +1,6 @@
 # NFL hypotheses
 
-Generated 2027-01-01 21:13 UTC from 133 graded games. Written by `hypotheses.py nfl`.
+Generated 2027-01-01 21:20 UTC from 133 graded games. Written by `hypotheses.py nfl`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
