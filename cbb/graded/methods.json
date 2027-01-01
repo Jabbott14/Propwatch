@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:57Z",
+ "generated": "2027-01-01T01:59Z",
  "graded_games": 2147,
  "methods": [
   {
@@ -7108,33 +7108,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "North Texas Mean Green ML +375",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:pin_move",
-    "moneyline:pin_holding",
-    "moneyline:justin_quiet_money",
-    "moneyline:pin_holding+good_number",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:justin_quiet_money+pin",
-    "moneyline:justin_fade+line+pin+limit",
-    "moneyline:justin_fade+line",
-    "moneyline:follow_move",
-    "moneyline:pin_rlm",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm_ratio",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-01T02:00:00.000Z",
    "game": "UTU@IDHO",
    "market": "moneyline",
@@ -7152,68 +7125,6 @@
     "moneyline:sharp_gap",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 142.5 (-105)",
-   "methods": [
-    "total:old_strong",
-    "total:pin_rlm",
-    "total:justin_quiet_money",
-    "total:rlm_ratio",
-    "total:money_delta",
-    "total:pin_move",
-    "total:justin_quiet_money+pin",
-    "total:follow_move",
-    "total:fade_public_65",
-    "total:sharp_gap",
-    "total:money_moving",
-    "total:fade_public_75_84"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "spread",
-   "side": "away",
-   "pick": "North Texas Mean Green +9.5 (-110)",
-   "methods": [
-    "spread:pin_rlm",
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:pin_value",
-    "spread:pin_move",
-    "spread:money_moving",
-    "spread:money_delta",
-    "spread:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "spread",
-   "side": "away",
-   "pick": "Tennessee State Tigers -9.5 (-102)",
-   "methods": [
-    "spread:justin_quiet_money",
-    "spread:justin_quiet_money+pin",
-    "spread:rlm_ratio",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:fade_public_50_59",
-    "spread:money_moving",
-    "spread:money_delta",
-    "spread:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -7274,59 +7185,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "spread",
-   "side": "away",
-   "pick": "Connecticut Huskies -10.5 (-102)",
-   "methods": [
-    "spread:pin_holding",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:with_public_65_74",
-    "spread:public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Connecticut Huskies ML -520",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:pin_holding",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Tennessee State Tigers ML -430",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:pin_holding",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:consensus_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-01T02:00:00.000Z",
    "game": "UCSB@CBU",
    "market": "moneyline",
@@ -7366,20 +7224,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "spread",
-   "side": "home",
-   "pick": "Butler Bulldogs +10.5 (-120)",
-   "methods": [
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:pin_value",
-    "spread:money_delta"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-01T02:00:00.000Z",
    "game": "UCSB@CBU",
    "market": "spread",
@@ -7389,22 +7233,6 @@
     "spread:fade_public_65",
     "spread:fade_public_65_74",
     "spread:money_delta"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 142.5 (-115)",
-   "methods": [
-    "total:consensus_gap",
-    "total:pin_value",
-    "total:with_public_75_84",
-    "total:public_75",
-    "total:public_65",
-    "total:money_level"
    ],
    "best_status": "COOLING"
   },
@@ -7449,60 +7277,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 147.5 (-110)",
-   "methods": [
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:pin_move",
-    "total:with_public_65_74",
-    "total:follow_move",
-    "total:public_65",
-    "total:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "COR@GONZ",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 165.5 (-105)",
-   "methods": [
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:pin_move",
-    "total:with_public_65_74",
-    "total:follow_move",
-    "total:sharp_gap",
-    "total:public_65",
-    "total:money_moving",
-    "total:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 149.5 (-110)",
-   "methods": [
-    "total:pin_holding",
-    "total:pin_holding+good_number",
-    "total:pin_move",
-    "total:with_public_50_59",
-    "total:follow_move",
-    "total:sharp_gap",
-    "total:money_moving",
-    "total:money_level"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-01T02:00:00.000Z",
    "game": "UCSB@CBU",
    "market": "total",
@@ -7533,72 +7307,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "COR@GONZ",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 165.5 (-115)",
-   "methods": [
-    "total:money_delta",
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 149.5 (-110)",
-   "methods": [
-    "total:money_delta",
-    "total:mined_swing_quiet_game",
-    "total:mined_quiet_side_full_limit",
-    "total:fade_public_50_59"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "COR@GONZ",
-   "market": "spread",
-   "side": "home",
-   "pick": "Gonzaga Bulldogs -32.5 (-110)",
-   "methods": [
-    "spread:pin_value",
-    "spread:pin_move",
-    "spread:fade_public_50_59",
-    "spread:money_moving",
-    "spread:sharp_gap"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "spread",
-   "side": "home",
-   "pick": "Southern Indiana Screaming Eagles +9.5 (-120)",
-   "methods": [
-    "spread:pin_value",
-    "spread:with_public_50_59"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 147.5 (-110)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-01T19:00:00.000Z",
    "game": "CAN@MRST",
    "market": "total",
@@ -7617,19 +7325,6 @@
    "pick": "Under 131.5 (-105)",
    "methods": [
     "total:follow_move"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "COR@GONZ",
-   "market": "spread",
-   "side": "away",
-   "pick": "Cornell Big Red +32.5 (-110)",
-   "methods": [
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:with_public_50_59"
    ],
    "best_status": "BENCH"
   },
@@ -7678,19 +7373,6 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "spread",
-   "side": "home",
-   "pick": "Wichita State Shockers -9.5 (-110)",
-   "methods": [
-    "spread:money_level",
-    "spread:with_public_65_74",
-    "spread:public_65"
-   ],
-   "best_status": "BENCH"
-  },
-  {
    "kickoff": "2027-01-01T20:00:00.000Z",
    "game": "IONA@SIE",
    "market": "spread",
@@ -7698,20 +7380,6 @@
    "pick": "Siena Saints -7.5 (-120)",
    "methods": [
     "spread:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T01:00:00.000Z",
-   "game": "UNT@WICH",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Wichita State Shockers ML -490",
-   "methods": [
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:with_public_85_100"
    ],
    "best_status": "BENCH"
   },
@@ -7852,30 +7520,6 @@
    "pick": "Rider Broncs ML +340",
    "methods": [
     "moneyline:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T00:00:00.000Z",
-   "game": "CONN@BUT",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Butler Bulldogs ML +390",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T01:30:00.000Z",
-   "game": "TNST@USI",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Southern Indiana Screaming Eagles ML +330",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
    ],
    "best_status": "BENCH"
   },

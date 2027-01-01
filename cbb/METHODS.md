@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2026-12-31 23:57 UTC by `methods.py` from 2147 graded games. No Claude session.
+Generated 2027-01-01 01:59 UTC by `methods.py` from 2147 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -155,45 +155,25 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| LEAD | 2027-01-01T01:00 | UNT@WICH | North Texas Mean Green ML +375 | `old_strong` 61-102 (+19.8%) | pin_move, pin_holding, justin_quiet_money, pin_holding+good_number, justin_fade+line+pin, justin_quiet_money+pin, justin_fade+line+pin+limit, justin_fade+line, follow_move, pin_rlm, rlm_quiet, rlm_ratio, money_moving, sharp_gap, fade_public_85_100, fade_public_65 | yes |
 | LEAD | 2027-01-01T02:00 | UTU@IDHO | Utah Tech Trailblazers ML +202 | `old_strong` 61-102 (+19.8%) | justin_quiet_money, justin_fade+line, follow_move, pin_rlm, rlm_quiet, rlm_ratio, money_moving, sharp_gap, fade_public_85_100, fade_public_65 | yes |
-| LEAD | 2027-01-01T00:00 | CONN@BUT | Under 142.5 (-105) | `old_strong` 94-65 (+13.6%) | pin_rlm, justin_quiet_money, rlm_ratio, money_delta, pin_move, justin_quiet_money+pin, follow_move, fade_public_65, sharp_gap, money_moving, fade_public_75_84 | yes |
-| LEAD | 2027-01-01T01:00 | UNT@WICH | North Texas Mean Green +9.5 (-110) | `pin_rlm` 61-41 (+14.0%) | pin_holding+good_number, pin_holding, fade_public_65, fade_public_65_74, pin_value, pin_move, money_moving, money_delta, sharp_gap | yes |
-| LEAD | 2027-01-01T01:30 | TNST@USI | Tennessee State Tigers -9.5 (-102) | `justin_quiet_money` 21-12 (+21.3%) | justin_quiet_money+pin, rlm_ratio, follow_move, money_level, pin_move, fade_public_50_59, money_moving, money_delta, sharp_gap | yes |
 | LEAD | 2027-01-01T02:00 | UTU@IDHO | Utah Tech Trailblazers +5.5 (-102) | `justin_quiet_money` 21-12 (+21.3%) | fade_public_65, fade_public_65_74, justin_fade+line, follow_move, rlm_quiet, money_moving, money_delta, sharp_gap | yes |
 | LEAD | 2027-01-01T02:00 | UTU@IDHO | Idaho Vandals -5.5 (-120) | `pin_holding+good_number` 29-18 (+17.0%) | pin_holding, pin_value, money_level, pin_move, consensus_gap, with_public_65_74, public_65 | yes |
 | LEAD | 2027-01-01T02:00 | UCSB@CBU | UC Santa Barbara Gauchos -9.5 (-110) | `pin_holding+good_number` 29-18 (+17.0%) | pin_holding, follow_move, money_level, pin_move, money_moving, sharp_gap, with_public_65_74, public_65 | yes |
-| LEAD | 2027-01-01T00:00 | CONN@BUT | Connecticut Huskies -10.5 (-102) | `pin_holding` 34-24 (+11.6%) | follow_move, money_level, pin_move, with_public_65_74, public_65 | yes |
-| LEAD | 2027-01-01T00:00 | CONN@BUT | Connecticut Huskies ML -520 | `pin_move` 268-279 (+6.5%) | pin_holding, public_75, public_65, money_level, with_public_85_100, follow_move, money_moving, sharp_gap | yes |
-| LEAD | 2027-01-01T01:30 | TNST@USI | Tennessee State Tigers ML -430 | `pin_move` 268-279 (+6.5%) | pin_holding, public_75, public_65, money_level, with_public_85_100, follow_move, consensus_gap | yes |
 | LEAD | 2027-01-01T02:00 | UCSB@CBU | UC Santa Barbara Gauchos ML -465 | `pin_move` 268-279 (+6.5%) | pin_holding, pin_holding+good_number, public_75, public_65, money_level, with_public_85_100, follow_move, money_moving, sharp_gap | yes |
 | LEAD | 2027-01-01T02:00 | UCSB@CBU | Under 139.5 (-105) | `justin_quiet_money` 23-16 (+13.2%) | rlm_ratio, justin_fade+line, fade_public_85_100, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| COOLING | 2027-01-01T00:00 | CONN@BUT | Butler Bulldogs +10.5 (-120) | `fade_public_65` 105-87 (+4.6%) | fade_public_65_74, pin_value, money_delta | yes |
 | COOLING | 2027-01-01T02:00 | UCSB@CBU | California Baptist Lancers +9.5 (-110) | `fade_public_65` 105-87 (+4.6%) | fade_public_65_74, money_delta | yes |
-| COOLING | 2027-01-01T00:00 | CONN@BUT | Over 142.5 (-115) | `consensus_gap` 175-143 (+4.1%) | pin_value, with_public_75_84, public_75, public_65, money_level | yes |
 | COOLING | 2027-01-01T02:00 | UTU@IDHO | Over 154.5 (-110) | `consensus_gap` 175-143 (+4.1%) | pin_value, with_public_65_74, sharp_gap, public_65, money_moving, money_level | yes |
 | COOLING | 2027-01-01T21:00 | DRKE@MURR | Over 152.5 (-115) | `consensus_gap` 175-143 (+4.1%) | follow_move |  |
 | COOLING | 2027-01-02T00:00 | FAIR@RID | Under 140.5 (-110) | `consensus_gap` 175-143 (+4.1%) | - |  |
-| LEAD | 2027-01-01T01:00 | UNT@WICH | Over 147.5 (-110) | `pin_holding` 35-28 (+6.2%) | pin_holding+good_number, pin_move, with_public_65_74, follow_move, public_65, money_level | yes |
-| LEAD | 2027-01-01T01:00 | COR@GONZ | Under 165.5 (-105) | `pin_holding` 35-28 (+6.2%) | pin_holding+good_number, pin_move, with_public_65_74, follow_move, sharp_gap, public_65, money_moving, money_level | yes |
-| LEAD | 2027-01-01T01:30 | TNST@USI | Under 149.5 (-110) | `pin_holding` 35-28 (+6.2%) | pin_holding+good_number, pin_move, with_public_50_59, follow_move, sharp_gap, money_moving, money_level | yes |
 | COOLING | 2027-01-01T02:00 | UCSB@CBU | Over 139.5 (-115) | `pin_value` 400-338 (+2.8%) | public_75, public_65, money_level, with_public_85_100 | yes |
 | LEAD | 2027-01-01T02:00 | UTU@IDHO | Under 154.5 (-110) | `justin_fade+line` 20-16 (+7.2%) | fade_public_65_74, follow_move, rlm_quiet, fade_public_65 | yes |
-| COOLING | 2027-01-01T01:00 | COR@GONZ | Over 165.5 (-115) | `money_delta` 279-251 (+0.9%) | fade_public_65_74, fade_public_65 | yes |
-| COOLING | 2027-01-01T01:30 | TNST@USI | Over 149.5 (-110) | `money_delta` 279-251 (+0.9%) | mined_swing_quiet_game, mined_quiet_side_full_limit, fade_public_50_59 | yes |
-| COOLING | 2027-01-01T01:00 | COR@GONZ | Gonzaga Bulldogs -32.5 (-110) | `pin_value` 342-297 (+0.0%) | pin_move, fade_public_50_59, money_moving, sharp_gap | yes |
-| COOLING | 2027-01-01T01:30 | TNST@USI | Southern Indiana Screaming Eagles +9.5 (-120) | `pin_value` 342-297 (+0.0%) | with_public_50_59 | yes |
-| TRIAL | 2027-01-01T01:00 | UNT@WICH | Under 147.5 (-110) | `fade_public_65_74` 11-11 (-4.2%) | fade_public_65 | yes |
 | BENCH | 2027-01-01T19:00 | CAN@MRST | Under 131.5 (-105) | `follow_move` 638-591 (-0.8%) | - |  |
 | BENCH | 2027-01-01T19:00 | SPC@QUIN | Under 131.5 (-105) | `follow_move` 638-591 (-0.8%) | - |  |
-| BENCH | 2027-01-01T01:00 | COR@GONZ | Cornell Big Red +32.5 (-110) | `follow_move` 519-491 (-1.4%) | money_level, with_public_50_59 | yes |
 | BENCH | 2027-01-01T19:00 | NIAG@SHU | Sacred Heart Pioneers -4.5 (-110) | `follow_move` 519-491 (-1.4%) | - |  |
 | BENCH | 2027-01-01T19:00 | CAN@MRST | Marist Red Foxes -11.5 (-110) | `follow_move` 519-491 (-1.4%) | - |  |
 | BENCH | 2027-01-01T19:00 | SPC@QUIN | St. Peter's Peacocks +3.5 (-110) | `follow_move` 519-491 (-1.4%) | - |  |
 | BENCH | 2027-01-01T21:00 | DRKE@MURR | Murray State Racers -16.5 (-106) | `follow_move` 519-491 (-1.4%) | - |  |
-| BENCH | 2027-01-01T01:00 | UNT@WICH | Wichita State Shockers -9.5 (-110) | `money_level` 674-628 (-1.6%) | with_public_65_74, public_65 | yes |
 | BENCH | 2027-01-01T20:00 | IONA@SIE | Siena Saints -7.5 (-120) | `consensus_gap` 119-108 (-2.5%) | - |  |
-| BENCH | 2027-01-01T01:00 | UNT@WICH | Wichita State Shockers ML -490 | `public_75` 81-24 (-3.2%) | public_65, money_level, with_public_85_100 | yes |
 | BENCH | 2027-01-01T02:00 | UTU@IDHO | Idaho Vandals ML -245 | `public_75` 81-24 (-3.2%) | public_65, money_level, with_public_85_100, consensus_gap | yes |
 | BENCH | 2027-01-01T20:00 | IONA@SIE | Siena Saints ML -345 | `public_75` 81-24 (-3.2%) | public_65, money_level, with_public_85_100, money_moving, sharp_gap | yes |
 | BENCH | 2027-01-01T21:00 | DRKE@MURR | Murray State Racers ML -2300 | `public_75` 81-24 (-3.2%) | public_65, money_level, with_public_85_100, follow_move, money_moving, sharp_gap | yes |
@@ -205,8 +185,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | BENCH | 2027-01-01T21:00 | DRKE@MURR | Drake Bulldogs ML +1100 | `consensus_gap` 351-286 (-12.2%) | fade_public_85_100, fade_public_65 | yes |
 | BENCH | 2027-01-01T22:00 | UIC@BEL | UIC Flames ML -111 | `consensus_gap` 351-286 (-12.2%) | - |  |
 | BENCH | 2027-01-02T00:00 | FAIR@RID | Rider Broncs ML +340 | `consensus_gap` 351-286 (-12.2%) | - |  |
-| BENCH | 2027-01-01T00:00 | CONN@BUT | Butler Bulldogs ML +390 | `fade_public_85_100` 22-74 (-22.9%) | fade_public_65 | yes |
-| BENCH | 2027-01-01T01:30 | TNST@USI | Southern Indiana Screaming Eagles ML +330 | `fade_public_85_100` 22-74 (-22.9%) | fade_public_65 | yes |
 | BENCH | 2027-01-01T02:00 | UCSB@CBU | California Baptist Lancers ML +360 | `fade_public_85_100` 22-74 (-22.9%) | fade_public_65 | yes |
 | BENCH | 2027-01-01T20:00 | IONA@SIE | Iona Gaels ML +275 | `fade_public_85_100` 22-74 (-22.9%) | fade_public_65 | yes |
 

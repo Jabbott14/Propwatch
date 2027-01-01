@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:57Z",
+ "generated": "2027-01-01T01:59Z",
  "graded_games": 132,
  "methods": [
   {
@@ -6895,25 +6895,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 51.5 (-110)",
-   "methods": [
-    "total:pin_move",
-    "total:sharp_gap",
-    "total:money_delta",
-    "total:fade_public_50_59",
-    "total:pin_holding",
-    "total:auto_pin_move+money_level+full_limit",
-    "total:auto_pin_move+money_level+pin_hold",
-    "total:pin_holding+good_number",
-    "total:money_level"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "Washington Commanders @ Jacksonville Jaguars",
    "market": "total",
@@ -6992,6 +6973,7 @@
     "total:pin_move",
     "total:sharp_gap",
     "total:fade_public_65",
+    "total:pin_rlm",
     "total:fade_public_65_74",
     "total:pin_holding"
    ],
@@ -7027,9 +7009,12 @@
    "methods": [
     "total:pin_move",
     "total:sharp_gap",
+    "total:money_moving",
     "total:fade_public_65",
+    "total:pin_rlm",
     "total:fade_public_65_74",
-    "total:pin_holding"
+    "total:pin_holding",
+    "total:pin_holding+good_number"
    ],
    "best_status": "COOLING"
   },
@@ -7486,11 +7471,11 @@
     "spread:sharp_gap",
     "spread:fade_public_65",
     "spread:pin_holding",
+    "spread:pin_holding+good_number",
     "spread:fade_public_65_74",
     "spread:consensus_gap",
-    "spread:pin_rlm",
-    "spread:pin_move",
-    "spread:money_moving"
+    "spread:pin_value",
+    "spread:pin_move"
    ],
    "best_status": "LEAD"
   },
@@ -7537,22 +7522,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Cincinnati Bengals ML -700",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:with_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:pin_move"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "Washington Commanders @ Jacksonville Jaguars",
    "market": "moneyline",
@@ -7593,7 +7562,6 @@
     "moneyline:pin_holding",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
-    "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:pin_move"
    ],
@@ -7638,8 +7606,7 @@
     "moneyline:money_level",
     "moneyline:public_75",
     "moneyline:public_65",
-    "moneyline:with_public_75_84",
-    "moneyline:sharp_gap"
+    "moneyline:with_public_75_84"
    ],
    "best_status": "LEAD"
   },
@@ -7789,18 +7756,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 51.5 (-110)",
-   "methods": [
-    "total:money_moving",
-    "total:with_public_50_59"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Indianapolis Colts @ Cleveland Browns",
    "market": "total",
@@ -7916,20 +7871,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "spread",
-   "side": "away",
-   "pick": "Baltimore Ravens +10.5 (+100)",
-   "methods": [
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:money_delta",
-    "spread:money_moving"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Indianapolis Colts @ Cleveland Browns",
    "market": "spread",
@@ -8019,6 +7960,7 @@
    "pick": "Atlanta Falcons ML +114",
    "methods": [
     "moneyline:old_strong",
+    "moneyline:money_delta",
     "moneyline:pin_holding",
     "moneyline:fade_public_75_84",
     "moneyline:justin_fade+line+pin",
@@ -8087,22 +8029,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Baltimore Ravens ML +500",
-   "methods": [
-    "moneyline:pin_value",
-    "moneyline:money_delta",
-    "moneyline:fade_public_85_100",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65",
-    "moneyline:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Pittsburgh Steelers @ Tennessee Titans",
    "market": "moneyline",
@@ -8130,24 +8056,6 @@
     "moneyline:fade_public_65",
     "moneyline:pin_move",
     "moneyline:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T01:15:00.000Z",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "market": "spread",
-   "side": "home",
-   "pick": "Cincinnati Bengals -10.5 (-120)",
-   "methods": [
-    "spread:pin_holding",
-    "spread:pin_holding+good_number",
-    "spread:with_public_65_74",
-    "spread:public_65",
-    "spread:pin_value",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move"
    ],
    "best_status": "TRIAL"
   },
@@ -8188,6 +8096,7 @@
    "pick": "Carolina Panthers +3.5 (-110)",
    "methods": [
     "spread:with_public_60_64",
+    "spread:money_level",
     "spread:money_moving"
    ],
    "best_status": "TRIAL"
@@ -8256,7 +8165,6 @@
    "methods": [
     "spread:with_public_65_74",
     "spread:public_65",
-    "spread:pin_value",
     "spread:follow_move",
     "spread:money_level"
    ],
@@ -8271,8 +8179,7 @@
    "methods": [
     "spread:with_public_65_74",
     "spread:public_65",
-    "spread:money_level",
-    "spread:money_moving"
+    "spread:money_level"
    ],
    "best_status": "TRIAL"
   },
@@ -8360,8 +8267,7 @@
    "methods": [
     "total:with_public_65_74",
     "total:public_65",
-    "total:money_level",
-    "total:pin_value"
+    "total:money_level"
    ],
    "best_status": "TRIAL"
   },
@@ -8373,7 +8279,8 @@
    "pick": "Indianapolis Colts ML +245",
    "methods": [
     "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
+    "moneyline:fade_public_65",
+    "moneyline:sharp_gap"
    ],
    "best_status": "TRIAL"
   },
