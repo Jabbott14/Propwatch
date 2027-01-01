@@ -12,6 +12,32 @@
   "neutral": false,
   "ot": false
  },
+ "401921197": {
+  "as": 71,
+  "away": "Iona Gaels",
+  "away_abbr": "IONA",
+  "date": "2027-01-01T20:00Z",
+  "h1a": 34,
+  "h1h": 48,
+  "home": "Siena Saints",
+  "home_abbr": "SIE",
+  "hs": 84,
+  "neutral": false,
+  "ot": false
+ },
+ "401924032": {
+  "as": 72,
+  "away": "Gardner-Webb Runnin' Bulldogs",
+  "away_abbr": "GWEB",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 42,
+  "h1h": 44,
+  "home": "Winthrop Eagles",
+  "home_abbr": "WIN",
+  "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
  "401924034": {
   "as": 68,
   "away": "UNC Asheville Bulldogs",
@@ -35,6 +61,19 @@
   "home": "Manhattan Jaspers",
   "home_abbr": "MAN",
   "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401924849": {
+  "as": 72,
+  "away": "Niagara Purple Eagles",
+  "away_abbr": "NIA",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 28,
+  "h1h": 41,
+  "home": "Sacred Heart Pioneers",
+  "home_abbr": "SHU",
+  "hs": 89,
   "neutral": false,
   "ot": false
  },
