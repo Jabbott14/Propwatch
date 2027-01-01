@@ -25,6 +25,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922526": {
+  "as": 67,
+  "away": "Drake Bulldogs",
+  "away_abbr": "DRKE",
+  "date": "2027-01-01T21:00Z",
+  "h1a": 40,
+  "h1h": 41,
+  "home": "Murray State Racers",
+  "home_abbr": "MUR",
+  "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
  "401924032": {
   "as": 72,
   "away": "Gardner-Webb Runnin' Bulldogs",
@@ -35,6 +48,19 @@
   "home": "Winthrop Eagles",
   "home_abbr": "WIN",
   "hs": 90,
+  "neutral": false,
+  "ot": false
+ },
+ "401924033": {
+  "as": 69,
+  "away": "Presbyterian Blue Hose",
+  "away_abbr": "PRES",
+  "date": "2027-01-01T21:00Z",
+  "h1a": 29,
+  "h1h": 36,
+  "home": "Radford Highlanders",
+  "home_abbr": "RAD",
+  "hs": 77,
   "neutral": false,
   "ot": false
  },
@@ -87,6 +113,19 @@
   "home": "Quinnipiac Bobcats",
   "home_abbr": "QUIN",
   "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
+ "401929294": {
+  "as": 57,
+  "away": "Westminster (UT) Griffins",
+  "away_abbr": "WUUT",
+  "date": "2027-01-01T21:00Z",
+  "h1a": 28,
+  "h1h": 38,
+  "home": "Utah State Aggies",
+  "home_abbr": "USU",
+  "hs": 87,
   "neutral": false,
   "ot": false
  }
