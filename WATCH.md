@@ -1,40 +1,40 @@
 # Propwatch watch
 
-Generated 2027-01-01T11:23Z by `watch.py`.
+Generated 2027-01-01T13:59Z by `watch.py`.
 
 ```
 ====================================================================================
-PROPWATCH WATCH   2027-01-01T11:23Z
+PROPWATCH WATCH   2027-01-01T13:59Z
 ====================================================================================
 
 ## BROKEN — the number moved AGAINST heavy public money  (3)
    the setup. Only visible because the prior state was recorded.
 
-   DET@CHI    spread  DET    public  82%/ 78% (entry 77%/80%)  4.5 (+100) -> 5.5 (-104) [held 53/144s, line 126/144s]  =  -1.8pp (line -2.8 price +1.0)  Pin 5.5 $30,000  books 5.5/6  12,737 bets  2027-01-03 21:25Z
-   LV@ARI     spread  LV     public  78%/ 79% (entry 75%/80%)  -5.5 (-120) -> -5.5 (+100) [held 54/144s, line 144/144s]  =  -4.5pp (line +0.0 price -4.5)  Pin -5.5 $20,000  books -5.5/-4.5  7,254 bets  2027-01-03 21:05Z
-   PHI@SF     total   over   public  71%/ 60% (entry 68%/65%)  40.5 (-110) -> 39.5 (-105) [held 45/144s, line 45/144s]  =  -3.9pp (line -2.8 price -1.2)  Pin 39.5 $3,000  books 38.5/39/39.5  6,608 bets  2027-01-03 21:25Z
+   DET@CHI    spread  DET    public  83%/ 78% (entry 77%/80%)  4.5 (+100) -> 5.5 (-104) [held 58/149s, line 131/149s]  =  -1.8pp (line -2.8 price +1.0)  Pin 5.5 $30,000  books 5.5/6  13,101 bets  2027-01-03 21:25Z
+   LV@ARI     spread  LV     public  77%/ 77% (entry 75%/80%)  -5.5 (-120) -> -5.5 (+100) [held 59/149s, line 149/149s]  =  -4.5pp (line +0.0 price -4.5)  Pin -5.5 $20,000  books -5.5/-4.5  7,441 bets  2027-01-03 21:05Z
+   PHI@SF     total   over   public  71%/ 60% (entry 68%/65%)  40.5 (-110) -> 39.5 (-105) [held 50/149s, line 50/149s]  =  -3.9pp (line -2.8 price -1.2)  Pin 39.5 $3,000  books 38.5/39/39.5  6,795 bets  2027-01-03 21:25Z
 
 ## LOADED — one-way money, number still on its opener  (10)
    nothing has happened yet. Where to look, not what to bet.
 
-   KC@LAC     spread  KC     public  83%/ 77% (entry 79%/84%)  -7.5 (-105) -> -7.5 (-105) [held 144/144s, line 144/144s]  =  +0.0pp (line +0.0 price +0.0)  Pin -7.5 $30,000  books -7.5  14,868 bets  2027-01-03 01:00Z
-   DEN@NE     spread  DEN    public  75%/ 69% (entry 73%/65%)  -3 (-105) -> -2.5 (-115) [held 87/144s, line 87/144s]  =  +0.9pp (line -1.4 price +2.3)  Pin -2.5 $20,000  books -2.5  12,909 bets  2027-01-04 01:20Z
-   PIT@TEN    total   over   public  74%/ 68% (entry 75%/65%)  38.5 (-105) -> 38.5 (-108) [held 110/144s, line 144/144s]  =  +0.7pp (line +0.0 price +0.7)  Pin 38.5 $3,000  books 38/38.5  8,027 bets  2027-01-03 18:00Z
-   SEA@CAR    total   over   public  74%/ 74% (entry 71%/67%)  45.5 (-104) -> 45.5 (-108) [held 130/144s, line 144/144s]  =  +0.9pp (line +0.0 price +0.9)  Pin 45.5 $3,000  books 45.5  9,895 bets  2027-01-03 18:00Z
-   BUF@MIA    spread  BUF    public  73%/ 75% (entry 70%/78%)  -17.5 (+100) -> -16.5 (-115) [held 130/144s, line 130/144s]  =  +0.7pp (line -2.8 price +3.5)  Pin -17 $10,000  books -16.5  7,911 bets  2027-01-03 18:00Z
-   HOU@GB     spread  GB     public  72%/ 67% (entry 71%/66%)  -3.5 (-110) -> -3.5 (-110) [held 144/144s, line 144/144s]  =  +0.0pp (line +0.0 price +0.0)  Pin -3.5 $20,000  books -3.5  6,245 bets  2027-01-05 01:15Z
-   LA@TB      spread  LA     public  55%/ 65% (entry 71%/74%)  -3.5 (-115) -> -3.5 (-115) [held 144/144s, line 144/144s]  =  +0.0pp (line +0.0 price +0.0)  Pin -3.5 $20,000  books -4/-3.5  5,755 bets  2027-01-03 18:00Z
-   DEN@NE     total   under  public  54%/ 60% (entry 69%/76%)  38.5 (-105) -> 38.5 (-105) [held 144/144s, line 144/144s]  =  +0.0pp (line +0.0 price +0.0)  Pin 38.5 $3,000  books 38.5/39  12,909 bets  2027-01-04 01:20Z
-   LV@ARI     total   under  public  50%/ 39% (entry 79%/74%)  46.5 (-112) -> 46.5 (-108) [held 130/144s, line 144/144s]  =  -0.9pp (line +0.0 price -0.9)  Pin 46.5 $3,000  books 46.5  7,254 bets  2027-01-03 21:05Z
-   NYG@DAL    total   under  public  41%/ 30% (entry 78%/67%)  53.5 (-110) -> 53.5 (-110) [held 144/144s, line 144/144s]  =  +0.0pp (line +0.0 price +0.0)  Pin 53.5 $3,000  books 53.5  9,289 bets  2027-01-03 18:00Z
+   KC@LAC     spread  KC     public  83%/ 78% (entry 79%/84%)  -7.5 (-105) -> -7.5 (-105) [held 149/149s, line 149/149s]  =  +0.0pp (line +0.0 price +0.0)  Pin -7.5 $30,000  books -7.5  15,378 bets  2027-01-03 01:00Z
+   DEN@NE     spread  DEN    public  75%/ 69% (entry 73%/65%)  -3 (-105) -> -2.5 (-115) [held 92/149s, line 92/149s]  =  +0.9pp (line -1.4 price +2.3)  Pin -2.5 $20,000  books -2.5  13,262 bets  2027-01-04 01:20Z
+   PIT@TEN    total   over   public  74%/ 68% (entry 75%/65%)  38.5 (-105) -> 38.5 (-108) [held 115/149s, line 149/149s]  =  +0.7pp (line +0.0 price +0.7)  Pin 38.5 $3,000  books 38/38.5  8,254 bets  2027-01-03 18:00Z
+   SEA@CAR    total   over   public  74%/ 74% (entry 71%/67%)  45.5 (-104) -> 45.5 (-108) [held 135/149s, line 149/149s]  =  +0.9pp (line +0.0 price +0.9)  Pin 45.5 $3,000  books 45.5  10,158 bets  2027-01-03 18:00Z
+   BUF@MIA    spread  BUF    public  72%/ 75% (entry 70%/78%)  -17.5 (+100) -> -16.5 (-115) [held 135/149s, line 135/149s]  =  +0.7pp (line -2.8 price +3.5)  Pin -17 $10,000  books -16.5  8,123 bets  2027-01-03 18:00Z
+   HOU@GB     spread  GB     public  71%/ 66%  -3.5 (-110) -> -3.5 (-110) [held 149/149s, line 149/149s]  =  +0.0pp (line +0.0 price +0.0)  Pin -3.5 $20,000  books -3.5  6,331 bets  2027-01-05 01:15Z
+   LA@TB      spread  LA     public  55%/ 65% (entry 71%/74%)  -3.5 (-115) -> -3.5 (-115) [held 149/149s, line 149/149s]  =  +0.0pp (line +0.0 price +0.0)  Pin -3.5 $20,000  books -4/-3.5  5,942 bets  2027-01-03 18:00Z
+   DEN@NE     total   under  public  54%/ 59% (entry 69%/76%)  38.5 (-105) -> 38.5 (-105) [held 149/149s, line 149/149s]  =  +0.0pp (line +0.0 price +0.0)  Pin 38.5 $3,000  books 38.5/39  13,262 bets  2027-01-04 01:20Z
+   LV@ARI     total   under  public  50%/ 38% (entry 79%/74%)  46.5 (-112) -> 46.5 (-108) [held 135/149s, line 149/149s]  =  -0.9pp (line +0.0 price -0.9)  Pin 46.5 $3,000  books 46.5  7,441 bets  2027-01-03 21:05Z
+   NYG@DAL    total   under  public  41%/ 30% (entry 78%/67%)  53.5 (-110) -> 53.5 (-110) [held 149/149s, line 149/149s]  =  +0.0pp (line +0.0 price +0.0)  Pin 53.5 $3,000  books 53.5  9,537 bets  2027-01-03 18:00Z
 
 ## FOLLOWED — the number moved WITH the public  (4)
    not a fade. Printed because these get mistaken for fades afterwards.
 
-   IND@CLE    spread  CLE    public  73%/ 78% (entry 71%/77%)  -4.5 (-116) -> -6.5 (-110) [held 2/144s, line 50/144s]  =  +4.2pp (line +5.5 price -1.3)  Pin -6.5 $20,000  books -6.5  9,602 bets  2027-01-03 18:00Z
-   BUF@MIA    total   over   public  71%/ 65% (entry 71%/66%)  43.5 (-115) -> 43.5 (-120) [held 131/144s, line 144/144s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44 $3,000  books 43.5/44/44.5  7,911 bets  2027-01-03 18:00Z
-   MIN@NYJ    total   over   public  64%/ 68% (entry 65%/68%)  37.5 (-112) -> 38.5 (-105) [held 127/144s, line 127/144s]  =  +1.1pp (line +2.8 price -1.6)  Pin 37.5 $3,000  books 37.5/38.5  8,926 bets  2027-01-03 18:00Z
-   HOU@GB     total   under  public  37%/ 39% (entry 66%/72%)  42.5 (-115) -> 41.5 (-110) [held 120/144s, line 120/144s]  =  +1.6pp (line +2.8 price -1.1)  Pin 41.5 $3,000  books 40.5/41/41.5  6,245 bets  2027-01-05 01:15Z
+   IND@CLE    spread  CLE    public  72%/ 77% (entry 71%/77%)  -4.5 (-116) -> -6.5 (-110) [held 7/149s, line 55/149s]  =  +4.2pp (line +5.5 price -1.3)  Pin -6.5 $20,000  books -6.5  9,839 bets  2027-01-03 18:00Z
+   BUF@MIA    total   over   public  71%/ 65% (entry 71%/66%)  43.5 (-115) -> 43.5 (-120) [held 136/149s, line 149/149s]  =  +1.1pp (line +0.0 price +1.1)  Pin 44 $3,000  books 43.5/44.5  8,123 bets  2027-01-03 18:00Z
+   MIN@NYJ    total   over   public  65%/ 68%  37.5 (-112) -> 38.5 (-105) [held 132/149s, line 132/149s]  =  +1.1pp (line +2.8 price -1.6)  Pin 37.5 $3,000  books 37.5/38.5  9,117 bets  2027-01-03 18:00Z
+   HOU@GB     total   under  public  36%/ 39% (entry 66%/72%)  42.5 (-115) -> 41.5 (-110) [held 125/149s, line 125/149s]  =  +1.6pp (line +2.8 price -1.1)  Pin 41.5 $3,000  books 40.5/41/41.5  6,331 bets  2027-01-05 01:15Z
 
 ------------------------------------------------------------------------------------
 Movement is in PROBABILITY POINTS with the price included, not line points: a
