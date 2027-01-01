@@ -402,6 +402,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920583": {
+  "as": 72,
+  "away": "UConn Huskies",
+  "away_abbr": "CONN",
+  "date": "2027-01-01T00:00Z",
+  "h1a": 35,
+  "h1h": 24,
+  "home": "Butler Bulldogs",
+  "home_abbr": "BTLR",
+  "hs": 60,
+  "neutral": false,
+  "ot": false
+ },
  "401920885": {
   "as": 76,
   "away": "Jacksonville Dolphins",
