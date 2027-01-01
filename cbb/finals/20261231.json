@@ -129,6 +129,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911711": {
+  "as": 80,
+  "away": "Tennessee State Tigers",
+  "away_abbr": "TNST",
+  "date": "2027-01-01T01:45Z",
+  "h1a": 38,
+  "h1h": 30,
+  "home": "Southern Indiana Screaming Eagles",
+  "home_abbr": "USI",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
  "401911957": {
   "as": 85,
   "away": "Troy Trojans",
@@ -233,6 +246,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913427": {
+  "as": 76,
+  "away": "Utah Tech Trailblazers",
+  "away_abbr": "UTU",
+  "date": "2027-01-01T02:00Z",
+  "h1a": 31,
+  "h1h": 48,
+  "home": "Idaho Vandals",
+  "home_abbr": "IDHO",
+  "hs": 94,
+  "neutral": false,
+  "ot": false
+ },
  "401913428": {
   "as": 71,
   "away": "Northern Colorado Bears",
@@ -308,6 +334,19 @@
   "home": "Long Beach State Beach",
   "home_abbr": "LBSU",
   "hs": 51,
+  "neutral": false,
+  "ot": false
+ },
+ "401917389": {
+  "as": 64,
+  "away": "UC Santa Barbara Gauchos",
+  "away_abbr": "UCSB",
+  "date": "2027-01-01T02:00Z",
+  "h1a": 25,
+  "h1h": 26,
+  "home": "California Baptist Lancers",
+  "home_abbr": "CBU",
+  "hs": 57,
   "neutral": false,
   "ot": false
  },
