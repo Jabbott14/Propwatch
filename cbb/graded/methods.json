@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:59Z",
+ "generated": "2027-01-01T04:35Z",
  "graded_games": 2147,
  "methods": [
   {
@@ -7108,152 +7108,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Utah Tech Trailblazers ML +202",
-   "methods": [
-    "moneyline:old_strong",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_fade+line",
-    "moneyline:follow_move",
-    "moneyline:pin_rlm",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm_ratio",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "spread",
-   "side": "away",
-   "pick": "Utah Tech Trailblazers +5.5 (-102)",
-   "methods": [
-    "spread:justin_quiet_money",
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:justin_fade+line",
-    "spread:follow_move",
-    "spread:rlm_quiet",
-    "spread:money_moving",
-    "spread:money_delta",
-    "spread:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "spread",
-   "side": "home",
-   "pick": "Idaho Vandals -5.5 (-120)",
-   "methods": [
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:pin_value",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:consensus_gap",
-    "spread:with_public_65_74",
-    "spread:public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "spread",
-   "side": "away",
-   "pick": "UC Santa Barbara Gauchos -9.5 (-110)",
-   "methods": [
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:follow_move",
-    "spread:money_level",
-    "spread:pin_move",
-    "spread:money_moving",
-    "spread:sharp_gap",
-    "spread:with_public_65_74",
-    "spread:public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "UC Santa Barbara Gauchos ML -465",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:pin_holding",
-    "moneyline:pin_holding+good_number",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 139.5 (-105)",
-   "methods": [
-    "total:justin_quiet_money",
-    "total:rlm_ratio",
-    "total:justin_fade+line",
-    "total:fade_public_85_100",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65",
-    "total:sharp_gap",
-    "total:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "spread",
-   "side": "home",
-   "pick": "California Baptist Lancers +9.5 (-110)",
-   "methods": [
-    "spread:fade_public_65",
-    "spread:fade_public_65_74",
-    "spread:money_delta"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 154.5 (-110)",
-   "methods": [
-    "total:consensus_gap",
-    "total:pin_value",
-    "total:with_public_65_74",
-    "total:sharp_gap",
-    "total:public_65",
-    "total:money_moving",
-    "total:money_level"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-01T21:00:00.000Z",
    "game": "DRKE@MURR",
    "market": "total",
@@ -7275,36 +7129,6 @@
     "total:consensus_gap"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 139.5 (-115)",
-   "methods": [
-    "total:pin_value",
-    "total:public_75",
-    "total:public_65",
-    "total:money_level",
-    "total:with_public_85_100"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 154.5 (-110)",
-   "methods": [
-    "total:justin_fade+line",
-    "total:fade_public_65_74",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65"
-   ],
-   "best_status": "LEAD"
   },
   {
    "kickoff": "2027-01-01T19:00:00.000Z",
@@ -7380,21 +7204,6 @@
    "pick": "Siena Saints -7.5 (-120)",
    "methods": [
     "spread:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UTU@IDHO",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Idaho Vandals ML -245",
-   "methods": [
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:consensus_gap"
    ],
    "best_status": "BENCH"
   },
@@ -7520,18 +7329,6 @@
    "pick": "Rider Broncs ML +340",
    "methods": [
     "moneyline:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T02:00:00.000Z",
-   "game": "UCSB@CBU",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "California Baptist Lancers ML +360",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
    ],
    "best_status": "BENCH"
   },

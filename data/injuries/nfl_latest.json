@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T01:59:35.361601+00:00",
+ "fetched": "2027-01-01T04:35:26.678625+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,6 +404,14 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Kaimon Rucker",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Rucker (shoulder) has been ruled out for the remainder of Thursday's matchup against the Bengals.",
+   "date": "2027-01-01T03:06Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Aeneas Peebles",
    "pos": "DT",
    "status": "Out",
@@ -481,14 +489,6 @@
    "status": "Active",
    "detail": "Cuevas wasn't targeted in Sunday's 23-20 overtime win over the Browns.",
    "date": "2026-12-30T02:05Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Kaimon Rucker",
-   "pos": "LB",
-   "status": "Active",
-   "detail": "Rucker (shoulder) was listed as a full participant at the Ravens' walkthrough practice Tuesday.",
-   "date": "2026-12-30T00:31Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -1204,6 +1204,14 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Bryan Cook",
+   "pos": "S",
+   "status": "Out",
+   "detail": "Cook is being evaluated for a possible concussion and is questionable to return to Thursday's Week 17 battle against Baltimore.",
+   "date": "2027-01-01T02:09Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Brian Parker II",
    "pos": "OT",
    "status": "Out",
@@ -1313,14 +1321,6 @@
    "status": "Active",
    "detail": "Battle registered two tackles and four defensed passes, including two interceptions, in Saturday's 41-23 victory over the Colts.",
    "date": "2026-12-29T05:48Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Bryan Cook",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Cook posted 10 tackles (nine solo), returned an interception for 18 yards and forced a fumble in Saturday's 41-23 win over Indianapolis.",
-   "date": "2026-12-29T04:56Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1604,6 +1604,14 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "Quinnen Williams",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "Williams (ribs) logged a limited practice session Thursday, Patrik Walker of the Cowboys' official site reports.",
+   "date": "2027-01-01T02:14Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Tyler Goodson",
    "pos": "RB",
    "status": "Questionable",
@@ -1681,14 +1689,6 @@
    "status": "Active",
    "detail": "Downs recorded five tackles (four solo) and one interception in a 30-24 loss to the Jaguars on Sunday.",
    "date": "2026-12-31T02:16Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "Quinnen Williams",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "Williams (ribs) was deemed limited for a walkthrough Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
-   "date": "2026-12-30T23:05Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -2404,6 +2404,22 @@
   },
   {
    "team": "Houston Texans",
+   "player": "Marlin Klein",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Klein (concussion) practiced in full Thursday.",
+   "date": "2027-01-01T03:40Z"
+  },
+  {
+   "team": "Houston Texans",
+   "player": "Nikko Remigio",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Remigio (concussion) didn't practice Thursday.",
+   "date": "2027-01-01T03:31Z"
+  },
+  {
+   "team": "Houston Texans",
    "player": "Tank Dell",
    "pos": "WR",
    "status": "Questionable",
@@ -2428,14 +2444,6 @@
   },
   {
    "team": "Houston Texans",
-   "player": "Nikko Remigio",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-31T22:47Z"
-  },
-  {
-   "team": "Houston Texans",
    "player": "Woody Marks",
    "pos": "RB",
    "status": "Questionable",
@@ -2454,14 +2462,6 @@
    "team": "Houston Texans",
    "player": "Henry To'oTo'o",
    "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-29T12:07Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Marlin Klein",
-   "pos": "TE",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-29T12:07Z"
@@ -2804,6 +2804,30 @@
   },
   {
    "team": "Jacksonville Jaguars",
+   "player": "Antonio Johnson",
+   "pos": "S",
+   "status": "Active",
+   "detail": null,
+   "date": "2027-01-01T02:00Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
+   "player": "Jessie Bates III",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Bates (concussion) is questionable for Saturday's Week 17 battle against the Commanders.",
+   "date": "2027-01-01T01:52Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
+   "player": "Ventrell Miller",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Miller (knee) is questionable for Saturday's tilt against Washington.",
+   "date": "2027-01-01T01:49Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
    "player": "LeQuint Allen Jr.",
    "pos": "RB",
    "status": "Questionable",
@@ -2889,30 +2913,6 @@
    "status": "Active",
    "detail": "Rodriguez (neck) was a full participant in practice Wednesday, Michael DiRocco of ESPN.com reports.",
    "date": "2026-12-30T21:41Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Jessie Bates III",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Bates (concussion) did not participate at the Jaguars' walkthrough practice Tuesday.",
-   "date": "2026-12-30T00:42Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Ventrell Miller",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T00:29Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Antonio Johnson",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T00:28Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -3804,6 +3804,30 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Jacob Rodriguez",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Rodriguez (hand/quadriceps) was a full practice participant Thursday, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-01T03:01Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Jalen Reagor",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Reagor (groin) practiced in full Thursday, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-01T02:49Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "JuJu Brents",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Brents (knee) was a full practice participant Thursday, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-01T02:25Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Ollie Gordon II",
    "pos": "RB",
    "status": "Active",
@@ -3833,30 +3857,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-31T21:59Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jacob Rodriguez",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:59Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jalen Reagor",
-   "pos": "WR",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:59Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "JuJu Brents",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:57Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4204,19 +4204,19 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Kyle Williams",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Williams (knee) was limited in practice Thursday.",
+   "date": "2027-01-01T03:21Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "TreVeyon Henderson",
    "pos": "RB",
    "status": "Injured Reserve",
    "detail": "Henderson (illness) remained sidelined at practice Thursday.",
    "date": "2026-12-31T22:33Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Kyle Williams",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-31T22:24Z"
   },
   {
    "team": "New England Patriots",
@@ -4604,6 +4604,14 @@
   },
   {
    "team": "New York Giants",
+   "player": "Deonte Banks",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "Banks (concussion) was limited in practice Thursday, Dan Salomone of the Giants' official site reports.",
+   "date": "2027-01-01T02:18Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Darnell Mooney",
    "pos": "WR",
    "status": "Questionable",
@@ -4657,14 +4665,6 @@
    "status": "Injured Reserve",
    "detail": "The Giants opened Newsome's (ankle) 21-day practice window Wednesday, Dan Salomone of the team's official site reports.",
    "date": "2026-12-31T01:31Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Deonte Banks",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Banks (concussion) was a limited participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports.",
-   "date": "2026-12-31T00:25Z"
   },
   {
    "team": "New York Giants",
@@ -5004,6 +5004,30 @@
   },
   {
    "team": "Philadelphia Eagles",
+   "player": "Riq Woolen",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Woolen (quadriceps) was a full participant in practice Thursday.",
+   "date": "2027-01-01T04:10Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Nolan Smith Jr.",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "Smith (elbow) was limited in practice Thursday.",
+   "date": "2027-01-01T04:03Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
+   "player": "Jalen Carter",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "Carter (neck/hand) was a limited participant in practice Thursday.",
+   "date": "2027-01-01T03:59Z"
+  },
+  {
+   "team": "Philadelphia Eagles",
    "player": "Darius Cooper",
    "pos": "WR",
    "status": "Questionable",
@@ -5017,14 +5041,6 @@
    "status": "Questionable",
    "detail": "Shipley (abdomen) was a non-participant at Thursday's practice.",
    "date": "2027-01-01T00:32Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Riq Woolen",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T23:12Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5060,27 +5076,11 @@
   },
   {
    "team": "Philadelphia Eagles",
-   "player": "Jalen Carter",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "Carter (neck/hand) did not participate in Wednesday's practice.",
-   "date": "2026-12-31T00:21Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
    "player": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active",
    "detail": "Campbell (neck/hand) was a limited participant in Wednesday's practice.",
    "date": "2026-12-31T00:19Z"
-  },
-  {
-   "team": "Philadelphia Eagles",
-   "player": "Nolan Smith Jr.",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T23:20Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5201,6 +5201,14 @@
    "status": "Active",
    "detail": "Elliott made both of his field-goal attempts and his lone extra-point try during the Eagles' 17-13 loss to the Texans on Thursday.",
    "date": "2026-12-25T16:11Z"
+  },
+  {
+   "team": "Pittsburgh Steelers",
+   "player": "Donte Kent",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Kent (knee) wasn't activated from the reserve/PUP list by the expiration of his 21-day practice window, so he's no longer eligible to play this season, Teresa Varley of the Steelers' official site reports.",
+   "date": "2027-01-01T03:55Z"
   },
   {
    "team": "Pittsburgh Steelers",
@@ -5395,12 +5403,20 @@
    "date": "2026-12-27T20:56Z"
   },
   {
-   "team": "Pittsburgh Steelers",
-   "player": "Sean Murphy-Bunting",
+   "team": "San Francisco 49ers",
+   "player": "Renardo Green",
    "pos": "CB",
-   "status": "Injured Reserve",
-   "detail": "The Steelers placed Murphy-Bunting (quadriceps) on injured reserve Saturday, Teresa Varley of the team's official site reports.",
-   "date": "2026-12-27T02:09Z"
+   "status": "Questionable",
+   "detail": "Green (knee) was limited in practice Thursday.",
+   "date": "2027-01-01T04:28Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Isaac Guerendo",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "Guerendo (pectoral) practiced in full Thursday.",
+   "date": "2027-01-01T04:19Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5423,16 +5439,8 @@
    "player": "Kaelon Black",
    "pos": "RB",
    "status": "Active",
-   "detail": "Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles with Christian McCaffrey (kidney) expected to miss that contest, Ian Rapoport of NFL Network reports.",
+   "detail": "Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles due to  Christian McCaffrey (kidney) being expected to miss that contest, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-31T23:41Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Renardo Green",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-31T23:33Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5593,14 +5601,6 @@
    "status": "Active",
    "detail": "Kittle caught two of four targets for 27 yards in Sunday's 20-9 loss to the Chiefs.",
    "date": "2026-12-28T01:22Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Keenan Allen",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.",
-   "date": "2026-12-28T01:21Z"
   },
   {
    "team": "Seattle Seahawks",

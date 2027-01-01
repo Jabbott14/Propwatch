@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 04:35 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -64,9 +64,9 @@ Fetched 2027-01-01 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs didn't take part in Thursday's walkthrough due to a quadriceps injury, Rob Demovsky of ESPN.com reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) wasn't seen during the open portion of Thursday's practice, Aaron Wilson of KPRC 2 Houston reports. |
+| Houston Texans | Nikko Remigio | WR | Questionable | Remigio (concussion) didn't practice Thursday. |
 | Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) didn't practice Thursday. |
-| Houston Texans | Nikko Remigio | WR | Questionable | questionable |
-| Houston Texans | Marlin Klein | TE | Questionable | questionable |
+| Houston Texans | Marlin Klein | TE | Questionable | Klein (concussion) practiced in full Thursday. |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
 | Indianapolis Colts | Tanor Bortolini | C | Questionable | questionable |
@@ -95,7 +95,7 @@ Fetched 2027-01-01 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) remained sidelined at practice Thursday. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) was listed as a limited participant in Wednesday's practice. |
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was absent from Thursday's practice, Doug Kyed of the Boston Herald reports. |
-| New England Patriots | Kyle Williams | WR | Questionable | questionable |
+| New England Patriots | Kyle Williams | WR | Questionable | Williams (knee) was limited in practice Thursday. |
 | New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New Orleans Saints | Audric Estime | RB | Questionable | Estime (illness) was a non-participant at Thursday's practice. |
@@ -117,6 +117,7 @@ Fetched 2027-01-01 01:59 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
 | Pittsburgh Steelers | Pat Freiermuth | TE | Questionable | Freiermuth  (knee/hamstring) was limited at practice Thursday. |
 | Pittsburgh Steelers | Robert Tonyan | TE | Questionable | questionable |
+| San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) practiced in full Thursday. |
 | San Francisco 49ers | Christian McCaffrey | RB | Doubtful | McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Stribling (ankle) practiced in a limited capacity Thursday. |
 | San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. |
