@@ -1,15 +1,15 @@
 {
  "an_phases": {
   "bowl": 1026,
-  "cfp": 756,
+  "cfp": 798,
   "champ": 0,
   "regular": 0
  },
- "an_rows": 1782,
- "cycle": 3,
- "cycle_sec": 3.6,
+ "an_rows": 1824,
+ "cycle": 6,
+ "cycle_sec": 3.0,
  "deferred_events": 0,
- "elapsed_min": 20.1,
+ "elapsed_min": 50.0,
  "errors": [],
  "event_rows": 328,
  "events_with_tabs": 15,
@@ -32,7 +32,7 @@
   "props": 0,
   "splits": 0
  },
- "run_utc": "2027-01-01T10:15:18Z",
+ "run_utc": "2027-01-01T10:45:18Z",
  "tiers": {
   "A": 2,
   "B": 0,
