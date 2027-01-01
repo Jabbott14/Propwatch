@@ -88,5 +88,35 @@
    14,
    7
   ]
+ },
+ "401874431": {
+  "as": 28,
+  "away": "Baylor Bears",
+  "away_abbr": "BAY",
+  "away_grp": null,
+  "date": "2027-01-01T00:30Z",
+  "h1a": 3,
+  "h1h": 21,
+  "h2a": 25,
+  "h2h": 10,
+  "home": "Missouri Tigers",
+  "home_abbr": "MIZ",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   0,
+   3,
+   19,
+   6
+  ],
+  "qh": [
+   7,
+   14,
+   3,
+   7
+  ]
  }
 }
