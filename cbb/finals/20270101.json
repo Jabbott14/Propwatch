@@ -1,0 +1,54 @@
+{
+ "401920284": {
+  "as": 54,
+  "away": "Canisius Golden Griffins",
+  "away_abbr": "CAN",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 28,
+  "h1h": 33,
+  "home": "Marist Red Foxes",
+  "home_abbr": "MRST",
+  "hs": 82,
+  "neutral": false,
+  "ot": false
+ },
+ "401924034": {
+  "as": 68,
+  "away": "UNC Asheville Bulldogs",
+  "away_abbr": "UNCA",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 31,
+  "h1h": 39,
+  "home": "South Carolina Upstate Spartans",
+  "home_abbr": "UPST",
+  "hs": 76,
+  "neutral": false,
+  "ot": false
+ },
+ "401924783": {
+  "as": 72,
+  "away": "Merrimack Warriors",
+  "away_abbr": "MRMK",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 37,
+  "h1h": 28,
+  "home": "Manhattan Jaspers",
+  "home_abbr": "MAN",
+  "hs": 68,
+  "neutral": false,
+  "ot": false
+ },
+ "401924865": {
+  "as": 60,
+  "away": "Saint Peter's Peacocks",
+  "away_abbr": "SPU",
+  "date": "2027-01-01T19:00Z",
+  "h1a": 29,
+  "h1h": 33,
+  "home": "Quinnipiac Bobcats",
+  "home_abbr": "QUIN",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ }
+}
