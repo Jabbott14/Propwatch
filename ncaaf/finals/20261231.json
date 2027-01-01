@@ -58,5 +58,35 @@
    0,
    14
   ]
+ },
+ "401874430": {
+  "as": 24,
+  "away": "USC Trojans",
+  "away_abbr": "USC",
+  "away_grp": null,
+  "date": "2026-12-31T20:45Z",
+  "h1a": 17,
+  "h1h": 14,
+  "h2a": 7,
+  "h2h": 21,
+  "home": "Ole Miss Rebels",
+  "home_abbr": "MISS",
+  "home_grp": null,
+  "hs": 35,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   10,
+   7,
+   7,
+   0
+  ],
+  "qh": [
+   0,
+   14,
+   14,
+   7
+  ]
  }
 }
