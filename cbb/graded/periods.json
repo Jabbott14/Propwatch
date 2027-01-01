@@ -277315,5 +277315,1827 @@
     "took_default": false
    }
   }
+ },
+ {
+  "game": "Niagara @ Sacred Heart",
+  "market": "2h|tt_home",
+  "period": "2h",
+  "kind": "tt_home",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 41.5,
+     "under": 41.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 40.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 40.5,
+     "under": 40.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 40.5,
+    "calls": {
+     "fd_juice": "under"
+    }
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "fd_juice": {
+    "side": "under",
+    "line": 40.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": -1.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 41.5,
+    "odds": -122,
+    "res": "W",
+    "units": 0.82,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Niagara @ Sacred Heart",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 40.5,
+     "under": 40.5
+    },
+    "odds": {
+     "over": -102,
+     "under": -125
+    },
+    "open": 39.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 40.5,
+     "under": 40.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 39.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 40.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 40.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Niagara @ Sacred Heart",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -210,
+     "away": 168
+    },
+    "odds": {
+     "home": -210,
+     "away": 168
+    },
+    "open": -188,
+    "calls": {
+     "follow_move": "home",
+     "pin_price": "away"
+    },
+    "move": null,
+    "pin": -190,
+    "pin_lim": 500,
+    "edge_pct": 0.1
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -310,
+     "away": 240
+    },
+    "odds": {
+     "home": -310,
+     "away": 240
+    },
+    "open": -188,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": null
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -310,
+    "odds": -310,
+    "res": "W",
+    "units": 0.323,
+    "took_default": true,
+    "clv": -7.9
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -210,
+    "odds": -210,
+    "res": "W",
+    "units": 0.476,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "away",
+    "line": 168,
+    "odds": 168,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Niagara @ Sacred Heart",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -3.5,
+     "away": 3.5
+    },
+    "odds": {
+     "home": -106,
+     "away": -118
+    },
+    "open": -2.5,
+    "calls": {
+     "follow_move": "home",
+     "pin_value": "away"
+    },
+    "move": -1.0,
+    "pin": -3.0,
+    "pin_lim": 500,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -5.5,
+     "away": 5.5
+    },
+    "odds": {
+     "home": -106,
+     "away": -118
+    },
+    "open": -2.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -3.0
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -5.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true,
+    "clv": -2.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -3.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "away",
+    "line": 3.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Niagara @ Sacred Heart",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 71.5,
+     "under": 71.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 72.5,
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 73.0,
+    "pin_lim": 375,
+    "pin_gap": -1.5
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 71.5,
+     "under": 71.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 72.5,
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 71.5,
+    "odds": -111,
+    "res": "W",
+    "units": 0.901,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 71.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 71.5,
+    "odds": -120,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -118,
+     "away": -106
+    },
+    "open": 2.5,
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": 2.0,
+    "pin_lim": 1000,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": 2.5,
+     "away": -2.5
+    },
+    "odds": {
+     "home": -122,
+     "away": -102
+    },
+    "open": 2.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": 2.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 36.5,
+     "under": 36.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 35.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 35.5,
+     "under": 35.5
+    },
+    "odds": {
+     "over": -122,
+     "under": -104
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 36.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": 140,
+     "away": -172
+    },
+    "odds": {
+     "home": 140,
+     "away": -172
+    },
+    "open": 136,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": null,
+    "pin": 140,
+    "pin_lim": 1000
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": 136,
+     "away": -168
+    },
+    "odds": {
+     "home": 136,
+     "away": -168
+    },
+    "open": 136,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -172,
+    "odds": -172,
+    "res": "W",
+    "units": 0.581,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "2h|tt_home",
+  "period": "2h",
+  "kind": "tt_home",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 35.5,
+     "under": 35.5
+    },
+    "odds": {
+     "over": -108,
+     "under": -118
+    },
+    "open": 34.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 34.5,
+     "under": 34.5
+    },
+    "odds": {
+     "over": -125,
+     "under": -102
+    },
+    "open": 34.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 35.5,
+    "odds": -108,
+    "res": "W",
+    "units": 0.926,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": 1.5,
+     "away": -1.5
+    },
+    "odds": {
+     "home": -120,
+     "away": -104
+    },
+    "open": 0.5,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": 0.5,
+     "away": -0.5
+    },
+    "odds": {
+     "home": -102,
+     "away": -122
+    },
+    "open": 0.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -1.5,
+    "odds": -104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Merrimack @ Manhattan",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 61.5,
+     "under": 61.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 62.5,
+    "calls": {
+     "follow_move": "under",
+     "pin_value": "over"
+    },
+    "move": -1.0,
+    "pin": 62.0,
+    "pin_lim": 750,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 62.5,
+     "under": 62.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -104
+    },
+    "open": 62.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 61.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_value": {
+    "side": "over",
+    "line": 61.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "UNC Asheville @ South Carolina Upstate",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -102,
+     "away": -122
+    },
+    "open": 0.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -104,
+     "away": -120
+    },
+    "open": 0.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -0.5,
+    "odds": -104,
+    "res": "W",
+    "units": 0.962,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -0.5,
+    "odds": -102,
+    "res": "W",
+    "units": 0.98,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "UNC Asheville @ South Carolina Upstate",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -110,
+     "away": -110
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -106,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": null
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "home": -110,
+     "away": -110
+    },
+    "odds": {
+     "home": -110,
+     "away": -110
+    },
+    "open": -106,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": null
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -110,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -110,
+    "odds": -110,
+    "res": "W",
+    "units": 0.909,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "UNC Asheville @ South Carolina Upstate",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -106,
+     "away": -118
+    },
+    "open": 0.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -108,
+     "away": -116
+    },
+    "open": 0.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   }
+  },
+  "default_res": "L",
+  "early_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -0.5,
+    "odds": -108,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -0.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Gardner-Webb @ Winthrop",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -2.5,
+     "away": 2.5
+    },
+    "odds": {
+     "home": -114,
+     "away": -110
+    },
+    "open": -1.5,
+    "calls": {
+     "follow_move": "home"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -118,
+     "away": -106
+    },
+    "open": -1.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -2.5,
+    "odds": -114,
+    "res": "W",
+    "units": 0.877,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Gardner-Webb @ Winthrop",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "home": -200,
+     "away": 160
+    },
+    "odds": {
+     "home": -200,
+     "away": 160
+    },
+    "open": -210,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": null
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "home": -210,
+     "away": 168
+    },
+    "odds": {
+     "home": -210,
+     "away": 168
+    },
+    "open": -210,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 160,
+    "odds": 160,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Gardner-Webb @ Winthrop",
+  "market": "2h|tt_home",
+  "period": "2h",
+  "kind": "tt_home",
+  "tip": "2027-01-01T19:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1859Z",
+    "line": {
+     "over": 42.5,
+     "under": 42.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 42.5,
+    "calls": {
+     "fd_juice": "over"
+    }
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "over": 42.5,
+     "under": 42.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 42.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "fd_juice": {
+    "side": "over",
+    "line": 42.5,
+    "odds": -128,
+    "res": "W",
+    "units": 0.781,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Iona @ Siena",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T20:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1959Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": -106,
+     "away": -118
+    },
+    "open": -4.5,
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -4.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2027-01-01T1559Z",
+    "line": {
+     "home": -4.5,
+     "away": 4.5
+    },
+    "odds": {
+     "home": -112,
+     "away": -112
+    },
+    "open": -4.5,
+    "calls": {
+     "pin_value": "away"
+    },
+    "pin": -4.0,
+    "pin_lim": 1000,
+    "pin_gap": -0.5
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": -112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "away",
+    "line": 4.5,
+    "odds": -118,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Iona @ Siena",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2027-01-01T20:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1959Z",
+    "line": {
+     "over": 77.5,
+     "under": 77.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 77.5,
+    "calls": {
+     "pin_value": "over"
+    },
+    "pin": 78.0,
+    "pin_lim": 750,
+    "pin_gap": -0.5
+   },
+   "early": {
+    "t": "2027-01-01T1559Z",
+    "line": {
+     "over": 77.5,
+     "under": 77.5
+    },
+    "odds": {
+     "over": -120,
+     "under": -106
+    },
+    "open": 77.5,
+    "calls": {
+     "pin_value": "under"
+    },
+    "pin": 77.0,
+    "pin_lim": 750,
+    "pin_gap": 0.5
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "pin_value": {
+    "side": "under",
+    "line": 77.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.0
+   }
+  },
+  "close_graded": {
+   "pin_value": {
+    "side": "over",
+    "line": 77.5,
+    "odds": -120,
+    "res": "W",
+    "units": 0.833,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Iona @ Siena",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T20:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1959Z",
+    "line": {
+     "home": -260,
+     "away": 205
+    },
+    "odds": {
+     "home": -260,
+     "away": 205
+    },
+    "open": -265,
+    "calls": {
+     "follow_move": "away",
+     "pin_price": "away"
+    },
+    "move": null,
+    "pin": -225,
+    "pin_lim": 1000,
+    "edge_pct": 3.31
+   },
+   "early": {
+    "t": "2027-01-01T1559Z",
+    "line": {
+     "home": -265,
+     "away": 210
+    },
+    "odds": {
+     "home": -265,
+     "away": 210
+    },
+    "open": -265,
+    "calls": {
+     "pin_price": "away"
+    },
+    "pin": -228,
+    "pin_lim": 1000,
+    "edge_pct": 3.99
+   }
+  },
+  "default_res": "W",
+  "early_graded": {
+   "pin_price": {
+    "side": "away",
+    "line": 210,
+    "odds": 210,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false,
+    "clv": 0.5
+   }
+  },
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 205,
+    "odds": 205,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   },
+   "pin_price": {
+    "side": "away",
+    "line": 205,
+    "odds": 205,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Iona @ Siena",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2027-01-01T20:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T1959Z",
+    "line": {
+     "over": 42.5,
+     "under": 42.5
+    },
+    "odds": {
+     "over": -104,
+     "under": -122
+    },
+    "open": 41.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1609Z",
+    "line": {
+     "over": 41.5,
+     "under": 41.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 41.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 42.5,
+    "odds": -104,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Drake @ Murray State",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "over": 74.5,
+     "under": 74.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 73.5,
+    "calls": {
+     "follow_move": "over",
+     "pin_value": "under"
+    },
+    "move": 1.0,
+    "pin": 74.0,
+    "pin_lim": 750,
+    "pin_gap": 0.5
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 73.5,
+     "under": 73.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 73.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 74.5,
+    "odds": -113,
+    "res": "W",
+    "units": 0.885,
+    "took_default": true
+   },
+   "pin_value": {
+    "side": "under",
+    "line": 74.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Drake @ Murray State",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": -8.5,
+     "away": 8.5
+    },
+    "odds": {
+     "home": -122,
+     "away": -102
+    },
+    "open": -8.5,
+    "calls": {
+     "pin_value": "home"
+    },
+    "pin": -9.5,
+    "pin_lim": 1000,
+    "pin_gap": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -8.5,
+     "away": 8.5
+    },
+    "odds": {
+     "home": -112,
+     "away": -112
+    },
+    "open": -8.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "pin_value": {
+    "side": "home",
+    "line": -8.5,
+    "odds": -122,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Drake @ Murray State",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": -6.5,
+     "away": 6.5
+    },
+    "odds": {
+     "home": -122,
+     "away": -102
+    },
+    "open": -8.5,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -8.5,
+     "away": 8.5
+    },
+    "odds": {
+     "home": -108,
+     "away": -116
+    },
+    "open": -8.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 6.5,
+    "odds": -102,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Drake @ Murray State",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": -750,
+     "away": 490
+    },
+    "odds": {
+     "home": -750,
+     "away": 490
+    },
+    "open": -650,
+    "calls": {
+     "follow_move": "home",
+     "pin_price": "away"
+    },
+    "move": null,
+    "pin": -601,
+    "pin_lim": 1000,
+    "edge_pct": 8.61
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -650,
+     "away": 440
+    },
+    "odds": {
+     "home": -650,
+     "away": 440
+    },
+    "open": -650,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "home",
+    "line": -750,
+    "odds": -750,
+    "res": "W",
+    "units": 0.133,
+    "took_default": true
+   },
+   "pin_price": {
+    "side": "away",
+    "line": 490,
+    "odds": 490,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Drake @ Murray State",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "over": 37.5,
+     "under": 37.5
+    },
+    "odds": {
+     "over": -111,
+     "under": -115
+    },
+    "open": 35.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 2.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 35.5,
+     "under": 35.5
+    },
+    "odds": {
+     "over": -128,
+     "under": 100
+    },
+    "open": 35.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -111,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Presbyterian @ Radford",
+  "market": "2h|tt_away",
+  "period": "2h",
+  "kind": "tt_away",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "over": 37.5,
+     "under": 37.5
+    },
+    "odds": {
+     "over": -106,
+     "under": -120
+    },
+    "open": 36.5,
+    "calls": {
+     "follow_move": "over"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 36.5,
+     "under": 36.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 36.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "over",
+    "line": 37.5,
+    "odds": -106,
+    "res": "W",
+    "units": 0.943,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Presbyterian @ Radford",
+  "market": "2h|spread",
+  "period": "2h",
+  "kind": "spread",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": 0.5,
+     "away": -0.5
+    },
+    "odds": {
+     "home": -118,
+     "away": -106
+    },
+    "open": -0.5,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -112,
+     "away": -112
+    },
+    "open": -0.5,
+    "calls": {}
+   }
+  },
+  "default_res": "L",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": -0.5,
+    "odds": -106,
+    "res": "L",
+    "units": -1.0,
+    "took_default": true
+   }
+  }
+ },
+ {
+  "game": "Presbyterian @ Radford",
+  "market": "1h|ml",
+  "period": "1h",
+  "kind": "ml",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": -122,
+     "away": 100
+    },
+    "odds": {
+     "home": -122,
+     "away": 100
+    },
+    "open": -140,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": null
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -140,
+     "away": 114
+    },
+    "odds": {
+     "home": -140,
+     "away": 114
+    },
+    "open": -140,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 100,
+    "odds": 100,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Presbyterian @ Radford",
+  "market": "1h|spread",
+  "period": "1h",
+  "kind": "spread",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "home": -0.5,
+     "away": 0.5
+    },
+    "odds": {
+     "home": -112,
+     "away": -112
+    },
+    "open": -1.5,
+    "calls": {
+     "follow_move": "away"
+    },
+    "move": 1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "home": -1.5,
+     "away": 1.5
+    },
+    "odds": {
+     "home": -104,
+     "away": -120
+    },
+    "open": -1.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "away",
+    "line": 0.5,
+    "odds": -112,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
+ },
+ {
+  "game": "Presbyterian @ Radford",
+  "market": "1h|total",
+  "period": "1h",
+  "kind": "total",
+  "tip": "2027-01-01T21:00:00.000Z",
+  "ot": false,
+  "markets": {
+   "close": {
+    "t": "2027-01-01T2059Z",
+    "line": {
+     "over": 64.5,
+     "under": 64.5
+    },
+    "odds": {
+     "over": -113,
+     "under": -113
+    },
+    "open": 65.5,
+    "calls": {
+     "follow_move": "under"
+    },
+    "move": -1.0
+   },
+   "early": {
+    "t": "2027-01-01T1139Z",
+    "line": {
+     "over": 65.5,
+     "under": 65.5
+    },
+    "odds": {
+     "over": -115,
+     "under": -111
+    },
+    "open": 65.5,
+    "calls": {}
+   }
+  },
+  "default_res": "W",
+  "early_graded": {},
+  "close_graded": {
+   "follow_move": {
+    "side": "under",
+    "line": 64.5,
+    "odds": -113,
+    "res": "L",
+    "units": -1.0,
+    "took_default": false
+   }
+  }
  }
 ]
