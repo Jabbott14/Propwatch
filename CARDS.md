@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T07:34Z
+Generated 2027-01-01T07:43Z
 
 ```
 
@@ -72,13 +72,17 @@ Generated 2027-01-01T07:34Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 55
+open: 59
+  2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-moneyline-home         MRST ML -950
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
+  2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-moneyline-away         MRMK ML -166
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-total-under            Under 134.5 (-110)
+  2027-01-01T19:00  LEAN       2027-01-01-cbb-SPC@QUIN-total-under            Under 130.5 (-112)
   2027-01-01T21:00  LEAN       2026-12-31-cbb-DRKE@MURR-total-over            Over 152.5 (-115)
   2027-01-01T21:00  LEAN       2027-01-01-cbb-DRKE@MURR-total-over            Over 153.5 (-115)
   2027-01-01T22:00  LEAN       2027-01-01-cbb-UIC@BEL-total-under             Under 136.5 (-110)
   2027-01-02T00:00  LEAN       2026-12-31-cbb-FAIR@RID-total-under            Under 140.5 (-110)
+  2027-01-02T00:00  LEAN       2027-01-01-cbb-FAIR@RID-total-under            Under 139.5 (-105)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-02T21:30  CONVICTION 2026-12-31-nfl-WAS@JAX-total-under             Under 43.5 (-105)
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
