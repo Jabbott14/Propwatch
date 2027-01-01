@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 10:30 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 12:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -69,7 +69,6 @@ Fetched 2027-01-01 10:30 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Houston Texans | Marlin Klein | TE | Questionable | Klein (concussion) practiced in full Thursday. |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
-| Indianapolis Colts | Tanor Bortolini | C | Questionable | questionable |
 | Jacksonville Jaguars | Brian Thomas Jr. | WR | Out | Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports. |
 | Jacksonville Jaguars | Wyatt Milum | G | Out | Milum (ankle) has been ruled out from playing in Saturday's clash against the Commanders. |
 | Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) is questionable for Saturday's matchup against Washington. |

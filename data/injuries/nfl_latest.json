@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T10:30:49.053030+00:00",
+ "fetched": "2027-01-01T12:00:41.902307+00:00",
  "n": 800,
  "rows": [
   {
@@ -2604,6 +2604,14 @@
   },
   {
    "team": "Indianapolis Colts",
+   "player": "Tanor Bortolini",
+   "pos": "C",
+   "status": "Active",
+   "detail": null,
+   "date": "2027-01-01T11:45Z"
+  },
+  {
+   "team": "Indianapolis Colts",
    "player": "Jaylahn Tuimoloau",
    "pos": "DE",
    "status": "Active",
@@ -2633,14 +2641,6 @@
    "status": "Injured Reserve",
    "detail": "The Colts placed Raimann (hip) on injured reserve Wednesday.",
    "date": "2026-12-31T01:26Z"
-  },
-  {
-   "team": "Indianapolis Colts",
-   "player": "Tanor Bortolini",
-   "pos": "C",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T20:42Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -3204,6 +3204,14 @@
   },
   {
    "team": "Las Vegas Raiders",
+   "player": "Adam Butler",
+   "pos": "DT",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2027-01-01T11:47Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
    "player": "Ian Thomas",
    "pos": "TE",
    "status": "Questionable",
@@ -3217,14 +3225,6 @@
    "status": "Questionable",
    "detail": "Washington (concussion) didn't practice Thursday, Ryan McFadden of ESPN.com reports.",
    "date": "2026-12-31T22:33Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
-   "player": "Adam Butler",
-   "pos": "DT",
-   "status": "Active",
-   "detail": "Butler posted four solo tackles, including 2.0 sacks, and one forced fumble during the Raiders' 17-10 win over the Titans on Sunday.",
-   "date": "2026-12-31T02:39Z"
   },
   {
    "team": "Las Vegas Raiders",

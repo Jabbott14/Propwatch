@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:31Z",
+ "generated": "2027-01-01T12:00Z",
  "graded_games": 133,
  "methods": [
   {
@@ -6989,7 +6989,10 @@
     "total:follow_move",
     "total:rlm",
     "total:rlm_quiet",
+    "total:sharp_gap",
     "total:old_strong",
+    "total:justin_quiet_money",
+    "total:justin_quiet_money+pin",
     "total:fade_public_60_64",
     "total:justin_fade+line",
     "total:justin_fade+line+pin",
@@ -7255,7 +7258,9 @@
     "spread:sharp_gap",
     "spread:fade_public_50_59",
     "spread:justin_quiet_money",
-    "spread:follow_move"
+    "spread:rlm_ratio",
+    "spread:follow_move",
+    "spread:money_level"
    ],
    "best_status": "LEAD"
   },
@@ -7278,7 +7283,6 @@
     "spread:rlm_quiet",
     "spread:rlm",
     "spread:rlm_ratio",
-    "spread:money_delta",
     "spread:follow_move",
     "spread:money_moving",
     "spread:pin_move"
@@ -7290,7 +7294,7 @@
    "game": "Indianapolis Colts @ Cleveland Browns",
    "market": "spread",
    "side": "home",
-   "pick": "Cleveland Browns -6.5 (-105)",
+   "pick": "Cleveland Browns -6.5 (-110)",
    "methods": [
     "spread:sharp_gap",
     "spread:pin_holding",
@@ -7556,7 +7560,7 @@
    "game": "Indianapolis Colts @ Cleveland Browns",
    "market": "moneyline",
    "side": "home",
-   "pick": "Cleveland Browns ML -300",
+   "pick": "Cleveland Browns ML -320",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7574,7 +7578,7 @@
    "game": "Minnesota Vikings @ New York Jets",
    "market": "moneyline",
    "side": "away",
-   "pick": "Minnesota Vikings ML -198",
+   "pick": "Minnesota Vikings ML -200",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7875,6 +7879,19 @@
    "best_status": "LEAD"
   },
   {
+   "kickoff": "2027-01-05T01:15:00.000Z",
+   "game": "Houston Texans @ Green Bay Packers",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 41.5 (-110)",
+   "methods": [
+    "total:money_moving",
+    "total:with_public_60_64",
+    "total:money_level"
+   ],
+   "best_status": "LEAD"
+  },
+  {
    "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "Seattle Seahawks @ Carolina Panthers",
    "market": "total",
@@ -7891,7 +7908,7 @@
    "game": "Minnesota Vikings @ New York Jets",
    "market": "moneyline",
    "side": "home",
-   "pick": "New York Jets ML +166",
+   "pick": "New York Jets ML +168",
    "methods": [
     "moneyline:money_delta",
     "moneyline:old_strong",
@@ -7901,29 +7918,6 @@
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "New Orleans Saints @ Atlanta Falcons",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Atlanta Falcons ML +114",
-   "methods": [
-    "moneyline:money_delta",
-    "moneyline:old_strong",
-    "moneyline:pin_holding",
-    "moneyline:fade_public_75_84",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:pin_holding+good_number",
-    "moneyline:justin_fade+line",
-    "moneyline:money_moving",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
-    "moneyline:pin_move",
     "moneyline:fade_public_65"
    ],
    "best_status": "COOLING"
@@ -7947,7 +7941,7 @@
    "game": "Indianapolis Colts @ Cleveland Browns",
    "market": "spread",
    "side": "away",
-   "pick": "Indianapolis Colts +6.5 (-115)",
+   "pick": "Indianapolis Colts +6.5 (-110)",
    "methods": [
     "spread:fade_public_65",
     "spread:fade_public_65_74"
@@ -7995,13 +7989,38 @@
    "methods": [
     "moneyline:old_strong",
     "moneyline:justin_quiet_money",
+    "moneyline:justin_quiet_money+pin",
     "moneyline:fade_public_65_74",
+    "moneyline:justin_fade+line+pin",
     "moneyline:justin_fade+line",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
+    "moneyline:pin_move",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "New Orleans Saints @ Atlanta Falcons",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Atlanta Falcons ML +114",
+   "methods": [
+    "moneyline:old_strong",
+    "moneyline:pin_holding",
+    "moneyline:fade_public_75_84",
+    "moneyline:justin_fade+line+pin",
+    "moneyline:pin_holding+good_number",
+    "moneyline:justin_fade+line",
+    "moneyline:money_moving",
+    "moneyline:follow_move",
+    "moneyline:rlm_quiet",
+    "moneyline:rlm",
+    "moneyline:pin_move",
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -8077,6 +8096,19 @@
   },
   {
    "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Indianapolis Colts @ Cleveland Browns",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Indianapolis Colts ML +260",
+   "methods": [
+    "moneyline:pin_value",
+    "moneyline:fade_public_85_100",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
    "game": "New Orleans Saints @ Atlanta Falcons",
    "market": "spread",
    "side": "away",
@@ -8096,7 +8128,6 @@
    "pick": "Carolina Panthers +3.5 (-110)",
    "methods": [
     "spread:with_public_60_64",
-    "spread:money_level",
     "spread:money_moving"
    ],
    "best_status": "TRIAL"
@@ -8190,7 +8221,6 @@
    "methods": [
     "spread:with_public_50_59",
     "spread:pin_value",
-    "spread:money_level",
     "spread:money_moving"
    ],
    "best_status": "TRIAL"
@@ -8203,7 +8233,6 @@
    "pick": "New York Jets +4.5 (-120)",
    "methods": [
     "spread:with_public_50_59",
-    "spread:money_level",
     "spread:money_moving"
    ],
    "best_status": "TRIAL"
@@ -8221,18 +8250,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-05T01:15:00.000Z",
-   "game": "Houston Texans @ Green Bay Packers",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 41.5 (-110)",
-   "methods": [
-    "total:with_public_60_64",
-    "total:money_level"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-03T21:25:00.000Z",
    "game": "Philadelphia Eagles @ San Francisco 49ers",
    "market": "spread",
@@ -8242,8 +8259,7 @@
     "spread:with_public_65_74",
     "spread:public_65",
     "spread:follow_move",
-    "spread:money_level",
-    "spread:money_moving"
+    "spread:money_level"
    ],
    "best_status": "TRIAL"
   },
@@ -8270,18 +8286,6 @@
     "total:with_public_65_74",
     "total:public_65",
     "total:money_level"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Indianapolis Colts @ Cleveland Browns",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Indianapolis Colts ML +245",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
