@@ -77,6 +77,19 @@
   "neutral": false,
   "ot": false
  },
+ "401905604": {
+  "as": 61,
+  "away": "Middle Tennessee Blue Raiders",
+  "away_abbr": "MTSU",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 34,
+  "h1h": 29,
+  "home": "Jacksonville State Gamecocks",
+  "home_abbr": "JXST",
+  "hs": 62,
+  "neutral": false,
+  "ot": false
+ },
  "401905606": {
   "as": 76,
   "away": "Missouri State Bears",
@@ -194,6 +207,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913426": {
+  "as": 84,
+  "away": "Southern Utah Thunderbirds",
+  "away_abbr": "SUU",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 32,
+  "h1h": 47,
+  "home": "Eastern Washington Eagles",
+  "home_abbr": "EWU",
+  "hs": 93,
+  "neutral": false,
+  "ot": false
+ },
  "401913429": {
   "as": 74,
   "away": "Portland State Vikings",
@@ -219,6 +245,32 @@
   "hs": 67,
   "neutral": false,
   "ot": false
+ },
+ "401917386": {
+  "as": 73,
+  "away": "Cal Poly Mustangs",
+  "away_abbr": "CP",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 21,
+  "h1h": 32,
+  "home": "UC Riverside Highlanders",
+  "home_abbr": "UCR",
+  "hs": 70,
+  "neutral": false,
+  "ot": true
+ },
+ "401917387": {
+  "as": 101,
+  "away": "UC San Diego Tritons",
+  "away_abbr": "UCSD",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 47,
+  "h1h": 47,
+  "home": "Cal State Fullerton Titans",
+  "home_abbr": "CSUF",
+  "hs": 92,
+  "neutral": false,
+  "ot": true
  },
  "401917390": {
   "as": 64,
@@ -298,6 +350,19 @@
   "neutral": false,
   "ot": false
  },
+ "401920582": {
+  "as": 81,
+  "away": "Marquette Golden Eagles",
+  "away_abbr": "MARQ",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 36,
+  "h1h": 54,
+  "home": "Creighton Bluejays",
+  "home_abbr": "CREI",
+  "hs": 91,
+  "neutral": false,
+  "ot": false
+ },
  "401920885": {
   "as": 76,
   "away": "Jacksonville Dolphins",
@@ -324,6 +389,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922259": {
+  "as": 70,
+  "away": "Eastern Kentucky Colonels",
+  "away_abbr": "EKU",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 24,
+  "h1h": 34,
+  "home": "West Florida Argonauts",
+  "home_abbr": "UWF",
+  "hs": 69,
+  "neutral": false,
+  "ot": true
+ },
  "401924709": {
   "as": 52,
   "away": "Sarah Lawrence Gryphons",
@@ -347,6 +425,19 @@
   "home": "Hampton Pirates",
   "home_abbr": "HAMP",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401929147": {
+  "as": 67,
+  "away": "Life Pacific Warriors",
+  "away_abbr": "LPU",
+  "date": "2026-12-31T22:00Z",
+  "h1a": 38,
+  "h1h": 49,
+  "home": "San Diego State Aztecs",
+  "home_abbr": "SDSU",
+  "hs": 99,
   "neutral": false,
   "ot": false
  },
