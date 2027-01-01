@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 17:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 17:47 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -30,8 +30,8 @@ Fetched 2027-01-01 17:43 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Baltimore Ravens | Ronnie Stanley | OT | Out | Stanley (ankle) has been ruled out for Thursday's game against the Bengals. |
 | Baltimore Ravens | Lamar Jackson | QB | Injured Reserve | Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports. |
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
-| Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) remained listed as a non-participant in practice Thursday. |
-| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was among the Bills not practicing Thursday, per Matt Parrino of The Syracuse Post-Standard. |
+| Buffalo Bills | DJ Moore | WR | Questionable | Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports. |
+| Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports. |
 | Buffalo Bills | Dawson Knox | TE | Questionable | Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports. |
 | Buffalo Bills | Keleki Latu | TE | Questionable | questionable |
 | Carolina Panthers | Damien Lewis | G | Doubtful | Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports. |

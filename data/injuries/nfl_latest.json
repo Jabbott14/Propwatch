@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T17:43:31.695597+00:00",
+ "fetched": "2027-01-01T17:47:31.006835+00:00",
  "n": 800,
  "rows": [
   {
@@ -604,27 +604,27 @@
   },
   {
    "team": "Buffalo Bills",
-   "player": "Terrel Bernard",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:53Z"
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports.",
+   "date": "2027-01-01T17:37Z"
   },
   {
    "team": "Buffalo Bills",
    "player": "DJ Moore",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Moore (knee) remained listed as a non-participant in practice Thursday.",
-   "date": "2026-12-31T21:51Z"
+   "detail": "Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports.",
+   "date": "2027-01-01T17:35Z"
   },
   {
    "team": "Buffalo Bills",
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "Kincaid (hip) was among the Bills not practicing Thursday, per Matt Parrino of The Syracuse Post-Standard.",
-   "date": "2026-12-31T19:56Z"
+   "player": "Terrel Bernard",
+   "pos": "LB",
+   "status": "Active",
+   "detail": null,
+   "date": "2026-12-31T21:53Z"
   },
   {
    "team": "Buffalo Bills",

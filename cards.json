@@ -26085,6 +26085,25 @@
   "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
  },
  {
+  "id": "2027-01-01-cbb-SPC@QUIN-moneyline-away",
+  "given": "2027-01-01T17:47Z",
+  "sport": "cbb",
+  "game": "SPC@QUIN",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "SPC",
+  "pick": "SPC ML +134",
+  "line": null,
+  "price": 134,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +5.6, raw 3-3; Pin 140 ($3,000)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+ },
+ {
   "id": "2027-01-01-cbb-SPC@QUIN-total-under",
   "given": "2027-01-01T07:43Z",
   "sport": "cbb",
@@ -26237,6 +26256,25 @@
   "why_lean": "band C: weighted ROI below +20%"
  },
  {
+  "id": "2027-01-01-cbb-CHSO@LONG-moneyline-home",
+  "given": "2027-01-01T17:47Z",
+  "sport": "cbb",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00Z",
+  "market": "moneyline",
+  "side": "home",
+  "team": "LONG",
+  "pick": "LONG ML -178",
+  "line": null,
+  "price": -178,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +5.6, raw 4-2; Pin -175 ($1,000)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways"
+ },
+ {
   "id": "2027-01-01-cbb-CHSO@LONG-total-over",
   "given": "2027-01-01T15:52Z",
   "sport": "cbb",
@@ -26311,6 +26349,25 @@
   "units": 1.0,
   "result": null,
   "why_lean": "band B: weighted ROI below +20%"
+ },
+ {
+  "id": "2027-01-01-cbb-MSU@NEB-total-under",
+  "given": "2027-01-01T17:47Z",
+  "sport": "cbb",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 149.5 (-110)",
+  "line": 149.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +3.3, raw 5-1; Pin none",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-29-nfl-WAS@JAX-moneyline-away",
