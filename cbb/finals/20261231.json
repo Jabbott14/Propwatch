@@ -90,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401905605": {
+  "as": 65,
+  "away": "Western Kentucky Hilltoppers",
+  "away_abbr": "WKU",
+  "date": "2026-12-31T23:00Z",
+  "h1a": 24,
+  "h1h": 26,
+  "home": "Kennesaw State Owls",
+  "home_abbr": "KENN",
+  "hs": 61,
+  "neutral": false,
+  "ot": false
+ },
  "401905606": {
   "as": 76,
   "away": "Missouri State Bears",
@@ -220,6 +233,19 @@
   "neutral": false,
   "ot": false
  },
+ "401913428": {
+  "as": 71,
+  "away": "Northern Colorado Bears",
+  "away_abbr": "UNCO",
+  "date": "2026-12-31T23:00Z",
+  "h1a": 34,
+  "h1h": 39,
+  "home": "Montana Grizzlies",
+  "home_abbr": "MONT",
+  "hs": 80,
+  "neutral": false,
+  "ot": false
+ },
  "401913429": {
   "as": 74,
   "away": "Portland State Vikings",
@@ -271,6 +297,19 @@
   "hs": 92,
   "neutral": false,
   "ot": true
+ },
+ "401917388": {
+  "as": 59,
+  "away": "UC Irvine Anteaters",
+  "away_abbr": "UCI",
+  "date": "2026-12-31T23:00Z",
+  "h1a": 32,
+  "h1h": 20,
+  "home": "Long Beach State Beach",
+  "home_abbr": "LBSU",
+  "hs": 51,
+  "neutral": false,
+  "ot": false
  },
  "401917390": {
   "as": 64,
@@ -425,6 +464,19 @@
   "home": "Hampton Pirates",
   "home_abbr": "HAMP",
   "hs": 88,
+  "neutral": false,
+  "ot": false
+ },
+ "401927752": {
+  "as": 77,
+  "away": "Charlotte 49ers",
+  "away_abbr": "CLT",
+  "date": "2026-12-31T23:00Z",
+  "h1a": 38,
+  "h1h": 29,
+  "home": "Florida Atlantic Owls",
+  "home_abbr": "FAU",
+  "hs": 82,
   "neutral": false,
   "ot": false
  },
