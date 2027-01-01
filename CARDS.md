@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T15:52Z
+Generated 2027-01-01T16:58Z
 
 ```
 
@@ -72,7 +72,7 @@ Generated 2027-01-01T15:52Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 67
+open: 69
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-moneyline-home         MRST ML -950
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-moneyline-away         MRMK ML -166
@@ -110,6 +110,7 @@ open: 67
   2027-01-03T18:00  PIN-GAP    2026-12-31-nfl-PIT@TEN-spread-home             Tennessee Titans +2.5 (-110)
   2027-01-03T18:00  PIN-GAP    2026-12-31-nfl-SEA@CAR-moneyline-away          Seattle Seahawks ML -190
   2027-01-03T18:00  PIN-GAP    2027-01-01-nfl-PIT@TEN-moneyline-away          Pittsburgh Steelers ML -134
+  2027-01-03T18:00  PIN-GAP    2027-01-01-nfl-SEA@CAR-spread-away             Seattle Seahawks -3.5 (-115)
   2027-01-03T18:00  LEAN       2026-12-29-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +168
   2027-01-03T18:00  LEAN       2026-12-29-nfl-NYG@DAL-spread-home             Dallas Cowboys -3.5 (-105)
   2027-01-03T18:00  CONVICTION 2026-12-29-nfl-NYG@DAL-total-over              Over 53.5 (-110)
@@ -122,6 +123,7 @@ open: 67
   2027-01-03T21:05  LEAN       2026-12-31-nfl-LV@ARI-moneyline-home           Arizona Cardinals ML +198
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-DET@CHI-total-under             Under 50.5 (-115)
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-PHI@SF-spread-away              Philadelphia Eagles +16.5 (-110)
+  2027-01-03T21:25  PIN-GAP    2027-01-01-nfl-PHI@SF-spread-away              Philadelphia Eagles +16.5 (-115)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-DET@CHI-spread-home             Chicago Bears -4.5 (-120)
   2027-01-03T21:25  LEAN       2026-12-29-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1040
   2027-01-03T21:25  LEAN       2026-12-30-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-115)
