@@ -25784,9 +25784,11 @@
   "driver": "hand read, PERIODS_BOARD 17:32Z: follow_move periods 334-280 +3.7% fwd close; Pin 1H -6.5 $10k; same input as full-game CIN move (Lamar out)",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "period follow_move is thin; one input with full game"
+  "why_lean": "period follow_move is thin; one input with full game",
+  "final": "1h 17-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-31-nfl-BAL@CIN-1h_tt_away-under",
@@ -25805,9 +25807,11 @@
   "driver": "hand read, PERIODS_BOARD 17:32Z: follow_move periods 334-280 +3.7% fwd close; 10.5->9.5, Pin 9.5 $2k; same input as full-game CIN move",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "period follow_move is thin; one input with full game"
+  "why_lean": "period follow_move is thin; one input with full game",
+  "final": "1h 17-17",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-31-nfl-BAL@CIN-total-over",

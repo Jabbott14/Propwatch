@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T05:10Z
+Generated 2027-01-01T06:56Z
 
 ```
 
@@ -39,11 +39,11 @@ Generated 2027-01-01T05:10Z
   total                            23-27  -6.21u  ROI -12.4%  hit 46.0%  n=50
   spread                           21-20-2  -1.03u  ROI -2.5%  hit 51.2%  n=41
   moneyline                        24-29  +1.58u  ROI +3.0%  hit 45.3%  n=53
-  half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30
+  half/quarter/team total          14-18-1  -4.20u  ROI -13.1%  hit 43.8%  n=32
   player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31
   CONVICTION                       11-9  +1.07u  ROI +5.3%  hit 55.0%  n=20
-  LEAN                             66-97-2  -17.77u  ROI -10.9%  hit 40.5%  n=163
+  LEAN                             66-99-2  -19.77u  ROI -12.0%  hit 40.0%  n=165
   PIN-GAP                          22-22  -4.17u  ROI -9.5%  hit 50.0%  n=44
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
@@ -52,12 +52,12 @@ Generated 2027-01-01T05:10Z
   total                            49-51  -6.79u  ROI -6.8%  hit 49.0%  n=100  (break-even ~52.4%)
   spread                           38-38-6  -3.31u  ROI -4.4%  hit 50.0%  n=76  (break-even ~52.4%)
   moneyline                        45-70  -5.30u  ROI -4.6%  hit 39.1%  n=115  (break-even ~varies by price)
-  half/quarter/team total          14-16-1  -2.20u  ROI -7.3%  hit 46.7%  n=30  (break-even ~52.4%)
+  half/quarter/team total          14-18-1  -4.20u  ROI -13.1%  hit 43.8%  n=32  (break-even ~52.4%)
   player prop                      9-13  -4.96u  ROI -22.6%  hit 40.9%  n=22  (break-even ~52.4%)
   td scorer                        12-19  -3.25u  ROI -10.5%  hit 38.7%  n=31  (break-even ~varies by price)
 -- NFL — by group --
   CONVICTION                       28-19  +6.33u  ROI +13.5%  hit 59.6%  n=47
-  LEAN                             95-149-6  -27.47u  ROI -11.3%  hit 38.9%  n=244
+  LEAN                             95-151-6  -29.47u  ROI -12.0%  hit 38.6%  n=246
   PIN-GAP                          33-30  -2.79u  ROI -4.4%  hit 52.4%  n=63
   PIN-MOVE                         2-3  -1.12u  ROI -22.4%  hit 40.0%  n=5
   PUBLIC                           9-9-1  -3.76u  ROI -20.9%  hit 50.0%  n=18
@@ -70,12 +70,10 @@ Generated 2027-01-01T05:10Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 61
+open: 59
   2027-01-01T01:15  PIN-GAP    2026-12-29-nfl-BAL@CIN-spread-home             Cincinnati Bengals -8.5 (-105)
   2027-01-01T01:15  PIN-GAP    2026-12-30-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-112)
   2027-01-01T01:15  PIN-GAP    2026-12-31-nfl-BAL@CIN-spread-home             Cincinnati Bengals -10.5 (-115)
-  2027-01-01T01:15  LEAN       2026-12-31-nfl-BAL@CIN-1h_spread-home          Bengals 1H -6.5 (-130)
-  2027-01-01T01:15  LEAN       2026-12-31-nfl-BAL@CIN-1h_tt_away-under        Ravens 1H team total Under 9.5 (+108)
   2027-01-01T01:15  METHODS    2026-12-31-nfl-BAL@CIN-total-over              Over 51.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-total-under            Under 134.5 (-110)
