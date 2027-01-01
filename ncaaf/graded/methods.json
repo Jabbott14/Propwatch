@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:43Z",
+ "generated": "2027-01-01T09:56Z",
  "graded_games": 116,
  "methods": [
   {
@@ -6757,7 +6757,7 @@
    "game": "IOWA@ND",
    "market": "moneyline",
    "side": "away",
-   "pick": "Iowa Hawkeyes ML +320",
+   "pick": "Iowa Hawkeyes ML +315",
    "methods": [
     "moneyline:pin_move",
     "moneyline:rlm_ratio",
@@ -6791,9 +6791,8 @@
     "moneyline:justin_quiet_money",
     "moneyline:justin_quiet_money+pin",
     "moneyline:pin_holding",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:justin_fade+line",
     "moneyline:rlm_quiet",
+    "moneyline:pin_holding+good_number",
     "moneyline:old_strong",
     "moneyline:fade_public_85_100",
     "moneyline:follow_move",
@@ -6857,7 +6856,8 @@
     "spread:money_level",
     "spread:sharp_gap",
     "spread:money_moving",
-    "spread:with_public_60_64"
+    "spread:public_65",
+    "spread:with_public_65_74"
    ],
    "best_status": "LEAD"
   },
@@ -6866,12 +6866,9 @@
    "game": "BYU@UGA",
    "market": "spread",
    "side": "home",
-   "pick": "Georgia Bulldogs -17.5 (-108)",
+   "pick": "Georgia Bulldogs -17.5 (-110)",
    "methods": [
     "spread:follow_move",
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:justin_quiet_money",
     "spread:fade_public_50_59",
     "spread:money_delta"
    ],
@@ -6922,9 +6919,10 @@
    "pick": "Iowa State Cyclones +6.5 (-100)",
    "methods": [
     "spread:follow_move",
-    "spread:fade_public_60_64",
     "spread:rlm_quiet",
+    "spread:fade_public_65_74",
     "spread:justin_fade+line",
+    "spread:fade_public_65",
     "spread:money_delta"
    ],
    "best_status": "LEAD"
@@ -6934,7 +6932,7 @@
    "game": "IOWA@ND",
    "market": "spread",
    "side": "home",
-   "pick": "Notre Dame Fighting Irish -10.5 (-100)",
+   "pick": "Notre Dame Fighting Irish -10.5 (-104)",
    "methods": [
     "spread:money_level",
     "spread:sharp_gap",
@@ -6949,7 +6947,7 @@
    "game": "BYU@UGA",
    "market": "spread",
    "side": "away",
-   "pick": "BYU Cougars +17.5 (-112)",
+   "pick": "BYU Cougars +17.5 (-110)",
    "methods": [
     "spread:money_level",
     "spread:with_public_50_59"
@@ -6961,7 +6959,7 @@
    "game": "TEX@WF",
    "market": "spread",
    "side": "away",
-   "pick": "Texas Longhorns -3.5 (-105)",
+   "pick": "Texas Longhorns -3.5 (-106)",
    "methods": [
     "spread:money_level",
     "spread:sharp_gap",
@@ -7009,7 +7007,7 @@
    "game": "IOWA@ND",
    "market": "moneyline",
    "side": "home",
-   "pick": "Notre Dame Fighting Irish ML -420",
+   "pick": "Notre Dame Fighting Irish ML -410",
    "methods": [
     "moneyline:money_level",
     "moneyline:with_public_85_100",
@@ -7039,7 +7037,7 @@
    "game": "TEX@WF",
    "market": "moneyline",
    "side": "away",
-   "pick": "Texas Longhorns ML -164",
+   "pick": "Texas Longhorns ML -170",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -7104,13 +7102,9 @@
    "game": "TEX@WF",
    "market": "moneyline",
    "side": "home",
-   "pick": "Wake Forest Demon Deacons ML +136",
+   "pick": "Wake Forest Demon Deacons ML +140",
    "methods": [
     "moneyline:fade_public_75_84",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_fade+line",
-    "moneyline:rlm_quiet",
-    "moneyline:follow_move",
     "moneyline:sharp_gap",
     "moneyline:money_moving",
     "moneyline:fade_public_65"
@@ -7164,24 +7158,9 @@
    "game": "IOWA@ND",
    "market": "spread",
    "side": "away",
-   "pick": "Iowa Hawkeyes +10.5 (-120)",
+   "pick": "Iowa Hawkeyes +10.5 (-116)",
    "methods": [
     "spread:with_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 49.5 (-116)",
-   "methods": [
-    "total:with_public_60_64",
-    "total:money_level",
-    "total:money_moving",
-    "total:sharp_gap",
-    "total:follow_move"
    ],
    "best_status": "TRIAL"
   },
@@ -7194,10 +7173,25 @@
    "methods": [
     "total:public_65",
     "total:with_public_65_74",
+    "total:pin_holding",
+    "total:money_level",
+    "total:pin_move",
+    "total:follow_move"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "BYU@UGA",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 49.5 (-115)",
+   "methods": [
+    "total:public_65",
+    "total:with_public_65_74",
     "total:money_level",
     "total:money_moving",
     "total:sharp_gap",
-    "total:pin_move",
     "total:follow_move"
    ],
    "best_status": "TRIAL"
@@ -7269,17 +7263,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 49.5 (-104)",
-   "methods": [
-    "total:fade_public_60_64"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
    "market": "total",
@@ -7313,7 +7296,21 @@
     "total:consensus_gap",
     "total:fade_public_65",
     "total:pin_value",
+    "total:money_moving",
+    "total:sharp_gap",
     "total:money_delta"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "BYU@UGA",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 49.5 (-105)",
+   "methods": [
+    "total:fade_public_65_74",
+    "total:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -7336,7 +7333,7 @@
    "game": "TEX@WF",
    "market": "spread",
    "side": "home",
-   "pick": "Wake Forest Demon Deacons +3.5 (-115)",
+   "pick": "Wake Forest Demon Deacons +3.5 (-114)",
    "methods": [
     "spread:public_65",
     "spread:with_public_65_74"
