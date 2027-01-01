@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:37Z",
+ "generated": "2027-01-01T21:13Z",
  "graded_games": 116,
  "methods": [
   {
@@ -6817,19 +6817,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "spread",
-   "side": "home",
-   "pick": "Georgia Bulldogs -17.5 (-116)",
-   "methods": [
-    "spread:consensus_gap",
-    "spread:follow_move",
-    "spread:with_public_50_59"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "OHIO@NDSU",
    "market": "spread",
@@ -6961,21 +6948,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Georgia Bulldogs ML -1400",
-   "methods": [
-    "moneyline:money_level",
-    "moneyline:with_public_85_100",
-    "moneyline:public_65",
-    "moneyline:public_75",
-    "moneyline:follow_move"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
    "market": "moneyline",
@@ -7040,19 +7012,6 @@
    "best_status": "COOLING"
   },
   {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "spread",
-   "side": "away",
-   "pick": "BYU Cougars +17.5 (-104)",
-   "methods": [
-    "spread:sharp_gap",
-    "spread:money_moving",
-    "spread:fade_public_50_59"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
    "market": "spread",
@@ -7088,20 +7047,6 @@
     "moneyline:with_public_85_100",
     "moneyline:public_65",
     "moneyline:public_75"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 49.5 (-106)",
-   "methods": [
-    "total:public_65",
-    "total:with_public_65_74",
-    "total:money_level",
-    "total:follow_move"
    ],
    "best_status": "TRIAL"
   },
@@ -7219,21 +7164,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 49.5 (-114)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65",
-    "total:money_moving",
-    "total:sharp_gap",
-    "total:money_delta"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T21:30:00.000Z",
    "game": "OHIO@NDSU",
    "market": "total",
@@ -7256,20 +7186,6 @@
    "methods": [
     "spread:fade_public_50_59",
     "spread:pin_value"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "BYU@UGA",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "BYU Cougars ML +800",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },

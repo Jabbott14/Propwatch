@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2027-01-01 20:37 UTC by `methods.py` from 116 graded games. No Claude session.
+Generated 2027-01-01 21:13 UTC by `methods.py` from 116 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -151,7 +151,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons ML +138 | `pin_move` 43-24 (+11.6%) | fade_public_75_84, justin_quiet_money, justin_quiet_money+pin, pin_holding, justin_fade+line+pin, justin_fade+line, rlm_quiet, justin_fade+line+pin+limit, old_strong, follow_move, sharp_gap, money_moving, fade_public_65 | yes |
 | LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers ML +104 | `pin_move` 43-24 (+11.6%) | rlm_ratio, justin_quiet_money, justin_quiet_money+pin, pin_holding, rlm_quiet, old_strong, fade_public_85_100, follow_move, pin_rlm, sharp_gap, money_moving, fade_public_65 | yes |
 | LEAD | 2027-01-02T20:30 | MEM@LT | Memphis Tigers ML -490 | `pin_move` 43-24 (+11.6%) | money_level, with_public_85_100, pin_holding, public_65, public_75, follow_move | yes |
-| LEAD | 2027-01-01T21:00 | BYU@UGA | Georgia Bulldogs -17.5 (-116) | `consensus_gap` 24-15 (+14.8%) | follow_move, with_public_50_59 | yes |
 | LEAD | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-120) | `consensus_gap` 24-15 (+14.8%) | fade_public_50_59 | yes |
 | LEAD | 2027-01-03T00:30 | ISU@LSU | LSU Tigers -6.5 (-122) | `consensus_gap` 24-15 (+14.8%) | money_level, sharp_gap, money_moving, public_65, with_public_65_74 | yes |
 | LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers +2.5 (-115) | `follow_move` 54-40 (+9.3%) | pin_move, old_strong, rlm_quiet, fade_public_65_74, justin_fade+line+pin, justin_fade+line, fade_public_65, pin_holding, pin_holding+good_number | yes |
@@ -160,16 +159,13 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2027-01-02T01:00 | TEX@WF | Wake Forest Demon Deacons +3.5 (-116) | `money_level` 63-49 (+7.3%) | pin_move, sharp_gap, money_moving, pin_holding, pin_holding+good_number, with_public_60_64, pin_value | yes |
 | LEAD | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners -2.5 (-105) | `money_level` 63-49 (+7.3%) | sharp_gap, money_moving, public_65, with_public_65_74 | yes |
 | LEAD | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison -10.5 (-100) | `money_level` 63-49 (+7.3%) | pin_move, sharp_gap, money_moving, with_public_50_59, pin_holding, pin_holding+good_number | yes |
-| COOLING | 2027-01-01T21:00 | BYU@UGA | Georgia Bulldogs ML -1400 | `money_level` 82-31 (+3.0%) | with_public_85_100, public_65, public_75, follow_move | yes |
 | COOLING | 2027-01-02T01:00 | TEX@WF | Texas Longhorns ML -166 | `money_level` 82-31 (+3.0%) | public_65, public_75, with_public_75_84 | yes |
 | COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -125 | `money_level` 82-31 (+3.0%) | with_public_85_100, public_65, public_75, consensus_gap | yes |
 | COOLING | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats ML +310 | `money_level` 82-31 (+3.0%) | rlm_ratio, justin_quiet_money, fade_public_85_100, follow_move, money_delta, sharp_gap, money_moving, fade_public_65 | yes |
 | COOLING | 2027-01-03T00:30 | ISU@LSU | LSU Tigers ML -265 | `money_level` 82-31 (+3.0%) | with_public_85_100, public_65, public_75, follow_move, consensus_gap | yes |
-| LEAD | 2027-01-01T21:00 | BYU@UGA | BYU Cougars +17.5 (-104) | `sharp_gap` 62-53 (+2.6%) | money_moving, fade_public_50_59 | yes |
 | TRIAL | 2027-01-02T01:00 | TEX@WF | Texas Longhorns -3.5 (-104) | `fade_public_60_64` 3-0 (+90.4%) | money_delta | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Under 54.5 (-110) | `mined_bigger_bets_other_side` 4-1 (+53.3%) | pin_holding, pin_move, follow_move | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison ML -400 | `with_public_85_100` 6-0 (+29.6%) | public_65, public_75 | yes |
-| TRIAL | 2027-01-01T21:00 | BYU@UGA | Over 49.5 (-106) | `public_65` 2-1 (+23.7%) | with_public_65_74, money_level, follow_move | yes |
 | TRIAL | 2027-01-02T01:00 | TEX@WF | Over 49.5 (-110) | `public_65` 2-1 (+23.7%) | with_public_65_74, money_level | yes |
 | TRIAL | 2027-01-02T17:00 | OU@WIS | Over 38.5 (-106) | `public_65` 2-1 (+23.7%) | public_75, with_public_85_100, money_level, pin_move, follow_move | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | Over 43.5 (-112) | `public_65` 2-1 (+23.7%) | with_public_65_74, consensus_gap, money_level, pin_value, money_moving, sharp_gap | yes |
@@ -177,10 +173,8 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Over 52.5 (-114) | `with_public_50_59` 2-2 (-3.2%) | money_level, money_moving, sharp_gap, follow_move | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Under 52.5 (-106) | `fade_public_50_59` 2-2 (-3.3%) | - | yes |
 | TRIAL | 2027-01-02T17:00 | OU@WIS | Under 38.5 (-114) | `fade_public_85_100` 0-0 | consensus_gap, fade_public_65, pin_value, money_moving, sharp_gap, money_delta | yes |
-| TRIAL | 2027-01-01T21:00 | BYU@UGA | Under 49.5 (-114) | `fade_public_65_74` 1-2 (-34.9%) | fade_public_65, money_moving, sharp_gap, money_delta | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | Under 43.5 (-108) | `fade_public_65_74` 1-2 (-34.9%) | pin_holding, fade_public_65, pin_move | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Louisiana Tech Bulldogs +11.5 (-105) | `fade_public_50_59` 3-5 (-27.9%) | pin_value | yes |
-| TRIAL | 2027-01-01T21:00 | BYU@UGA | BYU Cougars ML +800 | `fade_public_85_100` 0-6 (-100.0%) | sharp_gap, money_moving, fade_public_65 | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Louisiana Tech Bulldogs ML +365 | `fade_public_85_100` 0-6 (-100.0%) | consensus_gap, money_delta, sharp_gap, money_moving, fade_public_65 | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Iowa State Cyclones ML +215 | `fade_public_85_100` 0-6 (-100.0%) | money_delta, sharp_gap, money_moving, fade_public_65 | yes |
 | BENCH | 2027-01-02T20:30 | MEM@LT | Over 54.5 (-110) | `money_level` 60-56 (-1.2%) | pin_value, money_moving, sharp_gap | yes |

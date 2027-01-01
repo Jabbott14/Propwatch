@@ -184132,10 +184132,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -184152,7 +184152,14 @@
   "price": 340,
   "pick": "Rider Broncs ML +340",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -185352,10 +185359,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -185453,7 +185460,14 @@
   "price": -110,
   "pick": "Under 140.5 (-110)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -185898,10 +185912,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1720Z",
-   "line": -410,
-   "price": -410,
-   "pick": "Fairfield Stags ML -410",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
    "res": null
   }
  },
@@ -186038,10 +186052,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1720Z",
-   "line": -410,
-   "price": -410,
-   "pick": "Fairfield Stags ML -410",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
    "res": null
   }
  },
@@ -186141,10 +186155,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1720Z",
-   "line": -410,
-   "price": -410,
-   "pick": "Fairfield Stags ML -410",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
    "res": null
   }
  },
@@ -186251,10 +186265,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -115,
-   "pick": "Over 134.5 (-115)",
+   "pick": "Over 135.5 (-115)",
    "res": null
   }
  },
@@ -186273,10 +186287,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Over 138.5 (-110)",
    "res": null
   }
  },
@@ -186383,10 +186397,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -186405,10 +186419,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -186559,10 +186573,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -186580,11 +186594,11 @@
   "pick": "Under 140.5 (-110)",
   "res": null,
   "late": {
-   "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -186691,10 +186705,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1720Z",
-   "line": -410,
-   "price": -410,
-   "pick": "Fairfield Stags ML -410",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
    "res": null
   }
  },
@@ -186897,10 +186911,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -186918,11 +186932,11 @@
   "pick": "Under 140.5 (-110)",
   "res": null,
   "late": {
-   "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -187073,10 +187087,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -115,
-   "pick": "Over 134.5 (-115)",
+   "pick": "Over 135.5 (-115)",
    "res": null
   }
  },
@@ -187095,10 +187109,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Over 138.5 (-110)",
    "res": null
   }
  },
@@ -187205,10 +187219,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -115,
-   "pick": "Over 134.5 (-115)",
+   "pick": "Over 135.5 (-115)",
    "res": null
   }
  },
@@ -187225,7 +187239,14 @@
   "price": -110,
   "pick": "Over 140.5 (-110)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Over 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -187316,10 +187337,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -115,
-   "pick": "Over 134.5 (-115)",
+   "pick": "Over 135.5 (-115)",
    "res": null
   }
  },
@@ -187424,7 +187445,14 @@
   "price": -450,
   "pick": "Fairfield Stags ML -450",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -187505,7 +187533,14 @@
   "price": -450,
   "pick": "Fairfield Stags ML -450",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -450,
+   "price": -450,
+   "pick": "Fairfield Stags ML -450",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -187603,10 +187638,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1720Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Rider Broncs ML +320",
+   "at": "2027-01-01T2050Z",
+   "line": 340,
+   "price": 340,
+   "pick": "Rider Broncs ML +340",
    "res": null
   }
  },
@@ -187713,10 +187748,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1720Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Rider Broncs ML +320",
+   "at": "2027-01-01T2050Z",
+   "line": 340,
+   "price": 340,
+   "pick": "Rider Broncs ML +340",
    "res": null
   }
  },
@@ -187838,10 +187873,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -187858,7 +187893,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -187873,7 +187915,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -187949,10 +187998,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188028,7 +188077,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -188060,10 +188116,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188124,7 +188180,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -188238,10 +188301,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188310,7 +188373,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -188326,11 +188396,11 @@
   "pick": "UIC Flames ML -111",
   "res": null,
   "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -102,
-   "price": -102,
-   "pick": "Belmont Bruins ML -102",
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -188364,10 +188434,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188518,11 +188588,11 @@
   "pick": "Belmont Bruins ML -108",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -104,
+   "price": -104,
+   "pick": "Belmont Bruins ML -104",
    "res": null
   }
  },
@@ -188541,10 +188611,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188600,10 +188670,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
    "res": null
   }
  },
@@ -188725,10 +188795,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -188782,14 +188852,7 @@
   "price": 330,
   "pick": "Rider Broncs ML +330",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1720Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Rider Broncs ML +320",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -188826,14 +188889,7 @@
   "price": 330,
   "pick": "Rider Broncs ML +330",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1720Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Rider Broncs ML +320",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -188863,14 +188919,7 @@
   "price": 330,
   "pick": "Rider Broncs ML +330",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1720Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Rider Broncs ML +320",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -188909,10 +188958,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -188953,10 +189002,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -189032,14 +189081,7 @@
   "price": -110,
   "pick": "Over 161.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -189076,7 +189118,14 @@
   "price": -105,
   "pick": "Under 139.5 (-105)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -189412,10 +189461,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -105,
-   "pick": "Under 161.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
    "res": null
   }
  },
@@ -189486,10 +189535,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 3.5,
-   "price": -102,
-   "pick": "Charleston Southern Buccaneers +3.5 (-102)",
+   "at": "2027-01-01T2050Z",
+   "line": 4.5,
+   "price": -110,
+   "pick": "Charleston Southern Buccaneers +4.5 (-110)",
    "res": null
   }
  },
@@ -189670,10 +189719,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -189825,10 +189874,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -189869,10 +189918,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -190219,7 +190268,14 @@
   "price": -110,
   "pick": "Under 161.5 (-110)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -190302,10 +190358,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -190560,10 +190616,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
    "res": null
   }
  },
@@ -190648,10 +190704,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
    "res": null
   }
  },
@@ -190670,10 +190726,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Charleston Southern Buccaneers ML +150",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
    "res": null
   }
  },
@@ -190846,10 +190902,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Charleston Southern Buccaneers ML +150",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
    "res": null
   }
  },
@@ -190984,7 +191040,14 @@
   "price": -115,
   "pick": "Over 139.5 (-115)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Over 138.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -191001,10 +191064,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Charleston Southern Buccaneers ML +150",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
    "res": null
   }
  },
@@ -191111,10 +191174,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -191146,7 +191209,14 @@
   "price": -162,
   "pick": "Longwood Lancers ML -162",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -191185,10 +191255,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Charleston Southern Buccaneers ML +150",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
    "res": null
   }
  },
@@ -191266,10 +191336,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 150,
-   "price": 150,
-   "pick": "Charleston Southern Buccaneers ML +150",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
    "res": null
   }
  },
@@ -191347,10 +191417,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -191479,10 +191549,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -191523,10 +191593,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -191545,10 +191615,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -105,
-   "pick": "Under 161.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
    "res": null
   }
  },
@@ -191626,10 +191696,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -191751,10 +191821,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -191795,10 +191865,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -191881,14 +191951,7 @@
   "price": -110,
   "pick": "Over 161.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -191903,14 +191966,7 @@
   "price": -110,
   "pick": "Over 139.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -191942,10 +191998,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -115,
-   "pick": "Over 134.5 (-115)",
+   "pick": "Over 135.5 (-115)",
    "res": null
   }
  },
@@ -192185,7 +192241,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -1.5,
    "price": -108,
    "pick": "UIC Flames -1.5 (-108)",
@@ -192205,14 +192261,7 @@
   "price": -120,
   "pick": "Longwood Lancers -3.5 (-120)",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 3.5,
-   "price": -102,
-   "pick": "Charleston Southern Buccaneers +3.5 (-102)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -192331,14 +192380,7 @@
   "price": -110,
   "pick": "Over 139.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -115,
-   "pick": "Over 137.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -192531,14 +192573,7 @@
   "price": -110,
   "pick": "Under 139.5 (-110)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2027-01-01T1720Z",
-   "line": 137.5,
-   "price": -105,
-   "pick": "Under 137.5 (-105)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -192636,10 +192671,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -192658,7 +192693,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -192678,14 +192713,7 @@
   "price": -114,
   "pick": "Over 148.5 (-114)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 148.5,
-   "price": -114,
-   "pick": "Over 148.5 (-114)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -192702,7 +192730,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -192739,7 +192767,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 143.5,
    "price": -108,
    "pick": "Under 143.5 (-108)",
@@ -192849,10 +192877,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 9.5,
-   "price": -120,
-   "pick": "Rider Broncs +9.5 (-120)",
+   "price": -110,
+   "pick": "Rider Broncs +9.5 (-110)",
    "res": null
   }
  },
@@ -192871,10 +192899,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 134.5,
+   "at": "2027-01-01T2050Z",
+   "line": 135.5,
    "price": -105,
-   "pick": "Under 134.5 (-105)",
+   "pick": "Under 135.5 (-105)",
    "res": null
   }
  },
@@ -192893,10 +192921,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -105,
-   "pick": "Under 161.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
    "res": null
   }
  },
@@ -192945,7 +192973,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 1.5,
    "price": -110,
    "pick": "Texas Tech Red Raiders +1.5 (-110)",
@@ -192967,7 +192995,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 7.5,
    "price": -118,
    "pick": "West Virginia Mountaineers +7.5 (-118)",
@@ -192989,7 +193017,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1720Z",
+   "at": "2027-01-01T2050Z",
    "line": -3.5,
    "price": -110,
    "pick": "Nebraska Cornhuskers -3.5 (-110)",
@@ -193011,7 +193039,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 1.5,
    "price": -102,
    "pick": "Florida Gators +1.5 (-102)",
@@ -193033,7 +193061,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -3.5,
    "price": -110,
    "pick": "Vanderbilt Commodores -3.5 (-110)",
@@ -193055,7 +193083,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -13.5,
    "price": -104,
    "pick": "Houston Cougars -13.5 (-104)",
@@ -193143,10 +193171,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -193165,10 +193193,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 9.5,
-   "price": -120,
-   "pick": "Rider Broncs +9.5 (-120)",
+   "price": -110,
+   "pick": "Rider Broncs +9.5 (-110)",
    "res": null
   }
  },
@@ -193318,11 +193346,11 @@
   "pick": "UIC Flames -1.5 (-108)",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -1.5,
-   "price": -108,
-   "pick": "UIC Flames -1.5 (-108)",
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 1.5,
+   "price": -112,
+   "pick": "Belmont Bruins +1.5 (-112)",
    "res": null
   }
  },
@@ -193341,10 +193369,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -193423,7 +193451,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -7.5,
    "price": -104,
    "pick": "Kansas Jayhawks -7.5 (-104)",
@@ -193458,7 +193486,14 @@
   "price": -120,
   "pick": "Texas Longhorns -1.5 (-120)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1.5,
+   "price": -120,
+   "pick": "Texas Longhorns -1.5 (-120)",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -193517,14 +193552,7 @@
   "price": -118,
   "pick": "UIC Flames ML -118",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -193563,7 +193591,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -1.5,
    "price": -108,
    "pick": "UIC Flames -1.5 (-108)",
@@ -193672,11 +193700,11 @@
   "pick": "UIC Flames -1.5 (-108)",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -1.5,
-   "price": -108,
-   "pick": "UIC Flames -1.5 (-108)",
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 1.5,
+   "price": -112,
+   "pick": "Belmont Bruins +1.5 (-112)",
    "res": null
   }
  },
@@ -193695,10 +193723,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -193848,11 +193876,11 @@
   "pick": "UIC Flames -1.5 (-108)",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -1.5,
-   "price": -108,
-   "pick": "UIC Flames -1.5 (-108)",
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 1.5,
+   "price": -112,
+   "pick": "Belmont Bruins +1.5 (-112)",
    "res": null
   }
  },
@@ -193871,10 +193899,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
    "res": null
   }
  },
@@ -193915,10 +193943,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -118,
-   "price": -118,
-   "pick": "UIC Flames ML -118",
+   "at": "2027-01-01T2050Z",
+   "line": -115,
+   "price": -115,
+   "pick": "UIC Flames ML -115",
    "res": null
   }
  },
@@ -193937,10 +193965,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -134,
-   "price": -134,
-   "pick": "Iowa State Cyclones ML -134",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
    "res": null
   }
  },
@@ -193959,7 +193987,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 240,
    "price": 240,
    "pick": "West Virginia Mountaineers ML +240",
@@ -193981,7 +194009,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1720Z",
+   "at": "2027-01-01T2050Z",
    "line": -160,
    "price": -160,
    "pick": "Nebraska Cornhuskers ML -160",
@@ -194003,7 +194031,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 110,
    "price": 110,
    "pick": "Florida Gators ML +110",
@@ -194025,7 +194053,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": -160,
    "price": -160,
    "pick": "Vanderbilt Commodores ML -160",
@@ -194113,7 +194141,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 1.5,
    "price": -112,
    "pick": "Belmont Bruins +1.5 (-112)",
@@ -194133,14 +194161,7 @@
   "price": -102,
   "pick": "Charleston Southern Buccaneers +3.5 (-102)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -194298,7 +194319,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -300,
    "price": -300,
    "pick": "Kansas Jayhawks ML -300",
@@ -194318,7 +194339,14 @@
   "price": -132,
   "pick": "Texas Longhorns ML -132",
   "res": null,
-  "late": null
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -132,
+   "price": -132,
+   "pick": "Texas Longhorns ML -132",
+   "res": null
+  }
  },
  {
   "sport": "cbb",
@@ -194753,7 +194781,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -194819,7 +194847,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -194929,7 +194957,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -194949,14 +194977,7 @@
   "price": -106,
   "pick": "Under 148.5 (-106)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 148.5,
-   "price": -106,
-   "pick": "Under 148.5 (-106)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -194973,7 +194994,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -106,
    "pick": "Under 150.5 (-106)",
@@ -195017,7 +195038,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -105,
    "pick": "Under 150.5 (-105)",
@@ -195039,7 +195060,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -195061,7 +195082,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Under 145.5 (-110)",
@@ -195126,11 +195147,11 @@
   "pick": "Rider Broncs +9.5 (-120)",
   "res": null,
   "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": 9.5,
-   "price": -120,
-   "pick": "Rider Broncs +9.5 (-120)",
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -9.5,
+   "price": -110,
+   "pick": "Fairfield Stags -9.5 (-110)",
    "res": null
   }
  },
@@ -195369,10 +195390,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 138.5,
-   "price": -114,
-   "pick": "Over 138.5 (-114)",
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
    "res": null
   }
  },
@@ -195391,10 +195412,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 148.5,
-   "price": -114,
-   "pick": "Over 148.5 (-114)",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
    "res": null
   }
  },
@@ -195413,7 +195434,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -114,
    "pick": "Over 150.5 (-114)",
@@ -195435,7 +195456,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 142.5,
    "price": -110,
    "pick": "Over 142.5 (-110)",
@@ -195457,7 +195478,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1740Z",
+   "at": "2027-01-01T2050Z",
    "line": 165.5,
    "price": -110,
    "pick": "Over 165.5 (-110)",
@@ -195479,7 +195500,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1740Z",
+   "at": "2027-01-01T2050Z",
    "line": 143.5,
    "price": -110,
    "pick": "Over 143.5 (-110)",
@@ -195499,14 +195520,7 @@
   "price": -120,
   "pick": "Longwood Lancers -3.5 (-120)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -3.5,
-   "price": -120,
-   "pick": "Longwood Lancers -3.5 (-120)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -195545,7 +195559,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -195567,10 +195581,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -2.5,
-   "price": -105,
-   "pick": "Iowa State Cyclones -2.5 (-105)",
+   "price": -114,
+   "pick": "Iowa State Cyclones -2.5 (-114)",
    "res": null
   }
  },
@@ -195589,7 +195603,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 8.5,
    "price": -102,
    "pick": "Georgia Bulldogs +8.5 (-102)",
@@ -195611,10 +195625,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 12.5,
-   "price": -105,
-   "pick": "Utah Utes +12.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 11.5,
+   "price": -114,
+   "pick": "Utah Utes +11.5 (-114)",
    "res": null
   }
  },
@@ -195633,7 +195647,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1740Z",
+   "at": "2027-01-01T2050Z",
    "line": -7.5,
    "price": -104,
    "pick": "Arkansas Razorbacks -7.5 (-104)",
@@ -195655,7 +195669,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1710Z",
+   "at": "2027-01-01T2050Z",
    "line": 3.5,
    "price": -104,
    "pick": "Auburn Tigers +3.5 (-104)",
@@ -195699,10 +195713,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": 3.5,
-   "price": -102,
-   "pick": "Charleston Southern Buccaneers +3.5 (-102)",
+   "at": "2027-01-01T2050Z",
+   "line": 4.5,
+   "price": -110,
+   "pick": "Charleston Southern Buccaneers +4.5 (-110)",
    "res": null
   }
  },
@@ -195721,10 +195735,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -9.5,
-   "price": -102,
-   "pick": "Fairfield Stags -9.5 (-102)",
+   "price": -110,
+   "pick": "Fairfield Stags -9.5 (-110)",
    "res": null
   }
  },
@@ -195785,14 +195799,7 @@
   "price": -115,
   "pick": "Over 161.5 (-115)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -195853,10 +195860,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
    "res": null
   }
  },
@@ -195875,7 +195882,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -195897,7 +195904,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Over 149.5 (-110)",
@@ -195919,7 +195926,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Over 145.5 (-110)",
@@ -195963,10 +195970,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -9.5,
-   "price": -102,
-   "pick": "Fairfield Stags -9.5 (-102)",
+   "price": -110,
+   "pick": "Fairfield Stags -9.5 (-110)",
    "res": null
   }
  },
@@ -195985,10 +195992,10 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -105,
-   "pick": "Under 161.5 (-105)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
    "res": null
   }
  },
@@ -196007,7 +196014,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -105,
    "pick": "Under 150.5 (-105)",
@@ -196029,7 +196036,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -196051,7 +196058,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Under 145.5 (-110)",
@@ -196073,7 +196080,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -196095,7 +196102,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -196115,14 +196122,7 @@
   "price": -110,
   "pick": "Over 145.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1730Z",
-   "line": 145.5,
-   "price": -110,
-   "pick": "Over 145.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -196159,14 +196159,7 @@
   "price": -105,
   "pick": "Under 161.5 (-105)",
   "res": null,
-  "late": {
-   "side": "under",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -105,
-   "pick": "Under 161.5 (-105)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -196227,10 +196220,10 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -9.5,
-   "price": -102,
-   "pick": "Fairfield Stags -9.5 (-102)",
+   "price": -110,
+   "pick": "Fairfield Stags -9.5 (-110)",
    "res": null
   }
  },
@@ -196249,7 +196242,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -196271,7 +196264,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Under 149.5 (-110)",
@@ -196291,14 +196284,7 @@
   "price": -110,
   "pick": "Over 145.5 (-110)",
   "res": null,
-  "late": {
-   "side": "over",
-   "at": "2027-01-01T1730Z",
-   "line": 145.5,
-   "price": -110,
-   "pick": "Over 145.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -196315,7 +196301,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -196337,7 +196323,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Over 149.5 (-110)",
@@ -196359,7 +196345,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Over 145.5 (-110)",
@@ -196425,10 +196411,10 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
-   "line": 161.5,
-   "price": -115,
-   "pick": "Over 161.5 (-115)",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
    "res": null
   }
  },
@@ -196447,7 +196433,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -196469,7 +196455,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Over 149.5 (-110)",
@@ -196491,7 +196477,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Over 145.5 (-110)",
@@ -196513,7 +196499,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -100,
    "price": -100,
    "pick": "Texas Tech Red Raiders ML -100",
@@ -196535,7 +196521,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 320,
    "price": 320,
    "pick": "Georgia Bulldogs ML +320",
@@ -196557,7 +196543,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -295,
    "price": -295,
    "pick": "Indiana Hoosiers ML -295",
@@ -196579,7 +196565,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 610,
    "price": 610,
    "pick": "South Carolina Gamecocks ML +610",
@@ -196601,7 +196587,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": -118,
    "price": -118,
    "pick": "Kentucky Wildcats ML -118",
@@ -196623,10 +196609,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1740Z",
-   "line": 102,
-   "price": 102,
-   "pick": "Mississippi State Bulldogs ML +102",
+   "at": "2027-01-01T2050Z",
+   "line": -113,
+   "price": -113,
+   "pick": "Mississippi State Bulldogs ML -113",
    "res": null
   }
  },
@@ -196645,7 +196631,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1710Z",
+   "at": "2027-01-01T2050Z",
    "line": 146,
    "price": 146,
    "pick": "Auburn Tigers ML +146",
@@ -196667,7 +196653,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T1740Z",
+   "at": "2027-01-01T2050Z",
    "line": 570,
    "price": 570,
    "pick": "Loyola Marymount Lions ML +570",
@@ -196688,11 +196674,11 @@
   "pick": "Fairfield Stags -9.5 (-102)",
   "res": null,
   "late": {
-   "side": "away",
-   "at": "2027-01-01T1650Z",
-   "line": -9.5,
-   "price": -102,
-   "pick": "Fairfield Stags -9.5 (-102)",
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 9.5,
+   "price": -110,
+   "pick": "Rider Broncs +9.5 (-110)",
    "res": null
   }
  },
@@ -196733,7 +196719,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 150.5,
    "price": -115,
    "pick": "Over 150.5 (-115)",
@@ -196755,7 +196741,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1650Z",
+   "at": "2027-01-01T2050Z",
    "line": 149.5,
    "price": -110,
    "pick": "Over 149.5 (-110)",
@@ -196777,7 +196763,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": 145.5,
    "price": -110,
    "pick": "Over 145.5 (-110)",
@@ -196843,10 +196829,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -178,
-   "price": -178,
-   "pick": "Longwood Lancers ML -178",
+   "at": "2027-01-01T2050Z",
+   "line": -192,
+   "price": -192,
+   "pick": "Longwood Lancers ML -192",
    "res": null
   }
  },
@@ -196865,7 +196851,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1730Z",
+   "at": "2027-01-01T2050Z",
    "line": -410,
    "price": -410,
    "pick": "Ole Miss Rebels ML -410",
@@ -196885,14 +196871,7 @@
   "price": -900,
   "pick": "LSU Tigers ML -900",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -900,
-   "price": -900,
-   "pick": "LSU Tigers ML -900",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "cbb",
@@ -196909,10 +196888,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -1000,
-   "price": -1000,
-   "pick": "UCF Knights ML -1000",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
    "res": null
   }
  },
@@ -196929,14 +196908,7 @@
   "price": -1000,
   "pick": "Houston Cougars ML -1000",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T1650Z",
-   "line": -1000,
-   "price": -1000,
-   "pick": "Houston Cougars ML -1000",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "ncaaf",
@@ -197089,6 +197061,6034 @@
    "line": 49.5,
    "price": -114,
    "pick": "Under 49.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:justin_quiet_money",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 162.5,
+  "price": -110,
+  "pick": "Under 162.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:justin_fade+line",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -108,
+  "pick": "Under 143.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -108,
+   "pick": "Under 143.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:consensus_gap",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -112,
+  "pick": "Under 138.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -112,
+   "pick": "Under 138.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:consensus_gap",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -108,
+  "pick": "Under 149.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -108,
+   "pick": "Under 149.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:consensus_gap",
+  "gid": "298704",
+  "game": "MIA@PITT",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2100Z",
+  "line": 151.5,
+  "price": -110,
+  "pick": "Under 151.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2100Z",
+   "line": 151.5,
+   "price": -110,
+   "pick": "Under 151.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:consensus_gap",
+  "gid": "301848",
+  "game": "BYU@ASU",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -110,
+  "pick": "Under 152.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -110,
+   "pick": "Under 152.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 162.5,
+  "price": -110,
+  "pick": "Under 162.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Under 162.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -105,
+  "pick": "Under 152.5 (-105)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -105,
+   "pick": "Under 152.5 (-105)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Under 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Under 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -106,
+  "pick": "Under 150.5 (-106)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -106,
+   "pick": "Under 150.5 (-106)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Under 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Under 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -108,
+  "pick": "Under 143.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -108,
+   "pick": "Under 143.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_85_100",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Under 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Under 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_delta",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -110,
+  "pick": "Under 149.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -110,
+   "pick": "Under 149.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:pin_move",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 162.5,
+  "price": -110,
+  "pick": "Over 162.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_50_59",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -120,
+  "price": -120,
+  "pick": "Cincinnati Bearcats ML -120",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -120,
+   "price": -120,
+   "pick": "Cincinnati Bearcats ML -120",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_50_59",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 120,
+  "price": 120,
+  "pick": "Arizona Wildcats ML +120",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 120,
+   "price": 120,
+   "pick": "Arizona Wildcats ML +120",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_50_59",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Nebraska Cornhuskers ML -160",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Nebraska Cornhuskers ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:justin_fade+line",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 4.5,
+  "price": -110,
+  "pick": "Charleston Southern Buccaneers +4.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 4.5,
+   "price": -110,
+   "pick": "Charleston Southern Buccaneers +4.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:justin_fade+line+pin+limit",
+  "gid": "298640",
+  "game": "FAIR@RID",
+  "kickoff": "2027-01-02T00:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -110,
+  "pick": "Under 138.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -110,
+   "pick": "Under 138.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_75_84",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_75_84",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -132,
+  "price": -132,
+  "pick": "Texas Longhorns ML -132",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -132,
+   "price": -132,
+   "pick": "Texas Longhorns ML -132",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_75_84",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_75_84",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:fade_public_60_64",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 4.5,
+  "price": -110,
+  "pick": "Charleston Southern Buccaneers +4.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 4.5,
+   "price": -110,
+   "pick": "Charleston Southern Buccaneers +4.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:auto_consensus_gap+fade60+fd_ok",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 160,
+  "price": 160,
+  "pick": "Charleston Southern Buccaneers ML +160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 160,
+   "price": 160,
+   "pick": "Charleston Southern Buccaneers ML +160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:with_public_60_64",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -4.5,
+  "price": -110,
+  "pick": "Longwood Lancers -4.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -4.5,
+   "price": -110,
+   "pick": "Longwood Lancers -4.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_75_84",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -102,
+  "price": -102,
+  "pick": "Oklahoma Sooners ML -102",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -102,
+   "price": -102,
+   "pick": "Oklahoma Sooners ML -102",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_75_84",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_75_84",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Tennessee Volunteers ML +134",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Tennessee Volunteers ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_75_84",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 146,
+  "price": 146,
+  "pick": "Auburn Tigers ML +146",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 146,
+   "price": 146,
+   "pick": "Auburn Tigers ML +146",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_50_59",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -100,
+  "price": -100,
+  "pick": "Texas Tech Red Raiders ML -100",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -100,
+   "price": -100,
+   "pick": "Texas Tech Red Raiders ML -100",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_50_59",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_50_59",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Michigan State Spartans ML +134",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Michigan State Spartans ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "298695",
+  "game": "GT@SYR",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -110,
+  "pick": "Under 150.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -110,
+   "pick": "Under 150.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "301590",
+  "game": "OSU@IOWA",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 142.5,
+  "price": -110,
+  "pick": "Under 142.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 142.5,
+   "price": -110,
+   "pick": "Under 142.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "302690",
+  "game": "DUQ@VCU",
+  "kickoff": "2027-01-02T17:30:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 144.5,
+  "price": -110,
+  "pick": "Under 144.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 144.5,
+   "price": -110,
+   "pick": "Under 144.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "298704",
+  "game": "MIA@PITT",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2100Z",
+  "line": 151.5,
+  "price": -110,
+  "pick": "Over 151.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2100Z",
+   "line": 151.5,
+   "price": -110,
+   "pick": "Over 151.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "301341",
+  "game": "PROV@DEP",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2100Z",
+  "line": 137.5,
+  "price": -115,
+  "pick": "Over 137.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2100Z",
+   "line": 137.5,
+   "price": -115,
+   "pick": "Over 137.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "298688",
+  "game": "MIZZ@ARK",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -110,
+  "pick": "Under 152.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -110,
+   "pick": "Under 152.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "298668",
+  "game": "STAN@LOU",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 139.5,
+  "price": -105,
+  "pick": "Under 139.5 (-105)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 139.5,
+   "price": -105,
+   "pick": "Under 139.5 (-105)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "301584",
+  "game": "ILL@WIS",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 167.5,
+  "price": -110,
+  "pick": "Under 167.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 167.5,
+   "price": -110,
+   "pick": "Under 167.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:follow_move",
+  "gid": "301848",
+  "game": "BYU@ASU",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -110,
+  "pick": "Over 152.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -110,
+   "pick": "Over 152.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:rlm_quiet",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -108,
+  "pick": "Under 143.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -108,
+   "pick": "Under 143.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298695",
+  "game": "GT@SYR",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -15.5,
+  "price": -110,
+  "pick": "Syracuse Orange -15.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -15.5,
+   "price": -110,
+   "pick": "Syracuse Orange -15.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "301590",
+  "game": "OSU@IOWA",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 3.5,
+  "price": -115,
+  "pick": "Ohio State Buckeyes +3.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 3.5,
+   "price": -115,
+   "pick": "Ohio State Buckeyes +3.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298651",
+  "game": "CLEM@NCST",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 7.5,
+  "price": -102,
+  "pick": "Clemson Tigers +7.5 (-102)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 7.5,
+   "price": -102,
+   "pick": "Clemson Tigers +7.5 (-102)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298704",
+  "game": "MIA@PITT",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -5.5,
+  "price": -112,
+  "pick": "Miami (FL) Hurricanes -5.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -5.5,
+   "price": -112,
+   "pick": "Miami (FL) Hurricanes -5.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "301589",
+  "game": "WASH@MICH",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2100Z",
+  "line": 11.5,
+  "price": -110,
+  "pick": "Washington Huskies +11.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2100Z",
+   "line": 11.5,
+   "price": -110,
+   "pick": "Washington Huskies +11.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "301588",
+  "game": "ORE@PSU",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -2.5,
+  "price": -104,
+  "pick": "Oregon Ducks -2.5 (-104)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -2.5,
+   "price": -104,
+   "pick": "Oregon Ducks -2.5 (-104)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -16.5,
+  "price": -110,
+  "pick": "Duke Blue Devils -16.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -16.5,
+   "price": -110,
+   "pick": "Duke Blue Devils -16.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "302694",
+  "game": "DAY@DAV",
+  "kickoff": "2027-01-02T19:30:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 4.5,
+  "price": -102,
+  "pick": "Dayton Flyers +4.5 (-102)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 4.5,
+   "price": -102,
+   "pick": "Dayton Flyers +4.5 (-102)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1.5,
+  "price": -104,
+  "pick": "Mississippi State Bulldogs -1.5 (-104)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1.5,
+   "price": -104,
+   "pick": "Mississippi State Bulldogs -1.5 (-104)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "301584",
+  "game": "ILL@WIS",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 14.5,
+  "price": -120,
+  "pick": "Wisconsin Badgers +14.5 (-120)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 14.5,
+   "price": -120,
+   "pick": "Wisconsin Badgers +14.5 (-120)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:follow_move",
+  "gid": "298646",
+  "game": "USD@SMC",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 10.5,
+  "price": -104,
+  "pick": "San Diego Toreros +10.5 (-104)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 10.5,
+   "price": -104,
+   "pick": "San Diego Toreros +10.5 (-104)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:consensus_gap",
+  "gid": "301341",
+  "game": "PROV@DEP",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 1.5,
+  "price": -122,
+  "pick": "Providence Friars +1.5 (-122)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 1.5,
+   "price": -122,
+   "pick": "Providence Friars +1.5 (-122)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:consensus_gap",
+  "gid": "301588",
+  "game": "ORE@PSU",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 2.5,
+  "price": -118,
+  "pick": "Penn State Nittany Lions +2.5 (-118)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 2.5,
+   "price": -118,
+   "pick": "Penn State Nittany Lions +2.5 (-118)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:consensus_gap",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "spread",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 1.5,
+  "price": -118,
+  "pick": "Alabama Crimson Tide +1.5 (-118)",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 1.5,
+   "price": -118,
+   "pick": "Alabama Crimson Tide +1.5 (-118)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "spread:consensus_gap",
+  "gid": "298646",
+  "game": "USD@SMC",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "spread",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -10.5,
+  "price": -118,
+  "pick": "Saint Mary's Gaels -10.5 (-118)",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -10.5,
+   "price": -118,
+   "pick": "Saint Mary's Gaels -10.5 (-118)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1700,
+  "price": -1700,
+  "pick": "Baylor Bears ML -1700",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1700,
+   "price": -1700,
+   "pick": "Baylor Bears ML -1700",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -410,
+  "price": -410,
+  "pick": "Ole Miss Rebels ML -410",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -410,
+   "price": -410,
+   "pick": "Ole Miss Rebels ML -410",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -295,
+  "price": -295,
+  "pick": "Indiana Hoosiers ML -295",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -295,
+   "price": -295,
+   "pick": "Indiana Hoosiers ML -295",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -900,
+  "price": -900,
+  "pick": "LSU Tigers ML -900",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -900,
+   "price": -900,
+   "pick": "LSU Tigers ML -900",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -132,
+  "price": -132,
+  "pick": "Texas Longhorns ML -132",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -132,
+   "price": -132,
+   "pick": "Texas Longhorns ML -132",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_75",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_75_84",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_75_84",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_quiet_money",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -100,
+  "price": -100,
+  "pick": "Texas Tech Red Raiders ML -100",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -100,
+   "price": -100,
+   "pick": "Texas Tech Red Raiders ML -100",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_quiet_money",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_quiet_money",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_quiet_money",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_quiet_money",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1700,
+  "price": -1700,
+  "pick": "Baylor Bears ML -1700",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1700,
+   "price": -1700,
+   "pick": "Baylor Bears ML -1700",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -410,
+  "price": -410,
+  "pick": "Ole Miss Rebels ML -410",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -410,
+   "price": -410,
+   "pick": "Ole Miss Rebels ML -410",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -295,
+  "price": -295,
+  "pick": "Indiana Hoosiers ML -295",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -295,
+   "price": -295,
+   "pick": "Indiana Hoosiers ML -295",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -900,
+  "price": -900,
+  "pick": "LSU Tigers ML -900",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -900,
+   "price": -900,
+   "pick": "LSU Tigers ML -900",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -132,
+  "price": -132,
+  "pick": "Texas Longhorns ML -132",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -132,
+   "price": -132,
+   "pick": "Texas Longhorns ML -132",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:public_65",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1700,
+  "price": -1700,
+  "pick": "Baylor Bears ML -1700",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1700,
+   "price": -1700,
+   "pick": "Baylor Bears ML -1700",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -410,
+  "price": -410,
+  "pick": "Ole Miss Rebels ML -410",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -410,
+   "price": -410,
+   "pick": "Ole Miss Rebels ML -410",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -295,
+  "price": -295,
+  "pick": "Indiana Hoosiers ML -295",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -295,
+   "price": -295,
+   "pick": "Indiana Hoosiers ML -295",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -900,
+  "price": -900,
+  "pick": "LSU Tigers ML -900",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -900,
+   "price": -900,
+   "pick": "LSU Tigers ML -900",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:with_public_85_100",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Over 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Over 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Over 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Over 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -112,
+  "pick": "Over 143.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -112,
+   "pick": "Over 143.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_65",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Over 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Over 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -112,
+  "pick": "Under 138.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -112,
+   "pick": "Under 138.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -105,
+  "pick": "Under 152.5 (-105)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -105,
+   "pick": "Under 152.5 (-105)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -108,
+  "pick": "Under 149.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -108,
+   "pick": "Under 149.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Under 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Under 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -106,
+  "pick": "Under 150.5 (-106)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -106,
+   "pick": "Under 150.5 (-106)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Under 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Under 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -108,
+  "pick": "Under 143.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -108,
+   "pick": "Under 143.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_65",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Under 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Under 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:sharp_gap",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:sharp_gap",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:sharp_gap",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:sharp_gap",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Under 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Under 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:sharp_gap",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -100,
+  "price": -100,
+  "pick": "Texas Tech Red Raiders ML -100",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -100,
+   "price": -100,
+   "pick": "Texas Tech Red Raiders ML -100",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1700,
+  "price": -1700,
+  "pick": "Baylor Bears ML -1700",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1700,
+   "price": -1700,
+   "pick": "Baylor Bears ML -1700",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -410,
+  "price": -410,
+  "pick": "Ole Miss Rebels ML -410",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -410,
+   "price": -410,
+   "pick": "Ole Miss Rebels ML -410",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -295,
+  "price": -295,
+  "pick": "Indiana Hoosiers ML -295",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -295,
+   "price": -295,
+   "pick": "Indiana Hoosiers ML -295",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -900,
+  "price": -900,
+  "pick": "LSU Tigers ML -900",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -900,
+   "price": -900,
+   "pick": "LSU Tigers ML -900",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Michigan State Spartans ML +134",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Michigan State Spartans ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -132,
+  "price": -132,
+  "pick": "Texas Longhorns ML -132",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -132,
+   "price": -132,
+   "pick": "Texas Longhorns ML -132",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_level",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_75_84",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -112,
+  "pick": "Under 138.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -112,
+   "pick": "Under 138.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:fade_public_75_84",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -108,
+  "pick": "Under 149.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -108,
+   "pick": "Under 149.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_delta",
+  "gid": "301844",
+  "game": "UIC@BEL",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -104,
+  "price": -104,
+  "pick": "Belmont Bruins ML -104",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -104,
+   "price": -104,
+   "pick": "Belmont Bruins ML -104",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_delta",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_delta",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_delta",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_moving",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_moving",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_moving",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_moving",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "under",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Under 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "under",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Under 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_moving",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Over 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Over 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Over 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Over 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -112,
+  "pick": "Over 143.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -112,
+   "pick": "Over 143.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:money_level",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Over 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Over 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "West Virginia Mountaineers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "West Virginia Mountaineers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 490,
+  "price": 490,
+  "pick": "Utah Utes ML +490",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 490,
+   "price": 490,
+   "pick": "Utah Utes ML +490",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 146,
+  "price": 146,
+  "pick": "Auburn Tigers ML +146",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 146,
+   "price": 146,
+   "pick": "Auburn Tigers ML +146",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:justin_fade+line",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 570,
+  "price": 570,
+  "pick": "Loyola Marymount Lions ML +570",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 570,
+   "price": 570,
+   "pick": "Loyola Marymount Lions ML +570",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 138.5,
+  "price": -108,
+  "pick": "Over 138.5 (-108)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 138.5,
+   "price": -108,
+   "pick": "Over 138.5 (-108)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 149.5,
+  "price": -112,
+  "pick": "Over 149.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 149.5,
+   "price": -112,
+   "pick": "Over 149.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Over 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Over 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Over 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Over 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -112,
+  "pick": "Over 143.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -112,
+   "pick": "Over 143.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:public_75",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Over 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Over 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "298695",
+  "game": "GT@SYR",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1800,
+  "price": -1800,
+  "pick": "Syracuse Orange ML -1800",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1800,
+   "price": -1800,
+   "pick": "Syracuse Orange ML -1800",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301590",
+  "game": "OSU@IOWA",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 128,
+  "price": 128,
+  "pick": "Ohio State Buckeyes ML +128",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 128,
+   "price": 128,
+   "pick": "Ohio State Buckeyes ML +128",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "298651",
+  "game": "CLEM@NCST",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 280,
+  "price": 280,
+  "pick": "Clemson Tigers ML +280",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 280,
+   "price": 280,
+   "pick": "Clemson Tigers ML +280",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301589",
+  "game": "WASH@MICH",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2100Z",
+  "line": 530,
+  "price": 530,
+  "pick": "Washington Huskies ML +530",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2100Z",
+   "line": 530,
+   "price": 530,
+   "pick": "Washington Huskies ML +530",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301341",
+  "game": "PROV@DEP",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2100Z",
+  "line": -113,
+  "price": -113,
+  "pick": "DePaul Blue Demons ML -113",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2100Z",
+   "line": -113,
+   "price": -113,
+   "pick": "DePaul Blue Demons ML -113",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "302694",
+  "game": "DAY@DAV",
+  "kickoff": "2027-01-02T19:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 164,
+  "price": 164,
+  "pick": "Dayton Flyers ML +164",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 164,
+   "price": 164,
+   "pick": "Dayton Flyers ML +164",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "298647",
+  "game": "VT@WAKE",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -122,
+  "price": -122,
+  "pick": "Wake Forest Demon Deacons ML -122",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -122,
+   "price": -122,
+   "pick": "Wake Forest Demon Deacons ML -122",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 490,
+  "price": 490,
+  "pick": "Utah Utes ML +490",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 490,
+   "price": 490,
+   "pick": "Utah Utes ML +490",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "298688",
+  "game": "MIZZ@ARK",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "Missouri Tigers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "Missouri Tigers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301584",
+  "game": "ILL@WIS",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 760,
+  "price": 760,
+  "pick": "Wisconsin Badgers ML +760",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 760,
+   "price": 760,
+   "pick": "Wisconsin Badgers ML +760",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:follow_move",
+  "gid": "301848",
+  "game": "BYU@ASU",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 102,
+  "price": 102,
+  "pick": "Arizona State Sun Devils ML +102",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 102,
+   "price": 102,
+   "pick": "Arizona State Sun Devils ML +102",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "302335",
+  "game": "CHSO@LONG",
+  "kickoff": "2027-01-01T22:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 162.5,
+  "price": -110,
+  "pick": "Over 162.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 162.5,
+   "price": -110,
+   "pick": "Over 162.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 152.5,
+  "price": -115,
+  "pick": "Over 152.5 (-115)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 152.5,
+   "price": -115,
+   "pick": "Over 152.5 (-115)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 154.5,
+  "price": -110,
+  "pick": "Over 154.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 154.5,
+   "price": -110,
+   "pick": "Over 154.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 150.5,
+  "price": -114,
+  "pick": "Over 150.5 (-114)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 150.5,
+   "price": -114,
+   "pick": "Over 150.5 (-114)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 165.5,
+  "price": -110,
+  "pick": "Over 165.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 165.5,
+   "price": -110,
+   "pick": "Over 165.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -112,
+  "pick": "Over 143.5 (-112)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -112,
+   "pick": "Over 143.5 (-112)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "total:with_public_85_100",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "total",
+  "side": "over",
+  "at": "2027-01-01T2050Z",
+  "line": 143.5,
+  "price": -110,
+  "pick": "Over 143.5 (-110)",
+  "res": null,
+  "late": {
+   "side": "over",
+   "at": "2027-01-01T2050Z",
+   "line": 143.5,
+   "price": -110,
+   "pick": "Over 143.5 (-110)",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_ratio",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_ratio",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_ratio",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_ratio",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "West Virginia Mountaineers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "West Virginia Mountaineers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 490,
+  "price": 490,
+  "pick": "Utah Utes ML +490",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 490,
+   "price": 490,
+   "pick": "Utah Utes ML +490",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 146,
+  "price": 146,
+  "pick": "Auburn Tigers ML +146",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 146,
+   "price": 146,
+   "pick": "Auburn Tigers ML +146",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:rlm_quiet",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 570,
+  "price": 570,
+  "pick": "Loyola Marymount Lions ML +570",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 570,
+   "price": 570,
+   "pick": "Loyola Marymount Lions ML +570",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -100,
+  "price": -100,
+  "pick": "Texas Tech Red Raiders ML -100",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -100,
+   "price": -100,
+   "pick": "Texas Tech Red Raiders ML -100",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 920,
+  "price": 920,
+  "pick": "Kansas State Wildcats ML +920",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 920,
+   "price": 920,
+   "pick": "Kansas State Wildcats ML +920",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Michigan State Spartans ML +134",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Michigan State Spartans ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:money_moving",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -100,
+  "price": -100,
+  "pick": "Texas Tech Red Raiders ML -100",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -100,
+   "price": -100,
+   "pick": "Texas Tech Red Raiders ML -100",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301854",
+  "game": "ARIZ@ISU",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -142,
+  "price": -142,
+  "pick": "Iowa State Cyclones ML -142",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -142,
+   "price": -142,
+   "pick": "Iowa State Cyclones ML -142",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 920,
+  "price": 920,
+  "pick": "Kansas State Wildcats ML +920",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 920,
+   "price": 920,
+   "pick": "Kansas State Wildcats ML +920",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -300,
+  "price": -300,
+  "pick": "Kansas Jayhawks ML -300",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -300,
+   "price": -300,
+   "pick": "Kansas Jayhawks ML -300",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -2000,
+  "price": -2000,
+  "pick": "Duke Blue Devils ML -2000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -2000,
+   "price": -2000,
+   "pick": "Duke Blue Devils ML -2000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Michigan State Spartans ML +134",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Michigan State Spartans ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -670,
+  "price": -670,
+  "pick": "UCF Knights ML -670",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -670,
+   "price": -670,
+   "pick": "UCF Knights ML -670",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Vanderbilt Commodores ML -160",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Vanderbilt Commodores ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -1000,
+  "price": -1000,
+  "pick": "Houston Cougars ML -1000",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -1000,
+   "price": -1000,
+   "pick": "Houston Cougars ML -1000",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -176,
+  "price": -176,
+  "pick": "Texas A&M Aggies ML -176",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -176,
+   "price": -176,
+   "pick": "Texas A&M Aggies ML -176",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:sharp_gap",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -820,
+  "price": -820,
+  "pick": "Seattle Redhawks ML -820",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -820,
+   "price": -820,
+   "pick": "Seattle Redhawks ML -820",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301851",
+  "game": "TTU@CIN",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -120,
+  "price": -120,
+  "pick": "Cincinnati Bearcats ML -120",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -120,
+   "price": -120,
+   "pick": "Cincinnati Bearcats ML -120",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301340",
+  "game": "HALL@XAV",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -320,
+  "price": -320,
+  "pick": "Xavier Musketeers ML -320",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -320,
+   "price": -320,
+   "pick": "Xavier Musketeers ML -320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301587",
+  "game": "RUTG@PUR",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 280,
+  "price": 280,
+  "pick": "Rutgers Scarlet Knights ML +280",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 280,
+   "price": 280,
+   "pick": "Rutgers Scarlet Knights ML +280",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301590",
+  "game": "OSU@IOWA",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -152,
+  "price": -152,
+  "pick": "Iowa Hawkeyes ML -152",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -152,
+   "price": -152,
+   "pick": "Iowa Hawkeyes ML -152",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298651",
+  "game": "CLEM@NCST",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -350,
+  "price": -350,
+  "pick": "North Carolina State Wolfpack ML -350",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -350,
+   "price": -350,
+   "pick": "North Carolina State Wolfpack ML -350",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298704",
+  "game": "MIA@PITT",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -225,
+  "price": -225,
+  "pick": "Miami (FL) Hurricanes ML -225",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -225,
+   "price": -225,
+   "pick": "Miami (FL) Hurricanes ML -225",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301588",
+  "game": "ORE@PSU",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Penn State Nittany Lions ML +110",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Penn State Nittany Lions ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298647",
+  "game": "VT@WAKE",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -122,
+  "price": -122,
+  "pick": "Wake Forest Demon Deacons ML -122",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -122,
+   "price": -122,
+   "pick": "Wake Forest Demon Deacons ML -122",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301585",
+  "game": "MSU@NEB",
+  "kickoff": "2027-01-02T20:45:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -160,
+  "price": -160,
+  "pick": "Nebraska Cornhuskers ML -160",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -160,
+   "price": -160,
+   "pick": "Nebraska Cornhuskers ML -160",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -118,
+  "price": -118,
+  "pick": "Kentucky Wildcats ML -118",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -118,
+   "price": -118,
+   "pick": "Kentucky Wildcats ML -118",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298688",
+  "game": "MIZZ@ARK",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "Missouri Tigers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "Missouri Tigers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298711",
+  "game": "UNC@BC",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -120,
+  "price": -120,
+  "pick": "North Carolina Tar Heels ML -120",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -120,
+   "price": -120,
+   "pick": "North Carolina Tar Heels ML -120",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298652",
+  "game": "ALA@MSST",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -106,
+  "price": -106,
+  "pick": "Alabama Crimson Tide ML -106",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -106,
+   "price": -106,
+   "pick": "Alabama Crimson Tide ML -106",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301586",
+  "game": "UCLA@MD",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -215,
+  "price": -215,
+  "pick": "UCLA Bruins ML -215",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -215,
+   "price": -215,
+   "pick": "UCLA Bruins ML -215",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Tennessee Volunteers ML +134",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Tennessee Volunteers ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "301848",
+  "game": "BYU@ASU",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": -122,
+  "price": -122,
+  "pick": "BYU Cougars ML -122",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": -122,
+   "price": -122,
+   "pick": "BYU Cougars ML -122",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:consensus_gap",
+  "gid": "298744",
+  "game": "CSB@SAC",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -134,
+  "price": -134,
+  "pick": "Sacramento State Hornets ML -134",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -134,
+   "price": -134,
+   "pick": "Sacramento State Hornets ML -134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 920,
+  "price": 920,
+  "pick": "Kansas State Wildcats ML +920",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 920,
+   "price": 920,
+   "pick": "Kansas State Wildcats ML +920",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "West Virginia Mountaineers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "West Virginia Mountaineers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 1060,
+  "price": 1060,
+  "pick": "California Bears ML +1060",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 1060,
+   "price": 1060,
+   "pick": "California Bears ML +1060",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 490,
+  "price": 490,
+  "pick": "Utah Utes ML +490",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 490,
+   "price": 490,
+   "pick": "Utah Utes ML +490",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 660,
+  "price": 660,
+  "pick": "TCU Horned Frogs ML +660",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 660,
+   "price": 660,
+   "pick": "TCU Horned Frogs ML +660",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_85_100",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 570,
+  "price": 570,
+  "pick": "Loyola Marymount Lions ML +570",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 570,
+   "price": 570,
+   "pick": "Loyola Marymount Lions ML +570",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "301846",
+  "game": "KSU@BAY",
+  "kickoff": "2027-01-02T17:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 920,
+  "price": 920,
+  "pick": "Kansas State Wildcats ML +920",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 920,
+   "price": 920,
+   "pick": "Kansas State Wildcats ML +920",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298671",
+  "game": "UGA@MISS",
+  "kickoff": "2027-01-02T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 320,
+  "price": 320,
+  "pick": "Georgia Bulldogs ML +320",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 320,
+   "price": 320,
+   "pick": "Georgia Bulldogs ML +320",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "301847",
+  "game": "WVU@KU",
+  "kickoff": "2027-01-02T18:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "West Virginia Mountaineers ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "West Virginia Mountaineers ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "301583",
+  "game": "USC@IND",
+  "kickoff": "2027-01-02T19:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 240,
+  "price": 240,
+  "pick": "USC Trojans ML +240",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 240,
+   "price": 240,
+   "pick": "USC Trojans ML +240",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298714",
+  "game": "CAL@DUKE",
+  "kickoff": "2027-01-02T19:15:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 1060,
+  "price": 1060,
+  "pick": "California Bears ML +1060",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 1060,
+   "price": 1060,
+   "pick": "California Bears ML +1060",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298709",
+  "game": "SCAR@LSU",
+  "kickoff": "2027-01-02T20:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 610,
+  "price": 610,
+  "pick": "South Carolina Gamecocks ML +610",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 610,
+   "price": 610,
+   "pick": "South Carolina Gamecocks ML +610",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298679",
+  "game": "UK@OKLA",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": -102,
+  "price": -102,
+  "pick": "Oklahoma Sooners ML -102",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": -102,
+   "price": -102,
+   "pick": "Oklahoma Sooners ML -102",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "301852",
+  "game": "UTAH@UCF",
+  "kickoff": "2027-01-02T21:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 490,
+  "price": 490,
+  "pick": "Utah Utes ML +490",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 490,
+   "price": 490,
+   "pick": "Utah Utes ML +490",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298692",
+  "game": "FLA@TEX",
+  "kickoff": "2027-01-02T23:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 110,
+  "price": 110,
+  "pick": "Florida Gators ML +110",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 110,
+   "price": 110,
+   "pick": "Florida Gators ML +110",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298667",
+  "game": "VAN@TENN",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "home",
+  "at": "2027-01-01T2050Z",
+  "line": 134,
+  "price": 134,
+  "pick": "Tennessee Volunteers ML +134",
+  "res": null,
+  "late": {
+   "side": "home",
+   "at": "2027-01-01T2050Z",
+   "line": 134,
+   "price": 134,
+   "pick": "Tennessee Volunteers ML +134",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "301853",
+  "game": "TCU@HOU",
+  "kickoff": "2027-01-03T01:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 660,
+  "price": 660,
+  "pick": "TCU Horned Frogs ML +660",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 660,
+   "price": 660,
+   "pick": "TCU Horned Frogs ML +660",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298657",
+  "game": "AUB@TXAM",
+  "kickoff": "2027-01-03T01:30:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 146,
+  "price": 146,
+  "pick": "Auburn Tigers ML +146",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 146,
+   "price": 146,
+   "pick": "Auburn Tigers ML +146",
+   "res": null
+  }
+ },
+ {
+  "sport": "cbb",
+  "method": "moneyline:fade_public_65",
+  "gid": "298676",
+  "game": "LMU@SEA",
+  "kickoff": "2027-01-03T03:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-01T2050Z",
+  "line": 570,
+  "price": 570,
+  "pick": "Loyola Marymount Lions ML +570",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-01T2050Z",
+   "line": 570,
+   "price": 570,
+   "pick": "Loyola Marymount Lions ML +570",
    "res": null
   }
  }
