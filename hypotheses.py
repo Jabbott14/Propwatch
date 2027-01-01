@@ -179,6 +179,26 @@ def r_pin_gap(min_gap):
     return f
 
 
+def r_pin_caught(max_gap):
+    """Pinnacle moved toward a side (pin_move) AND FanDuel has ALREADY caught up: its number on
+    that side is better than Pinnacle's by LESS than max_gap (or worse). The complement of
+    r_pin_gap. 2027-01-01, outside research on q_mechanism / pin_move: if the NFL totals edge
+    were retail latency, it would live only where FanDuel still lags; this tests the opposite."""
+    def f(c, g, s, mk):
+        pin, line = s.get("pin_side") or {}, s.get("line") or {}
+        for sd in sides(mk):
+            if calls(s).get("pin_move") != sd or pin.get(sd) is None or line.get(sd) is None:
+                continue
+            if mk == "total":
+                gap = (pin[sd] - line[sd]) if sd == "over" else (line[sd] - pin[sd])
+            else:
+                gap = line[sd] - pin[sd]
+            if gap < max_gap:
+                return sd
+        return None
+    return f
+
+
 # ------------------------------------------------------------------ the register
 F0 = "2026-12-13"
 
@@ -231,6 +251,13 @@ def hypotheses(sport, core):
          "rlm_ratio AND Pinnacle moved the same way (control)"),
         ("rlmr_nopin", "2026-12-25", MARKETS, r_and(r_signal_any("rlm_ratio"), c_not_signal("pin_move")),
          "rlm_ratio and Pinnacle did NOT move that way (control)"),
+        # 2027-01-01, outside research on q_mechanism for pin_move (claude/propwatch-microstructure.md).
+        # Latency mechanism (FanDuel copies Pinnacle late) predicts the edge lives in pin_gap_0.5
+        # and pin_caught is flat. Under-adjustment mechanism (low-confidence totals market, the
+        # whole board under-moves) predicts pin_caught is positive on totals too. Declared before
+        # any forward game. Split by market; never pooled.
+        ("pin_caught", "2027-01-02", ("total", "spread"), r_pin_caught(0.5),
+         "Pinnacle moved toward a side and FanDuel has already caught up (< 0.5 better) -- not latency"),
     ]
     if sport == "nfl":
         H += [

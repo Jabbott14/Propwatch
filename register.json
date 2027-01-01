@@ -320,7 +320,7 @@
    "owner": "unassigned",
    "q": "For each of the 4 live signals: what mechanism does it trade against, documented OUTSIDE our archive?",
    "why": "a correlation with no mechanism is a hypothesis. The Pinnacle limit/news research was 5 minutes of outside reading and produced two register items. Nothing has been read that way about the other signals.",
-   "next": "one signal per week of outside reading"
+   "next": "one signal per week of outside reading || 2027-01-01 OUTSIDE RESEARCH, pin_move (claude/propwatch-microstructure.md): SPREADS need no mechanism -- 37-50 / -18.0% on n=89 close (all games) is ~1.3 SD below the -4.5% vig cost of an efficient, high-limit market. TOTALS: the obvious mechanism, retail LATENCY (FanDuel copies Pinnacle late), is CONTRADICTED in-sample: where FanDuel had already caught up (<0.5 better than Pinnacle) pin_move totals are 43-24 +22.9% (n=67) vs 20-12 +17.7% where it still lagged (n=32). Key numbers do not explain the spread side either (crossing 3/7: 17-20 -10.4%; off-key: 20-30 -23.9%). Left standing: whole-board UNDER-ADJUSTMENT in a low-confidence market -- Pinnacle prices NFL totals at lower limits and wider margins than sides (total<=ML<=spread limits; ~3.9% vs ~2.9% margin, 11-27 sources), so less capital pushes totals all the way. No source measures it. Frozen row pin_caught (hypotheses.py, 2027-01-02) tests it forward: latency predicts pin_caught flat; under-adjustment predicts it positive on totals. EARLY pin_caught totals 13-13 -- the effect is a CLOSE effect. All of this is DISCOVERY. Next signal for this item: follow_move."
   },
   {
    "id": "q_follow_move_conflict",

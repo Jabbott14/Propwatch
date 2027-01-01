@@ -1,13 +1,13 @@
 # CBB hypotheses
 
-Generated 2027-01-01 23:50 UTC from 2164 graded games. Written by `hypotheses.py cbb`.
+Generated 2027-01-01 23:56 UTC from 2164 graded games. Written by `hypotheses.py cbb`.
 
 New ideas, frozen on a date, graded at the snapshot's own line and price, by market.
 **DISCOVERY rows are in-sample** -- the idea was written after those games were
 played. A strong DISCOVERY row is a reason to watch, never to bet. Only FORWARD rows
 (games on or after the frozen date) can promote anything.
 
-**Multiple comparisons:** 60 hypothesis x market cells, each at two timings.
+**Multiple comparisons:** 62 hypothesis x market cells, each at two timings.
 At z>=1.65 chance alone lights up about 1 in 20.
 
 **Sanity check:** `base_under` and `base_over` sit near 50% at -110, and `base_home`
@@ -155,6 +155,7 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | total | rlmq_nopin | 168-178-0 | 48.6 | 52.0 | -23.10 | -6.7 |
 | total | rlmr_pin | 185-150-0 | 55.2 | 52.1 | +19.94 | +6.0 |
 | total | rlmr_nopin | 133-130-0 | 50.6 | 52.1 | -8.16 | -3.1 |
+| total | pin_caught | 366-366-0 | 50.0 | 52.1 | -29.52 | -4.0 |
 | spread | base_home | 774-819-0 | 48.6 | 53.0 | -133.72 | -8.4 |
 | spread | fade_public_65 | 284-254-0 | 52.8 | 52.3 | +5.19 | +1.0 |
 | spread | fade_public_75 | 106-77-0 | 57.9 | 52.2 | +19.98 | +10.9 |
@@ -172,6 +173,7 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | rlmq_nopin | 75-77-0 | 49.3 | 51.7 | -7.26 | -4.8 |
 | spread | rlmr_pin | 66-63-0 | 51.2 | 52.3 | -2.97 | -2.3 |
 | spread | rlmr_nopin | 36-45-0 | 44.4 | 52.1 | -12.15 | -15.0 |
+| spread | pin_caught | 387-403-0 | 49.0 | 51.8 | -42.20 | -5.3 |
 | moneyline | base_home | 949-482-0 | 66.3 | 69.3 | -56.54 | -4.0 |
 | moneyline | fade_public_65 | 361-970-0 | 27.1 | 27.5 | -176.01 | -13.2 |
 | moneyline | fade_public_75 | 329-943-0 | 25.9 | 26.5 | -180.93 | -14.2 |
@@ -214,6 +216,7 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | total | rlmq_pin | 0-3-0 | 0.0 | 52.4 | -3.00 | -100.0 |
 | total | rlmq_nopin | 36-29-0 | 55.4 | 52.1 | +4.08 | +6.3 |
 | total | rlmr_nopin | 27-12-0 | 69.2 | 52.2 | +12.81 | +32.8 |
+| total | pin_caught | 7-7-0 | 50.0 | 52.1 | -0.55 | -3.9 |
 | spread | base_home | 771-819-0 | 48.5 | 53.0 | -134.30 | -8.4 |
 | spread | fade_public_65 | 13-15-0 | 46.4 | 51.8 | -2.85 | -10.2 |
 | spread | fade_public_75 | 6-7-0 | 46.2 | 51.5 | -1.30 | -10.0 |
@@ -226,6 +229,7 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | spread | rlmq_nopin | 5-4-0 | 55.6 | 52.2 | +0.56 | +6.2 |
 | spread | rlmr_pin | 1-0-0 | 100.0 | 50.0 | +1.00 | +100.0 |
 | spread | rlmr_nopin | 3-4-0 | 42.9 | 51.3 | -1.16 | -16.5 |
+| spread | pin_caught | 5-7-0 | 41.7 | 52.4 | -2.36 | -19.7 |
 | moneyline | base_home | 931-482-0 | 65.9 | 69.1 | -62.09 | -4.4 |
 | moneyline | fade_public_65 | 67-178-0 | 27.3 | 27.0 | +0.42 | +0.2 |
 | moneyline | fade_public_75 | 65-172-0 | 27.4 | 26.2 | +4.35 | +1.8 |
@@ -274,3 +278,4 @@ near 50% on spreads. If they do not, the grader is wrong, not the market.
 | rlmq_nopin | 2026-12-25 | total, spread, moneyline | rlm_quiet and Pinnacle did NOT move that way (unbacked move / head-fake shape) |
 | rlmr_pin | 2026-12-25 | total, spread, moneyline | rlm_ratio AND Pinnacle moved the same way (control) |
 | rlmr_nopin | 2026-12-25 | total, spread, moneyline | rlm_ratio and Pinnacle did NOT move that way (control) |
+| pin_caught | 2027-01-02 | total, spread | Pinnacle moved toward a side and FanDuel has already caught up (< 0.5 better) -- not latency |

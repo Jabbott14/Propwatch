@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 23:50 UTC",
+ "generated": "2027-01-01 23:56 UTC",
  "cells": [
   {
    "half": "DISCOVERY",
@@ -280,6 +280,26 @@
    "L": 9,
    "P": 0,
    "units": 8.202
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_caught",
+   "market": "spread",
+   "W": 28,
+   "L": 39,
+   "P": 1,
+   "units": -12.937
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "close",
+   "hypothesis": "pin_caught",
+   "market": "total",
+   "W": 43,
+   "L": 24,
+   "P": 0,
+   "units": 15.317
   },
   {
    "half": "DISCOVERY",
@@ -850,6 +870,26 @@
    "L": 1,
    "P": 0,
    "units": -1.0
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "pin_caught",
+   "market": "spread",
+   "W": 14,
+   "L": 14,
+   "P": 0,
+   "units": -0.999
+  },
+  {
+   "half": "DISCOVERY",
+   "timing": "early",
+   "hypothesis": "pin_caught",
+   "market": "total",
+   "W": 13,
+   "L": 13,
+   "P": 0,
+   "units": -1.083
   },
   {
    "half": "DISCOVERY",
