@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T00:47Z",
+ "generated": "2027-01-01T02:50Z",
  "counts": {
   "broken": 3,
   "loaded": 10,
-  "followed": 5
+  "followed": 4
  },
  "broken": [
   {
@@ -25,11 +25,11 @@
    "e_ts": "2026-12-30T0022Z",
    "e_tix": 75,
    "e_mny": 80,
-   "nb": 6709,
+   "nb": 6780,
    "st": "2027-01-03T21:05:00.000Z",
-   "snaps": 126,
-   "held": 36,
-   "lheld": 126,
+   "snaps": 136,
+   "held": 46,
+   "lheld": 136,
    "pin": -5.5,
    "lim": 20000,
    "bet_side": "ARI",
@@ -54,11 +54,11 @@
    "e_ts": "2026-12-30T0022Z",
    "e_tix": 77,
    "e_mny": 80,
-   "nb": 11743,
+   "nb": 11854,
    "st": "2027-01-03T21:25:00.000Z",
-   "snaps": 126,
-   "held": 35,
-   "lheld": 108,
+   "snaps": 136,
+   "held": 45,
+   "lheld": 118,
    "pin": 5.5,
    "lim": 30000,
    "bet_side": "CHI",
@@ -83,15 +83,15 @@
    "e_ts": "2026-12-31T1128Z",
    "e_tix": 68,
    "e_mny": 65,
-   "nb": 5982,
+   "nb": 6083,
    "st": "2027-01-03T21:25:00.000Z",
-   "snaps": 126,
-   "held": 27,
-   "lheld": 27,
+   "snaps": 136,
+   "held": 37,
+   "lheld": 37,
    "pin": 39.5,
    "lim": 3000,
    "bet_side": "under",
-   "pin_verdict": "17 changes over 2026-12-29T0002Z -> 2026-12-31T2351Z; path ... 41 -> 41 -> 41 -> 41 -> 41 -> 41 -> 41 -> 39.5; extreme 39.5; now 39.5; limit $3,000; still at its extreme, held 1 change(s)"
+   "pin_verdict": "18 changes over 2026-12-29T0002Z -> 2027-01-01T0108Z; path ... 41 -> 41 -> 41 -> 41 -> 41 -> 41 -> 39.5 -> 39.5; extreme 39.5; now 39.5; limit $3,000; still at its extreme, held 2 change(s)"
   }
  ]
 }
