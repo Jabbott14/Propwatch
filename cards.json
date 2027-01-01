@@ -26066,6 +26066,25 @@
   "why_lean": "band C: weighted ROI below +20%"
  },
  {
+  "id": "2027-01-01-cbb-NIAG@SHU-total-over",
+  "given": "2027-01-01T10:31Z",
+  "sport": "cbb",
+  "game": "NIAG@SHU",
+  "kickoff": "2027-01-01T19:00:00Z",
+  "market": "total",
+  "side": "over",
+  "team": null,
+  "pick": "Over 152.5 (-115)",
+  "line": 152.5,
+  "price": -115,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +2.9, raw 4-3; Pin 152.5 ($500)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+ },
+ {
   "id": "2027-01-01-cbb-SPC@QUIN-total-under",
   "given": "2027-01-01T07:43Z",
   "sport": "cbb",
@@ -26083,6 +26102,25 @@
   "units": 1.0,
   "result": null,
   "why_lean": "band C: weighted ROI below +20%; rule 3 retrace (via cbb board pin_bounce); SPLIT: signals point both ways"
+ },
+ {
+  "id": "2027-01-01-cbb-IONA@SIE-total-under",
+  "given": "2027-01-01T10:31Z",
+  "sport": "cbb",
+  "game": "IONA@SIE",
+  "kickoff": "2027-01-01T20:00:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 162.5 (-110)",
+  "line": 162.5,
+  "price": -110,
+  "group": "LEAN",
+  "driver": "cbb band C, weighted ROI +0.6, raw 4-0; Pin 162.5 ($500)",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "why_lean": "band C: weighted ROI below +20%"
  },
  {
   "id": "2026-12-31-cbb-DRKE@MURR-total-over",

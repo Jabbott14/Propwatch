@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T09:56Z
+Generated 2027-01-01T10:31Z
 
 ```
 
@@ -72,12 +72,14 @@ Generated 2027-01-01T09:56Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 59
+open: 61
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-moneyline-home         MRST ML -950
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-moneyline-away         MRMK ML -166
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-total-under            Under 134.5 (-110)
+  2027-01-01T19:00  LEAN       2027-01-01-cbb-NIAG@SHU-total-over             Over 152.5 (-115)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-SPC@QUIN-total-under            Under 130.5 (-112)
+  2027-01-01T20:00  LEAN       2027-01-01-cbb-IONA@SIE-total-under            Under 162.5 (-110)
   2027-01-01T21:00  LEAN       2026-12-31-cbb-DRKE@MURR-total-over            Over 152.5 (-115)
   2027-01-01T21:00  LEAN       2027-01-01-cbb-DRKE@MURR-total-over            Over 153.5 (-115)
   2027-01-01T22:00  LEAN       2027-01-01-cbb-UIC@BEL-total-under             Under 136.5 (-110)

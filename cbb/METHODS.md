@@ -1,6 +1,6 @@
 # CBB methods, ranked
 
-Generated 2027-01-01 09:56 UTC by `methods.py` from 2164 graded games. No Claude session.
+Generated 2027-01-01 10:31 UTC by `methods.py` from 2164 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -155,45 +155,68 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 
 | best status | kickoff (UTC) | game | play | best method | others | other side also has plays |
 |---|---|---|---|---|---|---|
-| LEAD | 2027-01-01T19:00 | NIAG@SHU | Under 152.5 (-105) | `old_strong` 96-65 (+14.6%) | justin_fade+line, pin_holding+good_number, pin_holding, money_delta, pin_move, justin_fade+line+pin, fade_public_60_64, mined_swing_quiet_game, follow_move, rlm_quiet | yes |
-| LEAD | 2027-01-02T00:00 | FAIR@RID | Under 139.5 (-105) | `old_strong` 96-65 (+14.6%) | pin_rlm, justin_quiet_money, justin_fade+line, pin_holding+good_number, pin_holding, rlm_ratio, money_delta, pin_move, justin_quiet_money+pin, justin_fade+line+pin, mined_swing_quiet_game, follow_move, rlm_quiet, fade_public_65, sharp_gap, fade_public_75_84, money_moving | yes |
-| LEAD | 2027-01-01T19:00 | MRMK@MAN | Under 133.5 (-110) | `justin_quiet_money` 27-18 (+15.2%) | justin_fade+line, rlm_ratio, fade_public_85_100, money_delta, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| LEAD | 2027-01-01T19:00 | NIAG@SHU | Under 152.5 (-105) | `old_strong` 96-65 (+14.6%) | justin_fade+line, pin_holding+good_number, pin_holding, pin_move, justin_fade+line+pin, fade_public_65_74, follow_move, rlm_quiet, fade_public_65 | yes |
+| LEAD | 2027-01-02T00:00 | FAIR@RID | Under 139.5 (-105) | `old_strong` 96-65 (+14.6%) | pin_rlm, justin_quiet_money, justin_fade+line, pin_holding+good_number, pin_holding, rlm_ratio, fade_public_85_100, money_delta, pin_move, justin_quiet_money+pin, justin_fade+line+pin, mined_swing_quiet_game, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
 | LEAD | 2027-01-01T19:00 | CAN@MRST | Under 130.5 (-105) | `justin_quiet_money` 27-18 (+15.2%) | justin_fade+line, rlm_ratio, fade_public_85_100, money_delta, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
-| LEAD | 2027-01-01T19:00 | SPC@QUIN | Under 130.5 (-112) | `justin_quiet_money` 27-18 (+15.2%) | justin_fade+line, rlm_ratio, money_delta, follow_move, rlm_quiet, fade_public_65, sharp_gap, fade_public_75_84, money_moving | yes |
-| LEAD | 2027-01-01T19:00 | MRMK@MAN | Merrimack Warriors ML -166 | `pin_move` 272-283 (+5.9%) | pin_holding, pin_holding+good_number, public_75, public_65, with_public_85_100, money_level, follow_move, consensus_gap | yes |
-| LEAD | 2027-01-01T19:00 | CAN@MRST | Marist Red Foxes ML -950 | `pin_move` 272-283 (+5.9%) | pin_holding, public_75, public_65, with_public_85_100, money_level, follow_move, money_moving, sharp_gap | yes |
-| COOLING | 2027-01-01T19:00 | MRMK@MAN | Merrimack Warriors -3.5 (-114) | `pin_holding+good_number` 30-22 (+9.5%) | pin_holding, pin_value, pin_move |  |
-| COOLING | 2027-01-01T19:00 | CAN@MRST | Marist Red Foxes -12.5 (-110) | `pin_holding+good_number` 30-22 (+9.5%) | pin_holding, follow_move, pin_move |  |
-| LEAD | 2027-01-01T19:00 | MRMK@MAN | Over 133.5 (-110) | `pin_value` 405-340 (+3.1%) | consensus_gap, public_65, money_level, public_75, with_public_85_100 | yes |
+| LEAD | 2027-01-01T19:00 | SPC@QUIN | Under 130.5 (-112) | `justin_quiet_money` 27-18 (+15.2%) | justin_fade+line, rlm_ratio, fade_public_85_100, money_delta, follow_move, rlm_quiet, fade_public_65, sharp_gap, money_moving | yes |
+| LEAD | 2027-01-01T19:00 | UNCA@SCUS | Under 143.5 (-110) | `justin_quiet_money` 27-18 (+15.2%) | justin_fade+line, follow_move, rlm_quiet, fade_public_65, sharp_gap, fade_public_75_84 | yes |
+| LEAD | 2027-01-01T19:00 | MRMK@MAN | Merrimack Warriors ML -166 | `pin_move` 272-283 (+5.9%) | pin_holding, pin_holding+good_number, pin_value, public_75, public_65, with_public_85_100, money_level, follow_move, consensus_gap | yes |
+| LEAD | 2027-01-01T19:00 | CAN@MRST | Marist Red Foxes ML -950 | `pin_move` 272-283 (+5.9%) | pin_holding, public_75, public_65, with_public_85_100, money_level, follow_move | yes |
+| LEAD | 2027-01-01T19:00 | MRMK@MAN | Under 133.5 (-110) | `justin_fade+line` 22-16 (+11.8%) | fade_public_85_100, follow_move, rlm_quiet, fade_public_65 | yes |
+| COOLING | 2027-01-01T19:00 | MRMK@MAN | Merrimack Warriors -3.5 (-114) | `pin_holding+good_number` 30-22 (+9.5%) | pin_holding, pin_value, pin_move, money_level, consensus_gap, money_moving, sharp_gap, with_public_50_59 | yes |
+| COOLING | 2027-01-01T19:00 | CAN@MRST | Marist Red Foxes -12.5 (-110) | `pin_holding+good_number` 30-22 (+9.5%) | pin_holding, mined_sharp_steady_low_total, follow_move, pin_move, money_level, money_moving, sharp_gap, with_public_50_59 | yes |
+| LEAD | 2027-01-01T19:00 | MRMK@MAN | Over 133.5 (-110) | `pin_value` 405-340 (+3.1%) | consensus_gap, public_65, sharp_gap, money_moving, money_level, public_75, with_public_85_100 | yes |
 | LEAD | 2027-01-01T19:00 | CAN@MRST | Over 130.5 (-115) | `pin_value` 405-340 (+3.1%) | consensus_gap, pin_move, public_65, money_level, public_75, with_public_85_100 | yes |
-| LEAD | 2027-01-01T19:00 | SPC@QUIN | Over 130.5 (-108) | `pin_value` 405-340 (+3.1%) | pin_move, with_public_75_84, public_65, money_level, public_75 | yes |
-| LEAD | 2027-01-01T21:00 | DRKE@MURR | Over 153.5 (-115) | `pin_value` 405-340 (+3.1%) | with_public_65_74, follow_move, public_65, sharp_gap, money_moving, money_level | yes |
-| COOLING | 2027-01-01T19:00 | NIAG@SHU | Over 152.5 (-115) | `consensus_gap` 175-145 (+3.4%) | with_public_60_64, sharp_gap, money_moving, money_level | yes |
-| LEAD | 2027-01-01T22:00 | UIC@BEL | Under 136.5 (-110) | `fade_public_85_100` 23-19 (+4.9%) | money_delta, fade_public_65, sharp_gap, money_moving | yes |
+| LEAD | 2027-01-01T19:00 | SPC@QUIN | Over 130.5 (-108) | `pin_value` 405-340 (+3.1%) | pin_move, public_65, money_level, public_75, with_public_85_100 | yes |
+| LEAD | 2027-01-01T21:00 | DRKE@MURR | Over 153.5 (-115) | `pin_value` 405-340 (+3.1%) | follow_move, with_public_75_84, public_65, sharp_gap, money_moving, money_level, public_75 | yes |
+| COOLING | 2027-01-01T19:00 | NIAG@SHU | Over 152.5 (-115) | `consensus_gap` 175-145 (+3.4%) | with_public_65_74, public_65, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2027-01-01T19:00 | UNCA@SCUS | Over 143.5 (-110) | `consensus_gap` 175-145 (+3.4%) | with_public_75_84, public_65, money_moving, money_level, public_75 | yes |
+| COOLING | 2027-01-01T22:00 | CHSO@LONG | Over 161.5 (-110) | `consensus_gap` 175-145 (+3.4%) | fade_public_50_59 | yes |
+| LEAD | 2027-01-01T22:00 | UIC@BEL | Under 136.5 (-110) | `fade_public_85_100` 23-19 (+4.9%) | fade_public_65, sharp_gap, money_moving | yes |
+| COOLING | 2027-01-01T20:00 | IONA@SIE | Under 162.5 (-110) | `money_delta` 283-256 (+0.6%) | mined_swing_quiet_game, fade_public_50_59, sharp_gap, money_moving, money_level | yes |
+| COOLING | 2027-01-01T19:00 | MRMK@MAN | Manhattan Jaspers +3.5 (-106) | `fade_public_50_59` 31-28 (+0.9%) | - | yes |
+| COOLING | 2027-01-01T19:00 | NIAG@SHU | Niagara Purple Eagles +4.5 (-106) | `fade_public_50_59` 31-28 (+0.9%) | - | yes |
+| COOLING | 2027-01-01T19:00 | CAN@MRST | Canisius Golden Griffins +12.5 (-110) | `fade_public_50_59` 31-28 (+0.9%) | - | yes |
+| COOLING | 2027-01-01T19:00 | SPC@QUIN | St. Peter's Peacocks +3.5 (-110) | `fade_public_50_59` 31-28 (+0.9%) | follow_move | yes |
 | TRIAL | 2027-01-01T22:00 | UIC@BEL | UIC Flames ML -111 | `with_public_50_59` 5-0 (+85.9%) | money_level, money_moving, sharp_gap, consensus_gap | yes |
-| TRIAL | 2027-01-01T20:00 | IONA@SIE | Under 162.5 (-110) | `fade_public_60_64` 8-5 (+17.2%) | sharp_gap, money_moving | yes |
+| TRIAL | 2027-01-01T21:00 | PRE@RAD | Radford Highlanders ML -134 | `with_public_75_84` 8-4 (+13.4%) | public_75, public_65, money_level, follow_move | yes |
+| TRIAL | 2027-01-01T19:00 | UNCA@SCUS | UNC Asheville Bulldogs ML +102 | `fade_public_65_74` 4-3 (+16.9%) | sharp_gap, consensus_gap, fade_public_65 | yes |
 | TRIAL | 2027-01-01T19:00 | CAN@MRST | Canisius Golden Griffins ML +640 | `auto_consensus_gap+fade60+fd_ok` 3-4 (+12.9%) | auto_consensus_gap+fade60+pin_hold, auto_pin_value+fade60+pin_hold, pin_value, consensus_gap, fade_public_85_100, fade_public_65 | yes |
-| TRIAL | 2027-01-01T21:00 | DRKE@MURR | Drake Bulldogs ML +1100 | `auto_consensus_gap+fade60+fd_ok` 3-4 (+12.9%) | auto_consensus_gap+fade60+pin_hold, auto_pin_value+fade60+pin_hold, pin_value, consensus_gap, fade_public_85_100, fade_public_65 | yes |
-| TRIAL | 2027-01-01T19:00 | NIAG@SHU | Niagara Purple Eagles ML +164 | `auto_consensus_gap+fade60+pin_hold` 3-4 (+12.9%) | money_delta, money_moving, sharp_gap, consensus_gap, fade_public_85_100, fade_public_65 | yes |
-| TRIAL | 2027-01-01T21:00 | DRKE@MURR | Under 153.5 (-105) | `fade_public_65_74` 13-16 (-14.2%) | fade_public_65 | yes |
-| TRIAL | 2027-01-01T20:00 | IONA@SIE | Over 162.5 (-110) | `with_public_60_64` 5-8 (-26.5%) | money_level | yes |
+| TRIAL | 2027-01-01T21:00 | DRKE@MURR | Drake Bulldogs ML +1100 | `auto_consensus_gap+fade60+fd_ok` 3-4 (+12.9%) | auto_consensus_gap+fade60+pin_hold, auto_pin_value+fade60+pin_hold, pin_value, money_delta, money_moving, sharp_gap, consensus_gap, fade_public_85_100, fade_public_65 | yes |
+| TRIAL | 2027-01-01T19:00 | NIAG@SHU | Niagara Purple Eagles ML +164 | `auto_consensus_gap+fade60+pin_hold` 3-4 (+12.9%) | money_delta, consensus_gap, fade_public_85_100, fade_public_65 | yes |
+| TRIAL | 2027-01-01T20:00 | IONA@SIE | Over 162.5 (-110) | `with_public_50_59` 15-13 (+2.2%) | - | yes |
+| TRIAL | 2027-01-01T22:00 | CHSO@LONG | Under 161.5 (-110) | `with_public_50_59` 15-13 (+2.2%) | follow_move, sharp_gap, money_moving, money_level | yes |
+| TRIAL | 2027-01-01T19:00 | UNCA@SCUS | USC Upstate Spartans ML -122 | `with_public_65_74` 3-4 (-24.3%) | public_65, money_level, follow_move, money_moving | yes |
+| TRIAL | 2027-01-01T21:00 | PRE@RAD | Presbyterian Blue Hose ML +112 | `fade_public_75_84` 4-8 (-28.2%) | sharp_gap, fade_public_65 | yes |
 | TRIAL | 2027-01-01T22:00 | UIC@BEL | Belmont Bruins ML -108 | `fade_public_50_59` 0-5 (-100.0%) | - | yes |
-| BENCH | 2027-01-01T20:00 | IONA@SIE | Iona Gaels +8.5 (-110) | `pin_value` 343-302 (-0.6%) | consensus_gap | yes |
-| BENCH | 2027-01-01T19:00 | NIAG@SHU | Sacred Heart Pioneers -4.5 (-114) | `follow_move` 522-500 (-2.0%) | - |  |
-| BENCH | 2027-01-01T19:00 | SPC@QUIN | St. Peter's Peacocks +3.5 (-110) | `follow_move` 522-500 (-2.0%) | - |  |
+| BENCH | 2027-01-01T20:00 | IONA@SIE | Iona Gaels +8.5 (-110) | `pin_value` 343-302 (-0.6%) | - | yes |
+| BENCH | 2027-01-01T19:00 | NIAG@SHU | Sacred Heart Pioneers -4.5 (-114) | `follow_move` 522-500 (-2.0%) | money_level, money_moving, sharp_gap, with_public_50_59 | yes |
 | BENCH | 2027-01-01T20:00 | IONA@SIE | Siena Saints -8.5 (-110) | `follow_move` 522-500 (-2.0%) | - | yes |
 | BENCH | 2027-01-01T21:00 | DRKE@MURR | Murray State Racers -16.5 (-106) | `follow_move` 522-500 (-2.0%) | - |  |
-| BENCH | 2027-01-01T19:00 | NIAG@SHU | Sacred Heart Pioneers ML -200 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move | yes |
+| BENCH | 2027-01-01T21:00 | PRE@RAD | Radford Highlanders -2.5 (-108) | `follow_move` 522-500 (-2.0%) | - | yes |
+| BENCH | 2027-01-01T22:00 | CHSO@LONG | Charleston Southern Buccaneers +3.5 (-110) | `follow_move` 522-500 (-2.0%) | - |  |
+| BENCH | 2027-01-01T19:00 | SPC@QUIN | Quinnipiac Bobcats -3.5 (-110) | `money_level` 677-640 (-2.3%) | money_moving, sharp_gap, with_public_50_59 | yes |
+| BENCH | 2027-01-01T21:00 | PRE@RAD | Presbyterian Blue Hose +2.5 (-112) | `consensus_gap` 119-108 (-2.5%) | - | yes |
+| BENCH | 2027-01-01T19:00 | NIAG@SHU | Sacred Heart Pioneers ML -200 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move, money_moving, sharp_gap | yes |
 | BENCH | 2027-01-01T19:00 | SPC@QUIN | Quinnipiac Bobcats ML -160 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, money_moving, sharp_gap, consensus_gap | yes |
-| BENCH | 2027-01-01T20:00 | IONA@SIE | Siena Saints ML -375 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move, money_moving, sharp_gap | yes |
-| BENCH | 2027-01-01T21:00 | DRKE@MURR | Murray State Racers ML -2300 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move, money_moving, sharp_gap | yes |
+| BENCH | 2027-01-01T19:00 | WEBB@WIN | Winthrop Eagles ML -225 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move, sharp_gap | yes |
+| BENCH | 2027-01-01T20:00 | IONA@SIE | Siena Saints ML -375 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move | yes |
+| BENCH | 2027-01-01T21:00 | DRKE@MURR | Murray State Racers ML -2300 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, follow_move | yes |
+| BENCH | 2027-01-01T22:00 | CHSO@LONG | Longwood Lancers ML -162 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, sharp_gap, consensus_gap | yes |
 | BENCH | 2027-01-02T00:00 | FAIR@RID | Fairfield Stags ML -430 | `public_75` 92-28 (-2.5%) | public_65, with_public_85_100, money_level, consensus_gap | yes |
-| BENCH | 2027-01-02T00:00 | FAIR@RID | Over 139.5 (-115) | `with_public_75_84` 19-18 (-2.8%) | public_65, money_level, public_75 | yes |
+| BENCH | 2027-01-01T19:00 | WEBB@WIN | Over 156.5 (-110) | `with_public_75_84` 19-18 (-2.8%) | public_65, sharp_gap, money_level, public_75 | yes |
+| BENCH | 2027-01-01T21:00 | PRE@RAD | Over 139.5 (-110) | `with_public_75_84` 19-18 (-2.8%) | public_65, money_level, public_75 | yes |
 | BENCH | 2027-01-02T00:00 | FAIR@RID | Rider Broncs ML +330 | `justin_quiet_money` 11-24 (-3.1%) | money_delta, justin_fade+line, follow_move, rlm_ratio, rlm_quiet, money_moving, sharp_gap, fade_public_85_100, fade_public_65 | yes |
 | BENCH | 2027-01-01T22:00 | UIC@BEL | Over 136.5 (-110) | `public_65` 54-54 (-5.1%) | money_level, public_75, with_public_85_100 | yes |
+| BENCH | 2027-01-02T00:00 | FAIR@RID | Over 139.5 (-115) | `public_65` 54-54 (-5.1%) | money_level, public_75, with_public_85_100 | yes |
+| BENCH | 2027-01-01T19:00 | WEBB@WIN | Under 156.5 (-110) | `fade_public_65` 222-227 (-5.1%) | fade_public_75_84, money_moving | yes |
+| BENCH | 2027-01-01T21:00 | DRKE@MURR | Under 153.5 (-105) | `fade_public_65` 222-227 (-5.1%) | fade_public_75_84 | yes |
+| BENCH | 2027-01-01T21:00 | PRE@RAD | Under 139.5 (-110) | `fade_public_65` 222-227 (-5.1%) | sharp_gap, fade_public_75_84 | yes |
 | BENCH | 2027-01-01T19:00 | MRMK@MAN | Manhattan Jaspers ML +138 | `money_delta` 143-312 (-5.6%) | money_moving, sharp_gap, fade_public_85_100, fade_public_65 | yes |
+| BENCH | 2027-01-01T20:00 | IONA@SIE | Iona Gaels ML +290 | `money_delta` 143-312 (-5.6%) | pin_rlm, money_moving, sharp_gap, fade_public_85_100, fade_public_65 | yes |
 | BENCH | 2027-01-01T19:00 | SPC@QUIN | St. Peter's Peacocks ML +132 | `justin_fade+line` 17-38 (-8.9%) | follow_move, rlm_quiet, fade_public_85_100, fade_public_65 | yes |
-| BENCH | 2027-01-01T20:00 | IONA@SIE | Iona Gaels ML +290 | `fade_public_85_100` 24-84 (-26.5%) | fade_public_65 | yes |
+| BENCH | 2027-01-01T22:00 | CHSO@LONG | Charleston Southern Buccaneers ML +136 | `justin_fade+line` 17-38 (-8.9%) | follow_move, rlm_quiet, fade_public_85_100, fade_public_65 | yes |
+| BENCH | 2027-01-01T19:00 | WEBB@WIN | Gardner-Webb Runnin' Bulldogs ML +188 | `fade_public_85_100` 24-84 (-26.5%) | fade_public_65 | yes |
 
 ## What the search added this run
 

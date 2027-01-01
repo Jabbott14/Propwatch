@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:56Z",
+ "generated": "2027-01-01T10:31Z",
  "graded_games": 2164,
  "methods": [
   {
@@ -7118,13 +7118,12 @@
     "total:justin_fade+line",
     "total:pin_holding+good_number",
     "total:pin_holding",
-    "total:money_delta",
     "total:pin_move",
     "total:justin_fade+line+pin",
-    "total:fade_public_60_64",
-    "total:mined_swing_quiet_game",
+    "total:fade_public_65_74",
     "total:follow_move",
-    "total:rlm_quiet"
+    "total:rlm_quiet",
+    "total:fade_public_65"
    ],
    "best_status": "LEAD"
   },
@@ -7142,32 +7141,12 @@
     "total:pin_holding+good_number",
     "total:pin_holding",
     "total:rlm_ratio",
+    "total:fade_public_85_100",
     "total:money_delta",
     "total:pin_move",
     "total:justin_quiet_money+pin",
     "total:justin_fade+line+pin",
     "total:mined_swing_quiet_game",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65",
-    "total:sharp_gap",
-    "total:fade_public_75_84",
-    "total:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T19:00:00.000Z",
-   "game": "MRMK@MAN",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 133.5 (-110)",
-   "methods": [
-    "total:justin_quiet_money",
-    "total:justin_fade+line",
-    "total:rlm_ratio",
-    "total:fade_public_85_100",
-    "total:money_delta",
     "total:follow_move",
     "total:rlm_quiet",
     "total:fade_public_65",
@@ -7206,13 +7185,30 @@
     "total:justin_quiet_money",
     "total:justin_fade+line",
     "total:rlm_ratio",
+    "total:fade_public_85_100",
     "total:money_delta",
     "total:follow_move",
     "total:rlm_quiet",
     "total:fade_public_65",
     "total:sharp_gap",
-    "total:fade_public_75_84",
     "total:money_moving"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "UNCA@SCUS",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 143.5 (-110)",
+   "methods": [
+    "total:justin_quiet_money",
+    "total:justin_fade+line",
+    "total:follow_move",
+    "total:rlm_quiet",
+    "total:fade_public_65",
+    "total:sharp_gap",
+    "total:fade_public_75_84"
    ],
    "best_status": "LEAD"
   },
@@ -7226,6 +7222,7 @@
     "moneyline:pin_move",
     "moneyline:pin_holding",
     "moneyline:pin_holding+good_number",
+    "moneyline:pin_value",
     "moneyline:public_75",
     "moneyline:public_65",
     "moneyline:with_public_85_100",
@@ -7248,9 +7245,22 @@
     "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:money_level",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
+    "moneyline:follow_move"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "MRMK@MAN",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 133.5 (-110)",
+   "methods": [
+    "total:justin_fade+line",
+    "total:fade_public_85_100",
+    "total:follow_move",
+    "total:rlm_quiet",
+    "total:fade_public_65"
    ],
    "best_status": "LEAD"
   },
@@ -7264,7 +7274,12 @@
     "spread:pin_holding+good_number",
     "spread:pin_holding",
     "spread:pin_value",
-    "spread:pin_move"
+    "spread:pin_move",
+    "spread:money_level",
+    "spread:consensus_gap",
+    "spread:money_moving",
+    "spread:sharp_gap",
+    "spread:with_public_50_59"
    ],
    "best_status": "COOLING"
   },
@@ -7277,8 +7292,13 @@
    "methods": [
     "spread:pin_holding+good_number",
     "spread:pin_holding",
+    "spread:mined_sharp_steady_low_total",
     "spread:follow_move",
-    "spread:pin_move"
+    "spread:pin_move",
+    "spread:money_level",
+    "spread:money_moving",
+    "spread:sharp_gap",
+    "spread:with_public_50_59"
    ],
    "best_status": "COOLING"
   },
@@ -7292,6 +7312,8 @@
     "total:pin_value",
     "total:consensus_gap",
     "total:public_65",
+    "total:sharp_gap",
+    "total:money_moving",
     "total:money_level",
     "total:public_75",
     "total:with_public_85_100"
@@ -7324,10 +7346,10 @@
    "methods": [
     "total:pin_value",
     "total:pin_move",
-    "total:with_public_75_84",
     "total:public_65",
     "total:money_level",
-    "total:public_75"
+    "total:public_75",
+    "total:with_public_85_100"
    ],
    "best_status": "LEAD"
   },
@@ -7339,12 +7361,13 @@
    "pick": "Over 153.5 (-115)",
    "methods": [
     "total:pin_value",
-    "total:with_public_65_74",
     "total:follow_move",
+    "total:with_public_75_84",
     "total:public_65",
     "total:sharp_gap",
     "total:money_moving",
-    "total:money_level"
+    "total:money_level",
+    "total:public_75"
    ],
    "best_status": "LEAD"
   },
@@ -7356,10 +7379,39 @@
    "pick": "Over 152.5 (-115)",
    "methods": [
     "total:consensus_gap",
-    "total:with_public_60_64",
+    "total:with_public_65_74",
+    "total:public_65",
     "total:sharp_gap",
     "total:money_moving",
     "total:money_level"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "UNCA@SCUS",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 143.5 (-110)",
+   "methods": [
+    "total:consensus_gap",
+    "total:with_public_75_84",
+    "total:public_65",
+    "total:money_moving",
+    "total:money_level",
+    "total:public_75"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T22:00:00.000Z",
+   "game": "CHSO@LONG",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 161.5 (-110)",
+   "methods": [
+    "total:consensus_gap",
+    "total:fade_public_50_59"
    ],
    "best_status": "COOLING"
   },
@@ -7371,12 +7423,72 @@
    "pick": "Under 136.5 (-110)",
    "methods": [
     "total:fade_public_85_100",
-    "total:money_delta",
     "total:fade_public_65",
     "total:sharp_gap",
     "total:money_moving"
    ],
    "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-01T20:00:00.000Z",
+   "game": "IONA@SIE",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 162.5 (-110)",
+   "methods": [
+    "total:money_delta",
+    "total:mined_swing_quiet_game",
+    "total:fade_public_50_59",
+    "total:sharp_gap",
+    "total:money_moving",
+    "total:money_level"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "MRMK@MAN",
+   "market": "spread",
+   "side": "home",
+   "pick": "Manhattan Jaspers +3.5 (-106)",
+   "methods": [
+    "spread:fade_public_50_59"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "NIAG@SHU",
+   "market": "spread",
+   "side": "away",
+   "pick": "Niagara Purple Eagles +4.5 (-106)",
+   "methods": [
+    "spread:fade_public_50_59"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "CAN@MRST",
+   "market": "spread",
+   "side": "away",
+   "pick": "Canisius Golden Griffins +12.5 (-110)",
+   "methods": [
+    "spread:fade_public_50_59"
+   ],
+   "best_status": "COOLING"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "SPC@QUIN",
+   "market": "spread",
+   "side": "away",
+   "pick": "St. Peter's Peacocks +3.5 (-110)",
+   "methods": [
+    "spread:fade_public_50_59",
+    "spread:follow_move"
+   ],
+   "best_status": "COOLING"
   },
   {
    "kickoff": "2027-01-01T22:00:00.000Z",
@@ -7394,15 +7506,31 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T20:00:00.000Z",
-   "game": "IONA@SIE",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 162.5 (-110)",
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Radford Highlanders ML -134",
    "methods": [
-    "total:fade_public_60_64",
-    "total:sharp_gap",
-    "total:money_moving"
+    "moneyline:with_public_75_84",
+    "moneyline:public_75",
+    "moneyline:public_65",
+    "moneyline:money_level",
+    "moneyline:follow_move"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "UNCA@SCUS",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "UNC Asheville Bulldogs ML +102",
+   "methods": [
+    "moneyline:fade_public_65_74",
+    "moneyline:sharp_gap",
+    "moneyline:consensus_gap",
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -7434,6 +7562,9 @@
     "moneyline:auto_consensus_gap+fade60+pin_hold",
     "moneyline:auto_pin_value+fade60+pin_hold",
     "moneyline:pin_value",
+    "moneyline:money_delta",
+    "moneyline:money_moving",
+    "moneyline:sharp_gap",
     "moneyline:consensus_gap",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65"
@@ -7449,23 +7580,9 @@
    "methods": [
     "moneyline:auto_consensus_gap+fade60+pin_hold",
     "moneyline:money_delta",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
     "moneyline:consensus_gap",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T21:00:00.000Z",
-   "game": "DRKE@MURR",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 153.5 (-105)",
-   "methods": [
-    "total:fade_public_65_74",
-    "total:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -7476,8 +7593,50 @@
    "side": "over",
    "pick": "Over 162.5 (-110)",
    "methods": [
-    "total:with_public_60_64",
+    "total:with_public_50_59"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T22:00:00.000Z",
+   "game": "CHSO@LONG",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 161.5 (-110)",
+   "methods": [
+    "total:with_public_50_59",
+    "total:follow_move",
+    "total:sharp_gap",
+    "total:money_moving",
     "total:money_level"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "UNCA@SCUS",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "USC Upstate Spartans ML -122",
+   "methods": [
+    "moneyline:with_public_65_74",
+    "moneyline:public_65",
+    "moneyline:money_level",
+    "moneyline:follow_move",
+    "moneyline:money_moving"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Presbyterian Blue Hose ML +112",
+   "methods": [
+    "moneyline:fade_public_75_84",
+    "moneyline:sharp_gap",
+    "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
   },
@@ -7499,8 +7658,7 @@
    "side": "away",
    "pick": "Iona Gaels +8.5 (-110)",
    "methods": [
-    "spread:pin_value",
-    "spread:consensus_gap"
+    "spread:pin_value"
    ],
    "best_status": "BENCH"
   },
@@ -7511,18 +7669,11 @@
    "side": "home",
    "pick": "Sacred Heart Pioneers -4.5 (-114)",
    "methods": [
-    "spread:follow_move"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T19:00:00.000Z",
-   "game": "SPC@QUIN",
-   "market": "spread",
-   "side": "away",
-   "pick": "St. Peter's Peacocks +3.5 (-110)",
-   "methods": [
-    "spread:follow_move"
+    "spread:follow_move",
+    "spread:money_level",
+    "spread:money_moving",
+    "spread:sharp_gap",
+    "spread:with_public_50_59"
    ],
    "best_status": "BENCH"
   },
@@ -7549,6 +7700,53 @@
    "best_status": "BENCH"
   },
   {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "spread",
+   "side": "home",
+   "pick": "Radford Highlanders -2.5 (-108)",
+   "methods": [
+    "spread:follow_move"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T22:00:00.000Z",
+   "game": "CHSO@LONG",
+   "market": "spread",
+   "side": "away",
+   "pick": "Charleston Southern Buccaneers +3.5 (-110)",
+   "methods": [
+    "spread:follow_move"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "SPC@QUIN",
+   "market": "spread",
+   "side": "home",
+   "pick": "Quinnipiac Bobcats -3.5 (-110)",
+   "methods": [
+    "spread:money_level",
+    "spread:money_moving",
+    "spread:sharp_gap",
+    "spread:with_public_50_59"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "spread",
+   "side": "away",
+   "pick": "Presbyterian Blue Hose +2.5 (-112)",
+   "methods": [
+    "spread:consensus_gap"
+   ],
+   "best_status": "BENCH"
+  },
+  {
    "kickoff": "2027-01-01T19:00:00.000Z",
    "game": "NIAG@SHU",
    "market": "moneyline",
@@ -7559,7 +7757,9 @@
     "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:money_level",
-    "moneyline:follow_move"
+    "moneyline:follow_move",
+    "moneyline:money_moving",
+    "moneyline:sharp_gap"
    ],
    "best_status": "BENCH"
   },
@@ -7581,6 +7781,22 @@
    "best_status": "BENCH"
   },
   {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "WEBB@WIN",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Winthrop Eagles ML -225",
+   "methods": [
+    "moneyline:public_75",
+    "moneyline:public_65",
+    "moneyline:with_public_85_100",
+    "moneyline:money_level",
+    "moneyline:follow_move",
+    "moneyline:sharp_gap"
+   ],
+   "best_status": "BENCH"
+  },
+  {
    "kickoff": "2027-01-01T20:00:00.000Z",
    "game": "IONA@SIE",
    "market": "moneyline",
@@ -7591,9 +7807,7 @@
     "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:money_level",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
+    "moneyline:follow_move"
    ],
    "best_status": "BENCH"
   },
@@ -7608,9 +7822,23 @@
     "moneyline:public_65",
     "moneyline:with_public_85_100",
     "moneyline:money_level",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
+    "moneyline:follow_move"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T22:00:00.000Z",
+   "game": "CHSO@LONG",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Longwood Lancers ML -162",
+   "methods": [
+    "moneyline:public_75",
+    "moneyline:public_65",
+    "moneyline:with_public_85_100",
+    "moneyline:money_level",
+    "moneyline:sharp_gap",
+    "moneyline:consensus_gap"
    ],
    "best_status": "BENCH"
   },
@@ -7630,11 +7858,26 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "WEBB@WIN",
    "market": "total",
    "side": "over",
-   "pick": "Over 139.5 (-115)",
+   "pick": "Over 156.5 (-110)",
+   "methods": [
+    "total:with_public_75_84",
+    "total:public_65",
+    "total:sharp_gap",
+    "total:money_level",
+    "total:public_75"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 139.5 (-110)",
    "methods": [
     "total:with_public_75_84",
     "total:public_65",
@@ -7678,6 +7921,58 @@
    "best_status": "BENCH"
   },
   {
+   "kickoff": "2027-01-02T00:00:00.000Z",
+   "game": "FAIR@RID",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 139.5 (-115)",
+   "methods": [
+    "total:public_65",
+    "total:money_level",
+    "total:public_75",
+    "total:with_public_85_100"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "WEBB@WIN",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 156.5 (-110)",
+   "methods": [
+    "total:fade_public_65",
+    "total:fade_public_75_84",
+    "total:money_moving"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "DRKE@MURR",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 153.5 (-105)",
+   "methods": [
+    "total:fade_public_65",
+    "total:fade_public_75_84"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T21:00:00.000Z",
+   "game": "PRE@RAD",
+   "market": "total",
+   "side": "under",
+   "pick": "Under 139.5 (-110)",
+   "methods": [
+    "total:fade_public_65",
+    "total:sharp_gap",
+    "total:fade_public_75_84"
+   ],
+   "best_status": "BENCH"
+  },
+  {
    "kickoff": "2027-01-01T19:00:00.000Z",
    "game": "MRMK@MAN",
    "market": "moneyline",
@@ -7685,6 +7980,22 @@
    "pick": "Manhattan Jaspers ML +138",
    "methods": [
     "moneyline:money_delta",
+    "moneyline:money_moving",
+    "moneyline:sharp_gap",
+    "moneyline:fade_public_85_100",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T20:00:00.000Z",
+   "game": "IONA@SIE",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Iona Gaels ML +290",
+   "methods": [
+    "moneyline:money_delta",
+    "moneyline:pin_rlm",
     "moneyline:money_moving",
     "moneyline:sharp_gap",
     "moneyline:fade_public_85_100",
@@ -7708,11 +8019,26 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2027-01-01T20:00:00.000Z",
-   "game": "IONA@SIE",
+   "kickoff": "2027-01-01T22:00:00.000Z",
+   "game": "CHSO@LONG",
    "market": "moneyline",
    "side": "away",
-   "pick": "Iona Gaels ML +290",
+   "pick": "Charleston Southern Buccaneers ML +136",
+   "methods": [
+    "moneyline:justin_fade+line",
+    "moneyline:follow_move",
+    "moneyline:rlm_quiet",
+    "moneyline:fade_public_85_100",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "BENCH"
+  },
+  {
+   "kickoff": "2027-01-01T19:00:00.000Z",
+   "game": "WEBB@WIN",
+   "market": "moneyline",
+   "side": "away",
+   "pick": "Gardner-Webb Runnin' Bulldogs ML +188",
    "methods": [
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65"
