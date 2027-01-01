@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T17:01:36.219471+00:00",
+ "fetched": "2027-01-01T17:34:54.720606+00:00",
  "n": 800,
  "rows": [
   {
@@ -1014,7 +1014,7 @@
    "team": "Chicago Bears",
    "player": "Sam Roush",
    "pos": "TE",
-   "status": "Questionable",
+   "status": "Out",
    "detail": "Roush (kidney) didn't practice Thursday.",
    "date": "2026-12-31T20:33Z"
   },
@@ -1407,8 +1407,8 @@
    "player": "Denzel Boston",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Boston (hamstring) was listed as a limited participant in practice Thursday, Chris Easterling of the Akron Beacon Journall reports.",
-   "date": "2026-12-31T20:48Z"
+   "detail": "Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports.",
+   "date": "2027-01-01T17:12Z"
   },
   {
    "team": "Cleveland Browns",
@@ -1604,6 +1604,14 @@
   },
   {
    "team": "Dallas Cowboys",
+   "player": "CeeDee Lamb",
+   "pos": "WR",
+   "status": "Doubtful",
+   "detail": "Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports.",
+   "date": "2027-01-01T16:59Z"
+  },
+  {
+   "team": "Dallas Cowboys",
    "player": "Quinnen Williams",
    "pos": "DT",
    "status": "Questionable",
@@ -1665,14 +1673,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-31T21:44Z"
-  },
-  {
-   "team": "Dallas Cowboys",
-   "player": "CeeDee Lamb",
-   "pos": "WR",
-   "status": "Doubtful",
-   "detail": "Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports.",
-   "date": "2026-12-31T21:25Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -2207,8 +2207,8 @@
    "player": "Josh Jacobs",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Jacobs didn't take part in Thursday's walkthrough due to a quadriceps injury, Rob Demovsky of ESPN.com reports.",
-   "date": "2026-12-31T22:15Z"
+   "detail": "Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports.",
+   "date": "2027-01-01T16:59Z"
   },
   {
    "team": "Green Bay Packers",
@@ -4204,19 +4204,27 @@
   },
   {
    "team": "New England Patriots",
-   "player": "Kyle Williams",
-   "pos": "WR",
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
    "status": "Questionable",
-   "detail": "Williams (knee) was limited in practice Thursday.",
-   "date": "2027-01-01T03:21Z"
+   "detail": "Stevenson (knee) was present for practice Friday, Doug Kyed of the Boston Herald reports.",
+   "date": "2027-01-01T17:07Z"
   },
   {
    "team": "New England Patriots",
    "player": "TreVeyon Henderson",
    "pos": "RB",
    "status": "Injured Reserve",
-   "detail": "Henderson (illness) remained sidelined at practice Thursday.",
-   "date": "2026-12-31T22:33Z"
+   "detail": "Henderson (illness) was not spotted during the media-access portion of Friday's practice, Doug Kyed of the Boston Herald reports.",
+   "date": "2027-01-01T17:06Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Kyle Williams",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Williams (knee) was limited in practice Thursday.",
+   "date": "2027-01-01T03:21Z"
   },
   {
    "team": "New England Patriots",
@@ -4233,14 +4241,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-31T22:23Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Stevenson (knee) was absent from Thursday's practice, Doug Kyed of the Boston Herald reports.",
-   "date": "2026-12-31T19:37Z"
   },
   {
    "team": "New England Patriots",
@@ -4807,7 +4807,7 @@
    "player": "Geno Smith",
    "pos": "QB",
    "status": "Questionable",
-   "detail": "Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site.",
+   "detail": "Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.",
    "date": "2027-01-01T16:25Z"
   },
   {
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Bucky Irving",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports.",
+   "date": "2027-01-01T17:18Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Cody Mauch",
    "pos": "G",
    "status": "Questionable",
@@ -5817,14 +5825,6 @@
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T00:16Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports.",
-   "date": "2026-12-31T17:04Z"
   },
   {
    "team": "Tampa Bay Buccaneers",
@@ -6006,9 +6006,9 @@
    "team": "Tennessee Titans",
    "player": "Carnell Tate",
    "pos": "WR",
-   "status": "Questionable",
-   "detail": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports.",
-   "date": "2026-12-31T17:20Z"
+   "status": "Out",
+   "detail": "Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports.",
+   "date": "2026-12-31T22:50Z"
   },
   {
    "team": "Tennessee Titans",

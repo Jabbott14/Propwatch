@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 17:34 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -14,7 +14,7 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New Orleans Saints: **Tyler Shough** -- Injured Reserve (Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.)
 - New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.)
-- New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site.)
+- New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
 
 | team | player | pos | status | detail |
@@ -39,16 +39,16 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Darren Waller | TE | Questionable | Waller (knee) was a non-participant at Thursday's practice. |
 | Carolina Panthers | Torricelli Simpkins III | G | Questionable | questionable |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
-| Chicago Bears | Sam Roush | TE | Questionable | Roush (kidney) didn't practice Thursday. |
+| Chicago Bears | Sam Roush | TE | Out | Roush (kidney) didn't practice Thursday. |
 | Chicago Bears | Darnell Wright | OT | Questionable | questionable |
 | Chicago Bears | Garrett Bradbury | C | Questionable | questionable |
 | Chicago Bears | Jonah Jackson | G | Questionable | Jackson (Back) did not participate in Wednesday's practice. |
 | Cincinnati Bengals | Brian Parker II | OT | Out | inactive |
 | Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
-| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (hamstring) was listed as a limited participant in practice Thursday, Chris Easterling of the Akron Beacon Journall reports. |
+| Cleveland Browns | Denzel Boston | WR | Questionable | Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports. |
 | Cleveland Browns | Tytus Howard | OT | Questionable | questionable |
 | Cleveland Browns | Elgton Jenkins | C | Questionable | questionable |
-| Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports. |
+| Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports. |
 | Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
 | Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee/ankle) didn't practice Thursday due to an illness. |
@@ -61,7 +61,7 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Detroit Lions | Kelvin Beachum | OT | Questionable | questionable |
 | Detroit Lions | Larry Borom | OT | Questionable | questionable |
 | Green Bay Packers | Aaron Banks | G | Injured Reserve | Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports. |
-| Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs didn't take part in Thursday's walkthrough due to a quadriceps injury, Rob Demovsky of ESPN.com reports. |
+| Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
 | Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) wasn't seen during the open portion of Thursday's practice, Aaron Wilson of KPRC 2 Houston reports. |
 | Houston Texans | Nikko Remigio | WR | Questionable | Remigio (concussion) didn't practice Thursday. |
@@ -93,9 +93,9 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Minnesota Vikings | Christian Darrisaw | OT | Questionable | questionable |
 | Minnesota Vikings | Ryan Van Demark | OT | Questionable | questionable |
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
-| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) remained sidelined at practice Thursday. |
+| New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Henderson (illness) was not spotted during the media-access portion of Friday's practice, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) was listed as a limited participant in Wednesday's practice. |
-| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was absent from Thursday's practice, Doug Kyed of the Boston Herald reports. |
+| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was present for practice Friday, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Kyle Williams | WR | Questionable | Williams (knee) was limited in practice Thursday. |
 | New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
@@ -108,7 +108,7 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Giants | Francis Mauigoa | OT | Questionable | questionable |
 | New York Giants | Jon Runyan | G | Questionable | Runyan (knee) was a full participant in Wednesday's walkthrough practice, Dan Salomone of the Giants' official site reports. |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
-| New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site. |
+| New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) was a non-participant at Thursday's practice. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) practiced in a limited fashion Thursday. |
@@ -129,11 +129,11 @@ Fetched 2027-01-01 17:01 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Seattle Seahawks | Abraham Lucas | OT | Questionable | questionable |
 | Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |
-| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. |
+| Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Cody Mauch | G | Questionable | questionable |
+| Tennessee Titans | Carnell Tate | WR | Out | Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. |
 | Washington Commanders | Treylon Burks | WR | Out | Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) is listed as questionable for Saturday's game at Jacksonville. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
