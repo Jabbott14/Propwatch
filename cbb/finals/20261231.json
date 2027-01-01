@@ -90,6 +90,19 @@
   "neutral": false,
   "ot": false
  },
+ "401911547": {
+  "as": 88,
+  "away": "Southeast Missouri State Redhawks",
+  "away_abbr": "SEMO",
+  "date": "2026-12-31T21:30Z",
+  "h1a": 50,
+  "h1h": 25,
+  "home": "Eastern Illinois Panthers",
+  "home_abbr": "EIU",
+  "hs": 64,
+  "neutral": false,
+  "ot": false
+ },
  "401911957": {
   "as": 85,
   "away": "Troy Trojans",
