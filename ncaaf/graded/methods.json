@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:00Z",
+ "generated": "2027-01-01T07:10Z",
  "graded_games": 116,
  "methods": [
   {
@@ -6773,29 +6773,6 @@
     "moneyline:fade_public_85_100",
     "moneyline:follow_move",
     "moneyline:pin_rlm",
-    "moneyline:consensus_gap",
-    "moneyline:sharp_gap",
-    "moneyline:money_moving",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-02T01:00:00.000Z",
-   "game": "TEX@WF",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Wake Forest Demon Deacons ML +138",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:fade_public_75_84",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_quiet_money+pin",
-    "moneyline:justin_fade+line+pin",
-    "moneyline:justin_fade+line",
-    "moneyline:rlm_quiet",
-    "moneyline:old_strong",
-    "moneyline:follow_move",
     "moneyline:sharp_gap",
     "moneyline:money_moving",
     "moneyline:fade_public_65"
@@ -6892,6 +6869,9 @@
    "pick": "Georgia Bulldogs -17.5 (-108)",
    "methods": [
     "spread:follow_move",
+    "spread:sharp_gap",
+    "spread:money_moving",
+    "spread:justin_quiet_money",
     "spread:fade_public_50_59",
     "spread:money_delta"
    ],
@@ -6972,8 +6952,6 @@
    "pick": "BYU Cougars +17.5 (-112)",
    "methods": [
     "spread:money_level",
-    "spread:sharp_gap",
-    "spread:money_moving",
     "spread:with_public_50_59"
    ],
    "best_status": "LEAD"
@@ -7036,7 +7014,8 @@
     "moneyline:money_level",
     "moneyline:with_public_85_100",
     "moneyline:public_65",
-    "moneyline:public_75"
+    "moneyline:public_75",
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -7060,7 +7039,7 @@
    "game": "TEX@WF",
    "market": "moneyline",
    "side": "away",
-   "pick": "Texas Longhorns ML -166",
+   "pick": "Texas Longhorns ML -164",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
@@ -7123,9 +7102,27 @@
   {
    "kickoff": "2027-01-02T01:00:00.000Z",
    "game": "TEX@WF",
+   "market": "moneyline",
+   "side": "home",
+   "pick": "Wake Forest Demon Deacons ML +136",
+   "methods": [
+    "moneyline:fade_public_75_84",
+    "moneyline:justin_quiet_money",
+    "moneyline:justin_fade+line",
+    "moneyline:rlm_quiet",
+    "moneyline:follow_move",
+    "moneyline:sharp_gap",
+    "moneyline:money_moving",
+    "moneyline:fade_public_65"
+   ],
+   "best_status": "TRIAL"
+  },
+  {
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "game": "TEX@WF",
    "market": "total",
    "side": "over",
-   "pick": "Over 43.5 (-110)",
+   "pick": "Over 43.5 (-115)",
    "methods": [
     "total:mined_bigger_bets_other_side",
     "total:with_public_60_64",
@@ -7287,7 +7284,7 @@
    "game": "TEX@WF",
    "market": "total",
    "side": "under",
-   "pick": "Under 43.5 (-110)",
+   "pick": "Under 43.5 (-105)",
    "methods": [
     "total:fade_public_60_64",
     "total:pin_holding",
@@ -7313,6 +7310,7 @@
    "pick": "Under 44.5 (-116)",
    "methods": [
     "total:fade_public_65_74",
+    "total:consensus_gap",
     "total:fade_public_65",
     "total:pin_value",
     "total:money_delta"

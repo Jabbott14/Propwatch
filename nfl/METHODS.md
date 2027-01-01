@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2027-01-01 07:00 UTC by `methods.py` from 133 graded games. No Claude session.
+Generated 2027-01-01 07:10 UTC by `methods.py` from 133 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -252,27 +252,27 @@ No search this run (trial slots or weekly quota full).
 
 | signal | when | record | ROI |
 |---|---|---|---|
-| fd_move | early | 72-54 | +9.4% |
-| pin_value | early | 3-1 | +41.2% |
-| fd_juice | early | 38-29 | +2.4% |
-| fd_juice | close | 438-341 | +0.2% |
-| fd_move | close | 792-750 | -2.0% |
-| pin_lead | close | 90-83 | -2.2% |
+| fd_move | early | 73-54 | +10.0% |
+| pin_value | early | 4-1 | +50.5% |
+| fd_juice | early | 39-29 | +4.0% |
+| fd_juice | close | 446-345 | +0.4% |
+| fd_move | close | 799-761 | -2.3% |
+| pin_lead | close | 92-85 | -2.2% |
 | td_steam | early | 0-1 | -100.0% |
-| td_steam | close | 30-82 | -10.3% |
+| pin_value | close | 352-377 | -10.0% |
 | pin_price | early | 1-3 | -50.5% |
-| pin_value | close | 344-371 | -10.3% |
-| pin_price | close | 94-254 | -23.7% |
+| td_steam | close | 31-85 | -12.0% |
+| pin_price | close | 95-257 | -24.0% |
 
 ## Halves, quarters, team totals (forward, from their own grader)
 
 | signal | when | record | ROI |
 |---|---|---|---|
-| follow_move | early | 26-15 | +15.1% |
-| follow_move | close | 334-280 | +3.7% |
-| fd_juice | close | 118-116 | -7.0% |
-| pin_value | early | 67-67 | -7.9% |
-| pin_price | early | 16-26 | -10.7% |
-| fd_juice | early | 8-10 | -16.2% |
-| pin_value | close | 89-107 | -15.8% |
-| pin_price | close | 19-35 | -19.8% |
+| follow_move | early | 28-17 | +12.2% |
+| follow_move | close | 336-286 | +2.9% |
+| fd_juice | close | 120-117 | -6.6% |
+| pin_price | early | 16-26 | -10.4% |
+| pin_value | early | 68-70 | -9.1% |
+| fd_juice | early | 10-12 | -14.6% |
+| pin_price | close | 19-35 | -19.4% |
+| pin_value | close | 90-109 | -16.1% |
