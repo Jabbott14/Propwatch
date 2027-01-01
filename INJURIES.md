@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 17:34 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 17:43 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -111,8 +111,8 @@ Fetched 2027-01-01 17:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) was a non-participant at Thursday's practice. |
+| Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith wasn't spotted during the media-access portion of Friday's practice, Martin Frank of The Delaware News Journal reports. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) practiced in a limited fashion Thursday. |
-| Philadelphia Eagles | DeVonta Smith | WR | Questionable | Smith (calf) didn't practice Thursday, Dave Zangaro of NBC Sports Philadelphia reports. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
@@ -132,7 +132,7 @@ Fetched 2027-01-01 17:34 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Cody Mauch | G | Questionable | questionable |
-| Tennessee Titans | Carnell Tate | WR | Out | Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Out | Tate (ankle) has been ruled out for Sunday's game against the Steelers, Jim Wyatt of the Titans' official site reports. |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
 | Washington Commanders | Treylon Burks | WR | Out | Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) is listed as questionable for Saturday's game at Jacksonville. |
