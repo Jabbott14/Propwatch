@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T04:35:26.678625+00:00",
+ "fetched": "2027-01-01T05:10:24.474201+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,6 +404,14 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Nate Wiggins",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Wiggins suffered a knee injury during Thursday's Week 17 game against the Bengals and was deemed questionable but didn't return.",
+   "date": "2027-01-01T04:45Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Kaimon Rucker",
    "pos": "LB",
    "status": "Questionable",
@@ -473,14 +481,6 @@
    "status": "Out",
    "detail": "Stanley (ankle) has been ruled out for Thursday's game against the Bengals.",
    "date": "2026-12-31T00:35Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Nate Wiggins",
-   "pos": "CB",
-   "status": "Active",
-   "detail": "Wiggins (concussion) does not have an injury designation for Thursday's Week 17 battle against the Bengals.",
-   "date": "2026-12-30T20:23Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -2804,6 +2804,22 @@
   },
   {
    "team": "Jacksonville Jaguars",
+   "player": "Daniel Faalele",
+   "pos": "G",
+   "status": "Active",
+   "detail": "Faalele (ankle) has no injury designation for Saturday's battle against the Commanders.",
+   "date": "2027-01-01T04:59Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
+   "player": "Wyatt Milum",
+   "pos": "G",
+   "status": "Out",
+   "detail": "Milum (ankle) has been ruled out from playing in Saturday's clash against the Commanders.",
+   "date": "2027-01-01T04:56Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
    "player": "Antonio Johnson",
    "pos": "S",
    "status": "Active",
@@ -2857,22 +2873,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-31T21:45Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Wyatt Milum",
-   "pos": "G",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-31T21:40Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Daniel Faalele",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:40Z"
   },
   {
    "team": "Jacksonville Jaguars",
@@ -3004,6 +3004,22 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Omarr Norman-Lott",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "Norman-Lott (knee) has been ruled out for Kansas City's clash against the Chargers on Saturday.",
+   "date": "2027-01-01T04:42Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
+   "player": "Jadon Canady",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Canady (shoulder) has been ruled out for Saturday's battle against the Chargers.",
+   "date": "2027-01-01T04:36Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Cyrus Allen",
    "pos": "WR",
    "status": "Active",
@@ -3028,26 +3044,10 @@
   },
   {
    "team": "Kansas City Chiefs",
-   "player": "Jadon Canady",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2026-12-31T20:30Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
    "player": "R Mason Thomas",
    "pos": "DE",
    "status": "Questionable",
    "detail": "questionable",
-   "date": "2026-12-31T20:29Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Omarr Norman-Lott",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "out",
    "date": "2026-12-31T20:29Z"
   },
   {
@@ -3404,6 +3404,14 @@
   },
   {
    "team": "Los Angeles Chargers",
+   "player": "Isaiah World",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "World (knee) has been ruled out for Sunday's clash against Kansas City.",
+   "date": "2027-01-01T04:32Z"
+  },
+  {
+   "team": "Los Angeles Chargers",
    "player": "Daiyan Henley",
    "pos": "LB",
    "status": "Out",
@@ -3593,14 +3601,6 @@
    "status": "Active",
    "detail": "Johnston caught six of seven targets for 34 yards and a touchdown in Sunday's 22-20 win over the Dolphins.",
    "date": "2026-12-27T23:11Z"
-  },
-  {
-   "team": "Los Angeles Chargers",
-   "player": "Ladd McConkey",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "McConkey caught five of six targets for 52 yards in Sunday's 22-20 win over the Dolphins.",
-   "date": "2026-12-27T23:09Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -4404,19 +4404,19 @@
   },
   {
    "team": "New Orleans Saints",
+   "player": "Anfernee Jennings",
+   "pos": "LB",
+   "status": "Active",
+   "detail": "Jennings (hamstring) participated fully in practice Thursday.",
+   "date": "2027-01-01T05:05Z"
+  },
+  {
+   "team": "New Orleans Saints",
    "player": "Audric Estime",
    "pos": "RB",
    "status": "Questionable",
    "detail": "Estime (illness) was a non-participant at Thursday's practice.",
    "date": "2026-12-31T21:55Z"
-  },
-  {
-   "team": "New Orleans Saints",
-   "player": "Anfernee Jennings",
-   "pos": "LB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:52Z"
   },
   {
    "team": "New Orleans Saints",

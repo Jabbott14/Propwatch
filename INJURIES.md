@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 04:35 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 05:10 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -71,7 +71,7 @@ Fetched 2027-01-01 04:35 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
 | Indianapolis Colts | Tanor Bortolini | C | Questionable | questionable |
 | Jacksonville Jaguars | Brian Thomas Jr. | WR | Out | Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports. |
-| Jacksonville Jaguars | Wyatt Milum | G | Out | out |
+| Jacksonville Jaguars | Wyatt Milum | G | Out | Milum (ankle) has been ruled out from playing in Saturday's clash against the Commanders. |
 | Jacksonville Jaguars | LeQuint Allen Jr. | RB | Questionable | Allen (shoulder) is questionable for Saturday's matchup against Washington. |
 | Jacksonville Jaguars | Travis Hunter | WR | Questionable | Hunter (thumb) is officially questionable to suit up Saturday against Washington. |
 | Kansas City Chiefs | Xavier Worthy | WR | Out | Worthy (shoulder) won't play Saturday against the Chargers. |
@@ -80,6 +80,7 @@ Fetched 2027-01-01 04:35 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
 | Las Vegas Raiders | Mike Washington Jr. | RB | Questionable | Washington (concussion) didn't practice Thursday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Ian Thomas | TE | Questionable | Thomas (concussion) didn't take part in practice Thursday, Ryan McFadden of ESPN.com reports. |
+| Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Sunday's clash against Kansas City. |
 | Los Angeles Chargers | Trey Lance | QB | Injured Reserve | Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Brenen Thompson | WR | Injured Reserve | Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports. |
