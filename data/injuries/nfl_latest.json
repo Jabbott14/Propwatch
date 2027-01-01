@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T21:20:00.033617+00:00",
+ "fetched": "2027-01-01T22:01:59.556854+00:00",
  "n": 800,
  "rows": [
   {
@@ -7,8 +7,8 @@
    "player": "Trey McBride",
    "pos": "TE",
    "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T21:05Z"
+   "detail": "McBride (knee) doesn't have a designation for Sunday's game against the Raiders, Tyler Drake of ArizonaSports.com reports.",
+   "date": "2027-01-01T21:29Z"
   },
   {
    "team": "Arizona Cardinals",
@@ -604,6 +604,14 @@
   },
   {
    "team": "Buffalo Bills",
+   "player": "Keon Coleman",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Coleman figures to take on a larger role in Buffalo's passing game with DJ Moore (knee) ruled out for Sunday's matchup in Miami, ESPN.com's Nick Suss reports.",
+   "date": "2027-01-01T21:16Z"
+  },
+  {
+   "team": "Buffalo Bills",
    "player": "Khalil Shakir",
    "pos": "WR",
    "status": "Active",
@@ -745,14 +753,6 @@
    "status": "Active",
    "detail": "Davis recorded a three-yard carry, failed to haul in his lone target and returned one kickoff for 23 yards during Buffalo's 24-20 win over Denver on Friday.",
    "date": "2026-12-26T16:41Z"
-  },
-  {
-   "team": "Buffalo Bills",
-   "player": "Keon Coleman",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Coleman caught one of four targets for 12 yards during the Bills' 24-20 win over the Broncos on Friday.",
-   "date": "2026-12-26T16:33Z"
   },
   {
    "team": "Buffalo Bills",
@@ -1607,8 +1607,8 @@
    "player": "CeeDee Lamb",
    "pos": "WR",
    "status": "Doubtful",
-   "detail": "Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports.",
-   "date": "2027-01-01T16:59Z"
+   "detail": "Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports.",
+   "date": "2027-01-01T21:28Z"
   },
   {
    "team": "Dallas Cowboys",
@@ -2004,6 +2004,30 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Kerby Joseph",
+   "pos": "S",
+   "status": "Out",
+   "detail": "out",
+   "date": "2027-01-01T21:45Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Brian Branch",
+   "pos": "S",
+   "status": "Out",
+   "detail": "out",
+   "date": "2027-01-01T21:45Z"
+  },
+  {
+   "team": "Detroit Lions",
+   "player": "Kelvin Beachum",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "out",
+   "date": "2027-01-01T21:45Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Jahmyr Gibbs",
    "pos": "RB",
    "status": "Questionable",
@@ -2052,14 +2076,6 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "Brian Branch",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Branch (concussion) did not participate in Wednesday's walkthrough practice.",
-   "date": "2026-12-31T00:05Z"
-  },
-  {
-   "team": "Detroit Lions",
    "player": "Malcolm Rodriguez",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -2081,14 +2097,6 @@
    "status": "Active",
    "detail": "Pacheco (ankle) was a full participant in Wednesday's practice.",
    "date": "2026-12-30T22:42Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Kelvin Beachum",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T22:36Z"
   },
   {
    "team": "Detroit Lions",
@@ -2193,14 +2201,6 @@
    "status": "Active",
    "detail": "Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.",
    "date": "2026-12-29T05:08Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Christian Izien",
-   "pos": "S",
-   "status": "Active",
-   "detail": "Izien (quadriceps) is active for Monday's game against the Giants.",
-   "date": "2026-12-29T00:10Z"
   },
   {
    "team": "Green Bay Packers",
@@ -2404,10 +2404,18 @@
   },
   {
    "team": "Houston Texans",
+   "player": "Tank Dell",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Dell (abdomen) didn't practice Friday.",
+   "date": "2027-01-01T21:37Z"
+  },
+  {
+   "team": "Houston Texans",
    "player": "Woody Marks",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",
+   "detail": "Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",
    "date": "2027-01-01T20:20Z"
   },
   {
@@ -2425,14 +2433,6 @@
    "status": "Questionable",
    "detail": "Remigio (concussion) didn't practice Thursday.",
    "date": "2027-01-01T03:31Z"
-  },
-  {
-   "team": "Houston Texans",
-   "player": "Tank Dell",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Dell (abdomen) didn't practice Thursday.",
-   "date": "2026-12-31T22:57Z"
   },
   {
    "team": "Houston Texans",
@@ -3204,6 +3204,30 @@
   },
   {
    "team": "Las Vegas Raiders",
+   "player": "Taron Johnson",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "detail": "ir",
+   "date": "2027-01-01T21:44Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
+   "player": "Jalen Nailor",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Nailor (personal/illness) is listed as questionable for Sunday's game at Arizona, Josh Weinfuss of ESPN.com reports.",
+   "date": "2027-01-01T21:35Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
+   "player": "Folorunso Fatukasi",
+   "pos": "DT",
+   "status": "Active",
+   "detail": null,
+   "date": "2027-01-01T21:11Z"
+  },
+  {
+   "team": "Las Vegas Raiders",
    "player": "Mike Washington Jr.",
    "pos": "RB",
    "status": "Out",
@@ -3228,22 +3252,6 @@
   },
   {
    "team": "Las Vegas Raiders",
-   "player": "Jalen Nailor",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2027-01-01T20:03Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
-   "player": "Taron Johnson",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T20:03Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
    "player": "Adam Butler",
    "pos": "DT",
    "status": "Questionable",
@@ -3265,14 +3273,6 @@
    "status": "Active",
    "detail": "Dean logged 13 tackles (nine solo), including 1.0 sacks, and one forced fumble during the Raiders' 17-10 victory over the Titans on Sunday.",
    "date": "2026-12-31T02:22Z"
-  },
-  {
-   "team": "Las Vegas Raiders",
-   "player": "Folorunso Fatukasi",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T23:00Z"
   },
   {
    "team": "Las Vegas Raiders",
@@ -4204,6 +4204,30 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Charles Woods",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2027-01-01T21:50Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Kyle Williams",
+   "pos": "WR",
+   "status": "Active",
+   "detail": null,
+   "date": "2027-01-01T21:49Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Morgan Moses",
+   "pos": "OT",
+   "status": "Active",
+   "detail": null,
+   "date": "2027-01-01T21:49Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Darius Muasau",
    "pos": "LB",
    "status": "Out",
@@ -4236,14 +4260,6 @@
   },
   {
    "team": "New England Patriots",
-   "player": "Kyle Williams",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Williams (knee) was limited in practice Thursday.",
-   "date": "2027-01-01T03:21Z"
-  },
-  {
-   "team": "New England Patriots",
    "player": "Cory Durden",
    "pos": "DT",
    "status": "Questionable",
@@ -4265,14 +4281,6 @@
    "status": "Questionable",
    "detail": "DeVito (chest) was listed as a limited participant in Wednesday's practice.",
    "date": "2026-12-30T23:09Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Morgan Moses",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-30T22:51Z"
   },
   {
    "team": "New England Patriots",
@@ -4393,14 +4401,6 @@
    "status": "Active",
    "detail": "Doubs caught one of two targets for seven yards during Sunday's 34-0 loss to the Jets.",
    "date": "2026-12-28T01:29Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Hunter Henry",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.",
-   "date": "2026-12-28T00:53Z"
   },
   {
    "team": "New Orleans Saints",
@@ -4604,6 +4604,22 @@
   },
   {
    "team": "New York Giants",
+   "player": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "detail": "McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",
+   "date": "2027-01-01T21:52Z"
+  },
+  {
+   "team": "New York Giants",
+   "player": "Carson Wentz",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "The Giants have claimed Wentz off waivers from the Vikinngs, Evan Barnes of Newsday reports.",
+   "date": "2027-01-01T21:26Z"
+  },
+  {
+   "team": "New York Giants",
    "player": "Deonte Banks",
    "pos": "CB",
    "status": "Questionable",
@@ -4732,14 +4748,6 @@
   },
   {
    "team": "New York Giants",
-   "player": "J.J. McCarthy",
-   "pos": "QB",
-   "status": "Out",
-   "detail": "Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports.",
-   "date": "2026-12-29T20:42Z"
-  },
-  {
-   "team": "New York Giants",
    "player": "Jalin Hyatt",
    "pos": "WR",
    "status": "Active",
@@ -4793,14 +4801,6 @@
    "status": "Active",
    "detail": "Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.",
    "date": "2026-12-29T05:31Z"
-  },
-  {
-   "team": "New York Giants",
-   "player": "Malik Nabers",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.",
-   "date": "2026-12-29T05:22Z"
   },
   {
    "team": "New York Jets",
@@ -5007,8 +5007,8 @@
    "player": "DeVonta Smith",
    "pos": "WR",
    "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T21:05Z"
+   "detail": "Smith (calf) has been ruled out for Sunday's game at San Francisco.",
+   "date": "2027-01-01T21:19Z"
   },
   {
    "team": "Philadelphia Eagles",
@@ -5404,6 +5404,14 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports.",
+   "date": "2027-01-01T21:02Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Deebo Samuel Sr.",
    "pos": "WR",
    "status": "Questionable",
@@ -5414,7 +5422,7 @@
    "team": "San Francisco 49ers",
    "player": "Christian McCaffrey",
    "pos": "RB",
-   "status": "Doubtful",
+   "status": "Out",
    "detail": "McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports.",
    "date": "2027-01-01T20:52Z"
   },
@@ -5457,14 +5465,6 @@
    "status": "Active",
    "detail": "Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles due to  Christian McCaffrey (kidney) being expected to miss that contest, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-31T23:41Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Mike Evans",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports.",
-   "date": "2026-12-31T21:19Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5604,6 +5604,14 @@
   },
   {
    "team": "Seattle Seahawks",
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Charbonnet (concussion) doesn't have a designation for Sunday's game at Carolina, Curtis Crabtree of Fox 13 Seattle reports.",
+   "date": "2027-01-01T21:38Z"
+  },
+  {
+   "team": "Seattle Seahawks",
    "player": "Derick Hall",
    "pos": "LB",
    "status": "Active",
@@ -5617,14 +5625,6 @@
    "status": "Active",
    "detail": "Wilson (shoulder) practiced fully Thursday, John Boyle of the Seahawks' official site reports.",
    "date": "2027-01-01T00:04Z"
-  },
-  {
-   "team": "Seattle Seahawks",
-   "player": "Zach Charbonnet",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports.",
-   "date": "2027-01-01T00:00Z"
   },
   {
    "team": "Seattle Seahawks",

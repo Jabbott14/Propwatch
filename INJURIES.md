@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 22:01 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -12,7 +12,7 @@ Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 - New England Patriots: **Drake Maye** -- Out (Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.)
 - New England Patriots: **Tommy DeVito** -- Questionable (DeVito (chest) was listed as a limited participant in Wednesday's practice.)
 - New Orleans Saints: **Tyler Shough** -- Injured Reserve (Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.)
-- New York Giants: **J.J. McCarthy** -- Out (Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports.)
+- New York Giants: **J.J. McCarthy** -- Injured Reserve (McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.)
 - New York Giants: **Jaxson Dart** -- Injured Reserve (Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.)
 - New York Jets: **Geno Smith** -- Questionable (Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.)
 - Pittsburgh Steelers: **Mason Rudolph** -- Out (Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.)
@@ -41,24 +41,24 @@ Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Cincinnati Bengals | Brian Parker II | OT | Out | inactive |
 | Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
 | Cleveland Browns | Blake Whiteheart | TE | Questionable | questionable |
-| Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports. |
+| Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports. |
 | Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
 | Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports. |
 | Dallas Cowboys | Tyler Goodson | RB | Questionable | Goodson (knee/ankle) didn't practice Thursday due to an illness. |
 | Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
 | Denver Broncos | Nick Gargiulo | G | Out | The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports. |
 | Denver Broncos | Frank Crum | OT | Injured Reserve | The Broncos designated Crum (knee) to return from injured reserve Wednesday, Mike Klis of 9News Denver reports. |
+| Detroit Lions | Kelvin Beachum | OT | Out | out |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
 | Detroit Lions | Jahmyr Gibbs | RB | Questionable | Gibbs (ankle) is listed as questionable for Sunday's game at Chicago. |
 | Detroit Lions | Sione Vaki | RB | Questionable | Vaki didn't participate in Wednesday's walkthrough practice due to an injury to his ribs. |
-| Detroit Lions | Kelvin Beachum | OT | Questionable | questionable |
 | Detroit Lions | Larry Borom | OT | Questionable | questionable |
 | Green Bay Packers | Aaron Banks | G | Injured Reserve | Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports. |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
-| Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports. |
+| Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports. |
+| Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) didn't practice Friday. |
 | Houston Texans | Nikko Remigio | WR | Questionable | Remigio (concussion) didn't practice Thursday. |
-| Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) didn't practice Thursday. |
 | Houston Texans | Marlin Klein | TE | Questionable | Klein (concussion) practiced in full Thursday. |
 | Houston Texans | Ed Ingram | G | Questionable | questionable |
 | Indianapolis Colts | Bernhard Raimann | OT | Injured Reserve | The Colts placed Raimann (hip) on injured reserve Wednesday. |
@@ -73,7 +73,7 @@ Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Las Vegas Raiders | Ian Thomas | TE | Out | Thomas (concussion) has been ruled out for Sunday's game at Arizona, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Michael Mayer | TE | Injured Reserve | The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports. |
 | Las Vegas Raiders | Tyler Linderbaum | C | Injured Reserve | Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday. |
-| Las Vegas Raiders | Jalen Nailor | WR | Questionable | questionable |
+| Las Vegas Raiders | Jalen Nailor | WR | Questionable | Nailor (personal/illness) is listed as questionable for Sunday's game at Arizona, Josh Weinfuss of ESPN.com reports. |
 | Los Angeles Chargers | Isaiah World | OT | Out | World (knee) has been ruled out for Saturday's clash against Kansas City. |
 | Los Angeles Chargers | Trey Lance | QB | Injured Reserve | Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
 | Los Angeles Chargers | Brenen Thompson | WR | Injured Reserve | Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports. |
@@ -90,11 +90,9 @@ Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) was listed as a limited participant in Wednesday's practice. |
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) was present for practice Friday, Doug Kyed of the Boston Herald reports. |
-| New England Patriots | Kyle Williams | WR | Questionable | Williams (knee) was limited in practice Thursday. |
-| New England Patriots | Morgan Moses | OT | Questionable | questionable |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New Orleans Saints | Audric Estime | RB | Questionable | Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports. |
-| New York Giants | J.J. McCarthy | QB | Out | Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. |
+| New York Giants | J.J. McCarthy | QB | Injured Reserve | McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports. |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports. |
 | New York Giants | Darnell Mooney | WR | Questionable | Mooney (knee) was limited at practice Thursday. |
 | New York Giants | Francis Mauigoa | OT | Questionable | questionable |
@@ -102,20 +100,19 @@ Fetched 2027-01-01 21:20 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
-| Philadelphia Eagles | DeVonta Smith | WR | Out | out |
+| Philadelphia Eagles | DeVonta Smith | WR | Out | Smith (calf) has been ruled out for Sunday's game at San Francisco. |
 | Philadelphia Eagles | Will Shipley | RB | Questionable | Shipley (abdomen) was a non-participant at Thursday's practice. |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) practiced in a limited fashion Thursday. |
 | Philadelphia Eagles | Jordan Mailata | OT | Questionable | questionable |
 | Philadelphia Eagles | Landon Dickerson | G | Questionable | questionable |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
+| San Francisco 49ers | Christian McCaffrey | RB | Out | McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) practiced in full Thursday. |
-| San Francisco 49ers | Christian McCaffrey | RB | Doubtful | McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Stribling (ankle) practiced in a limited capacity Thursday. |
+| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Questionable | Samuel (shoulder) worked on the side during the portion of Friday's practice open to the media, Nick Wagoner of ESPN.com reports. |
-| San Francisco 49ers | Mike Evans | WR | Questionable | Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. |
 | San Francisco 49ers | Dominick Puni | G | Questionable | Head coach Kyle Shanahan said Wednesday that he "doubts" Puni will practice ahead of Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Holani (knee) fully participated in practice Wednesday, John Boyle of the Seahawks' official site reports. |
-| Seattle Seahawks | Zach Charbonnet | RB | Questionable | Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports. |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Seattle Seahawks | Abraham Lucas | OT | Questionable | questionable |
 | Seattle Seahawks | Quenton Nelson | G | Questionable | questionable |

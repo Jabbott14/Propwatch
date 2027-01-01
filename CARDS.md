@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T21:59Z
+Generated 2027-01-01T22:02Z
 
 ```
 
@@ -72,7 +72,7 @@ Generated 2027-01-01T21:59Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 73
+open: 75
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-moneyline-home         MRST ML -950
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-moneyline-away         MRMK ML -166
@@ -95,6 +95,7 @@ open: 73
   2027-01-02T20:45  LEAN       2027-01-01-cbb-MSU@NEB-total-under             Under 149.5 (-110)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-02T21:30  CONVICTION 2026-12-31-nfl-WAS@JAX-total-under             Under 43.5 (-105)
+  2027-01-02T21:30  CONVICTION 2027-01-01-nfl-WAS@JAX-total-under             Under 43.5 (-110)
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T01:00  LEAN       2026-12-30-nfl-KC@LAC-spread-home              Los Angeles Chargers +7.5 (-115)
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-moneyline-away          Indianapolis Colts ML +205
@@ -134,6 +135,7 @@ open: 73
   2027-01-03T21:25  LEAN       2026-12-31-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-110)
   2027-01-03T21:25  LEAN       2027-01-01-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-116)
   2027-01-03T21:25  CONVICTION 2027-01-01-nfl-DET@CHI-total-under             Under 49.5 (-115)
+  2027-01-03T21:25  LEAN       2027-01-01-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1100
   2027-01-04T01:20  PIN-GAP    2026-12-29-nfl-DEN@NE-moneyline-home           New England Patriots ML +142
   2027-01-04T01:20  LEAN       2026-12-29-nfl-DEN@NE-spread-home              New England Patriots +3 (-105)
   2027-01-04T01:20  LEAN       2026-12-30-nfl-DEN@NE-moneyline-home           New England Patriots ML +136

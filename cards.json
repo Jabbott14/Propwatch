@@ -26410,6 +26410,26 @@
   "why_lean": null
  },
  {
+  "id": "2027-01-01-nfl-WAS@JAX-total-under",
+  "given": "2027-01-01T22:02Z",
+  "sport": "nfl",
+  "game": "Washington Commanders @ Jacksonville Jaguars",
+  "kickoff": "2027-01-02T21:30:00Z",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pick": "Under 43.5 (-110)",
+  "line": 43.5,
+  "price": -110,
+  "group": "CONVICTION",
+  "driver": "\u00a78 4 core follow_move+pin_move+rlm+rlm_quiet; Pin 43",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": null
+ },
+ {
   "id": "2026-12-29-nfl-KC@LAC-spread-home",
   "given": "2026-12-29T18:25Z",
   "sport": "nfl",
@@ -27188,6 +27208,26 @@
   "result": null,
   "retrace": null,
   "why_lean": null
+ },
+ {
+  "id": "2027-01-01-nfl-PHI@SF-moneyline-away",
+  "given": "2027-01-01T22:02Z",
+  "sport": "nfl",
+  "game": "Philadelphia Eagles @ San Francisco 49ers",
+  "kickoff": "2027-01-03T21:25:00Z",
+  "market": "moneyline",
+  "side": "away",
+  "team": "Philadelphia Eagles",
+  "pick": "Philadelphia Eagles ML +1100",
+  "line": null,
+  "price": 1100,
+  "group": "LEAN",
+  "driver": "\u00a78 4 core follow_move+rlm+rlm_quiet+pin_rlm; dual tier; Pin 964",
+  "condition": null,
+  "units": 1.0,
+  "result": null,
+  "retrace": null,
+  "why_lean": "market gate: moneyline has no forward record"
  },
  {
   "id": "2026-12-29-nfl-DEN@NE-moneyline-home",

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:20Z",
+ "generated": "2027-01-01T22:02Z",
  "graded_games": 2164,
  "methods": [
   {
@@ -7136,42 +7136,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 135.5 (-105)",
-   "methods": [
-    "total:justin_quiet_money",
-    "total:justin_fade+line",
-    "total:rlm_ratio",
-    "total:fade_public_85_100",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65",
-    "total:sharp_gap",
-    "total:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 162.5 (-110)",
-   "methods": [
-    "total:justin_quiet_money",
-    "total:justin_fade+line",
-    "total:fade_public_85_100",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65",
-    "total:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T20:45:00.000Z",
    "game": "MSU@NEB",
    "market": "total",
@@ -7192,23 +7156,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Longwood Lancers ML -192",
-   "methods": [
-    "moneyline:pin_move",
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:with_public_85_100",
-    "moneyline:money_level",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-03T01:00:00.000Z",
    "game": "TCU@HOU",
    "market": "total",
@@ -7222,38 +7169,6 @@
     "total:fade_public_65"
    ],
    "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "spread",
-   "side": "home",
-   "pick": "Longwood Lancers -4.5 (-110)",
-   "methods": [
-    "spread:pin_holding+good_number",
-    "spread:pin_holding",
-    "spread:with_public_60_64",
-    "spread:pin_move",
-    "spread:money_level",
-    "spread:money_moving",
-    "spread:sharp_gap"
-   ],
-   "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 135.5 (-115)",
-   "methods": [
-    "total:consensus_gap",
-    "total:public_65",
-    "total:money_level",
-    "total:public_75",
-    "total:with_public_85_100"
-   ],
-   "best_status": "COOLING"
   },
   {
    "kickoff": "2027-01-02T17:00:00.000Z",
@@ -7391,34 +7306,6 @@
    "best_status": "LEAD"
   },
   {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 162.5 (-110)",
-   "methods": [
-    "total:pin_move",
-    "total:public_65",
-    "total:money_moving",
-    "total:money_level",
-    "total:public_75",
-    "total:with_public_85_100"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "spread",
-   "side": "away",
-   "pick": "UIC Flames -1.5 (-108)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:money_delta"
-   ],
-   "best_status": "COOLING"
-  },
-  {
    "kickoff": "2027-01-02T00:00:00.000Z",
    "game": "FAIR@RID",
    "market": "spread",
@@ -7431,22 +7318,6 @@
     "spread:sharp_gap"
    ],
    "best_status": "COOLING"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "UIC Flames ML -115",
-   "methods": [
-    "moneyline:with_public_50_59",
-    "moneyline:money_level",
-    "moneyline:follow_move",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
-    "moneyline:consensus_gap"
-   ],
-   "best_status": "TRIAL"
   },
   {
    "kickoff": "2027-01-02T17:00:00.000Z",
@@ -7481,20 +7352,6 @@
     "moneyline:with_public_50_59",
     "moneyline:follow_move",
     "moneyline:consensus_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "spread",
-   "side": "away",
-   "pick": "Charleston Southern Buccaneers +4.5 (-110)",
-   "methods": [
-    "spread:justin_fade+line",
-    "spread:fade_public_60_64",
-    "spread:follow_move",
-    "spread:rlm_quiet"
    ],
    "best_status": "TRIAL"
   },
@@ -7565,23 +7422,6 @@
    "best_status": "TRIAL"
   },
   {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "CHSO@LONG",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Charleston Southern Buccaneers ML +160",
-   "methods": [
-    "moneyline:auto_consensus_gap+fade60+fd_ok",
-    "moneyline:justin_fade+line",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
-    "moneyline:consensus_gap",
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
    "kickoff": "2027-01-02T21:00:00.000Z",
    "game": "UK@OKLA",
    "market": "moneyline",
@@ -7637,18 +7477,6 @@
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:fade_public_65"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Belmont Bruins ML -104",
-   "methods": [
-    "moneyline:fade_public_50_59",
-    "moneyline:money_delta"
    ],
    "best_status": "TRIAL"
   },
@@ -8177,20 +8005,6 @@
    "pick": "San Diego Toreros +10.5 (-104)",
    "methods": [
     "spread:follow_move"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-01T22:00:00.000Z",
-   "game": "UIC@BEL",
-   "market": "spread",
-   "side": "home",
-   "pick": "Belmont Bruins +1.5 (-112)",
-   "methods": [
-    "spread:money_level",
-    "spread:money_moving",
-    "spread:sharp_gap",
-    "spread:with_public_50_59"
    ],
    "best_status": "BENCH"
   },
