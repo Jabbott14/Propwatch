@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T05:10:24.474201+00:00",
+ "fetched": "2027-01-01T07:00:11.071554+00:00",
  "n": 800,
  "rows": [
   {
@@ -404,11 +404,51 @@
   },
   {
    "team": "Baltimore Ravens",
+   "player": "Matt Hibner",
+   "pos": "TE",
+   "status": "Active",
+   "detail": "Hibner brought in all three targets for 66 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+   "date": "2027-01-01T06:39Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Justice Hill",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Hill rushed 10 times for 37 yards and brought in all six targets for 53 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+   "date": "2027-01-01T06:15Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Jacoby Brissett",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble.",
+   "date": "2027-01-01T06:08Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Zay Flowers",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+   "date": "2027-01-01T05:55Z"
+  },
+  {
+   "team": "Baltimore Ravens",
+   "player": "Derrick Henry",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Henry rushed 16 times for 109 yards and two touchdowns and brought in his sole target for eight yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.",
+   "date": "2027-01-01T05:48Z"
+  },
+  {
+   "team": "Baltimore Ravens",
    "player": "Nate Wiggins",
    "pos": "CB",
-   "status": "Active",
-   "detail": "Wiggins suffered a knee injury during Thursday's Week 17 game against the Bengals and was deemed questionable but didn't return.",
-   "date": "2027-01-01T04:45Z"
+   "status": "Questionable",
+   "detail": "Wiggins (knee) was on crutches in Baltimore's locker room following Thursday's overtime loss to Cincinnati, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+   "date": "2027-01-01T05:18Z"
   },
   {
    "team": "Baltimore Ravens",
@@ -540,14 +580,6 @@
   },
   {
    "team": "Baltimore Ravens",
-   "player": "Matt Hibner",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Hibner brought in all four of his targets for 18 yards during the Ravens' 23-20 overtime win over the Browns on Sunday.",
-   "date": "2026-12-29T01:50Z"
-  },
-  {
-   "team": "Baltimore Ravens",
    "player": "John Jenkins",
    "pos": "DT",
    "status": "Injured Reserve",
@@ -569,38 +601,6 @@
    "status": "Injured Reserve",
    "detail": "Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",
    "date": "2026-12-28T23:47Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Emery Jones Jr.",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-28T18:21Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Adam Randall",
-   "pos": "RB",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-28T18:21Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Tyler Loop",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Loop made all three field-goal attempts and both PATs in Sunday's 23-20 overtime win over the Browns.",
-   "date": "2026-12-28T02:59Z"
-  },
-  {
-   "team": "Baltimore Ravens",
-   "player": "Mark Andrews",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.",
-   "date": "2026-12-28T02:08Z"
   },
   {
    "team": "Buffalo Bills",
@@ -1204,6 +1204,46 @@
   },
   {
    "team": "Cincinnati Bengals",
+   "player": "Samaje Perine",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Perine rushed eight times for 22 yards and brought in three of four targets for 13 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+   "date": "2027-01-01T06:19Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Chase Brown",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Brown rushed four times for 12 yards and brought in five of six targets for 30 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+   "date": "2027-01-01T06:02Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Tee Higgins",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Higgins secured seven of 13 targets for 106 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+   "date": "2027-01-01T05:44Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Chase brought in 12 of 20 targets for 185 yards and three touchdowns in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+   "date": "2027-01-01T05:39Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
+   "player": "Joe Burrow",
+   "pos": "QB",
+   "status": "Active",
+   "detail": "Burrow completed 36 of 59 passes for 410 yards with four touchdowns and no interceptions and rushed once for two yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.",
+   "date": "2027-01-01T05:34Z"
+  },
+  {
+   "team": "Cincinnati Bengals",
    "player": "Bryan Cook",
    "pos": "S",
    "status": "Out",
@@ -1244,14 +1284,6 @@
   },
   {
    "team": "Cincinnati Bengals",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Active",
-   "detail": "Burrow could be a candidate to receive rest in Week 18 versus the Browns if the Bengals are able to clinch the AFC North with a win over the Ravens on Thursday, Ian Rapoport of NFL Network opines.",
-   "date": "2026-12-31T15:14Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
    "player": "Dalton Risner",
    "pos": "G",
    "status": "Out",
@@ -1289,22 +1321,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-30T20:11Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Samaje Perine",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Perine (knee) doesn't have an injury designation for Thursday's game against the Ravens.",
-   "date": "2026-12-30T20:08Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Chase Brown",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Brown (ankle) doesn't have an injury designation for Thursday's game against the Ravens.",
-   "date": "2026-12-30T20:04Z"
   },
   {
    "team": "Cincinnati Bengals",
@@ -1385,22 +1401,6 @@
    "status": "Active",
    "detail": "Iosivas did not garner a target during Saturday's 41-23 win over the Colts.",
    "date": "2026-12-27T22:19Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Cashius Howell",
-   "pos": "DE",
-   "status": "Injured Reserve",
-   "detail": "The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",
-   "date": "2026-12-27T19:42Z"
-  },
-  {
-   "team": "Cincinnati Bengals",
-   "player": "Evan McPherson",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.",
-   "date": "2026-12-27T18:22Z"
   },
   {
    "team": "Cleveland Browns",
@@ -2004,26 +2004,26 @@
   },
   {
    "team": "Detroit Lions",
-   "player": "DJ Wonnum",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-31T22:48Z"
+   "player": "Devin Cochran",
+   "pos": "OT",
+   "status": "Active",
+   "detail": "Cochran (knee) was a full participant in practice Thursday.",
+   "date": "2027-01-01T05:37Z"
   },
   {
    "team": "Detroit Lions",
    "player": "Blake Miller",
    "pos": "OT",
    "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T22:48Z"
+   "detail": "Miller (knee) was a full practice participant Thursday.",
+   "date": "2027-01-01T05:25Z"
   },
   {
    "team": "Detroit Lions",
-   "player": "Devin Cochran",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
+   "player": "DJ Wonnum",
+   "pos": "LB",
+   "status": "Questionable",
+   "detail": "questionable",
    "date": "2026-12-31T22:48Z"
   },
   {
@@ -2804,6 +2804,14 @@
   },
   {
    "team": "Jacksonville Jaguars",
+   "player": "Zach Durfee",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "detail": "Durfee (oblique) has been ruled out for Saturday's game against Washington.",
+   "date": "2027-01-01T05:02Z"
+  },
+  {
+   "team": "Jacksonville Jaguars",
    "player": "Daniel Faalele",
    "pos": "G",
    "status": "Active",
@@ -2993,14 +3001,6 @@
    "status": "Active",
    "detail": "Tuten rushed 15 times for 55 yards and a touchdown but wasn't targeted in Sunday's 30-24 win over the Cowboys.",
    "date": "2026-12-28T05:28Z"
-  },
-  {
-   "team": "Jacksonville Jaguars",
-   "player": "Brenton Strange",
-   "pos": "TE",
-   "status": "Active",
-   "detail": "Strange caught three of five targets for 40 yards during Sunday night's 30-24 win over the Cowboys.",
-   "date": "2026-12-28T05:09Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3604,19 +3604,19 @@
   },
   {
    "team": "Los Angeles Rams",
+   "player": "David Quessenberry",
+   "pos": "OT",
+   "status": "Active",
+   "detail": "Quessenberry (shin) was a full participant in practice Thursday, Blaine Grisak of SI.com reports.",
+   "date": "2027-01-01T05:44Z"
+  },
+  {
+   "team": "Los Angeles Rams",
    "player": "Myles Garrett",
    "pos": "DE",
    "status": "Questionable",
    "detail": "Garrett (knee) didn't take part in Thursday's practice.",
    "date": "2027-01-01T00:55Z"
-  },
-  {
-   "team": "Los Angeles Rams",
-   "player": "David Quessenberry",
-   "pos": "OT",
-   "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T00:18Z"
   },
   {
    "team": "Los Angeles Rams",
@@ -3804,6 +3804,22 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Jonah Savaiinaea",
+   "pos": "G",
+   "status": "Active",
+   "detail": "Savaiinaea (ankle) was a full participant in practice Thursday, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-01T05:13Z"
+  },
+  {
+   "team": "Miami Dolphins",
+   "player": "Zayne Anderson",
+   "pos": "S",
+   "status": "Active",
+   "detail": "Anderson (neck) practiced fully Thursday, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-01T05:10Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Jacob Rodriguez",
    "pos": "LB",
    "status": "Active",
@@ -3849,22 +3865,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-31T22:00Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jonah Savaiinaea",
-   "pos": "G",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:59Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Zayne Anderson",
-   "pos": "S",
-   "status": "Active",
-   "detail": null,
-   "date": "2026-12-31T21:57Z"
   },
   {
    "team": "Miami Dolphins",
@@ -6007,8 +6007,8 @@
    "player": "Carnell Tate",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports.",
-   "date": "2026-12-31T22:50Z"
+   "detail": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports.",
+   "date": "2026-12-31T17:20Z"
   },
   {
    "team": "Tennessee Titans",

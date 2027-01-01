@@ -25700,9 +25700,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -10 (limit $10,000, 7 changes, last 14.9h ago); FanDuel -8.5 (-105), gap +1.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "30-37 (home +7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-30-nfl-BAL@CIN-spread-home",
@@ -25720,9 +25722,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -11 (limit $20,000, 13 changes, last 1.0h ago); FanDuel -10.5 (-112), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "30-37 (home +7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-31-nfl-BAL@CIN-spread-home",
@@ -25740,9 +25744,11 @@
   "driver": "pin_gap: Pinnacle -7.5 -> -11 (limit $30,000, 16 changes, last 2.6h ago); FanDuel -10.5 (-115), gap +0.5",
   "condition": null,
   "units": 0.5,
-  "result": null,
+  "result": "L",
   "retrace": null,
-  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78."
+  "why_lean": "PIN-GAP group (pinscan.py, frozen 2026-12-13): Pinnacle moved, FanDuel behind. Graded separately from \u00a78.",
+  "final": "30-37 (home +7)",
+  "units_pl": -1.0
  },
  {
   "id": "2026-12-25-nfl-HOU@PHI-spread-home",
@@ -25830,9 +25836,11 @@
   "driver": "hand-logged from METHODS.md: pin_move total 48-23 +28.6% fwd (COOLING, last20 -3.0u); Pin 50.5->51.5 fresh 0.1h at $10k; PINSCAN 19:29Z price",
   "condition": null,
   "units": 1.0,
-  "result": null,
+  "result": "W",
   "retrace": null,
-  "why_lean": "no \u00a78 qualifier (1 core); clash: money_moving on Under"
+  "why_lean": "no \u00a78 qualifier (1 core); clash: money_moving on Under",
+  "final": "30-37 (67)",
+  "units_pl": 0.909
  },
  {
   "id": "2026-12-31-cbb-TNST@USI-moneyline-away",

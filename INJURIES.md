@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 05:10 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-01 07:00 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -133,7 +133,7 @@ Fetched 2027-01-01 05:10 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Cody Mauch | G | Questionable | questionable |
 | Tennessee Titans | David Martin-Robinson | TE | Injured Reserve | Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports. |
-| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) didn't practice Thursday, Jim Wyatt of the Titans' official site reports. |
+| Tennessee Titans | Carnell Tate | WR | Questionable | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. |
 | Washington Commanders | Treylon Burks | WR | Out | Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports. |
 | Washington Commanders | Stefon Diggs | WR | Questionable | Diggs (illness) is listed as questionable for Saturday's game at Jacksonville. |
 | Washington Commanders | Lucas Patrick | G | Questionable | questionable |
