@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-02T07:19Z
+Generated 2027-01-02T07:54Z
 
 ```
 
@@ -72,7 +72,7 @@ Generated 2027-01-02T07:19Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 151
+open: 158
   2027-01-02T17:00  LEAN       2027-01-02-cbb-GT@SYR-total-under              Under 150.5 (-114)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-HALL@XAV-total-under            Under 140.5 (-105)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-KSU@BAY-moneyline-away          KSU ML +860
@@ -85,9 +85,11 @@ open: 151
   2027-01-02T18:00  LEAN       2027-01-02-cbb-CHAT@CIT-total-under            Under 145.5 (-110)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-CLEM@NCST-moneyline-home        NCST ML -345
   2027-01-02T18:00  LEAN       2027-01-02-cbb-CLEM@NCST-total-under           Under 139.5 (-110)
+  2027-01-02T18:00  LEAN       2027-01-02-cbb-ULM@CCAR-total-under            Under 145.5 (-105)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-USA@APP-moneyline-home          APP ML -220
   2027-01-02T18:00  LEAN       2027-01-02-cbb-USA@APP-total-under             Under 134.5 (-105)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-VMI@WCU-total-under             Under 147.5 (-105)
+  2027-01-02T18:30  LEAN       2027-01-02-cbb-WVU@KU-moneyline-home           KU ML -385
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BALL@MASS-total-over            Over 143.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BU@LEH-total-under              Under 145.5 (-114)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BUFF@KENT-total-over            Over 142.5 (-115)
@@ -97,6 +99,7 @@ open: 151
   2027-01-02T19:00  LEAN       2027-01-02-cbb-EVAN@UNI-moneyline-away         EVAN ML +172
   2027-01-02T19:00  LEAN       2027-01-02-cbb-EVAN@UNI-total-over             Over 147.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-LT@ODU-total-over               Over 132.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-ORE@PSU-total-over              Over 154.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-PROV@DEP-total-over             Over 140.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-STON@HOF-moneyline-away         STON ML -170
   2027-01-02T19:00  LEAN       2027-01-02-cbb-STON@HOF-total-under            Under 130.5 (-110)
@@ -104,6 +107,7 @@ open: 151
   2027-01-02T19:00  LEAN       2027-01-02-cbb-TROY@JMU-total-over             Over 144.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-USC@IND-total-under             Under 153.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-UTA@STET-total-under            Under 158.5 (-115)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-UVM@BING-total-under            Under 135.5 (-108)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-WASH@MICH-moneyline-home        MICH ML -800
   2027-01-02T19:00  LEAN       2027-01-02-cbb-WASH@MICH-total-under           Under 161.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-WMU@AKR-total-over              Over 148.5 (-110)
@@ -121,6 +125,7 @@ open: 151
   2027-01-02T21:00  LEAN       2027-01-02-cbb-FOR@LAS-moneyline-home          LAS ML +158
   2027-01-02T21:00  LEAN       2027-01-02-cbb-FOR@LAS-total-over              Over 145.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-MIZZ@ARK-total-under            Under 152.5 (-110)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-MOSU@NMSU-moneyline-home        NMSU ML -720
   2027-01-02T21:00  LEAN       2027-01-02-cbb-MOSU@NMSU-total-over            Over 135.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-NCAT@COFC-total-over            Over 157.5 (-115)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-PRST@MONT-moneyline-away        PRST ML -122
@@ -133,6 +138,7 @@ open: 151
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-02T21:30  CONVICTION 2026-12-31-nfl-WAS@JAX-total-under             Under 43.5 (-105)
   2027-01-02T21:30  CONVICTION 2027-01-01-nfl-WAS@JAX-total-under             Under 43.5 (-110)
+  2027-01-02T21:30  LEAN       2027-01-02-cbb-GMU@URI-moneyline-away          GMU ML -188
   2027-01-02T21:30  LEAN       2027-01-02-cbb-GMU@URI-total-over              Over 138.5 (-110)
   2027-01-02T21:30  LEAN       2027-01-02-cbb-IW@HCU-total-over               Over 139.5 (-112)
   2027-01-02T21:30  LEAN       2027-01-02-cbb-SIUE@WIU-total-over             Over 132.5 (-110)
@@ -152,6 +158,7 @@ open: 151
   2027-01-02T23:00  LEAN       2027-01-02-cbb-UCLA@MD-moneyline-away          UCLA ML -215
   2027-01-02T23:00  LEAN       2027-01-02-cbb-UCLA@MD-total-under             Under 147.5 (-110)
   2027-01-03T00:00  LEAN       2027-01-02-cbb-DEN@SF-total-over               Over 137.5 (-110)
+  2027-01-03T00:00  LEAN       2027-01-02-cbb-SCU@PAC-moneyline-away          SCU ML -275
   2027-01-03T00:00  LEAN       2027-01-02-cbb-SCU@PAC-total-over              Over 152.5 (-110)
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T01:00  LEAN       2026-12-30-nfl-KC@LAC-spread-home              Los Angeles Chargers +7.5 (-115)
