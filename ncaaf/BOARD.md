@@ -1,6 +1,6 @@
 # NCAAF board
 
-Generated 2027-01-02 06:40 UTC. Upcoming games with a FanDuel line. Every game is listed;
+Generated 2027-01-02 07:18 UTC. Upcoming games with a FanDuel line. Every game is listed;
 nothing is cut.
 
 Ranked by **weighted ROI**: each agreeing signal contributes its own return per
@@ -50,33 +50,28 @@ buying the wrong end of it. This is shown, not gated -- it is not a signal.
 
 | tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 15:30 | MEM@LT | spread | away | +20.5 | 6-0 | -13.5 (-115) | 3.5 | -14 ($4,000) | 57% / 88% | 15575 | follow_move->away (0-0 fit · 54-41 fwd*); money_level->away (0-0 fit · 64-50 fwd*); sharp_gap->away (0-0 fit · 63-54 fwd*); money_moving->away (0-0 fit · 63-54 fwd*); pin_value->away (0-0 fit · 29-26 fwd*); pin_move->away (0-0 fit · 45-36 fwd*) |
-
-## B  weighted ROI +10% to +20%
-
-| tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 16:30 | OHIO@NDSU | spread | home | +10 | 3-1 | -10.5 (+102) | -10.5 | -9.5 ($4,000) **retraced +1** | 59% / 74% | 7128 | money_level->home (0-0 fit · 64-50 fwd*); sharp_gap->home (0-0 fit · 63-54 fwd*); money_moving->home (0-0 fit · 63-54 fwd*); pin_value->away (0-0 fit · 29-26 fwd*) |
+| Sat 15:30 | MEM@LT | spread | away | +20.5 | 6-0 | -13.5 (-115) | 3.5 | -14 ($4,000) | 57% / 88% | 15888 | follow_move->away (0-0 fit · 54-41 fwd*); money_level->away (0-0 fit · 64-50 fwd*); sharp_gap->away (0-0 fit · 63-54 fwd*); money_moving->away (0-0 fit · 63-54 fwd*); pin_value->away (0-0 fit · 29-26 fwd*); pin_move->away (0-0 fit · 45-36 fwd*) |
 
 ## C  weighted ROI 0 to +10%
 
 | tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Fri 19:30 | ND@UTAH | spread | home | +8.6 | 1-0 | 6.5 (-114) | 6.5 |  | 0% / 0% | 2418 | consensus_gap->home (0-0 fit · 25-16 fwd*) |
-| Sat 12:00 | OU@WIS | moneyline | home | +5.8 | 5-1 | -104 (-104) | 205 | 106 ($2,000) **retraced +1** | 12% / 14% | 15070 | follow_move->home (0-0 fit · 74-40 fwd*); rlm_quiet->home (0-0 fit · 9-17 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); pin_move->home (0-0 fit · 43-24 fwd*) |
-| Sat 16:30 | OHIO@NDSU | moneyline | away | +2.7 | 6-1 | 300 (+300) | 350 | 310 ($2,000) **retraced +1.4** | 3% / 86% | 7128 | money_delta->away (0-0 fit · 12-30 fwd*); follow_move->away (0-0 fit · 74-40 fwd*); rlm_ratio->away (0-0 fit · 12-19 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->away (0-0 fit · 35-77 fwd*); money_moving->away (0-0 fit · 39-74 fwd*); consensus_gap->home (0-0 fit · 30-33 fwd*) |
-| Fri 19:30 | ND@UTAH | moneyline | home | +2.6 | 4-1 | 176 (+176) | 190 |  | 49% / 97% | 2418 | follow_move->home (0-0 fit · 74-40 fwd*); money_level->home (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); consensus_gap->away (0-0 fit · 30-33 fwd*) |
+| Sat 12:00 | OU@WIS | moneyline | home **SPLIT** | +5.8 | 5-2 | -104 (-104) | 205 | 106 ($2,000) **retraced +1** | 12% / 14% | 15706 | follow_move->home (0-0 fit · 74-40 fwd*); rlm_quiet->home (0-0 fit · 9-17 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); consensus_gap->away (0-0 fit · 30-33 fwd*); pin_move->home (0-0 fit · 43-24 fwd*) |
+| Sat 16:30 | OHIO@NDSU | spread | home **SPLIT** | +1.4 | 3-2 | -10.5 (+102) | -10.5 | -9.5 ($4,000) **retraced +1** | 59% / 74% | 7340 | money_level->home (0-0 fit · 64-50 fwd*); sharp_gap->home (0-0 fit · 63-54 fwd*); money_moving->home (0-0 fit · 63-54 fwd*); consensus_gap->away (0-0 fit · 25-16 fwd*); pin_value->away (0-0 fit · 29-26 fwd*) |
+| Fri 19:30 | ND@UTAH | spread | home | +8.6 | 1-0 | 6.5 (-114) | 6.5 |  | 0% / 0% | 2448 | consensus_gap->home (0-0 fit · 25-16 fwd*) |
+| Sat 16:30 | OHIO@NDSU | moneyline | away | +2.7 | 6-1 | 300 (+300) | 350 | 310 ($2,000) **retraced +1.4** | 3% / 86% | 7340 | money_delta->away (0-0 fit · 12-30 fwd*); follow_move->away (0-0 fit · 74-40 fwd*); rlm_ratio->away (0-0 fit · 12-19 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->away (0-0 fit · 35-77 fwd*); money_moving->away (0-0 fit · 39-74 fwd*); consensus_gap->home (0-0 fit · 30-33 fwd*) |
+| Fri 19:30 | ND@UTAH | moneyline | home | +2.6 | 4-1 | 176 (+176) | 190 |  | 49% / 97% | 2448 | follow_move->home (0-0 fit · 74-40 fwd*); money_level->home (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); consensus_gap->away (0-0 fit · 30-33 fwd*) |
 
 ## D  no weighted edge (agreement is all unproven or money-losing signals)
 
 | tip (ET) | game | market | lean | wt ROI | raw | FD now | open | Pin | tix / money (lean side) | bets | calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Sat 12:00 | OU@WIS | total | over **SPLIT** | +0 | 5-2 | 38.5 (-106) | 36.5 | 38 ($1,500) | 86% / 88% | 15070 | money_delta->under (0-0 fit · 17-30 fwd*); follow_move->over (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->under (0-0 fit · 23-29 fwd*); pin_move->over (0-0 fit · 35-45 fwd*) |
-| Sat 15:30 | MEM@LT | total | over **SPLIT** | +0 | 4-2 | 54.5 (-110) | 58.5 | 55 ($1,500) | 52% / 64% | 15575 | follow_move->under (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->over (0-0 fit · 23-29 fwd*); pin_move->under (0-0 fit · 35-45 fwd*) |
-| Sat 12:00 | OU@WIS | spread | away **SPLIT** | -0.5 | 4-3 | -1.5 (-108) | -5.5 | -2 ($4,000) **retraced +1** | 72% / 82% | 15070 | follow_move->home (0-0 fit · 54-41 fwd*); rlm_quiet->home (0-0 fit · 9-7 fwd*); money_level->away (0-0 fit · 64-50 fwd*); sharp_gap->away (0-0 fit · 63-54 fwd*); money_moving->away (0-0 fit · 63-54 fwd*); pin_value->away (0-0 fit · 29-26 fwd*); pin_move->home (0-0 fit · 45-36 fwd*) |
-| Sat 19:30 | ISU@LSU | moneyline | away **SPLIT** | -2.6 | 4-2 | 205 (+205) | 202 |  | 2% / 8% | 8567 | money_delta->away (0-0 fit · 12-30 fwd*); follow_move->home (0-0 fit · 74-40 fwd*); money_level->home (0-0 fit · 84-31 fwd*); sharp_gap->away (0-0 fit · 35-77 fwd*); money_moving->away (0-0 fit · 39-74 fwd*); consensus_gap->away (0-0 fit · 30-33 fwd*) |
-| Sat 19:30 | ISU@LSU | spread | away **SPLIT** | -2.9 | 3-3 | 6.5 (-105) | 7.5 |  | 31% / 16% | 8567 | money_delta->away (0-0 fit · 26-23 fwd*); follow_move->away (0-0 fit · 54-41 fwd*); rlm_quiet->away (0-0 fit · 9-7 fwd*); money_level->home (0-0 fit · 64-50 fwd*); sharp_gap->home (0-0 fit · 63-54 fwd*); money_moving->home (0-0 fit · 63-54 fwd*) |
-| Sat 15:30 | MEM@LT | moneyline | home **SPLIT** | -11 | 5-3 | 440 (+440) | -160 | 385 ($2,000) | 4% / 11% | 15575 | money_delta->home (0-0 fit · 12-30 fwd*); follow_move->away (0-0 fit · 74-40 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); consensus_gap->home (0-0 fit · 30-33 fwd*); pin_value->home (0-0 fit · 3-12 fwd*); pin_move->away (0-0 fit · 43-24 fwd*) |
-| Sat 16:30 | OHIO@NDSU | total | over | +0 | 4-1 | 43.5 (-112) | 43.5 | 44 ($1,500) | 75% / 77% | 7128 | money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->over (0-0 fit · 23-29 fwd*); pin_move->under (0-0 fit · 35-45 fwd*) |
-| Sat 19:30 | ISU@LSU | total | over | +0 | 5-1 | 52.5 (-114) | 51.5 |  | 52% / 57% | 8567 | money_delta->under (0-0 fit · 17-30 fwd*); follow_move->over (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); consensus_gap->over (0-0 fit · 7-10 fwd*) |
+| Sat 12:00 | OU@WIS | total | over **SPLIT** | +0 | 5-2 | 38.5 (-106) | 36.5 | 38 ($1,500) | 86% / 88% | 15706 | money_delta->under (0-0 fit · 17-30 fwd*); follow_move->over (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->under (0-0 fit · 23-29 fwd*); pin_move->over (0-0 fit · 35-45 fwd*) |
+| Sat 15:30 | MEM@LT | total | over **SPLIT** | +0 | 4-2 | 54.5 (-110) | 58.5 | 55 ($1,500) | 52% / 64% | 15888 | follow_move->under (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->over (0-0 fit · 23-29 fwd*); pin_move->under (0-0 fit · 35-45 fwd*) |
+| Sat 12:00 | OU@WIS | spread | away **SPLIT** | -0.5 | 4-3 | -1.5 (-108) | -5.5 | -2 ($4,000) **retraced +1** | 72% / 82% | 15706 | follow_move->home (0-0 fit · 54-41 fwd*); rlm_quiet->home (0-0 fit · 9-7 fwd*); money_level->away (0-0 fit · 64-50 fwd*); sharp_gap->away (0-0 fit · 63-54 fwd*); money_moving->away (0-0 fit · 63-54 fwd*); pin_value->away (0-0 fit · 29-26 fwd*); pin_move->home (0-0 fit · 45-36 fwd*) |
+| Sat 19:30 | ISU@LSU | moneyline | away **SPLIT** | -2.6 | 4-2 | 205 (+205) | 202 |  | 2% / 8% | 8804 | money_delta->away (0-0 fit · 12-30 fwd*); follow_move->home (0-0 fit · 74-40 fwd*); money_level->home (0-0 fit · 84-31 fwd*); sharp_gap->away (0-0 fit · 35-77 fwd*); money_moving->away (0-0 fit · 39-74 fwd*); consensus_gap->away (0-0 fit · 30-33 fwd*) |
+| Sat 19:30 | ISU@LSU | spread | away **SPLIT** | -2.9 | 3-3 | 6.5 (-105) | 7.5 |  | 31% / 16% | 8804 | money_delta->away (0-0 fit · 26-23 fwd*); follow_move->away (0-0 fit · 54-41 fwd*); rlm_quiet->away (0-0 fit · 9-7 fwd*); money_level->home (0-0 fit · 64-50 fwd*); sharp_gap->home (0-0 fit · 63-54 fwd*); money_moving->home (0-0 fit · 63-54 fwd*) |
+| Sat 15:30 | MEM@LT | moneyline | home **SPLIT** | -11 | 5-3 | 440 (+440) | -160 | 385 ($2,000) | 4% / 11% | 15888 | money_delta->home (0-0 fit · 12-30 fwd*); follow_move->away (0-0 fit · 74-40 fwd*); money_level->away (0-0 fit · 84-31 fwd*); sharp_gap->home (0-0 fit · 35-77 fwd*); money_moving->home (0-0 fit · 39-74 fwd*); consensus_gap->home (0-0 fit · 30-33 fwd*); pin_value->home (0-0 fit · 3-12 fwd*); pin_move->away (0-0 fit · 43-24 fwd*) |
+| Sat 16:30 | OHIO@NDSU | total | over | +0 | 4-1 | 43.5 (-112) | 43.5 | 44 ($1,500) | 75% / 77% | 7340 | money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); pin_value->over (0-0 fit · 23-29 fwd*); pin_move->under (0-0 fit · 35-45 fwd*) |
+| Sat 19:30 | ISU@LSU | total | over | +0 | 5-1 | 52.5 (-114) | 51.5 |  | 52% / 57% | 8804 | money_delta->under (0-0 fit · 17-30 fwd*); follow_move->over (0-0 fit · 43-59 fwd*); money_level->over (0-0 fit · 61-57 fwd*); sharp_gap->over (0-0 fit · 52-64 fwd*); money_moving->over (0-0 fit · 52-64 fwd*); consensus_gap->over (0-0 fit · 7-10 fwd*) |
 
