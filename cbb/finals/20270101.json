@@ -103,6 +103,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924768": {
+  "as": 87,
+  "away": "Fairfield Stags",
+  "away_abbr": "FAIR",
+  "date": "2027-01-02T00:00Z",
+  "h1a": 42,
+  "h1h": 37,
+  "home": "Rider Broncs",
+  "home_abbr": "RID",
+  "hs": 67,
+  "neutral": false,
+  "ot": false
+ },
  "401924783": {
   "as": 72,
   "away": "Merrimack Warriors",
