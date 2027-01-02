@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:16Z",
+ "generated": "2027-01-02T07:19Z",
  "graded_games": 118,
  "methods": [
   {
@@ -6792,6 +6792,19 @@
    "best_status": "LEAD"
   },
   {
+   "kickoff": "2027-01-02T21:30:00.000Z",
+   "game": "OHIO@NDSU",
+   "market": "spread",
+   "side": "away",
+   "pick": "Ohio Bobcats +10.5 (-122)",
+   "methods": [
+    "spread:consensus_gap",
+    "spread:fade_public_50_59",
+    "spread:pin_value"
+   ],
+   "best_status": "LEAD"
+  },
+  {
    "kickoff": "2027-01-16T00:30:00.000Z",
    "game": "ND@UTAH",
    "market": "spread",
@@ -6910,7 +6923,8 @@
     "moneyline:money_level",
     "moneyline:with_public_85_100",
     "moneyline:public_65",
-    "moneyline:public_75"
+    "moneyline:public_75",
+    "moneyline:consensus_gap"
    ],
    "best_status": "COOLING"
   },
@@ -7053,18 +7067,6 @@
    "pick": "Louisiana Tech Bulldogs +13.5 (-105)",
    "methods": [
     "spread:fade_public_50_59"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-02T21:30:00.000Z",
-   "game": "OHIO@NDSU",
-   "market": "spread",
-   "side": "away",
-   "pick": "Ohio Bobcats +10.5 (-122)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:pin_value"
    ],
    "best_status": "TRIAL"
   },

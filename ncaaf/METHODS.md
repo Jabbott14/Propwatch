@@ -1,6 +1,6 @@
 # NCAAF methods, ranked
 
-Generated 2027-01-02 07:16 UTC by `methods.py` from 118 graded games. No Claude session.
+Generated 2027-01-02 07:19 UTC by `methods.py` from 118 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.
@@ -150,6 +150,7 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 |---|---|---|---|---|---|---|
 | LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers ML -104 | `pin_move` 43-24 (+11.6%) | justin_quiet_money, justin_quiet_money+pin, justin_fade+line+pin, justin_fade+line, rlm_quiet, old_strong, fade_public_85_100, follow_move, sharp_gap, money_moving, fade_public_65 | yes |
 | LEAD | 2027-01-02T20:30 | MEM@LT | Memphis Tigers ML -610 | `pin_move` 43-24 (+11.6%) | money_level, with_public_85_100, pin_holding, public_65, public_75, follow_move | yes |
+| LEAD | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-122) | `consensus_gap` 25-16 (+13.8%) | fade_public_50_59, pin_value | yes |
 | LEAD | 2027-01-16T00:30 | ND@UTAH | Utah Utes +6.5 (-114) | `consensus_gap` 25-16 (+13.8%) | - |  |
 | LEAD | 2027-01-02T17:00 | OU@WIS | Wisconsin Badgers +1.5 (-112) | `follow_move` 54-41 (+8.1%) | pin_move, old_strong, rlm_quiet, fade_public_65_74, justin_fade+line+pin, justin_fade+line, fade_public_65 | yes |
 | LEAD | 2027-01-02T20:30 | MEM@LT | Memphis Tigers -13.5 (-115) | `follow_move` 54-41 (+8.1%) | money_level, pin_move, sharp_gap, money_moving, with_public_50_59, pin_holding, pin_holding+good_number, pin_value | yes |
@@ -157,7 +158,7 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | LEAD | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners -1.5 (-108) | `money_level` 64-50 (+7.1%) | sharp_gap, money_moving, public_65, with_public_65_74, pin_value | yes |
 | LEAD | 2027-01-02T21:30 | OHIO@NDSU | North Dakota State Bison -10.5 (+102) | `money_level` 64-50 (+7.1%) | sharp_gap, money_moving, with_public_50_59 | yes |
 | LEAD | 2027-01-03T00:30 | ISU@LSU | LSU Tigers -6.5 (-115) | `money_level` 64-50 (+7.1%) | sharp_gap, money_moving, public_65, with_public_65_74 | yes |
-| COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -115 | `money_level` 84-31 (+3.2%) | with_public_85_100, public_65, public_75 | yes |
+| COOLING | 2027-01-02T17:00 | OU@WIS | Oklahoma Sooners ML -115 | `money_level` 84-31 (+3.2%) | with_public_85_100, public_65, public_75, consensus_gap | yes |
 | COOLING | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats ML +300 | `money_level` 84-31 (+3.2%) | rlm_ratio, justin_quiet_money, fade_public_85_100, follow_move, money_delta, sharp_gap, money_moving, fade_public_65 | yes |
 | COOLING | 2027-01-03T00:30 | ISU@LSU | LSU Tigers ML -255 | `money_level` 84-31 (+3.2%) | with_public_85_100, public_65, public_75, follow_move | yes |
 | COOLING | 2027-01-16T00:30 | ND@UTAH | Utah Utes ML +176 | `money_level` 84-31 (+3.2%) | justin_quiet_money, fade_public_50_59, follow_move, sharp_gap, money_moving | yes |
@@ -167,7 +168,6 @@ Ordered by the best-ranked method behind each side. Methods overlap heavily, so 
 | TRIAL | 2027-01-02T17:00 | OU@WIS | Over 38.5 (-106) | `public_65` 3-2 (+12.4%) | public_75, with_public_85_100, money_level, money_moving, sharp_gap, pin_move, follow_move | yes |
 | TRIAL | 2027-01-02T21:30 | OHIO@NDSU | Over 43.5 (-112) | `public_65` 3-2 (+12.4%) | with_public_75_84, public_75, money_level, pin_value, money_moving, sharp_gap | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Louisiana Tech Bulldogs +13.5 (-105) | `fade_public_50_59` 5-5 (-3.7%) | - | yes |
-| TRIAL | 2027-01-02T21:30 | OHIO@NDSU | Ohio Bobcats +10.5 (-122) | `fade_public_50_59` 5-5 (-3.7%) | pin_value | yes |
 | TRIAL | 2027-01-02T20:30 | MEM@LT | Over 54.5 (-110) | `with_public_50_59` 2-2 (-3.2%) | money_level, pin_value, money_moving, sharp_gap | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Over 52.5 (-114) | `with_public_50_59` 2-2 (-3.2%) | consensus_gap, money_level, money_moving, sharp_gap, follow_move | yes |
 | TRIAL | 2027-01-03T00:30 | ISU@LSU | Under 52.5 (-106) | `fade_public_50_59` 2-2 (-3.3%) | money_delta | yes |
