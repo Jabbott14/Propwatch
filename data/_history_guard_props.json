@@ -18,19 +18,6 @@
     {
      "file": "nfl/graded/props.json",
      "old": 3216,
-     "new": 3216,
-     "changed": [],
-     "dropped": []
-    }
-   ],
-   "bad": 0,
-   "intended": null
-  },
-  {
-   "files": [
-    {
-     "file": "nfl/graded/props.json",
-     "old": 3216,
      "new": 3228,
      "changed": [],
      "dropped": []
@@ -571,6 +558,19 @@
     {
      "file": "nfl/graded/props.json",
      "old": 3679,
+     "new": 3715,
+     "changed": [],
+     "dropped": []
+    }
+   ],
+   "bad": 0,
+   "intended": null
+  },
+  {
+   "files": [
+    {
+     "file": "nfl/graded/props.json",
+     "old": 3715,
      "new": 3715,
      "changed": [],
      "dropped": []
