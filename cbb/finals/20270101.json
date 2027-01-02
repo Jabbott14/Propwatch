@@ -51,6 +51,19 @@
   "neutral": false,
   "ot": false
  },
+ "401924031": {
+  "as": 75,
+  "away": "Charleston Southern Buccaneers",
+  "away_abbr": "CHSO",
+  "date": "2027-01-01T22:00Z",
+  "h1a": 35,
+  "h1h": 37,
+  "home": "Longwood Lancers",
+  "home_abbr": "LONG",
+  "hs": 71,
+  "neutral": false,
+  "ot": false
+ },
  "401924032": {
   "as": 72,
   "away": "Gardner-Webb Runnin' Bulldogs",
