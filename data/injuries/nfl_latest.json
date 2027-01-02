@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-02T02:33:33.779040+00:00",
+ "fetched": "2027-01-02T03:03:56.396065+00:00",
  "n": 800,
  "rows": [
   {
@@ -1004,6 +1004,14 @@
   },
   {
    "team": "Chicago Bears",
+   "player": "Buddy Johnson",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Johnson (hamstring) has been ruled out for Sunday's game against the Lions.",
+   "date": "2027-01-02T02:45Z"
+  },
+  {
+   "team": "Chicago Bears",
    "player": "Zavier Scott",
    "pos": "RB",
    "status": "Injured Reserve",
@@ -1065,14 +1073,6 @@
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T20:22Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Buddy Johnson",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T20:21Z"
   },
   {
    "team": "Chicago Bears",
@@ -1404,6 +1404,14 @@
   },
   {
    "team": "Cleveland Browns",
+   "player": "Mike Hall Jr.",
+   "pos": "DT",
+   "status": "Active",
+   "detail": "Hall (concussion) doesn't have an injury designation for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",
+   "date": "2027-01-02T02:40Z"
+  },
+  {
+   "team": "Cleveland Browns",
    "player": "Blake Whiteheart",
    "pos": "TE",
    "status": "Questionable",
@@ -1446,14 +1454,6 @@
    "team": "Cleveland Browns",
    "player": "Elgton Jenkins",
    "pos": "C",
-   "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T20:15Z"
-  },
-  {
-   "team": "Cleveland Browns",
-   "player": "Mike Hall Jr.",
-   "pos": "DT",
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T20:15Z"
@@ -2004,6 +2004,14 @@
   },
   {
    "team": "Detroit Lions",
+   "player": "Jack Campbell",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "detail": "Campbell (neck) shared via Instagram on Friday that he has \"full movement and mobility in all my extremities, and am now working on rebuilding my strength to what it was,\" Colton Pouncy of The Athletic reports.",
+   "date": "2027-01-02T02:48Z"
+  },
+  {
+   "team": "Detroit Lions",
    "player": "Malcolm Rodriguez",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -2193,14 +2201,6 @@
    "status": "Active",
    "detail": "Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",
    "date": "2026-12-29T05:13Z"
-  },
-  {
-   "team": "Detroit Lions",
-   "player": "Jameson Williams",
-   "pos": "WR",
-   "status": "Active",
-   "detail": "Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.",
-   "date": "2026-12-29T05:08Z"
   },
   {
    "team": "Green Bay Packers",
@@ -3004,6 +3004,14 @@
   },
   {
    "team": "Kansas City Chiefs",
+   "player": "Omarr Norman-Lott",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "detail": "The Chiefs placed Norman-Lott (knee) on injured reserve Friday.",
+   "date": "2027-01-02T02:34Z"
+  },
+  {
+   "team": "Kansas City Chiefs",
    "player": "Bryson Eason",
    "pos": "DT",
    "status": "Out",
@@ -3025,14 +3033,6 @@
    "status": "Out",
    "detail": "Worthy (shoulder) won't play Sunday against the Chargers but isn't believed to have a serious injury, Ian Rapoport of NFL Network reports.",
    "date": "2027-01-01T20:59Z"
-  },
-  {
-   "team": "Kansas City Chiefs",
-   "player": "Omarr Norman-Lott",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "Norman-Lott (knee) has been ruled out for Kansas City's clash against the Chargers on Saturday.",
-   "date": "2027-01-01T04:42Z"
   },
   {
    "team": "Kansas City Chiefs",
@@ -3804,19 +3804,19 @@
   },
   {
    "team": "Miami Dolphins",
+   "player": "Jarrett Kingston",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Kingston (knee) has been ruled out for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports.",
+   "date": "2027-01-02T02:37Z"
+  },
+  {
+   "team": "Miami Dolphins",
    "player": "Michael Taaffe",
    "pos": "S",
    "status": "Doubtful",
    "detail": "Taaffe (elbow) is listed as doubtful for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports.",
    "date": "2027-01-01T23:23Z"
-  },
-  {
-   "team": "Miami Dolphins",
-   "player": "Jarrett Kingston",
-   "pos": "OT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T15:39Z"
   },
   {
    "team": "Miami Dolphins",
@@ -4204,6 +4204,22 @@
   },
   {
    "team": "New England Patriots",
+   "player": "Darius Muasau",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Muasau (shoulder) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",
+   "date": "2027-01-02T02:32Z"
+  },
+  {
+   "team": "New England Patriots",
+   "player": "Eric Gregory",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "Gregory (ankle) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",
+   "date": "2027-01-02T02:28Z"
+  },
+  {
+   "team": "New England Patriots",
    "player": "Christian Elliss",
    "pos": "LB",
    "status": "Questionable",
@@ -4249,22 +4265,6 @@
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T21:49Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Darius Muasau",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T18:28Z"
-  },
-  {
-   "team": "New England Patriots",
-   "player": "Eric Gregory",
-   "pos": "DT",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T18:28Z"
   },
   {
    "team": "New England Patriots",
@@ -5404,6 +5404,46 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Kaelon Black",
+   "pos": "RB",
+   "status": "Active",
+   "detail": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports.",
+   "date": "2027-01-02T02:42Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Mykel Williams",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "Williams (concussion) has been ruled out for Sunday's game against the Eagles.",
+   "date": "2027-01-02T02:33Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Deommodore Lenoir",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Lenoir (knee) does not have an injury designation for Sunday's game against the Eagles.",
+   "date": "2027-01-02T02:28Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Renardo Green",
+   "pos": "CB",
+   "status": "Active",
+   "detail": "Green (knee) does not have an injury designation for Sunday's game against the Eagles.",
+   "date": "2027-01-02T02:25Z"
+  },
+  {
+   "team": "San Francisco 49ers",
+   "player": "Ji'Ayir Brown",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Brown (groin) is listed as questionable for Sunday's game against the Eagles.",
+   "date": "2027-01-02T02:19Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Dre Greenlaw",
    "pos": "LB",
    "status": "Questionable",
@@ -5436,22 +5476,6 @@
   },
   {
    "team": "San Francisco 49ers",
-   "player": "Renardo Green",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T23:13Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Deommodore Lenoir",
-   "pos": "CB",
-   "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T23:13Z"
-  },
-  {
-   "team": "San Francisco 49ers",
    "player": "Nate Hobbs",
    "pos": "CB",
    "status": "Active",
@@ -5465,14 +5489,6 @@
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T23:12Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Mykel Williams",
-   "pos": "DE",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T23:11Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5524,14 +5540,6 @@
   },
   {
    "team": "San Francisco 49ers",
-   "player": "Kaelon Black",
-   "pos": "RB",
-   "status": "Active",
-   "detail": "Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles due to  Christian McCaffrey (kidney) being expected to miss that contest, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-31T23:41Z"
-  },
-  {
-   "team": "San Francisco 49ers",
    "player": "Fred Warner",
    "pos": "LB",
    "status": "Active",
@@ -5545,14 +5553,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-31T01:01Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Ji'Ayir Brown",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Brown (groin) did not participate in Wednesday's practice.",
-   "date": "2026-12-31T00:32Z"
   },
   {
    "team": "San Francisco 49ers",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Graham Barton",
+   "pos": "C",
+   "status": "Out",
+   "detail": "Barton (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports.",
+   "date": "2027-01-02T02:43Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Jacob Parrish",
    "pos": "CB",
    "status": "Out",
@@ -5825,14 +5833,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2027-01-01T20:13Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Graham Barton",
-   "pos": "C",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T20:12Z"
   },
   {
    "team": "Tampa Bay Buccaneers",

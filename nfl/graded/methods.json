@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:33Z",
+ "generated": "2027-01-02T03:04Z",
  "graded_games": 133,
  "methods": [
   {
@@ -7151,6 +7151,21 @@
    "best_status": "LEAD"
   },
   {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "Seattle Seahawks @ Carolina Panthers",
+   "market": "total",
+   "side": "over",
+   "pick": "Over 45.5 (-108)",
+   "methods": [
+    "total:sharp_gap",
+    "total:money_moving",
+    "total:with_public_65_74",
+    "total:public_65",
+    "total:money_level"
+   ],
+   "best_status": "LEAD"
+  },
+  {
    "kickoff": "2027-01-03T21:05:00.000Z",
    "game": "Las Vegas Raiders @ Arizona Cardinals",
    "market": "total",
@@ -7215,7 +7230,6 @@
    "pick": "Los Angeles Chargers ML +320",
    "methods": [
     "moneyline:consensus_gap",
-    "moneyline:pin_value",
     "moneyline:fade_public_85_100",
     "moneyline:money_moving",
     "moneyline:fade_public_65"
@@ -7230,16 +7244,9 @@
    "pick": "Philadelphia Eagles ML +1100",
    "methods": [
     "moneyline:consensus_gap",
-    "moneyline:old_strong",
     "moneyline:pin_value",
     "moneyline:pin_rlm",
-    "moneyline:justin_quiet_money",
-    "moneyline:justin_fade+line",
     "moneyline:fade_public_85_100",
-    "moneyline:rlm_ratio",
-    "moneyline:follow_move",
-    "moneyline:rlm_quiet",
-    "moneyline:rlm",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
    ],
@@ -7283,7 +7290,6 @@
     "spread:sharp_gap",
     "spread:fade_public_50_59",
     "spread:justin_quiet_money",
-    "spread:rlm_ratio",
     "spread:follow_move",
     "spread:money_level"
    ],
@@ -7360,6 +7366,20 @@
     "spread:follow_move",
     "spread:money_level",
     "spread:pin_move"
+   ],
+   "best_status": "LEAD"
+  },
+  {
+   "kickoff": "2027-01-03T18:00:00.000Z",
+   "game": "New Orleans Saints @ Atlanta Falcons",
+   "market": "spread",
+   "side": "away",
+   "pick": "New Orleans Saints -2.5 (-110)",
+   "methods": [
+    "spread:sharp_gap",
+    "spread:with_public_60_64",
+    "spread:money_level",
+    "spread:money_moving"
    ],
    "best_status": "LEAD"
   },
@@ -7463,11 +7483,8 @@
     "spread:justin_quiet_money+pin",
     "spread:justin_quiet_money",
     "spread:old_strong",
-    "spread:pin_rlm",
     "spread:rlm_quiet",
     "spread:rlm",
-    "spread:rlm_ratio",
-    "spread:money_delta",
     "spread:follow_move",
     "spread:money_moving",
     "spread:pin_move"
@@ -7603,8 +7620,7 @@
    "methods": [
     "moneyline:money_level",
     "moneyline:public_65",
-    "moneyline:with_public_65_74",
-    "moneyline:money_moving"
+    "moneyline:with_public_65_74"
    ],
    "best_status": "LEAD"
   },
@@ -7618,7 +7634,8 @@
     "moneyline:money_level",
     "moneyline:public_75",
     "moneyline:public_65",
-    "moneyline:with_public_75_84"
+    "moneyline:with_public_75_84",
+    "moneyline:sharp_gap"
    ],
    "best_status": "LEAD"
   },
@@ -7682,7 +7699,6 @@
     "moneyline:pin_holding",
     "moneyline:public_65",
     "moneyline:with_public_75_84",
-    "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:pin_move",
     "moneyline:sharp_gap"
@@ -7727,7 +7743,7 @@
    "game": "Philadelphia Eagles @ San Francisco 49ers",
    "market": "moneyline",
    "side": "home",
-   "pick": "San Francisco 49ers ML -2000",
+   "pick": "San Francisco 49ers ML -2200",
    "methods": [
     "moneyline:money_level",
     "moneyline:public_75",
@@ -7852,20 +7868,6 @@
    "methods": [
     "total:money_moving",
     "total:fade_public_50_59"
-   ],
-   "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "Seattle Seahawks @ Carolina Panthers",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 45.5 (-108)",
-   "methods": [
-    "total:money_moving",
-    "total:with_public_65_74",
-    "total:public_65",
-    "total:money_level"
    ],
    "best_status": "LEAD"
   },
@@ -8008,11 +8010,14 @@
    "pick": "New York Giants ML +130",
    "methods": [
     "moneyline:old_strong",
+    "moneyline:pin_rlm",
     "moneyline:justin_quiet_money",
     "moneyline:justin_quiet_money+pin",
     "moneyline:fade_public_65_74",
     "moneyline:justin_fade+line+pin",
     "moneyline:justin_fade+line",
+    "moneyline:rlm_ratio",
+    "moneyline:money_moving",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
@@ -8047,14 +8052,11 @@
    "pick": "Arizona Cardinals ML +198",
    "methods": [
     "moneyline:old_strong",
-    "moneyline:pin_holding",
-    "moneyline:justin_fade+line+pin",
     "moneyline:justin_fade+line",
     "moneyline:fade_public_85_100",
     "moneyline:follow_move",
     "moneyline:rlm_quiet",
     "moneyline:rlm",
-    "moneyline:pin_move",
     "moneyline:fade_public_65"
    ],
    "best_status": "TRIAL"
@@ -8107,19 +8109,6 @@
     "moneyline:money_moving",
     "moneyline:fade_public_65",
     "moneyline:sharp_gap"
-   ],
-   "best_status": "TRIAL"
-  },
-  {
-   "kickoff": "2027-01-03T18:00:00.000Z",
-   "game": "New Orleans Saints @ Atlanta Falcons",
-   "market": "spread",
-   "side": "away",
-   "pick": "New Orleans Saints -2.5 (-110)",
-   "methods": [
-    "spread:with_public_60_64",
-    "spread:money_level",
-    "spread:money_moving"
    ],
    "best_status": "TRIAL"
   },

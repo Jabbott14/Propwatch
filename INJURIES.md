@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-02 02:33 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -80,7 +80,7 @@ Fetched 2027-01-02 02:33 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Los Angeles Chargers | Rashawn Slater | OT | Injured Reserve | Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports. |
 | Los Angeles Chargers | Tre' Harris | WR | Questionable | Harris (back) is listed as questionable for Saturday's game against the Chiefs. |
 | Los Angeles Rams | Davante Adams | WR | Injured Reserve | Adams (hamstring) has been ruled out for Sunday's game against the Buccaneers, Brianna Dix of the Buccaneers&#39; official site reports. |
-| Miami Dolphins | Jarrett Kingston | OT | Out | out |
+| Miami Dolphins | Jarrett Kingston | OT | Out | Kingston (knee) has been ruled out for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports. |
 | Miami Dolphins | Malik Willis | QB | Injured Reserve | According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as "all encompassing" between the core and the groin, Travis Wingfield of the Dolphins' official site reports. |
 | Minnesota Vikings | Josh Oliver | TE | Injured Reserve | Oliver (biceps) is listed as questionable for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports. |
 | Minnesota Vikings | Christian Darrisaw | OT | Questionable | questionable |
@@ -113,7 +113,7 @@ Fetched 2027-01-02 02:33 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Seattle Seahawks | Jalen Milroe | QB | Questionable | questionable |
 | Seattle Seahawks | Irv Charles | WR | Questionable | questionable |
 | Tampa Bay Buccaneers | Bucky Irving | RB | Out | Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports. |
-| Tampa Bay Buccaneers | Graham Barton | C | Out | out |
+| Tampa Bay Buccaneers | Graham Barton | C | Out | Barton (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Kenny Gainwell | RB | Injured Reserve | According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports. |
 | Tampa Bay Buccaneers | Cody Mauch | G | Questionable | questionable |
 | Tennessee Titans | Carnell Tate | WR | Out | Tate (ankle) has been ruled out for Sunday's game against the Steelers, Jim Wyatt of the Titans' official site reports. |

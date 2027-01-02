@@ -72390,7 +72390,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -72412,7 +72412,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -72434,7 +72434,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -72456,7 +72456,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -72478,7 +72478,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -72500,7 +72500,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": 100,
    "pick": "Over 53.5 (+100)",
@@ -72576,7 +72576,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -72598,7 +72598,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -104,
    "pick": "Over 44.5 (-104)",
@@ -72620,7 +72620,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -72642,7 +72642,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -72664,7 +72664,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": 100,
    "pick": "Over 53.5 (+100)",
@@ -72686,7 +72686,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -72708,7 +72708,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -72730,7 +72730,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -112,
    "pick": "Under 38.5 (-112)",
@@ -72752,7 +72752,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 40.5,
    "price": -110,
    "pick": "Over 40.5 (-110)",
@@ -72772,7 +72772,14 @@
   "price": -116,
   "pick": "Under 45.5 (-116)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "over",
+   "at": "2027-01-02T0200Z",
+   "line": 45.5,
+   "price": -108,
+   "pick": "Over 45.5 (-108)",
+   "res": null
+  }
  },
  {
   "sport": "nfl",
@@ -72789,7 +72796,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 46.5,
    "price": -112,
    "pick": "Over 46.5 (-112)",
@@ -72811,7 +72818,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -105,
    "pick": "Over 49.5 (-105)",
@@ -72833,7 +72840,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -72855,7 +72862,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Under 38.5 (-105)",
@@ -72877,7 +72884,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -72899,7 +72906,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 245,
    "price": 245,
    "pick": "Washington Commanders ML +245",
@@ -72921,7 +72928,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 320,
    "price": 320,
    "pick": "Los Angeles Chargers ML +320",
@@ -72943,7 +72950,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -72965,7 +72972,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -73003,7 +73010,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Washington Commanders +6.5 (-110)",
@@ -73025,7 +73032,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -73047,7 +73054,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -73069,7 +73076,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -4.5,
    "price": 100,
    "pick": "Minnesota Vikings -4.5 (+100)",
@@ -73091,7 +73098,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -73111,7 +73118,14 @@
   "price": -114,
   "pick": "Atlanta Falcons +3 (-114)",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-02T0200Z",
+   "line": -2.5,
+   "price": -110,
+   "pick": "New Orleans Saints -2.5 (-110)",
+   "res": null
+  }
  },
  {
   "sport": "nfl",
@@ -73128,7 +73142,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -73150,7 +73164,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -73172,7 +73186,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -112,
    "pick": "Los Angeles Rams -3.5 (-112)",
@@ -73194,7 +73208,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -73216,7 +73230,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": 100,
    "pick": "Las Vegas Raiders -5.5 (+100)",
@@ -73238,7 +73252,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -73260,7 +73274,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -73282,7 +73296,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -73304,7 +73318,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -73350,7 +73364,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -300,
    "price": -300,
    "pick": "Jacksonville Jaguars ML -300",
@@ -73372,7 +73386,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -405,
    "price": -405,
    "pick": "Kansas City Chiefs ML -405",
@@ -73394,7 +73408,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -73416,7 +73430,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -198,
    "price": -198,
    "pick": "Minnesota Vikings ML -198",
@@ -73438,7 +73452,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Dallas Cowboys ML -154",
@@ -73460,7 +73474,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -134,
    "price": -134,
    "pick": "New Orleans Saints ML -134",
@@ -73482,7 +73496,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2000,
    "price": -2000,
    "pick": "Buffalo Bills ML -2000",
@@ -73504,7 +73518,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -73526,7 +73540,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -73548,7 +73562,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -73570,7 +73584,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -73592,7 +73606,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -73614,10 +73628,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -2000,
-   "price": -2000,
-   "pick": "San Francisco 49ers ML -2000",
+   "at": "2027-01-02T0200Z",
+   "line": -2200,
+   "price": -2200,
+   "pick": "San Francisco 49ers ML -2200",
    "res": null
   }
  },
@@ -73636,7 +73650,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -146,
    "price": -146,
    "pick": "Denver Broncos ML -146",
@@ -73658,7 +73672,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -190,
    "price": -190,
    "pick": "Green Bay Packers ML -190",
@@ -73680,7 +73694,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -73702,7 +73716,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 40.5,
    "price": -110,
    "pick": "Under 40.5 (-110)",
@@ -73724,7 +73738,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -108,
    "pick": "Over 45.5 (-108)",
@@ -73746,7 +73760,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 46.5,
    "price": -112,
    "pick": "Over 46.5 (-112)",
@@ -73829,7 +73843,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -73911,7 +73925,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -73948,7 +73962,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -73970,7 +73984,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -73992,7 +74006,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Indianapolis Colts +6.5 (-110)",
@@ -74029,7 +74043,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -74066,7 +74080,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -74088,7 +74102,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -74110,7 +74124,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -74132,7 +74146,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -74185,7 +74199,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -74231,7 +74245,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -300,
    "price": -300,
    "pick": "Jacksonville Jaguars ML -300",
@@ -74253,7 +74267,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -405,
    "price": -405,
    "pick": "Kansas City Chiefs ML -405",
@@ -74275,7 +74289,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -74297,7 +74311,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -198,
    "price": -198,
    "pick": "Minnesota Vikings ML -198",
@@ -74319,7 +74333,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -134,
    "price": -134,
    "pick": "New Orleans Saints ML -134",
@@ -74341,7 +74355,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2000,
    "price": -2000,
    "pick": "Buffalo Bills ML -2000",
@@ -74378,7 +74392,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -74400,7 +74414,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -74422,7 +74436,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -74444,7 +74458,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -74466,10 +74480,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -2000,
-   "price": -2000,
-   "pick": "San Francisco 49ers ML -2000",
+   "at": "2027-01-02T0200Z",
+   "line": -2200,
+   "price": -2200,
+   "pick": "San Francisco 49ers ML -2200",
    "res": null
   }
  },
@@ -74488,7 +74502,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -146,
    "price": -146,
    "pick": "Denver Broncos ML -146",
@@ -74510,7 +74524,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -190,
    "price": -190,
    "pick": "Green Bay Packers ML -190",
@@ -74569,14 +74583,7 @@
   "price": 320,
   "pick": "Los Angeles Chargers ML +320",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": 320,
-   "price": 320,
-   "pick": "Los Angeles Chargers ML +320",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -74623,7 +74630,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -74706,7 +74713,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -74758,7 +74765,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -74795,7 +74802,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -74863,7 +74870,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -74915,7 +74922,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -74937,7 +74944,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -74959,7 +74966,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -75005,7 +75012,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -75042,7 +75049,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -75064,7 +75071,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -75086,7 +75093,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -75108,7 +75115,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -75154,7 +75161,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -300,
    "price": -300,
    "pick": "Jacksonville Jaguars ML -300",
@@ -75176,7 +75183,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -405,
    "price": -405,
    "pick": "Kansas City Chiefs ML -405",
@@ -75198,7 +75205,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -75220,7 +75227,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -198,
    "price": -198,
    "pick": "Minnesota Vikings ML -198",
@@ -75242,7 +75249,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Dallas Cowboys ML -154",
@@ -75264,7 +75271,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -134,
    "price": -134,
    "pick": "New Orleans Saints ML -134",
@@ -75286,7 +75293,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2000,
    "price": -2000,
    "pick": "Buffalo Bills ML -2000",
@@ -75308,7 +75315,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -75330,7 +75337,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -75352,7 +75359,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -75374,7 +75381,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -75396,7 +75403,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -75418,10 +75425,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -2000,
-   "price": -2000,
-   "pick": "San Francisco 49ers ML -2000",
+   "at": "2027-01-02T0200Z",
+   "line": -2200,
+   "price": -2200,
+   "pick": "San Francisco 49ers ML -2200",
    "res": null
   }
  },
@@ -75440,7 +75447,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -146,
    "price": -146,
    "pick": "Denver Broncos ML -146",
@@ -75462,7 +75469,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -190,
    "price": -190,
    "pick": "Green Bay Packers ML -190",
@@ -75598,7 +75605,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -300,
    "price": -300,
    "pick": "Jacksonville Jaguars ML -300",
@@ -75620,7 +75627,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -405,
    "price": -405,
    "pick": "Kansas City Chiefs ML -405",
@@ -75642,7 +75649,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -75664,7 +75671,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -198,
    "price": -198,
    "pick": "Minnesota Vikings ML -198",
@@ -75686,7 +75693,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2000,
    "price": -2000,
    "pick": "Buffalo Bills ML -2000",
@@ -75708,7 +75715,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -75745,7 +75752,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -75767,10 +75774,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -2000,
-   "price": -2000,
-   "pick": "San Francisco 49ers ML -2000",
+   "at": "2027-01-02T0200Z",
+   "line": -2200,
+   "price": -2200,
+   "pick": "San Francisco 49ers ML -2200",
    "res": null
   }
  },
@@ -75789,7 +75796,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -146,
    "price": -146,
    "pick": "Denver Broncos ML -146",
@@ -75811,7 +75818,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -190,
    "price": -190,
    "pick": "Green Bay Packers ML -190",
@@ -75849,7 +75856,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -75925,7 +75932,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -75962,7 +75969,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -75984,7 +75991,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -76006,7 +76013,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -76028,7 +76035,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 245,
    "price": 245,
    "pick": "Washington Commanders ML +245",
@@ -76065,7 +76072,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -76087,7 +76094,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -76124,7 +76131,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 215,
    "price": 215,
    "pick": "Detroit Lions ML +215",
@@ -76176,7 +76183,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -7.5,
    "price": -105,
    "pick": "Kansas City Chiefs -7.5 (-105)",
@@ -76198,7 +76205,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -104,
    "pick": "Detroit Lions +5.5 (-104)",
@@ -76220,7 +76227,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Indianapolis Colts +6.5 (-110)",
@@ -76257,7 +76264,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -76309,7 +76316,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -76331,7 +76338,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -76383,7 +76390,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -76405,7 +76412,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Dallas Cowboys ML -154",
@@ -76457,7 +76464,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -76494,7 +76501,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -76546,7 +76553,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -105,
    "pick": "San Francisco 49ers -16.5 (-105)",
@@ -76568,7 +76575,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -110,
    "pick": "Green Bay Packers -3.5 (-110)",
@@ -76590,7 +76597,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -76612,7 +76619,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -76634,7 +76641,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -76656,7 +76663,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -76678,7 +76685,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Washington Commanders +6.5 (-110)",
@@ -76700,7 +76707,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -4.5,
    "price": 100,
    "pick": "Minnesota Vikings -4.5 (+100)",
@@ -76737,7 +76744,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -76759,7 +76766,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Washington Commanders +6.5 (-110)",
@@ -76781,7 +76788,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -76803,7 +76810,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Jacksonville Jaguars -6.5 (-110)",
@@ -76825,7 +76832,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 4.5,
    "price": -120,
    "pick": "New York Jets +4.5 (-120)",
@@ -76862,7 +76869,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -134,
    "price": -134,
    "pick": "New Orleans Saints ML -134",
@@ -76899,7 +76906,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -76921,7 +76928,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -76943,7 +76950,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -76965,7 +76972,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -7.5,
    "price": -105,
    "pick": "Kansas City Chiefs -7.5 (-105)",
@@ -76987,7 +76994,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -104,
    "pick": "Detroit Lions +5.5 (-104)",
@@ -77054,7 +77061,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -7.5,
    "price": -105,
    "pick": "Kansas City Chiefs -7.5 (-105)",
@@ -77076,7 +77083,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -77113,7 +77120,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -77150,7 +77157,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": 100,
    "pick": "Las Vegas Raiders -5.5 (+100)",
@@ -77172,7 +77179,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -104,
    "pick": "Detroit Lions +5.5 (-104)",
@@ -77194,7 +77201,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -105,
    "pick": "San Francisco 49ers -16.5 (-105)",
@@ -77216,7 +77223,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -110,
    "pick": "Green Bay Packers -3.5 (-110)",
@@ -77269,7 +77276,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -120,
    "pick": "Dallas Cowboys -2.5 (-120)",
@@ -77396,7 +77403,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -77448,7 +77455,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -77509,7 +77516,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -77531,7 +77538,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -77553,7 +77560,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -77575,7 +77582,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -77597,7 +77604,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -77680,7 +77687,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -77732,7 +77739,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Over 38.5 (-110)",
@@ -77769,7 +77776,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -77815,7 +77822,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 245,
    "price": 245,
    "pick": "Washington Commanders ML +245",
@@ -77837,7 +77844,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 320,
    "price": 320,
    "pick": "Los Angeles Chargers ML +320",
@@ -77859,7 +77866,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 250,
    "price": 250,
    "pick": "Indianapolis Colts ML +250",
@@ -77881,7 +77888,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -77903,7 +77910,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -77925,7 +77932,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -77962,7 +77969,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -77984,7 +77991,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -78006,7 +78013,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -78028,7 +78035,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -78050,7 +78057,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -78141,7 +78148,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -78163,7 +78170,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -78200,7 +78207,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -78283,7 +78290,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -78365,7 +78372,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Over 38.5 (-110)",
@@ -78402,7 +78409,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -78424,7 +78431,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -78446,7 +78453,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -78507,7 +78514,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -78529,7 +78536,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -104,
    "pick": "Over 44.5 (-104)",
@@ -78551,7 +78558,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -78573,7 +78580,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -78595,7 +78602,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": 100,
    "pick": "Over 53.5 (+100)",
@@ -78617,7 +78624,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -78639,7 +78646,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -120,
    "pick": "Over 43.5 (-120)",
@@ -78661,7 +78668,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -108,
    "pick": "Over 38.5 (-108)",
@@ -78683,7 +78690,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 40.5,
    "price": -110,
    "pick": "Over 40.5 (-110)",
@@ -78705,7 +78712,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -108,
    "pick": "Over 45.5 (-108)",
@@ -78727,7 +78734,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 46.5,
    "price": -112,
    "pick": "Over 46.5 (-112)",
@@ -78749,7 +78756,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -105,
    "pick": "Over 49.5 (-105)",
@@ -78771,7 +78778,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Over 38.5 (-110)",
@@ -78793,7 +78800,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Under 38.5 (-105)",
@@ -78815,7 +78822,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -78837,7 +78844,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -78859,7 +78866,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -78881,7 +78888,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -78903,7 +78910,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -120,
    "pick": "Over 43.5 (-120)",
@@ -78925,7 +78932,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -78962,7 +78969,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -78982,14 +78989,7 @@
   "price": -174,
   "pick": "Seattle Seahawks ML -174",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": -210,
-   "price": -210,
-   "pick": "Seattle Seahawks ML -210",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -79030,7 +79030,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Jacksonville Jaguars -6.5 (-110)",
@@ -79067,7 +79067,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -79119,7 +79119,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -405,
    "price": -405,
    "pick": "Kansas City Chiefs ML -405",
@@ -79141,7 +79141,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -79163,7 +79163,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -79185,7 +79185,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -79207,7 +79207,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -79229,7 +79229,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Washington Commanders +6.5 (-110)",
@@ -79251,7 +79251,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -79273,7 +79273,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -105,
    "pick": "San Francisco 49ers -16.5 (-105)",
@@ -79295,7 +79295,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -79341,7 +79341,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 245,
    "price": 245,
    "pick": "Washington Commanders ML +245",
@@ -79363,7 +79363,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 320,
    "price": 320,
    "pick": "Los Angeles Chargers ML +320",
@@ -79385,7 +79385,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 250,
    "price": 250,
    "pick": "Indianapolis Colts ML +250",
@@ -79407,7 +79407,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -79429,7 +79429,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -79451,7 +79451,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -79473,7 +79473,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -79495,7 +79495,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "Tennessee Titans ML +130",
@@ -79517,7 +79517,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 164,
    "price": 164,
    "pick": "Tampa Bay Buccaneers ML +164",
@@ -79539,7 +79539,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 176,
    "price": 176,
    "pick": "Carolina Panthers ML +176",
@@ -79561,7 +79561,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -79583,7 +79583,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 215,
    "price": 215,
    "pick": "Detroit Lions ML +215",
@@ -79605,7 +79605,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -79627,7 +79627,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -79649,7 +79649,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -79725,7 +79725,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -79777,7 +79777,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -79799,7 +79799,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -79821,7 +79821,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -79867,7 +79867,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 6.5,
    "price": -110,
    "pick": "Washington Commanders +6.5 (-110)",
@@ -79889,7 +79889,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -7.5,
    "price": -105,
    "pick": "Kansas City Chiefs -7.5 (-105)",
@@ -79911,7 +79911,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -79948,7 +79948,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -79970,7 +79970,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -110,
    "pick": "New Orleans Saints -2.5 (-110)",
@@ -79992,7 +79992,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -80014,7 +80014,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -80036,7 +80036,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -112,
    "pick": "Los Angeles Rams -3.5 (-112)",
@@ -80058,7 +80058,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -105,
    "pick": "Carolina Panthers +3.5 (-105)",
@@ -80080,7 +80080,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": 100,
    "pick": "Las Vegas Raiders -5.5 (+100)",
@@ -80102,7 +80102,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -104,
    "pick": "Detroit Lions +5.5 (-104)",
@@ -80124,7 +80124,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -105,
    "pick": "San Francisco 49ers -16.5 (-105)",
@@ -80146,7 +80146,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Denver Broncos -2.5 (-115)",
@@ -80168,7 +80168,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -110,
    "pick": "Green Bay Packers -3.5 (-110)",
@@ -80214,7 +80214,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 245,
    "price": 245,
    "pick": "Washington Commanders ML +245",
@@ -80266,7 +80266,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -198,
    "price": -198,
    "pick": "Minnesota Vikings ML -198",
@@ -80288,7 +80288,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -80308,7 +80308,14 @@
   "price": -164,
   "pick": "New Orleans Saints ML -164",
   "res": null,
-  "late": null
+  "late": {
+   "side": "away",
+   "at": "2027-01-02T0200Z",
+   "line": -134,
+   "price": -134,
+   "pick": "New Orleans Saints ML -134",
+   "res": null
+  }
  },
  {
   "sport": "nfl",
@@ -80325,7 +80332,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -80347,7 +80354,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -80369,7 +80376,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -196,
    "price": -196,
    "pick": "Los Angeles Rams ML -196",
@@ -80391,7 +80398,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -80413,7 +80420,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -80435,7 +80442,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 215,
    "price": 215,
    "pick": "Detroit Lions ML +215",
@@ -80457,7 +80464,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1100,
    "price": 1100,
    "pick": "Philadelphia Eagles ML +1100",
@@ -80479,7 +80486,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -80501,7 +80508,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -80547,7 +80554,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -80569,7 +80576,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -80591,7 +80598,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -4.5,
    "price": 100,
    "pick": "Minnesota Vikings -4.5 (+100)",
@@ -80613,7 +80620,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -80635,7 +80642,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -80657,7 +80664,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -80679,7 +80686,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -110,
    "pick": "Houston Texans +3.5 (-110)",
@@ -80701,7 +80708,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Jacksonville Jaguars -6.5 (-110)",
@@ -80723,7 +80730,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -80745,7 +80752,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 4.5,
    "price": -120,
    "pick": "New York Jets +4.5 (-120)",
@@ -80767,7 +80774,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -105,
    "pick": "Carolina Panthers +3.5 (-105)",
@@ -80789,7 +80796,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -80811,7 +80818,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -110,
    "pick": "Green Bay Packers -3.5 (-110)",
@@ -81481,7 +81488,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -81503,7 +81510,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -81525,7 +81532,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -81547,7 +81554,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -81569,7 +81576,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -81591,7 +81598,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -81613,7 +81620,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -81650,7 +81657,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -81726,7 +81733,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -81748,7 +81755,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -81770,7 +81777,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": -120,
    "pick": "Under 53.5 (-120)",
@@ -81792,7 +81799,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -81814,7 +81821,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -120,
    "pick": "Over 43.5 (-120)",
@@ -81836,7 +81843,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -108,
    "pick": "Over 38.5 (-108)",
@@ -81858,7 +81865,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -105,
    "pick": "Over 49.5 (-105)",
@@ -81880,7 +81887,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -81902,7 +81909,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Under 38.5 (-105)",
@@ -81924,7 +81931,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -82082,14 +82089,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -82106,7 +82106,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -82143,7 +82143,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -82165,7 +82165,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 215,
    "price": 215,
    "pick": "Detroit Lions ML +215",
@@ -82202,7 +82202,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -82224,7 +82224,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -82246,7 +82246,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -82341,14 +82341,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -82365,7 +82358,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -82387,7 +82380,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -82535,7 +82528,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -82587,7 +82580,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -82648,7 +82641,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -82700,7 +82693,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -82737,7 +82730,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -82759,7 +82752,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -82781,7 +82774,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -82818,7 +82811,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -82868,14 +82861,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -82892,7 +82878,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -82953,7 +82939,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -83005,7 +82991,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -83057,7 +83043,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -83094,7 +83080,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -83129,14 +83115,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -83153,7 +83132,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -83214,7 +83193,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -83236,7 +83215,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -83257,11 +83236,11 @@
   "pick": "New York Giants ML +148",
   "res": null,
   "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -154,
-   "price": -154,
-   "pick": "Dallas Cowboys ML -154",
+   "side": "away",
+   "at": "2027-01-02T0200Z",
+   "line": 130,
+   "price": 130,
+   "pick": "New York Giants ML +130",
    "res": null
   }
  },
@@ -83280,7 +83259,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -83302,7 +83281,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "Tennessee Titans ML +130",
@@ -83324,7 +83303,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 215,
    "price": 215,
    "pick": "Detroit Lions ML +215",
@@ -83346,10 +83325,10 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -2000,
-   "price": -2000,
-   "pick": "San Francisco 49ers ML -2000",
+   "at": "2027-01-02T0200Z",
+   "line": -2200,
+   "price": -2200,
+   "pick": "San Francisco 49ers ML -2200",
    "res": null
   }
  },
@@ -83368,7 +83347,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -83433,14 +83412,7 @@
   "price": -120,
   "pick": "Chicago Bears -4.5 (-120)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -5.5,
-   "price": -116,
-   "pick": "Chicago Bears -5.5 (-116)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -83541,7 +83513,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -310,
    "price": -310,
    "pick": "Cleveland Browns ML -310",
@@ -83563,7 +83535,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -83585,7 +83557,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -83607,7 +83579,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -83627,14 +83599,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -83664,14 +83629,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -83688,7 +83646,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -83723,14 +83681,7 @@
   "price": 1040,
   "pick": "Philadelphia Eagles ML +1040",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 1100,
-   "price": 1100,
-   "pick": "Philadelphia Eagles ML +1100",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -83747,7 +83698,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -83793,7 +83744,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -83815,7 +83766,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -83837,7 +83788,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -83859,7 +83810,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -83881,7 +83832,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -83903,7 +83854,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -260,
    "price": -260,
    "pick": "Chicago Bears ML -260",
@@ -83949,7 +83900,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -83971,7 +83922,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -120,
    "pick": "Dallas Cowboys -2.5 (-120)",
@@ -83993,7 +83944,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -110,
    "pick": "New Orleans Saints -2.5 (-110)",
@@ -84015,7 +83966,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -84037,7 +83988,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "Tennessee Titans +2.5 (-105)",
@@ -84059,7 +84010,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -112,
    "pick": "Los Angeles Rams -3.5 (-112)",
@@ -84081,7 +84032,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -84103,7 +84054,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -105,
    "pick": "San Francisco 49ers -16.5 (-105)",
@@ -84125,7 +84076,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Denver Broncos -2.5 (-115)",
@@ -95597,7 +95548,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": 100,
    "pick": "Las Vegas Raiders -5.5 (+100)",
@@ -95619,7 +95570,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -95641,7 +95592,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": 100,
    "pick": "Las Vegas Raiders -5.5 (+100)",
@@ -95708,7 +95659,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -95730,7 +95681,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -95752,7 +95703,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -95774,7 +95725,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -95796,7 +95747,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -103821,7 +103772,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -103873,7 +103824,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Over 41.5 (-110)",
@@ -103940,7 +103891,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -240,
    "price": -240,
    "pick": "Las Vegas Raiders ML -240",
@@ -103977,7 +103928,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2000,
    "price": -2000,
    "pick": "Buffalo Bills ML -2000",
@@ -110683,7 +110634,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -110750,7 +110701,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -110772,7 +110723,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "Tennessee Titans +2.5 (-105)",
@@ -110794,7 +110745,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Denver Broncos -2.5 (-115)",
@@ -110831,7 +110782,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -118925,7 +118876,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -118947,7 +118898,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -118969,7 +118920,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -118991,7 +118942,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -119013,7 +118964,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -126672,7 +126623,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -126694,7 +126645,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -126746,7 +126697,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -16.5,
    "price": -115,
    "pick": "Buffalo Bills -16.5 (-115)",
@@ -126768,7 +126719,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -126790,7 +126741,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -126812,7 +126763,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -126834,7 +126785,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -126856,7 +126807,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -126878,7 +126829,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -126900,7 +126851,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -126937,7 +126888,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -126959,7 +126910,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -126996,7 +126947,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -127018,7 +126969,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -127055,7 +127006,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -127077,7 +127028,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -127099,7 +127050,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -127136,7 +127087,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -127158,7 +127109,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "New York Giants ML +130",
@@ -127195,7 +127146,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -105,
    "pick": "Miami Dolphins +16.5 (-105)",
@@ -130433,7 +130384,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -130485,7 +130436,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -130507,7 +130458,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -130574,7 +130525,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -130641,7 +130592,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -130678,7 +130629,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -130715,7 +130666,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -130737,7 +130688,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Over 43.5 (-110)",
@@ -130759,7 +130710,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -130781,7 +130732,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -130803,7 +130754,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -130825,7 +130776,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -130847,7 +130798,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 124,
    "price": 124,
    "pick": "New England Patriots ML +124",
@@ -130869,7 +130820,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Under 38.5 (-115)",
@@ -130891,7 +130842,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -130913,7 +130864,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -130935,7 +130886,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -135987,7 +135938,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Over 38.5 (-115)",
@@ -136009,7 +135960,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -136061,7 +136012,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -104,
    "pick": "Over 44.5 (-104)",
@@ -136113,7 +136064,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Over 38.5 (-105)",
@@ -136135,7 +136086,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -136172,7 +136123,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -136194,7 +136145,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -6.5,
    "price": -110,
    "pick": "Cleveland Browns -6.5 (-110)",
@@ -141031,7 +140982,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 166,
    "price": 166,
    "pick": "New York Jets ML +166",
@@ -141113,7 +141064,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "Tennessee Titans ML +130",
@@ -141135,7 +141086,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -154,
    "price": -154,
    "pick": "Pittsburgh Steelers ML -154",
@@ -145659,7 +145610,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -145726,7 +145677,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -145778,7 +145729,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -145800,7 +145751,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -5.5,
    "price": -116,
    "pick": "Chicago Bears -5.5 (-116)",
@@ -145822,7 +145773,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -145889,7 +145840,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -145909,14 +145860,7 @@
   "price": -114,
   "pick": "Chicago Bears -5.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -5.5,
-   "price": -116,
-   "pick": "Chicago Bears -5.5 (-116)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -145946,14 +145890,7 @@
   "price": -114,
   "pick": "Chicago Bears -5.5 (-114)",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": -5.5,
-   "price": -116,
-   "pick": "Chicago Bears -5.5 (-116)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -145985,7 +145922,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -146007,7 +145944,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -161817,7 +161754,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -161839,7 +161776,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -112,
    "pick": "Under 38.5 (-112)",
@@ -161861,7 +161798,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -112,
    "pick": "Under 45.5 (-112)",
@@ -161883,7 +161820,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 130,
    "price": 130,
    "pick": "Tennessee Titans ML +130",
@@ -161905,7 +161842,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -161927,7 +161864,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -112,
    "pick": "Under 38.5 (-112)",
@@ -161949,7 +161886,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -112,
    "pick": "Under 45.5 (-112)",
@@ -162017,7 +161954,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -105,
    "pick": "Under 44.5 (-105)",
@@ -162039,7 +161976,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 40.5,
    "price": -110,
    "pick": "Under 40.5 (-110)",
@@ -162061,7 +161998,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 46.5,
    "price": -108,
    "pick": "Under 46.5 (-108)",
@@ -162083,7 +162020,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -162135,7 +162072,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -162157,7 +162094,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 160,
    "price": 160,
    "pick": "Houston Texans ML +160",
@@ -162179,7 +162116,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -162201,7 +162138,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -162223,7 +162160,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -162291,7 +162228,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -115,
    "pick": "Over 44.5 (-115)",
@@ -162313,7 +162250,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 40.5,
    "price": -110,
    "pick": "Over 40.5 (-110)",
@@ -162335,7 +162272,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 46.5,
    "price": -112,
    "pick": "Over 46.5 (-112)",
@@ -162372,7 +162309,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": 100,
    "pick": "Over 53.5 (+100)",
@@ -162409,7 +162346,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -120,
    "pick": "Over 43.5 (-120)",
@@ -162431,7 +162368,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -108,
    "pick": "Over 38.5 (-108)",
@@ -162453,7 +162390,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -108,
    "pick": "Over 45.5 (-108)",
@@ -162475,7 +162412,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -162497,7 +162434,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -120,
    "pick": "Over 43.5 (-120)",
@@ -162519,7 +162456,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -108,
    "pick": "Over 38.5 (-108)",
@@ -162541,7 +162478,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 45.5,
    "price": -108,
    "pick": "Over 45.5 (-108)",
@@ -162578,7 +162515,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 7.5,
    "price": -115,
    "pick": "Los Angeles Chargers +7.5 (-115)",
@@ -162615,7 +162552,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -108,
    "pick": "Tampa Bay Buccaneers +3.5 (-108)",
@@ -171336,7 +171273,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -171358,7 +171295,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -171380,7 +171317,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -171402,7 +171339,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -171463,7 +171400,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -115,
    "pick": "Over 38.5 (-115)",
@@ -171485,7 +171422,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -110,
    "pick": "New Orleans Saints -2.5 (-110)",
@@ -171507,7 +171444,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -171529,7 +171466,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 176,
    "price": 176,
    "pick": "Carolina Panthers ML +176",
@@ -171641,7 +171578,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -108,
    "pick": "Tampa Bay Buccaneers +3.5 (-108)",
@@ -171663,7 +171600,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -112,
    "pick": "Los Angeles Rams -3.5 (-112)",
@@ -171685,7 +171622,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -210,
    "price": -210,
    "pick": "Seattle Seahawks ML -210",
@@ -171707,7 +171644,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -105,
    "pick": "Over 49.5 (-105)",
@@ -171768,7 +171705,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -105,
    "pick": "Under 38.5 (-105)",
@@ -171790,7 +171727,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -110,
    "pick": "Atlanta Falcons +2.5 (-110)",
@@ -171810,14 +171747,7 @@
   "price": -110,
   "pick": "Washington Commanders +6.5 (-110)",
   "res": null,
-  "late": {
-   "side": "away",
-   "at": "2027-01-01T2359Z",
-   "line": 6.5,
-   "price": -110,
-   "pick": "Washington Commanders +6.5 (-110)",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -171849,7 +171779,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": 100,
    "pick": "New York Giants +2.5 (+100)",
@@ -172169,7 +172099,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": 100,
    "pick": "Under 43.5 (+100)",
@@ -172191,7 +172121,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Denver Broncos -2.5 (-115)",
@@ -172213,7 +172143,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 2.5,
    "price": -105,
    "pick": "New England Patriots +2.5 (-105)",
@@ -172265,7 +172195,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Denver Broncos -2.5 (-115)",
@@ -181903,7 +181833,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -181940,7 +181870,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -181962,7 +181892,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -184704,7 +184634,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -184726,7 +184656,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -184748,7 +184678,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -184770,7 +184700,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -184814,14 +184744,7 @@
   "price": 198,
   "pick": "Arizona Cardinals ML +198",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": 198,
-   "price": 198,
-   "pick": "Arizona Cardinals ML +198",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -184838,7 +184761,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -184860,7 +184783,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 3.5,
    "price": -105,
    "pick": "Carolina Panthers +3.5 (-105)",
@@ -184882,7 +184805,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -184904,7 +184827,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -2.5,
    "price": -115,
    "pick": "Pittsburgh Steelers -2.5 (-115)",
@@ -184924,14 +184847,7 @@
   "price": 198,
   "pick": "Arizona Cardinals ML +198",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": 198,
-   "price": 198,
-   "pick": "Arizona Cardinals ML +198",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -184948,7 +184864,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -184994,7 +184910,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -185031,7 +184947,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 320,
    "price": 320,
    "pick": "Los Angeles Chargers ML +320",
@@ -185077,7 +184993,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -185099,7 +185015,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -185121,7 +185037,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 198,
    "price": 198,
    "pick": "Arizona Cardinals ML +198",
@@ -185141,14 +185057,7 @@
   "price": 198,
   "pick": "Arizona Cardinals ML +198",
   "res": null,
-  "late": {
-   "side": "home",
-   "at": "2027-01-01T2359Z",
-   "line": 198,
-   "price": 198,
-   "pick": "Arizona Cardinals ML +198",
-   "res": null
-  }
+  "late": null
  },
  {
   "sport": "nfl",
@@ -185165,7 +185074,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -185187,7 +185096,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -185209,7 +185118,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 114,
    "price": 114,
    "pick": "Atlanta Falcons ML +114",
@@ -185231,7 +185140,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 16.5,
    "price": -115,
    "pick": "Philadelphia Eagles +16.5 (-115)",
@@ -185253,7 +185162,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -188352,7 +188261,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -188389,7 +188298,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 49.5,
    "price": -115,
    "pick": "Under 49.5 (-115)",
@@ -195492,7 +195401,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -195514,7 +195423,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -195536,7 +195445,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -195558,7 +195467,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -195580,7 +195489,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 43.5,
    "price": -110,
    "pick": "Under 43.5 (-110)",
@@ -195602,7 +195511,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -195624,7 +195533,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -195646,7 +195555,7 @@
   "res": null,
   "late": {
    "side": "away",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": -3.5,
    "price": -115,
    "pick": "Seattle Seahawks -3.5 (-115)",
@@ -203977,7 +203886,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -104,
    "pick": "Over 44.5 (-104)",
@@ -203999,7 +203908,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": -120,
    "pick": "Under 53.5 (-120)",
@@ -204021,7 +203930,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -104,
    "pick": "Over 44.5 (-104)",
@@ -204043,7 +203952,7 @@
   "res": null,
   "late": {
    "side": "over",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 53.5,
    "price": 100,
    "pick": "Over 53.5 (+100)",
@@ -204065,7 +203974,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 44.5,
    "price": -116,
    "pick": "Under 44.5 (-116)",
@@ -204087,7 +203996,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 4.5,
    "price": -120,
    "pick": "New York Jets +4.5 (-120)",
@@ -204168,7 +204077,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -204190,7 +204099,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -204212,7 +204121,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 41.5,
    "price": -110,
    "pick": "Under 41.5 (-110)",
@@ -204234,7 +204143,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -204256,7 +204165,7 @@
   "res": null,
   "late": {
    "side": "under",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 38.5,
    "price": -110,
    "pick": "Under 38.5 (-110)",
@@ -204278,7 +204187,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -204300,7 +204209,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 1040,
    "price": 1040,
    "pick": "Miami Dolphins ML +1040",
@@ -204322,7 +204231,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -204344,7 +204253,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -204366,7 +204275,7 @@
   "res": null,
   "late": {
    "side": "home",
-   "at": "2027-01-01T2359Z",
+   "at": "2027-01-02T0200Z",
    "line": 5.5,
    "price": -120,
    "pick": "Arizona Cardinals +5.5 (-120)",
@@ -224046,6 +223955,50 @@
    "line": 520,
    "price": 520,
    "pick": "San Diego Toreros ML +520",
+   "res": null
+  }
+ },
+ {
+  "sport": "nfl",
+  "method": "moneyline:pin_rlm",
+  "gid": "291072",
+  "game": "New York Giants @ Dallas Cowboys",
+  "kickoff": "2027-01-03T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-02T0200Z",
+  "line": 130,
+  "price": 130,
+  "pick": "New York Giants ML +130",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-02T0200Z",
+   "line": 130,
+   "price": 130,
+   "pick": "New York Giants ML +130",
+   "res": null
+  }
+ },
+ {
+  "sport": "nfl",
+  "method": "moneyline:rlm_ratio",
+  "gid": "291072",
+  "game": "New York Giants @ Dallas Cowboys",
+  "kickoff": "2027-01-03T18:00:00.000Z",
+  "market": "moneyline",
+  "side": "away",
+  "at": "2027-01-02T0200Z",
+  "line": 130,
+  "price": 130,
+  "pick": "New York Giants ML +130",
+  "res": null,
+  "late": {
+   "side": "away",
+   "at": "2027-01-02T0200Z",
+   "line": 130,
+   "price": 130,
+   "pick": "New York Giants ML +130",
    "res": null
   }
  }
