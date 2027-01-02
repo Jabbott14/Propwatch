@@ -38,6 +38,19 @@
   "neutral": false,
   "ot": false
  },
+ "401922527": {
+  "as": 66,
+  "away": "UIC Flames",
+  "away_abbr": "UIC",
+  "date": "2027-01-01T22:00Z",
+  "h1a": 32,
+  "h1h": 31,
+  "home": "Belmont Bruins",
+  "home_abbr": "BEL",
+  "hs": 78,
+  "neutral": false,
+  "ot": false
+ },
  "401924032": {
   "as": 72,
   "away": "Gardner-Webb Runnin' Bulldogs",
