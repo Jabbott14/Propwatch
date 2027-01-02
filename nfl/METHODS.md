@@ -1,6 +1,6 @@
 # NFL methods, ranked
 
-Generated 2027-01-02 00:17 UTC by `methods.py` from 133 graded games. No Claude session.
+Generated 2027-01-02 01:58 UTC by `methods.py` from 133 graded games. No Claude session.
 
 **FORWARD** = games after the method was frozen, one bet per game, closing number. Rank and status use only this.
 **BACKTEST** = games it was chosen on. Never a reason to bet.

@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-02 00:16 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-02 01:58 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -36,6 +36,7 @@ Fetched 2027-01-02 00:16 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Sam Roush | TE | Out | Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports. |
+| Chicago Bears | Zavier Scott | RB | Injured Reserve | Scott (thumb) is listed as questionable for Sunday's game against the Lions. |
 | Chicago Bears | Darnell Wright | OT | Questionable | questionable |
 | Cincinnati Bengals | Brian Parker II | OT | Out | inactive |
 | Cincinnati Bengals | Dalton Risner | G | Out | Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports. |
@@ -55,7 +56,7 @@ Fetched 2027-01-02 00:16 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports. |
 | Green Bay Packers | Sean Rhyan | G | Questionable | questionable |
 | Green Bay Packers | Kevin Zeitler | G | Questionable | Zeitler (quadriceps) is questionable to return to Friday's game against the Bears. |
-| Houston Texans | Nikko Remigio | WR | Injured Reserve | Remigio (concussion) didn't practice Thursday. |
+| Houston Texans | Nikko Remigio | WR | Injured Reserve | The Texans placed Remigio (concussion) on injured reserve Friday. |
 | Houston Texans | Woody Marks | RB | Questionable | Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports. |
 | Houston Texans | Tank Dell | WR | Questionable | Dell (abdomen) didn't practice Friday. |
 | Houston Texans | Marlin Klein | TE | Questionable | Klein (concussion) practiced in full Thursday. |
