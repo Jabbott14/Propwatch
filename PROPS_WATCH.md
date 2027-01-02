@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2027-01-02T09:32Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2027-01-02T10:33Z by `props.py` in GitHub Actions. No Claude session.
 
 11976 FanDuel prop/period markets tracked this week; 898 joined to a Pinnacle number.
 
@@ -20,17 +20,11 @@ Generated 2027-01-02T09:32Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (6)
-   Houston Texans @ Green Bay Packers Nico Collins - Receiving Yds   Nico Collins Over      53.5 (-114) -> 58.5 (-114)  pin O/U 53.5/53.5  lim 250  7 chg
-   Houston Texans @ Green Bay Packers Nico Collins - Receiving Yds   Nico Collins Under     53.5 (-114) -> 58.5 (-114)  pin O/U 53.5/53.5  lim 250  7 chg
-   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Over         22.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
-   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Under        22.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
-   New York Giants @ Dallas Cowboys   Tyler Goodson - Rushing Yds    Tyler Goodson Over     22.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  2 chg
-   New York Giants @ Dallas Cowboys   Tyler Goodson - Rushing Yds    Tyler Goodson Under    22.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  2 chg
+## MOVING (0)
+   none
 
-## HELD, JUICE DRIFTING (2)
-   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Over         0.5 (-275) -> 0.5 (-600)  pin O/U None/None  lim None  4 chg
-   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Under        0.5 (198) -> 0.5 (370)  pin O/U None/None  lim None  4 chg
+## HELD, JUICE DRIFTING (0)
+   none
 
 ## RETRACED (455)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-112) -> 2.5 (320)  pin O/U None/None  lim None  71 chg
