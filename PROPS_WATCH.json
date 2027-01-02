@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-02T05:01Z",
+ "generated": "2027-01-02T07:16Z",
  "markets_tracked": 11916,
- "pinnacle_joined": 898,
+ "pinnacle_joined": 0,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 38,
-  "HELD, JUICE DRIFTING": 7,
+  "MOVING": 22,
+  "HELD, JUICE DRIFTING": 5,
   "RETRACED": 455
  },
  "buckets": {
@@ -72,66 +72,6 @@
     "pin_limit": null
    },
    {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Jacory Croskey-Merritt - Rushing + Receiving Yds",
-    "runner": "Jacory Croskey-Merritt Over",
-    "open": 52.5,
-    "open_odds": -114,
-    "now": 50.5,
-    "now_odds": -115,
-    "changes": 14,
-    "first": "2026-12-31T2338Z",
-    "last": "2027-01-02T0500Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "2nd Half Spread",
-    "runner": "Washington Commanders",
-    "open": 3.5,
-    "open_odds": -110,
-    "now": 3.5,
-    "now_odds": -125,
-    "changes": 13,
-    "first": "2026-12-28T2108Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "2nd Half Spread",
-    "runner": "Jacksonville Jaguars",
-    "open": -3.5,
-    "open_odds": -110,
-    "now": -3.5,
-    "now_odds": 105,
-    "changes": 13,
-    "first": "2026-12-28T2108Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Jacory Croskey-Merritt - Rushing + Receiving Yds",
-    "runner": "Jacory Croskey-Merritt Under",
-    "open": 52.5,
-    "open_odds": -114,
-    "now": 50.5,
-    "now_odds": -111,
-    "changes": 13,
-    "first": "2026-12-31T2338Z",
-    "last": "2027-01-02T0500Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
     "game": "Indianapolis Colts @ Cleveland Browns",
     "market": "2nd Half Spread",
     "runner": "Indianapolis Colts",
@@ -192,96 +132,6 @@
     "pin_limit": null
    },
    {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Jacory Croskey-Merritt - Rushing Yds",
-    "runner": "Jacory Croskey-Merritt Over",
-    "open": 50.5,
-    "open_odds": -114,
-    "now": 43.5,
-    "now_odds": -113,
-    "changes": 8,
-    "first": "2026-12-28T2209Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 45.5,
-    "pin_under": 45.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Jacory Croskey-Merritt - Rushing Yds",
-    "runner": "Jacory Croskey-Merritt Under",
-    "open": 50.5,
-    "open_odds": -114,
-    "now": 43.5,
-    "now_odds": -113,
-    "changes": 8,
-    "first": "2026-12-28T2209Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 45.5,
-    "pin_under": 45.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Trevor Lawrence - Passing Yds",
-    "runner": "Trevor Lawrence Over",
-    "open": 240.5,
-    "open_odds": -114,
-    "now": 232.5,
-    "now_odds": -113,
-    "changes": 6,
-    "first": "2026-12-28T2118Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 233.5,
-    "pin_under": 233.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Trevor Lawrence - Passing Yds",
-    "runner": "Trevor Lawrence Under",
-    "open": 240.5,
-    "open_odds": -114,
-    "now": 232.5,
-    "now_odds": -113,
-    "changes": 6,
-    "first": "2026-12-28T2118Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 233.5,
-    "pin_under": 233.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Houston Texans @ Green Bay Packers",
-    "market": "Nico Collins - Receiving Yds",
-    "runner": "Nico Collins Over",
-    "open": 53.5,
-    "open_odds": -114,
-    "now": 56.5,
-    "now_odds": -114,
-    "changes": 6,
-    "first": "2026-12-29T0426Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 53.5,
-    "pin_under": 53.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Houston Texans @ Green Bay Packers",
-    "market": "Nico Collins - Receiving Yds",
-    "runner": "Nico Collins Under",
-    "open": 53.5,
-    "open_odds": -114,
-    "now": 56.5,
-    "now_odds": -114,
-    "changes": 6,
-    "first": "2026-12-29T0426Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 53.5,
-    "pin_under": 53.5,
-    "pin_limit": 250
-   },
-   {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
     "market": "Emmett Johnson - Rushing Yds",
     "runner": "Emmett Johnson Over",
@@ -292,9 +142,9 @@
     "changes": 5,
     "first": "2026-12-28T1156Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 15.5,
-    "pin_under": 15.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
@@ -307,39 +157,9 @@
     "changes": 5,
     "first": "2026-12-28T1156Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 15.5,
-    "pin_under": 15.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Houston Texans @ Green Bay Packers",
-    "market": "Matthew Golden - Receiving Yds",
-    "runner": "Matthew Golden Over",
-    "open": 60.5,
-    "open_odds": -114,
-    "now": 64.5,
-    "now_odds": -114,
-    "changes": 5,
-    "first": "2026-12-29T0426Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 61.5,
-    "pin_under": 61.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Houston Texans @ Green Bay Packers",
-    "market": "Matthew Golden - Receiving Yds",
-    "runner": "Matthew Golden Under",
-    "open": 60.5,
-    "open_odds": -114,
-    "now": 64.5,
-    "now_odds": -114,
-    "changes": 5,
-    "first": "2026-12-29T0426Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 61.5,
-    "pin_under": 61.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -372,36 +192,6 @@
     "pin_limit": null
    },
    {
-    "game": "Denver Broncos @ New England Patriots",
-    "market": "Troy Franklin - Receiving Yds",
-    "runner": "Troy Franklin Over",
-    "open": 14.5,
-    "open_odds": -114,
-    "now": 11.5,
-    "now_odds": -114,
-    "changes": 4,
-    "first": "2027-01-01T1758Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 12.5,
-    "pin_under": 12.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Denver Broncos @ New England Patriots",
-    "market": "Troy Franklin - Receiving Yds",
-    "runner": "Troy Franklin Under",
-    "open": 14.5,
-    "open_odds": -114,
-    "now": 11.5,
-    "now_odds": -114,
-    "changes": 4,
-    "first": "2027-01-01T1758Z",
-    "last": "2027-01-02T0300Z",
-    "pin_over": 12.5,
-    "pin_under": 12.5,
-    "pin_limit": 250
-   },
-   {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
     "market": "Patrick Mahomes - Passing Yds",
     "runner": "Patrick Mahomes Over",
@@ -412,9 +202,9 @@
     "changes": 3,
     "first": "2026-12-28T1156Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 242.5,
-    "pin_under": 242.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
@@ -427,9 +217,9 @@
     "changes": 3,
     "first": "2026-12-28T1156Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 242.5,
-    "pin_under": 242.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Seattle Seahawks @ Carolina Panthers",
@@ -442,9 +232,9 @@
     "changes": 3,
     "first": "2026-12-28T1508Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 70.5,
-    "pin_under": 70.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Seattle Seahawks @ Carolina Panthers",
@@ -457,9 +247,9 @@
     "changes": 3,
     "first": "2026-12-28T1508Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 70.5,
-    "pin_under": 70.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
@@ -472,9 +262,9 @@
     "changes": 3,
     "first": "2026-12-31T1926Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 5.5,
-    "pin_under": 5.5,
-    "pin_limit": 500
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Kansas City Chiefs @ Los Angeles Chargers",
@@ -487,39 +277,9 @@
     "changes": 3,
     "first": "2026-12-31T1926Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 5.5,
-    "pin_under": 5.5,
-    "pin_limit": 500
-   },
-   {
-    "game": "Buffalo Bills @ Miami Dolphins",
-    "market": "Caleb Douglas - Receiving Yds",
-    "runner": "Caleb Douglas Over",
-    "open": 49.5,
-    "open_odds": -114,
-    "now": 48.5,
-    "now_odds": -114,
-    "changes": 2,
-    "first": "2026-12-31T0027Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 49.5,
-    "pin_under": 49.5,
-    "pin_limit": 250
-   },
-   {
-    "game": "Buffalo Bills @ Miami Dolphins",
-    "market": "Caleb Douglas - Receiving Yds",
-    "runner": "Caleb Douglas Under",
-    "open": 49.5,
-    "open_odds": -114,
-    "now": 48.5,
-    "now_odds": -114,
-    "changes": 2,
-    "first": "2026-12-31T0027Z",
-    "last": "2027-01-02T0400Z",
-    "pin_over": 49.5,
-    "pin_under": 49.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
@@ -532,9 +292,9 @@
     "changes": 2,
     "first": "2027-01-01T2159Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 3.5,
-    "pin_under": 3.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
@@ -547,9 +307,9 @@
     "changes": 2,
     "first": "2027-01-01T2159Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 3.5,
-    "pin_under": 3.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Pittsburgh Steelers @ Tennessee Titans",
@@ -562,9 +322,9 @@
     "changes": 2,
     "first": "2027-01-01T2359Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 6.5,
-    "pin_under": 6.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Pittsburgh Steelers @ Tennessee Titans",
@@ -577,42 +337,12 @@
     "changes": 2,
     "first": "2027-01-01T2359Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 6.5,
-    "pin_under": 6.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    }
   ],
   "HELD, JUICE DRIFTING": [
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Any Time Touchdown Scorer",
-    "runner": "Chris Rodriguez Jr.",
-    "open": 0,
-    "open_odds": 750,
-    "now": 0,
-    "now_odds": 550,
-    "changes": 18,
-    "first": "2026-12-28T2148Z",
-    "last": "2027-01-02T0500Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
-   {
-    "game": "Washington Commanders @ Jacksonville Jaguars",
-    "market": "Any Time Touchdown Scorer",
-    "runner": "Parker Washington",
-    "open": 0,
-    "open_odds": 120,
-    "now": 0,
-    "now_odds": 140,
-    "changes": 15,
-    "first": "2026-12-28T2148Z",
-    "last": "2027-01-02T0500Z",
-    "pin_over": null,
-    "pin_under": null,
-    "pin_limit": null
-   },
    {
     "game": "Washington Commanders @ Jacksonville Jaguars",
     "market": "Jauan Jennings - Total Receptions",
@@ -654,9 +384,9 @@
     "changes": 3,
     "first": "2026-12-29T1621Z",
     "last": "2027-01-02T0500Z",
-    "pin_over": 2.5,
-    "pin_under": 2.5,
-    "pin_limit": 250
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
    },
    {
     "game": "Philadelphia Eagles @ San Francisco 49ers",
