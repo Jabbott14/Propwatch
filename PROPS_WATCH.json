@@ -1,16 +1,47 @@
 {
- "generated": "2027-01-02T10:33Z",
+ "generated": "2027-01-02T11:35Z",
  "markets_tracked": 11976,
  "pinnacle_joined": 898,
  "counts": {
   "PIN LEADING": 0,
-  "MOVING": 0,
+  "MOVING": 2,
   "HELD, JUICE DRIFTING": 0,
   "RETRACED": 455
  },
  "buckets": {
   "PIN LEADING": [],
-  "MOVING": [],
+  "MOVING": [
+   {
+    "game": "Washington Commanders @ Jacksonville Jaguars",
+    "market": "Bhayshul Tuten - Rushing + Receiving Yds",
+    "runner": "Bhayshul Tuten Over",
+    "open": 67.5,
+    "open_odds": -115,
+    "now": 62.5,
+    "now_odds": -115,
+    "changes": 11,
+    "first": "2026-12-31T2341Z",
+    "last": "2027-01-02T0901Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   },
+   {
+    "game": "Washington Commanders @ Jacksonville Jaguars",
+    "market": "Bhayshul Tuten - Rushing + Receiving Yds",
+    "runner": "Bhayshul Tuten Under",
+    "open": 67.5,
+    "open_odds": -113,
+    "now": 62.5,
+    "now_odds": -111,
+    "changes": 11,
+    "first": "2026-12-31T2341Z",
+    "last": "2027-01-02T0901Z",
+    "pin_over": null,
+    "pin_under": null,
+    "pin_limit": null
+   }
+  ],
   "HELD, JUICE DRIFTING": [],
   "RETRACED": [
    {

@@ -1,6 +1,6 @@
 # Propwatch props & periods watch
 
-Generated 2027-01-02T10:33Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2027-01-02T11:35Z by `props.py` in GitHub Actions. No Claude session.
 
 11976 FanDuel prop/period markets tracked this week; 898 joined to a Pinnacle number.
 
@@ -20,8 +20,9 @@ Generated 2027-01-02T10:33Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (0)
-   none
+## MOVING (2)
+   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Over    67.5 (-115) -> 62.5 (-115)  pin O/U None/None  lim None  11 chg
+   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Under   67.5 (-113) -> 62.5 (-111)  pin O/U None/None  lim None  11 chg
 
 ## HELD, JUICE DRIFTING (0)
    none
