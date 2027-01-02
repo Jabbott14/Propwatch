@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-02 06:41 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -20,7 +20,7 @@ Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | team | player | pos | status | detail |
 |---|---|---|---|---|
 | Arizona Cardinals | Kedon Slovis | QB | Out | Slovis (chest) has been ruled out for Sunday's game against the Raiders. |
-| Arizona Cardinals | Jedrick Wills Jr. | OT | Out | out |
+| Arizona Cardinals | Jedrick Wills Jr. | OT | Out | Wills (foot) has been ruled out for Sunday's game against the Raiders. |
 | Arizona Cardinals | Jon Gaines II | G | Injured Reserve | The Cardinals placed Gaines (ankle) on injured reserve Wednesday. |
 | Atlanta Falcons | Michael Penix Jr. | QB | Injured Reserve | Head coach Kevin Stefanski said Wednesday that it's "hard to say" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports. |
 | Atlanta Falcons | Corey Levin | G | Questionable | questionable |
@@ -31,8 +31,8 @@ Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Buffalo Bills | Joshua Palmer | WR | Injured Reserve | Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. |
 | Buffalo Bills | Dalton Kincaid | TE | Questionable | Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports. |
 | Carolina Panthers | Darren Waller | TE | Out | Waller (knee) has been ruled out for Sunday's matchup with Seattle. |
-| Carolina Panthers | Torricelli Simpkins III | G | Out | out |
-| Carolina Panthers | Damien Lewis | G | Out | out |
+| Carolina Panthers | Torricelli Simpkins III | G | Out | Simpkins (ankle) has been ruled out for Sunday's game against Seattle. |
+| Carolina Panthers | Damien Lewis | G | Out | Lewis (knee) has been ruled out for Sunday's game against the Seahawks. |
 | Carolina Panthers | Feleipe Franks | TE | Injured Reserve | The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports. |
 | Chicago Bears | Kyle Monangai | RB | Out | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. |
 | Chicago Bears | Sam Roush | TE | Out | Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports. |
@@ -44,14 +44,15 @@ Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Dallas Cowboys | CeeDee Lamb | WR | Doubtful | Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports. |
 | Dallas Cowboys | Jonathan Mingo | WR | Injured Reserve | The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports. |
 | Dallas Cowboys | Luke Schoonmaker | TE | Injured Reserve | The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports. |
-| Dallas Cowboys | Tyler Guyton | OT | Questionable | questionable |
-| Denver Broncos | Nick Gargiulo | G | Out | The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports. |
-| Denver Broncos | Frank Crum | OT | Injured Reserve | The Broncos designated Crum (knee) to return from injured reserve Wednesday, Mike Klis of 9News Denver reports. |
-| Detroit Lions | Kelvin Beachum | OT | Out | out |
+| Dallas Cowboys | Tyler Guyton | OT | Questionable | Guyton (shoulder/ankle) is listed as questionable for Sunday's game against the Giants, Patrik Walker of the Cowboys' official site reports. |
+| Denver Broncos | Nick Gargiulo | G | Out | Gargiulo (knee) has been ruled out for Sunday's game against the Patriots. |
+| Denver Broncos | Frank Crum | OT | Injured Reserve | Crum (knee) has been ruled out for Sunday's game against the Patriots. |
+| Detroit Lions | Giovanni Manu | OT | Out | Manu (knee) has been ruled out for Sunday's game against the Bears. |
+| Detroit Lions | Kelvin Beachum | OT | Out | Beachum (triceps) has been ruled out for Sunday's game against the Bears. |
 | Detroit Lions | Chris Hubbard | G | Out | Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports. |
 | Detroit Lions | Sione Vaki | RB | Questionable | Vaki (ribs) and Jahmyr Gibbs (knee) are both listed as questionable for Sunday's game at Chicago. |
 | Detroit Lions | Jahmyr Gibbs | RB | Questionable | Gibbs (ankle) is listed as questionable for Sunday's game at Chicago. |
-| Detroit Lions | Larry Borom | OT | Questionable | questionable |
+| Detroit Lions | Larry Borom | OT | Questionable | Borom (ankle) is questionable for Sunday's game against the Bears. |
 | Green Bay Packers | Aaron Banks | G | Injured Reserve | Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports. |
 | Green Bay Packers | Josh Jacobs | RB | Questionable | Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports. |
 | Green Bay Packers | Sean Rhyan | G | Questionable | questionable |
@@ -92,14 +93,14 @@ Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday. |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New Orleans Saints | Audric Estime | RB | Questionable | Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports. |
-| New York Giants | Francis Mauigoa | OT | Out | out |
+| New York Giants | Francis Mauigoa | OT | Out | Mauigoa (knee) has been ruled out for Sunday's game against the Cowboys. |
 | New York Giants | J.J. McCarthy | QB | Injured Reserve | McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports. |
 | New York Giants | Jaxson Dart | QB | Injured Reserve | Giants head coach John Harbaugh said Wednesday that it would be a "stretch" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports. |
 | New York Jets | Jordan Meredith | C | Injured Reserve | Meredith (knee) was placed on injured reserve by the Jets on Monday. |
 | New York Jets | Geno Smith | QB | Questionable | Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site. |
 | New York Jets | Dylan Parham | G | Questionable | questionable |
 | Philadelphia Eagles | Will Shipley | RB | Out | Shipley (abdomen) has been ruled out for Sunday's game at San Francisco. |
-| Philadelphia Eagles | DeVonta Smith | WR | Out | Smith (calf) has been ruled out for Sunday's game at San Francisco. |
+| Philadelphia Eagles | DeVonta Smith | WR | Out | Smith (calf) wasn't spotted during the media-access portion of Friday's practice, Martin Frank of The Delaware News Journal reports. |
 | Philadelphia Eagles | Jordan Mailata | OT | Out | out |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) is listed as questionable for Sunday's game at San Francisco. |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
@@ -107,7 +108,7 @@ Fetched 2027-01-02 03:03 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | San Francisco 49ers | Christian McCaffrey | RB | Out | McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Out | Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | San Francisco 49ers | Mike Evans | WR | Out | Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
-| San Francisco 49ers | Dominick Puni | G | Out | out |
+| San Francisco 49ers | Dominick Puni | G | Out | Puni (knee) has been ruled out for Sunday's game against the Eagles and is considered week-to-week, Nick Wagoner of ESPN.com reports. |
 | San Francisco 49ers | De'Zhaun Stribling | WR | Injured Reserve | Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. |
 | Seattle Seahawks | George Holani | RB | Injured Reserve | Holani (knee) has been ruled out for Sunday's game at Carolina, Bob Condotta of The Seattle Times reports. |
 | Seattle Seahawks | Jalen Milroe | QB | Questionable | questionable |
