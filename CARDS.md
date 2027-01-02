@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-01T23:50Z
+Generated 2027-01-02T00:04Z
 
 ```
 
@@ -72,7 +72,7 @@ Generated 2027-01-01T23:50Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 75
+open: 79
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-moneyline-home         MRST ML -950
   2027-01-01T19:00  LEAN       2027-01-01-cbb-CAN@MRST-total-under            Under 131.5 (-110)
   2027-01-01T19:00  LEAN       2027-01-01-cbb-MRMK@MAN-moneyline-away         MRMK ML -166
@@ -124,6 +124,8 @@ open: 75
   2027-01-03T18:00  LEAN       2026-12-31-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +166
   2027-01-03T18:00  LEAN       2026-12-31-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +116
   2027-01-03T18:00  LEAN       2027-01-01-nfl-NO@ATL-moneyline-home           Atlanta Falcons ML +114
+  2027-01-03T18:00  LEAN       2027-01-02-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +164
+  2027-01-03T21:05  PIN-GAP    2027-01-02-nfl-LV@ARI-spread-home              Arizona Cardinals +5.5 (-120)
   2027-01-03T21:05  LEAN       2026-12-31-nfl-LV@ARI-moneyline-home           Arizona Cardinals ML +198
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-DET@CHI-total-under             Under 50.5 (-115)
   2027-01-03T21:25  PIN-GAP    2026-12-31-nfl-PHI@SF-spread-away              Philadelphia Eagles +16.5 (-110)
@@ -136,6 +138,7 @@ open: 75
   2027-01-03T21:25  LEAN       2027-01-01-nfl-DET@CHI-spread-home             Chicago Bears -5.5 (-116)
   2027-01-03T21:25  CONVICTION 2027-01-01-nfl-DET@CHI-total-under             Under 49.5 (-115)
   2027-01-03T21:25  LEAN       2027-01-01-nfl-PHI@SF-moneyline-away           Philadelphia Eagles ML +1100
+  2027-01-03T21:25  CONVICTION 2027-01-02-nfl-PHI@SF-total-under              Under 38.5 (-110)
   2027-01-04T01:20  PIN-GAP    2026-12-29-nfl-DEN@NE-moneyline-home           New England Patriots ML +142
   2027-01-04T01:20  LEAN       2026-12-29-nfl-DEN@NE-spread-home              New England Patriots +3 (-105)
   2027-01-04T01:20  LEAN       2026-12-30-nfl-DEN@NE-moneyline-home           New England Patriots ML +136
@@ -148,6 +151,7 @@ open: 75
   2027-01-05T01:15  PIN-GAP    2026-12-29-nfl-HOU@GB-total-under              Under 42.5 (-115)
   2027-01-05T01:15  LEAN       2026-12-31-nfl-HOU@GB-moneyline-away           Houston Texans ML +164
   2027-01-05T01:15  CONVICTION 2026-12-31-nfl-HOU@GB-total-under              Under 41.5 (-110)
+  2027-01-05T01:15  LEAN       2027-01-02-nfl-HOU@GB-moneyline-away           Houston Texans ML +160
 
 Multiple comparisons: 806 graded cells with n>=30; chance alone gives ~40 at z>=1.65.
 No slice here is outside that band. FIT is a hypothesis; only FORWARD is evidence.
