@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2027-01-02T07:16Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2027-01-02T09:32Z by `props.py` in GitHub Actions. No Claude session.
 
-11916 FanDuel prop/period markets tracked this week; 0 joined to a Pinnacle number.
+11976 FanDuel prop/period markets tracked this week; 898 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -20,36 +20,17 @@ Generated 2027-01-02T07:16Z by `props.py` in GitHub Actions. No Claude session.
 ## PIN LEADING (0)
    none
 
-## MOVING (22)
-   Kansas City Chiefs @ Los Angeles C Emmett Johnson - Rushing + Rec Emmett Johnson Over    32.5 (-110) -> 30.5 (-113)  pin O/U None/None  lim None  19 chg
-   Kansas City Chiefs @ Los Angeles C Emmett Johnson - Rushing + Rec Emmett Johnson Under   32.5 (-118) -> 30.5 (-113)  pin O/U None/None  lim None  18 chg
-   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Over                   7.5 (-111) -> 7.5 (-113)  pin O/U None/None  lim None  14 chg
-   Indianapolis Colts @ Cleveland Bro 1st Half IND Colts Total Point Under                  7.5 (-115) -> 7.5 (-113)  pin O/U None/None  lim None  14 chg
-   Indianapolis Colts @ Cleveland Bro 2nd Half Spread                Indianapolis Colts     2.5 (-110) -> 3.5 (-125)  pin O/U None/None  lim None  10 chg
-   Indianapolis Colts @ Cleveland Bro 2nd Half Spread                Cleveland Browns       -2.5 (-110) -> -3.5 (105)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Over    67.5 (-115) -> 62.5 (-115)  pin O/U None/None  lim None  9 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Under   67.5 (-113) -> 62.5 (-111)  pin O/U None/None  lim None  9 chg
-   Kansas City Chiefs @ Los Angeles C Emmett Johnson - Rushing Yds   Emmett Johnson Over    16.5 (-114) -> 14.5 (-113)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C Emmett Johnson - Rushing Yds   Emmett Johnson Under   16.5 (-114) -> 14.5 (-113)  pin O/U None/None  lim None  5 chg
-   Washington Commanders @ Jacksonvil Jauan Jennings - Receiving Yds Jauan Jennings Over    5.5 (-114) -> 3.5 (108)  pin O/U None/None  lim None  5 chg
-   Washington Commanders @ Jacksonvil Jauan Jennings - Receiving Yds Jauan Jennings Under   5.5 (-114) -> 3.5 (-138)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C Patrick Mahomes - Passing Yds  Patrick Mahomes Over   242.5 (-114) -> 247.5 (-113)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C Patrick Mahomes - Passing Yds  Patrick Mahomes Under  242.5 (-114) -> 247.5 (-113)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing Yds    Chuba Hubbard Over     71.5 (-114) -> 68.5 (-114)  pin O/U None/None  lim None  3 chg
-   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Rushing Yds    Chuba Hubbard Under    71.5 (-114) -> 68.5 (-114)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C Keaton Mitchell - Rushing Yds  Keaton Mitchell Over   5.5 (-114) -> 4.5 (-113)  pin O/U None/None  lim None  3 chg
-   Kansas City Chiefs @ Los Angeles C Keaton Mitchell - Rushing Yds  Keaton Mitchell Under  5.5 (-114) -> 4.5 (-113)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca CJ Daniels - Receiving Yds     CJ Daniels Over        3.5 (-114) -> 4.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca CJ Daniels - Receiving Yds     CJ Daniels Under       3.5 (-114) -> 4.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Michael Pittman Jr. - Receivin Michael Pittman Jr. Ov 6.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Michael Pittman Jr. - Receivin Michael Pittman Jr. Un 6.5 (-114) -> 5.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (6)
+   Houston Texans @ Green Bay Packers Nico Collins - Receiving Yds   Nico Collins Over      53.5 (-114) -> 58.5 (-114)  pin O/U 53.5/53.5  lim 250  7 chg
+   Houston Texans @ Green Bay Packers Nico Collins - Receiving Yds   Nico Collins Under     53.5 (-114) -> 58.5 (-114)  pin O/U 53.5/53.5  lim 250  7 chg
+   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Over         22.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
+   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Under        22.5 (-114) -> 18.5 (-114)  pin O/U None/None  lim None  3 chg
+   New York Giants @ Dallas Cowboys   Tyler Goodson - Rushing Yds    Tyler Goodson Over     22.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  2 chg
+   New York Giants @ Dallas Cowboys   Tyler Goodson - Rushing Yds    Tyler Goodson Under    22.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  2 chg
 
-## HELD, JUICE DRIFTING (5)
-   Washington Commanders @ Jacksonvil Jauan Jennings - Total Recepti Jauan Jennings Over    0.5 (-178) -> 0.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Jacksonvil Jauan Jennings - Total Recepti Jauan Jennings Under   0.5 (132) -> 0.5 (-114)  pin O/U None/None  lim None  4 chg
-   Minnesota Vikings @ New York Jets  Aaron Jones - Total Receptions Aaron Jones Under      2.5 (-102) -> 2.5 (-130)  pin O/U None/None  lim None  3 chg
-   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Over         0.5 (-275) -> 0.5 (-440)  pin O/U None/None  lim None  2 chg
-   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Under        0.5 (198) -> 0.5 (290)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (2)
+   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Over         0.5 (-275) -> 0.5 (-600)  pin O/U None/None  lim None  4 chg
+   Philadelphia Eagles @ San Francisc Zach Ertz - Total Receptions   Zach Ertz Under        0.5 (198) -> 0.5 (370)  pin O/U None/None  lim None  4 chg
 
 ## RETRACED (455)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-112) -> 2.5 (320)  pin O/U None/None  lim None  71 chg
