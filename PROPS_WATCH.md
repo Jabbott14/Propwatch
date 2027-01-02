@@ -1,8 +1,8 @@
 # Propwatch props & periods watch
 
-Generated 2027-01-01T19:00Z by `props.py` in GitHub Actions. No Claude session.
+Generated 2027-01-02T00:00Z by `props.py` in GitHub Actions. No Claude session.
 
-13080 FanDuel prop/period markets tracked this week; 798 joined to a Pinnacle number.
+13238 FanDuel prop/period markets tracked this week; 802 joined to a Pinnacle number.
 
 **Forward records (n=1,359, PROPS_SCORECARD FORWARD/CLOSE):**
 - `pin_lead` 75-71, -3.7% (no edge; was 47-36 +7.2% at n=1359)
@@ -17,108 +17,104 @@ Generated 2027-01-01T19:00Z by `props.py` in GitHub Actions. No Claude session.
 `PIN LEADING` was the only bucket backed by a positive forward cell; as of 2026-12-24 `pin_lead` is 75-71, -3.7%. A RETRACED market is a finished move, not a signal.
 
 ```
-## PIN LEADING (2)
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Receiving Yds Rashid Shaheed Over    18.5 (-114) -> 17.5 (-114)  pin O/U 15.5/15.5  lim 250  4 chg
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Receiving Yds Rashid Shaheed Under   18.5 (-114) -> 17.5 (-114)  pin O/U 15.5/15.5  lim 250  4 chg
+## PIN LEADING (0)
+   none
 
-## MOVING (64)
-   Indianapolis Colts @ Cleveland Bro 2nd Half Total                 Over                   19.5 (-110) -> 20.5 (105)  pin O/U None/None  lim None  13 chg
-   Indianapolis Colts @ Cleveland Bro 2nd Half Total                 Under                  19.5 (-110) -> 20.5 (-125)  pin O/U None/None  lim None  13 chg
-   Washington Commanders @ Jacksonvil 2nd Half Spread                Washington Commanders  3.5 (-110) -> 2.5 (105)  pin O/U None/None  lim None  12 chg
-   Washington Commanders @ Jacksonvil 2nd Half Spread                Jacksonville Jaguars   -3.5 (-110) -> -2.5 (-125)  pin O/U None/None  lim None  12 chg
-   Pittsburgh Steelers @ Tennessee Ti Cam Ward - Passing TDs         Cam Ward Over          0.5 (-250) -> 0.5 (-275)  pin O/U 1.5/1.5  lim 250  10 chg
-   Pittsburgh Steelers @ Tennessee Ti Cam Ward - Passing TDs         Cam Ward Under         0.5 (182) -> 0.5 (198)  pin O/U 1.5/1.5  lim 250  10 chg
-   Indianapolis Colts @ Cleveland Bro 2nd Half Spread                Indianapolis Colts     2.5 (-110) -> 2.5 (105)  pin O/U None/None  lim None  9 chg
-   Indianapolis Colts @ Cleveland Bro 2nd Half Spread                Cleveland Browns       -2.5 (-110) -> -2.5 (-125)  pin O/U None/None  lim None  9 chg
-   Indianapolis Colts @ Cleveland Bro Total Points                   Over                   41.5 (100) -> 41.5 (-110)  pin O/U None/None  lim None  8 chg
-   Indianapolis Colts @ Cleveland Bro Total Points                   Under                  41.5 (-120) -> 41.5 (-110)  pin O/U None/None  lim None  8 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Over       81.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  8 chg
-   Washington Commanders @ Jacksonvil Austin Ekeler - Rushing + Rece Austin Ekeler Over     29.5 (-113) -> 28.5 (-118)  pin O/U None/None  lim None  7 chg
-   Washington Commanders @ Jacksonvil Austin Ekeler - Rushing + Rece Austin Ekeler Under    29.5 (-115) -> 28.5 (-110)  pin O/U None/None  lim None  7 chg
-   Minnesota Vikings @ New York Jets  4th Quarter Total              Over                   9.5 (-136) -> 9.5 (-142)  pin O/U None/None  lim None  6 chg
-   Minnesota Vikings @ New York Jets  4th Quarter Total              Under                  9.5 (112) -> 9.5 (116)  pin O/U None/None  lim None  6 chg
-   Minnesota Vikings @ New York Jets  Adonai Mitchell - Receiving Yd Adonai Mitchell Over   14.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  5 chg
-   Minnesota Vikings @ New York Jets  Adonai Mitchell - Receiving Yd Adonai Mitchell Under  14.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  5 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing + Receiv Josh Jacobs Under      81.5 (-114) -> 75.5 (-114)  pin O/U None/None  lim None  5 chg
-   Indianapolis Colts @ Cleveland Bro Harold Fannin Jr. - Receiving  Harold Fannin Jr. Over 50.5 (-114) -> 50.5 (-114)  pin O/U 52.5/52.5  lim 250  5 chg
-   Indianapolis Colts @ Cleveland Bro Harold Fannin Jr. - Receiving  Harold Fannin Jr. Unde 50.5 (-114) -> 50.5 (-114)  pin O/U 52.5/52.5  lim 250  5 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing Yds      Josh Jacobs Over       59.5 (-114) -> 58.5 (-114)  pin O/U 58.5/58.5  lim 250  4 chg
-   Houston Texans @ Green Bay Packers Josh Jacobs - Rushing Yds      Josh Jacobs Under      59.5 (-114) -> 58.5 (-114)  pin O/U 58.5/58.5  lim 250  4 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Over    67.5 (-115) -> 68.5 (-114)  pin O/U None/None  lim None  4 chg
-   Washington Commanders @ Jacksonvil Bhayshul Tuten - Rushing + Rec Bhayshul Tuten Under   67.5 (-113) -> 68.5 (-114)  pin O/U None/None  lim None  4 chg
-   Minnesota Vikings @ New York Jets  Mason Taylor - Receiving Yds   Mason Taylor Over      16.5 (-114) -> 18.5 (-114)  pin O/U 17.5/17.5  lim 250  3 chg
-   Minnesota Vikings @ New York Jets  Mason Taylor - Receiving Yds   Mason Taylor Under     16.5 (-114) -> 18.5 (-114)  pin O/U 17.5/17.5  lim 250  3 chg
-   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Receiving Yds  Dylan Sampson Over     21.5 (-114) -> 21.5 (-114)  pin O/U 22.5/22.5  lim 250  3 chg
-   Indianapolis Colts @ Cleveland Bro Dylan Sampson - Receiving Yds  Dylan Sampson Under    21.5 (-114) -> 21.5 (-114)  pin O/U 22.5/22.5  lim 250  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Drew Allar - Rushing Yds       Drew Allar Over        14.5 (-108) -> 13.5 (-114)  pin O/U 15.5/15.5  lim 250  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Drew Allar - Rushing Yds       Drew Allar Under       14.5 (-120) -> 13.5 (-114)  pin O/U 15.5/15.5  lim 250  3 chg
-   Philadelphia Eagles @ San Francisc Jordan James - Rushing Yds     Jordan James Over      28.5 (-114) -> 25.5 (-114)  pin O/U 26.5/26.5  lim 250  3 chg
-   Philadelphia Eagles @ San Francisc Jordan James - Rushing Yds     Jordan James Under     28.5 (-114) -> 25.5 (-114)  pin O/U 26.5/26.5  lim 250  3 chg
-   Philadelphia Eagles @ San Francisc Kaelon Black - Rushing Yds     Kaelon Black Over      69.5 (-114) -> 73.5 (-114)  pin O/U 72.5/72.5  lim 250  3 chg
-   Philadelphia Eagles @ San Francisc Kaelon Black - Rushing Yds     Kaelon Black Under     69.5 (-114) -> 73.5 (-114)  pin O/U 72.5/72.5  lim 250  3 chg
-   Las Vegas Raiders @ Arizona Cardin Jack Bech - Receiving Yds      Jack Bech Over         19.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Jack Bech - Receiving Yds      Jack Bech Under        19.5 (-114) -> 14.5 (-114)  pin O/U None/None  lim None  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Tony Pollard - Rushing + Recei Tony Pollard Over      94.5 (-113) -> 93.5 (-114)  pin O/U None/None  lim None  3 chg
-   Pittsburgh Steelers @ Tennessee Ti Tony Pollard - Rushing + Recei Tony Pollard Under     94.5 (-115) -> 93.5 (-114)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Rushing Yds    Ashton Jeanty Over     82.5 (-114) -> 82.5 (-114)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Rushing Yds    Ashton Jeanty Under    82.5 (-114) -> 82.5 (-114)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Chris Godwin - Receiving Yds   Chris Godwin Over      17.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Chris Godwin - Receiving Yds   Chris Godwin Under     17.5 (-114) -> 16.5 (-114)  pin O/U None/None  lim None  2 chg
-   Minnesota Vikings @ New York Jets  Kenyon Sadiq - Receiving Yds   Kenyon Sadiq Over      20.5 (-114) -> 21.5 (-114)  pin O/U 20.5/20.5  lim 250  2 chg
-   Minnesota Vikings @ New York Jets  Kenyon Sadiq - Receiving Yds   Kenyon Sadiq Under     20.5 (-114) -> 21.5 (-114)  pin O/U 20.5/20.5  lim 250  2 chg
-   Minnesota Vikings @ New York Jets  Garrett Wilson - Receiving Yds Garrett Wilson Over    53.5 (-114) -> 54.5 (-114)  pin O/U 53.5/53.5  lim 250  2 chg
-   Minnesota Vikings @ New York Jets  Garrett Wilson - Receiving Yds Garrett Wilson Under   53.5 (-114) -> 54.5 (-114)  pin O/U 53.5/53.5  lim 250  2 chg
-   New York Giants @ Dallas Cowboys   Dak Prescott - Passing Yds     Dak Prescott Over      255.5 (-114) -> 252.5 (-114)  pin O/U 255.5/255.5  lim 250  2 chg
-   New York Giants @ Dallas Cowboys   Dak Prescott - Passing Yds     Dak Prescott Under     255.5 (-114) -> 252.5 (-114)  pin O/U 255.5/255.5  lim 250  2 chg
-   Philadelphia Eagles @ San Francisc Brock Purdy - Rushing Yds      Brock Purdy Over       14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
-   Philadelphia Eagles @ San Francisc Brock Purdy - Rushing Yds      Brock Purdy Under      14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
-   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Over         22.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Philadelphia Eagles @ San Francisc AJ Dillon - Rushing Yds        AJ Dillon Under        22.5 (-114) -> 20.5 (-114)  pin O/U None/None  lim None  2 chg
-   Washington Commanders @ Jacksonvil Brenton Strange - Receiving Yd Brenton Strange Over   34.5 (-114) -> 33.5 (-114)  pin O/U 34.5/34.5  lim 250  2 chg
-   Washington Commanders @ Jacksonvil Brenton Strange - Receiving Yd Brenton Strange Under  34.5 (-114) -> 33.5 (-114)  pin O/U 34.5/34.5  lim 250  2 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Rushing + Rece Ashton Jeanty Over     122.5 (-114) -> 129.5 (-114)  pin O/U None/None  lim None  2 chg
-   Las Vegas Raiders @ Arizona Cardin Ashton Jeanty - Rushing + Rece Ashton Jeanty Under    122.5 (-114) -> 129.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Receiving Yds  Calvin Ridley Over     46.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Receiving Yds  Calvin Ridley Under    46.5 (-114) -> 40.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Gunnar Helm - Receiving Yds    Gunnar Helm Over       30.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Gunnar Helm - Receiving Yds    Gunnar Helm Under      30.5 (-114) -> 32.5 (-114)  pin O/U None/None  lim None  2 chg
+## MOVING (60)
+   Philadelphia Eagles @ San Francisc 2nd Half PHI Eagles Total Poin Over                   6.5 (-113) -> 5.5 (-142)  pin O/U None/None  lim None  20 chg
+   Philadelphia Eagles @ San Francisc 2nd Half PHI Eagles Total Poin Under                  6.5 (-113) -> 5.5 (112)  pin O/U None/None  lim None  20 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Over                   45.5 (-110) -> 38.5 (-110)  pin O/U None/None  lim None  18 chg
+   Philadelphia Eagles @ San Francisc Total Points                   Under                  45.5 (-110) -> 38.5 (-110)  pin O/U None/None  lim None  18 chg
+   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing + Rece Jaylen Warren Over     80.5 (-113) -> 69.5 (-114)  pin O/U None/None  lim None  13 chg
+   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Rushing + Rece Jaylen Warren Under    80.5 (-115) -> 69.5 (-114)  pin O/U None/None  lim None  13 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Rushing + Rece Josh Williams Over     26.5 (-114) -> 24.5 (-114)  pin O/U None/None  lim None  10 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Rushing + Rece Josh Williams Under    26.5 (-114) -> 24.5 (-114)  pin O/U None/None  lim None  10 chg
+   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Over   83.5 (-113) -> 87.5 (-114)  pin O/U None/None  lim None  9 chg
+   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing + Re Zach Charbonnet Under  83.5 (-115) -> 87.5 (-114)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 52.5 (-114) -> 51.5 (-115)  pin O/U None/None  lim None  9 chg
+   Washington Commanders @ Jacksonvil Jacory Croskey-Merritt - Rushi Jacory Croskey-Merritt 52.5 (-114) -> 51.5 (-111)  pin O/U None/None  lim None  8 chg
+   Las Vegas Raiders @ Arizona Cardin Tyler Allgeier - Rushing + Rec Tyler Allgeier Under   39.5 (-113) -> 40.5 (-113)  pin O/U None/None  lim None  5 chg
+   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing Yds  Zach Charbonnet Over   67.5 (-114) -> 70.5 (-114)  pin O/U 68.5/68.5  lim 250  4 chg
+   Seattle Seahawks @ Carolina Panthe Zach Charbonnet - Rushing Yds  Zach Charbonnet Under  67.5 (-114) -> 70.5 (-114)  pin O/U 68.5/68.5  lim 250  4 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Rushing Yds   Emanuel Wilson Over    34.5 (-114) -> 30.5 (-114)  pin O/U 32.5/32.5  lim 250  4 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Rushing Yds   Emanuel Wilson Under   34.5 (-114) -> 30.5 (-114)  pin O/U 32.5/32.5  lim 250  4 chg
+   Las Vegas Raiders @ Arizona Cardin Tyler Allgeier - Rushing + Rec Tyler Allgeier Over    39.5 (-115) -> 40.5 (-115)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti Tony Pollard - Rushing + Recei Tony Pollard Over      94.5 (-113) -> 94.5 (-114)  pin O/U None/None  lim None  4 chg
+   Pittsburgh Steelers @ Tennessee Ti Tony Pollard - Rushing + Recei Tony Pollard Under     94.5 (-115) -> 94.5 (-114)  pin O/U None/None  lim None  4 chg
+   Los Angeles Rams @ Tampa Bay Bucca Tyler Higbee - Receiving Yds   Tyler Higbee Over      24.5 (-114) -> 27.5 (-114)  pin O/U 26.5/26.5  lim 250  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Tyler Higbee - Receiving Yds   Tyler Higbee Under     24.5 (-114) -> 27.5 (-114)  pin O/U 26.5/26.5  lim 250  3 chg
+   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Receiving Yds     DK Metcalf Over        50.5 (-114) -> 47.5 (-114)  pin O/U 48.5/48.5  lim 250  3 chg
+   Pittsburgh Steelers @ Tennessee Ti DK Metcalf - Receiving Yds     DK Metcalf Under       50.5 (-114) -> 47.5 (-114)  pin O/U 48.5/48.5  lim 250  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Germie Bernard - Receiving Yds Germie Bernard Over    36.5 (-114) -> 33.5 (-114)  pin O/U 35.5/35.5  lim 250  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Germie Bernard - Receiving Yds Germie Bernard Under   36.5 (-114) -> 33.5 (-114)  pin O/U 35.5/35.5  lim 250  3 chg
+   Buffalo Bills @ Miami Dolphins     Josh Allen - Rushing Yds       Josh Allen Over        24.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  3 chg
+   Buffalo Bills @ Miami Dolphins     Josh Allen - Rushing Yds       Josh Allen Under       24.5 (-114) -> 20.5 (-114)  pin O/U 22.5/22.5  lim 250  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Rushing + Receiv Rico Dowdle Over       47.5 (-114) -> 45.5 (-115)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Rushing + Receiv Rico Dowdle Under      47.5 (-114) -> 45.5 (-113)  pin O/U None/None  lim None  3 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Rushing + Rec Emanuel Wilson Over    42.5 (-113) -> 39.5 (-115)  pin O/U None/None  lim None  3 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Rushing + Rec Emanuel Wilson Under   42.5 (-115) -> 39.5 (-113)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Receiving Yds  Calvin Ridley Over     46.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Receiving Yds  Calvin Ridley Under    46.5 (-114) -> 36.5 (-114)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ New England Patri Troy Franklin - Receiving Yds  Troy Franklin Over     14.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  3 chg
+   Denver Broncos @ New England Patri Troy Franklin - Receiving Yds  Troy Franklin Under    14.5 (-114) -> 12.5 (-114)  pin O/U None/None  lim None  3 chg
+   Washington Commanders @ Jacksonvil Travis Hunter - Receiving Yds  Travis Hunter Under    5.5 (-113) -> 3.5 (-120)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Receiving Yds  Josh Williams Over     12.5 (-114) -> 11.5 (-114)  pin O/U 12.5/12.5  lim 250  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Receiving Yds  Josh Williams Under    12.5 (-114) -> 11.5 (-114)  pin O/U 12.5/12.5  lim 250  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Rushing Yds    Josh Williams Over     10.5 (-114) -> 9.5 (-114)  pin O/U 10.5/10.5  lim 250  2 chg
+   Los Angeles Rams @ Tampa Bay Bucca Josh Williams - Rushing Yds    Josh Williams Under    10.5 (-114) -> 9.5 (-114)  pin O/U 10.5/10.5  lim 250  2 chg
+   Las Vegas Raiders @ Arizona Cardin Tre Tucker - Receiving Yds     Tre Tucker Over        28.5 (-114) -> 29.5 (-114)  pin O/U 28.5/28.5  lim 250  2 chg
+   Las Vegas Raiders @ Arizona Cardin Tre Tucker - Receiving Yds     Tre Tucker Under       28.5 (-114) -> 29.5 (-114)  pin O/U 28.5/28.5  lim 250  2 chg
+   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Receiving Yds  Jaylen Warren Over     14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
+   Pittsburgh Steelers @ Tennessee Ti Jaylen Warren - Receiving Yds  Jaylen Warren Under    14.5 (-114) -> 13.5 (-114)  pin O/U 14.5/14.5  lim 250  2 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Rushing + Re Ollie Gordon II Over   62.5 (-114) -> 67.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Rushing + Re Ollie Gordon II Under  62.5 (-114) -> 67.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Receiving Yd Ollie Gordon II Over   11.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Receiving Yd Ollie Gordon II Under  11.5 (-114) -> 15.5 (-114)  pin O/U None/None  lim None  2 chg
+   Philadelphia Eagles @ San Francisc Makai Lemon - Receiving Yds    Makai Lemon Over       32.5 (-114) -> 35.5 (-114)  pin O/U 32.5/32.5  lim 250  2 chg
+   Philadelphia Eagles @ San Francisc Makai Lemon - Receiving Yds    Makai Lemon Under      32.5 (-114) -> 35.5 (-114)  pin O/U 32.5/32.5  lim 250  2 chg
+   Las Vegas Raiders @ Arizona Cardin Simi Fehoko - Total Receptions Simi Fehoko Over       0.5 (-250) -> 1.5 (154)  pin O/U 0.5/0.5  lim 250  2 chg
+   Las Vegas Raiders @ Arizona Cardin Simi Fehoko - Total Receptions Simi Fehoko Under      0.5 (182) -> 1.5 (-210)  pin O/U 0.5/0.5  lim 250  2 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Receiving Yds    Rico Dowdle Over       11.5 (-114) -> 10.5 (-114)  pin O/U 11.5/11.5  lim 250  2 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Receiving Yds    Rico Dowdle Under      11.5 (-114) -> 10.5 (-114)  pin O/U 11.5/11.5  lim 250  2 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Receiving Yds Emanuel Wilson Over    4.5 (-128) -> 5.5 (-114)  pin O/U 4.5/4.5  lim 250  2 chg
+   Seattle Seahawks @ Carolina Panthe Emanuel Wilson - Receiving Yds Emanuel Wilson Under   4.5 (-102) -> 5.5 (-114)  pin O/U 4.5/4.5  lim 250  2 chg
+   Seattle Seahawks @ Carolina Panthe John Metchie III - Receiving Y John Metchie III Over  6.5 (-120) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe John Metchie III - Receiving Y John Metchie III Under 6.5 (-108) -> 7.5 (-114)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Travis Hunter - Receiving Yds  Travis Hunter Over     5.5 (-115) -> 3.5 (-106)  pin O/U None/None  lim None  2 chg
 
-## HELD, JUICE DRIFTING (33)
-   Pittsburgh Steelers @ Tennessee Ti Moneyline                      Pittsburgh Steelers    0 (-120) -> 0 (-154)  pin O/U None/None  lim None  12 chg
-   Pittsburgh Steelers @ Tennessee Ti Moneyline                      Tennessee Titans       0 (102) -> 0 (130)  pin O/U None/None  lim None  12 chg
-   Detroit Lions @ Chicago Bears      Any Time Touchdown Scorer      Qadir Ismail           0 (1700) -> 0 (700)  pin O/U None/None  lim None  12 chg
-   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      Trevor Lawrence        0 (600) -> 0 (500)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      Jaden Bradley          0 (1100) -> 0 (2500)  pin O/U None/None  lim None  10 chg
-   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      C.J. Williams          0 (600) -> 0 (1300)  pin O/U None/None  lim None  9 chg
-   Denver Broncos @ New England Patri Any Time Touchdown Scorer      Bo Nix                 0 (600) -> 0 (500)  pin O/U None/None  lim None  8 chg
-   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      Travis Hunter          0 (500) -> 0 (1000)  pin O/U None/None  lim None  8 chg
-   Detroit Lions @ Chicago Bears      Any Time Touchdown Scorer      Hayden Large           0 (3000) -> 0 (1000)  pin O/U None/None  lim None  7 chg
-   Las Vegas Raiders @ Arizona Cardin To Score 2+ Touchdowns         Ashton Jeanty          0 (270) -> 0 (240)  pin O/U None/None  lim None  7 chg
-   Denver Broncos @ New England Patri Any Time Touchdown Scorer      Jonah Coleman          0 (110) -> 0 (130)  pin O/U None/None  lim None  6 chg
-   New York Giants @ Dallas Cowboys   Any Time Touchdown Scorer      Ryan Flournoy          0 (145) -> 0 (160)  pin O/U None/None  lim None  6 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Jackson Hawes          0 (650) -> 0 (360)  pin O/U None/None  lim None  5 chg
-   Las Vegas Raiders @ Arizona Cardin Any Time Touchdown Scorer      Carter Runyon          0 (500) -> 0 (430)  pin O/U None/None  lim None  5 chg
-   Kansas City Chiefs @ Los Angeles C Any Time Touchdown Scorer      LA Chargers Defense    0 (1100) -> 0 (750)  pin O/U None/None  lim None  4 chg
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Total Recepti Rashid Shaheed Over    1.5 (-158) -> 1.5 (-148)  pin O/U 1.5/1.5  lim 250  4 chg
-   Seattle Seahawks @ Carolina Panthe Rashid Shaheed - Total Recepti Rashid Shaheed Under   1.5 (118) -> 1.5 (112)  pin O/U 1.5/1.5  lim 250  4 chg
-   Las Vegas Raiders @ Arizona Cardin Any Time Touchdown Scorer      Ashton Jeanty          0 (-210) -> 0 (-230)  pin O/U None/None  lim None  4 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Keleki Latu            0 (1000) -> 0 (490)  pin O/U None/None  lim None  4 chg
-   Minnesota Vikings @ New York Jets  Adonai Mitchell - Total Recept Adonai Mitchell Over   1.5 (-102) -> 1.5 (-158)  pin O/U 1.5/1.5  lim 250  3 chg
-   Minnesota Vikings @ New York Jets  Adonai Mitchell - Total Recept Adonai Mitchell Under  1.5 (-130) -> 1.5 (118)  pin O/U 1.5/1.5  lim 250  3 chg
-   Buffalo Bills @ Miami Dolphins     Any Time Touchdown Scorer      Skyler Bell            0 (600) -> 0 (490)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Jack Bech - Total Receptions   Jack Bech Over         2.5 (144) -> 1.5 (-118)  pin O/U 2.5/2.5  lim 250  3 chg
-   Las Vegas Raiders @ Arizona Cardin Jack Bech - Total Receptions   Jack Bech Under        2.5 (-194) -> 1.5 (-112)  pin O/U 2.5/2.5  lim 250  3 chg
-   Las Vegas Raiders @ Arizona Cardin Most Rushing Yards             Ashton Jeanty          0 (-180) -> 0 (-180)  pin O/U None/None  lim None  3 chg
-   Las Vegas Raiders @ Arizona Cardin Most Rushing Yards             Jeremiyah Love         0 (180) -> 0 (185)  pin O/U None/None  lim None  3 chg
-   Los Angeles Rams @ Tampa Bay Bucca Chris Godwin - Total Reception Chris Godwin Over      2.5 (-102) -> 2.5 (114)  pin O/U None/None  lim None  2 chg
-   Los Angeles Rams @ Tampa Bay Bucca Chris Godwin - Total Reception Chris Godwin Under     2.5 (-130) -> 2.5 (-152)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Gunnar Helm - Total Receptions Gunnar Helm Over       3.5 (-104) -> 3.5 (-118)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Gunnar Helm - Total Receptions Gunnar Helm Under      3.5 (-128) -> 3.5 (-112)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Most Receiving Yards           Calvin Ridley          0 (310) -> 0 (440)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Total Receptio Calvin Ridley Over     3.5 (-108) -> 3.5 (120)  pin O/U None/None  lim None  2 chg
-   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Total Receptio Calvin Ridley Under    3.5 (-122) -> 3.5 (-160)  pin O/U None/None  lim None  2 chg
+## HELD, JUICE DRIFTING (30)
+   Washington Commanders @ Jacksonvil Any Time Touchdown Scorer      Brenton Strange        0 (220) -> 0 (240)  pin O/U None/None  lim None  10 chg
+   Detroit Lions @ Chicago Bears      Any Time Touchdown Scorer      Hayden Large           0 (3000) -> 0 (1600)  pin O/U None/None  lim None  9 chg
+   Las Vegas Raiders @ Arizona Cardin Any Time Touchdown Scorer      Malik Benson           0 (2700) -> 0 (1300)  pin O/U None/None  lim None  9 chg
+   Indianapolis Colts @ Cleveland Bro Any Time Touchdown Scorer      Quinshon Judkins       0 (160) -> 0 (110)  pin O/U None/None  lim None  9 chg
+   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Colby Parkinson        0 (240) -> 0 (280)  pin O/U None/None  lim None  8 chg
+   Los Angeles Rams @ Tampa Bay Bucca Any Time Touchdown Scorer      Tyler Higbee           0 (280) -> 0 (310)  pin O/U None/None  lim None  7 chg
+   Indianapolis Colts @ Cleveland Bro Any Time Touchdown Scorer      Dylan Sampson          0 (175) -> 0 (210)  pin O/U None/None  lim None  7 chg
+   Las Vegas Raiders @ Arizona Cardin Any Time Touchdown Scorer      Dareke Young           0 (1600) -> 0 (950)  pin O/U None/None  lim None  6 chg
+   Denver Broncos @ New England Patri Demario Douglas - Total Recept Demario Douglas Over   1.5 (-162) -> 1.5 (-174)  pin O/U 2.5/2.5  lim 250  4 chg
+   Denver Broncos @ New England Patri Demario Douglas - Total Recept Demario Douglas Under  1.5 (122) -> 1.5 (130)  pin O/U 2.5/2.5  lim 250  4 chg
+   Pittsburgh Steelers @ Tennessee Ti Germie Bernard - Total Recepti Germie Bernard Over    3.5 (-118) -> 3.5 (122)  pin O/U 3.5/3.5  lim 250  4 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Total Recept Ollie Gordon II Over   2.5 (112) -> 2.5 (-154)  pin O/U 2.5/2.5  lim 250  4 chg
+   Buffalo Bills @ Miami Dolphins     Ollie Gordon II - Total Recept Ollie Gordon II Under  2.5 (-148) -> 2.5 (116)  pin O/U 2.5/2.5  lim 250  4 chg
+   Indianapolis Colts @ Cleveland Bro 1st CLE Browns TD Scorer       Quinshon Judkins       0 (450) -> 0 (340)  pin O/U None/None  lim None  4 chg
+   Las Vegas Raiders @ Arizona Cardin Jack Bech - Total Receptions   Jack Bech Over         2.5 (144) -> 1.5 (-138)  pin O/U 2.5/2.5  lim 250  4 chg
+   Las Vegas Raiders @ Arizona Cardin Jack Bech - Total Receptions   Jack Bech Under        2.5 (-194) -> 1.5 (104)  pin O/U 2.5/2.5  lim 250  4 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Receiving Yds  Chuba Hubbard Over     19.5 (-114) -> 19.5 (-114)  pin O/U 19.5/19.5  lim 250  3 chg
+   Seattle Seahawks @ Carolina Panthe Chuba Hubbard - Receiving Yds  Chuba Hubbard Under    19.5 (-114) -> 19.5 (-114)  pin O/U 19.5/19.5  lim 250  3 chg
+   Indianapolis Colts @ Cleveland Bro Any Time Touchdown Scorer      Raheim Sanders         0 (650) -> 0 (1000)  pin O/U None/None  lim None  3 chg
+   Los Angeles Rams @ Tampa Bay Bucca 1st LA Rams TD Scorer          Tyler Higbee           0 (800) -> 0 (800)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Total Receptio Calvin Ridley Over     3.5 (-108) -> 3.5 (148)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Calvin Ridley - Total Receptio Calvin Ridley Under    3.5 (-122) -> 3.5 (-200)  pin O/U None/None  lim None  3 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Total Receptions Rico Dowdle Over       1.5 (-172) -> 1.5 (-144)  pin O/U 1.5/1.5  lim 250  2 chg
+   Pittsburgh Steelers @ Tennessee Ti Rico Dowdle - Total Receptions Rico Dowdle Under      1.5 (128) -> 1.5 (108)  pin O/U 1.5/1.5  lim 250  2 chg
+   Buffalo Bills @ Miami Dolphins     James Cook - Total Receptions  James Cook Under       1.5 (-114) -> 1.5 (-130)  pin O/U None/None  lim None  2 chg
+   Seattle Seahawks @ Carolina Panthe Most Rushing Yards             Zach Charbonnet        0 (105) -> 0 (-110)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Troy Franklin - Total Receptio Troy Franklin Over     1.5 (-108) -> 1.5 (112)  pin O/U None/None  lim None  2 chg
+   Denver Broncos @ New England Patri Troy Franklin - Total Receptio Troy Franklin Under    1.5 (-122) -> 1.5 (-148)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Travis Hunter - Total Receptio Travis Hunter Over     0.5 (-225) -> 0.5 (-138)  pin O/U None/None  lim None  2 chg
+   Washington Commanders @ Jacksonvil Travis Hunter - Total Receptio Travis Hunter Under    0.5 (164) -> 0.5 (104)  pin O/U None/None  lim None  2 chg
 
-## RETRACED (479)
+## RETRACED (509)
    Cleveland Browns @ Baltimore Raven Spread                         Cleveland Browns       3 (-110) -> 2.5 (320)  pin O/U None/None  lim None  72 chg
    Cleveland Browns @ Baltimore Raven Spread                         Baltimore Ravens       -3 (-110) -> -2.5 (-490)  pin O/U None/None  lim None  72 chg
    Carolina Panthers @ Pittsburgh Ste Spread                         Carolina Panthers      -3 (-105) -> -10.5 (4000)  pin O/U None/None  lim None  64 chg
