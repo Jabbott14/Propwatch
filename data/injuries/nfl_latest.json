@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-02T00:04:45.285100+00:00",
+ "fetched": "2027-01-02T00:16:48.868755+00:00",
  "n": 800,
  "rows": [
   {
@@ -1004,19 +1004,27 @@
   },
   {
    "team": "Chicago Bears",
-   "player": "Sam Roush",
-   "pos": "TE",
+   "player": "Kyler Gordon",
+   "pos": "CB",
    "status": "Out",
-   "detail": "Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports.",
-   "date": "2027-01-01T20:41Z"
+   "detail": "Gordon (hamstring) has been ruled out for Sunday's game against Detroit.",
+   "date": "2027-01-01T23:58Z"
   },
   {
    "team": "Chicago Bears",
    "player": "Dillon Thieneman",
    "pos": "S",
    "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T20:23Z"
+   "detail": "Thieneman (hamstring) does not carry an injury designation for Sunday's game against the Lions.",
+   "date": "2027-01-01T23:53Z"
+  },
+  {
+   "team": "Chicago Bears",
+   "player": "Sam Roush",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports.",
+   "date": "2027-01-01T20:41Z"
   },
   {
    "team": "Chicago Bears",
@@ -1041,14 +1049,6 @@
    "status": "Active",
    "detail": null,
    "date": "2027-01-01T20:22Z"
-  },
-  {
-   "team": "Chicago Bears",
-   "player": "Kyler Gordon",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T20:21Z"
   },
   {
    "team": "Chicago Bears",
