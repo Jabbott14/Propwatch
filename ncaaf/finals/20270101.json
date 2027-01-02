@@ -28,5 +28,35 @@
    7,
    6
   ]
+ },
+ "401874342": {
+  "as": 15,
+  "away": "BYU Cougars",
+  "away_abbr": "BYU",
+  "away_grp": null,
+  "date": "2027-01-01T21:00Z",
+  "h1a": 0,
+  "h1h": 17,
+  "h2a": 15,
+  "h2h": 14,
+  "home": "Georgia Bulldogs",
+  "home_abbr": "UGA",
+  "home_grp": null,
+  "hs": 31,
+  "neutral": true,
+  "ot": false,
+  "phase": "cfp",
+  "qa": [
+   0,
+   0,
+   7,
+   8
+  ],
+  "qh": [
+   0,
+   17,
+   0,
+   14
+  ]
  }
 }
