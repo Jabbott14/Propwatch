@@ -5,29 +5,29 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-02T02:33Z
+Generated 2027-01-02T03:00Z
 
 ```
 
 #### CBB
 -- CBB — distinct plays (first entry per game/market/side; 52 re-quotes folded) --
-  total                            249-227  -2.51u  ROI -0.5%  hit 52.3%  n=476
+  total                            250-227  -1.62u  ROI -0.3%  hit 52.4%  n=477
   spread                           68-72  -11.88u  ROI -8.5%  hit 48.6%  n=140
   moneyline                        78-89  +11.52u  ROI +6.9%  hit 46.7%  n=167
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             392-384  -1.61u  ROI -0.2%  hit 50.5%  n=776
+  LEAN                             393-384  -0.71u  ROI -0.1%  hit 50.6%  n=777
 
 == CBB — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            272-246  -0.86u  ROI -0.2%  hit 52.5%  n=518  (break-even ~52.4%)
+  total                            273-246  +0.03u  ROI +0.0%  hit 52.6%  n=519  (break-even ~52.4%)
   spread                           70-73  -10.97u  ROI -7.7%  hit 49.0%  n=143  (break-even ~52.4%)
   moneyline                        82-92  +14.93u  ROI +8.6%  hit 47.1%  n=174  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             421-407  +4.36u  ROI +0.5%  hit 50.8%  n=828
+  LEAN                             422-407  +5.25u  ROI +0.6%  hit 50.9%  n=829
 
 == NCAAF — every logged entry, re-quotes counted each time (never pooled) ==
   spread                           0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1  (break-even ~52.4%)
@@ -72,7 +72,7 @@ Generated 2027-01-02T02:33Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 121
+open: 122
   2027-01-02T17:00  LEAN       2027-01-02-cbb-GT@SYR-total-under              Under 150.5 (-114)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-HALL@XAV-total-under            Under 140.5 (-105)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-KSU@BAY-total-over              Over 154.5 (-115)
@@ -83,7 +83,6 @@ open: 121
   2027-01-02T17:30  LEAN       2027-01-02-cbb-DUQ@VCU-total-under             Under 143.5 (-110)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-CHAT@CIT-total-under            Under 145.5 (-110)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-CLEM@NCST-total-under           Under 139.5 (-110)
-  2027-01-02T18:30  LEAN       2027-01-02-cbb-WVU@KU-total-over               Over 147.5 (-112)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BALL@MASS-total-over            Over 143.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BUFF@KENT-total-over            Over 142.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-ECU@UAB-total-under             Under 150.5 (-110)
@@ -157,6 +156,8 @@ open: 121
   2027-01-03T18:00  PIN-GAP    2026-12-31-nfl-SEA@CAR-moneyline-away          Seattle Seahawks ML -190
   2027-01-03T18:00  PIN-GAP    2027-01-01-nfl-PIT@TEN-moneyline-away          Pittsburgh Steelers ML -134
   2027-01-03T18:00  PIN-GAP    2027-01-01-nfl-SEA@CAR-spread-away             Seattle Seahawks -3.5 (-115)
+  2027-01-03T18:00  PIN-GAP    2027-01-02-nfl-BUF@MIA-moneyline-home          Miami Dolphins ML +1040
+  2027-01-03T18:00  PIN-GAP    2027-01-02-nfl-MIN@NYJ-spread-home             New York Jets +4.5 (-120)
   2027-01-03T18:00  LEAN       2026-12-29-nfl-LAR@TB-moneyline-home           Tampa Bay Buccaneers ML +168
   2027-01-03T18:00  LEAN       2026-12-29-nfl-NYG@DAL-spread-home             Dallas Cowboys -3.5 (-105)
   2027-01-03T18:00  CONVICTION 2026-12-29-nfl-NYG@DAL-total-over              Over 53.5 (-110)
