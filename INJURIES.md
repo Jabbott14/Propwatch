@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-02 01:58 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-02 02:33 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -103,8 +103,8 @@ Fetched 2027-01-02 01:58 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | Philadelphia Eagles | Jordan Mailata | OT | Out | out |
 | Philadelphia Eagles | Darius Cooper | WR | Questionable | Cooper (knee) is listed as questionable for Sunday's game at San Francisco. |
 | Pittsburgh Steelers | Mason Rudolph | QB | Out | Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports. |
+| San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) is listed as questionable for Sunday's game against the Eagles. |
 | San Francisco 49ers | Christian McCaffrey | RB | Out | McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. |
-| San Francisco 49ers | Isaac Guerendo | RB | Out | Guerendo (pectoral) practiced in full Thursday. |
 | San Francisco 49ers | Deebo Samuel Sr. | WR | Out | Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | San Francisco 49ers | Mike Evans | WR | Out | Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. |
 | San Francisco 49ers | Dominick Puni | G | Out | out |

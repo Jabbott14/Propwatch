@@ -5,29 +5,29 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-02T01:58Z
+Generated 2027-01-02T02:33Z
 
 ```
 
 #### CBB
--- CBB — distinct plays (first entry per game/market/side; 51 re-quotes folded) --
-  total                            249-224  +0.49u  ROI +0.1%  hit 52.6%  n=473
+-- CBB — distinct plays (first entry per game/market/side; 52 re-quotes folded) --
+  total                            249-227  -2.51u  ROI -0.5%  hit 52.3%  n=476
   spread                           68-72  -11.88u  ROI -8.5%  hit 48.6%  n=140
-  moneyline                        78-88  +12.52u  ROI +7.5%  hit 47.0%  n=166
+  moneyline                        78-89  +11.52u  ROI +6.9%  hit 46.7%  n=167
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             392-380  +2.39u  ROI +0.3%  hit 50.8%  n=772
+  LEAN                             392-384  -1.61u  ROI -0.2%  hit 50.5%  n=776
 
 == CBB — every logged entry, re-quotes counted each time (never pooled) ==
-  total                            272-242  +3.14u  ROI +0.6%  hit 52.9%  n=514  (break-even ~52.4%)
+  total                            272-246  -0.86u  ROI -0.2%  hit 52.5%  n=518  (break-even ~52.4%)
   spread                           70-73  -10.97u  ROI -7.7%  hit 49.0%  n=143  (break-even ~52.4%)
-  moneyline                        82-91  +15.93u  ROI +9.2%  hit 47.4%  n=173  (break-even ~varies by price)
+  moneyline                        82-92  +14.93u  ROI +8.6%  hit 47.1%  n=174  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             421-402  +9.36u  ROI +1.1%  hit 51.2%  n=823
+  LEAN                             421-407  +4.36u  ROI +0.5%  hit 50.8%  n=828
 
 == NCAAF — every logged entry, re-quotes counted each time (never pooled) ==
   spread                           0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1  (break-even ~52.4%)
@@ -72,38 +72,73 @@ Generated 2027-01-02T01:58Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 86
-  2027-01-01T22:00  LEAN       2027-01-01-cbb-CHSO@LONG-moneyline-home        LONG ML -178
-  2027-01-01T22:00  LEAN       2027-01-01-cbb-CHSO@LONG-total-over            Over 161.5 (-110)
-  2027-01-01T22:00  LEAN       2027-01-01-cbb-UIC@BEL-total-under             Under 136.5 (-110)
-  2027-01-02T00:00  LEAN       2026-12-31-cbb-FAIR@RID-total-under            Under 140.5 (-110)
-  2027-01-02T00:00  LEAN       2027-01-01-cbb-FAIR@RID-total-under            Under 139.5 (-105)
+open: 121
   2027-01-02T17:00  LEAN       2027-01-02-cbb-GT@SYR-total-under              Under 150.5 (-114)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-HALL@XAV-total-under            Under 140.5 (-105)
+  2027-01-02T17:00  LEAN       2027-01-02-cbb-KSU@BAY-total-over              Over 154.5 (-115)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-OSU@IOWA-total-under            Under 141.5 (-110)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-RUTG@PUR-total-under            Under 150.5 (-110)
+  2027-01-02T17:00  LEAN       2027-01-02-cbb-TOWS@CAMP-total-over            Over 138.5 (-115)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-TTU@CIN-total-under             Under 138.5 (-110)
   2027-01-02T17:30  LEAN       2027-01-02-cbb-DUQ@VCU-total-under             Under 143.5 (-110)
+  2027-01-02T18:00  LEAN       2027-01-02-cbb-CHAT@CIT-total-under            Under 145.5 (-110)
+  2027-01-02T18:00  LEAN       2027-01-02-cbb-CLEM@NCST-total-under           Under 139.5 (-110)
+  2027-01-02T18:30  LEAN       2027-01-02-cbb-WVU@KU-total-over               Over 147.5 (-112)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-BALL@MASS-total-over            Over 143.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-BUFF@KENT-total-over            Over 142.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-ECU@UAB-total-under             Under 150.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-ELON@WM-total-over              Over 160.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-EVAN@UNI-total-over             Over 147.5 (-115)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-PROV@DEP-total-over             Over 140.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-STON@HOF-moneyline-away         STON ML -170
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-STON@HOF-total-under            Under 130.5 (-110)
+  2027-01-02T19:00  LEAN       2027-01-02-cbb-TROY@JMU-total-over             Over 144.5 (-115)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-USC@IND-total-under             Under 153.5 (-110)
+  2027-01-02T19:15  LEAN       2027-01-02-cbb-CAL@DUKE-total-over             Over 145.5 (-110)
   2027-01-02T19:30  LEAN       2027-01-02-cbb-DAY@DAV-total-over              Over 137.5 (-115)
+  2027-01-02T20:00  LEAN       2027-01-02-cbb-SIU@VALP-total-under            Under 155.5 (-110)
+  2027-01-02T20:00  LEAN       2027-01-02-cbb-TOL@CMU-total-over              Over 155.5 (-110)
   2027-01-02T20:30  LEAN       2027-01-02-cbb-SCAR@LSU-total-under            Under 150.5 (-106)
+  2027-01-02T20:30  LEAN       2027-01-02-cbb-VT@WAKE-total-under             Under 150.5 (-110)
   2027-01-02T20:45  LEAN       2027-01-01-cbb-MSU@NEB-total-under             Under 149.5 (-110)
   2027-01-02T20:45  LEAN       2027-01-02-cbb-MSU@NEB-total-under             Under 149.5 (-105)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-ARST@MRSH-total-under           Under 169.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-CSN@UVU-total-over              Over 159.5 (-110)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-FOR@LAS-total-over              Over 145.5 (-110)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-MIZZ@ARK-total-under            Under 152.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-MOSU@NMSU-total-over            Over 135.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-PRST@MONT-total-over            Over 145.5 (-115)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-TNTC@FUR-total-under            Under 172.5 (-110)
+  2027-01-02T21:00  LEAN       2027-01-02-cbb-UNC@BC-total-under              Under 144.5 (-110)
   2027-01-02T21:00  LEAN       2027-01-02-cbb-UTAH@UCF-total-over             Over 148.5 (-110)
   2027-01-02T21:30  LEAN       2026-12-29-nfl-WAS@JAX-moneyline-away          Washington Commanders ML +240
   2027-01-02T21:30  CONVICTION 2026-12-31-nfl-WAS@JAX-total-under             Under 43.5 (-105)
   2027-01-02T21:30  CONVICTION 2027-01-01-nfl-WAS@JAX-total-under             Under 43.5 (-110)
+  2027-01-02T21:30  LEAN       2027-01-02-cbb-GMU@URI-total-over              Over 138.5 (-110)
+  2027-01-02T21:30  LEAN       2027-01-02-cbb-SIUE@WIU-total-over             Over 132.5 (-110)
+  2027-01-02T21:30  LEAN       2027-01-02-cbb-TNST@EIU-total-over             Over 145.5 (-115)
   2027-01-02T22:00  LEAN       2027-01-02-cbb-ETSU@SAM-total-under            Under 145.5 (-110)
   2027-01-02T22:00  LEAN       2027-01-02-cbb-HAW@SJSU-total-under            Under 146.5 (-105)
   2027-01-02T22:00  LEAN       2027-01-02-cbb-INST@ILST-total-over            Over 143.5 (-110)
   2027-01-02T22:00  LEAN       2027-01-02-cbb-SUU@IDHO-total-over             Over 150.5 (-115)
+  2027-01-02T22:00  LEAN       2027-01-02-cbb-UTU@EWU-total-under             Under 161.5 (-110)
+  2027-01-02T23:00  LEAN       2027-01-02-cbb-DEL@LIB-total-over              Over 142.5 (-115)
+  2027-01-02T23:00  LEAN       2027-01-02-cbb-FLA@TEX-total-over              Over 153.5 (-110)
+  2027-01-02T23:00  LEAN       2027-01-02-cbb-NAU@IDST-total-under            Under 143.5 (-110)
+  2027-01-02T23:00  LEAN       2027-01-02-cbb-STAN@LOU-total-over             Over 140.5 (-115)
+  2027-01-02T23:00  LEAN       2027-01-02-cbb-UCLA@MD-total-under             Under 147.5 (-110)
+  2027-01-03T00:00  LEAN       2027-01-02-cbb-DEN@SF-total-over               Over 137.5 (-110)
   2027-01-03T00:00  LEAN       2027-01-02-cbb-SCU@PAC-total-over              Over 152.5 (-110)
   2027-01-03T01:00  LEAN       2026-12-29-nfl-KC@LAC-spread-home              Los Angeles Chargers +7 (+100)
   2027-01-03T01:00  LEAN       2026-12-30-nfl-KC@LAC-spread-home              Los Angeles Chargers +7.5 (-115)
+  2027-01-03T01:00  LEAN       2027-01-02-cbb-COLO@OKST-total-under           Under 155.5 (-114)
+  2027-01-03T01:00  LEAN       2027-01-02-cbb-GC@UCD-total-over               Over 152.5 (-115)
+  2027-01-03T01:00  LEAN       2027-01-02-cbb-PEPP@PORT-total-over            Over 153.5 (-110)
+  2027-01-03T01:00  LEAN       2027-01-02-cbb-UNCO@MTST-total-over            Over 151.5 (-115)
+  2027-01-03T01:15  LEAN       2027-01-02-cbb-NEV@WYO-total-over              Over 147.5 (-110)
+  2027-01-03T01:30  LEAN       2027-01-02-cbb-AUB@TXAM-total-under            Under 165.5 (-114)
+  2027-01-03T02:00  LEAN       2027-01-02-cbb-UCSD@LBSU-total-under           Under 144.5 (-110)
+  2027-01-03T03:00  LEAN       2027-01-02-cbb-CSB@SAC-total-over              Over 156.5 (-114)
   2027-01-03T03:00  LEAN       2027-01-02-cbb-USD@SMC-total-under             Under 152.5 (-110)
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-moneyline-away          Indianapolis Colts ML +205
   2027-01-03T18:00  PIN-GAP    2026-12-29-nfl-IND@CLE-total-over              Over 40.5 (-116)
