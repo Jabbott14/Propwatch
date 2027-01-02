@@ -5,7 +5,7 @@ Not written by a Claude session, so it cannot be stopped by a usage
 limit. Every card is graded at the line and price it was LOGGED at,
 never at the close.
 
-Generated 2027-01-02T07:54Z
+Generated 2027-01-02T08:01Z
 
 ```
 
@@ -13,21 +13,21 @@ Generated 2027-01-02T07:54Z
 -- CBB — distinct plays (first entry per game/market/side; 52 re-quotes folded) --
   total                            250-227  -1.62u  ROI -0.3%  hit 52.4%  n=477
   spread                           68-72  -11.88u  ROI -8.5%  hit 48.6%  n=140
-  moneyline                        78-89  +11.52u  ROI +6.9%  hit 46.7%  n=167
+  moneyline                        79-89  +11.78u  ROI +7.0%  hit 47.0%  n=168
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             393-384  -0.71u  ROI -0.1%  hit 50.6%  n=777
+  LEAN                             394-384  -0.45u  ROI -0.1%  hit 50.6%  n=778
 
 == CBB — every logged entry, re-quotes counted each time (never pooled) ==
   total                            273-246  +0.03u  ROI +0.0%  hit 52.6%  n=519  (break-even ~52.4%)
   spread                           70-73  -10.97u  ROI -7.7%  hit 49.0%  n=143  (break-even ~52.4%)
-  moneyline                        82-92  +14.93u  ROI +8.6%  hit 47.1%  n=174  (break-even ~varies by price)
+  moneyline                        83-92  +15.19u  ROI +8.7%  hit 47.4%  n=175  (break-even ~varies by price)
 -- CBB — by group --
   A                                0-2  -2.00u  ROI -100.0%  hit 0.0%  n=2
   B                                0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1
   C                                3-1  +1.74u  ROI +43.5%  hit 75.0%  n=4
-  LEAN                             422-407  +5.25u  ROI +0.6%  hit 50.9%  n=829
+  LEAN                             423-407  +5.51u  ROI +0.7%  hit 51.0%  n=830
 
 == NCAAF — every logged entry, re-quotes counted each time (never pooled) ==
   spread                           0-1  -1.00u  ROI -100.0%  hit 0.0%  n=1  (break-even ~52.4%)
@@ -72,7 +72,7 @@ Generated 2027-01-02T07:54Z
 -- conditional, reported separately, not in the headline --
   conditional                      1-2  -1.05u  ROI -34.9%  hit 33.3%  n=3
 
-open: 158
+open: 157
   2027-01-02T17:00  LEAN       2027-01-02-cbb-GT@SYR-total-under              Under 150.5 (-114)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-HALL@XAV-total-under            Under 140.5 (-105)
   2027-01-02T17:00  LEAN       2027-01-02-cbb-KSU@BAY-moneyline-away          KSU ML +860
@@ -89,7 +89,6 @@ open: 158
   2027-01-02T18:00  LEAN       2027-01-02-cbb-USA@APP-moneyline-home          APP ML -220
   2027-01-02T18:00  LEAN       2027-01-02-cbb-USA@APP-total-under             Under 134.5 (-105)
   2027-01-02T18:00  LEAN       2027-01-02-cbb-VMI@WCU-total-under             Under 147.5 (-105)
-  2027-01-02T18:30  LEAN       2027-01-02-cbb-WVU@KU-moneyline-home           KU ML -385
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BALL@MASS-total-over            Over 143.5 (-110)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BU@LEH-total-under              Under 145.5 (-114)
   2027-01-02T19:00  LEAN       2027-01-02-cbb-BUFF@KENT-total-over            Over 142.5 (-115)

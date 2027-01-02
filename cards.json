@@ -26708,8 +26708,10 @@
   "driver": "cbb band C, weighted ROI +5.4, raw 3-2; Pin -397 ($1,000)",
   "condition": null,
   "units": 1.0,
-  "result": null,
-  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways"
+  "result": "W",
+  "why_lean": "band C: weighted ROI below +20%; SPLIT: signals point both ways",
+  "final": "82-86",
+  "units_pl": 0.26
  },
  {
   "id": "2027-01-02-cbb-WVU@KU-total-over",
