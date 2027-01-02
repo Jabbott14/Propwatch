@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:50Z",
+ "generated": "2027-01-02T00:05Z",
  "graded_games": 2164,
  "methods": [
   {
@@ -7108,34 +7108,6 @@
  ],
  "plays": [
   {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "total",
-   "side": "under",
-   "pick": "Under 138.5 (-110)",
-   "methods": [
-    "total:old_strong",
-    "total:pin_rlm",
-    "total:justin_quiet_money",
-    "total:justin_fade+line",
-    "total:pin_holding+good_number",
-    "total:pin_holding",
-    "total:rlm_ratio",
-    "total:fade_public_85_100",
-    "total:money_delta",
-    "total:pin_move",
-    "total:justin_quiet_money+pin",
-    "total:justin_fade+line+pin",
-    "total:justin_fade+line+pin+limit",
-    "total:follow_move",
-    "total:rlm_quiet",
-    "total:fade_public_65",
-    "total:sharp_gap",
-    "total:money_moving"
-   ],
-   "best_status": "LEAD"
-  },
-  {
    "kickoff": "2027-01-02T20:45:00.000Z",
    "game": "MSU@NEB",
    "market": "total",
@@ -7304,20 +7276,6 @@
     "total:fade_public_65"
    ],
    "best_status": "LEAD"
-  },
-  {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "spread",
-   "side": "away",
-   "pick": "Fairfield Stags -9.5 (-110)",
-   "methods": [
-    "spread:fade_public_50_59",
-    "spread:money_level",
-    "spread:money_moving",
-    "spread:sharp_gap"
-   ],
-   "best_status": "COOLING"
   },
   {
    "kickoff": "2027-01-02T17:00:00.000Z",
@@ -7754,19 +7712,6 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "spread",
-   "side": "home",
-   "pick": "Rider Broncs +9.5 (-110)",
-   "methods": [
-    "spread:pin_value",
-    "spread:pin_move",
-    "spread:with_public_50_59"
-   ],
-   "best_status": "BENCH"
-  },
-  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "TTU@CIN",
    "market": "spread",
@@ -8075,23 +8020,6 @@
    "best_status": "BENCH"
   },
   {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "moneyline",
-   "side": "away",
-   "pick": "Fairfield Stags ML -450",
-   "methods": [
-    "moneyline:public_75",
-    "moneyline:public_65",
-    "moneyline:with_public_85_100",
-    "moneyline:money_level",
-    "moneyline:money_moving",
-    "moneyline:sharp_gap",
-    "moneyline:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
    "kickoff": "2027-01-02T17:00:00.000Z",
    "game": "KSU@BAY",
    "market": "moneyline",
@@ -8267,20 +8195,6 @@
     "moneyline:sharp_gap",
     "moneyline:fade_public_85_100",
     "moneyline:fade_public_65"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "total",
-   "side": "over",
-   "pick": "Over 138.5 (-110)",
-   "methods": [
-    "total:public_65",
-    "total:money_level",
-    "total:public_75",
-    "total:with_public_85_100"
    ],
    "best_status": "BENCH"
   },
@@ -8656,18 +8570,6 @@
    "pick": "Sacramento State Hornets ML -134",
    "methods": [
     "moneyline:consensus_gap"
-   ],
-   "best_status": "BENCH"
-  },
-  {
-   "kickoff": "2027-01-02T00:00:00.000Z",
-   "game": "FAIR@RID",
-   "market": "moneyline",
-   "side": "home",
-   "pick": "Rider Broncs ML +340",
-   "methods": [
-    "moneyline:fade_public_85_100",
-    "moneyline:fade_public_65"
    ],
    "best_status": "BENCH"
   },

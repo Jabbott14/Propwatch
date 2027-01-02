@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T23:50:38.427936+00:00",
+ "fetched": "2027-01-02T00:04:45.285100+00:00",
  "n": 800,
  "rows": [
   {
@@ -1503,7 +1503,7 @@
    "player": "Denzel Boston",
    "pos": "WR",
    "status": "Active",
-   "detail": "Boston (hamstring) doesn't  carry an injury designation for Sunday's game against the Colts, Kelsey Russo of the Browns&#39; official site reports.",
+   "detail": "Boston (hamstring) doesn't carry an injury designation for Sunday's game against the Colts, Kelsey Russo of the Browns' official site reports.",
    "date": "2027-01-01T18:49Z"
   },
   {
@@ -2607,8 +2607,8 @@
    "player": "Justin Walley",
    "pos": "CB",
    "status": "Active",
-   "detail": null,
-   "date": "2027-01-01T20:16Z"
+   "detail": "Walley has cleared the league's concussion protocol and does not have an injury designation for Sunday's game against the Browns, James Boyd of The Athletic reports.",
+   "date": "2027-01-01T23:46Z"
   },
   {
    "team": "Indianapolis Colts",
@@ -4215,7 +4215,7 @@
    "player": "Rhamondre Stevenson",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday.",
+   "detail": "Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday.",
    "date": "2027-01-01T22:04Z"
   },
   {
@@ -4671,7 +4671,7 @@
    "player": "Carson Wentz",
    "pos": "QB",
    "status": "Active",
-   "detail": "The Giants have claimed Wentz off waivers from the Vikinngs, Evan Barnes of Newsday reports.",
+   "detail": "The Giants have claimed Wentz off waivers from the Vikings, Evan Barnes of Newsday reports.",
    "date": "2027-01-01T21:26Z"
   },
   {
@@ -5404,6 +5404,14 @@
   },
   {
    "team": "San Francisco 49ers",
+   "player": "Demarcus Robinson",
+   "pos": "WR",
+   "status": "Active",
+   "detail": "Robinson likely will start again with Mike Evans (Achilles) and Deebo Samuel (shoulder) ruled out for Sunday's game against Philadelphia, Nick Wagoner of ESPN.com reports.",
+   "date": "2027-01-01T23:33Z"
+  },
+  {
+   "team": "San Francisco 49ers",
    "player": "Keenan Allen",
    "pos": "WR",
    "status": "Active",
@@ -5593,14 +5601,6 @@
    "status": "Active",
    "detail": null,
    "date": "2026-12-28T18:42Z"
-  },
-  {
-   "team": "San Francisco 49ers",
-   "player": "Eddy Pineiro",
-   "pos": "PK",
-   "status": "Active",
-   "detail": "Pineiro made all three field-goal attempts in Sunday's 20-9 loss to the Chiefs.",
-   "date": "2026-12-28T03:11Z"
   },
   {
    "team": "Seattle Seahawks",
@@ -5804,6 +5804,14 @@
   },
   {
    "team": "Tampa Bay Buccaneers",
+   "player": "Jacob Parrish",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Parrish (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports.",
+   "date": "2027-01-01T23:50Z"
+  },
+  {
+   "team": "Tampa Bay Buccaneers",
    "player": "Elijah Simmons",
    "pos": "DT",
    "status": "Questionable",
@@ -5817,14 +5825,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2027-01-01T20:13Z"
-  },
-  {
-   "team": "Tampa Bay Buccaneers",
-   "player": "Jacob Parrish",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "out",
-   "date": "2027-01-01T20:12Z"
   },
   {
    "team": "Tampa Bay Buccaneers",

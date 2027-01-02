@@ -1,6 +1,6 @@
 # NFL injuries
 
-Fetched 2027-01-01 23:50 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
+Fetched 2027-01-02 00:04 UTC from ESPN. 800 entries across 32 teams. Offensive skill, line and kicker only; Out / Doubtful / IR / Questionable.
 
 **QBs listed** -- the line moves on these as news, not as sharp money:
 
@@ -88,7 +88,7 @@ Fetched 2027-01-01 23:50 UTC from ESPN. 800 entries across 32 teams. Offensive s
 | New England Patriots | Drake Maye | QB | Out | Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | TreVeyon Henderson | RB | Injured Reserve | Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports. |
 | New England Patriots | Tommy DeVito | QB | Questionable | DeVito (chest) is listed as questionable for Sunday's game against the Broncos. |
-| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday. |
+| New England Patriots | Rhamondre Stevenson | RB | Questionable | Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday. |
 | New Orleans Saints | Tyler Shough | QB | Injured Reserve | Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New Orleans Saints | Audric Estime | RB | Questionable | Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports. |
 | New York Giants | Francis Mauigoa | OT | Out | out |
