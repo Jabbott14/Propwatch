@@ -1,6 +1,6 @@
 # NFL period board
 
-Generated 2027-01-02 07:05 UTC. Live halves, quarters and team totals where a signal has an
+Generated 2027-01-02 08:04 UTC. Live halves, quarters and team totals where a signal has an
 opinion. Each call shows that signal's graded record so far.
 
 No splits exist for any of these markets — every call is handicap or price.
@@ -107,11 +107,12 @@ This is analysis, not picks.
 | Sun 16:05 | Las Vegas Raiders @ Arizona Cardinals | q4\|ml | home | 116 | 122 |  |  |  | 116 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 1h\|ml | home | -210 | -170 | -189 |  | $500 | -210 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 1h\|spread | home | -3.5 | -2.5 | -3.5 |  | $500 | -110 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|spread | home | -9.5 | -9.5 | -10.0 | 0.5 | $500 | -120 | pin_value->home (53-47 fit · 90-109 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 1h\|total | under | 24.5 | 26.5 | 24.5 |  | $500 | -120 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 1h\|tt\|away | under | 10.5 | 12.5 | 10.5 |  | $500 | -158 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 1h\|tt\|home | under | 13.5 | 13.5 | 13.5 |  | $500 | 104 | fd_juice->under (37-40 fit · 120-117 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 2h\|ml | home | -190 | -178 |  |  |  | -190 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|ml | away | 360 | -550 |  |  |  | 360 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|ml | away | 370 | -550 |  |  |  | 370 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 2h\|spread | home | -2.5 | -2.5 |  |  |  | -120 | fd_juice->home (37-40 fit · 120-117 fwd) |
 | Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|spread | away | 6.5 | -7.5 |  |  |  | -110 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 2h\|total | under | 24.5 | 24.5 |  |  |  | -120 | fd_juice->under (37-40 fit · 120-117 fwd) |
@@ -119,12 +120,12 @@ This is analysis, not picks.
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 2h\|tt\|away | under | 10.5 | 10.5 |  |  |  | -136 | fd_juice->under (37-40 fit · 120-117 fwd) |
 | Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|tt\|away | under | 5.5 | 6.5 |  |  |  | 108 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | 2h\|tt\|home | under | 13.5 | 13.5 |  |  |  | -102 | fd_juice->under (37-40 fit · 120-117 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|tt\|home | under | 12.5 | 13.5 |  |  |  | -111 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 2h\|tt\|home | under | 12.5 | 13.5 |  |  |  | -108 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | q4\|ml | home | -154 | -142 |  |  |  | -154 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|ml | away | 220 | -340 |  |  |  | 220 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|spread | away | 2.5 | -3.5 |  |  |  | 114 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|ml | away | 225 | -340 |  |  |  | 225 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|spread | away | 2.5 | -3.5 |  |  |  | 118 | follow_move->away (91-87-10 fit · 336-286-21 fwd) |
 | Sun 16:25 | Detroit Lions @ Chicago Bears | q4\|total | under | 13.5 | 14.5 |  |  |  | -106 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|total | under | 9.5 | 10.5 |  |  |  | -116 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | q4\|total | under | 9.5 | 10.5 |  |  |  | -118 | follow_move->under (91-87-10 fit · 336-286-21 fwd) |
 | Sun 20:20 | Denver Broncos @ New England Patriots | 1h\|ml | home | 118 | 130 | 124 |  | $500 | 118 | follow_move->home (91-87-10 fit · 336-286-21 fwd) |
 | Sun 20:20 | Denver Broncos @ New England Patriots | 1h\|total | over | 19.5 | 19.5 | 20.0 | -0.5 | $500 | -120 | pin_value->over (53-47 fit · 90-109 fwd) |
 | Sun 20:20 | Denver Broncos @ New England Patriots | 1h\|tt\|home | under | 9.5 | 9.5 | 8.5 | 1.0 | $500 | -120 | pin_value->under (53-47 fit · 90-109 fwd) |
@@ -153,10 +154,9 @@ This is analysis, not picks.
 | Sun 13:00 | Indianapolis Colts @ Cleveland Browns | 1h\|total | over | 20.5 | 19.5 | 20.0 | 0.5 | $500 | -110 | follow_move->over (91-87-10 fit · 336-286-21 fwd); pin_value->under (53-47 fit · 90-109 fwd) |
 | Sun 13:00 | New York Giants @ Dallas Cowboys | 1h\|tt\|away | under | 12.5 | 13.5 | 13.5 | -1.0 | $500 | 100 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
 | Sun 13:00 | Indianapolis Colts @ Cleveland Browns | 1h\|tt\|home | over | 12.5 | 10.5 | 11.5 | 1.0 | $500 | -130 | follow_move->over (91-87-10 fit · 336-286-21 fwd); pin_value->under (53-47 fit · 90-109 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|ml | home | -950 | -800 | -767 |  | $500 | -950 | follow_move->home (91-87-10 fit · 336-286-21 fwd); pin_price->away (5-12 fit · 19-35-1 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|spread | away | 9.5 | -9.5 | -10.0 | 0.5 | $500 | -105 | fd_juice->away (37-40 fit · 120-117 fwd); pin_value->home (53-47 fit · 90-109 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|total | under | 20.5 | 22.5 | 21.0 | -0.5 | $500 | -130 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
-| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|tt\|away | under | 5.5 | 6.5 | 6.5 | -1.0 | $500 | -104 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|ml | home | -950 | -800 | -790 |  | $500 | -950 | follow_move->home (91-87-10 fit · 336-286-21 fwd); pin_price->away (5-12 fit · 19-35-1 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|total | under | 20.5 | 22.5 | 21.0 | -0.5 | $500 | -125 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
+| Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|tt\|away | under | 5.5 | 6.5 | 6.5 | -1.0 | $500 | -106 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
 | Sun 16:25 | Philadelphia Eagles @ San Francisco 49ers | 1h\|tt\|home | under | 14.5 | 16.5 | 16.5 | -2.0 | $500 | -128 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
 | Sun 20:20 | Denver Broncos @ New England Patriots | 1h\|spread | home | 1.5 | 1.5 | 2.5 | -1.0 | $500 | -120 | fd_juice->home (37-40 fit · 120-117 fwd); pin_value->away (53-47 fit · 90-109 fwd) |
 | Sun 20:20 | Denver Broncos @ New England Patriots | 1h\|tt\|away | under | 9.5 | 10.5 | 10.5 | -1.0 | $500 | 124 | follow_move->under (91-87-10 fit · 336-286-21 fwd); pin_value->over (53-47 fit · 90-109 fwd) |
